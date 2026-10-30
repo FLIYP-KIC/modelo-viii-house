@@ -1,0 +1,31 @@
+name: Project continuity checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  project-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate files, asset integrity and documentation
+        run: python3 scripts/check_project.py
+      - name: Test handoff policy against Git histories
+        run: python3 scripts/test_handoff_policy.py -v
+      - name: Verify PR handoff updates
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 scripts/check_project.py --base "$BASE_SHA" --head "$HEAD_SHA"

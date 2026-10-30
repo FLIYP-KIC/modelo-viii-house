@@ -1,0 +1,35 @@
+# Local work, caches and secrets
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.tmp
+*.bak
+*.blend[0-9]*
+work/
+renders/
+.local/
+.idea/
+.vscode/
+
+# Unreal generated files; source/content/config remain tracked
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Binaries/
+**/.vs/
+*.sln
+*.suo
+*.VC.db
+*.xcworkspace/
+*.xcodeproj/

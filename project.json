@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "project_id": "modelo-viii-house",
+  "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
+  "visibility": "private",
+  "status_updated": "2026-10-30",
+  "current_revision": "v2",
+  "stage": "reviewed_blender_draft_unreal_not_started",
+  "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
+  "source_pages": 19,
+  "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
+  "owner_confirmed_design_despite_filename": true,
+  "master_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
+  "master_scene": "Modelo VIII - Architectural Model",
+  "presentation_model": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
+  "presentation_scene": "Marketing Walkthrough",
+  "current_video": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
+  "blender_version_baseline": "5.2.3 LTS",
+  "unreal_version": null,
+  "unreal_project": null,
+  "geometry_units": "metres",
+  "blender_unit_scale": 1,
+  "display_units": "Imperial",
+  "unreal_units": "centimetres",
+  "expected": {
+    "width_m": 7.6708,
+    "upper_floor_m": 2.5908,
+    "roof_top_m": 5.1562,
+    "toilet_facing_xy": {
+      "GF powder toilet v2": [0, 1],
+      "UF shared toilet v2": [0, -1],
+      "Primary toilet v2": [1, 0]
+    },
+    "window_modules": {"D": 13, "E": 2, "F": 3}
+  },
+  "construction_verified": false,
+  "asset_manifest": "assets/manifest.json",
+  "validation": {
+    "master_audit": "evidence/v2/bootstrap-master-audit.json",
+    "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
+  },
+  "next_milestone": "One-room FBX import/reimport proof, then living/kitchen realism reference"
+}

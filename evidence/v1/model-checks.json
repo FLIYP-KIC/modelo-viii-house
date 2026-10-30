@@ -1,0 +1,36 @@
+{
+  "objects": 421,
+  "meshes": 415,
+  "nonmanifold": [],
+  "levels_ft": {
+    "First floor elevation ft": 0,
+    "Second floor elevation ft": 8.5,
+    "Roof elevation ft": 16.916666666666668
+  },
+  "floor_slabs": {
+    "Ground slab | footprint A-1": {
+      "volume_m3": 17.52794033253113,
+      "vertices": 12,
+      "manifold": true
+    },
+    "Upper floor slab | 6 in": {
+      "volume_m3": 16.70911308391041,
+      "vertices": 21,
+      "manifold": true
+    },
+    "Roof slab | 5 in nominal": {
+      "volume_m3": 14.730486159562675,
+      "vertices": 12,
+      "manifold": true
+    },
+    "Roof finish | drainage falls simplified": {
+      "volume_m3": 1.060631727661548,
+      "vertices": 12,
+      "manifold": true
+    }
+  },
+  "opening_assemblies": 34,
+  "house-exterior.png": 1592043,
+  "house-ground-floor.png": 1358934,
+  "house-upper-floor.png": 1377594
+}

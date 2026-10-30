@@ -1,0 +1,17 @@
+* text=auto
+*.md text eol=lf
+*.mdc text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.blend binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.wav binary
+*.fbx binary
+*.uasset binary
+*.umap binary
+assets/plans/plan-vectors.json binary

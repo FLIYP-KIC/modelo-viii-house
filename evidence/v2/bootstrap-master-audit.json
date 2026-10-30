@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-10-30T20:04:59+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
+  "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
+  "scope": "Read-only regression checks; not a complete source drawing review or construction certification",
+  "scenes": [
+    "Marketing Walkthrough",
+    "Modelo VIII - Architectural Model",
+    "Original scene - preserved",
+    "Review - Ground floor",
+    "Review - Upper floor"
+  ],
+  "checks": [
+    {
+      "name": "master_scene_present",
+      "passed": true,
+      "actual": "Modelo VIII - Architectural Model",
+      "expected": "Modelo VIII - Architectural Model"
+    },
+    {
+      "name": "geometry_unit_scale",
+      "passed": true,
+      "actual": 1.0,
+      "expected": 1
+    },
+    {
+      "name": "present:Ground slab | footprint A-1",
+      "passed": true,
+      "actual": "Ground slab | footprint A-1"
+    },
+    {
+      "name": "width_m:Ground slab | footprint A-1",
+      "passed": true,
+      "actual": 7.6708,
+      "expected": 7.6708
+    },
+    {
+      "name": "top_m:Ground slab | footprint A-1",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0.0
+    },
+    {
+      "name": "present:Upper floor slab | 6 in",
+      "passed": true,
+      "actual": "Upper floor slab | 6 in"
+    },
+    {
+      "name": "width_m:Upper floor slab | 6 in",
+      "passed": true,
+      "actual": 7.6708,
+      "expected": 7.6708
+    },
+    {
+      "name": "top_m:Upper floor slab | 6 in",
+      "passed": true,
+      "actual": 2.5908,
+      "expected": 2.5908
+    },
+    {
+      "name": "present:Roof slab | 5 in nominal",
+      "passed": true,
+      "actual": "Roof slab | 5 in nominal"
+    },
+    {
+      "name": "width_m:Roof slab | 5 in nominal",
+      "passed": true,
+      "actual": 7.6708,
+      "expected": 7.6708
+    },
+    {
+      "name": "top_m:Roof slab | 5 in nominal",
+      "passed": true,
+      "actual": 5.1562,
+      "expected": 5.1562
+    },
+    {
+      "name": "fixture_parts:GF powder toilet v2",
+      "passed": true,
+      "actual": [
+        "GF powder toilet v2",
+        "GF powder toilet v2 | tank",
+        "GF powder toilet v2 | bowl"
+      ]
+    },
+    {
+      "name": "fixture_intent:GF powder toilet v2",
+      "passed": true,
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "fixture_geometry_direction:GF powder toilet v2",
+      "passed": true,
+      "actual": {
+        "tank_to_bowl_forward_m": 0.33528,
+        "direction_alignment": 1.0
+      },
+      "expected": {
+        "forward_m_min": 0.05,
+        "alignment_min": 0.98
+      }
+    },
+    {
+      "name": "fixture_parts:UF shared toilet v2",
+      "passed": true,
+      "actual": [
+        "UF shared toilet v2",
+        "UF shared toilet v2 | tank",
+        "UF shared toilet v2 | bowl"
+      ]
+    },
+    {
+      "name": "fixture_intent:UF shared toilet v2",
+      "passed": true,
+      "actual": [
+        0,
+        -1
+      ],
+      "expected": [
+        0,
+        -1
+      ]
+    },
+    {
+      "name": "fixture_geometry_direction:UF shared toilet v2",
+      "passed": true,
+      "actual": {
+        "tank_to_bowl_forward_m": 0.328167,
+        "direction_alignment": 1.0
+      },
+      "expected": {
+        "forward_m_min": 0.05,
+        "alignment_min": 0.98
+      }
+    },
+    {
+      "name": "fixture_parts:Primary toilet v2",
+      "passed": true,
+      "actual": [
+        "Primary toilet v2",
+        "Primary toilet v2 | tank",
+        "Primary toilet v2 | bowl"
+      ]
+    },
+    {
+      "name": "fixture_intent:Primary toilet v2",
+      "passed": true,
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "fixture_geometry_direction:Primary toilet v2",
+      "passed": true,
+      "actual": {
+        "tank_to_bowl_forward_m": 0.37084,
+        "direction_alignment": 1.0
+      },
+      "expected": {
+        "forward_m_min": 0.05,
+        "alignment_min": 0.98
+      }
+    },
+    {
+      "name": "primary_vanity_basin_count",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "window_modules:D",
+      "passed": true,
+      "actual": 13,
+      "expected": 13
+    },
+    {
+      "name": "window_modules:E",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "window_modules:F",
+      "passed": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "name": "external_image_library_dependencies",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    }
+  ],
+  "master_scene_objects": 445,
+  "external_dependencies": [],
+  "status": "passed"
+}

@@ -1,0 +1,13 @@
+{
+  "file": "Modelo-VIII-marketing-walkthrough.mp4",
+  "bytes": 9042124,
+  "decoded_successfully": true,
+  "duration": "00:01:00.00",
+  "video_stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1280x720 [SAR 1:1 DAR 16:9], 1032 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+  "audio_stream": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 167 kb/s (default)",
+  "audio_levels": [
+    "[Parsed_volumedetect_0 @ 0x13c6253c0] mean_volume: -24.9 dB",
+    "[Parsed_volumedetect_0 @ 0x13c6253c0] max_volume: -13.2 dB"
+  ],
+  "reviewed_shots": 16
+}

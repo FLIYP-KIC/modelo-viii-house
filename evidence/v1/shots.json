@@ -1,0 +1,118 @@
+{
+  "fps": 12,
+  "frames": 720,
+  "shots": [
+    {
+      "title": "Exterior arrival",
+      "start_frame": 1,
+      "end_frame": 72,
+      "duration": 6,
+      "start_seconds": 0.0
+    },
+    {
+      "title": "Living room",
+      "start_frame": 73,
+      "end_frame": 132,
+      "duration": 5,
+      "start_seconds": 6.0
+    },
+    {
+      "title": "Kitchen",
+      "start_frame": 133,
+      "end_frame": 192,
+      "duration": 5,
+      "start_seconds": 11.0
+    },
+    {
+      "title": "Dining and family spaces",
+      "start_frame": 193,
+      "end_frame": 240,
+      "duration": 4,
+      "start_seconds": 16.0
+    },
+    {
+      "title": "Powder room",
+      "start_frame": 241,
+      "end_frame": 264,
+      "duration": 2,
+      "start_seconds": 20.0
+    },
+    {
+      "title": "Staircase",
+      "start_frame": 265,
+      "end_frame": 312,
+      "duration": 4,
+      "start_seconds": 22.0
+    },
+    {
+      "title": "Upstairs laundry",
+      "start_frame": 313,
+      "end_frame": 348,
+      "duration": 3,
+      "start_seconds": 26.0
+    },
+    {
+      "title": "Shared bathroom",
+      "start_frame": 349,
+      "end_frame": 384,
+      "duration": 3,
+      "start_seconds": 29.0
+    },
+    {
+      "title": "Bedroom one",
+      "start_frame": 385,
+      "end_frame": 420,
+      "duration": 3,
+      "start_seconds": 32.0
+    },
+    {
+      "title": "Bedroom two",
+      "start_frame": 421,
+      "end_frame": 456,
+      "duration": 3,
+      "start_seconds": 35.0
+    },
+    {
+      "title": "Bedroom three",
+      "start_frame": 457,
+      "end_frame": 492,
+      "duration": 3,
+      "start_seconds": 38.0
+    },
+    {
+      "title": "Primary suite",
+      "start_frame": 493,
+      "end_frame": 552,
+      "duration": 5,
+      "start_seconds": 41.0
+    },
+    {
+      "title": "Primary bathroom vanity",
+      "start_frame": 553,
+      "end_frame": 576,
+      "duration": 2,
+      "start_seconds": 46.0
+    },
+    {
+      "title": "Primary bathroom shower",
+      "start_frame": 577,
+      "end_frame": 600,
+      "duration": 2,
+      "start_seconds": 48.0
+    },
+    {
+      "title": "Rear elevation",
+      "start_frame": 601,
+      "end_frame": 660,
+      "duration": 5,
+      "start_seconds": 50.0
+    },
+    {
+      "title": "Welcome home",
+      "start_frame": 661,
+      "end_frame": 720,
+      "duration": 5,
+      "start_seconds": 55.0
+    }
+  ]
+}

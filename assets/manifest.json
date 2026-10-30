@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "archive/README.md",
+      "bytes": 1165,
+      "sha256": "5c2ea2c945b47c1ab47c732f684961293b93c993cfdef44fda816c2fa63414a8"
+    },
+    {
+      "path": "archive/review-notes/marketing-tour-notes.md",
+      "bytes": 1244,
+      "sha256": "b10ebd2e8a6b426b8c20ab14c3afb8c0907c6a3864f0b8ba390af5d1d545c5ca"
+    },
+    {
+      "path": "archive/review-notes/model-notes.md",
+      "bytes": 4181,
+      "sha256": "bad50033e07d9ce73cf0f9c0b25066a7e665241c6add3b8b9a952ae146d45f35"
+    },
+    {
+      "path": "archive/review-notes/revision-2-audit.md",
+      "bytes": 4082,
+      "sha256": "77eadb95a9f586926ffc372e684b6d1b384bdefbb44a43ce11b65b8bd4f845e1"
+    },
+    {
+      "path": "archive/session-scripts/audit/correct_fixtures.py",
+      "bytes": 12112,
+      "sha256": "89f2ec8d043995b6b259089958068d972450933adadb97dabd4ec37e1582f0a6"
+    },
+    {
+      "path": "archive/session-scripts/audit/encode_v2.py",
+      "bytes": 3108,
+      "sha256": "55a99bf24ca16c7c124b0d6f4ebf99614e37ef579d023ce68392c73e6a878441"
+    },
+    {
+      "path": "archive/session-scripts/audit/make_review_image.py",
+      "bytes": 1762,
+      "sha256": "e4da80873b920cc889818890a25bb37636bab26dcc3bd549b93736f2eecaf065"
+    },
+    {
+      "path": "archive/session-scripts/audit/render_corrected_shots.py",
+      "bytes": 1245,
+      "sha256": "3899a620b45d3731b641e3158d27e4e2aaaec4351c78ac0cf776a99de87985f1"
+    },
+    {
+      "path": "archive/session-scripts/audit/render_review_v2.py",
+      "bytes": 5493,
+      "sha256": "108d71a508011c9f331c172f0af22edb9a21a0bcce2d1deccc77cb179c0c803c"
+    },
+    {
+      "path": "archive/session-scripts/audit/validate_video_v2.py",
+      "bytes": 2559,
+      "sha256": "033d2ffc06885791a615dc1778aebd90ac976f6e66f9af4a465f9c4c2528d1bb"
+    },
+    {
+      "path": "archive/session-scripts/house/build_house.py",
+      "bytes": 21177,
+      "sha256": "f934b02dacaf1a602944e97efc14050015bba58bf31f408b8d5ac7003dad99fc"
+    },
+    {
+      "path": "archive/session-scripts/house/clean_junctions.py",
+      "bytes": 2408,
+      "sha256": "6e1199a79fefcdef9f7e1297f70694a4744f451754c001bebad7d938353ddf01"
+    },
+    {
+      "path": "archive/session-scripts/house/render_house.py",
+      "bytes": 5451,
+      "sha256": "a472e2ea79133b370321298a086381b6be9b0bbd0907b3fca41d4fc414a4131a"
+    },
+    {
+      "path": "archive/session-scripts/tour/create_music.py",
+      "bytes": 1924,
+      "sha256": "2bd56c3494bb1b46275ead754bb01c180221c63e033c60ffa2b36083e741ae86"
+    },
+    {
+      "path": "archive/session-scripts/tour/encode_tour.py",
+      "bytes": 2926,
+      "sha256": "41eb4e32a93496e6f83184f4e1d37f86cc71b1c6433e14f9356cf8b24d67dca5"
+    },
+    {
+      "path": "archive/session-scripts/tour/prepare_tour.py",
+      "bytes": 9585,
+      "sha256": "66533544f65592f210183d4bcb9fca4b9eabb1f91ad5d5893d742bc32345d548"
+    },
+    {
+      "path": "archive/session-scripts/tour/refine_cameras.py",
+      "bytes": 2295,
+      "sha256": "5ac9fbea81d6fd4d33829c329e93d9d249774f0032e8c102a14ba473241d7ddd"
+    },
+    {
+      "path": "archive/session-scripts/tour/render_frames.py",
+      "bytes": 1003,
+      "sha256": "617429eba7d345afd92d156cde4cfb9ed0a6b086c21575cd652a6091d9641d9e"
+    },
+    {
+      "path": "archive/session-scripts/tour/validate_video.py",
+      "bytes": 2523,
+      "sha256": "088990ea56efb49819719128a5fe7155f855fdc3f560eedbee0e6d5679d8ce24"
+    },
+    {
+      "path": "archive/v1/Modelo-VIII-first-house.blend",
+      "bytes": 626558,
+      "sha256": "18ae22b8ef5ef381c2ec22452fec892cf38f2e17039737515b643f626dfc30df"
+    },
+    {
+      "path": "archive/v1/Modelo-VIII-marketing-tour.blend",
+      "bytes": 775554,
+      "sha256": "1fad03fa5d028cf65fe77256fce4e1cbff2e0b644d8409f45188f71c48638143"
+    },
+    {
+      "path": "archive/v1/Modelo-VIII-marketing-walkthrough.mp4",
+      "bytes": 9042124,
+      "sha256": "fce1d613b8cb8cd8ec94109351144a5d81208c84925aabff21f17ce0cd221a90"
+    },
+    {
+      "path": "archive/v1/house-exterior.png",
+      "bytes": 1592043,
+      "sha256": "1282beff2f699e4fc1663846f8dcfe340e7901bd744c5bd82cf92c5801c737af"
+    },
+    {
+      "path": "archive/v1/house-ground-floor.png",
+      "bytes": 1358934,
+      "sha256": "a9b67ea445e11d0cc974131762d994817a8cdd00babaa4c99ac91a6b95b9a467"
+    },
+    {
+      "path": "archive/v1/house-tour-poster.png",
+      "bytes": 271829,
+      "sha256": "65379f9e2f0210cb97ea8ddaa7cecad7079f63f8de269f2ae056dc1de2c0e725"
+    },
+    {
+      "path": "archive/v1/house-upper-floor.png",
+      "bytes": 1377594,
+      "sha256": "a76465d48d32a1d695f6618a902bcd1c1d2e6cc651948650fc7b8c5103095889"
+    },
+    {
+      "path": "assets/audio/original-ambient-score.wav",
+      "bytes": 11520044,
+      "sha256": "e54002c1f99bfca1ebf5a3b09a9791f655b4136564b51872b4c57ba1e78f634c"
+    },
+    {
+      "path": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
+      "bytes": 956475,
+      "sha256": "3fc565f753b1470e61a31053b9a8ff9a34975107c25be40b08aa08d421f77d23"
+    },
+    {
+      "path": "assets/models/Modelo-VIII-reviewed-v2.blend",
+      "bytes": 953850,
+      "sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1"
+    },
+    {
+      "path": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
+      "bytes": 11988128,
+      "sha256": "27e71b9ccb41c8894f66001619e02d4a4d61e20e780e7c8ea30cd02939dbee65"
+    },
+    {
+      "path": "assets/plans/plan-vectors.json",
+      "bytes": 8269285,
+      "sha256": "875a695842659c1fe35ff762bba30e52b618bfcb693e2a360f09c3a6cc6d5e00"
+    },
+    {
+      "path": "assets/previews/bathroom-review-v2.png",
+      "bytes": 348817,
+      "sha256": "e47f922dc85712b6f6f70b62a9d14627d245056ffdd96f869c57876726621157"
+    },
+    {
+      "path": "assets/previews/house-ground-floor-v2.png",
+      "bytes": 1360051,
+      "sha256": "062be682371b1b9145ca2716563fb0b3948d97642cd02c590bc6fb3d9bab7540"
+    },
+    {
+      "path": "assets/previews/house-tour-poster-v2.png",
+      "bytes": 271829,
+      "sha256": "65379f9e2f0210cb97ea8ddaa7cecad7079f63f8de269f2ae056dc1de2c0e725"
+    },
+    {
+      "path": "assets/previews/house-upper-floor-v2.png",
+      "bytes": 1383135,
+      "sha256": "9960ebe65514cbf2babea523ebae0c608b899b43214c168f5a4f371cbc39389f"
+    },
+    {
+      "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
+      "bytes": 9153552,
+      "sha256": "b9113f6d427bc70ced3a5be414f4b21b22be7f5b1dd256ee54947e350e5d2fe5"
+    },
+    {
+      "path": "evidence/drawing-crops/A5-full.png",
+      "bytes": 138025,
+      "sha256": "769a0b9b6bca2591642d1eb277d3b495d54758d365e29e4d1ffb4f0fc75dd201"
+    },
+    {
+      "path": "evidence/drawing-crops/A5-laundry.png",
+      "bytes": 11689,
+      "sha256": "eed03fac14a26225e3737ead534d22886d394ae5fa7a0fd306181615311a9dda"
+    },
+    {
+      "path": "evidence/drawing-crops/A5-powder.png",
+      "bytes": 5859,
+      "sha256": "6aa4a640c5fe8d6f9d540e27735277d72fae1e9d7229b492d1303e5e8aa94039"
+    },
+    {
+      "path": "evidence/drawing-crops/A5-primary.png",
+      "bytes": 11761,
+      "sha256": "9fd246dba2d6dbcdf4440dd25784dc0a982dd3b23efc5dfa09aaf5759157fe5a"
+    },
+    {
+      "path": "evidence/drawing-crops/master-plan.png",
+      "bytes": 14039,
+      "sha256": "75a682493922f45d59b00c9a6a2f3c92b10c41190fcba79a8517c9c061f31571"
+    },
+    {
+      "path": "evidence/drawing-crops/powder-plan.png",
+      "bytes": 9866,
+      "sha256": "60c32b97cef5d675c9b11c6c1efebbe0536cf661719e6d7384dd5c703aab6d92"
+    },
+    {
+      "path": "evidence/drawing-crops/shared-plan.png",
+      "bytes": 9156,
+      "sha256": "377ef127062d56b22df21bfc55a5598ef948cf09e9f54d87cf52e7d36a1190a2"
+    },
+    {
+      "path": "evidence/v1/model-checks-initial.json",
+      "bytes": 868,
+      "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
+    },
+    {
+      "path": "evidence/v1/model-checks.json",
+      "bytes": 868,
+      "sha256": "7d587b8b6c230a12cd5669bed49f76b874d3f9526704c6190049a305490bda0e"
+    },
+    {
+      "path": "evidence/v1/shots.json",
+      "bytes": 2368,
+      "sha256": "f8ecdc89f902e3d56a8058bad1992222c9667f6e38d5bdb46056f970366b2475"
+    },
+    {
+      "path": "evidence/v1/video-validation.json",
+      "bytes": 653,
+      "sha256": "6c3626cc5cef76d79f30bc59d16ced47fc814878d81bf60e79a4905c489994ab"
+    },
+    {
+      "path": "evidence/v2/bootstrap-master-audit.json",
+      "bytes": 4776,
+      "sha256": "2a5db124447d89737ffb41e069b7e50c6f347520b399d1d1ef39cdbd949129b1"
+    },
+    {
+      "path": "evidence/v2/bootstrap-tour-audit.json",
+      "bytes": 4782,
+      "sha256": "7602fb027a7f5a9b4e9c0710e9750379094c982c190f707940bbf261c86bb5e7"
+    },
+    {
+      "path": "evidence/v2/dimension-checks.json",
+      "bytes": 4193,
+      "sha256": "2dd4f4f63b154981fe5b677ae6b54205528b04a298fd05f653b08bd673da187b"
+    },
+    {
+      "path": "evidence/v2/fixture-audit.json",
+      "bytes": 2384,
+      "sha256": "355ca9259a04813ab022a8fcc773d142051dbcf92d37421146f456f6b27b951e"
+    },
+    {
+      "path": "evidence/v2/video-validation-v2.json",
+      "bytes": 646,
+      "sha256": "7739d0a7d9cea58bda8a8719bc6e386b8d2f6606f367080fc639afce48aefa0e"
+    },
+    {
+      "path": "exports/README.md",
+      "bytes": 670,
+      "sha256": "68d573fb1b58c58bc1e568ebe2775f9f207d60b56268963bd02bf5f303f09b75"
+    },
+    {
+      "path": "unreal/README.md",
+      "bytes": 549,
+      "sha256": "e396c43a4b73fbd5554c80a558cc1c89fcab65382999c9ff6cd4025f5d6727e6"
+    }
+  ]
+}

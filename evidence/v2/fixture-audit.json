@@ -1,0 +1,86 @@
+{
+  "corrections": [
+    "Powder WC reversed to face +Y from the front wall",
+    "Primary WC positioned on source centreline and faces +X from left wall",
+    "Shared WC faces -Y and retained the correct direction",
+    "Added primary bidet facing +X",
+    "Added two primary vanity basins, oriented taps to the left wall",
+    "Round wall-hung powder lavatory replaces square floor-standing vanity",
+    "Shared vanity width/position corrected",
+    "Added laundry utility tub; washer/dryer order checked",
+    "Shared shower screen shifted +6.61 inches to source line",
+    "Primary shower pan footprint and both screen heights corrected",
+    "Kitchen double-bowl sink and cooktop location corrected"
+  ],
+  "toilet_direction_checks": [
+    {
+      "fixture": "GF powder toilet v2",
+      "front": [
+        0.0,
+        1.0
+      ],
+      "tank_to_bowl_forward_ft": 1.1,
+      "direction_pass": true
+    },
+    {
+      "fixture": "UF shared toilet v2",
+      "front": [
+        0.0,
+        -1.0
+      ],
+      "tank_to_bowl_forward_ft": 1.0771,
+      "direction_pass": true
+    },
+    {
+      "fixture": "Primary toilet v2",
+      "front": [
+        1.0,
+        0.0
+      ],
+      "tank_to_bowl_forward_ft": 1.2146,
+      "direction_pass": true
+    }
+  ],
+  "source": "A-1 (PDF page 2), A-5 (PDF page 6)",
+  "model_width_ft": 25.166666666666668,
+  "floor_levels_ft": [
+    0,
+    8.5,
+    16.916666666666668
+  ],
+  "window_D_module_count": 13,
+  "window_E_count": 2,
+  "window_F_count": 3,
+  "window_A_B_C_G_count": 1,
+  "superseded_parts": [
+    "Cooktop",
+    "Cooktop burner",
+    "Cooktop burner.001",
+    "Cooktop burner.002",
+    "Cooktop burner.003",
+    "Kitchen sink rim",
+    "Kitchen sink bowl",
+    "Kitchen tap",
+    "Powder room WC ceramic bowl",
+    "Powder room WC cistern",
+    "Powder room WC seat",
+    "Powder room vanity cabinet",
+    "Powder room vanity top",
+    "Powder room vanity basin",
+    "Powder room vanity tap",
+    "Shared bath WC ceramic bowl",
+    "Shared bath WC cistern",
+    "Shared bath WC seat",
+    "Shared bath vanity cabinet",
+    "Shared bath vanity top",
+    "Shared bath vanity basin",
+    "Shared bath vanity tap",
+    "Master WC ceramic bowl",
+    "Master WC cistern",
+    "Master WC seat",
+    "Master double vanity cabinet",
+    "Master double vanity top",
+    "Master double vanity basin",
+    "Master double vanity tap"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "windows": {
+    "D": {
+      "glass_panels": 13,
+      "panels": [
+        {
+          "name": "GF D paired side window | glass",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "GF D paired side window | glass.001",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "GF D paired side window | glass.002",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "GF D paired side window | glass.003",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "GF D rear window | glass",
+          "nominal_module_width_ft": 2.493,
+          "height_ft": 4.5
+        },
+        {
+          "name": "GF D rear window | glass.001",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D paired rear window | glass",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D paired rear window | glass.001",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D paired rear window | glass.002",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D paired rear window | glass.003",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D left window | glass",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D left window | glass.001",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        },
+        {
+          "name": "UF D right window | glass",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 4.5
+        }
+      ]
+    },
+    "E": {
+      "glass_panels": 2,
+      "panels": [
+        {
+          "name": "UF E bathroom high window | glass",
+          "nominal_module_width_ft": 4.0,
+          "height_ft": 2.0
+        },
+        {
+          "name": "UF E bathroom high window | glass.001",
+          "nominal_module_width_ft": 4.0,
+          "height_ft": 2.0
+        }
+      ]
+    },
+    "F": {
+      "glass_panels": 3,
+      "panels": [
+        {
+          "name": "Window F | powder room | glass",
+          "nominal_module_width_ft": 2.0,
+          "height_ft": 2.0
+        },
+        {
+          "name": "UF F service window | glass",
+          "nominal_module_width_ft": 2.0,
+          "height_ft": 2.0
+        },
+        {
+          "name": "UF F service window | glass.001",
+          "nominal_module_width_ft": 2.0,
+          "height_ft": 2.0
+        }
+      ]
+    },
+    "A": {
+      "glass_panels": 2,
+      "panels": [
+        {
+          "name": "UF A master front glazing | glass",
+          "nominal_module_width_ft": 3.0,
+          "height_ft": 7.0
+        },
+        {
+          "name": "UF A master front glazing | glass.001",
+          "nominal_module_width_ft": 3.0,
+          "height_ft": 7.0
+        }
+      ]
+    },
+    "B": {
+      "glass_panels": 1,
+      "panels": [
+        {
+          "name": "UF B entry bay glazing | glass",
+          "nominal_module_width_ft": 3.25,
+          "height_ft": 7.083
+        }
+      ]
+    },
+    "C": {
+      "glass_panels": 1,
+      "panels": [
+        {
+          "name": "UF C master side window | glass",
+          "nominal_module_width_ft": 2.5,
+          "height_ft": 5.0
+        }
+      ]
+    },
+    "G": {
+      "glass_panels": 1,
+      "panels": [
+        {
+          "name": "UF G stair fixed light | glass",
+          "nominal_module_width_ft": 2.0,
+          "height_ft": 5.0
+        }
+      ]
+    }
+  },
+  "slabs": {
+    "Ground slab | footprint A-1": {
+      "width_ft": 25.1667,
+      "bottom_ft": -0.5,
+      "top_ft": 0.0
+    },
+    "Upper floor slab | 6 in": {
+      "width_ft": 25.1667,
+      "bottom_ft": 8.0,
+      "top_ft": 8.5
+    },
+    "Roof slab | 5 in nominal": {
+      "width_ft": 25.1667,
+      "bottom_ft": 16.5,
+      "top_ft": 16.9167
+    }
+  },
+  "all_assertions_passed": true
+}
