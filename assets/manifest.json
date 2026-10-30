@@ -264,8 +264,23 @@
     },
     {
       "path": "exports/README.md",
-      "bytes": 670,
-      "sha256": "68d573fb1b58c58bc1e568ebe2775f9f207d60b56268963bd02bf5f303f09b75"
+      "bytes": 1083,
+      "sha256": "fa6bf29c6d75235c9582f7234db7651fa363892e1b0b861a2d30c42bcec3530a"
+    },
+    {
+      "path": "exports/pipe001-powder-room/Modelo-VIII-v2-powder-room.fbx",
+      "bytes": 152988,
+      "sha256": "785cc08603e1e3df0e0c2abbb8afb681fca5ddff79647fd90173ff16354ebbc1"
+    },
+    {
+      "path": "exports/pipe001-powder-room/export-record.json",
+      "bytes": 16020,
+      "sha256": "90314530102ab470e56597d90fa801b681ab175939fd7724224a8afb285afc48"
+    },
+    {
+      "path": "exports/pipe001-powder-room/export-spec.json",
+      "bytes": 1450,
+      "sha256": "cf33ef4f15b7beb6c48d71581008ee09d6b5dca8123d4b24798e609cd47fa37e"
     },
     {
       "path": "unreal/README.md",

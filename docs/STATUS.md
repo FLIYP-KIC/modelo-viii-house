@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-10-30. Revision: v2. Phase: reviewed Blender visualization; Unreal transfer not yet demonstrated.
+Updated: 2026-10-30. Revision: v2. Phase: reviewed Blender visualization; first FBX export test passed on the Blender side; Unreal transfer not yet demonstrated.
 
 ## Current assets
 
@@ -20,11 +20,15 @@ Updated: 2026-10-30. Revision: v2. Phase: reviewed Blender visualization; Unreal
 
 Generic fixtures, simplified construction, provisional finishes and virtual furniture remain. Hidden structure/services, roof drainage falls, precise weatherproofing and site survey are incomplete. Door sizes, stair annotations, front glazing head heights and printed area totals require reconciliation. No construction certification is implied.
 
-No .uproject, exported FBX, verified Unreal version or successful import/reimport evidence exists in this repository. Unreal installation on the owner's computer is not assumed. The Blender MCP connection does not itself establish Unreal control.
+No .uproject, verified Unreal version or successful Unreal import/reimport evidence exists in this repository. Unreal installation on the owner's computer is not assumed. The Blender MCP connection does not itself establish Unreal control.
+
+## PIPE-001 FBX export (Blender side)
+
+[Powder room export](../exports/pipe001-powder-room/export-spec.json): ground-floor powder room shell, Door 7, Window F, toilet and lavatory (faucet and waste-trap curves converted to mesh in memory), ground slab and a 1 m reference cube. It was produced from the unchanged v2 master by `python3 scripts/run_fbx_export.py --spec exports/pipe001-powder-room/export-spec.json`. The [export record](../exports/pipe001-powder-room/export-record.json) passed 10 checks. The FBX states 100 cm per unit and the cube measures 100 cm. All 31 objects survive a re-import into an empty Blender file, and the 30 meshes match their source bounds within 1 mm. This proves the file is self-consistent; it is not Unreal evidence. The settings are candidates for this test, not an approved preset.
 
 ## Next milestone
 
-Confirm Unreal/tool prerequisites, export one small room, verify scale/collision/reimport, then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Confirm Unreal/tool prerequisites, import the powder room FBX, verify scale/facing/collision and an edit → reimport cycle, then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

@@ -30,6 +30,14 @@ The runner discovers Blender from BLENDER_BIN, PATH, or the normal macOS applica
 
 Checks compare evaluated slab geometry, intended WC vectors AND actual tank-to-bowl mesh centres, primary basin presence, D/E/F glass panel counts and external image/linked-library availability. It records scenes, object counts and the input file hash. Missing dependencies fail the audit. These checks deliberately cover prior regression points; they do not prove all rooms or fixture products match drawings. A changed design may legitimately require an updated expected value, supported by a source reference and decision.
 
+## FBX export checks
+
+```sh
+python3 scripts/run_fbx_export.py --spec exports/pipe001-powder-room/export-spec.json
+```
+
+The runner opens the master in background Blender with automatic scripts disabled, exports the spec's selection and never saves the .blend. It writes the FBX and a record under exports/. Checks cover selection, curve-to-mesh conversion, the FBX unit factor (100 cm per unit), the 1 m reference measured inside the file, the FBX model list, re-import into an empty Blender file with bounds within 1 mm, and an unchanged input hash. A Blender re-import shows the file is self-consistent; it does not show how Unreal reads it. FBX files embed an export time, so each run changes the FBX hash; refresh the manifest after a deliberate re-export.
+
 ## Visual and source review
 
 After model edits, inspect affected plans/elevations and render before/after views. Check collisions, fixtures, door openings, stair headroom, glass and shadows. Regenerate clipped review scenes explicitly. Refresh the staged Blender file/video when affected. Store compact evidence and commands; leave frame sequences/cache output in work/.

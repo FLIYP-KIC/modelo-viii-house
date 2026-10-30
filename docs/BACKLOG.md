@@ -4,7 +4,7 @@ Statuses describe repository evidence, not assumptions about software installed 
 
 | ID | Status | Work / question | Evidence / completion condition |
 | --- | --- | --- | --- |
-| PIPE-001 | Next | Confirm tools; one-room FBX import and reimport | Record exact versions, export settings, 1 m → 100 cm, axes, normals, material retention and an actual update cycle |
+| PIPE-001 | In progress | Confirm tools; one-room FBX import and reimport | Blender side done 2026-10-30: powder room FBX, record and settings in exports/pipe001-powder-room/. Remaining: UE version, Unreal 1 m → 100 cm and facing check, normals, material retention, name mapping and an actual update cycle |
 | LOOK-001 | Planned | Living/kitchen realism reference | Owner-visible comparison with PBR finishes, edge detail, realistic lighting and recorded performance |
 | DRAW-001 | Unresolved | Door rough-opening vs leaf sizes | Reconcile A-6 (PDF 7), especially doors 1 and 4, against A-1 and details; no invented resolution |
 | DRAW-002 | Unresolved | Stair rise annotations vs floor-to-floor | Review A-7 and sections; current 15 equal risers reach 8 ft 6 in; guard/underside/headroom remain schematic |

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-10-30 — PIPE-001 Blender-side FBX export
+
+- Added a spec-driven, non-saving FBX export (`scripts/run_fbx_export.py`, `scripts/fbx_export.py`) that converts curve fixtures to mesh in memory, adds a 1 m reference and re-reads the written FBX.
+- Exported the ground-floor powder room, ground slab and 1 m cube to `exports/pipe001-powder-room/` with a full export record. 10 checks passed: 100 cm unit factor, cube = 100 cm, all objects present, 30 meshes round-trip within 1 mm, master unchanged.
+- No Unreal import yet; no geometry or model file changed.
+
 ## 2026-10-30 — publication verification
 
 - Published the initial project and verified private visibility and matching local/remote main commits.
