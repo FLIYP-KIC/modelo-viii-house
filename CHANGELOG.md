@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-10-30 — publication verification
+
+- Published the initial project and verified private visibility and matching local/remote main commits.
+- Recorded the account's branch-protection limitation: CI checks and PR update rules exist, but a server-enforced merge gate is unavailable under the currently observed private-repository capability.
+- Added remote verification commands so the next agent can check the current head and its CI result. No model files changed.
+
 ## 2026-10-30 — repository bootstrap
 
 - Collected original drawings, editable reviewed v2 house, staged tour, video and previews into a private, portable repository layout.

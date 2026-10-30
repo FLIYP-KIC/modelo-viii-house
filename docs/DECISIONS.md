@@ -30,6 +30,8 @@ Keep original script snippets and v1 outputs as an explicitly historical archive
 
 Current assets are small enough individually for ordinary Git; register hashes and prohibit text merges. No Git LFS storage service is configured at bootstrap. Before adding large Unreal assets, select and document an appropriate LFS/storage arrangement with its access and cost implications. Keep generated caches and image sequences out of Git. Default subsequent shared changes to branches/PRs; CI is not a guarantee of enforced branch protection.
 
+Publication verification on 2026-10-30 confirmed private visibility. The branch-protection API returned HTTP 403 requiring Pro for this private repository. Retain privacy and the documented/CI-checked working agreement; do not make the repository public or buy an upgrade as an implicit workaround. See REPOSITORY_SETTINGS.md.
+
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.

@@ -1,6 +1,6 @@
 # Handoff to the next agent
 
-Updated: 2026-10-30. Last completed task: private-repository bootstrap and shared working records. See [bootstrap session](sessions/2026-10-30-codex-repository-bootstrap.md).
+Updated: 2026-10-30. Last completed task: private-repository bootstrap, publication verification and shared working records. See [bootstrap session](sessions/2026-10-30-codex-repository-bootstrap.md) and [publication verification](sessions/2026-10-30-codex-publication-verification.md).
 
 ## Begin here
 
@@ -28,4 +28,4 @@ The next planned modeling milestone is a **one-room Blender → FBX → Unreal i
 
 ## Repository collaboration state
 
-No ongoing binary editing claim is carried forward by the bootstrap. Read WORK_IN_PROGRESS.md and remote PRs before starting. The initial GitHub URL is recorded in project.json. Session documents deliberately avoid their own final commit hash; use Git history to obtain the actual final commit and CI result. If remote setup failed, the creating agent must report it to the owner rather than marking publication complete.
+No ongoing binary editing claim is carried forward by the bootstrap. Read WORK_IN_PROGRESS.md and remote PRs before starting. Publication/private visibility was verified; the GitHub URL is recorded in project.json. The current private-account capability returned a Pro requirement for branch protection. CI and PR rules do not constitute a server-enforced merge block; see REPOSITORY_SETTINGS.md. Session documents deliberately avoid their own final commit hash; use Git history to obtain the actual final commit and CI result.

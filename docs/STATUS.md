@@ -25,3 +25,7 @@ No .uproject, exported FBX, verified Unreal version or successful import/reimpor
 ## Next milestone
 
 Confirm Unreal/tool prerequisites, export one small room, verify scale/collision/reimport, then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+
+## Repository publication
+
+Published to the private FLIYP-KIC/modelo-viii-house repository on 2026-10-30; initial local and remote main hashes matched. GitHub Actions is configured and was triggered. Read the run for the current commit to establish its latest result. GitHub reports branch protection requires Pro for this private repository, so CI and PR rules currently rely on the working agreement rather than an enforced merge gate. [Verified settings and commands](REPOSITORY_SETTINGS.md).
