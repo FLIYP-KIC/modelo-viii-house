@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-11-01 — plan S04: drawing register and RFI list
+
+- Added docs/DRAWING_REGISTER.md, covering all 19 PDF pages: sheet ID, title, discipline, scale, what each controls, use so far, the visible E/P/S/M elements, and the A-6 finish schedule.
+- Added docs/RFI.md, with ten RFIs for the architect and four owner questions, each with a stated provisional default. Topics:
+  - doors and stair (quantified);
+  - the area-conversion error;
+  - corner-option side facades;
+  - the carport door or motor;
+  - light-fixture types;
+  - facade tile and finish products;
+  - roof equipment;
+  - A/C units, the site, N.I.C. appliances and the finish source.
+- Added `scripts/render_pdf_pages.swift`, which renders pages and extracts text with macOS's built-in PDFKit, so nothing is downloaded.
+- Recorded D016, which clarifies that D012's "tile-selection sheet" is in fact the A-6 finish schedule plus the A-3 facade-tile note. Recorded the owner's answers as D017: A/C units modelled as generic; generic Puerto Rico site; N.I.C. appliances shown as staging; finish schedule followed. Updated MODEL_REFERENCE, BACKLOG, the plan tracker, STATUS and HANDOFF. No model, export or Unreal content changed.
+
 ## 2026-11-01 — plan S01: tool vetting and installation
 
 - Reviewed and installed least-privilege tooling (D015):

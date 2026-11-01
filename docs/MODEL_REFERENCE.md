@@ -6,6 +6,8 @@ Source PDF: assets/plans/Modelo VIII PDF - Santa Isabel.pdf, 19 pages. Title blo
 
 Known architectural pages: A-1 floor plan, PDF page 2; A-3/A-4 elevations/sections, PDF pages 4/5; A-5 enlarged kitchen/laundry/bathroom plans/elevations, PDF page 6; A-6 door/window schedule, PDF page 7; A-7 stair detail, PDF page 8. These are 1-based page numbers. Confirm sheet labels on the actual page before new dimension work.
 
+The complete 19-page sheet map (T-1, A-1…A-7, P-1…P-3, M-1, E-1…E-3, S-1…S-4), scales, visible engineer-sheet elements and the A-6 finish schedule are in [DRAWING_REGISTER.md](DRAWING_REGISTER.md). Open drawing questions are in [RFI.md](RFI.md). Note that P-1…P-9 in the plumbing legend are **fixture tags**, not sheet numbers.
+
 ## Geometry conventions
 
 - Actual coordinates in metres, Blender `scale_length = 1`, Imperial display. Script dimensions are often entered in feet and multiplied by 0.3048.
