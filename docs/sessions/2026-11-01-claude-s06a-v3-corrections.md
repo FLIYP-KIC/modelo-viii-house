@@ -84,6 +84,7 @@
 - `python3 scripts/run_room_audit.py --output evidence/v3/room-audit-v2.json`, run while project.json still named v2: RAN, {'ok': 123, 'wrong': 27, 'missing': 19}.
 - `python3 scripts/run_blender_audit.py --model assets/models/Modelo-VIII-reviewed-v3.blend --output evidence/v3/master-audit.json`: PASSED, 25 checks.
 - `python3 scripts/check_project.py`, the tests and the PR continuity check: see the final run before commit.
+- **CI correction:** the first push failed `project-checks`. The `--force` rebuild had left Blender's backup `Modelo-VIII-reviewed-v3.blend1` beside the model. Git ignores it, but `update_manifest.py` registered it. The backup was deleted and the manifest refreshed. `build_v3.py` now sets the save-versions preference to 0, so no backup is written; that preference is not stored in the .blend, so v3 is unchanged.
 - **Not done:**
   - S06b's elements;
   - UV maps on the rebuilt parapets and new boxes (S07);

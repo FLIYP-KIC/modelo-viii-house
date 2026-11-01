@@ -389,6 +389,7 @@ try:
     output = (ROOT / args.output).resolve()
     if output == source:
         raise RuntimeError("refusing to save over the input model")
+    bpy.context.preferences.filepaths.save_version = 0  # no .blend1 backup beside the registered model
     bpy.ops.wm.save_as_mainfile(filepath=str(output), check_existing=False, compress=True)
     record["changes"] = changes
     record["status"] = "built"
