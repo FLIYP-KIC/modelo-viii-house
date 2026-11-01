@@ -32,6 +32,8 @@ These are the project's canonical working rules. Provider-specific entry files o
 - Do not run archive/session-scripts/ blindly. They assume specific live scenes, globals, old absolute paths and earlier operations. Do not execute embedded Python automatically when opening unfamiliar Blender files.
 - Keep new scripts repository-relative and configurable. Exclude credentials, personal MCP configurations, caches, render frame sequences and Unreal generated directories. Never commit a token or credential backup. Do not change repository privacy or add collaborators without the owner's authorization.
 - Do not install add-ons, copy third-party assets or incur paid services just because a guide mentions them. Record source, license and redistribution constraints for assets actually adopted.
+- Before installing or using any skill, plugin, MCP server, add-on, CLI tool or downloaded asset, complete docs/TOOLING_SECURITY.md and get an `approved` register row (D009).
+- Large build work follows the session plan in docs/build-plan/: pick up only a session whose dependencies are done, and update its tracker row.
 
 ## Verification before reporting completion
 

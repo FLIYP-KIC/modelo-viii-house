@@ -50,7 +50,7 @@ Use a branch and pull request for subsequent shared updates. Record what changed
 
 Revision 2 corrected toilet directions, missing fixtures, bathroom details and kitchen/laundry placement. Floor levels, slab width and window module counts were checked. Several drawing conflicts remain unresolved; this is an architectural visualization, not a certified construction/BIM model. Finishes, furniture and site context are provisional.
 
-The Unreal workflow is documented but **no Unreal project, FBX import or successful reimport is committed yet**. The first milestone is a small import/reimport test followed by one finished living/kitchen reference area. [Ordered Unreal setup guide](docs/BLENDER_TO_UNREAL.md) · [realism brief](docs/REALISM_BRIEF.md).
+The powder room has been imported into Unreal 5.8.4 at verified scale and orientation; reimport is not yet proven, and no Unreal project is committed. The whole build now follows the [full-house build plan](docs/build-plan/README.md): 21 sessions from owner decisions to final cinematic delivery. Every new tool or download passes the [tool security gate](docs/TOOLING_SECURITY.md) first. [Ordered Unreal setup guide](docs/BLENDER_TO_UNREAL.md) · [realism brief](docs/REALISM_BRIEF.md).
 
 Original scripts and v1 deliverables are preserved under `archive/`. Those scripts are historical session snippets with machine-specific paths and execution-state dependencies; they are not a supported one-command rebuild. [Archive notes](archive/README.md).
 

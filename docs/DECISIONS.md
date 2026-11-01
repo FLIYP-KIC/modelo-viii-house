@@ -32,6 +32,21 @@ Current assets are small enough individually for ordinary Git; register hashes a
 
 Publication verification on 2026-10-30 confirmed private visibility. The branch-protection API returned HTTP 403 requiring Pro for this private repository. Retain privacy and the documented/CI-checked working agreement; do not make the repository public or buy an upgrade as an implicit workaround. See REPOSITORY_SETTINGS.md.
 
+## D009 — full-house build plan and tool security gate (owner requested, 2026-11-01)
+
+The owner asked for a complete, session-by-session plan to bring the whole house from the Blender master into Unreal Engine as a realistic, cinematic, 1:1 representation of the architect's and engineers' drawings. The plan must be readable by any AI agent. The owner also required a security check before anything downloaded is used on the computer.
+
+Adopted:
+
+- **docs/build-plan/** is the shared roadmap: 21 sessions, S00–S20, in five phases, with dependencies, owner gates, exit criteria, invariants and a change protocol. The session contents are proposals until S00 records the owner's scope decisions. AGENTS.md remains the canonical policy.
+- **docs/TOOLING_SECURITY.md** is mandatory before installing or using any skill, plugin, MCP server, add-on, CLI tool or downloaded asset. It defines trust tiers, a read-before-download review, quarantine download, scans, least privilege, a register of verdicts and re-review on every update.
+
+Consequences:
+
+- Accuracy and realism are tracked separately, with tolerances.
+- The engineers' sheets (S, E, P) enter scope through S04/S05.
+- Nothing new is installed until S01 completes its reviews with owner approval.
+
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.

@@ -1,0 +1,175 @@
+# Phase 1: plan accuracy (S04–S07)
+
+Read the [plan overview](README.md) first. This phase makes the Blender master a faithful 1:1 model of the drawings before anything is made pretty. Blender owns geometry (D004), so every correction happens here, never in Unreal.
+
+---
+
+## S04: Drawing register and RFI list
+
+**Goal:** a complete, page-by-page index of all 19 drawing pages, including the engineers' sheets, and a list of questions (RFIs) for the architect or engineer where the drawings conflict.
+
+**Depends on:** S00. Can run in parallel with S01–S03.
+
+**Context brief:**
+
+- **Source:** `assets/plans/Modelo VIII PDF - Santa Isabel.pdf`, immutable. Title blocks read Montecentro, Carolina, September 2024; D001 records why this design is used.
+- **What has been used:** v1/v2 used only A-1 (PDF page 2), A-3/A-4 (pages 4/5), A-5 (page 6), A-6 (page 7) and A-7 (page 8).
+- **What the text holds:** sheet labels A-1…A-7, S-1…S-4, E-1…E-3 and P-1…P-9. Some P labels may be cross-references, not pages.
+- **Titles in the text:**
+  - structural: foundation, second floor and roof plans;
+  - electrical: first and second floor, plus low voltage;
+  - plumbing plan and roof drainage plan;
+  - tile selection, planting, and schedules.
+- **Open conflicts** stay in docs/BACKLOG.md: DRAW-001 doors, DRAW-002 stairs, DRAW-003 front glazing/roof, DRAW-004 areas.
+
+**Tasks:**
+
+1. Render each PDF page to an image under ignored `work/` and identify its sheet ID, title and scale.
+   - Blender is installed and has no PDF library. Use a vetted renderer (S01) or the PDF itself through an agent with PDF reading.
+2. Write docs/DRAWING_REGISTER.md, one row per page. Columns:
+   - PDF page;
+   - sheet ID;
+   - title;
+   - discipline;
+   - scale;
+   - what it controls in the model;
+   - used so far (yes/no);
+   - review status.
+3. For each S, E and P sheet, list the elements that would be **visible** in a finished house:
+   - structural: exposed columns/beams, slab edges, roof overhangs;
+   - electrical: light fixtures by type and position, switches, outlets, fans;
+   - plumbing: fixture positions, floor drains, roof drains, hose bibs, water heater;
+   - finishes: tile sheet selections.
+   Note the S00 scope decision for each item.
+4. Compile docs/RFI.md: numbered questions for the architect or engineer, each citing sheet IDs and pages and the conflicting values. Carry over DRAW-001..004 and add new conflicts found. Each RFI states the default the build will use until answered, labelled `provisional`.
+5. Save small review crops under `evidence/drawing-crops/` only when they back a specific claim; register them in the manifest.
+
+**Outputs:** docs/DRAWING_REGISTER.md, docs/RFI.md, optional crops, docs/MODEL_REFERENCE.md (sheet map updated).
+
+**Verification:** 19 rows, one per page, with no gaps. Every RFI cites sheet and page. check_project passes, so links and the manifest are valid.
+
+**Exit criteria:** an agent can answer "which sheet controls element X?" from the register alone. The RFI list is ready to send to the owner, who forwards it to the architect.
+
+**Agent setup:** strongest model; this is detailed drawing reading.
+
+---
+
+## S05: Room-by-room accuracy audit
+
+**Goal:** measure the v2 master against the drawings room by room and record every discrepancy, without editing anything yet.
+
+**Depends on:** S04.
+
+**Context brief:**
+
+- **Model:** the v2 master has 445 objects in ten collections.
+- **Conventions:** coordinates in metres; +X left→right on the plans; +Y front→rear; +Z up.
+- **Plan mapping (A-1):** 18 PDF points = 1 ft. The ground origin is at PDF x 555.2 and the upper floor at x 1290.92; `y_ft = (1186.76 − PDF_y) / 18` (MODEL_REFERENCE.md).
+- **Existing checks:** `scripts/run_blender_audit.py` checks 25 regression points (slabs, WC directions, basins, window module counts, dependencies).
+- **Vectors:** plan-vectors.json holds extracted rects, curves and lines from A-1.
+
+**Tasks:**
+
+1. Extend the audit into a room-level checker, `scripts/room_audit.py`, driven by a JSON table, `evidence/v3/room-expectations.json`. For each room, list:
+   - the sheet reference;
+   - expected interior clear dimensions;
+   - door and window openings (from A-6 schedule IDs);
+   - fixture positions and facings;
+   - floor finish level.
+   The checker reads the master in background Blender (no save, auto-exec off) and reports measured vs expected.
+2. Cover every room on both floors:
+   - **ground floor:** living, dining, kitchen, laundry, powder room, carport, stair;
+   - **upper floor:** four bedrooms, shared bath, primary bath, closets, hall;
+   - **roof:** parapets, drainage points;
+   - **exterior:** facade elements per A-3/A-4.
+3. Check the engineer-sheet elements in scope (S00), both whether each exists and where: structural, light-fixture and plumbing positions.
+4. For each discrepancy, record:
+   - expected vs measured value;
+   - drawing reference;
+   - severity: `wrong`, `missing`, `extra`, `conflict-in-drawings`;
+   - proposed fix, or the RFI number if the drawings disagree.
+
+**Outputs:** `scripts/room_audit.py`, `evidence/v3/room-expectations.json`, `evidence/v3/room-audit-v2.json` (results against v2), and docs/ACCURACY_FINDINGS.md (human-readable table).
+
+**Verification:** the checker runs on the unchanged v2 master and reproduces the known-good values (slab 7.6708 m, datums, WC facings). check_project passes.
+
+**Exit criteria:** every room has a row, and every discrepancy has a severity and a planned fix or RFI. Nothing is marked fixed in this session.
+
+**Agent setup:** strongest model for interpreting the drawings; Blender background runs.
+
+---
+
+## S06: Blender v3 corrections and engineer-sheet elements
+
+**Goal:** a v3 master that resolves the S05 `wrong` and `missing` findings and adds the in-scope engineer-sheet elements.
+
+**Depends on:** S05. RFI answers are needed only for `conflict-in-drawings` items; the rest proceed.
+
+**Context brief:**
+
+- **v3 start:** copy the v2 master to `assets/models/Modelo-VIII-reviewed-v3.blend` and point project.json at it only when this session's PR merges.
+- **Naming:** preserve object names, collections and material slots (AGENTS.md); document every rename.
+- **Engineer-sheet elements** go in new collections:
+  - `11 Structure - visible` (S-sheets);
+  - `12 Lighting fixtures - E-sheets` (fixture housings placed per E-1/E-2, with an `ies_profile` / `lumens` / `cct` custom property left empty until S14);
+  - `13 Plumbing - visible` (P-sheets).
+
+**Tasks:**
+
+1. Claim the new revision file in docs/WORK_IN_PROGRESS.md.
+2. Fix each S05 finding in order of severity, noting the S05 row ID in the object's custom properties (`fix_ref`).
+3. Model in-scope engineer elements at the drawn sizes. Use simple accurate housings now; detail comes in S12–S14.
+4. Re-run `scripts/room_audit.py` against v3 → `evidence/v3/room-audit-v3.json`. Re-run `scripts/run_blender_audit.py` → `evidence/v3/master-audit.json`, updating its expectations only with a source reference.
+5. Regenerate the floor previews and clipped review scenes (MODEL_REFERENCE.md).
+6. Update project.json `current_revision` to v3, `master_model`, the validation pointers and `stage`.
+
+**Outputs:** the v3 .blend, evidence/v3/*, previews, project.json, MODEL_REFERENCE.md, CHANGELOG with a list of corrections.
+
+**Verification:**
+
+- room audit: no `wrong` or `missing` rows left except ones blocked on an RFI;
+- master audit passes;
+- side-by-side preview against A-1 reviewed visually.
+
+**Exit criteria:** v3 is the current master in project.json, all evidence is registered, and the presentation .blend is marked stale in STATUS (refreshing it is out of scope).
+
+**Agent setup:** default model with Blender MCP for interactive modelling; strongest model to review diffs.
+
+---
+
+## S07: Export-readiness pass
+
+**Goal:** make v3 clean to export at full scale: stable names, UVs at real-world scale, correct normals, organised materials and an export grouping that suits reimport.
+
+**Depends on:** S06 (or S05 if S06 was skipped because nothing needed fixing).
+
+**Context brief:** v2 data shows what to fix:
+
+- 381 meshes whose mesh-data name differs from the object name, which Unreal turns into unstable asset names;
+- 77 meshes without UVs;
+- 268 Bevel modifiers;
+- 15 simple materials;
+- 8 curve objects, converted to mesh at export (as in PIPE-001).
+
+PIPE-001 also logged degenerate-tangent warnings on meshes without good UVs.
+
+**Tasks:**
+
+1. Claim the master file in docs/WORK_IN_PROGRESS.md. If v3 is already merged, work in a new `v3.1` copy. Then, in a script rather than by hand, rename mesh data to object names (an allowed rename, so document it).
+2. Add a UV map to every mesh: box/cube projection at **1 UV unit = 1 m** for architecture (walls, floors, ceilings, facade) so tiling materials scale correctly in Unreal; keep smart UVs on fixtures. Add a second UV channel only if lightmaps are ever needed (Lumen does not need them).
+3. Check normals: recalculate outside, find flipped faces and fix non-manifold edges on walls. Every wall must be ≥10 cm thick to limit software Lumen light leaks (REALISM_BRIEF.md); list the thinner ones and their sources.
+4. Material naming: map each Blender material to a planned Unreal master-material family. Write a table in `exports/material-map.json`, e.g. `Warm white plaster` → `MI_Plaster_WarmWhite` from `M_Arch_Opaque`. Bevel modifiers stay live and are applied at export.
+5. Export grouping: decide between one FBX/USD per collection and one file for the whole house. Test **USD** (Blender's built-in exporter → UE USD Stage or USD import) against FBX on one collection, and record which keeps names, hierarchy and reimport behaviour better. Write the choice to docs/DECISIONS.md.
+6. Re-run both audits (room and master) to prove nothing moved.
+
+**Outputs:** the export-ready master (v3 or v3.1), `exports/material-map.json`, a FBX vs USD comparison record, audits.
+
+**Verification:**
+
+- a script reports zero mesh-data/object name mismatches and zero meshes without UVs;
+- the audits are unchanged from S06;
+- the walls-under-10-cm list exists, each wall labelled with a source.
+
+**Exit criteria:** the export format and grouping are decided and recorded, and the master is ready for S08.
+
+**Agent setup:** default model; Blender background scripts.
