@@ -1,6 +1,6 @@
 # Full-house build plan: Blender master → realistic cinematic Unreal house
 
-Status: **accepted 2026-11-01**. S00 owner decisions are recorded as D010–D014, and S01 tool setup as D015. S04 has produced docs/DRAWING_REGISTER.md and docs/RFI.md. Next are S02, which needs PR #1 merged, and S05, the room audit. Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
+Status: **accepted 2026-11-01**. S00 owner decisions are recorded as D010–D014, and S01 tool setup as D015. S04 has produced docs/DRAWING_REGISTER.md and docs/RFI.md. S05 part a has produced docs/ACCURACY_FINDINGS.md. Next are S05b and S02 (S02 needs PR #1 merged). Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
 
 ## Goal
 
@@ -55,8 +55,9 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged | — | M | proposed |
 | S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | proposed |
 | S04 | Drawing register and RFI list | [1 Accuracy](phase-1-accuracy.md) | S00 | Architect answers (async) | M | done (RFI-001…010, OQ-1…4 open) |
-| S05 | Room-by-room accuracy audit | 1 | S04 | — | L | proposed |
-| S06 | Blender v3 corrections and engineer-sheet elements | 1 | S05, RFI answers where needed | Review of changes | L | proposed |
+| S05 | Room-by-room accuracy audit, part a (plan dimensions, openings, levels, presence) | 1 | S04 | — | L | done (95 ok / 8 wrong / 14 missing; docs/ACCURACY_FINDINGS.md) |
+| S05b | Room audit, part b (A-5 details, elevation heights, visible structure, E/P/M positions, corner option) | 1 | S05 | — | M | proposed |
+| S06 | Blender v3 corrections and engineer-sheet elements | 1 | S05, S05b, RFI answers where needed | Review of changes | L | proposed |
 | S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06 (or S05 if no corrections) | — | M | proposed |
 | S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07 | — | L | proposed |
 | S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | proposed |
@@ -79,7 +80,7 @@ Size is a rough complexity guide (S ≈ one short session, L may need splitting 
 ```mermaid
 flowchart LR
   S00 --> S01 --> S02 --> S03 --> S08
-  S00 --> S04 --> S05 --> S06 --> S07 --> S08
+  S00 --> S04 --> S05 --> S05b --> S06 --> S07 --> S08
   S08 --> S09
   S08 --> S10
   S01 --> S10
@@ -156,6 +157,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-01 | S00 done. Scope set: video, walkthrough and stills at 1080p, about 90 s, music only; E/P/S sheets in scope; tile sheet plus proposed finishes; illustrative site; Git for config with Unreal content in iCloud archives; free/CC0 budget; S01 tools approved for vetting. No sessions skipped; S17's packaged-app step is not needed (D010) | Owner answers (D010–D014) | Claude Code |
 | 2026-11-01 | S01 done: the Epic plugin and engine MCP are installed least-privilege (EditorToolset only, port 8100), the Blender MCP is hardened, and the offline scanner replaces Snyk | Reviews and owner approvals (D015) | Claude Code |
 | 2026-11-01 | S04 done: 19-page register; RFI-001…010 and OQ-1…4. M-1 (A/C) found outside D011's list; D016 clarifies the finish source | Full drawing read | Claude Code |
+| 2026-11-01 | S05 split: part a done (117 checks; findings F-01…F-13, RFI-011). **S05b inserted** for the A-5 details, elevation heights, structure, E/P/M positions and corner-option comparison; S06 now depends on S05b | The plan dimensions were audited fully; the remaining items need detail-sheet reading | Claude Code |
 
 ## Related documents
 

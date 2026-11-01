@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-01 — plan S05 part a: room-by-room accuracy audit
+
+- Added `scripts/room_audit.py` with its launcher `scripts/run_room_audit.py`, a read-only Blender check of model faces, extents, levels and element presence. 117 drawing-sourced checks live in `evidence/v3/room-expectations.json`.
+- Added `scripts/render_pdf_region.swift` for high-resolution sheet crops, using macOS PDFKit.
+- Results on the unchanged v2 master: 95 ok, 8 wrong, 14 missing. Report in `evidence/v3/room-audit-v2.json`; findings F-01…F-13 in docs/ACCURACY_FINDINGS.md.
+  - Wrong: the kitchen return wall and the storage closet / carport right bay, both confirmed against the A-1 vectors; the pier depth; the display grade.
+  - Missing: two door leaves, the water heater, and the E/P/M and roof-drain elements.
+- Added RFI-011 (door counts) and ACC-001 to the backlog. Split the plan's S05, inserting S05b for detail-sheet checks; documented the room audit in VALIDATION.md. No model changed.
+
 ## 2026-11-01 — plan S04: drawing register and RFI list
 
 - Added docs/DRAWING_REGISTER.md, covering all 19 PDF pages: sheet ID, title, discipline, scale, what each controls, use so far, the visible E/P/S/M elements, and the A-6 finish schedule.
