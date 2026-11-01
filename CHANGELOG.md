@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-01 — plan S00: owner scope decisions
+
+- Recorded the owner's answers as D010–D014:
+  - **Deliverables:** a cinematic video (1080p, about 90 s, music only), an in-editor walkthrough and stills.
+  - **Accuracy scope:** visible light fixtures, plumbing and structure from the E/P/S sheets.
+  - **Finishes:** the tile-selection sheet plus `proposed` finishes.
+  - **Site:** illustrative.
+  - **Storage:** Git for config and scripts, Unreal content in dated iCloud Drive archives (resolves STORE-001).
+  - **Unreal project:** moves to unreal/ModelVIII with the First Person pack.
+  - **Budget:** free/CC0 only.
+  - **Tools:** S01 tools approved for vetting and install.
+- Updated the plan tracker (S00 done), backlog (STORE-001, FIN-001, SITE-001, PLAN-001, TOUR-002) and the tool register. No model, export or Unreal content changed.
+
 ## 2026-11-01 — full-house build plan and tool security gate
 
 - Added docs/build-plan/: a 21-session plan (S00–S20) in five phases, taking the whole house from the Blender master to a realistic, cinematic, 1:1 Unreal presentation:

@@ -32,11 +32,18 @@ UE 5.8.4 imported the powder room FBX with Interchange scene import (`scripts/un
 
 ## Full-house build plan
 
-A 21-session plan to bring the whole house into Unreal as a realistic, cinematic, 1:1 model of the architect's and engineers' drawings is in [docs/build-plan/](build-plan/README.md) (D009). It is proposed: session S00 records the owner's scope decisions first. The plan separates accuracy (tolerances, scripted checks) from realism (owner-reviewed looks). The engineers' S, E and P sheets, unused so far, enter through S04/S05. No new tool or downloaded asset is used until it passes [TOOLING_SECURITY.md](TOOLING_SECURITY.md). Epic's official Claude Code plugin for Unreal, and the engine's matching MCP server, are pre-reviewed but not installed.
+A 21-session plan to bring the whole house into Unreal as a realistic, cinematic, 1:1 model of the architect's and engineers' drawings is in [docs/build-plan/](build-plan/README.md) (D009). S00 is done (2026-11-01). The owner's scope is recorded as D010–D014:
+
+- **Deliverables:** a cinematic video (1080p, about 90 s, music only), an in-editor walkthrough and stills.
+- **Engineers' sheets:** visible E/P/S elements are in scope.
+- **Finishes and site:** the tile-selection sheet plus `proposed` finishes; an illustrative site.
+- **Storage:** Git for config and scripts; Unreal content in dated iCloud Drive archives.
+- **Project:** move to unreal/ModelVIII and add First Person.
+- **Budget and tools:** free/CC0 only; S01 tools approved for vetting. The plan separates accuracy (tolerances, scripted checks) from realism (owner-reviewed looks). The engineers' S, E and P sheets, unused so far, enter through S04/S05. No new tool or downloaded asset is used until it passes [TOOLING_SECURITY.md](TOOLING_SECURITY.md). Epic's official Claude Code plugin for Unreal, and the engine's matching MCP server, are pre-reviewed but not installed.
 
 ## Next milestone
 
-Plan session S00 (owner decisions), then S01–S03: tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S01–S03 (S00 is done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

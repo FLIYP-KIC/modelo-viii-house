@@ -4,8 +4,8 @@ Statuses describe repository evidence, not assumptions about software installed 
 
 | ID | Status | Work / question | Evidence / completion condition |
 | --- | --- | --- | --- |
-| PIPE-001 | In progress | Confirm tools; one-room FBX import and reimport | Blender side done 2026-10-30. First UE 5.8.4 import done 2026-11-01: 1 m → 100 cm, slab 767.08 cm, Y flip and toilet facing confirmed, name mapping recorded (exports/pipe001-powder-room/unreal-import-check.json). Remaining: project location/template decision, stable mesh asset names, normals/glass review, door collision and an actual edit → reimport cycle |
-| PLAN-001 | Proposed | Full-house build plan (docs/build-plan/) | S00 owner decisions recorded; tracker rows updated as sessions finish |
+| PIPE-001 | In progress | Confirm tools; one-room FBX import and reimport | Blender side done 2026-10-30. First UE 5.8.4 import done 2026-11-01: 1 m → 100 cm, slab 767.08 cm, Y flip and toilet facing confirmed, name mapping recorded (exports/pipe001-powder-room/unreal-import-check.json). Project move to unreal/ModelVIII + First Person decided (D013), done in S02. Remaining: stable mesh asset names, normals/glass review, door collision and an actual edit → reimport cycle |
+| PLAN-001 | Accepted | Full-house build plan (docs/build-plan/) | S00 done 2026-11-01 (D010–D014); tracker rows updated as sessions finish |
 | DRAW-005 | Planned | Engineers' sheets not yet used (S-1…S-4, E-1…E-3, P sheets) | Drawing register and RFI list (plan S04), room audit (S05) |
 | TOOL-001 | Planned | Vet and install AI/Unreal tooling (Epic Unreal plugin + engine MCP, re-review Blender MCP, scanner) | Register verdicts in TOOLING_SECURITY.md and smoke tests (plan S01) |
 | LOOK-001 | Planned | Living/kitchen realism reference | Owner-visible comparison with PBR finishes, edge detail, realistic lighting and recorded performance |
@@ -13,13 +13,13 @@ Statuses describe repository evidence, not assumptions about software installed 
 | DRAW-002 | Unresolved | Stair rise annotations vs floor-to-floor | Review A-7 and sections; current 15 equal risers reach 8 ft 6 in; guard/underside/headroom remain schematic |
 | DRAW-003 | Unresolved | Front glazing heads and roof/slab junction | Reconcile A-3/A-4 elevations/sections; preserve current uncertainty |
 | DRAW-004 | Unresolved | Printed area totals disagree | A-1 2,319.87 sq ft vs key-plan 2,313.72 sq ft; square-metre figures also suspect; do not certify quantities |
-| SITE-001 | Awaiting input | Actual location, north, boundaries, terrain | Obtain owner/site survey reference before claiming accurate grades or solar orientation |
-| FIN-001 | Awaiting selection | Final finishes, appliance and fixture products | Record selected references and manufacturer sizes; current materials/products are generic |
+| SITE-001 | Illustrative (D012) | Actual location, north, boundaries, terrain | Build proceeds with a labelled illustrative site; replace it if the owner later supplies an address/survey |
+| FIN-001 | Approach decided (D012) | Final finishes, appliance and fixture products | Tile-selection sheet where specified, otherwise `proposed` finishes for owner approval (first: S11); record actual product picks as they arrive |
 | DETAIL-001 | Planned | Cabinet uppers, roof drainage/weatherproofing, guards | Source/detail review and modeled scope with explicit exclusions |
 | TOUR-001 | Planned | Continuous interactive walkthrough | Player start, suitable eye height, openings/stairs collision test, reachable rooms |
-| TOUR-002 | Planned | Final marketing cinematics | Approved look, native frame renders, complete decode and all-shot review; existing video is concept quality |
+| TOUR-002 | Planned | Final marketing cinematics (1080p, ~90 s, music only per D010) | Approved look, native frame renders, complete decode and all-shot review; existing video is concept quality |
 | PIPE-002 | Planned | Portable supported rebuild/export pipeline | Migrate historical snippets deliberately; validate from a clean project before calling reproducible |
-| STORE-001 | Before large assets | Binary storage strategy | Select LFS/storage before large .uasset/.umap/texture additions; document terms and access |
+| STORE-001 | Decided (D013) | Binary storage strategy | Git keeps config/scripts/evidence; Unreal content in dated iCloud Drive archives with recorded hashes; implement in S02 |
 
 Plan sessions that close these items:
 
