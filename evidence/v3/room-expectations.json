@@ -1960,6 +1960,55 @@
    "note": "Scaled from A-1 vectors (4.850 to 6.374 m); no dimension string read"
   },
   {
+   "id": "UF-54",
+   "area": "Bedrooms 1-2",
+   "what": "central partition runs to the hall end",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Laundry rear | wall",
+     "min"
+    ],
+    "to": [
+     "Bedroom central partition | wall",
+     "min"
+    ]
+   },
+   "note": "Scaled from A-1 vectors: the partition lines x 3.404 and 3.556 m run from y 11.914 m; the bedroom 1 and 2 doors open off the hall end on either side (S06a)"
+  },
+  {
+   "id": "UF-55",
+   "area": "Bedroom 1 (9)",
+   "what": "entry door (type 6) spans its 2'-8\" opening across the hall end",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "2'-8\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Interior door | Bedroom 1 | rail"
+   },
+   "note": "A-1: opening x 3.556-4.369 m at y 11.914-12.015 m, swinging into bedroom 1 with the hinge at the partition (S06a)"
+  },
+  {
+   "id": "UF-56",
+   "area": "Master bathroom (16)",
+   "what": "WC wall length before door 7",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-9\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Master bathroom WC wall | wall"
+   },
+   "note": "A-5 chain 6\" + 2'-9\" + 2'-3\" opening + 4\"; A-1 vectors draw the wall to x 2.400 m (S06a)"
+  },
+  {
    "id": "K-01",
    "area": "Kitchen (5)",
    "what": "island length",

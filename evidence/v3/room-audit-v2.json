@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-01T23:04:09+00:00",
+  "checked_at_utc": "2026-11-01T23:35:16+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
@@ -1531,6 +1531,48 @@
       "status": "wrong"
     },
     {
+      "id": "UF-54",
+      "area": "Bedrooms 1-2",
+      "what": "central partition runs to the hall end",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "0\"",
+      "note": "Scaled from A-1 vectors: the partition lines x 3.404 and 3.556 m run from y 11.914 m; the bedroom 1 and 2 doors open off the hall end on either side (S06a)",
+      "expected_m": 0.0,
+      "actual_m": 0.8128,
+      "actual_ft_in": "2'-8\"",
+      "delta_cm": 81.3,
+      "status": "wrong"
+    },
+    {
+      "id": "UF-55",
+      "area": "Bedroom 1 (9)",
+      "what": "entry door (type 6) spans its 2'-8\" opening across the hall end",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "2'-8\"",
+      "note": "A-1: opening x 3.556-4.369 m at y 11.914-12.015 m, swinging into bedroom 1 with the hinge at the partition (S06a)",
+      "expected_m": 0.8128,
+      "actual_m": 0.0427,
+      "actual_ft_in": "0'-1.625\"",
+      "delta_cm": -77.0,
+      "status": "wrong"
+    },
+    {
+      "id": "UF-56",
+      "area": "Master bathroom (16)",
+      "what": "WC wall length before door 7",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "2'-9\"",
+      "note": "A-5 chain 6\" + 2'-9\" + 2'-3\" opening + 4\"; A-1 vectors draw the wall to x 2.400 m (S06a)",
+      "expected_m": 0.8382,
+      "actual_m": 1.6256,
+      "actual_ft_in": "5'-4\"",
+      "delta_cm": 78.7,
+      "status": "wrong"
+    },
+    {
       "id": "K-01",
       "area": "Kitchen (5)",
       "what": "island length",
@@ -2154,7 +2196,7 @@
   ],
   "summary": {
     "ok": 123,
-    "wrong": 24,
+    "wrong": 27,
     "missing": 19
   },
   "not_checked": [

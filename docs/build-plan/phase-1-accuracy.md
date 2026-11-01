@@ -179,6 +179,21 @@ Read the [plan overview](README.md) first. This phase makes the Blender master a
 
 **Agent setup:** default model with Blender MCP for interactive modelling; strongest model to review diffs.
 
+**Split (2026-11-01):** S06 is split into S06a (architectural corrections) and S06b (engineer-sheet elements), both working on the v3 file.
+
+**Result, S06a (2026-11-01):** done.
+
+- **Build:** `python3 scripts/run_build_v3.py --previews assets/previews` builds `assets/models/Modelo-VIII-reviewed-v3.blend` from the unchanged v2 master. `scripts/build_v3.py` applies each fix as a named step. It writes `evidence/v3/build-v3-record.json` (78 object changes, each with bounds before and after and a `fix_ref`), rebuilds both review scenes and renders the v3 floor previews.
+- **Fixed:** F-01…F-06, F-14…F-21 and the new F-22 (bedroom 1 door and central partition). The 3 new checks UF-54…UF-56 cover F-22 and the master WC wall.
+- **Audits:** room audit of v3: 156 ok, 1 wrong, 12 missing, against v2's 123 / 27 / 19 over the same 169 checks. No row that was ok on v2 regressed. Master audit of v3: 25/25 passed.
+- **What is left:**
+  - ST-02 waits on RFI-003;
+  - the 11 engineer-sheet presence checks and F-07, F-09…F-13 go to S06b;
+  - the appliance models (F-08) go to S16.
+- **project.json** now points at v3, and the presentation file is stale.
+
+**S06b (next):** place the elements of `evidence/v3/element-positions.json` in v3, in collections `11 Structure - visible` if needed, `12 Lighting fixtures - E-sheets`, `13 Plumbing - visible`, and new collections for electrical devices and the M-1 units. Each element keeps its ID and `per <sheet>` label. Then re-run both audits and add a position check (±5 cm) against the table.
+
 ---
 
 ## S07: Export-readiness pass

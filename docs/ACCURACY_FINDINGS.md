@@ -181,3 +181,36 @@ The spec's `not_checked` list now gives a reason for each remaining item:
 - the stair soffit, waist and guard (schematic under RFI-002);
 - S-3 roof beams and S-1 column sizes. Columns 1–3 sit inside block walls, and S-3 was not read for dropped beams;
 - device mounting heights (E-3 not read).
+
+## S06a: v3 corrections and one more finding
+
+Plan session S06a, 2026-11-01. It built `assets/models/Modelo-VIII-reviewed-v3.blend` from the unchanged v2 master with `python3 scripts/run_build_v3.py --previews assets/previews`; v2's SHA-256 is still `56ac8340…`. Each correction is a named step in `scripts/build_v3.py`, recorded per object in `evidence/v3/build-v3-record.json`.
+
+### Found while fixing
+
+| # | Checks | Area | Severity | Drawing says | v2 model has | Fixed in v3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-22 | UF-54, UF-55 | Bedroom 1 and 2 doors, central partition | wrong | A-1 vectors: the central partition (x 3.404–3.556 m) runs unbroken to the hall end (y 11.914 m). The bedroom 1 and bedroom 2 doors sit side by side across the hall end, each swinging into its bedroom with the hinge at the partition | The partition stops at y 12.726 m. The bedroom 1 door is turned sideways in that gap, and both real openings are empty (bedroom 2's leaf was F-05) | Partition extended; bedroom 1 door turned into its opening; bedroom 2 door added as its mirror image |
+| F-06 (extended) | UF-56 | Master WC wall | wrong | A-5: the wall runs 2'-9" from the exterior wall, then a 2'-3" opening for door 7 and a 4" return (A-1's vectors end the wall at x 2.400 m) | The wall runs the full 5'-4" across the opening | Wall shortened to 2'-9"; door 7 and the 4" return added |
+
+### Results
+
+The spec now has 169 checks (UF-54…UF-56 added).
+
+| Model | ok | wrong | missing | Report |
+| --- | --- | --- | --- | --- |
+| v2 (unchanged) | 123 | 27 | 19 | `evidence/v3/room-audit-v2.json` |
+| v3 | 156 | 1 | 12 | `evidence/v3/room-audit-v3.json` |
+
+- **Fixed:** 33 checks, covering F-01…F-06 and F-14…F-22. No row that was ok on v2 changed status or value.
+- **Master audit:** `python3 scripts/run_blender_audit.py --model assets/models/Modelo-VIII-reviewed-v3.blend --output evidence/v3/master-audit.json` passed 25 of 25 checks: slab, levels, WC facings, basins and window modules.
+- **Still open on v3:**
+  - **ST-02** (carport opening 7'-1" on A-3 against S-2's flush slab edge): a drawing conflict, RFI-003.
+  - **11 presence checks (PR-08, PR-10…PR-19):** the engineer-sheet elements F-07 and F-09…F-13, placed in S06b from `evidence/v3/element-positions.json`.
+  - **PR-09:** the microwave and oven models (F-08), staging for S16. Their tall cabinet housing is in v3 (K-15).
+- **Visual check:**
+  - the rebuilt review scenes and `assets/previews/house-*-floor-v3.png`;
+  - background close-ups of the hall-end doors, master bath, storage closet, kitchen, master WC door, roof parapets and front facade, compared with A-1, A-2, A-5 and S-2.
+
+  These are review images, not accuracy evidence.
+- **Known limitation, unchanged:** the stair landing is a solid block from the floor, so it fills the part of the storage closet beneath it (x 6.426–6.781 m). The stair stays schematic under RFI-002.

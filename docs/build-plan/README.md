@@ -1,6 +1,6 @@
 # Full-house build plan: Blender master → realistic cinematic Unreal house
 
-Status: **accepted 2026-11-01**. S00 owner decisions are recorded as D010–D014, and S01 tool setup as D015. S04 has produced docs/DRAWING_REGISTER.md and docs/RFI.md. S05 parts a and b have produced docs/ACCURACY_FINDINGS.md and `evidence/v3/element-positions.json`. Next are S06 and S02 (S02 needs PR #1 merged). Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
+Status: **accepted 2026-11-01**. S00 owner decisions are recorded as D010–D014, and S01 tool setup as D015. S04 has produced docs/DRAWING_REGISTER.md and docs/RFI.md. S05 parts a and b have produced docs/ACCURACY_FINDINGS.md and `evidence/v3/element-positions.json`; S06a has built the v3 master. Next are S06b and S02 (S02 needs PR #1 merged). Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
 
 ## Goal
 
@@ -57,8 +57,10 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S04 | Drawing register and RFI list | [1 Accuracy](phase-1-accuracy.md) | S00 | Architect answers (async) | M | done (RFI-001…010, OQ-1…4 open) |
 | S05 | Room-by-room accuracy audit, part a (plan dimensions, openings, levels, presence) | 1 | S04 | — | L | done (95 ok / 8 wrong / 14 missing; docs/ACCURACY_FINDINGS.md) |
 | S05b | Room audit, part b (A-5 details, elevation heights, visible structure, E/P/M positions, corner option) | 1 | S05 | — | M | done (166 checks: 123 ok / 24 wrong / 19 missing; F-14…F-21; 169 elements tabulated) |
-| S06 | Blender v3 corrections and engineer-sheet elements | 1 | S05, S05b, RFI answers where needed | Review of changes | L | proposed |
-| S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06 (or S05 if no corrections) | — | M | proposed |
+| S06 | Blender v3 corrections and engineer-sheet elements | 1 | S05, S05b, RFI answers where needed | Review of changes | L | split into S06a and S06b (2026-11-01) |
+| S06a | v3 master: architectural corrections F-01…F-06, F-14…F-22 | 1 | S05b | Review of changes | M | done (v3 room audit 156 ok / 1 wrong (RFI-003) / 12 missing (S06b, S16); master audit 25/25) |
+| S06b | Engineer-sheet elements in v3 (element-positions.json: lights, devices, plumbing, A/C, roof drains) | 1 | S06a | Review of changes | M | proposed |
+| S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06b | — | M | proposed |
 | S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07 | — | L | proposed |
 | S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | proposed |
 | S10 | Look-dev foundation (render settings, master materials, texture sourcing) | [3 Realism](phase-3-realism.md) | S08, S01 | — | L | proposed |
@@ -80,7 +82,7 @@ Size is a rough complexity guide (S ≈ one short session, L may need splitting 
 ```mermaid
 flowchart LR
   S00 --> S01 --> S02 --> S03 --> S08
-  S00 --> S04 --> S05 --> S05b --> S06 --> S07 --> S08
+  S00 --> S04 --> S05 --> S05b --> S06a --> S06b --> S07 --> S08
   S08 --> S09
   S08 --> S10
   S01 --> S10
@@ -159,6 +161,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-01 | S04 done: 19-page register; RFI-001…010 and OQ-1…4. M-1 (A/C) found outside D011's list; D016 clarifies the finish source | Full drawing read | Claude Code |
 | 2026-11-01 | S05 split: part a done (117 checks; findings F-01…F-13, RFI-011). **S05b inserted** for the A-5 details, elevation heights, structure, E/P/M positions and corner-option comparison; S06 now depends on S05b | The plan dimensions were audited fully; the remaining items need detail-sheet reading | Claude Code |
 | 2026-11-01 | S05b done: 49 checks added (findings F-14…F-21; RFI-012 and RFI-013) and 169 E/P/M/roof-drainage elements tabulated for S06. Remaining `not_checked` items each carry a reason (RFI-002/003/005, S-3 beams, E-3 notes) | Detail sheets read; S06 has its fix list | Claude Code |
+| 2026-11-01 | S06 split into S06a (architectural corrections, done: v3 built by `scripts/run_build_v3.py`, 33 checks fixed, F-22 found and fixed) and S06b (placing the 169 tabulated engineer-sheet elements); S07 now depends on S06b | Corrections and element placement are separate reviews of the same binary | Claude Code |
 
 ## Related documents
 

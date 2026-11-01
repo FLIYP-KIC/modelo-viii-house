@@ -1,11 +1,11 @@
 # Current status
 
-Updated: 2026-11-01. Revision: v2. Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
+Updated: 2026-11-01. Revision: v3 (plan S06a corrections; engineer-sheet elements pending in S06b). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
 
 ## Current assets
 
-- Geometry master: [Modelo-VIII-reviewed-v2.blend](../assets/models/Modelo-VIII-reviewed-v2.blend), scene `Modelo VIII - Architectural Model`.
-- Presentation checkpoint: [Modelo-VIII-marketing-tour-v2.blend](../assets/models/Modelo-VIII-marketing-tour-v2.blend), scene `Marketing Walkthrough`.
+- Geometry master: [Modelo-VIII-reviewed-v3.blend](../assets/models/Modelo-VIII-reviewed-v3.blend), scene `Modelo VIII - Architectural Model`. It is built from the unchanged [v2 master](../assets/models/Modelo-VIII-reviewed-v2.blend) by `scripts/run_build_v3.py` (S06a). Previews: [ground](../assets/previews/house-ground-floor-v3.png), [upper](../assets/previews/house-upper-floor-v3.png).
+- Presentation checkpoint: [Modelo-VIII-marketing-tour-v2.blend](../assets/models/Modelo-VIII-marketing-tour-v2.blend), scene `Marketing Walkthrough`. **Stale since v3**: it predates the S06a corrections.
 - Current video: [walkthrough v2](../assets/video/Modelo-VIII-walkthrough-v2.mp4), 60 seconds, 1280×720, H.264 at 24 fps, AAC stereo. Original frames were 6 fps, interpolated during encoding.
 - The two Blender files are separate copies. Future changes require an explicit presentation refresh.
 
@@ -113,9 +113,27 @@ The audit now has 166 checks. On the unchanged v2 master: 123 ok, 24 wrong, 19 m
 - **New RFIs:** RFI-012 (six A/C units on M-1, four A/C circuits on E-1) and RFI-013 (kitchen–stair wall 5" or 6").
 - **RFI-003 extended:** A-3/A-4 show a 19'-6" volume along the right side that A-2 lacks, and a 7'-1" carport opening that S-2 does not support.
 
+## v3 master (S06a, done 2026-11-01)
+
+The v3 master fixes every architectural finding the audit found: F-01…F-06 and F-14…F-21, plus F-22, found while fixing.
+
+- **F-22:** the bedroom 1 door was set sideways in a gap in the central partition. Per A-1, the partition runs to the hall end and both bedroom doors open off it. The bedroom 2 door was also missing.
+- **Changes:**
+  - the kitchen return wall, the storage closet and carport bay, the pier depth and the grade;
+  - the master bedroom partition, and the kitchen's right run with its wall cabinets, bulkhead and backsplash;
+  - three fixture offsets, a mirror and the laundry shelf, window G;
+  - 6" parapets, and the front slab edge as S-2's upturned curb;
+  - the missing doors.
+- **Results:** room audit of v3: 156 ok, 1 wrong, 12 missing; v2 gives 123 / 27 / 19 on the same 169 checks. Nothing that was right in v2 changed. Master audit: 25/25.
+- **Still open on v3:**
+  - ST-02, the carport opening, waits on RFI-003;
+  - 11 presence checks for the engineer-sheet elements, for S06b;
+  - the microwave and oven models, for S16.
+- **Records:** project.json now points at v3. `evidence/v3/build-v3-record.json` lists all 78 object changes. Every changed object carries a `fix_ref`.
+
 ## Next milestone
 
-Plan sessions S02–S03 and S06 (S00, S01, S04, S05a and S05b are done): the Unreal project baseline, finishing PIPE-001 (stable mesh names, reimport cycle, door collision), and the v3 Blender corrections for F-01…F-21. S06 needs no RFI answers except for the items marked conflicts. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02–S03 and S06b (S00, S01, S04, S05a, S05b and S06a are done). S02–S03 cover the Unreal project baseline and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S06b places the 169 engineer-sheet elements from `evidence/v3/element-positions.json` in v3. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

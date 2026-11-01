@@ -34,6 +34,31 @@ Upper slab nominal thickness 6 in; roof slab nominal 5 in. Wall outlines use 4/6
 
 Names and metadata preserve intent, but verify actual tank-to-bowl geometry as well. Primary vanity has two basins. Scheduled window module counts: D 13, E 2, F 3; A/B/C/G one assembly each, with A containing two glass panes. D module nominal size is 2 ft 6 in × 4 ft 6 in. Do not count a paired frame as one module.
 
+## V3 corrections (plan S06a)
+
+`assets/models/Modelo-VIII-reviewed-v3.blend` is built from the unchanged v2 master by `python3 scripts/run_build_v3.py --previews assets/previews`. The changes are scripted in `scripts/build_v3.py` and recorded per object in `evidence/v3/build-v3-record.json`. Every changed or new object carries a `fix_ref` property naming its finding.
+
+- **Names:** existing object names, collections and material slots are kept. Fixture names keep their `v2` suffix because the audits address them by name.
+- **Moved or resized:**
+  - the kitchen return wall (F-01);
+  - the storage-closet front and side walls and door 4 (F-02);
+  - the carport piers (F-03), the display ground (F-04) and the master-bedroom partition (F-14);
+  - the kitchen right base, its top and the fridge (F-15);
+  - the shared-bath WC, the laundry sink and the master vanity (F-17);
+  - window G and its sill (F-19); the front fascia, now the S-2 upturned edge (F-21);
+  - the central partition (F-22), and the bedroom 1 door, turned into its hall-end opening (F-22).
+- **Rebuilt as 6" boxes inside the outline:** the six roof parapets (F-20). Their meshes lost any UV map; S07 adds UVs.
+- **Added:**
+  - the bedroom 2 door (F-05);
+  - the master WC door and a 4" jamb return (F-06);
+  - the kitchen tall cabinet, wall cabinets, bulkheads and backsplash (F-15, F-16);
+  - the shared-bath mirror and the laundry wire shelf (F-18);
+  - a 1" head strip over window G (F-19).
+- **Unused data:** the 1,510 data blocks v2 carried without any scene using them are purged, and new boxes have their origin at their centre.
+- **Review scenes:** `Review - Ground floor` and `Review - Upper floor` are rebuilt from the corrected geometry, cut at 3'-3.6" above each floor as before.
+- **Not yet in v3:** the engineer-sheet elements (S06b) and the appliance models (S16).
+- **Stale:** the separate presentation file `Modelo-VIII-marketing-tour-v2.blend`. The tour scene inside the master shares the corrected collections, but its staging was not re-checked against them.
+
 ## Scenes and file ownership
 
 - `Modelo VIII - Architectural Model`: full-height editable architecture.

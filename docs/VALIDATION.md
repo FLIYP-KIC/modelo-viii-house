@@ -63,6 +63,24 @@ Run the first command for PDF pages 2, 3, 9, 12, 13 and 14 (A-1, A-2, P-1, M-1, 
   - the room audit checks these elements' presence, not their positions, until S06 places them;
   - the file records its generation time, so a deliberate re-run changes its hash: refresh the manifest afterwards.
 
+## v3 build
+
+```sh
+python3 scripts/run_build_v3.py --previews assets/previews
+python3 scripts/run_build_v3.py --force --previews assets/previews
+```
+
+The first command builds `assets/models/Modelo-VIII-reviewed-v3.blend` from the v2 master; the second rebuilds it after a change to `scripts/build_v3.py`.
+
+- **Safety:** the launcher opens the source in background Blender with automatic scripts disabled, never saves it, refuses an output equal to the source, and fails if the source's SHA-256 changes during the run.
+- **What `scripts/build_v3.py` does:**
+  - applies each correction as a named step (F-01…F-06, F-14…F-22), tagging every changed object with `fix_ref`;
+  - rebuilds the two clipped review scenes, using the method of the archived v2 render script;
+  - purges data no scene uses before saving;
+  - with `--previews`, renders `house-<floor>-floor-v3.png` with Cycles at 32 samples;
+  - writes `evidence/v3/build-v3-record.json`, with every change's bounds before and after and both file hashes.
+- **Not reproducible byte for byte:** saved .blend files differ between runs. After a deliberate rebuild, re-run both audits and refresh the manifest.
+
 ## FBX export checks
 
 ```sh
