@@ -37,11 +37,31 @@ python3 scripts/run_room_audit.py
 python3 scripts/run_room_audit.py --model <revision.blend> --output work/room-audit-<rev>.json
 ```
 
-This compares the model with dimension strings and element presence from the drawings, using the checks in `evidence/v3/room-expectations.json`. Each check names the cited sheet and PDF page and the model faces measured, using object bounds along X, Y or Z. Tolerance is ±1 cm.
+This compares the model with dimension strings and element presence from the drawings, using the checks in `evidence/v3/room-expectations.json`. Each check names the cited sheet and PDF page and the model faces measured, using object bounds along X, Y or Z (`min`, `max` or `center`). Tolerance is ±1 cm unless a check sets its own `tolerance_m`.
 
 - **Statuses:** `ok`, `wrong`, `missing` and `error`. Findings are results, not script failures. The launcher exits non-zero only if the audit could not run or an object named in the spec is missing.
 - **Safety:** it opens the model in background Blender with auto-run scripts disabled and never saves it.
-- **Limits:** a passing row means the model matches that dimension string; it says nothing about rooms or elements the spec does not cover. The spec's `not_checked` list states the gaps. On 2026-11-01 the v2 master gave 95 ok, 8 wrong and 14 missing (docs/ACCURACY_FINDINGS.md).
+- **Limits:** a passing row means the model matches that dimension string; it says nothing about rooms or elements the spec does not cover. The spec's `not_checked` list states the gaps. On 2026-11-01 the v2 master gave 95 ok, 8 wrong and 14 missing in part a, and 123 ok, 24 wrong and 19 missing over all 166 checks after S05b (docs/ACCURACY_FINDINGS.md).
+
+## Engineer-sheet element positions
+
+```sh
+swift scripts/extract_pdf_vectors.swift "assets/plans/Modelo VIII PDF - Santa Isabel.pdf" 13 work/vectors/page-13.json
+python3 scripts/tabulate_sheet_elements.py
+```
+
+Run the first command for PDF pages 2, 3, 9, 12, 13 and 14 (A-1, A-2, P-1, M-1, E-1, E-2). It dumps each page's vector paths, with the page rotation applied, using macOS CoreGraphics; nothing is downloaded. The second command writes `evidence/v3/element-positions.json`.
+
+- **Registration:** before tabulating, the script matches each E, P and M floor plan's wall lines against A-1 at the stored offset. It stops if fewer than 100 lines match or the median drifts by 0.1 pt or more. The A-2 and M-1 roof plans are anchored on their outer roof lines.
+- **Detection:**
+  - light outlets, receptacles, junction boxes, smoke detectors, low-voltage outlets, A/C outlines, roof drains and splash blocks come from the vectors;
+  - switch-box centres come from a template match that was checked by eye;
+  - the plumbing items, the meter and the load centre were read from gridded crops.
+- **Limits:**
+  - the sheets are diagrammatic, so positions carry ±5 cm and a `per <sheet>` label, and no heights except E-1 note E;
+  - room names on the open ground floor are approximate near the label boundaries;
+  - the room audit checks these elements' presence, not their positions, until S06 places them;
+  - the file records its generation time, so a deliberate re-run changes its hash: refresh the manifest afterwards.
 
 ## FBX export checks
 

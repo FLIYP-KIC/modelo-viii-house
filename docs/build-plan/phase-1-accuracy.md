@@ -133,6 +133,14 @@ Read the [plan overview](README.md) first. This phase makes the Blender master a
 
 **Agent setup:** strongest model; Blender in the background.
 
+**Result (2026-11-01):** done.
+
+- **Checks:** 49 added, for 166 in all: 123 ok, 24 wrong, 19 missing, no errors. The 117 part a rows gave identical results. New findings F-14…F-21 (docs/ACCURACY_FINDINGS.md, part b).
+- **Positions:** 169 visible elements from E-1, E-2, P-1, M-1 and A-2 in `evidence/v3/element-positions.json`, regenerated with `scripts/extract_pdf_vectors.swift` and `scripts/tabulate_sheet_elements.py`. The E, P and M plans register on A-1 to the point.
+- **Corner options:** v2's side facades match both A-3 corner-option elevations; RFI-005 stays open for an interior lot.
+- **Remaining `not_checked`:** each item has a reason: RFI-002, RFI-003, RFI-005, S-3 beams and the E-3 notes.
+- **New RFIs:** RFI-012 (A/C units vs circuits) and RFI-013 (kitchen–stair wall).
+
 ---
 
 ## S06: Blender v3 corrections and engineer-sheet elements

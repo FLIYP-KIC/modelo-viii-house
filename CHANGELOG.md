@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-11-01 — plan S05b: room audit part b and engineer-sheet positions
+
+- Extended `evidence/v3/room-expectations.json` from 117 to 166 checks. The new checks cover:
+  - the master bedroom depth;
+  - the A-5 kitchen, bathroom and laundry dimensions and heights;
+  - the A-3 window heads and sills;
+  - the S-2 front slab edge and the carport opening;
+  - the A-2 parapets.
+
+  `scripts/room_audit.py` can now measure object centres and accepts a per-check tolerance.
+- Re-ran the audit on the unchanged v2 master: 123 ok, 24 wrong, 19 missing; the part a results are unchanged. Report in `evidence/v3/room-audit-v2.json`; findings F-14…F-21 appended to docs/ACCURACY_FINDINGS.md.
+- Added `evidence/v3/element-positions.json`: 169 visible E/P/M and roof-drainage elements with model positions, rooms, mounts and per-room counts, for S06. It is made by two new scripts:
+  - `scripts/extract_pdf_vectors.swift` (page vectors via macOS CoreGraphics, with page rotation);
+  - `scripts/tabulate_sheet_elements.py` (checks each plan still registers on A-1, then detects the symbols).
+- Compared the side facades with the A-3 corner options (both match). Added RFI-012 (A/C units against circuits) and RFI-013 (kitchen–stair wall), and extended RFI-003, RFI-005 and RFI-010. Updated the drawing register, backlog, validation notes and plan tracker. No model changed.
+
 ## 2026-11-01 — plan S05 part a: room-by-room accuracy audit
 
 - Added `scripts/room_audit.py` with its launcher `scripts/run_room_audit.py`, a read-only Blender check of model faces, extents, levels and element presence. 117 drawing-sourced checks live in `evidence/v3/room-expectations.json`.

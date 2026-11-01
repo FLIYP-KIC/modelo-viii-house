@@ -3,14 +3,14 @@
  "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
  "model_scene": "Modelo VIII - Architectural Model",
  "tolerance_m": 0.01,
- "conventions": "Model metres: +X left to right on A-1, +Y front (carport) to rear, +Z up. Faces are object bounds; 'min'/'max' pick a face along the axis. Expected values are dimension strings read from the cited sheet, not scaled.",
+ "conventions": "Model metres: +X left to right on A-1, +Y front (carport) to rear, +Z up. Faces are object bounds; 'min'/'max' pick a face along the axis and 'center' its midpoint. Expected values are dimension strings read from the cited sheet unless the note says 'scaled'. A check may set its own tolerance_m. Element positions from the diagrammatic E, P, M and A-2 sheets are tabulated in evidence/v3/element-positions.json (+/-5 cm) for S06; this spec checks their presence.",
  "not_checked": [
-  "Master bedroom clear depth (A-1 12'-11\" endpoints unclear at plan scale); confirm against A-5/A-4 in S05b",
-  "Kitchen, laundry and bathroom cabinet, fixture and counter positions (A-5 blow-ups)",
-  "Elevation and section heights other than the levels above (A-3, A-4): window heads, parapet steps, DRAW-003",
-  "Visible structure: beam soffits and columns (S-1...S-3)",
-  "Positions (not presence) of E, P and M elements; counts per room",
-  "Side facade window layout against the A-3 corner options (RFI-005)"
+  "Side facades of an interior (non-corner) lot: A-3 draws only the two corner-option elevations; blocked on RFI-005",
+  "The 19'-6\" volume running about 20'-11\" back along the right side (A-3 right elevation, A-4 sections A and B, about 13'-2\" wide) against A-2 and v2, which show only the front facade and a 5'-0\" return: conflict in the drawings, RFI-003; not a check until answered",
+  "Front entry bay glazing B and the lower edge of the tiled front volume (A-3 frontal elevation): part of RFI-003 (DRAW-003); values tabled in docs/ACCURACY_FINDINGS.md",
+  "Stair soffit, waist and guard heights (A-7, S-1 stair sections): the stair stays schematic under RFI-002 (DRAW-002)",
+  "S-3 roof beams and S-1 column sizes: columns 1-3 sit inside block walls (the nibs are checked by GF-08 and GF-18); S-3 was not read for dropped beams in S05b",
+  "Mounting heights of switches, receptacles and smoke detectors: the E-3 notes were not read in S05b"
  ],
  "checks": [
   {
@@ -1916,6 +1916,779 @@
      "condens"
     ]
    }
+  },
+  {
+   "id": "UF-52",
+   "area": "Master bedroom (12)",
+   "what": "clear depth",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "12'-11\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "UF bedroom front | wall",
+     "max"
+    ],
+    "to": [
+     "Master bedroom north partition | wall.002",
+     "min"
+    ]
+   },
+   "note": "A-1 vectors draw this part of the partition (x 5.385-7.518 m) at y 4.698-4.850 m; the bedroom 3 closet part stays at 4.623-4.775 m"
+  },
+  {
+   "id": "UF-53",
+   "area": "Master walk-in closet",
+   "what": "clear depth",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "5'-0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Master bedroom north partition | wall.002",
+     "max"
+    ],
+    "to": [
+     "Master closet rear partition | wall.001",
+     "min"
+    ]
+   },
+   "note": "Scaled from A-1 vectors (4.850 to 6.374 m); no dimension string read"
+  },
+  {
+   "id": "K-01",
+   "area": "Kitchen (5)",
+   "what": "island length",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "5'-2\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Kitchen island"
+   }
+  },
+  {
+   "id": "K-02",
+   "area": "Kitchen (5)",
+   "what": "island depth",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-4\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Kitchen island"
+   }
+  },
+  {
+   "id": "K-03",
+   "area": "Kitchen (5)",
+   "what": "aisle, island to right counter",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Kitchen island",
+     "max"
+    ],
+    "to": [
+     "Kitchen right base",
+     "min"
+    ]
+   }
+  },
+  {
+   "id": "K-04",
+   "area": "Kitchen (5)",
+   "what": "aisle, sink counter to island",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Kitchen sink base",
+     "max"
+    ],
+    "to": [
+     "Kitchen island",
+     "min"
+    ]
+   }
+  },
+  {
+   "id": "K-05",
+   "area": "Kitchen (5)",
+   "what": "sink counter depth",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-1\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Kitchen sink base"
+   },
+   "note": "A-5 chain 2'-6\" includes a 5\" wall; A-1 draws that wall 6\" (GF-22)"
+  },
+  {
+   "id": "K-06",
+   "area": "Kitchen (5)",
+   "what": "right counter depth",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-1\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Kitchen right base"
+   }
+  },
+  {
+   "id": "K-07",
+   "area": "Kitchen (5)",
+   "what": "counter height (elevations 1, 2)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "Kitchen sink base stone top",
+    "side": "max"
+   }
+  },
+  {
+   "id": "K-08",
+   "area": "Kitchen (5)",
+   "what": "island counter height (elevations 3, 4)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "Kitchen island stone top",
+    "side": "max"
+   }
+  },
+  {
+   "id": "K-09",
+   "area": "Kitchen (5)",
+   "what": "sink counter run from the return wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "7'-7\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Kitchen sink low return | wall",
+     "max"
+    ],
+    "to": [
+     "Kitchen right base",
+     "min"
+    ]
+   },
+   "note": "Follows F-01: the 6\" return wall shortens the run"
+  },
+  {
+   "id": "K-10",
+   "area": "Kitchen (5)",
+   "what": "right base counter run past the sink counter",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-7\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Kitchen right base"
+   },
+   "note": "A-5: counter 1'-7\", then a 2'-6\" tall microwave/oven cabinet, then the 3'-2\" refrigerator space"
+  },
+  {
+   "id": "K-11",
+   "area": "Kitchen (5)",
+   "what": "refrigerator space starts 1'-7\" + 2'-6\" from the sink counter front",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "4'-1\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Kitchen sink base",
+     "max"
+    ],
+    "to": [
+     "Fridge",
+     "min"
+    ]
+   },
+   "note": "Refrigerator is N.I.C., shown as staging at the drawn position (D017)"
+  },
+  {
+   "id": "K-12",
+   "area": "Kitchen (5)",
+   "what": "refrigerator space width",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "3'-2\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Fridge"
+   },
+   "note": "N.I.C. staging (D017); the space, not the appliance, is the drawing's"
+  },
+  {
+   "id": "K-13",
+   "area": "Kitchen (5)",
+   "what": "wall cabinets, 2'-6\" high, bottom 5'-0\", 6\" bulkhead to the 8'-0\" ceiling (elevations 1, 2)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "wall cabinet",
+     "upper cabinet"
+    ]
+   }
+  },
+  {
+   "id": "K-14",
+   "area": "Kitchen (5)",
+   "what": "backsplash between counter and wall cabinets (elevations 1, 2)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "backsplash"
+    ]
+   }
+  },
+  {
+   "id": "K-15",
+   "area": "Kitchen (5)",
+   "what": "tall microwave/oven cabinet, 2'-6\" wide, with a 1'-6\" cabinet over the refrigerator (elevation 2)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "tall cabinet",
+     "oven cabinet",
+     "pantry"
+    ]
+   }
+  },
+  {
+   "id": "B-01",
+   "area": "Half bath (6)",
+   "what": "WC centre from the left wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-2\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Powder room left | wall",
+     "max"
+    ],
+    "to": [
+     "GF powder toilet v2 | bowl",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-02",
+   "area": "Half bath (6)",
+   "what": "lavatory centre from the right wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-2\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "GF powder lavatory v2",
+     "center"
+    ],
+    "to": [
+     "Powder room right | wall",
+     "min"
+    ]
+   }
+  },
+  {
+   "id": "B-03",
+   "area": "Half bath (6)",
+   "what": "lavatory height (elevation 12)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "GF powder lavatory v2",
+    "side": "max"
+   }
+  },
+  {
+   "id": "B-04",
+   "area": "Bathroom (15)",
+   "what": "lavatory centre from the corridor wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Laundry and bath corridor wall | wall",
+     "max"
+    ],
+    "to": [
+     "UF shared vanity v2 | basin",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-05",
+   "area": "Bathroom (15)",
+   "what": "WC centre from the toilet partition",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Bathroom toilet partition | wall",
+     "max"
+    ],
+    "to": [
+     "UF shared toilet v2 | bowl",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-06",
+   "area": "Bathroom (15)",
+   "what": "vanity height (elevation 9)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "11'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "UF shared vanity v2 | top",
+    "side": "max"
+   },
+   "note": "8'-6\" floor + 2'-6\""
+  },
+  {
+   "id": "B-07",
+   "area": "Bathroom (15)",
+   "what": "shower glass height (elevation 9)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "6'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Shared shower screen"
+   }
+  },
+  {
+   "id": "B-08",
+   "area": "Laundry (14)",
+   "what": "utility sink centre from the corridor wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Laundry and bath corridor wall | wall",
+     "max"
+    ],
+    "to": [
+     "Laundry utility sink v2 | tub",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-09",
+   "area": "Master bathroom (16)",
+   "what": "vanity depth",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-10\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Primary vanity v2 | cabinet"
+   }
+  },
+  {
+   "id": "B-10",
+   "area": "Master bathroom (16)",
+   "what": "basin centre spacing",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-10\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Primary vanity v2 | basin 2",
+     "center"
+    ],
+    "to": [
+     "Primary vanity v2 | basin 1",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-11",
+   "area": "Master bathroom (16)",
+   "what": "WC centre to the WC wall",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Primary toilet v2 | bowl",
+     "center"
+    ],
+    "to": [
+     "Master bathroom WC wall | wall",
+     "min"
+    ]
+   }
+  },
+  {
+   "id": "B-12",
+   "area": "Master bathroom (16)",
+   "what": "bidet centre to WC centre",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-6\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Primary bidet v2 | ceramic",
+     "center"
+    ],
+    "to": [
+     "Primary toilet v2 | bowl",
+     "center"
+    ]
+   }
+  },
+  {
+   "id": "B-13",
+   "area": "Master bathroom (16)",
+   "what": "vanity height (elevation 5)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "11'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "Primary vanity v2 | worktop",
+    "side": "max"
+   },
+   "note": "8'-6\" floor + 2'-6\""
+  },
+  {
+   "id": "B-14",
+   "area": "Master bathroom (16)",
+   "what": "shower glass height (elevation 5)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "6'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Master shower screen"
+   }
+  },
+  {
+   "id": "B-15",
+   "area": "Bathrooms",
+   "what": "mirrors over the lavatories (elevation 9: 4'-4\" high, top 1'-2\" below the ceiling)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "mirror"
+    ]
+   }
+  },
+  {
+   "id": "B-16",
+   "area": "Laundry (14)",
+   "what": "wire shelf at 5'-0\" (elevations 10, 11)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "wire shelf",
+     "laundry shelf"
+    ]
+   }
+  },
+  {
+   "id": "EL-01",
+   "area": "Ground floor",
+   "what": "window D head",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "8'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "GF D paired side window | rail.001",
+    "side": "max"
+   },
+   "note": "Sill 3'-6\" + 4'-6\""
+  },
+  {
+   "id": "EL-02",
+   "area": "Half bath (6)",
+   "what": "window F head",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "8'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "Window F | powder room | rail.001",
+    "side": "max"
+   },
+   "note": "Elevation 12: sill 6'-0\" + 2'-0\""
+  },
+  {
+   "id": "EL-03",
+   "area": "Upper floor",
+   "what": "window D head",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "UF D paired rear window | rail.001",
+    "side": "max"
+   },
+   "note": "8'-6\" + 3'-6\" + 4'-6\"; 5\" to the roof level"
+  },
+  {
+   "id": "EL-04",
+   "area": "Upper floor",
+   "what": "window F head",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "UF F service window | rail.001",
+    "side": "max"
+   },
+   "note": "Right corner option: 8'-6\" + 6'-0\" + 2'-0\""
+  },
+  {
+   "id": "EL-05",
+   "area": "Master bedroom (12)",
+   "what": "window C sill",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "11'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "UF right side | sill wall.004",
+    "side": "max"
+   },
+   "note": "Right corner option: 3'-0\" above the second floor"
+  },
+  {
+   "id": "EL-06",
+   "area": "Master bedroom (12)",
+   "what": "window C head",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "UF C master side window | rail.001",
+    "side": "max"
+   }
+  },
+  {
+   "id": "EL-07",
+   "area": "Stair (17)",
+   "what": "window G sill",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "11'-5\"",
+   "measure": {
+    "type": "level",
+    "object": "UF right side | sill wall.003",
+    "side": "max"
+   },
+   "note": "Right corner option: 2'-11\" above the second floor; its chain 8'-6\" + 2'-11\" + 5'-0\" + 1'-2\" closes at T.O.P. 17'-7\""
+  },
+  {
+   "id": "EL-08",
+   "area": "Master bathroom (16)",
+   "what": "window E head",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "UF E bathroom high window | rail.001",
+    "side": "max"
+   },
+   "note": "Elevation 5: sill 6'-0\" + 2'-0\"; the A-3 left corner option draws the same"
+  },
+  {
+   "id": "EL-09",
+   "area": "Master bedroom (12)",
+   "what": "window A sill",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "9'-7\"",
+   "measure": {
+    "type": "level",
+    "object": "UF bedroom front | sill wall",
+    "side": "max"
+   },
+   "note": "Frontal elevation: 7'-1\" + 1'-0\" + 1'-6\""
+  },
+  {
+   "id": "EL-10",
+   "area": "Master bedroom (12)",
+   "what": "window A head",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "16'-7\"",
+   "measure": {
+    "type": "level",
+    "object": "UF A master front glazing | rail.001",
+    "side": "max"
+   },
+   "note": "9'-7\" + 2'-0\" + 5'-0\""
+  },
+  {
+   "id": "ST-01",
+   "area": "Front facade",
+   "what": "upturned edge beam at the second-floor slab front, top 10\" above the slab",
+   "sheet": "S-2",
+   "pdf_page": 17,
+   "expected": "9'-4\"",
+   "measure": {
+    "type": "level",
+    "object": "Carport white fascia",
+    "side": "max"
+   },
+   "note": "S-2 section 3: 6\" x 1'-4\" beam, bottom flush with the slab, 2'-6\" cantilever; A-3 draws the front band to 9'-7\" (finish), RFI-003"
+  },
+  {
+   "id": "ST-02",
+   "area": "Carport (7)",
+   "what": "front opening clear height",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "7'-1\"",
+   "measure": {
+    "type": "level",
+    "object": "Front carport beam",
+    "side": "min"
+   },
+   "note": "S-2 section 3 shows no dropped beam at the slab front (bottom 8'-0\"); conflict, RFI-003 and RFI-006"
+  },
+  {
+   "id": "RF-06",
+   "area": "Roof",
+   "what": "left parapet thickness",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "6\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Roof parapet.005"
+   },
+   "note": "A-2 draws every parapet as a 6\" double line inside the 25'-2\" outline"
+  },
+  {
+   "id": "RF-07",
+   "area": "Roof",
+   "what": "right parapet thickness",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "6\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Roof parapet.001"
+   }
+  },
+  {
+   "id": "RF-08",
+   "area": "Roof",
+   "what": "rear parapet thickness",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "6\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Roof parapet"
+   }
+  },
+  {
+   "id": "RF-09",
+   "area": "Roof",
+   "what": "left parapet outer face flush with the slab edge",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Roof parapet.005",
+     "min"
+    ],
+    "to": [
+     "Roof slab | 5 in nominal",
+     "min"
+    ]
+   },
+   "note": "v2 centres 4\" parapets on the slab edge, so they stand 2\" proud"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Accuracy findings: v2 master against the drawings
 
-Plan session S05 (part a), 2026-11-01.
+Plan session S05 (part a), 2026-11-01, extended by S05b the same day ([part b](#part-b-s05b-detail-sheets-and-engineer-sheet-positions)). The part a text below is kept as written; part b re-ran every check.
 
 - **Model:** `assets/models/Modelo-VIII-reviewed-v2.blend` (SHA-256 `56ac8340…`, unchanged by the audit), scene `Modelo VIII - Architectural Model`.
 - **Command:** `python3 scripts/run_room_audit.py`, which reads `evidence/v3/room-expectations.json` (117 checks; tolerance ±1 cm on dimensions).
@@ -58,7 +58,7 @@ Each row says where the fix lands: S06 (Blender v3 corrections), S15 (site) or S
 
 ## Not checked in part a (moved to S05b)
 
-These need more drawing reading than plan dimensions. They are listed in the spec's `not_checked` and carried to session S05b:
+These need more drawing reading than plan dimensions. They were listed in the spec's `not_checked` and carried to session S05b, which checked them (see part b):
 
 - master bedroom clear depth (the A-1 12'-11" endpoints are unclear at plan scale);
 - A-5 cabinet, counter and fixture positions;
@@ -73,4 +73,111 @@ These need more drawing reading than plan dimensions. They are listed in the spe
 python3 scripts/run_room_audit.py --model <revision.blend> --output work/room-audit-<rev>.json
 ```
 
-S06 runs this against v3 and must show F-01…F-07 and F-09…F-13 resolved, or blocked by an RFI. F-08's appliance models arrive in S16. No `ok` row may regress.
+S06 runs this against v3 and must show F-01…F-07, F-09…F-21 resolved, or blocked by an RFI. F-08's appliance models arrive in S16. No `ok` row may regress.
+
+## Part b (S05b): detail sheets and engineer-sheet positions
+
+Plan session S05b, 2026-11-01. Same model, unchanged (SHA-256 `56ac8340…` before and after), same command.
+
+- **Spec:** `evidence/v3/room-expectations.json` now holds 166 checks: the 117 from part a plus 49 new ones from A-1, A-2, A-3, A-5 and S-2. The checker gained a `center` face, so fixture centrelines can be measured, and an optional per-check tolerance (none is used yet).
+- **Report:** `evidence/v3/room-audit-v2.json`, refreshed.
+- **Element positions:** `evidence/v3/element-positions.json` lists 169 visible E, P, M and roof-drainage elements with model coordinates, room, mount and a `per <sheet>` label, for S06 to place. It is produced by `python3 scripts/tabulate_sheet_elements.py` from vector dumps of the sheets (`swift scripts/extract_pdf_vectors.swift`); see [VALIDATION.md](VALIDATION.md).
+
+### Summary
+
+| Result | Part a | Part b (all 166 checks) | New in part b |
+| --- | --- | --- | --- |
+| ok | 95 | 123 | 28 |
+| wrong | 8 | 24 | 16 |
+| missing | 14 | 19 | 5 |
+| error | 0 | 0 | 0 |
+
+The 117 part a rows gave the same results again. What matches, newly checked:
+
+- the kitchen island (5'-2" × 3'-4"), both aisles (3'-3"), both counter depths (2'-1") and the 3'-0" counter heights;
+- every fixture centreline in the half bath and the master bathroom, the shared-bath lavatory, the vanity heights (2'-6") and the shower glass (6'-0");
+- the window heads (8'-0" above each floor), window C's sill and head, and window A's sill (9'-7") and head (16'-7");
+- **the side facades against the A-3 "corner options" (RFI-005):** those two elevations are the house's right and left sides, and v2 matches both. The right side has C, G, F, F and D upstairs, at the A-1 positions to the centimetre, and no ground-floor windows. The left side has two D windows and two E windows upstairs and two D pairs plus the open porch downstairs. Whether an interior (non-corner) lot drops any of them is still RFI-005.
+
+### New findings
+
+| # | Checks | Area | Severity | Drawing says | v2 model has | Proposed fix |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-14 | UF-52, UF-53 | Master bedroom / walk-in closet partition | wrong | Bedroom clear depth 12'-11" (A-1 string). The A-1 vectors put the partition's right part (x 5.385–7.518 m) at y 4.698–4.850 m; the bedroom 3 closet part stays at 4.623–4.775 m. Closet depth 5'-0" (scaled) | The whole partition at 4.623–4.775 m: bedroom 12'-8" (−7.6 cm), closet 5'-3" | S06: move `Master bedroom north partition \| wall.002` back 3" (7.5 cm), leaving the jog at the closet door |
+| F-15 | K-09, K-10, K-11, K-12, K-15 | Kitchen right-hand run | wrong / missing | A-5 plan and elevation 2: counter 1'-7" past the sink counter, then a 2'-6" tall microwave/oven cabinet, then a 3'-2" refrigerator space (y 10.668–11.633 m), with a 1'-6" cabinet over it. Sink run 7'-7" from the 4" return wall | One 6'-7" base counter (to y 11.43 m) and a 2'-2" fridge from y 11.104 m; no tall cabinet. Sink run 7'-5" (follows F-01) | S06: rebuild the run per A-5 (counter, tall cabinet, fridge space); S16 places the appliances as staging (D017) |
+| F-16 | K-13, K-14 | Kitchen wall cabinets and backsplash | missing | Elevations 1 and 2: wall cabinets 2'-6" high from 5'-0" to 7'-6", 1'-0" deep, along the sink wall and the right wall, a 6" bulkhead to the 8'-0" ceiling, and a backsplash between counter and cabinets | None | S06 (DETAIL-001): cabinets, bulkhead and backsplash per A-5 |
+| F-17 | B-05, B-08, B-09 | Fixture offsets | wrong | Shared-bath WC centre 1'-3" from its partition; laundry utility sink centre 1'-3" from the corridor wall; master vanity 1'-10" deep (A-5) | 1'-4" (+2.5 cm); 1'-6" (+7.6 cm); 2'-0" (+5.1 cm) | S06: move the WC and the utility sink; make the master vanity 1'-10" deep |
+| F-18 | B-15, B-16 | Mirrors and laundry shelf | missing | A-5 elevation 9 and others: mirrors over the lavatories (4'-4" high, top 1'-2" below the ceiling); elevations 10 and 11: a wire shelf at 5'-0" over the washer and dryer | None | S06, or S12 with the bathroom detail |
+| F-19 | EL-07 | Stair window G | wrong | Sill 2'-11" above the second floor (A-3 right corner option, whose chain closes at T.O.P. 17'-7") | Sill 3'-0" (+2.5 cm); head 16'-6" | S06: lower G by 1" |
+| F-20 | RF-06…RF-09 | Roof parapets | wrong | 6" parapets inside the 25'-2" outline, outer face flush with the slab edge (A-2) | 4⅛" parapets centred on the slab edge, standing 2" proud | S06: 6" parapets, outer faces flush; re-check the drain positions against them |
+| F-21 | ST-01 | Front edge of the second-floor slab | wrong | S-2 section 3: the slab cantilevers 2'-6" with a 6" × 1'-4" upturned edge beam, top 10" above the slab (9'-4"). P-1 marks the cantilever as planting | Fascia from 8'-0" to 9'-0" (−10.2 cm at the top); no planter | S06: upturned edge to 9'-4"; planter soil and plants in S15. A-3's front band to 9'-7" (finish) is part of RFI-003 |
+
+Earlier findings, now with positions from `element-positions.json`:
+
+- **F-07:** the water heater P-8 is drawn 0.13 × 0.35 m against the laundry's right wall (centre x 7.56, y 11.08); E-1 gives it a 30 A circuit. Its type is not stated.
+- **F-09:**
+  - 2 hose bibs: the rear terrace wall and the carport face of the left pier;
+  - 2 floor or grade cleanouts: the rear terrace and the site connection;
+  - 6 wall cleanouts;
+  - the water meter and ball-valve box, beyond the sidewalk (site, S15);
+  - 4 vent risers "up to roof": kitchen, half bath, laundry and master bath stacks. Their roof exits are inferred directly above.
+- **F-10:** the cold-water riser to the solar heater runs up the right wall at the laundry closet (x 7.58, y 11.96). The collector itself is not drawn (RFI-010).
+- **F-11:** 9 roof drains (3 per side parapet, 2 at the front corners, 1 at the low roof by the front-left step, labelled TO GRADE) and 8 splash blocks at grade. A-2 also draws a ridge on the centreline (+3") with swales falling to each drain; v2's roof finish is flat.
+- **F-12:**
+  - 29 light outlets: 23 ceiling and 6 wall (the half-bath and two upstairs vanity walls under note E, both stair walls, and the carport pier outside);
+  - 29 switches, 37 duplex receptacles and 3 special-purpose outlets (the 50 A range outlet at the island, the 30 A water-heater and the dryer outlets in the laundry);
+  - 5 interconnected smoke detectors: the living room, bedrooms 1–3 and the master bedroom;
+  - 12 low-voltage outlets (T.V. where labelled);
+  - the meter socket, the 200 A load centre (on the kitchen face of the living-room nib) and 5 junction boxes (carport motor and its control, kitchen hood, two service boxes).
+- **F-13:** 6 wall-mounted air handlers (dining/living, family, bedrooms 1–3, master bedroom), each drawn 1'-0" × 3'-3", and 6 roof condensing units drawn directly above them.
+
+### Per-room counts
+
+From `evidence/v3/element-positions.json`. The open ground floor is split at A-1's room labels, so items near those lines are approximate. "Other" lists everything else in that room.
+
+| Floor and room | Lights | Switches | Receptacles | Smoke det. | Low-voltage | A/C heads | Other |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GF, Carport (7) | 2 | 1 | 2 |  |  |  | carport motor junction box and its control box; hose bib; 2 service junction boxes |
+| GF, Dining room (3) | 1 | 2 | 2 |  |  | 1 |  |
+| GF, Exterior | 2 |  | 1 |  |  |  | meter socket; hose bib; 2 grade cleanouts; water meter; ball-valve box; 8 splash blocks |
+| GF, Family room (4) | 1 | 1 | 3 |  | 2 | 1 |  |
+| GF, Half bath (6) | 1 | 1 | 1 |  |  |  | wall cleanout; vent riser |
+| GF, Kitchen (5) | 1 | 2 | 5 |  |  |  | 2 wall cleanouts; hood junction box; range outlet |
+| GF, Living room (2) | 3 | 6 | 5 | 1 | 2 |  | load centre |
+| GF, Porch (1) | 1 |  |  |  |  |  |  |
+| GF, Stair (17) | 1 | 1 |  |  |  |  | vent riser (in the kitchen-stair wall) |
+| GF, Storage closet (8) | 1 | 1 | 1 |  |  |  |  |
+| UF, Bedroom 1 (9) | 1 | 1 | 3 | 1 | 2 | 1 |  |
+| UF, Bedroom 2 (10) | 1 | 1 | 3 | 1 | 2 | 1 |  |
+| UF, Bedroom 3 (11) | 1 | 1 | 4 | 1 | 2 | 1 |  |
+| UF, Walk-in closet, bedroom 2 | 1 | 1 |  |  |  |  |  |
+| UF, Walk-in closet, bedroom 3 |  |  |  |  |  |  | wall cleanout; vent riser (master bath stack) |
+| UF, Closet (19) |  |  |  |  |  |  | solar cold-water riser |
+| UF, Hall (18) | 2 | 2 |  |  |  |  |  |
+| UF, Laundry (14) | 1 | 1 | 1 |  |  |  | water heater and its outlet; dryer outlet; wall cleanout; vent riser |
+| UF, Bathroom (15) | 2 | 2 | 1 |  |  |  | wall cleanout |
+| UF, Stair (17) | 1 | 1 |  |  |  |  |  |
+| UF, Master bedroom (12) | 1 | 1 | 4 | 1 | 2 | 1 |  |
+| UF, Master walk-in closet | 1 | 1 |  |  |  |  |  |
+| UF, Master bathroom (16) | 3 | 2 | 1 |  |  |  |  |
+| Roof |  |  |  |  |  |  | 6 condensing units; 9 roof drains |
+
+### Conflicts found in part b (no fix until answered)
+
+| RFI | Subject | Values | Model keeps |
+| --- | --- | --- | --- |
+| RFI-003 (extended) | The front roof volume | A-3's right elevation and A-4 sections A and B draw a 19'-6" volume running about 20'-11" back along the right side and about 13'-2" wide. A-2 and v2 show only the 8'-10" front facade with a 5'-0" return | v2 geometry |
+| RFI-003 (extended) | The carport front | A-3 dims the carport opening 7'-1" high under a 1'-0" band (ST-02). S-2 section 3 has no dropped beam: the slab bottom is at 8'-0", where v2's beam sits | v2 geometry (8'-0") |
+| RFI-003 (extended) | The front band | A-3's band reaches 9'-7"; S-2's upturned edge reaches 9'-4" (F-21) | S06 builds the S-2 structure; the finish height waits for the answer |
+| RFI-012 (new) | A/C units against circuits | M-1 draws six air handlers (two on the ground floor) and six roof units. E-1's load-centre schedule has A/C circuits only for the master bedroom and bedrooms 1–3 | Model all six M-1 units (D017) |
+| RFI-013 (new) | Kitchen–stair wall | A-5 dims it 5" (its 2'-6" chain = 5" wall + 2'-1" counter); A-1 dims it 6" (GF-22) | A-1's 6" |
+
+### Still not checked, with reasons
+
+The spec's `not_checked` list now gives a reason for each remaining item:
+
+- the side walls of an interior lot (blocked on RFI-005);
+- the right-side 19'-6" volume, the entry-bay glazing and the tiled volume's lower edge (RFI-003);
+- the stair soffit, waist and guard (schematic under RFI-002);
+- S-3 roof beams and S-1 column sizes. Columns 1–3 sit inside block walls, and S-3 was not read for dropped beams;
+- device mounting heights (E-3 not read).

@@ -268,14 +268,19 @@
       "sha256": "7739d0a7d9cea58bda8a8719bc6e386b8d2f6606f367080fc639afce48aefa0e"
     },
     {
+      "path": "evidence/v3/element-positions.json",
+      "bytes": 69345,
+      "sha256": "9620b281b9d6c925025faacea9daaa775a41772d3a66ae754875c1147a95f1e4"
+    },
+    {
       "path": "evidence/v3/room-audit-v2.json",
-      "bytes": 36481,
-      "sha256": "6320a6c8a6a6bac9befdbec1ea7d0ad6ac3e35363af9eabdc65e4c0e464a27bb"
+      "bytes": 53894,
+      "sha256": "40970d30fd340e7a3e69f7c842c25c4f479e29953ed78144268d2bfd7b71fe30"
     },
     {
       "path": "evidence/v3/room-expectations.json",
-      "bytes": 36101,
-      "sha256": "017096acfd13c44898c37680d931f4ee5cb3088d5fc9f568de8476cbc5de00a8"
+      "bytes": 52845,
+      "sha256": "40e2ff0e1da649b9b4c0f5f9d5a4ef026b466a7f1940c57ec8a2efad61c7c280"
     },
     {
       "path": "exports/README.md",

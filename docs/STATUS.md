@@ -90,9 +90,32 @@ DRAW-002 and DRAW-004 are now quantified.
 
 The fixes go to S06; the remaining detail checks go to S05b.
 
+## Accuracy audit part b (S05b, done 2026-11-01)
+
+The audit now has 166 checks. On the unchanged v2 master: 123 ok, 24 wrong, 19 missing; the 117 part a results are identical. New findings F-14…F-21 are in [ACCURACY_FINDINGS.md](ACCURACY_FINDINGS.md), part b.
+
+- **Matches:** the kitchen island, aisles, counter depths and heights; the half-bath and master-bath fixture centrelines; vanity and shower-glass heights; window heads and sills. The side facades match both A-3 "corner option" elevations, which are simply the right and left sides.
+- **Wrong:**
+  - the master bedroom is 3" short (12'-8" against 12'-11"; one partition sits too far forward);
+  - the kitchen's right run should be counter 1'-7", a tall microwave/oven cabinet 2'-6", then a 3'-2" refrigerator space;
+  - the shared-bath WC is 1" off, the laundry sink 3" off, and the master vanity 2" too deep;
+  - the stair window G is 1" high;
+  - the parapets are 4" and straddle the roof edge, where A-2 draws 6" inside it;
+  - the front slab edge is a 10" upturned curb (planter) on S-2, against v2's 6" fascia.
+- **Missing:** the kitchen wall cabinets, bulkhead and backsplash; the tall oven cabinet; mirrors; the laundry wire shelf.
+- **Engineer sheets:** 169 visible elements are tabulated with room, position and mount in `evidence/v3/element-positions.json`:
+  - 29 lights, 29 switches, 37 receptacles, 3 special-purpose outlets, 5 smoke detectors and 12 low-voltage outlets;
+  - 6 A/C heads and 6 roof units;
+  - 9 roof drains and 8 splash blocks;
+  - the plumbing items, meter and load centre.
+
+  The E, P and M plans register on A-1 to the point, so positions are good to the sheets' ±5 cm.
+- **New RFIs:** RFI-012 (six A/C units on M-1, four A/C circuits on E-1) and RFI-013 (kitchen–stair wall 5" or 6").
+- **RFI-003 extended:** A-3/A-4 show a 19'-6" volume along the right side that A-2 lacks, and a 7'-1" carport opening that S-2 does not support.
+
 ## Next milestone
 
-Plan sessions S02–S03 and S05b (S00, S01, S04 and S05a are done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02–S03 and S06 (S00, S01, S04, S05a and S05b are done): the Unreal project baseline, finishing PIPE-001 (stable mesh names, reimport cycle, door collision), and the v3 Blender corrections for F-01…F-21. S06 needs no RFI answers except for the items marked conflicts. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 
