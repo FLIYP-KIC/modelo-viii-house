@@ -49,6 +49,25 @@ py "<repo>/scripts/unreal/pipe001_verify.py"
 
 The import script creates a new test level and refuses to run if it already exists; it imports without scaling or rotating. Run the verify script after the import notification finishes. It matches each mesh in the export record to exactly one actor (label compared ignoring case, spaces and punctuation). It compares world bounds against Blender's with Y negated and with Y kept, so the report shows which mapping Unreal used. It also checks the 1 m cube, the slab width and the powder toilet's facing. It writes work/unreal-pipe001-verify.json and saves nothing. Copy a passing report beside the export, as exports/pipe001-powder-room/unreal-import-check.json was. Bounds agreement proves placement and scale, not shading, materials, collision or reimport.
 
+## Tool and download scans
+
+```sh
+python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/<name>@<version> --output work/scan-<name>.json
+```
+
+This is step 5 of docs/TOOLING_SECURITY.md. It is offline and standard-library only, and it never executes the scanned files. It hashes every file and flags:
+
+- scripts and executables;
+- binaries;
+- links leaving the folder;
+- hidden or direction-changing Unicode;
+- phrases aimed at an AI;
+- URLs;
+- long encoded blobs;
+- code-execution or credential-touching calls.
+
+A clean report means nothing obvious was found, not that the tool is safe; the reviewer still reads every flagged file. On 2026-11-01 a planted test folder triggered all six flag types. Keep scan reports in ignored `work/` and summarise them under `evidence/tooling/`.
+
 ## Visual and source review
 
 After model edits, inspect affected plans/elevations and render before/after views. Check collisions, fixtures, door openings, stair headroom, glass and shadows. Regenerate clipped review scenes explicitly. Refresh the staged Blender file/video when affected. Store compact evidence and commands; leave frame sequences/cache output in work/.

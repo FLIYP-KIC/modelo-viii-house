@@ -19,6 +19,19 @@ Blender is the architecture master. Unreal holds final presentation materials, l
 9. Add collision that leaves doors clear and stairs traversable. Place Player Start at the entry; tune eye height, walking speed and character collision to the actual openings. Test every room with Play, WASD and mouse look. Keep architecture scale fixed when correcting movement problems.
 10. Complete one living/kitchen reference using REALISM_BRIEF.md, then carry the approved treatment through the house. For marketing video, animate Cine Cameras in Sequencer, enable Movie Render Queue and render a short 1080p test. Use native output frames at 24/30 fps for the final sequence, then evaluate a higher resolution. Check every shot and decode the finished video. [Movie Render Pipeline](https://dev.epicgames.com/documentation/en-us/unreal-engine/movie-render-pipeline-in-unreal-engine).
 
+## Driving Unreal through MCP (since 2026-11-01, D015)
+
+The project enables Unreal's `ModelContextProtocol` server with the `EditorToolset` plugin only. The server starts automatically with the editor on `http://127.0.0.1:8100/mcp`, set in the per-user `Saved/Config/MacEditor/EditorPerProjectUserSettings.ini`. Claude Code reaches it through the local-scope `unreal-mcp` entry, and Epic's `unreal-mcp` skill describes the workflow: `list_toolsets` → `describe_toolset` → `call_tool`.
+
+Safety rules for MCP sessions:
+
+- Save the level and assets before a session, and archive per D013 before bulk changes.
+- Keep per-tool approval prompts on, and never use permission-skipping modes while the server runs.
+- `ProgrammaticToolset.execute_tool_script` runs Python inside the editor. Use it only for the task at hand and record what it changed.
+- The server listens on loopback only, but any local process can call it. Quit the editor when it is not needed.
+- `find_actors` also returns engine-internal actors (WorldSettings, Brush, physics, navigation and debug managers). Filter them before comparing counts with import reports.
+- If MCP fails, the console `py "<script>"` route still works.
+
 ## Repeat for later edits
 
 Claim the model, branch, save a new revision, compare to drawings, run audits, refresh the export mapping, reimport, check affected rooms/materials/collision and regenerate relevant previews. Record source and exported hashes and before/after evidence. Do not replace a whole staged Unreal scene to update one fixture without first testing the narrower reimport path.

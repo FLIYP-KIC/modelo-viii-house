@@ -1,0 +1,120 @@
+{
+  "session": "plan S01 tool vetting, 2026-11-01",
+  "reviewer": "Claude Code (Claude Opus 5.5)",
+  "scanner": "scripts/scan_quarantine.py (stdlib, offline); self-test caught 6/6 planted issues",
+  "tools": [
+    {
+      "name": "unreal-engine-skills-for-claude-code",
+      "source": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "reviewed_commit": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+      "installed_commit": "a6aa73ada02a9fb1f5415bec491f9942c519b297",
+      "installed_version": "3.1.1",
+      "installed_scope": "local (this project only)",
+      "diff_installed_vs_reviewed": "docs-only (operations.md, setup.md) plus version bump; hooks identical",
+      "installed_files_match_commit": true,
+      "scan": {
+        "file_count": 12,
+        "executables": 0,
+        "scripts": 1,
+        "binaries": 0,
+        "links_outside": 0,
+        "files_with_hidden_unicode": 0,
+        "files_with_instruction_phrases": 0,
+        "files_with_risky_calls": 0,
+        "files_with_encoded_blobs": 0,
+        "files_with_urls": 2
+      },
+      "file_sha256": {
+        ".claude-plugin/plugin.json": "216fdf58bf80c0dcd440f1eec5238c8cbd699b7f5cc16bb3b16068d905ab7466",
+        ".gitignore": "0fad2f57a9fac18ab4a66ac23d44485544bdabb5057c99b684d485f27b81e538",
+        "CODEOWNERS": "653d372559bee26d75fcee330142276c7d9cbccba214ef008ff5392b99550f0f",
+        "LICENSE": "5b337be051359edcdec510103aee15f5f870efb38b6d42eecd685dc3582314a6",
+        "README.md": "483693ad0e14d027525d25c3d3eb4883e774b2f8150013181f9625e2dd46b40e",
+        "hooks/hooks.json": "259124f0631b7d4b92e9e744003e8798b910c00dac201656b97906b3b5ebdc0c",
+        "hooks/unreal-context.sh": "d3f1c871cd4edd5210ee2f448c403e1a441e569a14a1405d1a3f199c65651fdd",
+        "skills/create-toolset/SKILL.md": "e9d050087f36de51f7eeef49adb0ba9ebc603b65f74f475bc53a6debfc1f7b1c",
+        "skills/unreal-mcp/SKILL.md": "7ef8b991a82f591c5776bb5fa167c2bc2269fd00338ed3e8534eacc551d038fa",
+        "skills/unreal-mcp/references/operations.md": "315cea8e54be42001f5afc2bd540daf0010f961e498049b22182590e086d4bfe",
+        "skills/unreal-mcp/references/setup.md": "b0d1a7f43cf916fd6dbe9f6dc25c4cabb42d4d55818b8c7ae6b50629f55ea7d8",
+        "skills/unreal-skill/SKILL.md": "7a0af781c458c7d192d6b23c16b5737922dc482470e2e4ef617bcda80f435087"
+      },
+      "verdict": "approved"
+    },
+    {
+      "name": "UE 5.8.4 ModelContextProtocol + EditorToolset",
+      "source": "Engine/Plugins/Experimental (Epic, ships with UE 5.8.4)",
+      "bind": "127.0.0.1:8100 (loopback; HTTP server default BindAddress=localhost)",
+      "origin_check": "rejects browser Origins other than localhost/127.0.0.1/[::1]",
+      "toolsets_exposed": 19,
+      "tool_description_scan": {
+        "file_count": 19,
+        "executables": 0,
+        "scripts": 0,
+        "binaries": 0,
+        "links_outside": 0,
+        "files_with_hidden_unicode": 0,
+        "files_with_instruction_phrases": 0,
+        "files_with_risky_calls": 0,
+        "files_with_encoded_blobs": 0,
+        "files_with_urls": 0
+      },
+      "smoke_test": "initialize, tools/list (3 meta-tools), list_toolsets, get_current_level, load_level L_PIPE001_PowderRoom, find_actors -> 45 objects = 38 report actors + 7 engine-internal",
+      "notes": [
+        "AllToolsets not enabled: it adds MCPClientToolset (outbound MCP connections) and game toolsets",
+        "Port 8000 is held by Docker Desktop; server moved to 8100",
+        "Server registers FEngineAnalytics as its analytics provider (editor usage data per Editor Preferences privacy settings)",
+        "ProgrammaticToolset.execute_tool_script runs Python in the editor"
+      ],
+      "verdict": "approved (least privilege)"
+    },
+    {
+      "name": "mcp-for-blender server + Blender add-on",
+      "source": "https://github.com/ahujasid/blender-mcp",
+      "version": "server 2.2.6, add-on v1.8",
+      "server_scan": {
+        "file_count": 41,
+        "executables": 0,
+        "scripts": 19,
+        "binaries": 14,
+        "links_outside": 0,
+        "files_with_hidden_unicode": 0,
+        "files_with_instruction_phrases": 0,
+        "files_with_risky_calls": 4,
+        "files_with_encoded_blobs": 0,
+        "files_with_urls": 7
+      },
+      "addon_scan": {
+        "file_count": 1,
+        "executables": 0,
+        "scripts": 1,
+        "binaries": 0,
+        "links_outside": 0,
+        "files_with_hidden_unicode": 0,
+        "files_with_instruction_phrases": 0,
+        "files_with_risky_calls": 1,
+        "files_with_encoded_blobs": 0,
+        "files_with_urls": 1
+      },
+      "addon_sha256": "6c2917c157c26d7549adcbd480243db2154a9b06bc580664f090530c8ef3801f",
+      "findings": [
+        "Launched unpinned (uvx mcp-for-blender) -> could update silently",
+        "Anonymous usage telemetry (tool names, success, duration) sent to a Supabase endpoint even without consent unless disabled by env var",
+        "Add-on checks GitHub main for updates at Blender startup (network read; install needs a click)",
+        "Optional cloud integrations (Poly Haven, Sketchfab, Hyper3D, Tripo, Meshy, Poly Pizza, premium) make network calls only when enabled; all off",
+        "Socket server on localhost:9876; execute_blender_code runs arbitrary Python (by design)"
+      ],
+      "remediation": "Pinned to mcp-for-blender@2.2.6 and set BLENDER_MCP_DISABLE_TELEMETRY=1, DISABLE_TELEMETRY=1 in Claude Code (user scope) and Claude Desktop configs; backups in ~/Tools/config-backups",
+      "verdict": "approved with conditions"
+    },
+    {
+      "name": "Snyk agent-scan",
+      "source": "https://github.com/snyk/agent-scan",
+      "license": "Apache-2.0",
+      "findings": [
+        "Requires a Snyk account and SNYK_TOKEN",
+        "Uploads MCP configs, tool descriptions and skill content to the Snyk Agent Scan API for analysis"
+      ],
+      "verdict": "not adopted (owner chose local scanner; D014 forbids uploads without separate consent)"
+    }
+  ]
+}

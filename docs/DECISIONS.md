@@ -84,6 +84,17 @@ Hidden services (conduit, pipe runs, reinforcement) stay out of scope. Positions
   - a formal re-review of the Blender MCP already in use;
   - an MCP/skill security scanner, provided its data handling is checked first and no private content leaves the machine without separate consent.
 
+## D015 — S01 tool configuration (owner approved, 2026-11-01, plan S01)
+
+The owner approved each install step after the reviews (evidence/tooling/2026-11-01-s01-tool-review.json).
+
+- **Unreal MCP:** the Unreal project enables only `ModelContextProtocol` and `EditorToolset`. `AllToolsets` is refused because it would add an outbound MCP client and game toolsets the build does not need. The server auto-starts on **127.0.0.1:8100**, since port 8000 belongs to Docker Desktop on this Mac. That setting is per user, in `Saved/Config`, not in Git.
+- **Claude Code:** connects through a local-scope `unreal-mcp` entry, with Epic's plugin installed at local scope. No `.mcp.json` is committed.
+- **Blender MCP:** pinned to `mcp-for-blender@2.2.6`, with its anonymous telemetry turned off in both the Claude Code and Claude Desktop configs.
+- **Scanning:** Snyk agent-scan is not adopted because it needs an account and uploads skill and tool text. The offline `scripts/scan_quarantine.py` is the standard scanner instead.
+
+Consequence: other machines need the same per-user steps (docs/TOOLING_SECURITY.md register, "Notes" column). Agents may now drive Unreal through MCP instead of screen control, under the safety notes in docs/BLENDER_TO_UNREAL.md.
+
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.

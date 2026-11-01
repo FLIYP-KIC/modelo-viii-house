@@ -73,16 +73,15 @@ Until now Unreal was driven by typing `py "<script>"` into the Output Log throug
    Record the verdict in the register.
 2. For approved items:
    - Install the Epic plugin with `/plugin install` from `claude-plugins-official`, pinned to the reviewed version.
-   - Enable ModelContextProtocol and AllToolsets in the project only (not engine-wide).
+   - Enable ModelContextProtocol and the specific toolset plugins needed (done: `EditorToolset` only; `AllToolsets` was refused, D015) in the project only, not engine-wide.
    - Start the server with `ModelContextProtocol.StartServer`.
-   - Generate the client config with `ModelContextProtocol.GenerateClientConfig ClaudeCode`.
-   - Keep the generated `.mcp.json` **out of Git**, since it is machine-specific.
+   - Connect Claude with a local-scope `claude mcp add` entry instead of a generated `.mcp.json` (done: `unreal-mcp` on 127.0.0.1:8100, D015). Never commit a `.mcp.json`.
 3. Smoke test: list the level actors over MCP and compare them with `pipe001_verify.py` output.
 4. Document safe use:
    - save and commit before MCP sessions;
    - never run with permission-skipping modes;
    - treat `execute_tool_script` as arbitrary code;
-   - the server listens on localhost:8000 and any local process can reach it.
+   - the server listens on localhost (port 8100 here) and any local process can reach it.
 5. Re-review the Blender MCP add-on already in use and record it, since it was installed before this policy existed.
 
 **Outputs:** updated register in docs/TOOLING_SECURITY.md; an operational note in docs/BLENDER_TO_UNREAL.md; a session record with scan output summaries.
@@ -92,6 +91,8 @@ Until now Unreal was driven by typing `py "<script>"` into the Output Log throug
 **Exit criteria:** each approved tool works in a smoke test, each rejected tool has a reason, and nothing unvetted is installed.
 
 **Agent setup:** strongest model for the code review part. Use Bash and the GitHub CLI for read-only review.
+
+**Result (2026-11-01):** done. See D015, the register in docs/TOOLING_SECURITY.md and evidence/tooling/2026-11-01-s01-tool-review.json.
 
 ---
 
@@ -127,7 +128,7 @@ Until now Unreal was driven by typing `py "<script>"` into the Output Log throug
 
 **Exit criteria:** an agent can clone the repository and, following docs/UNREAL_PROJECT.md, reach the same project state, either from Git or from the documented archive.
 
-**Agent setup:** default model; Unreal MCP if S01 approved it, otherwise console `py` scripts.
+**Agent setup:** default model. Use Unreal MCP (`unreal-mcp`, 127.0.0.1:8100; D015), keeping console `py` scripts as the fallback. Moving the project keeps `ModelVIII.uproject`'s plugin entries. Copy the per-user `Saved/Config/MacEditor/EditorPerProjectUserSettings.ini` MCP section if `Saved/` does not move.
 
 ---
 
