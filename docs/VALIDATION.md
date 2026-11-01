@@ -38,6 +38,17 @@ python3 scripts/run_fbx_export.py --spec exports/pipe001-powder-room/export-spec
 
 The runner opens the master in background Blender with automatic scripts disabled, exports the spec's selection and never saves the .blend. It writes the FBX and a record under exports/. Checks cover selection, curve-to-mesh conversion, the FBX unit factor (100 cm per unit), the 1 m reference measured inside the file, the FBX model list, re-import into an empty Blender file with bounds within 1 mm, and an unchanged input hash. A Blender re-import shows the file is self-consistent; it does not show how Unreal reads it. FBX files embed an export time, so each run changes the FBX hash; refresh the manifest after a deliberate re-export.
 
+## Unreal import checks
+
+Inside the Unreal Editor, in the Output Log with the Cmd box selected:
+
+```text
+py "<repo>/scripts/unreal/pipe001_import.py"
+py "<repo>/scripts/unreal/pipe001_verify.py"
+```
+
+The import script creates a new test level and refuses to run if it already exists; it imports without scaling or rotating. Run the verify script after the import notification finishes. It matches each mesh in the export record to exactly one actor (label compared ignoring case, spaces and punctuation). It compares world bounds against Blender's with Y negated and with Y kept, so the report shows which mapping Unreal used. It also checks the 1 m cube, the slab width and the powder toilet's facing. It writes work/unreal-pipe001-verify.json and saves nothing. Copy a passing report beside the export, as exports/pipe001-powder-room/unreal-import-check.json was. Bounds agreement proves placement and scale, not shading, materials, collision or reimport.
+
 ## Visual and source review
 
 After model edits, inspect affected plans/elevations and render before/after views. Check collisions, fixtures, door openings, stair headroom, glass and shadows. Regenerate clipped review scenes explicitly. Refresh the staged Blender file/video when affected. Store compact evidence and commands; leave frame sequences/cache output in work/.
