@@ -1,8 +1,8 @@
 """Read-only room audit. Run through run_room_audit.py, never save the input file.
 
 Measures the model against evidence/v3/room-expectations.json: distances between
-object faces, object extents and levels compared with drawing dimension strings,
-plus presence of elements the drawings show. Every check reports ok, wrong,
+object faces or centres, object extents and levels compared with drawing dimension
+strings, plus presence of elements the drawings show. Every check reports ok, wrong,
 missing or error; a finding is a result, not a script failure.
 """
 import argparse
@@ -60,7 +60,11 @@ def face(scene, depsgraph, name, side, axis):
     obj = scene.objects.get(name)
     if obj is None:
         raise KeyError(f"object not found: {name}")
+    if side not in ("min", "max", "center"):
+        raise ValueError(f"unknown face side: {side}")
     low, high = bounds(obj, depsgraph)
+    if side == "center":
+        return (low[AXES[axis]] + high[AXES[axis]]) / 2
     return (low if side == "min" else high)[AXES[axis]]
 
 
@@ -95,6 +99,8 @@ def run_check(scene, depsgraph, check, tolerance):
             expected = metres(check["expected"])
             actual = measure(scene, depsgraph, rule)
             delta = actual - expected
+            if "tolerance_m" in check:
+                tolerance = row["tolerance_m"] = check["tolerance_m"]
             row.update(expected_m=round(expected, 4), actual_m=round(actual, 4), actual_ft_in=feet_inches(actual),
                        delta_cm=round(delta * 100, 1), status="ok" if abs(delta) <= tolerance else "wrong")
     except (KeyError, ValueError) as error:
