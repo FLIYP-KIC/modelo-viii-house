@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-01 — plan S01: tool vetting and installation
+
+- Reviewed and installed least-privilege tooling (D015):
+  - **Epic plugin:** Epic's `unreal-engine-skills-for-claude-code` plugin v3.1.1, local scope; the installed files match the reviewed commit.
+  - **Unreal MCP:** the engine's `ModelContextProtocol` with `EditorToolset` only, auto-starting on 127.0.0.1:8100 (port 8000 is Docker's).
+  - **Smoke test:** an MCP read of the PIPE-001 level matched its import report.
+- Hardened the Blender MCP already in use: pinned to `mcp-for-blender@2.2.6` and turned off its anonymous usage telemetry.
+- Added `scripts/scan_quarantine.py`, an offline scanner for quarantined tools and downloads, and documented it in VALIDATION.md. Snyk agent-scan was not adopted because it uploads skill and tool text.
+- Recorded verdicts in the TOOLING_SECURITY.md register and evidence in `evidence/tooling/`, and added MCP safety rules to BLENDER_TO_UNREAL.md. No model, export or Unreal content changed.
+
 ## 2026-11-01 — plan S00: owner scope decisions
 
 - Recorded the owner's answers as D010–D014:
