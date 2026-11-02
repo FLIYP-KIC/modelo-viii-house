@@ -243,6 +243,11 @@
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"
     },
     {
+      "path": "evidence/unreal/2026-11-02-s02-pipe001-verify-after-move.json",
+      "bytes": 21214,
+      "sha256": "996b203ed1374dbe162b9f8bd0282b6d7c81af9606aecd9fba9e1363528068d5"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -368,9 +373,44 @@
       "sha256": "0efef1daa60d770d4b90cb9bfff726748586fbfec313fc0edb77c7bf1349e0df"
     },
     {
+      "path": "unreal/ModelVIII/Config/DefaultEditor.ini",
+      "bytes": 244,
+      "sha256": "df3879def817b111e4f5b4ab6865f34e1de2776af182648e9303131a252be062"
+    },
+    {
+      "path": "unreal/ModelVIII/Config/DefaultEditorPerProjectUserSettings.ini",
+      "bytes": 69,
+      "sha256": "2b0c1f9538a4bbbe6c3e691cd1efc7def3f4ddd9fbb600939eadc972c0d114e9"
+    },
+    {
+      "path": "unreal/ModelVIII/Config/DefaultEngine.ini",
+      "bytes": 3015,
+      "sha256": "e49467eadf64990b43dbdd5d37f1eb3456463b6e521c8cf84020465f23005fb9"
+    },
+    {
+      "path": "unreal/ModelVIII/Config/DefaultGame.ini",
+      "bytes": 305,
+      "sha256": "6a06e410b0ec9dc711bbd6c2caace6ddffd49104a2f47addeeae912ed6e2249a"
+    },
+    {
+      "path": "unreal/ModelVIII/Config/DefaultInput.ini",
+      "bytes": 9020,
+      "sha256": "cd187c381d03172b89624163c5b288e0320d5d4475c26d2ed4c01eb23896fc7c"
+    },
+    {
+      "path": "unreal/ModelVIII/ModelVIII.uproject",
+      "bytes": 393,
+      "sha256": "34a69d0a61bf864b6b612921aa7d709568553f7528ffb3083d8006906251caf8"
+    },
+    {
       "path": "unreal/README.md",
-      "bytes": 549,
-      "sha256": "e396c43a4b73fbd5554c80a558cc1c89fcab65382999c9ff6cd4025f5d6727e6"
+      "bytes": 631,
+      "sha256": "cb1db1141b644c2544bf88eecebf3b13cbe5715817e91f52d60a06cdfea7bc62"
+    },
+    {
+      "path": "unreal/archives.json",
+      "bytes": 710,
+      "sha256": "c0d718683c6ada09ad996779dfd20ac12089b7b8c149f997c336226304b6cead"
     }
   ]
 }

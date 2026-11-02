@@ -1,0 +1,19 @@
+{
+ "schema_version": 1,
+ "archives": [
+  {
+   "name": "ModelVIII-20261102T203038Z.zip",
+   "created_utc": "2026-11-02T20:30:38+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 77177881,
+   "sha256": "55cb2d25681be60b56cef1f11590a6e27b2d0218d250abf1d2e57da9117e5d4d",
+   "files": 594,
+   "tree_sha256": "ce6860f618738a08246481aa31402e824ee5cc92c4663d462155a212dac357c8",
+   "git_head": "6ac5263bebfc1972c3234d541b9546b483e76bc3",
+   "git_tree_had_changes": true,
+   "note": "S02 baseline: project moved to unreal/ModelVIII, First Person pack added, House folders created"
+  }
+ ]
+}

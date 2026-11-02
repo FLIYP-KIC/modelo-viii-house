@@ -1,0 +1,87 @@
+# Unreal project
+
+Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: where the project lives, its fixed settings, its folder layout, and how to rebuild it from Git and an archive. Decisions behind it: D008 (Mac rendering), D013 (storage and location), D015 (MCP), D018 (export format).
+
+## Location and contents
+
+- **Project:** [unreal/ModelVIII/ModelVIII.uproject](../unreal/ModelVIII/ModelVIII.uproject), Unreal Engine 5.8.4 (`EngineAssociation` 5.8), Blueprint-only.
+  - Started from the Third Person template; the First Person feature pack was added in S02 (`/Game/FirstPerson`, `/Game/Weapons`).
+  - Before S02 it sat at the repository root as `ModelVIII/`. It was moved whole, with the editor closed; asset references are project-relative.
+- **Plugins in the .uproject:** ModelingToolsEditorMode, GameplayStateTree, ModelContextProtocol and EditorToolset (D015). Template defaults and engine-enabled plugins come on top.
+  - S07b enabled USDImporter for its test only and removed it again.
+- **In Git (D013):** the `.uproject` and `Config/` only.
+- **Not in Git:**
+  - `Content/`: `.uasset` and `.umap` files are ignored, and `scripts/update_manifest.py` skips them;
+  - the generated folders `DerivedDataCache`, `Intermediate`, `Saved` and `Binaries`;
+  - hidden tool folders.
+
+  Content lives in the dated iCloud archives listed in [unreal/archives.json](../unreal/archives.json).
+- **Per user, not in Git:** `Saved/Config/MacEditor/EditorPerProjectUserSettings.ini` holds the MCP server's auto-start on port 8100 (D015). It moves with the folder. A new machine sets it up again, per TOOLING_SECURITY.md.
+
+## Settings fixed for the whole build
+
+| Setting | Value | Where | Note |
+| --- | --- | --- | --- |
+| Dynamic global illumination | Lumen (`r.DynamicGlobalIlluminationMethod=1`) | DefaultEngine.ini | template default; checked in the editor |
+| Reflections | Lumen (`r.ReflectionMethod=1`) | DefaultEngine.ini | template default |
+| Lumen ray tracing | software (`r.Lumen.HardwareRayTracing=False`) | DefaultEngine.ini | set in S02, per D008. `r.RayTracing=True` and ray-tracing proxies stay as the template set them; S09 checks whether turning them off saves memory on the 16 GB Mac |
+| Lumen detail tracing | `r.Lumen.TraceMeshSDFs=0` (global distance field only) | DefaultEngine.ini | template value; compare with 1 in the first lighting test (S09) |
+| Mesh distance fields | on (`r.GenerateMeshDistanceFields=True`) | DefaultEngine.ini | needed by software Lumen |
+| Virtual shadow maps | on (`r.Shadow.Virtual.Enable=1`) | DefaultEngine.ini | |
+| Static lighting | off (`r.AllowStaticLighting=False`) | DefaultEngine.ini | Lumen only |
+| Substrate materials | on (`r.Substrate=True`) | DefaultEngine.ini | template value; S10 builds materials for it |
+| Anti-aliasing | TSR (`r.AntiAliasingMethod` 4, engine default) | engine | the plan asks to test TAA against it; that is a lighting-stage test (S09) |
+| Auto exposure | **still on** (engine default) | engine | the plan's "manual exposure per post-process volume" moves to S09: turning auto exposure off now would render every existing level white until a volume sets exposure |
+| World units | centimetres | engine | Blender metres × 100, Y negated on import (PIPE-001, S07b) |
+| Nanite | per mesh: on for opaque architecture, off for glass and translucent meshes | import pipeline (S08) | not a project switch |
+| Startup and default maps | `/Game/ThirdPerson/Lvl_ThirdPerson` | DefaultEngine.ini | switch to the house level once it exists (S08) |
+| Android file server | off (`bEnablePlugin=False`, empty `SecurityToken`) | DefaultEngine.ini | set in S02: no Android target, and an empty token stops Unreal writing a fresh one into the committed config. An empty token means no authentication, so if the plugin is ever turned on, set a token locally and never commit it |
+
+## Content layout
+
+`/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` was created in S02.
+
+- **Maps:** `/Game/House/Maps` holds `L_PIPE001_PowderRoom`. The PIPE-001 assets are in `/Game/House/PowderRoom`.
+- **Tests:** S07b's test levels and assets are in `/Game/Tests/S07b`.
+- **Empty folders:** they are not in the archives, because a zip only carries files. They reappear as S08 imports into them.
+
+## Archive and restore (D013)
+
+```sh
+python3 scripts/archive_unreal.py --status      # is the project unchanged since the last archive?
+python3 scripts/archive_unreal.py --note "why"  # quit Unreal first; writes the zip and its record
+python3 scripts/archive_unreal.py --verify "<zip>"
+```
+
+- **Where:** archives go to `~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives/` (iCloud Drive), named `ModelVIII-<UTC time>.zip`.
+- **What:** each zip holds the `.uproject`, `Config/`, `Content/` and any `Plugins/`. Left out:
+  - the generated folders (DerivedDataCache, Intermediate, Saved, Binaries) at the top of the project or of a plugin;
+  - hidden files, and hidden top-level folders.
+
+  Folders with those names deeper inside `Content/` are kept. Symlinks are refused. Files over 2 GiB use ZIP64.
+- **Hashes:** each file is hashed as it is written, and the zip is read back before it is kept.
+  - The record's **tree hash** (every path with its file hash) is the portable check.
+  - The zip's own SHA-256 repeats only with the same Python and zlib.
+- **Record:** `unreal/archives.json` gives each archive's size, SHA-256, file count and tree hash. It also gives `git_head` and whether the working tree had changes, because an archive is usually made before its session's commit; the commit that adds the entry is the one to pair it with.
+- **After each archive:** run `python3 scripts/update_manifest.py`, then commit `unreal/archives.json` together with `assets/manifest.json`. Otherwise `check_project.py` reports the record as changed. The same applies whenever the editor rewrites a `Config/` file: those files are hash-registered on purpose, so a settings change is always a deliberate commit.
+- **When to archive:**
+  - after any session that changes Content;
+  - before a bulk change;
+  - before handing the project to another machine.
+- **Space:** check iCloud space now and then with `brctl quota`. On 2026-11-02 it showed about 1.79 TB free.
+
+**To rebuild the project from a fresh clone:**
+
+1. Get the latest archive named in `unreal/archives.json` from the owner's iCloud Drive. The owner shares it deliberately (D013).
+2. Run `python3 scripts/archive_unreal.py --restore "<zip>"`. It checks the zip against its record (a renamed copy is found by its hash). Then it unpacks `Content/` (and `Plugins/`) into a temporary folder and moves them into `unreal/ModelVIII/`, so a failed restore leaves nothing behind. It never overwrites, and it warns if the archived `.uproject` or `Config/` differ from the checkout, which means the archive is from another commit.
+3. Open `unreal/ModelVIII/ModelVIII.uproject` in UE 5.8.4.
+4. Optional: enable the MCP server per TOOLING_SECURITY.md.
+5. Open `/Game/House/Maps/L_PIPE001_PowderRoom` and run `py "<repo>/scripts/unreal/pipe001_verify.py"` in the Output Log (Cmd). It should pass 6 of 6.
+
+S02 tested this. The committed `.uproject` and `Config/`, plus the first archive restored into a scratch folder, gave a file tree identical to the working project. Empty folders are the exception: they are not archived.
+
+## Driving the editor
+
+- **MCP:** see BLENDER_TO_UNREAL.md, "Driving Unreal through MCP", for the rules. The server listens only once a project is open; the Project Browser alone has no server.
+- **Imports:** MCP cannot import files, because its `execute_tool_script` is sandboxed without the `unreal` module. Imports and other editor-Python scripts run as `py "<script>"` in the Output Log's Cmd box.
+- **Launching:** from a terminal, `open -a "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor.app" --args "$PWD/unreal/ModelVIII/ModelVIII.uproject"`.

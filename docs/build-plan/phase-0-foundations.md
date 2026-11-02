@@ -126,6 +126,17 @@ Until now Unreal was driven by typing `py "<script>"` into the Output Log throug
 
 **Verification:** `pipe001_verify.py` passes 6/6 from the new location. check_project passes. `git status` shows no generated Unreal folders.
 
+**Result, S02 (2026-11-02):** done.
+
+- **Move:** the project is at `unreal/ModelVIII/`. `pipe001_verify.py` passed 6/6 there, with all 30 meshes at the same bounds as the first import (`evidence/unreal/2026-11-02-s02-pipe001-verify-after-move.json`).
+- **First Person:** the pack is added (`/Game/FirstPerson`, `/Game/Weapons`).
+- **Settings:** checked in the editor and recorded in docs/UNREAL_PROJECT.md. Lumen GI and reflections run on software ray tracing (set explicitly), with distance fields, virtual shadow maps and TSR.
+  - **Deferred to S09:** auto exposure off, because with no post-process volumes yet every level would render white, and the TAA comparison.
+  - **Nanite:** per mesh, at import (S08).
+  - **Maps:** switched to the house level in S08.
+- **Folders:** the `/Game/House/…` layout is created.
+- **Storage:** without LFS (D013). Git tracks the `.uproject` and `Config/`; `scripts/archive_unreal.py` writes zips with a portable tree hash to iCloud Drive and records them in `unreal/archives.json`. The first archive restored to an identical file tree (empty folders are not archived). The Android file server's security token is kept out of the committed config.
+
 **Exit criteria:** an agent can clone the repository and, following docs/UNREAL_PROJECT.md, reach the same project state, either from Git or from the documented archive.
 
 **Agent setup:** default model. Use Unreal MCP (`unreal-mcp`, 127.0.0.1:8100; D015), keeping console `py` scripts as the fallback. Moving the project keeps `ModelVIII.uproject`'s plugin entries. Copy the per-user `Saved/Config/MacEditor/EditorPerProjectUserSettings.ini` MCP section if `Saved/` does not move.
