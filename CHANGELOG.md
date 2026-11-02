@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-01 — full-house build plan and tool security gate
+
+- Added docs/build-plan/: a 21-session plan (S00–S20) in five phases, taking the whole house from the Blender master to a realistic, cinematic, 1:1 Unreal presentation:
+  - foundations;
+  - plan accuracy, including the engineers' S/E/P sheets;
+  - full import;
+  - realism;
+  - walkthrough and cinematics.
+  Each session has a cold-start brief, tasks, outputs, verification, exit criteria and owner gates.
+- Added docs/TOOLING_SECURITY.md: review, quarantine, scan and register steps required before any skill, plugin, MCP server, add-on, tool or downloaded asset is used. Epic's official Unreal plugin for Claude Code is pre-reviewed; nothing was installed.
+- Recorded D009, plus pointers in AGENTS.md, STATUS, HANDOFF, BACKLOG and README. No model, export or Unreal content changed.
+
 ## 2026-11-01 — PIPE-001 first Unreal import
 
 - Added Unreal Editor Python scripts (`scripts/unreal/pipe001_import.py`, `pipe001_verify.py`) that import the powder room FBX into a new test level with Interchange and compare every mesh against the Blender export record.

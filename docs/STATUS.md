@@ -30,9 +30,13 @@ No .uproject is committed. UE 5.8.4 is installed on the owner's M4 Mac mini and 
 
 UE 5.8.4 imported the powder room FBX with Interchange scene import (`scripts/unreal/pipe001_import.py`) into a test level of the owner's local project. `scripts/unreal/pipe001_verify.py` passed 6 checks ([report](../exports/pipe001-powder-room/unreal-import-check.json)). All 30 meshes match their Blender bounds exactly once Y is negated, the cube is 100 cm, the slab 767.08 cm, and the powder toilet faces Unreal −Y (Blender +Y). Actor labels are sanitized object names, but static mesh assets take Blender mesh-data names such as `Cube_208`, which a reimport may not keep stable. The translucent glass landed on a Nanite mesh, which Nanite rejects, and 49 normal/tangent warnings were logged but not reviewed visually. On macOS, UE 5.8 needs full Xcode 26.1.1 plus the Metal toolchain even for Blueprint projects. The local project is `ModelVIII/` at the repository root (Third Person template), untracked; moving it under unreal/ is pending an owner decision. [Session](sessions/2026-11-01-claude-pipe001-unreal-import.md).
 
+## Full-house build plan
+
+A 21-session plan to bring the whole house into Unreal as a realistic, cinematic, 1:1 model of the architect's and engineers' drawings is in [docs/build-plan/](build-plan/README.md) (D009). It is proposed: session S00 records the owner's scope decisions first. The plan separates accuracy (tolerances, scripted checks) from realism (owner-reviewed looks). The engineers' S, E and P sheets, unused so far, enter through S04/S05. No new tool or downloaded asset is used until it passes [TOOLING_SECURITY.md](TOOLING_SECURITY.md). Epic's official Claude Code plugin for Unreal, and the engine's matching MCP server, are pre-reviewed but not installed.
+
 ## Next milestone
 
-Settle the Unreal project location/template, stabilize exported mesh names, then demonstrate a Blender edit → FBX reimport cycle and door collision for the powder room. Then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan session S00 (owner decisions), then S01–S03: tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

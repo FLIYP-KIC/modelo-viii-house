@@ -1,0 +1,165 @@
+# Full-house build plan: Blender master → realistic cinematic Unreal house
+
+Status: **proposed 2026-11-01**, awaiting owner review of session S00. Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
+
+## Goal
+
+Bring the complete Modelo VIII house into Unreal Engine 5.8 at true 1:1 scale, matching the architect's and engineers' drawings. Present it as a convincing, physically lit, furnished house with:
+
+- a cinematic video;
+- a first-person walkthrough;
+- a set of stills.
+
+Two kinds of quality are tracked separately and must never be confused:
+
+| Quality | What it means | How it is proven |
+| --- | --- | --- |
+| **Accuracy (1:1)** | Every visible element is where the drawings put it, at the drawn size, within the tolerances below. Conflicts are recorded, not hidden. | Scripted dimension checks against the drawings and the Blender master; per-session evidence files |
+| **Realism (cinematic)** | Materials, light, context and camera work read as a real built house. | Owner review of stills and video against REALISM_BRIEF.md; visual QA checklist |
+
+A beautiful render is not evidence of accuracy. An accurate model is not evidence of realism.
+
+### Accuracy tolerances
+
+| Element | Tolerance vs drawing | Notes |
+| --- | --- | --- |
+| Overall slab, floor and roof datums | ±0.5 cm | Already regression-checked (767.08 cm, 259.08 cm, 515.62 cm) |
+| Walls, openings, stairs, fixed fixtures | ±1 cm where the drawing gives a dimension | Unannotated positions are scaled from the drawing at 18 PDF pt/ft (D002) and labelled `scaled` |
+| Fixture facing | Exact direction per room (D003) | Checked from geometry, not names |
+| Light fixtures and plumbing points | Position ±5 cm from E/P sheets | Those sheets are diagrammatic; label them `per E-x` or `per P-x` |
+| Blender → Unreal transfer | ±0.5 cm per mesh bound | `scripts/unreal/pipe001_verify.py`, generalized in S08 |
+| Virtual staging (furniture, decor, plants) | Not an accuracy claim | Always labelled `staging` |
+
+## Starting point (verified 2026-11-01)
+
+- Blender master `assets/models/Modelo-VIII-reviewed-v2.blend`, scene `Modelo VIII - Architectural Model`:
+  - 445 objects: 427 meshes, 8 curves, 4 empties, 4 cameras and 2 lights.
+  - About 40,100 evaluated triangles; 268 meshes carry Bevel modifiers.
+  - 15 simple materials and no image textures.
+  - 77 meshes have no UV map.
+  - 381 meshes have a mesh-data name that differs from their object name, which Unreal would turn into unstable asset names.
+  - Ten numbered collections from `01 Ground floor - slab and exterior walls` to `10 Presentation - ground and cameras`.
+- Drawing PDF, 19 pages. Sheet labels found in its text: A-1…A-7 (architecture), S-1…S-4 (structural), E-1…E-3 (electrical and low voltage) and P-1…P-9 (plumbing; some labels may be cross-references). Titles include roof drainage, tile selection and planting. Only the A sheets have been used so far.
+- PIPE-001: the powder room imports into UE 5.8.4 with exact bounds, 100 cm per metre and the expected Y flip (`exports/pipe001-powder-room/unreal-import-check.json`). Reimport is not yet proven.
+- Hardware: M4 Mac mini, 16 GB (Epic's minimum; 32 GB recommended), macOS 26.5.2, UE 5.8.4, Xcode 26.1.1 and Metal toolchain, Blender 5.2.3 LTS.
+- Unreal project: local `ModelVIII/` at the repository root, Third Person template, untracked.
+
+## Phases and sessions
+
+A **session** is one agent work period that ends in a reviewable pull request with the four handoff records (AGENTS.md). Each session file entry is self-contained: an agent can start it cold from the brief.
+
+| # | Session | Phase | Depends on | Owner gate | Size | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| S00 | Owner decisions and scope lock | [0 Foundations](phase-0-foundations.md) | — | **Yes** | S | proposed |
+| S01 | Tool vetting and installation | 0 | S00 | Install approval | M | proposed |
+| S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged | — | M | proposed |
+| S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | proposed |
+| S04 | Drawing register and RFI list | [1 Accuracy](phase-1-accuracy.md) | S00 | Architect answers (async) | M | proposed |
+| S05 | Room-by-room accuracy audit | 1 | S04 | — | L | proposed |
+| S06 | Blender v3 corrections and engineer-sheet elements | 1 | S05, RFI answers where needed | Review of changes | L | proposed |
+| S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06 (or S05 if no corrections) | — | M | proposed |
+| S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07 | — | L | proposed |
+| S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | proposed |
+| S10 | Look-dev foundation (render settings, master materials, texture sourcing) | [3 Realism](phase-3-realism.md) | S08, S01 | — | L | proposed |
+| S11 | Living/kitchen reference room (LOOK-001) | 3 | S10 | **Look approval** | L | proposed |
+| S12 | Interior rollout (bathrooms, bedrooms, stairs, laundry) | 3 | S11 | — | L | proposed |
+| S13 | Exterior envelope (facade, roof, glazing, carport) | 3 | S11 | — | L | proposed |
+| S14 | Lighting design (sun/sky, E-sheet fixtures, exposure) | 3 | S12, S13 | Lighting review | M | proposed |
+| S15 | Site and landscape | 3 | S13 | — | M | proposed |
+| S16 | Furnishing and virtual staging | 3 | S12 | Staging approval | L | proposed |
+| S17 | Interactive walkthrough (TOUR-001) | [4 Cinematic](phase-4-cinematic.md) | S14, S16 | — | M | proposed |
+| S18 | Shot list and storyboard | 4 | S14, S15, S16 | **Storyboard approval** | S | proposed |
+| S19 | Sequencer and Movie Render Queue production (TOUR-002) | 4 | S18 | Cut review | L | proposed |
+| S20 | Final QA, delivery and handover | 4 | S17, S19 | **Acceptance** | M | proposed |
+
+Size is a rough complexity guide (S ≈ one short session, L may need splitting under the mutation rules below), not a time promise.
+
+### Dependency graph and parallel work
+
+```mermaid
+flowchart LR
+  S00 --> S01 --> S02 --> S03 --> S08
+  S00 --> S04 --> S05 --> S06 --> S07 --> S08
+  S08 --> S09
+  S08 --> S10
+  S01 --> S10
+  S10 --> S11
+  S11 --> S12
+  S11 --> S13
+  S12 --> S14
+  S13 --> S14
+  S13 --> S15
+  S12 --> S16
+  S14 --> S17
+  S16 --> S17
+  S14 --> S18
+  S15 --> S18
+  S16 --> S18
+  S18 --> S19
+  S17 --> S20
+  S19 --> S20
+```
+
+Parallel tracks are safe only when they touch different files:
+
+- **Tooling (S01–S03)** and **drawing review (S04–S05)** share no files.
+- **S12** and **S13** can overlap only if they use separate sub-levels or level instances. Two agents must never write the same .umap, .uasset or .blend at once (AGENTS.md, docs/WORK_IN_PROGRESS.md).
+
+## Main risks
+
+| Risk | Effect | Mitigation |
+| --- | --- | --- |
+| 16 GB unified memory (Epic minimum; 32 GB recommended) | Editor slowdowns or crashes once textures, foliage and furniture load; slow final renders | 2K textures by default, sub-levels, measure memory and fps each realism session; S00 decides whether a bigger machine or render service is allowed |
+| macOS 26 is newer than the newest macOS Epic lists for 5.8 (Sequoia 15 at last check) | Unsupported-OS bugs | Keep UE pinned at 5.8.4, record any OS-specific bug with its workaround, and avoid OS upgrades mid-build without a test |
+| UE 5.8 is reported as the last 5.x release before UE 6 | Upgrade pressure mid-project | Pin the version in project.json; upgrade only as a planned, tested session |
+| Experimental features on Mac (MCP server, hardware RT, MegaLights) | Breakage between versions | Use software Lumen (D008); keep a fallback to console `py` scripts if MCP fails |
+| Drawing conflicts (DRAW-001..004 and new RFIs) | The "1:1" claim cannot be complete while they are open | Label `provisional`, keep RFIs open and visible; never resolve them silently |
+| Asset licences (Megascans mostly paid after 2024) | Legal exposure or surprise cost | Register every asset; CC0 first; paid items only with S00 budget approval |
+| Third-party tool compromise | Data or credential loss | docs/TOOLING_SECURITY.md before every install; pinned versions; re-review on update |
+| Two agents editing one binary | Lost work (binaries cannot be merged) | docs/WORK_IN_PROGRESS.md claims; separate sub-levels for parallel sessions |
+| Unreal content size vs Git | Repository bloat or lost work | STORE-001 decided in S00 before any .uasset is shared |
+
+## Invariants: check at the end of every session
+
+1. `python3 scripts/check_project.py` passes, and so does the PR continuity check (`--base origin/main --head HEAD`).
+2. The v2 master and any earlier revision are never edited in place. Geometry changes go into a new revision file named in project.json.
+3. Blender owns geometry (D004). No architectural geometry is created or reshaped in Unreal. Staging props and landscape are the exception.
+4. 1 m = 100 cm, slab 767.08 cm, datums 0 / 259.08 / 515.62 cm, toilet facings per MODEL_REFERENCE.md. Unreal shows Blender +Y as −Y.
+5. Every external tool, plugin, skill or asset passed docs/TOOLING_SECURITY.md and is in its register before use.
+6. No secrets, tokens or machine MCP configs in Git. Unreal generated folders stay ignored.
+7. STATUS, HANDOFF, CHANGELOG and a dated session record are updated, and this plan's tracker row is updated.
+8. Claims use the AGENTS.md labels: `verified against source`, `owner confirmed`, `provisional`, `inferred`, `not checked`, `blocked`.
+
+## How an agent picks up a session
+
+1. Follow AGENTS.md "Start every work session". Then open this file and the phase file for the session.
+2. Confirm every "Depends on" session is `done` in the tracker and its PR is merged. If not, stop and report.
+3. Claim binaries in docs/WORK_IN_PROGRESS.md and create branch `agent/<agent>-<sNN-short-task>-<date>`.
+4. Work only the session's tasks. List anything else as a follow-up in the session record.
+5. Meet the exit criteria, run the invariants and set the tracker status to `done` (or `blocked` with a reason). Open the PR.
+
+## Changing this plan
+
+The plan will change as evidence arrives. Allowed changes:
+
+- **Split** a session into `S12a`/`S12b`.
+- **Insert** a session (`S08.5`).
+- **Skip** a session, with the reason.
+- **Reorder** sessions, keeping dependencies true.
+- **Abandon** a session, with the reason.
+
+Record every change in the log below, and in docs/DECISIONS.md when it changes scope, deliverables or quality bars. Never delete a session row; mark it `skipped` or `abandoned`.
+
+| Date | Change | Reason | By |
+| --- | --- | --- | --- |
+| 2026-11-01 | Plan created | Owner request for a complete, multi-agent build plan | Claude Code |
+
+## Related documents
+
+- [Tool and download security](../TOOLING_SECURITY.md)
+- [Blender → Unreal guide](../BLENDER_TO_UNREAL.md)
+- [Realism brief](../REALISM_BRIEF.md)
+- [Model reference](../MODEL_REFERENCE.md)
+- [Validation](../VALIDATION.md)
+- [Backlog](../BACKLOG.md)
+- [Decisions](../DECISIONS.md)
