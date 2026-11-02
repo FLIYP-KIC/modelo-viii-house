@@ -30,6 +30,19 @@ The runner discovers Blender from BLENDER_BIN, PATH, or the normal macOS applica
 
 Checks compare evaluated slab geometry, intended WC vectors AND actual tank-to-bowl mesh centres, primary basin presence, D/E/F glass panel counts and external image/linked-library availability. It records scenes, object counts and the input file hash. Missing dependencies fail the audit. These checks deliberately cover prior regression points; they do not prove all rooms or fixture products match drawings. A changed design may legitimately require an updated expected value, supported by a source reference and decision.
 
+## Room audit (drawing dimensions)
+
+```sh
+python3 scripts/run_room_audit.py
+python3 scripts/run_room_audit.py --model <revision.blend> --output work/room-audit-<rev>.json
+```
+
+This compares the model with dimension strings and element presence from the drawings, using the checks in `evidence/v3/room-expectations.json`. Each check names the cited sheet and PDF page and the model faces measured, using object bounds along X, Y or Z. Tolerance is ±1 cm.
+
+- **Statuses:** `ok`, `wrong`, `missing` and `error`. Findings are results, not script failures. The launcher exits non-zero only if the audit could not run or an object named in the spec is missing.
+- **Safety:** it opens the model in background Blender with auto-run scripts disabled and never saves it.
+- **Limits:** a passing row means the model matches that dimension string; it says nothing about rooms or elements the spec does not cover. The spec's `not_checked` list states the gaps. On 2026-11-01 the v2 master gave 95 ok, 8 wrong and 14 missing (docs/ACCURACY_FINDINGS.md).
+
 ## FBX export checks
 
 ```sh

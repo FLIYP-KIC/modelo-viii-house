@@ -66,15 +66,33 @@ All 19 pages are indexed in [DRAWING_REGISTER.md](DRAWING_REGISTER.md):
 - a possible motorised carport door (RFI-006);
 - no light-fixture schedule (RFI-007);
 - solar water heater and A/C condensers on the roof (RFI-010);
-- the A/C units: the owner chose to model them as generic units (D017).
+- the A/C units: the owner chose to model them as generic units (D017);
+- RFI-011 (added in S05): A-1 draws ten type-6 doors against nine in the schedule, and door 5 is unlocated.
 
 The owner also answered the other owner questions in D017: a generic Puerto Rico site, N.I.C. appliances shown as staging, and the A-6 finish schedule followed.
 
 DRAW-002 and DRAW-004 are now quantified.
 
+## Accuracy audit (S05 part a, done 2026-11-01)
+
+`scripts/run_room_audit.py` compared the unchanged v2 master with 117 drawing checks: 95 ok, 8 wrong, 14 missing ([findings](ACCURACY_FINDINGS.md)).
+
+- **Matches:** room sizes on both floors, every facade segment and window opening, and all levels.
+- **Wrong:**
+  - the kitchen return wall is 6" where A-1 draws 4" (kitchen 2" narrow);
+  - the storage closet and carport right bay are 1'-0" off (carport right bay 20'-0" against 21'-0");
+  - the front piers are 12" deep against 10";
+  - the display grade is 3/4" low.
+- **Missing:**
+  - the Bedroom 2 and master WC door leaves;
+  - the water heater;
+  - all E/P/M and roof-drain elements, plus the microwave and oven.
+
+The fixes go to S06; the remaining detail checks go to S05b.
+
 ## Next milestone
 
-Plan sessions S02–S03 and S05 (S00, S01 and S04 are done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02–S03 and S05b (S00, S01, S04 and S05a are done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

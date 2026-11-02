@@ -97,6 +97,42 @@ Read the [plan overview](README.md) first. This phase makes the Blender master a
 
 **Agent setup:** strongest model for interpreting the drawings; Blender background runs.
 
+**Result (2026-11-01), part a:** done.
+
+- **Tools:** `scripts/room_audit.py`, run through `scripts/run_room_audit.py`, with 117 checks in `evidence/v3/room-expectations.json`.
+- **Outcome:** 95 ok, 8 wrong (6 issues) and 14 missing (12 E/P/M, roof or appliance items, plus 2 door leaves). Details are in docs/ACCURACY_FINDINGS.md and `evidence/v3/room-audit-v2.json`.
+- **Remaining work:** moved to S05b.
+
+---
+
+## S05b: Room audit, part b
+
+**Goal:** finish the audit items that need detail-sheet reading. They are listed in the spec's `not_checked` and in docs/ACCURACY_FINDINGS.md.
+
+**Depends on:** S05 (part a).
+
+**Context brief:** the checker, the spec format and the A-1 coverage already exist.
+
+- **Render tools:** `scripts/render_pdf_region.swift` renders any sheet rectangle at high resolution. Use 3 px/pt; the A-1 plans sit at PDF x 470–1080 (ground) and 1200–1800 (upper).
+- **Coordinate mapping:** `assets/plans/plan-vectors.json` holds A-1 vectors in pdfplumber top-origin coordinates. Map ground-floor points with `x_m = (x − 555.2) / 18 × 0.3048` and `y_m = (1186.76 − top) / 18 × 0.3048`; the upper floor uses x origin 1290.92.
+
+**Tasks:**
+
+1. Add checks for:
+   - the master bedroom depth;
+   - the A-5 cabinet, counter, fixture and backsplash positions;
+   - A-3/A-4 window heads and parapet steps;
+   - visible beam soffits and columns (S-1…S-3);
+   - the side facades against the A-3 corner options (RFI-005).
+2. Tabulate the E/P/M element positions and per-room counts from E-1, E-2, P-1, M-1 and A-2, for S06 to place. Use the `per <sheet>` label and the ±5 cm tolerance.
+3. Re-run the audit on v2 and append the results to docs/ACCURACY_FINDINGS.md.
+
+**Outputs:** an extended spec, `evidence/v3/room-audit-v2.json` refreshed, `evidence/v3/element-positions.json`, and updated findings.
+
+**Exit criteria:** `not_checked` is empty, or each remaining item has a reason. S06 has a complete fix list.
+
+**Agent setup:** strongest model; Blender in the background.
+
 ---
 
 ## S06: Blender v3 corrections and engineer-sheet elements
