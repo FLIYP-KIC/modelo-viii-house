@@ -95,6 +95,24 @@ The owner approved each install step after the reviews (evidence/tooling/2026-11
 
 Consequence: other machines need the same per-user steps (docs/TOOLING_SECURITY.md register, "Notes" column). Agents may now drive Unreal through MCP instead of screen control, under the safety notes in docs/BLENDER_TO_UNREAL.md.
 
+## D016 — clarification of D012's finish source (S04 finding, 2026-11-01; owner confirmed the same day, OQ-4)
+
+D012 says to use "the drawing set's tile-selection sheet". The full read in S04 found no such sheet. The drawings instead give:
+
+- the **A-6 finish schedule** (PDF page 7): material types per room. Ceramic tile floors with 3" tile bases, mosaic at showers, shower walls tiled to 8'-0", polished concrete in the carport and storage, smooth cement plaster with white matte paint on walls and ceilings. No products are named.
+- a **"tile selected by developer"** note for the front facade's upper volume (A-3, PDF page 4).
+
+Until the owner answers OQ-4, the build reads D012 as: use the A-6 finish schedule's material types and the A-3 facade-tile note where the drawings specify them, and propose products, labelled `proposed`, everywhere else. This changes no owner choice; it corrects the description of the source. See docs/DRAWING_REGISTER.md and docs/RFI.md (RFI-008, RFI-009).
+
+## D017 — owner answers to the S04 questions (owner confirmed, 2026-11-01)
+
+- **OQ-1, A/C:** model the visible A/C equipment from M-1 (PDF page 12) as correctly sized generic units, labelled `per M-1, generic`. That covers wall-mounted air-handler heads in the living area and bedrooms, and roof condensing units with exposed conduit. This extends D011's visible-elements scope to the mechanical sheet.
+- **OQ-2, site:** the illustrative site (D012) is a **generic Puerto Rico setting**, not modelled on the Montecentro location in the title blocks. Ground is set at −0'-8" below the first floor per A-3. Sun direction and terrain remain illustrative, and SITE-001 stays open for real lot data.
+- **OQ-3, appliances:** show the N.I.C. appliances at their drawn positions as generic models labelled `staging`: cooktop, microwave, convection oven, refrigerator, washer and dryer.
+- **OQ-4, finishes:** follow the A-6 finish schedule's material types (D016 confirmed). Specific tiles and colours are proposed for owner approval, starting with the S11 reference room.
+
+The architect RFIs (RFI-001…010) remain open with their stated defaults.
+
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.

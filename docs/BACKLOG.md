@@ -6,14 +6,14 @@ Statuses describe repository evidence, not assumptions about software installed 
 | --- | --- | --- | --- |
 | PIPE-001 | In progress | Confirm tools; one-room FBX import and reimport | Blender side done 2026-10-30. First UE 5.8.4 import done 2026-11-01: 1 m → 100 cm, slab 767.08 cm, Y flip and toilet facing confirmed, name mapping recorded (exports/pipe001-powder-room/unreal-import-check.json). Project move to unreal/ModelVIII + First Person decided (D013), done in S02. Remaining: stable mesh asset names, normals/glass review, door collision and an actual edit → reimport cycle |
 | PLAN-001 | Accepted | Full-house build plan (docs/build-plan/) | S00 done 2026-11-01 (D010–D014); tracker rows updated as sessions finish |
-| DRAW-005 | Planned | Engineers' sheets not yet used (S-1…S-4, E-1…E-3, P sheets) | Drawing register and RFI list (plan S04), room audit (S05) |
+| DRAW-005 | Indexed 2026-11-01 | Engineers' sheets not yet used: S-1…S-4, E-1…E-3, P-1…P-3, M-1 | DRAWING_REGISTER.md lists their visible elements; RFI-006/007/010 and OQ-1 open; positions measured in the S05 room audit |
 | TOOL-001 | Done 2026-11-01 (D015) | Vet and install AI/Unreal tooling (Epic Unreal plugin + engine MCP, re-review Blender MCP, scanner) | Verdicts in TOOLING_SECURITY.md; evidence/tooling/2026-11-01-s01-tool-review.json; MCP smoke test matched the PIPE-001 report |
 | LOOK-001 | Planned | Living/kitchen realism reference | Owner-visible comparison with PBR finishes, edge detail, realistic lighting and recorded performance |
-| DRAW-001 | Unresolved | Door rough-opening vs leaf sizes | Reconcile A-6 (PDF 7), especially doors 1 and 4, against A-1 and details; no invented resolution |
-| DRAW-002 | Unresolved | Stair rise annotations vs floor-to-floor | Review A-7 and sections; current 15 equal risers reach 8 ft 6 in; guard/underside/headroom remain schematic |
-| DRAW-003 | Unresolved | Front glazing heads and roof/slab junction | Reconcile A-3/A-4 elevations/sections; preserve current uncertainty |
-| DRAW-004 | Unresolved | Printed area totals disagree | A-1 2,319.87 sq ft vs key-plan 2,313.72 sq ft; square-metre figures also suspect; do not certify quantities |
-| SITE-001 | Illustrative (D012) | Actual location, north, boundaries, terrain | Build proceeds with a labelled illustrative site; replace it if the owner later supplies an address/survey |
+| DRAW-001 | Unresolved (RFI-001) | Door rough-opening vs leaf sizes | Reconcile A-6 (PDF 7), especially doors 1 and 4, against A-1 and details; no invented resolution |
+| DRAW-002 | Unresolved (RFI-002: 15 × 6 7/8" = 8'-7 1/8" vs 8'-6") | Stair rise annotations vs floor-to-floor | Review A-7 and sections; current 15 equal risers reach 8 ft 6 in; guard/underside/headroom remain schematic |
+| DRAW-003 | Unresolved (RFI-003) | Front glazing heads and roof/slab junction | Reconcile A-3/A-4 elevations/sections; preserve current uncertainty |
+| DRAW-004 | Unresolved (RFI-004: the m² column uses ×0.3048; correct total 215.52 m²) | Printed area totals disagree | A-1 2,319.87 sq ft vs key-plan 2,313.72 sq ft; square-metre figures also suspect; do not certify quantities |
+| SITE-001 | Illustrative, generic PR (D012, D017) | Actual location, north, boundaries, terrain | Build proceeds with a labelled generic Puerto Rico site, ground −0'-8" per A-3; replace it if the owner later supplies an address/survey |
 | FIN-001 | Approach decided (D012) | Final finishes, appliance and fixture products | Tile-selection sheet where specified, otherwise `proposed` finishes for owner approval (first: S11); record actual product picks as they arrive |
 | DETAIL-001 | Planned | Cabinet uppers, roof drainage/weatherproofing, guards | Source/detail review and modeled scope with explicit exclusions |
 | TOUR-001 | Planned | Continuous interactive walkthrough | Player start, suitable eye height, openings/stairs collision test, reachable rooms |

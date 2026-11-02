@@ -1,0 +1,34 @@
+# Requests for information (RFI) and owner questions
+
+Compiled in plan session S04 on 2026-11-01 from docs/DRAWING_REGISTER.md. Sheet references give the sheet ID and the 1-based PDF page.
+
+- **RFIs** go to the architect or engineer of record (Lopez Engineering Group) through the owner.
+- **Owner questions (OQ)** are the owner's to decide.
+
+Until an item is answered, the build uses the stated default, labelled `provisional` in the model and docs. Never resolve one silently: record the answer with its date and source here and in docs/DECISIONS.md or docs/BACKLOG.md.
+
+Status values: `open`, `answered (date, by)`, `withdrawn`.
+
+## RFIs for the architect or engineer
+
+| ID | Sheets (PDF page) | Question | Values found | Default until answered | Affects | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| RFI-001 (DRAW-001) | A-6 (7), A-1 (2) | Door 1 and door 4 sizes are larger than their rough openings. Which governs? | Door 1: rough opening 3'-3" × 8'-0", door 3'-6" × 7'-10" (bronze aluminium glass door). Door 4: rough opening 3'-0" × 8'-0", door 3'-2" × 8'-0" (solid wood **sliding** door, so overlap may be intended) | Model the rough opening from A-1 and fit the leaf to it; record the leaf size as provisional | S05, S06, S13 | open |
+| RFI-002 (DRAW-002) | A-7 (8), A-4 (5) | The stair risers do not add up to the floor-to-floor height. Is the riser 6 13/16" (102 ÷ 15), or does the floor-to-floor or the riser count change? | 15 risers × 6 7/8" = 8'-7 1/8"; floor-to-floor = 8'-0" + 6" slab = 8'-6" (102"), so 1 1/8" over | Keep 15 equal risers fitted to 8'-6" (6.8"), as in v2 | S05, S06, S17 | open |
+| RFI-003 (DRAW-003) | A-3 (4), A-4 (5) | Front glazing head heights and the roof/slab junction at the front facade are not consistent between elevation and section. | See BACKLOG DRAW-003; values to be tabled in S05 | Keep the v2 geometry and mark the junction provisional | S05, S06, S13 | open |
+| RFI-004 (DRAW-004) | A-1 (2) | The occupational-area table converts square feet with 0.3048, the linear foot-to-metre factor. Please confirm the intended areas. | Square feet sum correctly (2,319.87). The listed m² equal sq ft × 0.3048, e.g. 739.45 sq ft → 225.38 "m²"; the correct value is 68.70 m². Correct total: 215.52 m², not 707.10. A key-plan figure of 2,313.72 sq ft also disagrees (BACKLOG) | Do not use area totals to scale anything (D002); quote areas only in sq ft, as provisional | S20 (reporting only) | open |
+| RFI-005 | A-3 (4) | The side elevations are drawn only as "Right corner option" and "Left corner option". Which applies to this house, and what is the side wall of a non-corner (interior) lot? | The options differ in window count and placement on the side facades | Keep the v2 side facades. S05 records which option they match; label the side windows provisional | S05, S06, S13 | open |
+| RFI-006 | A-1 (2), A-3 (4), E-1 (13), T-1 (1) | Is the carport closed by a motorised door or gate? If so, what type and size? | A-1 draws an open carport, 20'-0" × 21'-0". The A-3 front elevation shows a panel with an operating arrow across the carport opening. E-1 note A asks for the "carport motor junction box" location. The T-1 marketing rendering shows a glass sectional garage door | Open carport per A-1; motor junction box modelled; door omitted and noted | S05, S13 | open |
+| RFI-007 | E-1 (13), E-2 (14), E-3 (15) | There is no light-fixture schedule. Please give fixture types (recessed, surface, pendant, wall), lamp output and colour temperature, and exterior fixture types. | E-1 gives outlet locations only (ceiling, wall, exterior). Note E: bathroom wall lights above 6'-0" AFF | `proposed` fixture types per room at E-1 positions (S14), e.g. 3000 K interiors; label proposed | S06, S14 | open |
+| RFI-008 | A-3 (4) | The front upper volume is "tile selected by developer". Which tile (product, size, colour, joint)? | The facade hatch shows the area only | `proposed` facade tile matched to the T-1 rendering's look; label proposed | S13 | open |
+| RFI-009 | A-6 (7) | The finish schedule names materials but not products ("contractor shall submit for arch. approval"). Which floor tile, shower mosaic and wall tile, and which polished-concrete finish? | Ceramic tile floors and 3" bases; mosaic at showers; shower walls tiled to 8'-0"; polished concrete in the carport and storage; walls and ceilings in smooth plaster with white matte paint | Use these material types with `proposed` products (S10–S12) | S10–S13 | open |
+| RFI-010 | P-1 (9), A-2 (3), M-1 (12) | Where on the roof are the solar water heater (collector and tank) and the A/C condensing units placed, and what size are they? | P-1 runs a ½" cold-water line "up to roof for solar water heater connection". M-1 shows the condensing units on the roof plan, but no unit sizes. Neither appears on A-2 | Place `proposed` equipment clear of the roof drains and swales; label proposed | S06, S13, S15 | open |
+
+## Questions for the owner
+
+| ID | Question | Context | Default until answered | Status |
+| --- | --- | --- | --- | --- |
+| OQ-1 | Should the visible A/C equipment from M-1 be modelled? That means wall-mounted air-handler heads in the living area and bedrooms, and roof condensing units with exposed conduit. | D011 covers the E, P and S sheets; M-1 (mechanical) was not on the list. The units are marked N.I.C. (supplied outside the construction contract) but would be visible in the finished house | Model them as simple generic units, labelled `per M-1, generic` | answered 2026-11-01, owner: **yes, generic units** (D017) |
+| OQ-2 | Is the house shown on its Montecentro lot, or on another lot (the PDF filename says Santa Isabel)? | The title blocks place the project at Carr. 859 Km 1.0, Bo. Trujillo Bajo, Carolina (Montecentro, 54 units, APM Homes). D012 chose an illustrative site; A-3 sets ground level at −0'-8" below the first floor | Illustrative site (D012), with ground at −0'-8" per A-3 | answered 2026-11-01, owner: **a generic Puerto Rico setting**, not modelled on Montecentro (D017) |
+| OQ-3 | Should appliances marked N.I.C. be shown: cooktop, microwave, convection oven, refrigerator, washer, dryer? | A-1, A-5 and P-1 draw them but mark them not in contract | Show generic appliances at the drawn positions, labelled `staging` | answered 2026-11-01, owner: **show them** (D017) |
+| OQ-4 | Should the plan follow the A-6 finish schedule (ceramic tile and white matte paint throughout) even where it differs from the D012 wording? | D012 said "tile-selection sheet". No such sheet exists: the set has the A-6 finish schedule plus a "tile selected by developer" note | Follow the A-6 finish schedule's material types; see the D016 clarification | answered 2026-11-01, owner: **follow the schedule**, with proposed products for approval (D016 confirmed, D017) |

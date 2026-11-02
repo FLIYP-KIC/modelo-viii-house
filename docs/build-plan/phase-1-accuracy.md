@@ -25,7 +25,7 @@ Read the [plan overview](README.md) first. This phase makes the Blender master a
 **Tasks:**
 
 1. Render each PDF page to an image under ignored `work/` and identify its sheet ID, title and scale.
-   - Blender is installed and has no PDF library. Use a vetted renderer (S01) or the PDF itself through an agent with PDF reading.
+   - Done in S04 with `swift scripts/render_pdf_pages.swift <pdf> work/drawings 2400`, which uses macOS's built-in PDFKit, so nothing is downloaded.
 2. Write docs/DRAWING_REGISTER.md, one row per page. Columns:
    - PDF page;
    - sheet ID;

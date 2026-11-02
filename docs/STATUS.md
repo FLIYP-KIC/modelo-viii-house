@@ -52,9 +52,29 @@ Approved tools after review (D015, register in TOOLING_SECURITY.md):
 
 Snyk's scanner was not adopted, because it uploads skill and tool text. Agents can now drive Unreal through MCP instead of screen control.
 
+## Drawing register (S04, done 2026-11-01)
+
+All 19 pages are indexed in [DRAWING_REGISTER.md](DRAWING_REGISTER.md):
+
+- **Sheets:** T-1, A-1…A-7, P-1…P-3, M-1, E-1…E-3, S-1…S-4. The plumbing legend's P-1…P-9 are fixture tags, not sheets.
+- **Set identity:** the Montecentro house model (54 units, APM Homes; Lopez Engineering Group), sheets dated Sept 2024 and OGPe-stamped 2024-12-11.
+- **Finishes:** A-6 holds a finish schedule naming material types but not products.
+
+[RFI.md](RFI.md) lists ten questions for the architect and four owner questions. Key new items:
+
+- the side facades exist only as "corner options" (RFI-005);
+- a possible motorised carport door (RFI-006);
+- no light-fixture schedule (RFI-007);
+- solar water heater and A/C condensers on the roof (RFI-010);
+- the A/C units: the owner chose to model them as generic units (D017).
+
+The owner also answered the other owner questions in D017: a generic Puerto Rico site, N.I.C. appliances shown as staging, and the A-6 finish schedule followed.
+
+DRAW-002 and DRAW-004 are now quantified.
+
 ## Next milestone
 
-Plan sessions S02–S03 (S00 and S01 are done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02–S03 and S05 (S00, S01 and S04 are done): tool vetting, the Unreal project baseline, and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). The drawing register (S04) can run in parallel. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 
