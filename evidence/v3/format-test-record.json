@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "tested_at_utc": "2026-11-02T03:56:47+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "collections": [
+    "06 Ground floor - interior partitions",
+    "09 Kitchen laundry and bathroom fixtures"
+  ],
+  "status": "ran",
+  "settings": {
+    "fbx": {
+      "object_types": [
+        "EMPTY",
+        "MESH"
+      ],
+      "use_mesh_modifiers": true,
+      "mesh_smooth_type": "FACE",
+      "global_scale": 1.0,
+      "apply_unit_scale": true,
+      "apply_scale_options": "FBX_SCALE_UNITS",
+      "axis_forward": "-Z",
+      "axis_up": "Y",
+      "bake_space_transform": false,
+      "use_custom_props": true,
+      "add_leaf_bones": false,
+      "bake_anim": false,
+      "path_mode": "AUTO",
+      "embed_textures": false
+    },
+    "usd": {
+      "selected_objects_only": true,
+      "export_materials": true,
+      "export_uvmaps": true,
+      "export_normals": true,
+      "export_custom_properties": true,
+      "evaluation_mode": "RENDER"
+    }
+  },
+  "results": {
+    "fbx": {
+      "file_bytes": 522028,
+      "objects_exported": 92,
+      "meshes_back": 92,
+      "object_names_kept": 92,
+      "objects_matched_by_sanitised_name": 0,
+      "example_names_back": [
+        "Door 7 | powder room | door leaf",
+        "Door 7 | powder room | handle",
+        "Door 7 | powder room | jamb",
+        "Door 7 | powder room | jamb.001",
+        "Door 7 | powder room | rail"
+      ],
+      "mesh_names_kept": 54,
+      "mesh_name_examples": [
+        "Door 7 | powder room | door leaf -> Door 7 | powder room | door leaf.001",
+        "Door 7 | powder room | handle -> Door 7 | powder room | handle.001",
+        "Door 7 | powder room | jamb -> Door 7 | powder room | jamb.002",
+        "Door 7 | powder room | jamb.001 -> Door 7 | powder room | jamb.003"
+      ],
+      "materials_kept": 92,
+      "material_name_examples": [
+        "Appliance dark metal",
+        "Clear blue-green architectural glass",
+        "Dark bronze aluminum",
+        "Fixture | Chrome",
+        "Fixture | Water",
+        "Interior pale oak"
+      ],
+      "uv_values_kept": 92,
+      "objects_with_custom_properties": 30,
+      "custom_properties_kept": 30,
+      "objects_with_parents": 22,
+      "parents_kept": 22,
+      "bounds_within_1mm": 92
+    },
+    "usd": {
+      "file_bytes": 479586,
+      "objects_exported": 92,
+      "meshes_back": 92,
+      "object_names_kept": 2,
+      "objects_matched_by_sanitised_name": 90,
+      "example_names_back": [
+        "Door_7___powder_room___door_leaf",
+        "Door_7___powder_room___handle",
+        "Door_7___powder_room___jamb",
+        "Door_7___powder_room___jamb_001",
+        "Door_7___powder_room___rail"
+      ],
+      "mesh_names_kept": 2,
+      "mesh_name_examples": [
+        "Door 7 | powder room | door leaf -> Door_7___powder_room___door_leaf",
+        "Door 7 | powder room | handle -> Door_7___powder_room___handle",
+        "Door 7 | powder room | jamb -> Door_7___powder_room___jamb",
+        "Door 7 | powder room | jamb.001 -> Door_7___powder_room___jamb_001"
+      ],
+      "materials_kept": 0,
+      "material_name_examples": [
+        "Appliance_dark_metal",
+        "Clear_blue_green_architectural_glass",
+        "Dark_bronze_aluminum",
+        "Fixture___Chrome",
+        "Fixture___Water",
+        "Interior_pale_oak"
+      ],
+      "uv_values_kept": 92,
+      "objects_with_custom_properties": 30,
+      "custom_properties_kept": 30,
+      "objects_with_parents": 22,
+      "parents_kept": 22,
+      "bounds_within_1mm": 92
+    }
+  },
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a"
+}

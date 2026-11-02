@@ -10,7 +10,8 @@ An editable Blender house reconstructed from the owner's architectural drawings,
 
 | File | Purpose |
 | --- | --- |
-| [Reviewed v3 house](assets/models/Modelo-VIII-reviewed-v3.blend) | Canonical architectural geometry (v3: plan S06a corrections and S06b engineer-sheet elements); edit the `Modelo VIII - Architectural Model` scene |
+| [Reviewed v3.1 house](assets/models/Modelo-VIII-reviewed-v3.1.blend) | Canonical architectural geometry, export-ready (S07a: stable mesh names, UVs, normals); rebuild it with `scripts/run_build_v3.py`, never hand-edit |
+| [Reviewed v3 house](assets/models/Modelo-VIII-reviewed-v3.blend) | v3 build output (S06a corrections, S06b engineer-sheet elements), the input to v3.1 |
 | [Reviewed v2 house](assets/models/Modelo-VIII-reviewed-v2.blend) | Previous master, kept unchanged as the v3 build input |
 | [Staged v2 tour](assets/models/Modelo-VIII-marketing-tour-v2.blend) | Presentation checkpoint; includes the `Marketing Walkthrough` scene. Stale: it predates the v3 corrections |
 | [Walkthrough v2](assets/video/Modelo-VIII-walkthrough-v2.mp4) | Existing 60-second, 720p marketing concept |

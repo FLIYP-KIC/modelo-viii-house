@@ -65,6 +65,16 @@ Names and metadata preserve intent, but verify actual tank-to-bowl geometry as w
 - **Not yet in v3:** the appliance models (S16).
 - **Stale:** the separate presentation file `Modelo-VIII-marketing-tour-v2.blend`. The tour scene inside the master shares the corrected collections, but its staging was not re-checked against them.
 
+## V3.1 export readiness (plan S07a)
+
+The current master is `Modelo-VIII-reviewed-v3.1.blend`, made from v3 by `scripts/prepare_export.py`. Geometry is unchanged.
+
+- **Names:** every mesh's data name equals its object name.
+- **UVs:** architecture (collections 01–08 and 10) carries a world-space box projection at 1 UV unit = 1 m, so adjacent walls tile continuously. Other meshes without UVs got the same projection; the 26 fixtures that had UVs keep them.
+- **Normals:** recalculated outward on closed meshes with positive volume. The two kitchen sink bowls are cavity bodies and keep their inward faces.
+- **Removed:** two empty v2 meshes, `Entrance door wall | wall` and `UF porch bay front | wall`.
+- **Material plan:** `exports/material-map.json` gives the planned Unreal material for each Blender material.
+
 ## Scenes and file ownership
 
 - `Modelo VIII - Architectural Model`: full-height editable architecture.

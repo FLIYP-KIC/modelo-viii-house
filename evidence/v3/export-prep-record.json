@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "built_at_utc": "2026-11-02T03:56:45+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
+  "output_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "scope": "Plan S07: stable mesh names, UVs at 1 UV unit = 1 m, outward normals; geometry unchanged",
+  "status": "built",
+  "removed_empty_meshes": [
+    "Entrance door wall | wall",
+    "UF porch bay front | wall"
+  ],
+  "names": {
+    "renamed": 391,
+    "other_meshes_renamed_to_free_a_name": 0,
+    "mismatches_after": []
+  },
+  "uvs_and_normals": {
+    "box_projected": 595,
+    "fixture_uvs_kept": 26,
+    "meshes_without_uvs_after": [],
+    "faces_flipped_outward": {},
+    "closed_meshes_left_inward": [
+      "Kitchen sink v2 | bowl 1",
+      "Kitchen sink v2 | bowl 2"
+    ],
+    "non_manifold_walls": [],
+    "architecture_uvs_replaced_or_added": 373
+  },
+  "walls_under_10_cm": [
+    {
+      "object": "Carport back wall | wall.002",
+      "thickness_m": 0.0996,
+      "height_m": 2.4384,
+      "source": "v2 geometry"
+    },
+    {
+      "object": "Master shower glass base | wall",
+      "thickness_m": 0.0508,
+      "height_m": 0.0457,
+      "source": "v2 geometry"
+    }
+  ],
+  "curves_left_for_export_conversion": [
+    "Primary bidet v2 | tap",
+    "Primary vanity v2 | tap 1",
+    "Primary vanity v2 | tap 2",
+    "GF powder lavatory v2 | faucet",
+    "GF powder lavatory v2 | waste trap",
+    "UF shared vanity v2 | tap",
+    "Laundry utility sink v2 | tap",
+    "Kitchen sink v2 | faucet"
+  ],
+  "input_sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd",
+  "output_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a"
+}

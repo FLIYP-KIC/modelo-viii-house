@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-01 — PR #1–#9 merged; plan S07a: export-ready v3.1
+
+- At the owner's request, merged PR #1–#9 into main in order. Each was CI-green, merged with a merge commit and had its branch kept.
+- Added the export stage `python3 scripts/run_build_v3.py --stage export` (`scripts/prepare_export.py`), which builds `assets/models/Modelo-VIII-reviewed-v3.1.blend` from v3:
+  - 391 mesh-data names now match their objects;
+  - 595 meshes have 1 m-scale UVs, and none is without UVs;
+  - normals are consistent, and 2 empty meshes were removed.
+
+  project.json now points at v3.1. Audits are unchanged from v3 (room 169/1/1, master 25/25).
+- Added `exports/material-map.json` (planned Unreal materials, proposed) and the Blender-side FBX/USD test (`scripts/run_format_test.py`).
+- Recorded D018, provisional: FBX per collection, with modifiers applied under the original mesh names. The Unreal-side check is S07b.
+- Split S07 into S07a (done) and S07b.
+
 ## 2026-11-01 — plan S06b: engineer-sheet elements in v3
 
 - Added `scripts/place_elements.py`, called by the v3 build. It places the 169 elements of `evidence/v3/element-positions.json` in `assets/models/Modelo-VIII-reviewed-v3.blend` as generic housings, each on the wall, ceiling, floor or roof surface found from the model's geometry:

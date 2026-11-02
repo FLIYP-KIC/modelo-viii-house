@@ -116,3 +116,22 @@ The architect RFIs (RFI-001…010) remain open with their stated defaults.
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.
+
+## D018 — export format and grouping (provisional, 2026-11-01, plan S07a)
+
+**Provisional choice: FBX, one file per numbered collection.**
+
+S07a's Blender-side test (`python3 scripts/run_format_test.py`, record `evidence/v3/format-test-record.json`) exported 92 meshes from v3.1, both ways. They are collection 06 plus collection 09, which holds the 22 parented fixture parts; 30 of the 92 carry custom properties. Each file was re-imported into an empty Blender session:
+
+| | FBX | USD |
+| --- | --- | --- |
+| Object names | 92 of 92 kept exactly | 90 of 92 rewritten to letters, digits and underscores (`Door 7 \| powder room \| handle` → `Door_7___powder_room___handle`) |
+| Mesh-data names | 54 of 92 kept; the 38 meshes with a Bevel modifier came back with `.001`-style suffixes from the exporter's evaluated copies | rewritten |
+| Material names | kept | rewritten (`Interior_pale_oak`) |
+| UV values, parents (22), custom properties (30), bounds (within 1 mm) | all kept | all kept |
+
+The FBX run used PIPE-001's settings with `use_custom_props` turned on. PIPE-001's spec had it off, and S08 should turn it on.
+
+- **Why FBX:** it keeps Blender's names and matches the import path PIPE-001 already verified in UE 5.8.4 (scale, Y flip, Interchange). Per collection keeps each reimport small and lets sessions update one part of the house.
+- **Condition:** because Unreal asset names follow mesh-data names (PIPE-001), the S08 export must apply modifiers into meshes that carry the original names. It must not let the exporter's temporary `.001` copies through.
+- **Still to test (S07b):** Unreal-side import and reimport of both formats, which needs the editor running; the MCP server was not reachable during S07a. If USD reimports more reliably there, D018 is revisited before S08.

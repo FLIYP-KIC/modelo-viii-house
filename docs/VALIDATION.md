@@ -83,6 +83,23 @@ The first command builds `assets/models/Modelo-VIII-reviewed-v3.blend` from the 
   - writes `evidence/v3/build-v3-record.json`, with every change's bounds before and after and both file hashes.
 - **Not reproducible byte for byte:** saved .blend files differ between runs. After a deliberate rebuild, re-run both audits and refresh the manifest.
 
+## Export readiness and format test
+
+```sh
+python3 scripts/run_build_v3.py --stage export --force
+python3 scripts/run_format_test.py
+```
+
+- **Export stage:** writes v3.1 and `evidence/v3/export-prep-record.json`. The record shows the name mismatches left (expected 0), the meshes without UVs left (expected 0), any flipped faces and non-manifold walls, the walls under 10 cm and the curves left for export conversion.
+- **Format test:** exports collections 06 and 09 of the master (09 has the parented fixture parts) as FBX and as USD into `work/format-test/`. It re-imports each into an empty session and compares the following with the source, writing `evidence/v3/format-test-record.json`:
+  - names and materials;
+  - UV bounds and parents;
+  - custom properties, on the objects that carry them;
+  - bounds.
+
+  It does not test Unreal (S07b).
+- **Trial builds:** a build with `--output` under work/ writes its record beside it in work/ unless `--record` is given. Each stage can only write its own model (`v3` or `v3.1`) or a file under work/.
+
 ## FBX export checks
 
 ```sh

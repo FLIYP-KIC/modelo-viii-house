@@ -237,3 +237,21 @@ PIPE-001 also logged degenerate-tangent warnings on meshes without good UVs.
 **Exit criteria:** the export format and grouping are decided and recorded, and the master is ready for S08.
 
 **Agent setup:** default model; Blender background scripts.
+
+**Split (2026-11-01):** v3 was already merged, so S07a works in a new `v3.1`. The Unreal side of the format test needs the editor, so it moves to S07b.
+
+**Result, S07a (2026-11-01):** done.
+
+- **Build:** `python3 scripts/run_build_v3.py --stage export` builds `assets/models/Modelo-VIII-reviewed-v3.1.blend` from v3 with `scripts/prepare_export.py`. It writes `evidence/v3/export-prep-record.json`.
+- **Changes in v3.1:**
+  - 2 empty v2 meshes removed;
+  - 391 meshes' data renamed to their object names, leaving 0 mismatches;
+  - 595 meshes given a world-space box projection at 1 UV unit = 1 m: the 373 architecture meshes, plus 222 other meshes that had none. 26 fixtures keep their UVs, and 0 meshes are left without UVs;
+  - face normals recalculated on closed meshes with positive volume, with 0 flipped. The two sink bowls are left as cavity bodies; 0 non-manifold walls.
+- **Walls under 10 cm:** `Carport back wall | wall.002` (9.96 cm, a v2 stub hidden by the closet wall) and the 2" master shower curb.
+- **Audits:** the room audit of v3.1 is identical to v3's (169 ok / 1 wrong / 1 missing). Master audit 25/25.
+- **Material map:** `exports/material-map.json` maps the 15 materials the master uses to `M_Arch_*` families and `MI_*` instances, all `proposed`.
+- **Format test:** `python3 scripts/run_format_test.py` gives D018, provisionally FBX per collection; see DECISIONS.md.
+- **Curves:** the 8 tap and trap curves are left for conversion at export.
+
+**S07b (next):** with the Unreal editor running and the MCP server on 127.0.0.1:8100, import `work/format-test/format-test.fbx` and `.usdc` (re-create them with `run_format_test.py`) into a scratch level. Compare asset names, material slots, scale and collision, then reimport each after a small Blender edit. Confirm or revise D018.
