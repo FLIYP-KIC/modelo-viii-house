@@ -3,14 +3,14 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-10-30",
-  "current_revision": "v2",
-  "stage": "reviewed_blender_draft_unreal_not_started",
+  "status_updated": "2026-11-01",
+  "current_revision": "v3",
+  "stage": "v3_architectural_corrections_engineer_elements_pending",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "source_pages": 19,
   "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
   "owner_confirmed_design_despite_filename": true,
-  "master_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
+  "master_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
   "master_scene": "Modelo VIII - Architectural Model",
   "presentation_model": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
   "presentation_scene": "Marketing Walkthrough",
@@ -36,7 +36,7 @@
   "construction_verified": false,
   "asset_manifest": "assets/manifest.json",
   "validation": {
-    "master_audit": "evidence/v2/bootstrap-master-audit.json",
+    "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
   "next_milestone": "One-room FBX import/reimport proof, then living/kitchen realism reference"

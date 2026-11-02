@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026-11-01 — plan S06a: v3 master with the architectural corrections
+
+- Added `assets/models/Modelo-VIII-reviewed-v3.blend`, built from the unchanged v2 master by the new `scripts/run_build_v3.py` and `scripts/build_v3.py`. project.json now points at v3.
+- Fixed F-01…F-06 and F-14…F-21, plus F-22, found while fixing: the bedroom 1 door sat sideways in a gap in the central partition.
+- The changes:
+  - **Walls and floors:**
+    - the kitchen return wall (4");
+    - the storage-closet walls and door 4;
+    - the carport piers (10") and the grade (−0'-8");
+    - the master-bedroom partition (3" back);
+    - 6" parapets inside the roof outline;
+    - the front slab edge raised to S-2's upturned curb.
+  - **Kitchen:**
+    - the right run (counter, tall cabinet, refrigerator space);
+    - wall cabinets, bulkheads and backsplash.
+  - **Fixtures:**
+    - the shared-bath WC, laundry sink and master vanity;
+    - a mirror and the laundry shelf.
+  - **Openings:**
+    - window G (1" lower);
+    - the central partition extended;
+    - the bedroom 1 door turned into its opening;
+    - the bedroom 2 and master WC doors added.
+- Results: room audit of v3 156 ok / 1 wrong / 12 missing, against v2's 123 / 27 / 19 on 169 checks (UF-54…UF-56 added), with no regressions. Master audit of v3 25/25. Reports are `evidence/v3/room-audit-v3.json`, `evidence/v3/master-audit.json` and `evidence/v3/build-v3-record.json`.
+- Rebuilt the clipped review scenes and added the v3 floor previews. Purged 1,510 data blocks that v2 carried unused. Split plan S06 into S06a (done) and S06b (the engineer-sheet elements). The v2 tour file is marked stale.
+
 ## 2026-11-01 — plan S05b: room audit part b and engineer-sheet positions
 
 - Extended `evidence/v3/room-expectations.json` from 117 to 166 checks. The new checks cover:

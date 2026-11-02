@@ -1,0 +1,404 @@
+"""Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
+
+Applies the drawing corrections F-01...F-06 and F-14...F-22 from docs/ACCURACY_FINDINGS.md,
+rebuilds the clipped review scenes, optionally renders the floor previews, and saves a new file.
+The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
+record lists each change with its world bounds before and after.
+"""
+import argparse
+from datetime import datetime, timezone
+import json
+import math
+from pathlib import Path
+import sys
+
+import bmesh
+import bpy
+from mathutils import Matrix, Vector
+
+ROOT = Path(__file__).resolve().parents[1]
+FT = 0.3048
+SCENE = "Modelo VIII - Architectural Model"
+AXES = {"x": 0, "y": 1, "z": 2}
+UF = 8.5 * FT
+parser = argparse.ArgumentParser()
+parser.add_argument("--output", required=True)
+parser.add_argument("--record", required=True)
+parser.add_argument("--previews", default="", help="folder for house-<floor>-floor-v3.png; empty skips rendering")
+args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+source = Path(bpy.data.filepath).resolve()
+scene = bpy.data.scenes[SCENE]
+bpy.context.window.scene = scene
+changes = []
+
+
+def obj(name):
+    found = scene.objects.get(name)
+    if found is None:
+        raise KeyError(f"object not found: {name}")
+    return found
+
+
+def named(prefix):
+    found = [o for o in scene.objects if o.name == prefix or o.name.startswith(prefix + " | ")]
+    if not found:
+        raise KeyError(f"no objects for: {prefix}")
+    return found
+
+
+def world_bounds(o):
+    """Base-mesh bounds in world space; an empty reports its location."""
+    if o.type != "MESH":
+        point = o.matrix_world.translation
+        return point.copy(), point.copy()
+    points = [o.matrix_world @ v.co for v in o.data.vertices]
+    return (Vector(tuple(min(p[i] for p in points) for i in range(3))),
+            Vector(tuple(max(p[i] for p in points) for i in range(3))))
+
+
+def snapshot(o):
+    low, high = world_bounds(o)
+    return [[round(v, 4) for v in low], [round(v, 4) for v in high]]
+
+
+def log(fix, o, action, before):
+    refs = [r for r in str(o.get("fix_ref", "")).split(", ") if r]
+    o["fix_ref"] = ", ".join(dict.fromkeys(refs + [fix]))
+    changes.append({"fix": fix, "object": o.name, "action": action, "before": before, "after": snapshot(o)})
+
+
+def set_face(fix, name, axis, side, value):
+    """Move the base-mesh vertices on one bounding face to a world coordinate."""
+    o, i = obj(name), AXES[axis]
+    before = snapshot(o)
+    low, high = world_bounds(o)
+    current = (low if side == "min" else high)[i]
+    inverse = o.matrix_world.inverted()
+    for vertex in o.data.vertices:
+        point = o.matrix_world @ vertex.co
+        if abs(point[i] - current) < 1e-4:
+            point[i] = value
+            vertex.co = inverse @ point
+    o.data.update()
+    log(fix, o, f"{axis} {side} {current:.4f} -> {value:.4f} m", before)
+
+
+def translate(fix, objects, delta):
+    for o in objects:
+        before = snapshot(o)
+        o.matrix_world = Matrix.Translation(Vector(delta)) @ o.matrix_world
+        log(fix, o, "moved by " + ", ".join(f"{v:+.4f}" for v in delta) + " m", before)
+
+
+def box_mesh(name, inverse, low, high):
+    """A box between two world-space corners, in the local space given by `inverse`."""
+    corners = [inverse @ Vector((x, y, z)) for x in (low[0], high[0]) for y in (low[1], high[1]) for z in (low[2], high[2])]
+    faces = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(corners, [], faces)
+    mesh.update()
+    return mesh
+
+
+def set_box(fix, name, low, high):
+    """Replace an object's mesh with a box, keeping its name, materials and modifiers."""
+    o = obj(name)
+    before = snapshot(o)
+    old = o.data
+    mesh = box_mesh(old.name + " v3", o.matrix_world.inverted(), low, high)
+    for material in old.materials:
+        mesh.materials.append(material)
+    o.data = mesh
+    if old.users == 0:
+        data_name = old.name
+        bpy.data.meshes.remove(old)
+        mesh.name = data_name
+    log(fix, o, "rebuilt as a box", before)
+
+
+def add_box(fix, name, low, high, material, collection, bevel_like=None):
+    """A new box object with its origin at its centre, as the v2 boxes have."""
+    middle = (Vector(low) + Vector(high)) / 2
+    mesh = box_mesh(name, Matrix.Translation(-middle), low, high)
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    o.location = middle
+    bpy.data.collections[collection].objects.link(o)
+    if bevel_like:
+        template = next(m for m in obj(bevel_like).modifiers if m.type == "BEVEL")
+        bevel = o.modifiers.new(template.name, "BEVEL")
+        for prop in ("width", "segments", "limit_method", "angle_limit", "harden_normals"):
+            setattr(bevel, prop, getattr(template, prop))
+    log(fix, o, "added", None)
+    return o
+
+
+def duplicate(fix, source_name, name, centre, collection=None):
+    """Copy an object (own mesh data) so its bounds centre lands on `centre`, in the source's collections unless one is given."""
+    src = obj(source_name)
+    new = src.copy()
+    new.data = src.data.copy()
+    new.name = name
+    for target in [bpy.data.collections[collection]] if collection else src.users_collection:
+        target.objects.link(new)
+    low, high = world_bounds(src)
+    new.matrix_world = Matrix.Translation(Vector(centre) - (low + high) / 2) @ src.matrix_world
+    log(fix, new, f"added as a copy of {source_name}", None)
+    return new
+
+
+def centre(o):
+    low, high = world_bounds(o)
+    return (low + high) / 2
+
+
+# --- F-01 kitchen return wall 4" (A-1); keep the counter top and the stair wall joined to it
+def fix_kitchen_return():
+    set_face("F-01", "Kitchen sink low return | wall", "x", "max", 4.570)
+    set_face("F-01", "Kitchen sink base stone top", "x", "min", 4.570)
+    set_face("F-01", "Kitchen stair wall | wall", "x", "min", 4.570)
+
+
+# --- F-02 storage closet front wall and door 4 back 1'-0", right wall to x 6.781-6.882 m (A-1 vectors)
+def fix_storage_closet():
+    translate("F-02", [obj("Carport back wall | wall.003")] + named("Door 4 | storage sliding"), (0, 0.305, 0))
+    translate("F-02", [obj("Under-stair closet side | wall")], (-0.1016, 0, 0))
+
+
+# --- F-03 carport front piers 10" deep (A-1); the front face stays 6" behind the slab edge
+def fix_piers():
+    for name in ("Carport left front column", "Carport right front column"):
+        set_face("F-03", name, "y", "max", 0.254)
+
+
+# --- F-04 display grade at -0'-8" (A-3)
+def fix_grade():
+    ground = obj("Neutral ground | not surveyed terrain")
+    translate("F-04", [ground], (0, 0, -0.2032 - world_bounds(ground)[1].z))
+
+
+# --- F-22 and F-05: central partition to the hall end; bedroom 1 door turned into its opening; bedroom 2 door added (A-1)
+def fix_bedroom_doors():
+    set_face("F-22", "Bedroom central partition | wall", "y", "min", 11.914)
+    old_pivot, new_pivot = Vector((3.4795, 12.32, 0)), Vector((3.9625, 11.9645, 0))
+    turn = Matrix.Translation(new_pivot) @ Matrix.Rotation(-math.pi / 2, 4, "Z") @ Matrix.Translation(-old_pivot)
+    parts = named("Interior door | Bedroom 1")
+    for o in parts:
+        before = snapshot(o)
+        o.matrix_world = turn @ o.matrix_world
+        log("F-22", o, "turned 90 degrees into the hall-end opening x 3.556-4.369 m", before)
+    for o in parts:
+        mirrored = centre(o)
+        mirrored.x = 6.960 - mirrored.x  # mirror about the partition centreline; hinge at the partition
+        duplicate("F-05", o.name, o.name.replace("Bedroom 1", "Bedroom 2"), mirrored)
+
+
+# --- F-06 master WC: wall stops at 2'-9" (A-5), door 7 in the 2'-3" opening, hinged at the partition side (A-1)
+def fix_master_wc():
+    set_face("F-06", "Master bathroom WC wall | wall", "x", "max", 2.260)
+    wall = obj("Master bathroom WC wall | wall")
+    low, high = world_bounds(wall)
+    add_box("F-06", "Master bathroom WC wall | jamb return", (2.946, low.y, low.z), (3.048, high.y, high.z),
+            "Warm white plaster", wall.users_collection[0].name)  # the 4" after the 2'-3" opening on A-5
+    offset = Vector((2.260 - 2.870, 2.9465 - 7.6705, UF))
+    for o in named("Door 7 | powder room"):
+        target = centre(o) + offset
+        if o.name.endswith("handle"):
+            target.x = 2.260 + 2.946 - target.x  # handle on the free end
+        duplicate("F-06", o.name, o.name.replace("Door 7 | powder room", "Interior door | Master WC"), target,
+                  wall.users_collection[0].name)
+
+
+# --- F-14 master bedroom / walk-in closet partition 3" back (A-1 vectors y 4.698-4.850 m)
+def fix_master_partition():
+    translate("F-14", [obj("Master bedroom north partition | wall.002")], (0, 0.075, 0))
+
+
+# --- F-15 and F-16 kitchen right run, wall cabinets, bulkhead and backsplash (A-5 plan, elevations 1 and 2)
+def fix_kitchen():
+    set_face("F-15", "Kitchen right base", "y", "max", 9.906)
+    set_face("F-15", "Kitchen right base stone top", "y", "max", 9.906)
+    fridge = obj("Fridge")
+    low, high = world_bounds(fridge)
+    set_box("F-15", "Fridge", (low.x, 10.668, 0.0), (high.x, 11.633, 1.81))
+    kitchen, oak, plaster = "09 Kitchen laundry and bathroom fixtures", "Interior pale oak", "Warm white plaster"
+    add_box("F-15", "Kitchen tall cabinet | appliance housing", (6.882, 9.906, 0.0), (7.518, 10.668, 2.286), oak, kitchen, "Kitchen right base")
+    add_box("F-16", "Kitchen wall cabinets | sink wall", (4.570, 8.788, 1.524), (7.518, 9.093, 2.286), oak, kitchen, "Kitchen right base")
+    add_box("F-16", "Kitchen wall cabinets | right wall", (7.213, 9.093, 1.524), (7.518, 9.906, 2.286), oak, kitchen, "Kitchen right base")
+    add_box("F-16", "Kitchen wall cabinet | over refrigerator", (6.882, 10.668, 1.829), (7.518, 11.633, 2.286), oak, kitchen, "Kitchen right base")
+    add_box("F-16", "Kitchen bulkhead | sink wall", (4.570, 8.788, 2.286), (7.518, 9.093, 2.438), plaster, kitchen)
+    add_box("F-16", "Kitchen bulkhead | right wall", (7.213, 9.093, 2.286), (7.518, 9.906, 2.438), plaster, kitchen)
+    add_box("F-16", "Kitchen bulkhead | tall cabinet and refrigerator", (6.882, 9.906, 2.286), (7.518, 11.633, 2.438), plaster, kitchen)
+    add_box("F-16", "Kitchen backsplash | sink wall", (4.570, 8.788, 0.914), (7.518, 8.800, 1.524), "Pale stone worktop", kitchen)
+    add_box("F-16", "Kitchen backsplash | right wall", (7.506, 8.800, 0.914), (7.518, 9.906, 1.524), "Pale stone worktop", kitchen)
+
+
+# --- F-17 fixture offsets (A-5 laundry, bathroom and master bathroom blow-ups)
+def fix_fixture_offsets():
+    toilet = named("UF shared toilet v2")
+    translate("F-17", toilet, (-0.0254, 0, 0))
+    group = obj("UF shared toilet v2")
+    for key in ("back_anchor_ft", "tank_center_ft", "bowl_center_ft"):
+        values = list(group[key])
+        group[key] = [values[0] - 1 / 12] + values[1:]
+    translate("F-17", named("Laundry utility sink v2"), (-0.0762, 0, 0))
+    for name in ("Primary vanity v2 | cabinet", "Primary vanity v2 | worktop"):
+        set_face("F-17", name, "x", "max", 1.422 + 22 * 0.0254)
+
+
+# --- F-18 shared-bath mirror (A-5 elevation 9) and laundry wire shelf (elevations 10, 11)
+def fix_mirror_and_shelf():
+    fixtures = "09 Kitchen laundry and bathroom fixtures"
+    half = 21 * 0.0254 / 2
+    add_box("F-18", "UF shared bath mirror", (4.953 - half, 10.276, UF + 0.762), (4.953 + half, 10.286, UF + 2.083), "Fixture | Chrome", fixtures)
+    add_box("F-18", "Laundry wire shelf", (4.572, 10.388, UF + 1.524), (7.518, 10.693, UF + 1.544), "Fixture | Chrome", fixtures)
+
+
+# --- F-19 window G 1" lower: sill 2'-11" above the floor (A-3 right corner option)
+def fix_window_g():
+    translate("F-19", named("UF G stair fixed light"), (0, 0, -0.0254))
+    set_face("F-19", "UF right side | sill wall.003", "z", "max", UF + 35 * 0.0254)
+    add_box("F-19", "UF right side | head wall.003", (7.518, 7.315, UF + 35 * 0.0254 + 5 * FT), (7.671, 7.925, 5.029),
+            "Warm white plaster", "02 Upper floor - slab and exterior walls")
+
+
+# --- F-20 parapets 6" inside the 25'-2" outline (A-2); corners butt instead of overlapping
+def fix_parapets():
+    t = 0.1524
+    outline = {
+        "Roof parapet.005": ((0.0, 5.944), (t, 15.978)),
+        "Roof parapet": ((t, 15.978 - t), (7.671 - t, 15.978)),
+        "Roof parapet.001": ((7.671 - t, -0.152), (7.671, 15.978)),
+        "Roof parapet.002": ((1.270 + t, -0.152), (7.671 - t, -0.152 + t)),
+        "Roof parapet.003": ((1.270, -0.152), (1.270 + t, 5.944 + t)),
+        "Roof parapet.004": ((t, 5.944), (1.270, 5.944 + t)),
+    }
+    for name, ((x0, y0), (x1, y1)) in outline.items():
+        low, high = world_bounds(obj(name))
+        set_box("F-20", name, (x0, y0, low.z), (x1, y1, high.z))
+
+
+# --- F-21 upturned edge beam at the second-floor slab front, top 10" above the slab (S-2 section 3)
+def fix_front_edge():
+    fascia = obj("Carport white fascia")
+    low, high = world_bounds(fascia)
+    set_box("F-21", "Carport white fascia", (low.x, -0.152, 2.438), (high.x, 0.0, UF + 10 * 0.0254))
+
+
+def rebuild_review(stage):
+    """Port of archive/session-scripts/audit/render_review_v2.py: copies clipped at sill height."""
+    title = "Review - Ground floor" if stage == "ground" else "Review - Upper floor"
+    previous = bpy.data.scenes.get(title)
+    if previous:
+        for collection in list(previous.collection.children):
+            for o in list(collection.all_objects):
+                data = o.data
+                bpy.data.objects.remove(o)
+                if data is not None and data.users == 0 and isinstance(data, bpy.types.Mesh):
+                    bpy.data.meshes.remove(data)
+            bpy.data.collections.remove(collection)
+        bpy.data.scenes.remove(previous)
+    floor = 0 if stage == "ground" else 8.5
+    cut = (floor + 3.3) * FT
+    geometry = bpy.data.collections.new(title + " geometry")
+    copies = 0
+    for o in list(scene.objects):
+        if o.type not in {"MESH", "CURVE"}:
+            continue
+        points = [o.matrix_world @ Vector(v) for v in o.bound_box]
+        low, high = min(p.z for p in points), max(p.z for p in points)
+        if low > cut or (high < (floor - 0.6) * FT and not (stage == "upper" and o.name.startswith("Stair"))):
+            continue
+        copy = o.copy()
+        copy.data = o.data.copy()
+        geometry.objects.link(copy)
+        copy.hide_render = False
+        copies += 1
+        if high > cut and copy.type == "MESH":
+            bm = bmesh.new()
+            bm.from_mesh(copy.data)
+            plane = copy.matrix_world.inverted() @ Vector((0, 0, cut))
+            normal = copy.matrix_world.to_3x3().transposed() @ Vector((0, 0, 1))
+            result = bmesh.ops.bisect_plane(bm, geom=list(bm.verts) + list(bm.edges) + list(bm.faces), plane_co=plane,
+                                            plane_no=normal, clear_outer=True, clear_inner=False, dist=0.00001)
+            edges = [e for e in result["geom_cut"] if isinstance(e, bmesh.types.BMEdge)]
+            if edges:
+                bmesh.ops.holes_fill(bm, edges=edges, sides=0)
+            bm.to_mesh(copy.data)
+            bm.free()
+    labels = ([("CARPORT", 14, 10), ("LIVING", 5.5, 27), ("DINING", 5.5, 42), ("FAMILY", 18.5, 43), ("KITCHEN", 19, 32),
+               ("PORCH", 2, 18), ("WC", 8.8, 23)] if stage == "ground" else
+              [("MASTER", 18.4, 7), ("BATH", 7.5, 7), ("W.I.C.", 19, 17.3), ("BEDROOM 3", 5.5, 27), ("BEDROOM 2", 5.5, 45),
+               ("BEDROOM 1", 18.5, 45), ("LAUNDRY", 20, 37.4), ("BATH", 20, 30.7), ("HALL", 13.1, 30)])
+    ink = bpy.data.materials.get("Dark bronze aluminum")
+    for text, x, y in labels:
+        data = bpy.data.curves.new("Plan label", "FONT")
+        data.body, data.align_x, data.size = text, "CENTER", 0.45 * FT
+        data.materials.append(ink)
+        label = bpy.data.objects.new("Plan label " + text, data)
+        label.location = (x * FT, y * FT, (floor + 0.08) * FT)
+        geometry.objects.link(label)
+    review = bpy.data.scenes.new(title)
+    review.collection.children.link(geometry)
+    camera = bpy.data.objects["Camera - Ground floor plan" if stage == "ground" else "Camera - Upper floor plan"]
+    for o in scene.objects:
+        if o.type == "LIGHT":
+            review.collection.objects.link(o)
+    review.collection.objects.link(camera)
+    camera.data.ortho_scale = 60 * FT
+    review.camera, review.world = camera, scene.world
+    review.render.engine = scene.render.engine
+    if hasattr(review, "cycles"):
+        review.cycles.samples, review.cycles.use_denoising = 32, True
+    review.view_settings.view_transform = scene.view_settings.view_transform
+    review.render.resolution_x, review.render.resolution_y, review.render.resolution_percentage = 950, 1500, 100
+    review.unit_settings.system, review.unit_settings.scale_length = "IMPERIAL", 1
+    review["Purpose"] = "Cutaway review view, rebuilt by scripts/build_v3.py. Edit the main architectural scene for full-height components."
+    rendered = None
+    if args.previews:
+        rendered = (ROOT / args.previews / f"house-{stage}-floor-v3.png").resolve()
+        review.render.filepath = str(rendered)
+        bpy.context.window.scene = review
+        bpy.ops.render.render(write_still=True)
+        bpy.context.window.scene = scene
+    return {"scene": title, "cut_height_m": round(cut, 4), "copies": copies,
+            "preview": rendered.relative_to(ROOT).as_posix() if rendered else None}
+
+
+record = {
+    "schema_version": 1,
+    "built_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    "blender_version": bpy.app.version_string,
+    "input_model": source.relative_to(ROOT).as_posix(),
+    "output_model": args.output,
+    "scope": "Plan S06a: architectural corrections F-01...F-06 and F-14...F-22; engineer-sheet elements follow in S06b",
+    "status": "failed",
+}
+try:
+    for step in (fix_kitchen_return, fix_storage_closet, fix_piers, fix_grade, fix_bedroom_doors, fix_master_wc,
+                 fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
+                 fix_parapets, fix_front_edge):
+        step()
+    record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
+    scene["model_revision"] = "v3"
+    bpy.context.window.scene = scene
+    # v2 carries data no scene uses (objects, meshes, curves); drop it rather than save it into v3.
+    blocks = sum(len(c) for c in (bpy.data.objects, bpy.data.meshes, bpy.data.curves, bpy.data.materials))
+    bpy.data.orphans_purge(do_local_ids=True, do_linked_ids=True, do_recursive=True)
+    record["orphans_purged"] = {"objects_meshes_curves_materials": blocks - sum(len(c) for c in (bpy.data.objects, bpy.data.meshes, bpy.data.curves, bpy.data.materials))}
+    output = (ROOT / args.output).resolve()
+    if output == source:
+        raise RuntimeError("refusing to save over the input model")
+    bpy.context.preferences.filepaths.save_version = 0  # no .blend1 backup beside the registered model
+    bpy.ops.wm.save_as_mainfile(filepath=str(output), check_existing=False, compress=True)
+    record["changes"] = changes
+    record["status"] = "built"
+except Exception as error:
+    record["error"] = repr(error)
+    record["changes"] = changes
+finally:
+    path = (ROOT / args.record).resolve()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+if record["status"] != "built":
+    raise SystemExit(1)

@@ -10,11 +10,12 @@ An editable Blender house reconstructed from the owner's architectural drawings,
 
 | File | Purpose |
 | --- | --- |
-| [Reviewed v2 house](assets/models/Modelo-VIII-reviewed-v2.blend) | Canonical architectural geometry; edit the `Modelo VIII - Architectural Model` scene |
-| [Staged v2 tour](assets/models/Modelo-VIII-marketing-tour-v2.blend) | Presentation checkpoint; includes the `Marketing Walkthrough` scene |
+| [Reviewed v3 house](assets/models/Modelo-VIII-reviewed-v3.blend) | Canonical architectural geometry (v3, plan S06a corrections); edit the `Modelo VIII - Architectural Model` scene |
+| [Reviewed v2 house](assets/models/Modelo-VIII-reviewed-v2.blend) | Previous master, kept unchanged as the v3 build input |
+| [Staged v2 tour](assets/models/Modelo-VIII-marketing-tour-v2.blend) | Presentation checkpoint; includes the `Marketing Walkthrough` scene. Stale: it predates the v3 corrections |
 | [Walkthrough v2](assets/video/Modelo-VIII-walkthrough-v2.mp4) | Existing 60-second, 720p marketing concept |
 | [Original drawing PDF](assets/plans/Modelo%20VIII%20PDF%20-%20Santa%20Isabel.pdf) | Immutable source; 19 pages |
-| [Ground floor](assets/previews/house-ground-floor-v2.png) / [upper floor](assets/previews/house-upper-floor-v2.png) | Corrected review previews |
+| [Ground floor](assets/previews/house-ground-floor-v3.png) / [upper floor](assets/previews/house-upper-floor-v3.png) | v3 review previews ([v2 ground](assets/previews/house-ground-floor-v2.png), [v2 upper](assets/previews/house-upper-floor-v2.png)) |
 
 The PDF filename says **Santa Isabel**; its title blocks say **Montecentro, Carolina, September 2024**. The owner explicitly confirmed this design. This does not establish the actual site's address or orientation.
 
