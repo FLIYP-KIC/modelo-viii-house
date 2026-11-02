@@ -1,6 +1,6 @@
 # Full-house build plan: Blender master → realistic cinematic Unreal house
 
-Status: **proposed 2026-11-01**, awaiting owner review of session S00. Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
+Status: **accepted 2026-11-01**. S00 owner decisions are recorded as D010–D014; next is S01. Author: Claude Code (Opus 5.5). This plan is the shared roadmap for every agent working on this repository. It does not replace AGENTS.md, which stays the canonical policy. Where they disagree, AGENTS.md wins, and the conflict should be fixed here.
 
 ## Goal
 
@@ -50,7 +50,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 
 | # | Session | Phase | Depends on | Owner gate | Size | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| S00 | Owner decisions and scope lock | [0 Foundations](phase-0-foundations.md) | — | **Yes** | S | proposed |
+| S00 | Owner decisions and scope lock | [0 Foundations](phase-0-foundations.md) | — | **Yes** | S | done (D010–D014) |
 | S01 | Tool vetting and installation | 0 | S00 | Install approval | M | proposed |
 | S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged | — | M | proposed |
 | S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | proposed |
@@ -153,6 +153,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | Date | Change | Reason | By |
 | --- | --- | --- | --- |
 | 2026-11-01 | Plan created | Owner request for a complete, multi-agent build plan | Claude Code |
+| 2026-11-01 | S00 done. Scope set: video, walkthrough and stills at 1080p, about 90 s, music only; E/P/S sheets in scope; tile sheet plus proposed finishes; illustrative site; Git for config with Unreal content in iCloud archives; free/CC0 budget; S01 tools approved for vetting. No sessions skipped; S17's packaged-app step is not needed (D010) | Owner answers (D010–D014) | Claude Code |
 
 ## Related documents
 

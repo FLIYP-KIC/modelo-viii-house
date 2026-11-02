@@ -47,6 +47,43 @@ Consequences:
 - The engineers' sheets (S, E, P) enter scope through S04/S05.
 - Nothing new is installed until S01 completes its reviews with owner approval.
 
+## D010 — deliverables and audio (owner confirmed, 2026-11-01, plan S00)
+
+- **Deliverables:** a cinematic video, an in-editor first-person walkthrough and a set of still images. No packaged or shareable walkthrough app, so S17 step 4 is not needed.
+- **Video:** 1080p, about 90 seconds. Frame rate defaults to 24 or 30 fps, chosen in S18.
+- **Audio:** music only, with no voiceover. Use the existing synthesized v2 score or a free/CC0 track registered in ASSET_SOURCES.md.
+- **Stills:** the owner did not set a count. Default: four exterior views plus one per main room, confirmed with the storyboard in S18.
+
+## D011 — 1:1 scope includes the engineers' sheets (owner confirmed, 2026-11-01, plan S00)
+
+Model, where they would be visible in the finished house:
+
+- light fixtures (E sheets);
+- plumbing fixtures and drains (P sheets);
+- exposed structure (S sheets).
+
+Hidden services (conduit, pipe runs, reinforcement) stay out of scope. Positions taken from diagrammatic E/P sheets carry the ±5 cm tolerance and `per E-x` / `per P-x` labels from the build plan.
+
+## D012 — finishes and site (owner confirmed, 2026-11-01, plan S00)
+
+- **Finishes:** use the drawing set's tile-selection sheet where it specifies a finish. The agent proposes everything else, labelled `proposed` until the owner approves it (LOOK-001 in S11 is the first approval). FIN-001 stays open for actual product selections.
+- **Site:** illustrative. A believable Puerto Rico setting, labelled illustrative in docs and video title cards. Sun direction and terrain are not claimed to be real. SITE-001 stays open; real lot data can replace the illustrative site later.
+
+## D013 — Unreal storage and project location (owner confirmed, 2026-11-01, plan S00; resolves STORE-001)
+
+- **Git:** holds the `.uproject`, `Config/`, scripts, export specs and records, and small evidence. Unreal `Content/` (.uasset/.umap), textures, renders and image sequences stay **out of Git**.
+- **Archives:** Unreal content is archived as dated archives in iCloud Drive. A SHA-256 and date for each archive is recorded in the repository, so agents can verify and restore a known state. S02 sets up the archive folder, the ignore rules and the routine, and checks free iCloud space.
+- **Project:** move `ModelVIII/` to `unreal/ModelVIII/`, keeping the name, and add the First Person feature pack. The PIPE-001 test level and assets move with it.
+- **Consequence:** another machine or agent cannot open the Unreal content from Git alone. It needs the latest archive, which the owner shares deliberately. iCloud Drive is the owner's own account; the private drawings themselves stay in the private repository.
+
+## D014 — budget and tool approvals (owner confirmed, 2026-11-01, plan S00)
+
+- **Budget:** free/CC0 only. No paid assets, paid tools, rented machines or cloud rendering. Blender MCP generators that cost credits stay off. If 16 GB of memory limits quality, optimise (texture sizes, sub-levels, render settings) rather than buy.
+- **Tools approved for vetting and, if they pass docs/TOOLING_SECURITY.md, installation in S01:**
+  - Epic's `unreal-engine-skills-for-claude-code` plugin, plus the engine's ModelContextProtocol and AllToolsets plugins (project-only);
+  - a formal re-review of the Blender MCP already in use;
+  - an MCP/skill security scanner, provided its data handling is checked first and no private content leaves the machine without separate consent.
+
 ## D008 — Mac rendering baseline (recommendation checked 2026-10-30)
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.

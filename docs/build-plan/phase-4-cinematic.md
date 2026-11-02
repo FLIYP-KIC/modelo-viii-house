@@ -26,7 +26,7 @@ Read the [plan overview](README.md) first. The deliverables are set by S00: vide
    - snagging on furniture;
    - places the camera clips through walls.
 3. Fix collision in Unreal on collision primitives only, never by moving architecture. If architecture is the cause, raise a Blender fix through the runbook.
-4. If S00 wants a shareable build, package a macOS build and record its size and fps. Otherwise the walkthrough runs in the editor.
+4. Not needed: D010 chose an in-editor walkthrough with no packaged app. Revisit only if the owner changes D010.
 5. Record a short walkthrough capture for evidence.
 
 **Outputs:** walkthrough level settings, the collision fixes list, the capture, the packaged build if requested (stored per STORE-001), docs/BACKLOG.md TOUR-001 updated.
