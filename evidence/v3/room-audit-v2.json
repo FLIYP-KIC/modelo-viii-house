@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-01T23:35:16+00:00",
+  "checked_at_utc": "2026-11-02T03:33:16+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
@@ -2192,12 +2192,63 @@
       "actual_ft_in": "0'-2\"",
       "delta_cm": 5.2,
       "status": "wrong"
+    },
+    {
+      "id": "EP-01",
+      "area": "House",
+      "what": "engineer-sheet elements placed within 5 cm of their tabulated positions",
+      "sheet": "E-1, E-2, P-1, M-1, A-2",
+      "pdf_page": 13,
+      "expected": "169 of 169 within 0.05 m",
+      "note": "Wall items are checked along their wall only, since a symbol's offset from the wall is diagrammatic; items moved to fit (over glazing, past a wall end, off a parapet, clear of another roof item) are listed under unchecked_axes. Every item must lie within 0.9 m of its drawn position, IDs must be unique, and an item without a checked axis must record why it moved",
+      "actual": 0,
+      "missing": [
+        "A2-001",
+        "A2-002",
+        "A2-003",
+        "A2-004",
+        "A2-005",
+        "A2-006",
+        "A2-007",
+        "A2-008",
+        "A2-009",
+        "A2-010",
+        "A2-011",
+        "A2-012",
+        "A2-013",
+        "A2-014",
+        "A2-015",
+        "A2-016",
+        "A2-017",
+        "E1-001",
+        "E1-002",
+        "E1-003"
+      ],
+      "missing_count": 169,
+      "outside": [],
+      "duplicates": [],
+      "unchecked_axes": [],
+      "status": "missing"
+    },
+    {
+      "id": "PR-20",
+      "area": "Porch (1)",
+      "what": "porch canopy (A-2 low roof drained by A2-015; A-3 band over the open porch)",
+      "sheet": "A-2",
+      "pdf_page": 3,
+      "expected": "1",
+      "note": "Found in S06b: E-1's porch light had no ceiling (F-23)",
+      "actual": 0,
+      "missing": [
+        "Porch canopy | A-2 low roof"
+      ],
+      "status": "missing"
     }
   ],
   "summary": {
     "ok": 123,
     "wrong": 27,
-    "missing": 19
+    "missing": 21
   },
   "not_checked": [
     "Side facades of an interior (non-corner) lot: A-3 draws only the two corner-option elevations; blocked on RFI-005",

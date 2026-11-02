@@ -149,8 +149,8 @@
     },
     {
       "path": "assets/models/Modelo-VIII-reviewed-v3.blend",
-      "bytes": 677440,
-      "sha256": "00e5d8b268103bcc2ef24b737425697da4fbdb075034e1b22e8e3cee3cdb97f8"
+      "bytes": 810643,
+      "sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd"
     },
     {
       "path": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -174,8 +174,8 @@
     },
     {
       "path": "assets/previews/house-ground-floor-v3.png",
-      "bytes": 1360421,
-      "sha256": "e9537bbb54181e9ab73085aa9d962abc5e5b058742ea0ed4a9afe4bdeb77dae2"
+      "bytes": 1367082,
+      "sha256": "ff4dfa692b8b636602e7e12eedb19b0d9c51e3536551c34bd9d455a5617d51cd"
     },
     {
       "path": "assets/previews/house-tour-poster-v2.png",
@@ -189,8 +189,8 @@
     },
     {
       "path": "assets/previews/house-upper-floor-v3.png",
-      "bytes": 1387143,
-      "sha256": "42de818d1e521da27eade782b0f3cb881d479dc869a85138091bcc1a99d49463"
+      "bytes": 1389320,
+      "sha256": "3ec8ed7416ad0d1c798d0f85cd2a6655ca64669e682f371f7bb49a2ef5cd9a2b"
     },
     {
       "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
@@ -284,8 +284,8 @@
     },
     {
       "path": "evidence/v3/build-v3-record.json",
-      "bytes": 34541,
-      "sha256": "2da852a951822c8448b9adbe1cdaba70875c916ff3f152acc0864155da05009c"
+      "bytes": 89840,
+      "sha256": "0c5dce84ea50d98705bd54905d7b938e33346ede1bc090c9e1e8cbd0957f5d7f"
     },
     {
       "path": "evidence/v3/element-positions.json",
@@ -295,22 +295,22 @@
     {
       "path": "evidence/v3/master-audit.json",
       "bytes": 4776,
-      "sha256": "6f1442e4fa587ffcb08e59747eec1b8c38ae869586796e7c93493eda59dca18e"
+      "sha256": "8e2f5885f7c3d22ec68f7b231120017339548253b2ed597d7eb64aa582bcf633"
     },
     {
       "path": "evidence/v3/room-audit-v2.json",
-      "bytes": 55307,
-      "sha256": "0f6de78a221c702356d1c29036cbb456aeaefd0c8b0e6d2756c8306d9a8dbb0d"
+      "bytes": 56880,
+      "sha256": "8269425ea23a37a9633c40274373114ce89a7abeacc0111f2d867e38464157ae"
     },
     {
       "path": "evidence/v3/room-audit-v3.json",
-      "bytes": 55474,
-      "sha256": "b3ca1cb6e537341669828d2b62c51318e55f0d6f53c84f28c22913d15d6dc6eb"
+      "bytes": 61060,
+      "sha256": "15d89d69eb1038b6d19a1ac6b0ed5e6bb38d82c0d59e30396b4da31e13bcba9e"
     },
     {
       "path": "evidence/v3/room-expectations.json",
-      "bytes": 54187,
-      "sha256": "383147274a5a739bef7fcc8bd31586da6469295d74feea7283acdbaec51a3787"
+      "bytes": 55377,
+      "sha256": "b13d8a52e29c89f0e13cf6954c922dc61a69450aa057fc177ae9852a4e0780bc"
     },
     {
       "path": "exports/README.md",

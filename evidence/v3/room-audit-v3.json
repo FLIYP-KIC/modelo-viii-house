@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-01T23:49:36+00:00",
+  "checked_at_utc": "2026-11-02T03:33:15+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "input_sha256": "00e5d8b268103bcc2ef24b737425697da4fbdb075034e1b22e8e3cee3cdb97f8",
+  "input_sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd",
   "spec": "evidence/v3/room-expectations.json",
   "tolerance_m": 0.01,
   "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",
@@ -1373,9 +1373,14 @@
       "sheet": "P-1",
       "pdf_page": 9,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 4,
+      "matches": [
+        "E1-105 | water heater outlet, 30 A | Laundry (14)",
+        "P1-015 | solar water heater cold-water stub | Closet (19)",
+        "P1-018 | water heater P-8 | Laundry (14)",
+        "SOL-01 | solar water heater (proposed, RFI-010) | Roof"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-09",
@@ -1395,9 +1400,12 @@
       "sheet": "P-1",
       "pdf_page": 9,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 2,
+      "matches": [
+        "P1-007 | hose bib | Exterior",
+        "P1-008 | hose bib | Carport (7)"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-11",
@@ -1406,9 +1414,11 @@
       "sheet": "P-1",
       "pdf_page": 9,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 1,
+      "matches": [
+        "P1-011 | water meter | Exterior"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-12",
@@ -1417,9 +1427,14 @@
       "sheet": "P-1",
       "pdf_page": 9,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 4,
+      "matches": [
+        "P1-009 | roof vent pipe, 2 in | Stair (17)",
+        "P1-010 | roof vent pipe, 2 in | Half bath (6)",
+        "P1-016 | roof vent pipe, 2 in | Laundry (14)",
+        "P1-017 | roof vent pipe, 2 in | Walk-in closet (13), bedroom 3"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-13",
@@ -1428,9 +1443,12 @@
       "sheet": "P-1",
       "pdf_page": 9,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 2,
+      "matches": [
+        "P1-015 | solar water heater cold-water stub | Closet (19)",
+        "SOL-01 | solar water heater (proposed, RFI-010) | Roof"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-14",
@@ -1439,9 +1457,27 @@
       "sheet": "A-2",
       "pdf_page": 3,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 17,
+      "matches": [
+        "A2-001 | splash block 18 x 18 in | Exterior",
+        "A2-002 | splash block 18 x 18 in | Exterior",
+        "A2-003 | splash block 18 x 18 in | Exterior",
+        "A2-004 | splash block 18 x 18 in | Exterior",
+        "A2-005 | splash block 18 x 18 in | Exterior",
+        "A2-006 | splash block 18 x 18 in | Exterior",
+        "A2-007 | splash block 18 x 18 in | Exterior",
+        "A2-008 | splash block 18 x 18 in | Exterior",
+        "A2-009 | roof drain | Roof",
+        "A2-010 | roof drain | Roof",
+        "A2-011 | roof drain | Roof",
+        "A2-012 | roof drain | Roof",
+        "A2-013 | roof drain | Roof",
+        "A2-014 | roof drain | Roof",
+        "A2-015 | roof drain | Roof",
+        "A2-016 | roof drain | Roof",
+        "A2-017 | roof drain | Roof"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-15",
@@ -1450,9 +1486,30 @@
       "sheet": "E-1",
       "pdf_page": 13,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 29,
+      "matches": [
+        "E1-024 | ceiling light fixture | Exterior",
+        "E1-025 | ceiling light fixture | Dining room (3)",
+        "E1-026 | ceiling light fixture | Family room (4)",
+        "E1-027 | ceiling light fixture | Kitchen (5)",
+        "E1-028 | ceiling light fixture | Living room (2)",
+        "E1-029 | ceiling light fixture | Living room (2)",
+        "E1-030 | wall light fixture (sconce) | Stair (17)",
+        "E1-031 | ceiling light fixture | Storage closet (8)",
+        "E1-032 | ceiling light fixture | Living room (2)",
+        "E1-033 | wall light fixture (sconce) | Half bath (6)",
+        "E1-034 | ceiling light fixture | Porch (1)",
+        "E1-035 | ceiling light fixture | Carport (7)",
+        "E1-036 | ceiling light fixture | Carport (7)",
+        "E1-037 | wall light fixture (sconce) | Exterior",
+        "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+        "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+        "E1-078 | ceiling light fixture | Laundry (14)",
+        "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+        "E1-080 | ceiling light fixture | Hall (18)",
+        "E1-081 | wall light fixture (sconce) | Bathroom (15)"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-16",
@@ -1461,9 +1518,15 @@
       "sheet": "E-2",
       "pdf_page": 14,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 5,
+      "matches": [
+        "E2-005 | smoke detector (interconnected) | Living room (2)",
+        "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+        "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+        "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+        "E2-017 | smoke detector (interconnected) | Master bedroom (12)"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-17",
@@ -1472,9 +1535,14 @@
       "sheet": "E-1",
       "pdf_page": 13,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 4,
+      "matches": [
+        "E1-001 | carport motor control junction box | Carport (7)",
+        "E1-002 | carport motor junction box | Carport (7)",
+        "E1-023 | kitchen hood junction box | Kitchen (5)",
+        "E1-039 | meter socket with main breaker | Exterior"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-18",
@@ -1483,9 +1551,22 @@
       "sheet": "M-1",
       "pdf_page": 12,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 12,
+      "matches": [
+        "M1-001 | A/C wall-mounted air handler | Family room (4)",
+        "M1-002 | A/C wall-mounted air handler | Dining room (3)",
+        "M1-003 | A/C condensing unit | Roof",
+        "M1-004 | A/C condensing unit | Roof",
+        "M1-005 | A/C condensing unit | Roof",
+        "M1-006 | A/C condensing unit | Roof",
+        "M1-007 | A/C condensing unit | Roof",
+        "M1-008 | A/C condensing unit | Roof",
+        "M1-009 | A/C wall-mounted air handler | Bedroom 2 (10)",
+        "M1-010 | A/C wall-mounted air handler | Bedroom 1 (9)",
+        "M1-011 | A/C wall-mounted air handler | Bedroom 3 (11)",
+        "M1-012 | A/C wall-mounted air handler | Master bedroom (12)"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-19",
@@ -1494,9 +1575,16 @@
       "sheet": "M-1",
       "pdf_page": 12,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 6,
+      "matches": [
+        "M1-003 | A/C condensing unit | Roof",
+        "M1-004 | A/C condensing unit | Roof",
+        "M1-005 | A/C condensing unit | Roof",
+        "M1-006 | A/C condensing unit | Roof",
+        "M1-007 | A/C condensing unit | Roof",
+        "M1-008 | A/C condensing unit | Roof"
+      ],
+      "status": "ok"
     },
     {
       "id": "UF-52",
@@ -2202,11 +2290,47 @@
       "actual_ft_in": "0'-0\"",
       "delta_cm": 0.0,
       "status": "ok"
+    },
+    {
+      "id": "EP-01",
+      "area": "House",
+      "what": "engineer-sheet elements placed within 5 cm of their tabulated positions",
+      "sheet": "E-1, E-2, P-1, M-1, A-2",
+      "pdf_page": 13,
+      "expected": "169 of 169 within 0.05 m",
+      "note": "Wall items are checked along their wall only, since a symbol's offset from the wall is diagrammatic; items moved to fit (over glazing, past a wall end, off a parapet, clear of another roof item) are listed under unchecked_axes. Every item must lie within 0.9 m of its drawn position, IDs must be unique, and an item without a checked axis must record why it moved",
+      "actual": 169,
+      "missing": [],
+      "missing_count": 0,
+      "outside": [],
+      "duplicates": [],
+      "unchecked_axes": [
+        "A2-015",
+        "E1-033",
+        "E1-070",
+        "E1-084",
+        "E1-087",
+        "E1-095",
+        "E1-098"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "PR-20",
+      "area": "Porch (1)",
+      "what": "porch canopy (A-2 low roof drained by A2-015; A-3 band over the open porch)",
+      "sheet": "A-2",
+      "pdf_page": 3,
+      "expected": "1",
+      "note": "Found in S06b: E-1's porch light had no ceiling (F-23)",
+      "actual": 1,
+      "missing": [],
+      "status": "ok"
     }
   ],
   "summary": {
-    "ok": 156,
-    "missing": 12,
+    "ok": 169,
+    "missing": 1,
     "wrong": 1
   },
   "not_checked": [

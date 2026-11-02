@@ -1,7 +1,8 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-22 from docs/ACCURACY_FINDINGS.md,
-rebuilds the clipped review scenes, optionally renders the floor previews, and saves a new file.
+Applies the drawing corrections F-01...F-06 and F-14...F-23 from docs/ACCURACY_FINDINGS.md, places
+the engineer-sheet elements of evidence/v3/element-positions.json (place_elements.py), rebuilds the
+clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
 record lists each change with its world bounds before and after.
 """
@@ -17,6 +18,8 @@ import bpy
 from mathutils import Matrix, Vector
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import place_elements  # noqa: E402  (module beside this script, found once ROOT is known)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -285,6 +288,19 @@ def fix_front_edge():
     set_box("F-21", "Carport white fascia", (low.x, -0.152, 2.438), (high.x, 0.0, UF + 10 * 0.0254))
 
 
+# --- F-23 porch canopy: A-2's low roof over the 4'-2" x 5'-6" porch (drain A2-015), at the band A-3 draws over the open porch
+def fix_porch_canopy():
+    add_box("F-23", "Porch canopy | A-2 low roof", (-0.046, 4.267, 8 * FT + 0.0254), (1.270, 5.944, 9 * FT + 7 * 0.0254),
+            "Warm white plaster", "02 Upper floor - slab and exterior walls")
+
+
+# --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
+def fix_engineer_elements():
+    table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
+    record["elements_table"] = {"path": "evidence/v3/element-positions.json", "rows": len(table["elements"])}
+    record["elements_placed"] = place_elements.place(scene, table["elements"], log)
+
+
 def rebuild_review(stage):
     """Port of archive/session-scripts/audit/render_review_v2.py: copies clipped at sill height."""
     title = "Review - Ground floor" if stage == "ground" else "Review - Upper floor"
@@ -371,13 +387,13 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plan S06a: architectural corrections F-01...F-06 and F-14...F-22; engineer-sheet elements follow in S06b",
+    "scope": "Plans S06a and S06b: architectural corrections F-01...F-06 and F-14...F-23, then the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_piers, fix_grade, fix_bedroom_doors, fix_master_wc,
                  fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
-                 fix_parapets, fix_front_edge):
+                 fix_parapets, fix_front_edge, fix_porch_canopy, fix_engineer_elements):
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

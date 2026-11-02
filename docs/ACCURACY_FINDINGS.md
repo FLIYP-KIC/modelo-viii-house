@@ -214,3 +214,58 @@ The spec now has 169 checks (UF-54…UF-56 added).
 
   These are review images, not accuracy evidence.
 - **Known limitation, unchanged:** the stair landing is a solid block from the floor, so it fills the part of the storage closet beneath it (x 6.426–6.781 m). The stair stays schematic under RFI-002.
+
+## S06b: engineer-sheet elements in v3
+
+Plan session S06b, 2026-11-01. The v3 build (`python3 scripts/run_build_v3.py --force --previews assets/previews`) now also runs `scripts/place_elements.py`. It places the 169 elements of `evidence/v3/element-positions.json`, plus a `proposed` solar water heater, as generic housings. v2 is still unchanged.
+
+### Found while placing
+
+| # | Checks | Area | Severity | Drawing says | v2 model has | Fixed in v3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-23 | PR-20 | Porch canopy | missing | A-2 draws a low roof over the 4'-2" × 5'-6" porch, drained by A2-015 "to grade". A-3's left corner option shows a band over the open porch, 8'-1"–9'-7". E-1 puts a ceiling light there | Nothing over the porch (the upper slab and roof stop at the step) | Canopy x −0.046–1.270 m, y 4.267–5.944 m, 8'-1"–9'-7"; thickness provisional (RFI-003) |
+
+### Placement rules
+
+- **Lights and ceiling devices:** under the surface found by a ray cast upward from the element.
+- **Floor and grade items:** on the surface found downward.
+- **Roof items:** on the main roof finish, with the whole footprint on it, kept 1 cm inside the 6" parapets and 2 cm clear of other roof items. The step drain A2-015 sits on the porch canopy.
+- **Side-by-side devices:** devices that would overlap on one wall face (for example a receptacle next to a T.V. outlet) are ganged side by side (7 pairs), at most 4.1 cm from their drawn spot.
+- **Wall items:** on the long face of the nearest wall piece at their height, on the symbol's side, clamped to fit the piece.
+- **Heights:**
+  - from the sheets where given: wall lights above 6'-0" (E-1 note E), set at 7'-2" (2.2 m) to clear the 6'-10" mirror top; the water heater outlet at 6'-6";
+  - otherwise `proposed`: switches 4'-0"; receptacles 1'-4" (3'-6" in kitchen, baths and laundry); meter and panel 5'-0"; A/C heads with their tops 6" below the ceiling.
+
+### Position check (EP-01)
+
+All 169 elements are placed within ±5 cm of their table rows on every axis checked, all are within 0.9 m of their drawn spot, and every ID is unique; on v2 the check reports them missing. Wall items are checked along their wall only. Seven moved to fit and have no checked axis:
+
+| Element | Why it moved |
+| --- | --- |
+| E1-033 (half-bath wall light) | Drawn over window F; moved 0.18 m along the wall to the solid piece |
+| E1-084 (upper stair wall light) | Drawn over window G; moved 0.40 m |
+| E1-087 (master vanity wall light) | Drawn over window E; moved 0.69 m to the wall between the two E windows |
+| E1-070 (bedroom 3 receptacle) | Drawn at the glazed bay; moved 0.47 m to the nearest solid piece |
+| E1-095 (hall 3-way switch) | Drawn past the end of the bedroom 3 hall wall; moved 0.70 m onto it |
+| E1-098 (stair 3-way switch) | Drawn past the end of the closet partition; moved 0.12 m |
+| A2-015 (porch roof drain) | Drawn on the step parapet; moved 0.15 m and 0.35 m so its whole footprint is on the canopy |
+
+Five roof items moved on one axis and stay checked on the other:
+
+- **Clear of the front frame and entry-bay cap:** drains A2-013, A2-016 and A2-017, 5–10 cm in y.
+- **Inside the parapet:** the solar riser stub P1-015, 8 cm in x.
+- **Off drain A2-011:** the A/C unit M1-006, which M-1 draws at the drain's spot; moved 23 cm in x.
+
+### Results
+
+| Model | Checks | ok | wrong | missing |
+| --- | --- | --- | --- | --- |
+| v2 (unchanged) | 171 | 123 | 27 | 21 |
+| v3 after S06a | 169 | 156 | 1 | 12 |
+| v3 after S06b | 171 | 169 | 1 | 1 |
+
+- **Still open:**
+  - ST-02 (carport opening; RFI-003);
+  - PR-09, the microwave and oven models (F-08), staging for S16.
+- **No regressions:** no row changed status or value between the S06a and S06b v3 reports.
+- **Master audit:** 25/25.
