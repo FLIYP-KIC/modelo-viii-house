@@ -192,7 +192,12 @@ Read the [plan overview](README.md) first. This phase makes the Blender master a
   - the appliance models (F-08) go to S16.
 - **project.json** now points at v3, and the presentation file is stale.
 
-**S06b (next):** place the elements of `evidence/v3/element-positions.json` in v3, in collections `11 Structure - visible` if needed, `12 Lighting fixtures - E-sheets`, `13 Plumbing - visible`, and new collections for electrical devices and the M-1 units. Each element keeps its ID and `per <sheet>` label. Then re-run both audits and add a position check (±5 cm) against the table.
+**Result, S06b (2026-11-01):** done.
+
+- **Placement:** `scripts/place_elements.py`, called by the v3 build, places all 169 elements of `evidence/v3/element-positions.json` plus a `proposed` solar water heater. Collections: `12 Lighting fixtures - E-sheets`, `13 Plumbing - visible`, `14 Electrical devices - E-sheets` and `15 Mechanical - M-1 generic units`. Collection 11 was not needed, because no structure is exposed beyond F-21's edge.
+- **Position check:** EP-01 compares each element with its row within ±5 cm. All 169 are placed. 162 are checked on at least one axis; 7 moved to fit and are listed.
+- **New finding F-23:** the porch canopy that A-2 drains was missing (the E-1 porch light had no ceiling). It is added.
+- **Audits:** room audit of v3: 169 ok, 1 wrong (ST-02, RFI-003), 1 missing (PR-09, appliance models for S16) over 171 checks. Master audit: 25/25.
 
 ---
 

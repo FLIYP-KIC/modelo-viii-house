@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-11-01 — plan S06b: engineer-sheet elements in v3
+
+- Added `scripts/place_elements.py`, called by the v3 build. It places the 169 elements of `evidence/v3/element-positions.json` in `assets/models/Modelo-VIII-reviewed-v3.blend` as generic housings, each on the wall, ceiling, floor or roof surface found from the model's geometry:
+  - 29 light fixtures, 29 switches, 37 receptacles, 3 special outlets, 5 smoke detectors and 12 low-voltage outlets;
+  - the meter socket, load centre and junction boxes;
+  - 6 A/C heads and 6 roof units;
+  - 9 roof drains and 8 splash blocks;
+  - the hose bibs, cleanouts, water meter and valve box, roof vents and water heater;
+  - a `proposed` solar water heater (RFI-010).
+
+  Heights the sheets do not give are labelled `proposed`. Roof items stand wholly on the roof finish, clear of each other, and side-by-side devices are ganged.
+- Added F-23, found while placing: the porch canopy that A-2 drains (drain A2-015) was missing, so E-1's porch light had no ceiling. It is added at 8'-1"–9'-7" per A-3.
+- Added EP-01 to the room audit, and PR-20 for the canopy. EP-01 checks every element within ±5 cm of its table row (wall items along their wall), within 0.9 m overall and with unique IDs.
+- Results: room audit of v3 169 ok / 1 wrong (ST-02, RFI-003) / 1 missing (PR-09, appliance models, S16) over 171 checks; v2 gives 123 / 27 / 21. Master audit 25/25. Previews and review scenes rebuilt.
+
 ## 2026-11-01 — plan S06a: v3 master with the architectural corrections
 
 - Added `assets/models/Modelo-VIII-reviewed-v3.blend`, built from the unchanged v2 master by the new `scripts/run_build_v3.py` and `scripts/build_v3.py`. project.json now points at v3.

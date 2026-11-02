@@ -9,6 +9,7 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import sys
@@ -81,6 +82,32 @@ def measure(scene, depsgraph, rule):
     raise ValueError(f"unknown measure type: {kind}")
 
 
+def element_positions(scene, rule):
+    """Placed engineer-sheet elements against their table: plan distance on each object's checked axes."""
+    table = json.loads((ROOT / rule["table"]).read_text(encoding="utf-8"))["elements"]
+    ids = [o["element_id"] for o in scene.objects if "element_id" in o.keys()]
+    placed = {o["element_id"]: o for o in scene.objects if "element_id" in o.keys()}
+    duplicates = sorted({i for i in ids if ids.count(i) > 1})
+    missing = [r["id"] for r in table if r["id"] not in placed]
+    outside, unchecked = [], []
+    for r in table:
+        o = placed.get(r["id"])
+        if o is None:
+            continue
+        here = o.matrix_world.translation
+        axes = str(o.get("position_axes", "xy"))
+        moved = "slid_along_wall_m" in o.keys() or "shifted_m" in o.keys()
+        if not axes:
+            unchecked.append(r["id"])
+        delta = max([abs(here[AXES[a]] - r[f"{a}_m"]) for a in axes] or [0.0])
+        # Checked axes within tolerance; every item within the placement reach; an unchecked axis must say why it moved.
+        if delta > rule["tolerance_m"] or math.hypot(here.x - r["x_m"], here.y - r["y_m"]) > rule["max_offset_m"] or (len(axes) < 2 and not moved and o.get("wall") is None):
+            outside.append({"id": r["id"], "delta_cm": round(delta * 100, 1), "offset_m": round(math.hypot(here.x - r["x_m"], here.y - r["y_m"]), 3)})
+    status = "missing" if missing else "wrong" if outside or duplicates else "ok"
+    return {"actual": len(table) - len(missing), "missing": missing[:20], "missing_count": len(missing), "outside": outside,
+            "duplicates": duplicates, "unchecked_axes": unchecked, "status": status}
+
+
 def run_check(scene, depsgraph, check, tolerance):
     rule = check["measure"]
     row = {key: check[key] for key in ("id", "area", "what", "sheet", "pdf_page", "expected")}
@@ -92,6 +119,8 @@ def run_check(scene, depsgraph, check, tolerance):
             found = [n for n in rule["names"] if n in names or any(m.startswith(n + " | ") for m in names)]
             row.update(actual=len(found), missing=[n for n in rule["names"] if n not in found])
             row["status"] = "ok" if len(found) == len(rule["names"]) else "missing"
+        elif rule["type"] == "element_positions":
+            row.update(element_positions(scene, rule))
         elif rule["type"] == "keywords":
             hits = sorted(o.name for o in scene.objects if any(k in o.name.lower() for k in rule["keywords"]))
             row.update(actual=len(hits), matches=hits[:20], status="ok" if hits else "missing")

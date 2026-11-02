@@ -3,7 +3,7 @@
  "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
  "model_scene": "Modelo VIII - Architectural Model",
  "tolerance_m": 0.01,
- "conventions": "Model metres: +X left to right on A-1, +Y front (carport) to rear, +Z up. Faces are object bounds; 'min'/'max' pick a face along the axis and 'center' its midpoint. Expected values are dimension strings read from the cited sheet unless the note says 'scaled'. A check may set its own tolerance_m. Element positions from the diagrammatic E, P, M and A-2 sheets are tabulated in evidence/v3/element-positions.json (+/-5 cm) for S06; this spec checks their presence.",
+ "conventions": "Model metres: +X left to right on A-1, +Y front (carport) to rear, +Z up. Faces are object bounds; 'min'/'max' pick a face along the axis and 'center' its midpoint. Expected values are dimension strings read from the cited sheet unless the note says 'scaled'. A check may set its own tolerance_m. Element positions from the diagrammatic E, P, M and A-2 sheets are tabulated in evidence/v3/element-positions.json (+/-5 cm) for S06; this spec checks their presence (PR-08...PR-19) and, since S06b, their positions (EP-01).",
  "not_checked": [
   "Side facades of an interior (non-corner) lot: A-3 draws only the two corner-option elevations; blocked on RFI-005",
   "The 19'-6\" volume running about 20'-11\" back along the right side (A-3 right elevation, A-4 sections A and B, about 13'-2\" wide) against A-2 and v2, which show only the front facade and a 5'-0\" return: conflict in the drawings, RFI-003; not a check until answered",
@@ -2738,6 +2738,36 @@
     ]
    },
    "note": "v2 centres 4\" parapets on the slab edge, so they stand 2\" proud"
+  },
+  {
+   "id": "EP-01",
+   "area": "House",
+   "what": "engineer-sheet elements placed within 5 cm of their tabulated positions",
+   "sheet": "E-1, E-2, P-1, M-1, A-2",
+   "pdf_page": 13,
+   "expected": "169 of 169 within 0.05 m",
+   "measure": {
+    "type": "element_positions",
+    "table": "evidence/v3/element-positions.json",
+    "tolerance_m": 0.05,
+    "max_offset_m": 0.9
+   },
+   "note": "Wall items are checked along their wall only, since a symbol's offset from the wall is diagrammatic; items moved to fit (over glazing, past a wall end, off a parapet, clear of another roof item) are listed under unchecked_axes. Every item must lie within 0.9 m of its drawn position, IDs must be unique, and an item without a checked axis must record why it moved"
+  },
+  {
+   "id": "PR-20",
+   "area": "Porch (1)",
+   "what": "porch canopy (A-2 low roof drained by A2-015; A-3 band over the open porch)",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "1",
+   "measure": {
+    "type": "present",
+    "names": [
+     "Porch canopy | A-2 low roof"
+    ]
+   },
+   "note": "Found in S06b: E-1's porch light had no ceiling (F-23)"
   }
  ]
 }

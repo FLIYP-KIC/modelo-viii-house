@@ -39,6 +39,7 @@ python3 scripts/run_room_audit.py --model <revision.blend> --output work/room-au
 
 This compares the model with dimension strings and element presence from the drawings, using the checks in `evidence/v3/room-expectations.json`. Each check names the cited sheet and PDF page and the model faces measured, using object bounds along X, Y or Z (`min`, `max` or `center`). Tolerance is ±1 cm unless a check sets its own `tolerance_m`.
 
+- **Element positions (EP-01):** each placed element is compared with its table row within ±5 cm. Wall items are compared only along their wall, since a symbol's offset from the wall is diagrammatic. Items moved to fit (over glazing, past a wall end, inside the parapets) are listed as `unchecked_axes`.
 - **Statuses:** `ok`, `wrong`, `missing` and `error`. Findings are results, not script failures. The launcher exits non-zero only if the audit could not run or an object named in the spec is missing.
 - **Safety:** it opens the model in background Blender with auto-run scripts disabled and never saves it.
 - **Limits:** a passing row means the model matches that dimension string; it says nothing about rooms or elements the spec does not cover. The spec's `not_checked` list states the gaps. On 2026-11-01 the v2 master gave 95 ok, 8 wrong and 14 missing in part a, and 123 ok, 24 wrong and 19 missing over all 166 checks after S05b (docs/ACCURACY_FINDINGS.md).
@@ -76,6 +77,7 @@ The first command builds `assets/models/Modelo-VIII-reviewed-v3.blend` from the 
 - **What `scripts/build_v3.py` does:**
   - applies each correction as a named step (F-01…F-06, F-14…F-22), tagging every changed object with `fix_ref`;
   - rebuilds the two clipped review scenes, using the method of the archived v2 render script;
+  - places the engineer-sheet elements from `evidence/v3/element-positions.json` (`scripts/place_elements.py`), finding each wall, ceiling, floor or roof surface from the geometry;
   - purges data no scene uses before saving;
   - with `--previews`, renders `house-<floor>-floor-v3.png` with Cycles at 32 samples;
   - writes `evidence/v3/build-v3-record.json`, with every change's bounds before and after and both file hashes.

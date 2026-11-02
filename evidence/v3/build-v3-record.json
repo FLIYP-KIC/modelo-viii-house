@@ -1,22 +1,27 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-01T23:49:19+00:00",
+  "built_at_utc": "2026-11-02T03:32:58+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plan S06a: architectural corrections F-01...F-06 and F-14...F-22; engineer-sheet elements follow in S06b",
+  "scope": "Plans S06a and S06b: architectural corrections F-01...F-06 and F-14...F-23, then the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
+  "elements_table": {
+    "path": "evidence/v3/element-positions.json",
+    "rows": 169
+  },
+  "elements_placed": 170,
   "review_scenes": [
     {
       "scene": "Review - Ground floor",
       "cut_height_m": 1.0058,
-      "copies": 118,
+      "copies": 146,
       "preview": "assets/previews/house-ground-floor-v3.png"
     },
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 285,
+      "copies": 325,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
@@ -2010,8 +2015,3086 @@
           2.8448
         ]
       ]
+    },
+    {
+      "fix": "F-23",
+      "object": "Porch canopy | A-2 low roof",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          -0.658,
+          -0.8385,
+          -0.2286
+        ],
+        [
+          0.658,
+          0.8385,
+          0.2286
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-001 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          -0.4576,
+          15.4434,
+          -0.2032
+        ],
+        [
+          -0.0004,
+          15.9006,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-002 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.6724,
+          15.4434,
+          -0.2032
+        ],
+        [
+          8.1296,
+          15.9006,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-003 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          -0.4556,
+          10.7194,
+          0.0076
+        ],
+        [
+          0.0016,
+          11.1766,
+          0.0576
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-004 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.6724,
+          10.7194,
+          -0.2032
+        ],
+        [
+          8.1296,
+          11.1766,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-005 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          -0.4576,
+          6.0194,
+          -0.2032
+        ],
+        [
+          -0.0004,
+          6.4766,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-006 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.6724,
+          6.0194,
+          -0.2032
+        ],
+        [
+          8.1296,
+          6.4766,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-007 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.6704,
+          0.5554,
+          -0.2032
+        ],
+        [
+          8.1276,
+          1.0126,
+          -0.1532
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-008 | splash block 18 x 18 in | Exterior",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          0.8394,
+          0.5324,
+          0.0076
+        ],
+        [
+          1.2966,
+          0.9896,
+          0.0576
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-009 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          0.18,
+          15.599,
+          5.1653
+        ],
+        [
+          0.33,
+          15.749,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-010 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.343,
+          15.599,
+          5.1653
+        ],
+        [
+          7.493,
+          15.749,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-011 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          0.184,
+          10.875,
+          5.1653
+        ],
+        [
+          0.334,
+          11.025,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-012 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.343,
+          10.873,
+          5.1653
+        ],
+        [
+          7.493,
+          11.023,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-013 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          0.18,
+          6.275,
+          5.1653
+        ],
+        [
+          0.33,
+          6.425,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-014 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.343,
+          6.175,
+          5.1653
+        ],
+        [
+          7.493,
+          6.325,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-015 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          1.115,
+          4.288,
+          2.921
+        ],
+        [
+          1.265,
+          4.438,
+          2.951
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-016 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          7.3584,
+          0.789,
+          5.1653
+        ],
+        [
+          7.5084,
+          0.939,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-11",
+      "object": "A2-017 | roof drain | Roof",
+      "action": "placed per A-2",
+      "before": null,
+      "after": [
+        [
+          1.426,
+          0.788,
+          5.1653
+        ],
+        [
+          1.576,
+          0.938,
+          5.1953
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-001 | carport motor control junction box | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.239,
+          6.076,
+          1.159
+        ],
+        [
+          3.359,
+          6.096,
+          1.279
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-002 | carport motor junction box | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.432,
+          3.599,
+          2.4184
+        ],
+        [
+          4.552,
+          3.719,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-003 | duplex receptacle | Exterior",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.499,
+          15.1384,
+          0.3485
+        ],
+        [
+          5.569,
+          15.1504,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-004 | duplex receptacle | Family room (4)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.499,
+          14.974,
+          0.3485
+        ],
+        [
+          5.569,
+          14.986,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-005 | duplex receptacle | Dining room (3)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          14.42,
+          0.3485
+        ],
+        [
+          0.1644,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-006 | duplex receptacle | Dining room (3)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          14.42,
+          0.3485
+        ],
+        [
+          3.4036,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-007 | duplex receptacle | Family room (4)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          14.42,
+          0.3485
+        ],
+        [
+          3.568,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-008 | duplex receptacle | Family room (4)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          13.248,
+          0.3485
+        ],
+        [
+          7.5184,
+          13.318,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-009 | duplex receptacle | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          11.118,
+          1.0095
+        ],
+        [
+          7.5184,
+          11.188,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-010 | duplex receptacle | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          10.772,
+          0.3485
+        ],
+        [
+          0.1644,
+          10.842,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-011 | duplex receptacle | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          10.024,
+          1.0095
+        ],
+        [
+          7.5184,
+          10.094,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-012 | duplex receptacle | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          8.954,
+          0.3485
+        ],
+        [
+          3.4036,
+          9.024,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-013 | duplex receptacle | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.89,
+          8.8,
+          1.0095
+        ],
+        [
+          4.96,
+          8.812,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-014 | duplex receptacle | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          6.72,
+          8.8,
+          1.0095
+        ],
+        [
+          6.79,
+          8.812,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-015 | duplex receptacle | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.66,
+          8.8,
+          1.0095
+        ],
+        [
+          5.73,
+          8.812,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-016 | duplex receptacle | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.64,
+          7.7216,
+          0.3485
+        ],
+        [
+          2.71,
+          7.7336,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-017 | duplex receptacle | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          7.332,
+          0.3485
+        ],
+        [
+          0.1644,
+          7.402,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-018 | duplex receptacle | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.8656,
+          6.95,
+          0.3485
+        ],
+        [
+          1.8776,
+          7.02,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-019 | duplex receptacle | Storage closet (8)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.897,
+          6.5534,
+          0.3485
+        ],
+        [
+          5.967,
+          6.5654,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-020 | duplex receptacle | Half bath (6)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          6.596,
+          1.0095
+        ],
+        [
+          3.4036,
+          6.666,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-021 | duplex receptacle | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.4204,
+          5.148,
+          0.3485
+        ],
+        [
+          1.4324,
+          5.218,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-022 | duplex receptacle | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          3.292,
+          0.3485
+        ],
+        [
+          7.5184,
+          3.362,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-023 | kitchen hood junction box | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.005,
+          10.658,
+          2.4184
+        ],
+        [
+          5.125,
+          10.778,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-024 | ceiling light fixture | Exterior",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.386,
+          15.443,
+          2.3784
+        ],
+        [
+          5.686,
+          15.743,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-025 | ceiling light fixture | Dining room (3)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.623,
+          13.018,
+          2.3784
+        ],
+        [
+          1.923,
+          13.318,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-026 | ceiling light fixture | Family room (4)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.394,
+          13.018,
+          2.3784
+        ],
+        [
+          5.694,
+          13.318,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-027 | ceiling light fixture | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.74,
+          9.769,
+          2.3784
+        ],
+        [
+          6.04,
+          10.069,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-028 | ceiling light fixture | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.623,
+          9.702,
+          2.3784
+        ],
+        [
+          1.923,
+          10.002,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-029 | ceiling light fixture | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.862,
+          8.03,
+          2.3784
+        ],
+        [
+          4.162,
+          8.33,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-030 | wall light fixture (sconce) | Stair (17)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.4184,
+          7.497,
+          2.125
+        ],
+        [
+          7.5184,
+          7.697,
+          2.275
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-031 | ceiling light fixture | Storage closet (8)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.539,
+          6.766,
+          1.3421
+        ],
+        [
+          5.839,
+          7.066,
+          1.4021
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-032 | ceiling light fixture | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.863,
+          6.683,
+          2.3784
+        ],
+        [
+          1.163,
+          6.983,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-033 | wall light fixture (sconce) | Half bath (6)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.0968,
+          6.2484,
+          2.125
+        ],
+        [
+          3.2968,
+          6.3484,
+          2.275
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-034 | ceiling light fixture | Porch (1)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.483,
+          4.957,
+          2.4038
+        ],
+        [
+          0.783,
+          5.257,
+          2.4638
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-035 | ceiling light fixture | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.218,
+          3.177,
+          2.3784
+        ],
+        [
+          3.518,
+          3.477,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-036 | ceiling light fixture | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.482,
+          3.177,
+          2.3784
+        ],
+        [
+          5.782,
+          3.477,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-037 | wall light fixture (sconce) | Exterior",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.168,
+          1.12,
+          2.125
+        ],
+        [
+          1.268,
+          1.32,
+          2.275
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          8.93,
+          1.149
+        ],
+        [
+          3.656,
+          9.29,
+          1.899
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-039 | meter socket with main breaker | Exterior",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.148,
+          0.658,
+          1.334
+        ],
+        [
+          1.268,
+          0.938,
+          1.714
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-040 | range outlet, 50 A | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.015,
+          10.889,
+          0.25
+        ],
+        [
+          5.115,
+          10.989,
+          0.35
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-041 | service junction box | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.208,
+          0.357,
+          0.225
+        ],
+        [
+          1.268,
+          0.507,
+          0.375
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-042 | service junction box | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.208,
+          0.036,
+          0.225
+        ],
+        [
+          1.268,
+          0.186,
+          0.375
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-043 | switch | Dining room (3)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          14.083,
+          1.1615
+        ],
+        [
+          3.4036,
+          14.153,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-044 | switch | Dining room (3)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          14.163,
+          1.1615
+        ],
+        [
+          3.4036,
+          14.233,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-045 | switch | Family room (4)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          14.123,
+          1.1615
+        ],
+        [
+          3.568,
+          14.193,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-046 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          9.399,
+          1.1615
+        ],
+        [
+          3.568,
+          9.469,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-047 | switch | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.57,
+          9.246,
+          1.1615
+        ],
+        [
+          4.582,
+          9.316,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-048 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          9.195,
+          1.1615
+        ],
+        [
+          3.4036,
+          9.265,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-049 | switch | Kitchen (5)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.091,
+          8.8,
+          1.1615
+        ],
+        [
+          5.161,
+          8.812,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-050 | switch | Stair (17)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.583,
+          8.624,
+          1.1615
+        ],
+        [
+          4.653,
+          8.636,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-051 | switch | Half bath (6)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          6.859,
+          1.1615
+        ],
+        [
+          3.4036,
+          6.929,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-052 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          6.859,
+          1.1615
+        ],
+        [
+          3.568,
+          6.929,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-053 | switch | Storage closet (8)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.65,
+          6.5534,
+          1.1615
+        ],
+        [
+          5.72,
+          6.5654,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-054 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.4122,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.4822,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-055 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.4922,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.5622,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-056 | switch | Living room (2)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.594,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.664,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-057 | switch | Carport (7)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.465,
+          6.084,
+          1.1615
+        ],
+        [
+          3.535,
+          6.096,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-058 | dryer outlet | Laundry (14)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.03,
+          10.3876,
+          3.6003
+        ],
+        [
+          7.14,
+          10.3996,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-059 | duplex receptacle | Bedroom 2 (10)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.742,
+          15.6608,
+          2.9393
+        ],
+        [
+          1.812,
+          15.6728,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-060 | duplex receptacle | Bedroom 1 (9)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.501,
+          15.6608,
+          2.9393
+        ],
+        [
+          5.571,
+          15.6728,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-061 | duplex receptacle | Bedroom 2 (10)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          14.178,
+          2.9393
+        ],
+        [
+          3.4036,
+          14.248,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-062 | duplex receptacle | Bedroom 1 (9)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          14.115,
+          2.9393
+        ],
+        [
+          3.568,
+          14.185,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-063 | duplex receptacle | Bedroom 1 (9)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          14.112,
+          2.9393
+        ],
+        [
+          7.5184,
+          14.182,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-064 | duplex receptacle | Bedroom 2 (10)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          13.81,
+          2.9393
+        ],
+        [
+          0.1644,
+          13.88,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-065 | duplex receptacle | Laundry (14)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          6.237,
+          10.3876,
+          3.6003
+        ],
+        [
+          6.307,
+          10.3996,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-066 | duplex receptacle | Bathroom (15)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          9.923,
+          3.6003
+        ],
+        [
+          4.584,
+          9.993,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-067 | duplex receptacle | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.336,
+          10.0464,
+          2.9393
+        ],
+        [
+          1.406,
+          10.0584,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-068 | duplex receptacle | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          8.0025,
+          2.9393
+        ],
+        [
+          0.1644,
+          8.0725,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-069 | duplex receptacle | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          8.043,
+          2.9393
+        ],
+        [
+          3.4036,
+          8.113,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-070 | duplex receptacle | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.143,
+          6.096,
+          2.9393
+        ],
+        [
+          1.213,
+          6.108,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-071 | duplex receptacle | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          6.263,
+          4.6858,
+          2.9393
+        ],
+        [
+          6.333,
+          4.6978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-072 | duplex receptacle | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.793,
+          4.6108,
+          3.6003
+        ],
+        [
+          1.863,
+          4.6228,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-073 | duplex receptacle | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          2.988,
+          2.9393
+        ],
+        [
+          7.5184,
+          3.058,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-074 | duplex receptacle | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.1496,
+          2.1,
+          2.9393
+        ],
+        [
+          3.1616,
+          2.17,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-075 | duplex receptacle | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.095,
+          0.762,
+          2.9393
+        ],
+        [
+          5.165,
+          0.774,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.386,
+          14.0,
+          4.9692
+        ],
+        [
+          5.686,
+          14.3,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.627,
+          13.695,
+          4.9692
+        ],
+        [
+          1.927,
+          13.995,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-078 | ceiling light fixture | Laundry (14)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.894,
+          11.003,
+          4.9692
+        ],
+        [
+          6.194,
+          11.303,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.865,
+          10.889,
+          4.9692
+        ],
+        [
+          1.165,
+          11.189,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-080 | ceiling light fixture | Hall (18)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.328,
+          10.887,
+          4.9692
+        ],
+        [
+          3.628,
+          11.187,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-081 | wall light fixture (sconce) | Bathroom (15)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.081,
+          10.186,
+          4.7158
+        ],
+        [
+          5.281,
+          10.286,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-082 | ceiling light fixture | Bathroom (15)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          6.427,
+          9.377,
+          4.9692
+        ],
+        [
+          6.727,
+          9.677,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-083 | ceiling light fixture | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.627,
+          8.156,
+          4.9692
+        ],
+        [
+          1.927,
+          8.456,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-084 | wall light fixture (sconce) | Stair (17)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          7.4184,
+          7.9248,
+          4.7158
+        ],
+        [
+          7.5184,
+          8.1248,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-085 | ceiling light fixture | Hall (18)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.862,
+          7.42,
+          4.9692
+        ],
+        [
+          4.162,
+          7.72,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-086 | ceiling light fixture | Master walk-in closet",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.894,
+          5.463,
+          4.9692
+        ],
+        [
+          6.194,
+          5.763,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          1.4224,
+          3.0248,
+          4.7158
+        ],
+        [
+          1.5224,
+          3.2248,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-088 | ceiling light fixture | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.084,
+          3.661,
+          4.9692
+        ],
+        [
+          2.384,
+          3.961,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-089 | ceiling light fixture | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.183,
+          2.58,
+          4.9692
+        ],
+        [
+          5.483,
+          2.88,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-090 | ceiling light fixture | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.084,
+          1.527,
+          4.9692
+        ],
+        [
+          2.384,
+          1.827,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-091 | switch | Bedroom 1 (9)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.3568,
+          12.447,
+          3.7523
+        ],
+        [
+          4.3688,
+          12.517,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-092 | switch | Bedroom 2 (10)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.386,
+          12.0152,
+          3.7523
+        ],
+        [
+          2.456,
+          12.0272,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-093 | switch | Walk-in closet (13), bedroom 2",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          0.879,
+          11.9016,
+          3.7523
+        ],
+        [
+          0.949,
+          11.9136,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-094 | switch | Laundry (14)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          10.821,
+          3.7523
+        ],
+        [
+          4.584,
+          10.891,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-095 | switch | Hall (18)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          9.2772,
+          3.7523
+        ],
+        [
+          3.568,
+          9.3472,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-096 | switch | Bathroom (15)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          9.703,
+          3.7523
+        ],
+        [
+          4.584,
+          9.773,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-097 | switch | Bathroom (15)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.8928,
+          9.703,
+          3.7523
+        ],
+        [
+          5.9048,
+          9.773,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-098 | switch | Stair (17)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          6.4568,
+          3.7523
+        ],
+        [
+          4.584,
+          6.5268,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-099 | switch | Bedroom 3 (11)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          6.576,
+          3.7523
+        ],
+        [
+          3.4036,
+          6.646,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-100 | switch | Hall (18)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          4.4584,
+          6.3744,
+          3.7523
+        ],
+        [
+          4.4704,
+          6.4444,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-101 | switch | Master walk-in closet",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.485,
+          4.8502,
+          3.7523
+        ],
+        [
+          5.555,
+          4.8622,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-102 | switch | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.9344,
+          3.629,
+          3.7523
+        ],
+        [
+          2.9464,
+          3.699,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-103 | switch | Master bedroom (12)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          3.1496,
+          3.629,
+          3.7523
+        ],
+        [
+          3.1616,
+          3.699,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-104 | switch | Master bathroom (16)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          2.19,
+          2.8836,
+          3.7523
+        ],
+        [
+          2.26,
+          2.8956,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E1-105 | water heater outlet, 30 A | Laundry (14)",
+      "action": "placed per E-1",
+      "before": null,
+      "after": [
+        [
+          5.272,
+          10.3876,
+          4.5143
+        ],
+        [
+          5.342,
+          10.3996,
+          4.6293
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-001 | low-voltage outlet | Family room (4)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          14.533,
+          0.3485
+        ],
+        [
+          3.568,
+          14.603,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-002 | low-voltage outlet | Family room (4)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          13.328,
+          0.3485
+        ],
+        [
+          7.5184,
+          13.398,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-003 | low-voltage outlet | Living room (2)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          10.852,
+          0.3485
+        ],
+        [
+          0.1644,
+          10.922,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-004 | low-voltage outlet | Living room (2)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          2.72,
+          7.7216,
+          0.3485
+        ],
+        [
+          2.79,
+          7.7336,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-005 | smoke detector (interconnected) | Living room (2)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.687,
+          9.029,
+          2.4034
+        ],
+        [
+          3.817,
+          9.159,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-006 | low-voltage outlet | Bedroom 2 (10)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          14.189,
+          2.9393
+        ],
+        [
+          0.1644,
+          14.259,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-007 | low-voltage outlet | Bedroom 1 (9)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          14.192,
+          2.9393
+        ],
+        [
+          7.5184,
+          14.262,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-008 | low-voltage outlet | Bedroom 2 (10)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          13.908,
+          2.9393
+        ],
+        [
+          3.4036,
+          13.978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-009 | low-voltage outlet | Bedroom 1 (9)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          13.908,
+          2.9393
+        ],
+        [
+          3.568,
+          13.978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-010 | low-voltage outlet | Bedroom 3 (11)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          8.0825,
+          2.9393
+        ],
+        [
+          0.1644,
+          8.1525,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-011 | low-voltage outlet | Bedroom 3 (11)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.3916,
+          7.903,
+          2.9393
+        ],
+        [
+          3.4036,
+          7.973,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-012 | low-voltage outlet | Master bedroom (12)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          7.5064,
+          2.695,
+          2.9393
+        ],
+        [
+          7.5184,
+          2.765,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-013 | low-voltage outlet | Master bedroom (12)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.1496,
+          2.249,
+          2.9393
+        ],
+        [
+          3.1616,
+          2.319,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.14,
+          14.39,
+          4.9942
+        ],
+        [
+          3.27,
+          14.52,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.685,
+          14.39,
+          4.9942
+        ],
+        [
+          3.815,
+          14.52,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.14,
+          7.022,
+          4.9942
+        ],
+        [
+          3.27,
+          7.152,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-12",
+      "object": "E2-017 | smoke detector (interconnected) | Master bedroom (12)",
+      "action": "placed per E-2",
+      "before": null,
+      "after": [
+        [
+          3.279,
+          3.212,
+          4.9942
+        ],
+        [
+          3.409,
+          3.342,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-001 | A/C wall-mounted air handler | Family room (4)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          7.2134,
+          12.5665,
+          1.986
+        ],
+        [
+          7.5184,
+          13.5575,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-002 | A/C wall-mounted air handler | Dining room (3)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          10.4695,
+          1.986
+        ],
+        [
+          0.4574,
+          11.4605,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-003 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.0925,
+          13.0995,
+          5.1653
+        ],
+        [
+          3.3975,
+          14.0905,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-004 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.5365,
+          13.0995,
+          5.1653
+        ],
+        [
+          3.8415,
+          14.0905,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-005 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          7.1885,
+          12.5675,
+          5.1653
+        ],
+        [
+          7.4935,
+          13.5585,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-006 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          0.3624,
+          10.4705,
+          5.1653
+        ],
+        [
+          0.6674,
+          11.4615,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-007 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.0925,
+          7.5655,
+          5.1653
+        ],
+        [
+          3.3975,
+          8.5565,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-008 | A/C condensing unit | Roof",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          7.1885,
+          2.0015,
+          5.1653
+        ],
+        [
+          7.4935,
+          2.9925,
+          5.7153
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-009 | A/C wall-mounted air handler | Bedroom 2 (10)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.0986,
+          13.0985,
+          4.5768
+        ],
+        [
+          3.4036,
+          14.0895,
+          4.8768
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-010 | A/C wall-mounted air handler | Bedroom 1 (9)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          13.0985,
+          4.5768
+        ],
+        [
+          3.861,
+          14.0895,
+          4.8768
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-011 | A/C wall-mounted air handler | Bedroom 3 (11)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          3.0986,
+          7.5645,
+          4.5768
+        ],
+        [
+          3.4036,
+          8.5555,
+          4.8768
+        ]
+      ]
+    },
+    {
+      "fix": "F-13",
+      "object": "M1-012 | A/C wall-mounted air handler | Master bedroom (12)",
+      "action": "placed per M-1",
+      "before": null,
+      "after": [
+        [
+          7.2134,
+          2.0005,
+          4.5768
+        ],
+        [
+          7.5184,
+          2.9915,
+          4.8768
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-001 | ball valve in box, 3/4 in | Exterior",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          1.517,
+          -4.48,
+          -0.1829
+        ],
+        [
+          1.767,
+          -4.23,
+          -0.1529
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-002 | cleanout flush with floor or grade, 3 in | Exterior",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          4.206,
+          15.648,
+          0.0076
+        ],
+        [
+          4.326,
+          15.768,
+          0.0126
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-003 | cleanout flush with floor or grade, 3 in | Exterior",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          0.069,
+          -4.796,
+          -0.1737
+        ],
+        [
+          0.189,
+          -4.676,
+          -0.1687
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-004 | cleanout flush with wall, 2 in | Kitchen (5)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          4.57,
+          9.01,
+          0.24
+        ],
+        [
+          4.578,
+          9.13,
+          0.36
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-005 | cleanout flush with wall, 2 in | Kitchen (5)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          6.08,
+          8.7884,
+          0.24
+        ],
+        [
+          6.2,
+          8.7964,
+          0.36
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-006 | cleanout flush with wall, 2 in | Half bath (6)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          2.07,
+          6.2484,
+          0.24
+        ],
+        [
+          2.19,
+          6.2564,
+          0.36
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-007 | hose bib | Exterior",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          6.878,
+          15.1384,
+          0.407
+        ],
+        [
+          6.938,
+          15.2584,
+          0.507
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-008 | hose bib | Carport (7)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          1.4204,
+          0.835,
+          0.407
+        ],
+        [
+          1.5404,
+          0.895,
+          0.507
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-009 | roof vent pipe, 2 in | Stair (17)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          5.787,
+          8.696,
+          5.1653
+        ],
+        [
+          5.847,
+          8.756,
+          5.4653
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-010 | roof vent pipe, 2 in | Half bath (6)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          2.789,
+          6.169,
+          5.1653
+        ],
+        [
+          2.849,
+          6.229,
+          5.4653
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-011 | water meter | Exterior",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          1.492,
+          -4.986,
+          -0.1829
+        ],
+        [
+          1.792,
+          -4.486,
+          -0.1529
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-012 | cleanout flush with wall, 2 in | Laundry (14)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          10.54,
+          2.8308
+        ],
+        [
+          4.58,
+          10.66,
+          2.9508
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-013 | cleanout flush with wall, 2 in | Bathroom (15)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          7.37,
+          10.278,
+          2.8308
+        ],
+        [
+          7.49,
+          10.286,
+          2.9508
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-014 | cleanout flush with wall, 2 in | Walk-in closet (13), bedroom 3",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          2.02,
+          4.7752,
+          2.8308
+        ],
+        [
+          2.14,
+          4.7832,
+          2.9508
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-015 | solar water heater cold-water stub | Closet (19)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          7.4834,
+          11.9475,
+          5.1653
+        ],
+        [
+          7.5084,
+          11.9725,
+          5.4153
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-016 | roof vent pipe, 2 in | Laundry (14)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          5.071,
+          10.381,
+          5.1653
+        ],
+        [
+          5.131,
+          10.441,
+          5.4653
+        ]
+      ]
+    },
+    {
+      "fix": "F-09",
+      "object": "P1-017 | roof vent pipe, 2 in | Walk-in closet (13), bedroom 3",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          2.001,
+          4.653,
+          5.1653
+        ],
+        [
+          2.061,
+          4.713,
+          5.4653
+        ]
+      ]
+    },
+    {
+      "fix": "F-07",
+      "object": "P1-018 | water heater P-8 | Laundry (14)",
+      "action": "placed per P-1",
+      "before": null,
+      "after": [
+        [
+          7.3884,
+          10.905,
+          3.7658
+        ],
+        [
+          7.5184,
+          11.255,
+          4.3158
+        ]
+      ]
+    },
+    {
+      "fix": "F-10",
+      "object": "SOL-01 | solar water heater (proposed, RFI-010) | Roof",
+      "action": "placed proposed",
+      "before": null,
+      "after": [
+        [
+          4.6,
+          11.0,
+          5.1653
+        ],
+        [
+          6.6,
+          12.2,
+          5.5153
+        ]
+      ]
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "00e5d8b268103bcc2ef24b737425697da4fbdb075034e1b22e8e3cee3cdb97f8"
+  "output_sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd"
 }

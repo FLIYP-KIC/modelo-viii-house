@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-01. Revision: v3 (plan S06a corrections; engineer-sheet elements pending in S06b). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
+Updated: 2026-11-01. Revision: v3 (plan S06a corrections and S06b engineer-sheet elements). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
 
 ## Current assets
 
@@ -131,9 +131,25 @@ The v3 master fixes every architectural finding the audit found: F-01…F-06 and
   - the microwave and oven models, for S16.
 - **Records:** project.json now points at v3. `evidence/v3/build-v3-record.json` lists all 78 object changes. Every changed object carries a `fix_ref`.
 
+## Engineer-sheet elements (S06b, done 2026-11-01)
+
+v3 now holds the 169 visible electrical, plumbing, A/C and roof-drainage items from the engineers' sheets, each a simple generic housing at its drawn position. That covers:
+
+- 29 light fixtures, 29 switches, 37 receptacles, 3 special outlets, 5 smoke detectors and 12 low-voltage outlets;
+- 6 A/C heads and 6 roof units;
+- 9 roof drains and 8 splash blocks;
+- the plumbing items, the meter and the load centre.
+
+They come with these additions and limits:
+
+- **Solar heater:** a `proposed` solar water heater sits on the roof (RFI-010).
+- **F-23:** a missing porch canopy (A-2) was found and added.
+- **Heights:** those the sheets do not give are labelled `proposed`.
+- **Results:** room audit of v3: 169 ok, 1 wrong (ST-02, RFI-003), 1 missing (the appliance models, S16) over 171 checks. The new position check EP-01 confirms every element within 5 cm of its drawn spot along the checked axes; 7 items moved to fit and are listed. Master audit 25/25.
+
 ## Next milestone
 
-Plan sessions S02–S03 and S06b (S00, S01, S04, S05a, S05b and S06a are done). S02–S03 cover the Unreal project baseline and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S06b places the 169 engineer-sheet elements from `evidence/v3/element-positions.json` in v3. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02–S03 and S07 (S00, S01, S04, S05, S05b, S06a and S06b are done). S02–S03 cover the Unreal project baseline and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S07 is the export-readiness pass on v3: names, UVs, normals and materials. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

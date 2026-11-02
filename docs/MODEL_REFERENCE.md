@@ -56,7 +56,13 @@ Names and metadata preserve intent, but verify actual tank-to-bowl geometry as w
   - a 1" head strip over window G (F-19).
 - **Unused data:** the 1,510 data blocks v2 carried without any scene using them are purged, and new boxes have their origin at their centre.
 - **Review scenes:** `Review - Ground floor` and `Review - Upper floor` are rebuilt from the corrected geometry, cut at 3'-3.6" above each floor as before.
-- **Not yet in v3:** the engineer-sheet elements (S06b) and the appliance models (S16).
+- **Engineer-sheet elements (S06b):**
+  - **Source and size:** the 169 elements of `evidence/v3/element-positions.json` are placed by `scripts/place_elements.py` as simple generic housings at their drawn plan positions.
+  - **Collections:** `12 Lighting fixtures - E-sheets` (with empty `ies_profile`, `lumens` and `cct` for S14), `13 Plumbing - visible`, `14 Electrical devices - E-sheets` and `15 Mechanical - M-1 generic units`.
+  - **Object properties:** each object carries its `element_id`, `label` (`per <sheet>`), `drawn_xy_m`, `position_axes` and `mount_note`.
+  - **Heights the sheets do not give are `proposed`:** switches 4'-0", receptacles 1'-4" (3'-6" in wet rooms), meter and panel 5'-0".
+  - **Added in this stage:** a `proposed` solar water heater (RFI-010) and the porch canopy that A-2 drains (F-23).
+- **Not yet in v3:** the appliance models (S16).
 - **Stale:** the separate presentation file `Modelo-VIII-marketing-tour-v2.blend`. The tour scene inside the master shares the corrected collections, but its staging was not re-checked against them.
 
 ## Scenes and file ownership
