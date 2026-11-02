@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-11-02 — plan S07b: Unreal-side format test; D018 confirmed
+
+- Added `scripts/unreal/s07b_format_test.py`, run in the editor's Output Log. In scratch levels under `/Game/Tests/S07b`, it imports the 92-mesh test export three ways:
+  - FBX with the default scene pipelines;
+  - FBX with the "Preserve Editor Changed Properties" reimport strategy;
+  - USD.
+
+  It then makes six Unreal-side edits, each paired with a known Blender change, reimports after the Blender edits and records the results in `evidence/v3/unreal-format-test.json`. It refuses to run while another level has unsaved changes.
+- `scripts/format_test.py` and `scripts/run_format_test.py` gained `--edit`, which applies the Blender edits in memory (two walls moved 10 cm, one wall's mesh raised 5 cm) into `work/format-test/edited/`. Both now write `source-objects.json` and `edits.json` beside the exports.
+- Confirmed D018 with conditions for S08:
+  - FBX per collection through Interchange scene import;
+  - the "Preserve Editor Changed Properties" reimport strategy;
+  - reimport through the SceneImport asset;
+  - evaluated meshes exported under their object names;
+  - collision added.
+
+  USD lost on actor structure (one actor for everything), names and the extra assets its reimport creates. The USD Importer plugin was enabled for the test with the owner's approval, then disabled again.
+
 ## 2026-11-01 — PR #1–#9 merged; plan S07a: export-ready v3.1
 
 - At the owner's request, merged PR #1–#9 into main in order. Each was CI-green, merged with a merge commit and had its branch kept.

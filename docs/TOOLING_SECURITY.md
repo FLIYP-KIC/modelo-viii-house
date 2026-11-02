@@ -121,7 +121,7 @@ Verdicts:
 | Poly Haven (polyhaven.com) | B (assets) | per asset | CC0 | Textures, HDRIs, models | candidate source | Asset procedure applies per download |
 | ambientCG (ambientcg.com) | B (assets) | per asset | CC0 | PBR textures | candidate source | Asset procedure applies per download |
 | Fab / Megascans (fab.com) | A (assets) | per asset | Fab licence tiers vary | Scanned materials and models | candidate source: free items only (D014) | Per-asset licence check; paid items are excluded by the free/CC0 budget |
-| Blender built-in USD exporter / UE USD importer | A | Blender 5.2.3 / UE 5.8.4 | Bundled | Alternative to FBX for the full-house export | candidate (S07 comparison) | Built in; nothing to download |
+| Blender built-in USD exporter / UE USD importer | A | Blender 5.2.3 / UE 5.8.4 | Bundled | Alternative to FBX for the full-house export | **tested, not adopted** (2026-11-02, S07b, D018). The UE USD Importer plugin (Epic, first party, bundled) was enabled in `ModelVIII.uproject` for the test only, with the owner's approval, and removed again afterwards. Interchange's USD translator, the separate InterchangeOpenUSD plugin, is experimental in 5.8.4 and was not enabled | Built in; nothing to download. To repeat the test, add `{"Name": "USDImporter", "Enabled": true}` to the .uproject plugins, restart the editor, then remove it |
 
 ## Incident response
 
