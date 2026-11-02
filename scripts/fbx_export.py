@@ -1,0 +1,194 @@
+"""Export one room plus a 1 m reference to FBX, then re-read the file. Run through run_fbx_export.py; never saves the input file."""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+import bmesh
+import bpy
+from mathutils import Vector
+
+ROOT = Path(__file__).resolve().parents[1]
+FBX_CM_PER_METRE = 100.0
+TOLERANCE_M = 0.001
+project = json.loads((ROOT / "project.json").read_text(encoding="utf-8"))
+parser = argparse.ArgumentParser()
+parser.add_argument("--spec", required=True)
+args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+spec = json.loads((ROOT / args.spec).read_text(encoding="utf-8"))
+source = Path(bpy.data.filepath).resolve()
+fbx_path = ROOT / spec["output_fbx"]
+record_path = ROOT / spec["output_record"]
+reference = spec["scale_reference"]
+record = {
+    "schema_version": 1,
+    "export_id": spec["id"],
+    "exported_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    "blender_version": bpy.app.version_string,
+    "input_model": source.relative_to(ROOT).as_posix(),
+    "input_sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
+    "scene": project["master_scene"],
+    "spec": args.spec,
+    "drawing_reference": spec["drawing_reference"],
+    "fbx_settings": spec["fbx_settings"],
+    "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+    "unreal": {"version": None, "import": "not run", "reimport": "not run"},
+    "checks": [],
+}
+
+
+def check(name, passed, actual, expected=None):
+    row = {"name": name, "passed": bool(passed), "actual": actual}
+    if expected is not None:
+        row["expected"] = expected
+    record["checks"].append(row)
+
+
+def bounds(obj, depsgraph):
+    evaluated = obj.evaluated_get(depsgraph)
+    mesh = evaluated.to_mesh()
+    try:
+        vertices = [evaluated.matrix_world @ vertex.co for vertex in mesh.vertices]
+        if not vertices:
+            raise ValueError(f"No evaluated vertices: {obj.name}")
+        return [[round(min(v[i] for v in vertices), 6) for i in range(3)], [round(max(v[i] for v in vertices), 6) for i in range(3)]]
+    finally:
+        evaluated.to_mesh_clear()
+
+
+def select_objects(scene):
+    chosen = [obj for obj in scene.objects if obj.name.startswith(tuple(spec["include_prefixes"])) and obj.name not in spec["exclude_names"]]
+    unmatched = [prefix for prefix in spec["include_prefixes"] if not any(obj.name.startswith(prefix) for obj in chosen)]
+    check("selection_prefixes_matched", not unmatched, unmatched, [])
+    hidden = [obj.name for obj in chosen if obj.hide_get() or obj.hide_viewport]
+    check("selection_visible", not hidden, hidden, [])
+    return chosen
+
+
+def mesh_from_curve(obj, depsgraph):
+    """Replace a curve with an evaluated mesh copy in memory so mesh-only FBX export keeps it."""
+    mesh = bpy.data.meshes.new_from_object(obj.evaluated_get(depsgraph), preserve_all_data_layers=True, depsgraph=depsgraph)
+    if not mesh.materials:
+        for slot in obj.material_slots:
+            mesh.materials.append(slot.material)
+    name = obj.name
+    obj.name = name + " (curve source)"
+    copy = bpy.data.objects.new(name, mesh)
+    copy.parent = obj.parent
+    copy.matrix_parent_inverse = obj.matrix_parent_inverse.copy()
+    copy.matrix_basis = obj.matrix_basis.copy()
+    for collection in obj.users_collection:
+        collection.objects.link(copy)
+    return copy
+
+
+def scale_reference(scene):
+    mesh = bpy.data.meshes.new(reference["name"])
+    shape = bmesh.new()
+    bmesh.ops.create_cube(shape, size=reference["size_m"])
+    bmesh.ops.translate(shape, verts=shape.verts, vec=Vector([reference["size_m"] / 2] * 3))
+    shape.to_mesh(mesh)
+    shape.free()
+    obj = bpy.data.objects.new(reference["name"], mesh)
+    obj.location = reference["min_corner_m"]
+    scene.collection.objects.link(obj)
+    return obj
+
+
+def fbx_contents(path):
+    from io_scene_fbx import parse_fbx
+
+    root, version = parse_fbx.parse(str(path))
+
+    def child(elem, key):
+        return next((e for e in elem.elems if e.id == key), None)
+
+    def properties(elem):
+        block = child(elem, b"Properties70")
+        return {e.props[0].decode(): list(e.props[4:]) for e in block.elems} if block else {}
+
+    settings = properties(child(root, b"GlobalSettings"))
+    objects = child(root, b"Objects")
+    models = {e.props[0]: e for e in objects.elems if e.id == b"Model"}
+    geometries = {e.props[0]: e for e in objects.elems if e.id == b"Geometry"}
+    links = [(c.props[1], c.props[2]) for c in child(root, b"Connections").elems if c.props[0] == b"OO"]
+    names = {uid: model.props[1].split(b"\x00\x01")[0].decode() for uid, model in models.items()}
+    ref_id = next(uid for uid, name in names.items() if name == reference["name"])
+    geometry = next(geometries[c] for c, parent in links if parent == ref_id and c in geometries)
+    vertices = child(geometry, b"Vertices").props[0]
+    scaling = properties(models[ref_id]).get("Lcl Scaling", [1.0, 1.0, 1.0])
+    unit = settings["UnitScaleFactor"][0]
+    extent_cm = [round((max(vertices[i::3]) - min(vertices[i::3])) * scaling[i] * unit, 4) for i in range(3)]
+    axes = {key: settings[key][0] for key in ("UpAxis", "UpAxisSign", "FrontAxis", "FrontAxisSign", "CoordAxis", "CoordAxisSign") if key in settings}
+    return {"fbx_version": version, "unit_scale_factor_cm": unit, "axes": axes, "model_names": sorted(names.values()), "scale_reference_extent_cm": extent_cm}
+
+
+try:
+    scene = bpy.data.scenes[project["master_scene"]]
+    bpy.context.window.scene = scene
+    chosen = select_objects(scene)
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+    curves = [obj for obj in chosen if obj.type == "CURVE"]
+    converted = {obj.name for obj in curves}  # Capture before mesh_from_curve renames the curve sources.
+    chosen = [obj for obj in chosen if obj.type != "CURVE"] + [mesh_from_curve(obj, depsgraph) for obj in curves]
+    chosen.append(scale_reference(scene))
+    bpy.context.view_layer.update()
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+    exported = []
+    for obj in sorted(chosen, key=lambda o: o.name):
+        row = {"name": obj.name, "type": obj.type, "parent": obj.parent.name if obj.parent else None,
+               "converted_from_curve": obj.name in converted, "materials": [slot.material.name if slot.material else None for slot in obj.material_slots]}
+        if obj.type == "MESH":
+            row["bounds_m"] = bounds(obj, depsgraph)
+        exported.append(row)
+    record["objects"] = exported
+    check("curves_converted_to_mesh", bool(converted) == bool(curves) and all(scene.objects[name].type == "MESH" for name in converted), sorted(converted))
+
+    bpy.ops.object.select_all(action="DESELECT")
+    for obj in chosen:
+        obj.select_set(True)
+    settings = dict(spec["fbx_settings"], object_types=set(spec["fbx_settings"]["object_types"]))
+    fbx_path.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.export_scene.fbx(filepath=str(fbx_path), use_selection=True, **settings)
+    check("fbx_written", fbx_path.is_file(), fbx_path.relative_to(ROOT).as_posix())
+    record["fbx"] = {"path": fbx_path.relative_to(ROOT).as_posix(), "bytes": fbx_path.stat().st_size, "sha256": hashlib.sha256(fbx_path.read_bytes()).hexdigest()}
+
+    contents = fbx_contents(fbx_path)
+    record["fbx_contents"] = contents
+    check("fbx_unit_scale_cm_per_unit", abs(contents["unit_scale_factor_cm"] - FBX_CM_PER_METRE) < 1e-6, contents["unit_scale_factor_cm"], FBX_CM_PER_METRE)
+    expected_cm = reference["size_m"] * FBX_CM_PER_METRE
+    check("fbx_scale_reference_is_100_cm", all(abs(v - expected_cm) < 0.01 for v in contents["scale_reference_extent_cm"]), contents["scale_reference_extent_cm"], [expected_cm] * 3)
+    check("fbx_model_set_matches_export", contents["model_names"] == sorted(row["name"] for row in exported), len(contents["model_names"]), len(exported))
+
+    # Re-import into an empty file: checks the FBX itself carries every object at its original size and position.
+    bpy.ops.wm.read_homefile(use_empty=True)
+    bpy.ops.import_scene.fbx(filepath=str(fbx_path))
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+    imported = {obj.name: obj for obj in bpy.context.scene.objects}
+    missing = [row["name"] for row in exported if row["name"] not in imported]
+    check("reimport_object_names", not missing, missing, [])
+    drift = {}
+    measured = [row for row in exported if "bounds_m" in row]
+    compared = 0
+    for row in measured:
+        obj = imported.get(row["name"])
+        if obj is not None and obj.type == "MESH":
+            compared += 1
+            back = bounds(obj, depsgraph)
+            worst = max(abs(a - b) for pair in zip(back, row["bounds_m"]) for a, b in zip(*pair))
+            if worst > TOLERANCE_M:
+                drift[row["name"]] = round(worst, 6)
+    check("reimport_bounds_within_1mm", compared == len(measured) and not drift, {"compared": compared, "over_tolerance_m": drift}, {"compared": len(measured), "over_tolerance_m": {}})
+    check("input_model_unchanged", hashlib.sha256(source.read_bytes()).hexdigest() == record["input_sha256"], "sha256 compared after export")
+except Exception as exc:
+    check("export_execution", False, f"{type(exc).__name__}: {exc}")
+
+record["status"] = "passed" if all(row["passed"] for row in record["checks"]) else "failed"
+record_path.parent.mkdir(parents=True, exist_ok=True)
+record_path.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+for item in record["checks"]:
+    print(("PASS" if item["passed"] else "FAIL") + ": " + item["name"])
+if record["status"] != "passed":
+    raise RuntimeError(f"Export checks failed; inspect {record_path.name}")

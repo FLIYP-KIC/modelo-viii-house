@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-01 — PIPE-001 first Unreal import
+
+- Added Unreal Editor Python scripts (`scripts/unreal/pipe001_import.py`, `pipe001_verify.py`) that import the powder room FBX into a new test level with Interchange and compare every mesh against the Blender export record.
+- UE 5.8.4: 6 of 6 checks passed. 30 meshes match their Blender bounds with Y negated, cube 100 cm, slab 767.08 cm, powder toilet faces Unreal −Y. Report: `exports/pipe001-powder-room/unreal-import-check.json`.
+- Recorded the macOS prerequisite (Xcode 26.1.1 plus Metal toolchain, even for Blueprint projects), the name mapping, unstable mesh asset names and the glass-on-Nanite warning. Reimport, collision and visual review are still pending; no Unreal content is committed.
+
+## 2026-10-30 — PIPE-001 Blender-side FBX export
+
+- Added a spec-driven, non-saving FBX export (`scripts/run_fbx_export.py`, `scripts/fbx_export.py`) that converts curve fixtures to mesh in memory, adds a 1 m reference and re-reads the written FBX.
+- Exported the ground-floor powder room, ground slab and 1 m cube to `exports/pipe001-powder-room/` with a full export record. 10 checks passed: 100 cm unit factor, cube = 100 cm, all objects present, 30 meshes round-trip within 1 mm, master unchanged.
+- No Unreal import yet; no geometry or model file changed.
+
 ## 2026-10-30 — publication verification
 
 - Published the initial project and verified private visibility and matching local/remote main commits.

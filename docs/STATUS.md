@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-10-30. Revision: v2. Phase: reviewed Blender visualization; Unreal transfer not yet demonstrated.
+Updated: 2026-11-01. Revision: v2. Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
 
 ## Current assets
 
@@ -20,11 +20,19 @@ Updated: 2026-10-30. Revision: v2. Phase: reviewed Blender visualization; Unreal
 
 Generic fixtures, simplified construction, provisional finishes and virtual furniture remain. Hidden structure/services, roof drainage falls, precise weatherproofing and site survey are incomplete. Door sizes, stair annotations, front glazing head heights and printed area totals require reconciliation. No construction certification is implied.
 
-No .uproject, exported FBX, verified Unreal version or successful import/reimport evidence exists in this repository. Unreal installation on the owner's computer is not assumed. The Blender MCP connection does not itself establish Unreal control.
+No .uproject is committed. UE 5.8.4 is installed on the owner's M4 Mac mini and a local project exists (see below), but its content is not in the repository and no reimport has been shown. The Blender MCP connection does not itself establish Unreal control.
+
+## PIPE-001 FBX export (Blender side)
+
+[Powder room export](../exports/pipe001-powder-room/export-spec.json): ground-floor powder room shell, Door 7, Window F, toilet and lavatory (faucet and waste-trap curves converted to mesh in memory), ground slab and a 1 m reference cube. It was produced from the unchanged v2 master by `python3 scripts/run_fbx_export.py --spec exports/pipe001-powder-room/export-spec.json`. The [export record](../exports/pipe001-powder-room/export-record.json) passed 10 checks. The FBX states 100 cm per unit and the cube measures 100 cm. All 31 objects survive a re-import into an empty Blender file, and the 30 meshes match their source bounds within 1 mm. This proves the file is self-consistent; it is not Unreal evidence. The settings are candidates for this test, not an approved preset.
+
+## PIPE-001 Unreal import (first import only)
+
+UE 5.8.4 imported the powder room FBX with Interchange scene import (`scripts/unreal/pipe001_import.py`) into a test level of the owner's local project. `scripts/unreal/pipe001_verify.py` passed 6 checks ([report](../exports/pipe001-powder-room/unreal-import-check.json)). All 30 meshes match their Blender bounds exactly once Y is negated, the cube is 100 cm, the slab 767.08 cm, and the powder toilet faces Unreal −Y (Blender +Y). Actor labels are sanitized object names, but static mesh assets take Blender mesh-data names such as `Cube_208`, which a reimport may not keep stable. The translucent glass landed on a Nanite mesh, which Nanite rejects, and 49 normal/tangent warnings were logged but not reviewed visually. On macOS, UE 5.8 needs full Xcode 26.1.1 plus the Metal toolchain even for Blueprint projects. The local project is `ModelVIII/` at the repository root (Third Person template), untracked; moving it under unreal/ is pending an owner decision. [Session](sessions/2026-11-01-claude-pipe001-unreal-import.md).
 
 ## Next milestone
 
-Confirm Unreal/tool prerequisites, export one small room, verify scale/collision/reimport, then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Settle the Unreal project location/template, stabilize exported mesh names, then demonstrate a Blender edit → FBX reimport cycle and door collision for the powder room. Then complete a living/kitchen material and lighting reference. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 
