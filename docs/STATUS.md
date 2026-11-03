@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-02. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: reviewed Blender visualization. The export format is confirmed (D018, S07b): FBX scene import and reimport worked in Unreal 5.8.4 on two test collections. The full house is not yet in Unreal (S08).
+Updated: 2026-11-02. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender; materials, lighting and staging are still the plain imported ones.
 
 ## Current assets
 
@@ -199,11 +199,33 @@ The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshe
   - 40 normal/tangent warnings await a Normals-view look (IMPORT-002).
   - Each scripted import raises "Unable to Check Out" dialogs (IMPORT-001).
 
+## Full house in Unreal (S08, done 2026-11-02)
+
+- **Export:** the v3.1 master in 14 FBX groups (`exports/house-v3.1/`, D018): one per numbered collection 01–09 and 12–15, plus the two porch steps. 626 meshes and 4 empties, all groups passing their checks. Left out: the hidden front carport beam, and collection 10's ground, driveway, walkway, cameras and lights (S15 and Unreal).
+- **Unreal layout (D021):** `/Game/House/Maps/L_House` for lighting and staging, with one always-loaded sub-level per group holding only imported geometry. The PlayerStart is 1 m inside Door 1.
+- **Check (`verify_house.py`, 18/18):**
+  - every mesh matched once, with a maximum drift of 0.0001 cm;
+  - each actor is in its own sub-level, and every asset is named after its mesh;
+  - slabs are 767.08 cm wide, with tops at 0, 259.08 and 515.62 cm;
+  - the three toilets face the right way;
+  - windows: D 13, E 2, F 3;
+  - the house's levels are saved.
+- **Mesh rules:** exact-shape collision on all 626 meshes; Nanite off on 37 translucent meshes (35 glass panes and 2 shower screens); no collision on 13 door leaves and their handles. Glass Doors 1–3 stay solid (D019 addendum).
+- **Tests:** a no-change reimport of the porch steps added and lost nothing. The powder-room check still passes 8/8. The owner's Play test found floors, walls and stairs working.
+- **IMPORT-001 fixed:** the "Unable to Check Out" messages came from `save_current_level()`, which checks a level out even with revision control off. The scripts now save another way, and none appeared.
+- **Evidence:** reports in `exports/house-v3.1/`, and plan pictures (`evidence/unreal/2026-11-02-s08-house-*.jpg`; the ground floor is partly lost in shadow, so the reports are the completeness evidence).
+- **Open:**
+  - normal/tangent warnings now on 425 meshes (IMPORT-002, for S10);
+  - 44 per-group material copies (D021);
+  - walking every doorway (TOUR-001);
+  - a Blender edit reimported into the house (S09).
+- **Backup:** `ModelVIII-20261103T025955Z.zip` (milestone). [Session](sessions/2026-11-02-claude-s08-full-house-import.md).
+
 ## Next milestone
 
-Plan session S08 next (S00–S07b are done; PR #1–#9 merged on 2026-11-01).
+Plan session S09 next (S00–S08 are done).
 
-- **S08:** the full-house export and import, under D018's conditions, using S03's scripts (stable mesh names, `import_fbx_scene.py`, `apply_mesh_rules.py`, `pipe001_verify.py --record`). Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+- **S09:** the full-house update loop proof and runbook. Make a Blender edit, re-export the affected groups and reimport them with `import_house.py --reimport --only …`. Overrides must survive. Prove that added, deleted and renamed objects reimport cleanly. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

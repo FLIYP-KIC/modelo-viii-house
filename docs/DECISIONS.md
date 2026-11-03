@@ -168,6 +168,11 @@ The model's doors are closed: Door 7's leaf fills its opening. For the walkthrou
 - **Consequence:** the player walks through every closed door, exterior doors included, and could leave the house through the closed front door.
 - **Where it is set:** on the static mesh's default collision, not on the actor. Imported actors use their mesh's default collision (`bUseDefaultCollision`), so a per-actor setting is overridden when the game starts (found in S03).
 - **To revisit in S12 (TOUR-001):** model doors open, or keep exterior doors solid, if the owner prefers. That change goes in the rule's word list or in the Blender model.
+- **Addendum (S08, 2026-11-02):**
+  - The same door's handle meshes also get no collision, or they would stand alone in the opening.
+  - Across the house that is 13 door leaves (Door 4, Door 7 and 11 interior doors) and their 13 handles.
+  - Doors 1–3 (main entrance, rear four-panel, carport entrance) and the glass closet doors (Closet 8 and Closet 9) have no "door leaf" mesh, so they keep their collision and cannot be walked through.
+  - The bedroom 2 closet door and the bedroom 3 and master wardrobe doors do have leaves, so they are among the 11 interior doors without collision.
 
 ## D020 — Unreal backup retention (owner request, 2026-11-02)
 
@@ -183,3 +188,14 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - it marks their entries in `unreal/archives.json` with the date pruned, keeping the history (name, hash, size, note).
 - **First milestone:** `ModelVIII-20261103T000702Z.zip`, the end of phase 0 (S00–S03 done).
 
+## D021 — the house's level layout in Unreal (S08, 2026-11-02; within D018)
+
+- **Persistent level:** the house is one persistent level, `/Game/House/Maps/L_House`, made from the default template (sky, sun, fog, and a PlayerStart 1 m inside Door 1). Lighting, staging, cameras and anything else Unreal owns go here.
+- **Sub-levels:** one always-loaded sub-level per export group, `L_House_<id>_<name>`, holding only that group's imported actors. Its assets go in `/Game/House/Architecture/<id>_<name>` or `/Game/House/Fixtures/<id>_<name>`.
+- **Groups:** `exports/house-v3.1/groups.json` lists the 14 groups:
+  - one per numbered collection, 01–09 and 12–15;
+  - group 10, the two porch steps from collection `10 Presentation`. Its ground, driveway and walkway are site work for S15, and its cameras and lights belong to Unreal.
+- **Why:** a group can be reimported, hidden or checked on its own, and presentation work never edits a level that a reimport writes.
+- **Tested:** the plan's fallback, one level with outliner folders, was not needed. Import, rules, check and a group reimport worked with sub-levels (S08).
+- **How:** scripts set the group's sub-level current before an import or reimport (`import_house.py`), because Interchange places new actors in the current level.
+- **Consequence:** materials are imported per group: 44 material instances for 14 Blender materials. S10 should assign shared master materials, rather than edit those copies.

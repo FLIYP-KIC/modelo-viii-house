@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-10-porch-steps",
+  "exported_at_utc": "2026-11-03T03:10:22+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/10-porch-steps/export-spec.json",
+  "drawing_reference": "A-1 porch; A-3 front elevation",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 2,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 2,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Porch lower step",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Porch lower step",
+      "bounds_m": [
+        [
+          -0.03048,
+          5.12064,
+          -0.201168
+        ],
+        [
+          1.26492,
+          5.4864,
+          -0.100584
+        ]
+      ]
+    },
+    {
+      "name": "Porch upper step",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Porch upper step",
+      "bounds_m": [
+        [
+          -0.03048,
+          5.4864,
+          -0.100584
+        ],
+        [
+          1.26492,
+          5.9436,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
+    "bytes": 21996,
+    "sha256": "9c280e20cb7af44f7193fb3dcf6051f2476e43f4b17d9255081a02db4f7c40be"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Porch lower step",
+      "Porch upper step"
+    ],
+    "geometry_names": [
+      "Porch lower step",
+      "Porch upper step"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

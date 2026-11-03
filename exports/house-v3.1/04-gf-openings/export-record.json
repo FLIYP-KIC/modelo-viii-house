@@ -1,0 +1,1638 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-04-gf-openings",
+  "exported_at_utc": "2026-11-03T01:53:33+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
+  "drawing_reference": "A-1; A-6 door and window schedules (PDF 7)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 62
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 62,
+      "expected": 62
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 62,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 62,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Door 1 | main entrance | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 1 | main entrance | glass",
+      "bounds_m": [
+        [
+          0.179832,
+          6.014466,
+          0.027432
+        ],
+        [
+          1.240536,
+          6.025134,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 1 | main entrance | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 1 | main entrance | handle",
+      "bounds_m": [
+        [
+          1.182624,
+          5.9817,
+          0.9144
+        ],
+        [
+          1.200912,
+          6.0579,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 1 | main entrance | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 1 | main entrance | jamb",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          0.0
+        ],
+        [
+          0.179832,
+          6.041136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 1 | main entrance | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 1 | main entrance | jamb.001",
+      "bounds_m": [
+        [
+          1.240536,
+          5.998464,
+          0.0
+        ],
+        [
+          1.267968,
+          6.041136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 1 | main entrance | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 1 | main entrance | rail",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          0.0
+        ],
+        [
+          1.267968,
+          6.041136,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 1 | main entrance | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 1 | main entrance | rail.001",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          2.360168
+        ],
+        [
+          1.267968,
+          6.041136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | glass",
+      "bounds_m": [
+        [
+          0.179832,
+          15.056866,
+          0.027432
+        ],
+        [
+          0.937768,
+          15.067533,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | glass.001",
+      "bounds_m": [
+        [
+          0.992632,
+          15.056866,
+          0.027432
+        ],
+        [
+          1.750568,
+          15.067533,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | glass.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | glass.002",
+      "bounds_m": [
+        [
+          1.805432,
+          15.056866,
+          0.027432
+        ],
+        [
+          2.563368,
+          15.067533,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | glass.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | glass.003",
+      "bounds_m": [
+        [
+          2.618232,
+          15.056866,
+          0.027432
+        ],
+        [
+          3.376168,
+          15.067533,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | handle",
+      "bounds_m": [
+        [
+          0.879856,
+          15.024099,
+          0.9144
+        ],
+        [
+          0.898144,
+          15.1003,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | handle.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | handle.001",
+      "bounds_m": [
+        [
+          1.692656,
+          15.024099,
+          0.9144
+        ],
+        [
+          1.710944,
+          15.1003,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | handle.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | handle.002",
+      "bounds_m": [
+        [
+          2.505456,
+          15.024099,
+          0.9144
+        ],
+        [
+          2.523744,
+          15.1003,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | handle.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | handle.003",
+      "bounds_m": [
+        [
+          3.318256,
+          15.024099,
+          0.9144
+        ],
+        [
+          3.336544,
+          15.1003,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | jamb",
+      "bounds_m": [
+        [
+          0.1524,
+          15.040864,
+          0.0
+        ],
+        [
+          0.179832,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | jamb.001",
+      "bounds_m": [
+        [
+          3.376168,
+          15.040864,
+          0.0
+        ],
+        [
+          3.4036,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | mullion",
+      "bounds_m": [
+        [
+          0.951484,
+          15.040864,
+          0.0
+        ],
+        [
+          0.978916,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | mullion.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | mullion.001",
+      "bounds_m": [
+        [
+          1.764284,
+          15.040864,
+          0.0
+        ],
+        [
+          1.791716,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | mullion.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | mullion.002",
+      "bounds_m": [
+        [
+          2.577084,
+          15.040864,
+          0.0
+        ],
+        [
+          2.604516,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | rail",
+      "bounds_m": [
+        [
+          0.1524,
+          15.040864,
+          0.0
+        ],
+        [
+          3.4036,
+          15.083535,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 2 | rear four-panel glazing | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 2 | rear four-panel glazing | rail.001",
+      "bounds_m": [
+        [
+          0.1524,
+          15.040864,
+          2.360168
+        ],
+        [
+          3.4036,
+          15.083535,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Door 3 | carport entrance | glass",
+      "bounds_m": [
+        [
+          3.583432,
+          6.166866,
+          0.027432
+        ],
+        [
+          4.493768,
+          6.177534,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 3 | carport entrance | handle",
+      "bounds_m": [
+        [
+          4.435856,
+          6.1341,
+          0.9144
+        ],
+        [
+          4.454144,
+          6.2103,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 3 | carport entrance | jamb",
+      "bounds_m": [
+        [
+          3.556,
+          6.150864,
+          0.0
+        ],
+        [
+          3.583432,
+          6.193536,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 3 | carport entrance | jamb.001",
+      "bounds_m": [
+        [
+          4.493768,
+          6.150864,
+          0.0
+        ],
+        [
+          4.5212,
+          6.193536,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 3 | carport entrance | rail",
+      "bounds_m": [
+        [
+          3.556,
+          6.150864,
+          0.0
+        ],
+        [
+          4.5212,
+          6.193536,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 3 | carport entrance | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 3 | carport entrance | rail.001",
+      "bounds_m": [
+        [
+          3.556,
+          6.150864,
+          2.360168
+        ],
+        [
+          4.5212,
+          6.193536,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 4 | storage sliding | door leaf",
+      "bounds_m": [
+        [
+          4.6482,
+          6.46196,
+          0.027432
+        ],
+        [
+          5.507736,
+          6.49244,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 4 | storage sliding | handle",
+      "bounds_m": [
+        [
+          5.449824,
+          6.4391,
+          0.9144
+        ],
+        [
+          5.468112,
+          6.5153,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 4 | storage sliding | jamb",
+      "bounds_m": [
+        [
+          4.620768,
+          6.455864,
+          0.0
+        ],
+        [
+          4.6482,
+          6.498536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 4 | storage sliding | jamb.001",
+      "bounds_m": [
+        [
+          5.507736,
+          6.455864,
+          0.0
+        ],
+        [
+          5.535168,
+          6.498536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 4 | storage sliding | rail",
+      "bounds_m": [
+        [
+          4.620768,
+          6.455864,
+          0.0
+        ],
+        [
+          5.535168,
+          6.498536,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 4 | storage sliding | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 4 | storage sliding | rail.001",
+      "bounds_m": [
+        [
+          4.620768,
+          6.455864,
+          2.410968
+        ],
+        [
+          5.535168,
+          6.498536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D paired side window | glass",
+      "bounds_m": [
+        [
+          0.070866,
+          12.422632,
+          1.094232
+        ],
+        [
+          0.081534,
+          13.129768,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D paired side window | glass.001",
+      "bounds_m": [
+        [
+          0.070866,
+          13.184632,
+          1.094232
+        ],
+        [
+          0.081534,
+          13.891768,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | glass.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D paired side window | glass.002",
+      "bounds_m": [
+        [
+          0.070866,
+          7.799832,
+          1.094232
+        ],
+        [
+          0.081534,
+          8.506968,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | glass.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D paired side window | glass.003",
+      "bounds_m": [
+        [
+          0.070866,
+          8.561831,
+          1.094232
+        ],
+        [
+          0.081534,
+          9.268968,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | jamb",
+      "bounds_m": [
+        [
+          0.054864,
+          12.395201,
+          1.0668
+        ],
+        [
+          0.097536,
+          12.422632,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | jamb.001",
+      "bounds_m": [
+        [
+          0.054864,
+          13.891768,
+          1.0668
+        ],
+        [
+          0.097536,
+          13.9192,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | jamb.002",
+      "bounds_m": [
+        [
+          0.054864,
+          7.7724,
+          1.0668
+        ],
+        [
+          0.097536,
+          7.799832,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | jamb.003",
+      "bounds_m": [
+        [
+          0.054864,
+          9.268969,
+          1.0668
+        ],
+        [
+          0.097536,
+          9.2964,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | mullion",
+      "bounds_m": [
+        [
+          0.054864,
+          13.143484,
+          1.0668
+        ],
+        [
+          0.097536,
+          13.170916,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | mullion.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | mullion.001",
+      "bounds_m": [
+        [
+          0.054864,
+          8.520684,
+          1.0668
+        ],
+        [
+          0.097536,
+          8.548116,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | rail",
+      "bounds_m": [
+        [
+          0.054864,
+          12.3952,
+          1.0668
+        ],
+        [
+          0.097536,
+          13.9192,
+          1.094232
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | rail.001",
+      "bounds_m": [
+        [
+          0.054864,
+          12.3952,
+          2.410968
+        ],
+        [
+          0.097536,
+          13.9192,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | rail.002",
+      "bounds_m": [
+        [
+          0.054864,
+          7.7724,
+          1.0668
+        ],
+        [
+          0.097536,
+          9.2964,
+          1.094232
+        ]
+      ]
+    },
+    {
+      "name": "GF D paired side window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | rail.003",
+      "bounds_m": [
+        [
+          0.054864,
+          7.7724,
+          2.410968
+        ],
+        [
+          0.097536,
+          9.2964,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D rear window | glass",
+      "bounds_m": [
+        [
+          3.583432,
+          15.056866,
+          1.094232
+        ],
+        [
+          4.288536,
+          15.067533,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "GF D rear window | glass.001",
+      "bounds_m": [
+        [
+          6.783832,
+          15.056866,
+          1.094232
+        ],
+        [
+          7.490968,
+          15.067533,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | jamb",
+      "bounds_m": [
+        [
+          3.556,
+          15.040864,
+          1.0668
+        ],
+        [
+          3.583432,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | jamb.001",
+      "bounds_m": [
+        [
+          4.288536,
+          15.040864,
+          1.0668
+        ],
+        [
+          4.315968,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | jamb.002",
+      "bounds_m": [
+        [
+          6.7564,
+          15.040864,
+          1.0668
+        ],
+        [
+          6.783832,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | jamb.003",
+      "bounds_m": [
+        [
+          7.490968,
+          15.040864,
+          1.0668
+        ],
+        [
+          7.5184,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | rail",
+      "bounds_m": [
+        [
+          3.556,
+          15.040864,
+          1.0668
+        ],
+        [
+          4.315968,
+          15.083535,
+          1.094232
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | rail.001",
+      "bounds_m": [
+        [
+          3.556,
+          15.040864,
+          2.410968
+        ],
+        [
+          4.315968,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | rail.002",
+      "bounds_m": [
+        [
+          6.7564,
+          15.040864,
+          1.0668
+        ],
+        [
+          7.5184,
+          15.083535,
+          1.094232
+        ]
+      ]
+    },
+    {
+      "name": "GF D rear window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | rail.003",
+      "bounds_m": [
+        [
+          6.7564,
+          15.040864,
+          2.410968
+        ],
+        [
+          7.5184,
+          15.083535,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Window F | powder room | glass",
+      "bounds_m": [
+        [
+          2.5146,
+          6.166866,
+          1.856232
+        ],
+        [
+          3.069336,
+          6.177534,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | jamb",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          1.8288
+        ],
+        [
+          2.5146,
+          6.193536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | jamb.001",
+      "bounds_m": [
+        [
+          3.069336,
+          6.150864,
+          1.8288
+        ],
+        [
+          3.096768,
+          6.193536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | rail",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          1.8288
+        ],
+        [
+          3.096768,
+          6.193536,
+          1.856232
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | rail.001",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          2.410968
+        ],
+        [
+          3.096768,
+          6.193536,
+          2.4384
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+    "bytes": 300076,
+    "sha256": "0a2d3b41f6069f9946393abfc56b27c37bca5f0a41c8f806623b7ecf836db987"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Door 1 | main entrance | glass",
+      "Door 1 | main entrance | handle",
+      "Door 1 | main entrance | jamb",
+      "Door 1 | main entrance | jamb.001",
+      "Door 1 | main entrance | rail",
+      "Door 1 | main entrance | rail.001",
+      "Door 2 | rear four-panel glazing | glass",
+      "Door 2 | rear four-panel glazing | glass.001",
+      "Door 2 | rear four-panel glazing | glass.002",
+      "Door 2 | rear four-panel glazing | glass.003",
+      "Door 2 | rear four-panel glazing | handle",
+      "Door 2 | rear four-panel glazing | handle.001",
+      "Door 2 | rear four-panel glazing | handle.002",
+      "Door 2 | rear four-panel glazing | handle.003",
+      "Door 2 | rear four-panel glazing | jamb",
+      "Door 2 | rear four-panel glazing | jamb.001",
+      "Door 2 | rear four-panel glazing | mullion",
+      "Door 2 | rear four-panel glazing | mullion.001",
+      "Door 2 | rear four-panel glazing | mullion.002",
+      "Door 2 | rear four-panel glazing | rail",
+      "Door 2 | rear four-panel glazing | rail.001",
+      "Door 3 | carport entrance | glass",
+      "Door 3 | carport entrance | handle",
+      "Door 3 | carport entrance | jamb",
+      "Door 3 | carport entrance | jamb.001",
+      "Door 3 | carport entrance | rail",
+      "Door 3 | carport entrance | rail.001",
+      "Door 4 | storage sliding | door leaf",
+      "Door 4 | storage sliding | handle",
+      "Door 4 | storage sliding | jamb",
+      "Door 4 | storage sliding | jamb.001",
+      "Door 4 | storage sliding | rail",
+      "Door 4 | storage sliding | rail.001",
+      "GF D paired side window | glass",
+      "GF D paired side window | glass.001",
+      "GF D paired side window | glass.002",
+      "GF D paired side window | glass.003",
+      "GF D paired side window | jamb",
+      "GF D paired side window | jamb.001",
+      "GF D paired side window | jamb.002",
+      "GF D paired side window | jamb.003",
+      "GF D paired side window | mullion",
+      "GF D paired side window | mullion.001",
+      "GF D paired side window | rail",
+      "GF D paired side window | rail.001",
+      "GF D paired side window | rail.002",
+      "GF D paired side window | rail.003",
+      "GF D rear window | glass",
+      "GF D rear window | glass.001",
+      "GF D rear window | jamb",
+      "GF D rear window | jamb.001",
+      "GF D rear window | jamb.002",
+      "GF D rear window | jamb.003",
+      "GF D rear window | rail",
+      "GF D rear window | rail.001",
+      "GF D rear window | rail.002",
+      "GF D rear window | rail.003",
+      "Window F | powder room | glass",
+      "Window F | powder room | jamb",
+      "Window F | powder room | jamb.001",
+      "Window F | powder room | rail",
+      "Window F | powder room | rail.001"
+    ],
+    "geometry_names": [
+      "Door 1 | main entrance | glass",
+      "Door 1 | main entrance | handle",
+      "Door 1 | main entrance | jamb",
+      "Door 1 | main entrance | jamb.001",
+      "Door 1 | main entrance | rail",
+      "Door 1 | main entrance | rail.001",
+      "Door 2 | rear four-panel glazing | glass",
+      "Door 2 | rear four-panel glazing | glass.001",
+      "Door 2 | rear four-panel glazing | glass.002",
+      "Door 2 | rear four-panel glazing | glass.003",
+      "Door 2 | rear four-panel glazing | handle",
+      "Door 2 | rear four-panel glazing | handle.001",
+      "Door 2 | rear four-panel glazing | handle.002",
+      "Door 2 | rear four-panel glazing | handle.003",
+      "Door 2 | rear four-panel glazing | jamb",
+      "Door 2 | rear four-panel glazing | jamb.001",
+      "Door 2 | rear four-panel glazing | mullion",
+      "Door 2 | rear four-panel glazing | mullion.001",
+      "Door 2 | rear four-panel glazing | mullion.002",
+      "Door 2 | rear four-panel glazing | rail",
+      "Door 2 | rear four-panel glazing | rail.001",
+      "Door 3 | carport entrance | glass",
+      "Door 3 | carport entrance | handle",
+      "Door 3 | carport entrance | jamb",
+      "Door 3 | carport entrance | jamb.001",
+      "Door 3 | carport entrance | rail",
+      "Door 3 | carport entrance | rail.001",
+      "Door 4 | storage sliding | door leaf",
+      "Door 4 | storage sliding | handle",
+      "Door 4 | storage sliding | jamb",
+      "Door 4 | storage sliding | jamb.001",
+      "Door 4 | storage sliding | rail",
+      "Door 4 | storage sliding | rail.001",
+      "GF D paired side window | glass",
+      "GF D paired side window | glass.001",
+      "GF D paired side window | glass.002",
+      "GF D paired side window | glass.003",
+      "GF D paired side window | jamb",
+      "GF D paired side window | jamb.001",
+      "GF D paired side window | jamb.002",
+      "GF D paired side window | jamb.003",
+      "GF D paired side window | mullion",
+      "GF D paired side window | mullion.001",
+      "GF D paired side window | rail",
+      "GF D paired side window | rail.001",
+      "GF D paired side window | rail.002",
+      "GF D paired side window | rail.003",
+      "GF D rear window | glass",
+      "GF D rear window | glass.001",
+      "GF D rear window | jamb",
+      "GF D rear window | jamb.001",
+      "GF D rear window | jamb.002",
+      "GF D rear window | jamb.003",
+      "GF D rear window | rail",
+      "GF D rear window | rail.001",
+      "GF D rear window | rail.002",
+      "GF D rear window | rail.003",
+      "Window F | powder room | glass",
+      "Window F | powder room | jamb",
+      "Window F | powder room | jamb.001",
+      "Window F | powder room | rail",
+      "Window F | powder room | rail.001"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

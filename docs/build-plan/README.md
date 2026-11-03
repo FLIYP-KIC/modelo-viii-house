@@ -63,7 +63,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06b | — | M | split into S07a and S07b (2026-11-01) |
 | S07a | v3.1: stable mesh names, UVs at 1 m, normals, thin walls, material map, Blender-side FBX vs USD test | 1 | S06b | — | M | done (391 renamed, 0 mismatches, 0 meshes without UVs; D018 provisional: FBX per collection) |
 | S07b | Unreal-side FBX vs USD import and reimport test; confirm or revise D018 | 1 | S07a, Unreal editor running | — | S | done (D018 confirmed: FBX; reimport needs "Preserve Editor Changed Properties"; evidence/v3/unreal-format-test.json) |
-| S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07b | — | L | proposed |
+| S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07b | — | L | done (14 groups, 626 meshes in `L_House` and 14 sub-levels, D021; verify 18/18 at 0.0001 cm; IMPORT-001 fixed; porch-steps reimport and powder-room regression passed) |
 | S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | proposed |
 | S10 | Look-dev foundation (render settings, master materials, texture sourcing) | [3 Realism](phase-3-realism.md) | S08, S01 | — | L | proposed |
 | S11 | Living/kitchen reference room (LOOK-001) | 3 | S10 | **Look approval** | L | proposed |

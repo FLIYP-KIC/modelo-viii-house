@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-12-lighting",
+  "exported_at_utc": "2026-11-03T01:53:38+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/12-lighting/export-spec.json",
+  "drawing_reference": "E-1/E-2 lighting plans (positions per E-x, \u00b15 cm)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 29
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 29,
+      "expected": 29
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 29,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 29,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "E1-024 | ceiling light fixture | Exterior",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-024 | ceiling light fixture | Exterior",
+      "bounds_m": [
+        [
+          5.386,
+          15.443001,
+          2.3784
+        ],
+        [
+          5.686,
+          15.743,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-025 | ceiling light fixture | Dining room (3)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-025 | ceiling light fixture | Dining room (3)",
+      "bounds_m": [
+        [
+          1.623,
+          13.018001,
+          2.3784
+        ],
+        [
+          1.923,
+          13.318,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-026 | ceiling light fixture | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-026 | ceiling light fixture | Family room (4)",
+      "bounds_m": [
+        [
+          5.394,
+          13.018001,
+          2.3784
+        ],
+        [
+          5.694,
+          13.318,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-027 | ceiling light fixture | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-027 | ceiling light fixture | Kitchen (5)",
+      "bounds_m": [
+        [
+          5.74,
+          9.769,
+          2.3784
+        ],
+        [
+          6.04,
+          10.068999,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-028 | ceiling light fixture | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-028 | ceiling light fixture | Living room (2)",
+      "bounds_m": [
+        [
+          1.623,
+          9.702001,
+          2.3784
+        ],
+        [
+          1.923,
+          10.002,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-029 | ceiling light fixture | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-029 | ceiling light fixture | Living room (2)",
+      "bounds_m": [
+        [
+          3.862,
+          8.030001,
+          2.3784
+        ],
+        [
+          4.162,
+          8.33,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-030 | wall light fixture (sconce) | Stair (17)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-030 | wall light fixture (sconce) | Stair (17)",
+      "bounds_m": [
+        [
+          7.4184,
+          7.497,
+          2.125
+        ],
+        [
+          7.5184,
+          7.697,
+          2.275
+        ]
+      ]
+    },
+    {
+      "name": "E1-031 | ceiling light fixture | Storage closet (8)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-031 | ceiling light fixture | Storage closet (8)",
+      "bounds_m": [
+        [
+          5.539,
+          6.766,
+          1.34208
+        ],
+        [
+          5.839,
+          7.066,
+          1.40208
+        ]
+      ]
+    },
+    {
+      "name": "E1-032 | ceiling light fixture | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-032 | ceiling light fixture | Living room (2)",
+      "bounds_m": [
+        [
+          0.863,
+          6.683,
+          2.3784
+        ],
+        [
+          1.163,
+          6.983,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-033 | wall light fixture (sconce) | Half bath (6)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-033 | wall light fixture (sconce) | Half bath (6)",
+      "bounds_m": [
+        [
+          3.096768,
+          6.2484,
+          2.125
+        ],
+        [
+          3.296768,
+          6.348401,
+          2.275
+        ]
+      ]
+    },
+    {
+      "name": "E1-034 | ceiling light fixture | Porch (1)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-034 | ceiling light fixture | Porch (1)",
+      "bounds_m": [
+        [
+          0.483,
+          4.957,
+          2.4038
+        ],
+        [
+          0.783,
+          5.257,
+          2.4638
+        ]
+      ]
+    },
+    {
+      "name": "E1-035 | ceiling light fixture | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-035 | ceiling light fixture | Carport (7)",
+      "bounds_m": [
+        [
+          3.218,
+          3.177,
+          2.3784
+        ],
+        [
+          3.518,
+          3.477,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-036 | ceiling light fixture | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-036 | ceiling light fixture | Carport (7)",
+      "bounds_m": [
+        [
+          5.482,
+          3.177,
+          2.3784
+        ],
+        [
+          5.782,
+          3.477,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-037 | wall light fixture (sconce) | Exterior",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-037 | wall light fixture (sconce) | Exterior",
+      "bounds_m": [
+        [
+          1.167968,
+          1.12,
+          2.125
+        ],
+        [
+          1.267968,
+          1.32,
+          2.275
+        ]
+      ]
+    },
+    {
+      "name": "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          5.386,
+          14.0,
+          4.9692
+        ],
+        [
+          5.686,
+          14.299999,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          1.627,
+          13.695001,
+          4.9692
+        ],
+        [
+          1.927,
+          13.995,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-078 | ceiling light fixture | Laundry (14)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-078 | ceiling light fixture | Laundry (14)",
+      "bounds_m": [
+        [
+          5.894,
+          11.003,
+          4.9692
+        ],
+        [
+          6.194,
+          11.302999,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+      "bounds_m": [
+        [
+          0.865,
+          10.889,
+          4.9692
+        ],
+        [
+          1.165,
+          11.188999,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-080 | ceiling light fixture | Hall (18)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-080 | ceiling light fixture | Hall (18)",
+      "bounds_m": [
+        [
+          3.328,
+          10.887,
+          4.9692
+        ],
+        [
+          3.628,
+          11.186999,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-081 | wall light fixture (sconce) | Bathroom (15)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-081 | wall light fixture (sconce) | Bathroom (15)",
+      "bounds_m": [
+        [
+          5.081,
+          10.185984,
+          4.7158
+        ],
+        [
+          5.281,
+          10.285984,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "name": "E1-082 | ceiling light fixture | Bathroom (15)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-082 | ceiling light fixture | Bathroom (15)",
+      "bounds_m": [
+        [
+          6.427,
+          9.377001,
+          4.9692
+        ],
+        [
+          6.727,
+          9.677,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-083 | ceiling light fixture | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-083 | ceiling light fixture | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          1.627,
+          8.156,
+          4.9692
+        ],
+        [
+          1.927,
+          8.455999,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-084 | wall light fixture (sconce) | Stair (17)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-084 | wall light fixture (sconce) | Stair (17)",
+      "bounds_m": [
+        [
+          7.4184,
+          7.924799,
+          4.7158
+        ],
+        [
+          7.5184,
+          8.1248,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "name": "E1-085 | ceiling light fixture | Hall (18)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-085 | ceiling light fixture | Hall (18)",
+      "bounds_m": [
+        [
+          3.862,
+          7.42,
+          4.9692
+        ],
+        [
+          4.162,
+          7.72,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-086 | ceiling light fixture | Master walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-086 | ceiling light fixture | Master walk-in closet",
+      "bounds_m": [
+        [
+          5.894,
+          5.463,
+          4.9692
+        ],
+        [
+          6.194,
+          5.763,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
+      "bounds_m": [
+        [
+          1.4224,
+          3.024784,
+          4.7158
+        ],
+        [
+          1.5224,
+          3.224784,
+          4.8658
+        ]
+      ]
+    },
+    {
+      "name": "E1-088 | ceiling light fixture | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-088 | ceiling light fixture | Master bathroom (16)",
+      "bounds_m": [
+        [
+          2.084,
+          3.661,
+          4.9692
+        ],
+        [
+          2.384,
+          3.961,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-089 | ceiling light fixture | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-089 | ceiling light fixture | Master bedroom (12)",
+      "bounds_m": [
+        [
+          5.183,
+          2.58,
+          4.9692
+        ],
+        [
+          5.483,
+          2.88,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E1-090 | ceiling light fixture | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-090 | ceiling light fixture | Master bathroom (16)",
+      "bounds_m": [
+        [
+          2.084,
+          1.527,
+          4.9692
+        ],
+        [
+          2.384,
+          1.827,
+          5.0292
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
+    "bytes": 123660,
+    "sha256": "8f80d6476ce0eef2b93c62a54f1f7df0383e245db6e26fd775a92ac5a7549d36"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "E1-024 | ceiling light fixture | Exterior",
+      "E1-025 | ceiling light fixture | Dining room (3)",
+      "E1-026 | ceiling light fixture | Family room (4)",
+      "E1-027 | ceiling light fixture | Kitchen (5)",
+      "E1-028 | ceiling light fixture | Living room (2)",
+      "E1-029 | ceiling light fixture | Living room (2)",
+      "E1-030 | wall light fixture (sconce) | Stair (17)",
+      "E1-031 | ceiling light fixture | Storage closet (8)",
+      "E1-032 | ceiling light fixture | Living room (2)",
+      "E1-033 | wall light fixture (sconce) | Half bath (6)",
+      "E1-034 | ceiling light fixture | Porch (1)",
+      "E1-035 | ceiling light fixture | Carport (7)",
+      "E1-036 | ceiling light fixture | Carport (7)",
+      "E1-037 | wall light fixture (sconce) | Exterior",
+      "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+      "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+      "E1-078 | ceiling light fixture | Laundry (14)",
+      "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+      "E1-080 | ceiling light fixture | Hall (18)",
+      "E1-081 | wall light fixture (sconce) | Bathroom (15)",
+      "E1-082 | ceiling light fixture | Bathroom (15)",
+      "E1-083 | ceiling light fixture | Bedroom 3 (11)",
+      "E1-084 | wall light fixture (sconce) | Stair (17)",
+      "E1-085 | ceiling light fixture | Hall (18)",
+      "E1-086 | ceiling light fixture | Master walk-in closet",
+      "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
+      "E1-088 | ceiling light fixture | Master bathroom (16)",
+      "E1-089 | ceiling light fixture | Master bedroom (12)",
+      "E1-090 | ceiling light fixture | Master bathroom (16)"
+    ],
+    "geometry_names": [
+      "E1-024 | ceiling light fixture | Exterior",
+      "E1-025 | ceiling light fixture | Dining room (3)",
+      "E1-026 | ceiling light fixture | Family room (4)",
+      "E1-027 | ceiling light fixture | Kitchen (5)",
+      "E1-028 | ceiling light fixture | Living room (2)",
+      "E1-029 | ceiling light fixture | Living room (2)",
+      "E1-030 | wall light fixture (sconce) | Stair (17)",
+      "E1-031 | ceiling light fixture | Storage closet (8)",
+      "E1-032 | ceiling light fixture | Living room (2)",
+      "E1-033 | wall light fixture (sconce) | Half bath (6)",
+      "E1-034 | ceiling light fixture | Porch (1)",
+      "E1-035 | ceiling light fixture | Carport (7)",
+      "E1-036 | ceiling light fixture | Carport (7)",
+      "E1-037 | wall light fixture (sconce) | Exterior",
+      "E1-076 | ceiling light fixture | Bedroom 1 (9)",
+      "E1-077 | ceiling light fixture | Bedroom 2 (10)",
+      "E1-078 | ceiling light fixture | Laundry (14)",
+      "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
+      "E1-080 | ceiling light fixture | Hall (18)",
+      "E1-081 | wall light fixture (sconce) | Bathroom (15)",
+      "E1-082 | ceiling light fixture | Bathroom (15)",
+      "E1-083 | ceiling light fixture | Bedroom 3 (11)",
+      "E1-084 | wall light fixture (sconce) | Stair (17)",
+      "E1-085 | ceiling light fixture | Hall (18)",
+      "E1-086 | ceiling light fixture | Master walk-in closet",
+      "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
+      "E1-088 | ceiling light fixture | Master bathroom (16)",
+      "E1-089 | ceiling light fixture | Master bedroom (12)",
+      "E1-090 | ceiling light fixture | Master bathroom (16)"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

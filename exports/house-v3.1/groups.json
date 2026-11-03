@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "house-v3.1",
+  "purpose": "Plan S08: the v3.1 master in Unreal as one persistent level (lighting and staging) with one always-loaded sub-level per group (D018: one FBX per numbered collection)",
+  "persistent_level": "/Game/House/Maps/L_House",
+  "excluded": {
+    "10 Presentation - ground and cameras": "site ground, driveway and walkway (S15), cameras and lights (Unreal owns them); only the porch steps are imported",
+    "hidden objects": "left out by skip_hidden and listed in each record's skipped_hidden",
+    "Review - Ground floor geometry, Review - Upper floor geometry": "clipped review copies, not in the master scene (AGENTS.md: never export them)",
+    "Tour only - virtual staging and lighting": "staging from the v2 tour, not in the master scene; Unreal stages the house (S16)",
+    "Collection": "Blender's default collection, not in the master scene"
+  },
+  "groups": [
+    {
+      "id": "01",
+      "name": "GF_Shell",
+      "spec": "exports/house-v3.1/01-gf-shell/export-spec.json",
+      "level": "/Game/House/Maps/L_House_01_GF_Shell",
+      "content": "/Game/House/Architecture/01_GF_Shell"
+    },
+    {
+      "id": "02",
+      "name": "UF_Shell",
+      "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
+      "level": "/Game/House/Maps/L_House_02_UF_Shell",
+      "content": "/Game/House/Architecture/02_UF_Shell"
+    },
+    {
+      "id": "03",
+      "name": "Roof",
+      "spec": "exports/house-v3.1/03-roof/export-spec.json",
+      "level": "/Game/House/Maps/L_House_03_Roof",
+      "content": "/Game/House/Architecture/03_Roof"
+    },
+    {
+      "id": "04",
+      "name": "GF_Openings",
+      "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
+      "level": "/Game/House/Maps/L_House_04_GF_Openings",
+      "content": "/Game/House/Architecture/04_GF_Openings"
+    },
+    {
+      "id": "05",
+      "name": "UF_Openings",
+      "spec": "exports/house-v3.1/05-uf-openings/export-spec.json",
+      "level": "/Game/House/Maps/L_House_05_UF_Openings",
+      "content": "/Game/House/Architecture/05_UF_Openings"
+    },
+    {
+      "id": "06",
+      "name": "GF_Partitions",
+      "spec": "exports/house-v3.1/06-gf-partitions/export-spec.json",
+      "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+      "content": "/Game/House/Architecture/06_GF_Partitions"
+    },
+    {
+      "id": "07",
+      "name": "UF_Partitions",
+      "spec": "exports/house-v3.1/07-uf-partitions/export-spec.json",
+      "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+      "content": "/Game/House/Architecture/07_UF_Partitions"
+    },
+    {
+      "id": "08",
+      "name": "Stairs",
+      "spec": "exports/house-v3.1/08-stairs/export-spec.json",
+      "level": "/Game/House/Maps/L_House_08_Stairs",
+      "content": "/Game/House/Architecture/08_Stairs"
+    },
+    {
+      "id": "09",
+      "name": "Fixtures",
+      "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
+      "level": "/Game/House/Maps/L_House_09_Fixtures",
+      "content": "/Game/House/Fixtures/09_Fixtures"
+    },
+    {
+      "id": "10",
+      "name": "Porch_Steps",
+      "spec": "exports/house-v3.1/10-porch-steps/export-spec.json",
+      "level": "/Game/House/Maps/L_House_10_Porch_Steps",
+      "content": "/Game/House/Architecture/10_Porch_Steps"
+    },
+    {
+      "id": "12",
+      "name": "Lighting_Fixtures",
+      "spec": "exports/house-v3.1/12-lighting/export-spec.json",
+      "level": "/Game/House/Maps/L_House_12_Lighting_Fixtures",
+      "content": "/Game/House/Fixtures/12_Lighting_Fixtures"
+    },
+    {
+      "id": "13",
+      "name": "Plumbing",
+      "spec": "exports/house-v3.1/13-plumbing/export-spec.json",
+      "level": "/Game/House/Maps/L_House_13_Plumbing",
+      "content": "/Game/House/Fixtures/13_Plumbing"
+    },
+    {
+      "id": "14",
+      "name": "Electrical_Devices",
+      "spec": "exports/house-v3.1/14-electrical/export-spec.json",
+      "level": "/Game/House/Maps/L_House_14_Electrical_Devices",
+      "content": "/Game/House/Fixtures/14_Electrical_Devices"
+    },
+    {
+      "id": "15",
+      "name": "Mechanical",
+      "spec": "exports/house-v3.1/15-mechanical/export-spec.json",
+      "level": "/Game/House/Maps/L_House_15_Mechanical",
+      "content": "/Game/House/Fixtures/15_Mechanical"
+    }
+  ]
+}

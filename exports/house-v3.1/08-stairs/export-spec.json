@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "house-v3.1-08-stairs",
+  "purpose": "Plan S08 full-house import, group 08: 08 Stairs and guardrails",
+  "drawing_reference": "A-1/A-2 stair; A-7",
+  "include_collections": [
+    "08 Stairs and guardrails"
+  ],
+  "exclude_names": [],
+  "skip_hidden": true,
+  "stable_mesh_names": true,
+  "output_fbx": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+  "output_record": "exports/house-v3.1/08-stairs/export-record.json",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  }
+}

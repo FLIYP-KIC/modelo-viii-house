@@ -16,8 +16,9 @@ reimport_asset. InterchangeManager.reimport_asset() is not that route: in S07b i
 --level must be the open level holding the imported actors, and the content folder must hold exactly one
 SceneImport asset. New meshes a reimport brings in get the pipeline defaults, so run apply_mesh_rules.py again.
 
-Both stop first if a level has unsaved changes, and write work/unreal-<import|reimport>-<content folder>-<UTC>.json
-with the assets under the content folder by class, before and after, and any assets added or removed.
+Both stop first if a level has unsaved changes, save the level without a revision-control checkout (IMPORT-001),
+and write work/unreal-<import|reimport>-<content folder>-<UTC>.json with the assets under the content folder by
+class, before and after, and any assets added or removed.
 """
 
 import argparse
@@ -79,6 +80,14 @@ def new_level(path, player_start):
             actor.set_actor_location(unreal.Vector(*player_start), False, False)
 
 
+def save_open_level():
+    """Save the open level without a revision-control checkout. save_current_level() checks the level out even with
+    revision control off, which reports "Unable to Check Out From Revision Control!" (IMPORT-001, S08)."""
+    world = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
+    if not unreal.EditorLoadingAndSavingUtils.save_packages([world.get_outermost()], False):
+        raise RuntimeError(f"could not save {world.get_outermost().get_name()}")
+
+
 def scene_import_asset(content):
     found = [path for path in assets_lib.list_assets(content, recursive=True, include_folder=False)
              if str(assets_lib.find_asset_data(path).asset_class_path.asset_name) == "InterchangeSceneImportAsset"]
@@ -105,7 +114,7 @@ def import_new(args):
     manager = unreal.InterchangeManager.get_interchange_manager_scripted()
     ok = manager.import_scene(args.content, unreal.InterchangeManager.create_source_data(str(fbx)), params)
     if ok:
-        levels_sub.save_current_level()
+        save_open_level()
         assets_lib.save_directory(args.content, only_if_is_dirty=True, recursive=True)
     return {"action": "import", "fbx": fbx.relative_to(REPO).as_posix(), "level": args.level, "pipelines": paths,
             "level_pipeline_reimport_strategy": strategy, "import_scene_returned": ok}
@@ -126,7 +135,7 @@ def reimport(args):
     manager = unreal.InterchangeManager.get_interchange_manager_scripted()
     ok = manager.import_scene("", unreal.InterchangeManager.create_source_data(source), params)
     if ok:
-        levels_sub.save_current_level()
+        save_open_level()
         assets_lib.save_directory(args.reimport, only_if_is_dirty=True, recursive=True)
     return {"action": "reimport", "scene_import_asset": asset.get_path_name(), "source": source, "import_scene_returned": ok}
 

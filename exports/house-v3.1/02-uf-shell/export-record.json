@@ -1,0 +1,992 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-02-uf-shell",
+  "exported_at_utc": "2026-11-03T01:53:32+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
+  "drawing_reference": "A-2 upper floor plan; A-3/A-4",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 35
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 35,
+      "expected": 35
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 35,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 35,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Porch canopy | A-2 low roof",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Porch canopy | A-2 low roof",
+      "bounds_m": [
+        [
+          -0.046,
+          4.267,
+          2.4638
+        ],
+        [
+          1.27,
+          5.944,
+          2.921
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom front | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom front | wall",
+      "bounds_m": [
+        [
+          1.4224,
+          0.3048,
+          2.5908
+        ],
+        [
+          3.1496,
+          0.4572,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom left return | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom left return | sill wall",
+      "bounds_m": [
+        [
+          1.27,
+          3.224784,
+          2.5908
+        ],
+        [
+          1.4224,
+          4.443984,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom left return | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom left return | sill wall.001",
+      "bounds_m": [
+        [
+          1.27,
+          1.6256,
+          2.5908
+        ],
+        [
+          1.4224,
+          2.8448,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom left return | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom left return | wall",
+      "bounds_m": [
+        [
+          1.27,
+          4.443984,
+          2.5908
+        ],
+        [
+          1.4224,
+          5.9436,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom left return | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom left return | wall.001",
+      "bounds_m": [
+        [
+          1.27,
+          2.8448,
+          2.5908
+        ],
+        [
+          1.4224,
+          3.224784,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF bathroom left return | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bathroom left return | wall.002",
+      "bounds_m": [
+        [
+          1.27,
+          0.3048,
+          2.5908
+        ],
+        [
+          1.4224,
+          1.6256,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF bedroom front | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bedroom front | sill wall",
+      "bounds_m": [
+        [
+          3.1496,
+          0.6096,
+          2.5908
+        ],
+        [
+          4.9784,
+          0.762,
+          2.921
+        ]
+      ]
+    },
+    {
+      "name": "UF bedroom front | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF bedroom front | wall",
+      "bounds_m": [
+        [
+          4.9784,
+          0.6096,
+          2.5908
+        ],
+        [
+          7.5184,
+          0.762,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF left rear side | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF left rear side | sill wall",
+      "bounds_m": [
+        [
+          0.0,
+          12.015217,
+          2.5908
+        ],
+        [
+          0.1524,
+          12.777216,
+          3.6576
+        ]
+      ]
+    },
+    {
+      "name": "UF left rear side | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF left rear side | sill wall.001",
+      "bounds_m": [
+        [
+          0.0,
+          6.096,
+          2.5908
+        ],
+        [
+          0.1524,
+          6.858,
+          3.6576
+        ]
+      ]
+    },
+    {
+      "name": "UF left rear side | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF left rear side | wall",
+      "bounds_m": [
+        [
+          0.0,
+          12.777216,
+          2.5908
+        ],
+        [
+          0.1524,
+          15.977615,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF left rear side | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF left rear side | wall.001",
+      "bounds_m": [
+        [
+          0.0,
+          6.858,
+          2.5908
+        ],
+        [
+          0.1524,
+          12.015217,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF left rear side | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF left rear side | wall.002",
+      "bounds_m": [
+        [
+          0.0,
+          5.9436,
+          2.5908
+        ],
+        [
+          0.1524,
+          6.096,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF porch bay front | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF porch bay front | sill wall",
+      "bounds_m": [
+        [
+          0.1524,
+          5.9436,
+          2.5908
+        ],
+        [
+          1.143,
+          6.096,
+          2.921
+        ]
+      ]
+    },
+    {
+      "name": "UF porch bay front | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF porch bay front | wall.001",
+      "bounds_m": [
+        [
+          1.143,
+          5.9436,
+          2.5908
+        ],
+        [
+          1.4224,
+          6.096,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF rear wall | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF rear wall | sill wall",
+      "bounds_m": [
+        [
+          1.016,
+          15.672816,
+          2.5908
+        ],
+        [
+          2.54,
+          15.825215,
+          3.6576
+        ]
+      ]
+    },
+    {
+      "name": "UF rear wall | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF rear wall | sill wall.001",
+      "bounds_m": [
+        [
+          4.7752,
+          15.672816,
+          2.5908
+        ],
+        [
+          6.2992,
+          15.825215,
+          3.6576
+        ]
+      ]
+    },
+    {
+      "name": "UF rear wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF rear wall | wall",
+      "bounds_m": [
+        [
+          0.0,
+          15.672816,
+          2.5908
+        ],
+        [
+          1.016,
+          15.825215,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF rear wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF rear wall | wall.001",
+      "bounds_m": [
+        [
+          2.54,
+          15.672816,
+          2.5908
+        ],
+        [
+          4.7752,
+          15.825215,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF rear wall | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF rear wall | wall.002",
+      "bounds_m": [
+        [
+          6.2992,
+          15.672816,
+          2.5908
+        ],
+        [
+          7.6708,
+          15.825215,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | head wall.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | head wall.003",
+      "bounds_m": [
+        [
+          7.518,
+          7.315,
+          5.0038
+        ],
+        [
+          7.671,
+          7.925,
+          5.029
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | sill wall",
+      "bounds_m": [
+        [
+          7.5184,
+          12.624817,
+          2.5908
+        ],
+        [
+          7.6708,
+          13.386816,
+          3.6576
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | sill wall.001",
+      "bounds_m": [
+        [
+          7.5184,
+          11.304016,
+          2.5908
+        ],
+        [
+          7.6708,
+          11.913615,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | sill wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | sill wall.002",
+      "bounds_m": [
+        [
+          7.5184,
+          9.221216,
+          2.5908
+        ],
+        [
+          7.6708,
+          9.830816,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | sill wall.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | sill wall.003",
+      "bounds_m": [
+        [
+          7.5184,
+          7.3152,
+          2.5908
+        ],
+        [
+          7.6708,
+          7.924799,
+          3.4798
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | sill wall.004",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | sill wall.004",
+      "bounds_m": [
+        [
+          7.5184,
+          3.935984,
+          2.5908
+        ],
+        [
+          7.6708,
+          4.697984,
+          3.5052
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall",
+      "bounds_m": [
+        [
+          7.5184,
+          13.386816,
+          2.5908
+        ],
+        [
+          7.6708,
+          15.977615,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall.001",
+      "bounds_m": [
+        [
+          7.5184,
+          11.913615,
+          2.5908
+        ],
+        [
+          7.6708,
+          12.624816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall.002",
+      "bounds_m": [
+        [
+          7.5184,
+          9.830816,
+          2.5908
+        ],
+        [
+          7.6708,
+          11.304016,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall.003",
+      "bounds_m": [
+        [
+          7.5184,
+          7.924799,
+          2.5908
+        ],
+        [
+          7.6708,
+          9.221215,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall.004",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall.004",
+      "bounds_m": [
+        [
+          7.5184,
+          4.697984,
+          2.5908
+        ],
+        [
+          7.6708,
+          7.3152,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF right side | wall.005",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF right side | wall.005",
+      "bounds_m": [
+        [
+          7.5184,
+          0.0,
+          2.5908
+        ],
+        [
+          7.6708,
+          3.935984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Upper floor finish",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor",
+        null
+      ],
+      "mesh": "Upper floor finish",
+      "bounds_m": [
+        [
+          0.0,
+          -0.1524,
+          2.5908
+        ],
+        [
+          7.6708,
+          15.977616,
+          2.59842
+        ]
+      ]
+    },
+    {
+      "name": "Upper floor slab | 6 in",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Concrete",
+        null
+      ],
+      "mesh": "Upper floor slab | 6 in",
+      "bounds_m": [
+        [
+          0.0,
+          -0.1524,
+          2.4384
+        ],
+        [
+          7.6708,
+          15.977616,
+          2.5908
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+    "bytes": 120540,
+    "sha256": "1dadce90f57129b655aa869c61b1e0c99fa7931395f8cfcf9d2d18b5248839f6"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Porch canopy | A-2 low roof",
+      "UF bathroom front | wall",
+      "UF bathroom left return | sill wall",
+      "UF bathroom left return | sill wall.001",
+      "UF bathroom left return | wall",
+      "UF bathroom left return | wall.001",
+      "UF bathroom left return | wall.002",
+      "UF bedroom front | sill wall",
+      "UF bedroom front | wall",
+      "UF left rear side | sill wall",
+      "UF left rear side | sill wall.001",
+      "UF left rear side | wall",
+      "UF left rear side | wall.001",
+      "UF left rear side | wall.002",
+      "UF porch bay front | sill wall",
+      "UF porch bay front | wall.001",
+      "UF rear wall | sill wall",
+      "UF rear wall | sill wall.001",
+      "UF rear wall | wall",
+      "UF rear wall | wall.001",
+      "UF rear wall | wall.002",
+      "UF right side | head wall.003",
+      "UF right side | sill wall",
+      "UF right side | sill wall.001",
+      "UF right side | sill wall.002",
+      "UF right side | sill wall.003",
+      "UF right side | sill wall.004",
+      "UF right side | wall",
+      "UF right side | wall.001",
+      "UF right side | wall.002",
+      "UF right side | wall.003",
+      "UF right side | wall.004",
+      "UF right side | wall.005",
+      "Upper floor finish",
+      "Upper floor slab | 6 in"
+    ],
+    "geometry_names": [
+      "Porch canopy | A-2 low roof",
+      "UF bathroom front | wall",
+      "UF bathroom left return | sill wall",
+      "UF bathroom left return | sill wall.001",
+      "UF bathroom left return | wall",
+      "UF bathroom left return | wall.001",
+      "UF bathroom left return | wall.002",
+      "UF bedroom front | sill wall",
+      "UF bedroom front | wall",
+      "UF left rear side | sill wall",
+      "UF left rear side | sill wall.001",
+      "UF left rear side | wall",
+      "UF left rear side | wall.001",
+      "UF left rear side | wall.002",
+      "UF porch bay front | sill wall",
+      "UF porch bay front | wall.001",
+      "UF rear wall | sill wall",
+      "UF rear wall | sill wall.001",
+      "UF rear wall | wall",
+      "UF rear wall | wall.001",
+      "UF rear wall | wall.002",
+      "UF right side | head wall.003",
+      "UF right side | sill wall",
+      "UF right side | sill wall.001",
+      "UF right side | sill wall.002",
+      "UF right side | sill wall.003",
+      "UF right side | sill wall.004",
+      "UF right side | wall",
+      "UF right side | wall.001",
+      "UF right side | wall.002",
+      "UF right side | wall.003",
+      "UF right side | wall.004",
+      "UF right side | wall.005",
+      "Upper floor finish",
+      "Upper floor slab | 6 in"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-06-gf-partitions",
+  "exported_at_utc": "2026-11-03T01:53:35+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/06-gf-partitions/export-spec.json",
+  "drawing_reference": "A-1 ground floor plan (PDF 2)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 14
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 14,
+      "expected": 14
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 14,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 14,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Door 7 | powder room | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | door leaf",
+      "bounds_m": [
+        [
+          2.897632,
+          7.65556,
+          0.027432
+        ],
+        [
+          3.528568,
+          7.68604,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 7 | powder room | handle",
+      "bounds_m": [
+        [
+          3.470656,
+          7.6327,
+          0.9144
+        ],
+        [
+          3.488944,
+          7.7089,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | jamb",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          0.0
+        ],
+        [
+          2.897632,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | jamb.001",
+      "bounds_m": [
+        [
+          3.528568,
+          7.649464,
+          0.0
+        ],
+        [
+          3.556,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | rail",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          0.0
+        ],
+        [
+          3.556,
+          7.692136,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | rail.001",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          2.360168
+        ],
+        [
+          3.556,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink low return | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Kitchen sink low return | wall",
+      "bounds_m": [
+        [
+          4.468368,
+          8.636,
+          0.0
+        ],
+        [
+          4.57,
+          9.422384,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen stair wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Kitchen stair wall | wall",
+      "bounds_m": [
+        [
+          4.57,
+          8.636001,
+          0.0
+        ],
+        [
+          7.5184,
+          8.7884,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Powder room left | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room left | wall",
+      "bounds_m": [
+        [
+          1.877568,
+          6.2484,
+          0.0
+        ],
+        [
+          2.029968,
+          7.7216,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Powder room rear | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room rear | wall",
+      "bounds_m": [
+        [
+          2.029968,
+          7.62,
+          0.0
+        ],
+        [
+          2.8702,
+          7.7216,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Powder room right | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room right | wall",
+      "bounds_m": [
+        [
+          3.4036,
+          6.2484,
+          0.0
+        ],
+        [
+          3.556,
+          6.9342,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Under-stair closet left | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Under-stair closet left | wall",
+      "bounds_m": [
+        [
+          4.519168,
+          6.096,
+          0.0
+        ],
+        [
+          4.620768,
+          7.544816,
+          2.07264
+        ]
+      ]
+    },
+    {
+      "name": "Under-stair closet rear | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Under-stair closet rear | wall",
+      "bounds_m": [
+        [
+          4.620768,
+          7.544816,
+          0.0
+        ],
+        [
+          6.882384,
+          7.646416,
+          1.09728
+        ]
+      ]
+    },
+    {
+      "name": "Under-stair closet side | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Under-stair closet side | wall",
+      "bounds_m": [
+        [
+          6.780784,
+          6.5532,
+          0.0
+        ],
+        [
+          6.882384,
+          7.544816,
+          1.524
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+    "bytes": 66812,
+    "sha256": "f69296076705a90cf658210664e1351234188e8ef827ad496a9336480971eab5"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Door 7 | powder room | door leaf",
+      "Door 7 | powder room | handle",
+      "Door 7 | powder room | jamb",
+      "Door 7 | powder room | jamb.001",
+      "Door 7 | powder room | rail",
+      "Door 7 | powder room | rail.001",
+      "Kitchen sink low return | wall",
+      "Kitchen stair wall | wall",
+      "Powder room left | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "Under-stair closet left | wall",
+      "Under-stair closet rear | wall",
+      "Under-stair closet side | wall"
+    ],
+    "geometry_names": [
+      "Door 7 | powder room | door leaf",
+      "Door 7 | powder room | handle",
+      "Door 7 | powder room | jamb",
+      "Door 7 | powder room | jamb.001",
+      "Door 7 | powder room | rail",
+      "Door 7 | powder room | rail.001",
+      "Kitchen sink low return | wall",
+      "Kitchen stair wall | wall",
+      "Powder room left | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "Under-stair closet left | wall",
+      "Under-stair closet rear | wall",
+      "Under-stair closet side | wall"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}
