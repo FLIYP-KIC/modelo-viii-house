@@ -129,7 +129,16 @@ py "<repo>/scripts/unreal/pipe001_import.py"
 py "<repo>/scripts/unreal/pipe001_verify.py"
 ```
 
-The import script creates a new test level and refuses to run if it already exists; it imports without scaling or rotating. Run the verify script after the import notification finishes. It matches each mesh in the export record to exactly one actor (label compared ignoring case, spaces and punctuation). It compares world bounds against Blender's with Y negated and with Y kept, so the report shows which mapping Unreal used. It also checks the 1 m cube, the slab width and the powder toilet's facing. It writes work/unreal-pipe001-verify.json and saves nothing. Copy a passing report beside the export, as exports/pipe001-powder-room/unreal-import-check.json was. Bounds agreement proves placement and scale, not shading, materials, collision or reimport.
+For the v3.1 export and any later import, use `import_fbx_scene.py` and `apply_mesh_rules.py` (the steps are in BLENDER_TO_UNREAL.md, "Reimport procedure"). `pipe001_verify.py --record <record> --output work/<name>.json [--allow <label prefixes>]` checks any export record, with these extra checks:
+- when the record's spec sets `stable_mesh_names`, each actor's static mesh asset must carry its mesh's name;
+- every level actor with a static mesh must belong to the record, apart from `--allow` prefixes such as staging.
+
+`apply_mesh_rules.py --content <folder> --check` reports each mesh's collision complexity, door-leaf collision and Nanite state without changing anything, and lists meshes that break a rule. S03's reports are in `exports/pipe001-powder-room-v3.1/`. With `"stable_mesh_names": true`, `run_fbx_export.py` adds three checks:
+- every exported mesh's data is named after its object;
+- the FBX geometry names equal the mesh object names, with no duplicates;
+- the names stay unique once Unreal replaces other characters with `_`.
+
+The first PIPE-001 import script creates a new test level and refuses to run if it already exists; it imports without scaling or rotating. Run the verify script after the import notification finishes. It matches each mesh in the export record to exactly one actor (label compared ignoring case, spaces and punctuation). It compares world bounds against Blender's with Y negated and with Y kept, so the report shows which mapping Unreal used. It also checks the 1 m cube, the slab width and the powder toilet's facing. It writes work/unreal-pipe001-verify.json and saves nothing. Copy a passing report beside the export, as exports/pipe001-powder-room/unreal-import-check.json was. Bounds agreement proves placement and scale, not shading, materials, collision or reimport.
 
 ## Tool and download scans
 

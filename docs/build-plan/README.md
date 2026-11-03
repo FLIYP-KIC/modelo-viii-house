@@ -53,7 +53,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S00 | Owner decisions and scope lock | [0 Foundations](phase-0-foundations.md) | — | **Yes** | S | done (D010–D014) |
 | S01 | Tool vetting and installation | 0 | S00 | Install approval | M | done (D015) |
 | S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged (done 2026-11-01) | — | M | done (project at unreal/ModelVIII; First Person pack; settings in docs/UNREAL_PROJECT.md; first iCloud archive recorded; PIPE-001 verify 6/6 after the move) |
-| S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | proposed |
+| S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | done with exceptions (v3.1 powder room: stable names, edit and revert reimports 7/7 at 0.0 cm, overrides and mesh rules kept; door passage waits for the S12 pawn; Normals view not inspected) |
 | S04 | Drawing register and RFI list | [1 Accuracy](phase-1-accuracy.md) | S00 | Architect answers (async) | M | done (RFI-001…010, OQ-1…4 open) |
 | S05 | Room-by-room accuracy audit, part a (plan dimensions, openings, levels, presence) | 1 | S04 | — | L | done (95 ok / 8 wrong / 14 missing; docs/ACCURACY_FINDINGS.md) |
 | S05b | Room audit, part b (A-5 details, elevation heights, visible structure, E/P/M positions, corner option) | 1 | S05 | — | M | done (166 checks: 123 ok / 24 wrong / 19 missing; F-14…F-21; 169 elements tabulated) |
@@ -168,6 +168,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-01 | PR #1–#9 merged at the owner's request. S07 split into S07a (done: v3.1 export-ready by `run_build_v3.py --stage export`; D018 provisional) and S07b (Unreal-side format test); S08 now depends on S07b | The Unreal editor was not running, so only the Blender side of the FBX/USD test could run | Claude Code |
 | 2026-11-02 | S07b done: D018 confirmed (FBX per collection). Conditions for S08: the "Preserve Editor Changed Properties" reimport strategy, reimport through the SceneImport asset, evaluated meshes under object names, collision | Unreal test on 92 meshes: the default strategy ignored Blender moves; USD merged everything into one actor, so no Unreal-side edit could be made, and its reimport added assets | Claude Code |
 | 2026-11-02 | S02 done: project at `unreal/ModelVIII`, First Person pack, settings recorded (docs/UNREAL_PROJECT.md), iCloud archive routine with a tested restore. Auto exposure off and the TAA/TSR comparison move to S09 | Turning auto exposure off before any level has a post-process volume renders every level white | Claude Code |
+| 2026-11-02 | S03 done: the reimport loop works on the v3.1 powder room (a fresh import, because the v2 import used unstable names and the default reimport strategy). Collision rules are set on meshes. Door 7 is narrower than the template characters, so the walkthrough pawn size goes to S12 (TOUR-001) | The S03 plan predates S07b's reimport-strategy finding | Claude Code |
 
 ## Related documents
 

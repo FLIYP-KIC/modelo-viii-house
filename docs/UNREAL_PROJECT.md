@@ -41,7 +41,9 @@ Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: w
 
 `/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` was created in S02.
 
-- **Maps:** `/Game/House/Maps` holds `L_PIPE001_PowderRoom`. The PIPE-001 assets are in `/Game/House/PowderRoom`.
+- **Maps:** `/Game/House/Maps` holds `L_PIPE001_PowderRoom_v31`, S03's powder room from v3.1, with assets in `/Game/House/Architecture/PowderRoom`. It also holds the first v2 import, `L_PIPE001_PowderRoom`, with assets in `/Game/House/PowderRoom`. That one is superseded, with unstable names and the default reimport strategy, and can be deleted once S08's levels exist.
+- **Pipelines:** `/Game/House/Pipelines/House_SceneLevel_PreserveEditorChanges` is the level pipeline with the "Preserve Editor Changed Properties" reimport strategy. `import_fbx_scene.py` creates it on first use and uses it for every house import.
+- **Test material:** `/Game/House/Materials/MI_S03_PresentationTest` is the orange override used to prove that overrides survive a reimport. Replace it when S10's materials arrive.
 - **Tests:** S07b's test levels and assets are in `/Game/Tests/S07b`.
 - **Empty folders:** they are not in the archives, because a zip only carries files. They reappear as S08 imports into them.
 

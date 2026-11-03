@@ -1,9 +1,15 @@
-"""Export one room plus a 1 m reference to FBX, then re-read the file. Run through run_fbx_export.py; never saves the input file."""
+"""Export one room plus a 1 m reference to FBX, then re-read the file. Run through run_fbx_export.py; never saves the input file.
+
+With "stable_mesh_names": true in the spec, each exported mesh first gets, in memory, a modifier-free mesh named after
+its object, so FBX geometry names (and Unreal static mesh asset names, which follow them) equal object names; the
+exporter's own evaluated copies of modifier meshes would otherwise carry ".001" suffixes (S07b, D018).
+"""
 import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 import bmesh
@@ -16,11 +22,12 @@ TOLERANCE_M = 0.001
 project = json.loads((ROOT / "project.json").read_text(encoding="utf-8"))
 parser = argparse.ArgumentParser()
 parser.add_argument("--spec", required=True)
+parser.add_argument("--record", help="record path instead of the spec's output_record")
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
 spec = json.loads((ROOT / args.spec).read_text(encoding="utf-8"))
 source = Path(bpy.data.filepath).resolve()
 fbx_path = ROOT / spec["output_fbx"]
-record_path = ROOT / spec["output_record"]
+record_path = ROOT / (args.record or spec["output_record"])
 reference = spec["scale_reference"]
 record = {
     "schema_version": 1,
@@ -84,6 +91,20 @@ def mesh_from_curve(obj, depsgraph):
     return copy
 
 
+def bake_stable_names(objects, depsgraph):
+    """Replace each mesh object's data, in memory, with its evaluated mesh named after the object, modifiers cleared."""
+    for obj in objects:
+        if obj.type != "MESH":
+            continue
+        mesh = bpy.data.meshes.new_from_object(obj.evaluated_get(depsgraph), preserve_all_data_layers=True, depsgraph=depsgraph)
+        holder = bpy.data.meshes.get(obj.name)
+        if holder is not None and holder is not mesh:
+            holder.name = obj.name + " (pre-export)"
+        mesh.name = obj.name
+        obj.modifiers.clear()
+        obj.data = mesh
+
+
 def scale_reference(scene):
     mesh = bpy.data.meshes.new(reference["name"])
     shape = bmesh.new()
@@ -115,6 +136,7 @@ def fbx_contents(path):
     geometries = {e.props[0]: e for e in objects.elems if e.id == b"Geometry"}
     links = [(c.props[1], c.props[2]) for c in child(root, b"Connections").elems if c.props[0] == b"OO"]
     names = {uid: model.props[1].split(b"\x00\x01")[0].decode() for uid, model in models.items()}
+    geometry_names = sorted(g.props[1].split(b"\x00\x01")[0].decode() for g in geometries.values())
     ref_id = next(uid for uid, name in names.items() if name == reference["name"])
     geometry = next(geometries[c] for c, parent in links if parent == ref_id and c in geometries)
     vertices = child(geometry, b"Vertices").props[0]
@@ -122,7 +144,8 @@ def fbx_contents(path):
     unit = settings["UnitScaleFactor"][0]
     extent_cm = [round((max(vertices[i::3]) - min(vertices[i::3])) * scaling[i] * unit, 4) for i in range(3)]
     axes = {key: settings[key][0] for key in ("UpAxis", "UpAxisSign", "FrontAxis", "FrontAxisSign", "CoordAxis", "CoordAxisSign") if key in settings}
-    return {"fbx_version": version, "unit_scale_factor_cm": unit, "axes": axes, "model_names": sorted(names.values()), "scale_reference_extent_cm": extent_cm}
+    return {"fbx_version": version, "unit_scale_factor_cm": unit, "axes": axes, "model_names": sorted(names.values()),
+            "geometry_names": geometry_names, "scale_reference_extent_cm": extent_cm}
 
 
 try:
@@ -136,11 +159,18 @@ try:
     chosen.append(scale_reference(scene))
     bpy.context.view_layer.update()
     depsgraph = bpy.context.evaluated_depsgraph_get()
+    if spec.get("stable_mesh_names"):
+        bake_stable_names(chosen, depsgraph)
+        bpy.context.view_layer.update()
+        depsgraph = bpy.context.evaluated_depsgraph_get()
+        unstable = [o.name for o in chosen if o.type == "MESH" and o.data.name != o.name]
+        check("mesh_names_equal_object_names", not unstable, unstable, [])
     exported = []
     for obj in sorted(chosen, key=lambda o: o.name):
         row = {"name": obj.name, "type": obj.type, "parent": obj.parent.name if obj.parent else None,
                "converted_from_curve": obj.name in converted, "materials": [slot.material.name if slot.material else None for slot in obj.material_slots]}
         if obj.type == "MESH":
+            row["mesh"] = obj.data.name
             row["bounds_m"] = bounds(obj, depsgraph)
         exported.append(row)
     record["objects"] = exported
@@ -161,6 +191,15 @@ try:
     expected_cm = reference["size_m"] * FBX_CM_PER_METRE
     check("fbx_scale_reference_is_100_cm", all(abs(v - expected_cm) < 0.01 for v in contents["scale_reference_extent_cm"]), contents["scale_reference_extent_cm"], [expected_cm] * 3)
     check("fbx_model_set_matches_export", contents["model_names"] == sorted(row["name"] for row in exported), len(contents["model_names"]), len(exported))
+    if spec.get("stable_mesh_names"):
+        meshes = sorted(row["name"] for row in exported if row["type"] == "MESH")
+        check("fbx_geometry_names_equal_object_names", contents["geometry_names"] == meshes,
+              sorted(set(contents["geometry_names"]) ^ set(meshes)) or "same names, different counts", [])
+        unreal_names = {}
+        for name in meshes:  # Unreal replaces characters outside letters, digits, _ and - with _ ("Wall.001" and "Wall_001" collide)
+            unreal_names.setdefault(re.sub(r"[^A-Za-z0-9_-]", "_", name), []).append(name)
+        clashes = {k: v for k, v in unreal_names.items() if len(v) > 1}
+        check("unreal_asset_names_unique", not clashes, clashes, {})
 
     # Re-import into an empty file: checks the FBX itself carries every object at its original size and position.
     bpy.ops.wm.read_homefile(use_empty=True)

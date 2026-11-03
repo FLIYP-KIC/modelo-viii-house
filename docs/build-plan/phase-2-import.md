@@ -13,7 +13,11 @@ Read the [plan overview](README.md) first. This phase scales the proven PIPE-001
 **Context brief:**
 
 - **Export:** `scripts/run_fbx_export.py --spec <spec>` exports a selection from the master in background Blender without saving. It converts curves to meshes, adds a 1 m cube, re-reads the file and writes a record.
-- **Import and verify in Unreal:** `scripts/unreal/pipe001_import.py` imports with Interchange scene import. `pipe001_verify.py` (generalized in S03) matches each record mesh to one actor and compares bounds with Blender's (Y negated).
+- **Import and verify in Unreal:** S03's procedure (BLENDER_TO_UNREAL.md) uses these scripts:
+  - `scripts/unreal/import_fbx_scene.py` imports into a new level with the house pipeline, or reimports;
+  - `apply_mesh_rules.py` sets collision and Nanite;
+  - `pipe001_verify.py --record <record>` matches each record mesh to one actor, compares bounds with Blender's (Y negated) and checks mesh asset names.
+  Export specs should set `"stable_mesh_names": true`.
 - **Format:** D018 (S07a/S07b), FBX, one file per collection, through Interchange scene import. Conditions:
   - set the level pipeline's reimport strategy to "Preserve Editor Changed Properties" at the first import, or Blender moves will not reach Unreal on reimport. Never move imported actors in Unreal: in S07b's one tested reimport, an actor moved there kept its Unreal position and ignored the Blender move;
   - reimport through the SceneImport asset (`import_scene` with `reimport_asset`), never `InterchangeManager.reimport_asset()`;

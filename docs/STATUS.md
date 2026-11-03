@@ -182,12 +182,28 @@ The 92 meshes of collections 06 and 09 were imported into scratch levels under `
 - **Folders:** `/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` are created.
 - **Storage:** Git tracks only the .uproject and Config/. `scripts/archive_unreal.py` made the first iCloud Drive archive, recorded in `unreal/archives.json` (594 files, 77 MB). A restore from it rebuilt an identical file tree (empty folders aside).
 
+## PIPE-001 reimport proof (S03, done 2026-11-02, with exceptions)
+
+The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshes now carry their object names, with no `.001` suffixes. It was imported fresh into `L_PIPE001_PowderRoom_v31` with the "Preserve Editor Changed Properties" pipeline. The first check passed 7/7 with 0.0 cm drift.
+
+- **Test edit:** in a throwaway copy of the master, the lavatory moved 5 cm and was reimported. It arrived exactly. An orange test material on the lavatory and a wall survived, and no asset was added or lost. A second reimport put it back, again 7/7.
+- **Collision:** a Play test first fell through the floor. `apply_mesh_rules.py` then gave every mesh exact-shape collision, no collision on the closed door leaf (set on the mesh, since a per-actor setting is overridden in play), and Nanite off for glass and water.
+  - Play now stands on the floor, and walls block.
+  - Traces show Door 7's opening is clear.
+  - All of this survived both reimports.
+- **Final check:** after the code review hardened the three Unreal scripts, a third reimport, a read-only rules check (30/30 meshes pass) and the check (8/8, including no leftover pieces) all passed.
+- **Still open:**
+  - Unreal's template characters are 68–70 cm wide, wider than Door 7's 63.1 cm opening, so walking through it waits for a narrower walkthrough character (S12, TOUR-001).
+  - Door leaves have no collision for now (D019, provisional).
+  - Objects added, deleted or renamed in Blender are untested (S09).
+  - 40 normal/tangent warnings await a Normals-view look (IMPORT-002).
+  - Each scripted import raises "Unable to Check Out" dialogs (IMPORT-001).
+
 ## Next milestone
 
-Plan sessions S03 and then S08 (S00, S01, S02, S04, S05, S05b, S06a, S06b, S07a and S07b are done; PR #1–#9 merged on 2026-11-01).
+Plan session S08 next (S00–S07b are done; PR #1–#9 merged on 2026-11-01).
 
-- **S03:** finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S07b's script already shows a working reimport route, which S03 can reuse.
-- **S08:** the full-house export and import, under D018's conditions; it needs S03. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+- **S08:** the full-house export and import, under D018's conditions, using S03's scripts (stable mesh names, `import_fbx_scene.py`, `apply_mesh_rules.py`, `pipe001_verify.py --record`). Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

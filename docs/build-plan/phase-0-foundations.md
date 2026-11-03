@@ -179,4 +179,22 @@ The scene reimport asset is `/Game/House/PowderRoom/SceneImport_Modelo-VIII-v2-p
 
 **Exit criteria:** PIPE-001 is marked done in docs/BACKLOG.md, with the reimport procedure written into docs/BLENDER_TO_UNREAL.md.
 
+**Result, S03 (2026-11-02):** done with exceptions. Evidence: `exports/pipe001-powder-room-v3.1/`.
+
+Two verification items are not met:
+- the player cannot pass the door, because the template characters are too wide (S12, TOUR-001);
+- the Normals view was not inspected (IMPORT-002).
+
+- **Route change:** the S07b findings changed the route. The old v2 import (`/Game/House/PowderRoom`) used unstable names and the default "Apply No Properties" strategy, so a Blender move could never arrive. The powder room was re-exported from v3.1 instead (`export-spec.json`, `stable_mesh_names`) and imported fresh into `L_PIPE001_PowderRoom_v31` and `/Game/House/Architecture/PowderRoom`, with the house pipeline.
+- **Names:** all 30 static mesh assets carry their object's name. The FBX geometry names were checked in the export.
+- **Test edit:** the lavatory, tap and trap moved 5 cm in a test copy made with `scripts/make_test_revision.py`, then re-exported to the same FBX path and reimported. The check passed 7/7 against the edited record, with 0.0 cm drift. The orange test material on the lavatory and a wall survived, and no asset was added or removed.
+- **Revert:** a re-export from the master and a second reimport also passed 7/7.
+- **Glass and normals:** Nanite is off for the window glass and toilet water. 40 normal/tangent warnings remain on 20 mostly bevelled meshes; no fault is visible in the Lit view, and the Normals view was not inspected.
+- **Collision:** before the rules, a Play test fell through the floor. `scripts/unreal/apply_mesh_rules.py` sets exact-shape collision on every mesh and no collision on the door-leaf mesh (a per-actor setting does not hold, because of `bUseDefaultCollision`). After it, the character stands and the walls block.
+  - Simulate-mode traces confirm the doorway is clear and the frame and walls block.
+  - Every rule survived both reimports.
+  - The template characters (68–70 cm) are wider than the 63.1 cm door, so walking through it is left to the walkthrough pawn (S12, TOUR-001).
+- **Verify script:** `pipe001_verify.py` takes `--record` and `--output`. It checks mesh asset names for stable-name exports, and fails on mesh actors outside the record.
+- **Code review:** the three Unreal scripts were hardened after the review, then passed a final run: reimport, rules check 30/30, verify 8/8. Door leaves without collision are recorded as D019, provisional. Added, deleted and renamed objects are left to S09 (PIPE-002), with rules re-applied after every reimport.
+
 **Agent setup:** default model; Blender (background) plus Unreal (MCP or console).
