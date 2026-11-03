@@ -1,0 +1,879 @@
+{
+  "schema_version": 1,
+  "export_id": "pipe001-powder-room-v3.1",
+  "exported_at_utc": "2026-11-02T23:20:31+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "work/s03/Modelo-VIII-v3.1-s03-test.blend",
+  "input_sha256": "492d468937f5ad417309fb4f303b61824f84d94442515574da2c2ae94d834160",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/pipe001-powder-room-v3.1/export-spec.json",
+  "drawing_reference": "A-1 floor plan (PDF 2); A-5 powder room plan/elevations (PDF 6)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_visible",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": [
+        "GF powder lavatory v2 | faucet",
+        "GF powder lavatory v2 | waste trap"
+      ]
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/pipe001-powder-room-v3.1/Modelo-VIII-v3.1-powder-room.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_scale_reference_is_100_cm",
+      "passed": true,
+      "actual": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "expected": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 31,
+      "expected": 31
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 30,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 30,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "objects": [
+    {
+      "name": "Carport back wall | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | sill wall",
+      "bounds_m": [
+        [
+          2.487168,
+          6.096,
+          0.0
+        ],
+        [
+          3.096768,
+          6.2484,
+          1.8288
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall",
+      "bounds_m": [
+        [
+          1.420368,
+          6.096,
+          0.0
+        ],
+        [
+          2.487168,
+          6.2484,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall.001",
+      "bounds_m": [
+        [
+          3.096768,
+          6.096,
+          0.0
+        ],
+        [
+          3.556,
+          6.2484,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | door leaf",
+      "bounds_m": [
+        [
+          2.897632,
+          7.65556,
+          0.027432
+        ],
+        [
+          3.528568,
+          7.68604,
+          2.360168
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Door 7 | powder room | handle",
+      "bounds_m": [
+        [
+          3.470656,
+          7.6327,
+          0.9144
+        ],
+        [
+          3.488944,
+          7.7089,
+          1.12776
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | jamb",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          0.0
+        ],
+        [
+          2.897632,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | jamb.001",
+      "bounds_m": [
+        [
+          3.528568,
+          7.649464,
+          0.0
+        ],
+        [
+          3.556,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | rail",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          0.0
+        ],
+        [
+          3.556,
+          7.692136,
+          0.027432
+        ]
+      ]
+    },
+    {
+      "name": "Door 7 | powder room | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Door 7 | powder room | rail.001",
+      "bounds_m": [
+        [
+          2.8702,
+          7.649464,
+          2.360168
+        ],
+        [
+          3.556,
+          7.692136,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder lavatory v2",
+      "bounds_m": [
+        [
+          2.841968,
+          6.24332,
+          0.603504
+        ],
+        [
+          3.354032,
+          6.76148,
+          0.762
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2 | faucet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder lavatory v2 | faucet",
+      "bounds_m": [
+        [
+          3.087332,
+          6.25959,
+          0.762
+        ],
+        [
+          3.108668,
+          6.441426,
+          0.976438
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2 | waste trap",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder lavatory v2 | waste trap",
+      "bounds_m": [
+        [
+          3.084284,
+          6.27888,
+          0.428915
+        ],
+        [
+          3.111716,
+          6.515445,
+          0.65532
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2",
+      "type": "EMPTY",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": []
+    },
+    {
+      "name": "GF powder toilet v2 | bowl",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | bowl",
+      "bounds_m": [
+        [
+          2.154936,
+          6.434329,
+          0.024384
+        ],
+        [
+          2.618232,
+          6.970777,
+          0.381
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | connector",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | connector",
+      "bounds_m": [
+        [
+          2.264664,
+          6.397753,
+          0.024384
+        ],
+        [
+          2.508504,
+          6.641593,
+          0.28956
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | flush button",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder toilet v2 | flush button",
+      "bounds_m": [
+        [
+          2.359152,
+          6.348985,
+          0.740664
+        ],
+        [
+          2.414016,
+          6.391656,
+          0.74676
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | open seat",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | open seat",
+      "bounds_m": [
+        [
+          2.14884,
+          6.428233,
+          0.387096
+        ],
+        [
+          2.624328,
+          6.976872,
+          0.417576
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | tank",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | tank",
+      "bounds_m": [
+        [
+          2.145792,
+          6.272785,
+          0.27432
+        ],
+        [
+          2.627376,
+          6.461761,
+          0.71628
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | tank lid",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | tank lid",
+      "bounds_m": [
+        [
+          2.138172,
+          6.26364,
+          0.71628
+        ],
+        [
+          2.634996,
+          6.470904,
+          0.740664
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | water surface",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Water"
+      ],
+      "mesh": "GF powder toilet v2 | water surface",
+      "bounds_m": [
+        [
+          2.310384,
+          6.605017,
+          0.24384
+        ],
+        [
+          2.462784,
+          6.800088,
+          0.245364
+        ]
+      ]
+    },
+    {
+      "name": "Ground floor finish",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Ground floor finish",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          15.977616,
+          0.00762
+        ]
+      ]
+    },
+    {
+      "name": "Ground slab | footprint A-1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Concrete"
+      ],
+      "mesh": "Ground slab | footprint A-1",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.1524
+        ],
+        [
+          7.6708,
+          15.977616,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Powder room left | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room left | wall",
+      "bounds_m": [
+        [
+          1.877568,
+          6.2484,
+          0.0
+        ],
+        [
+          2.029968,
+          7.7216,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Powder room rear | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room rear | wall",
+      "bounds_m": [
+        [
+          2.029968,
+          7.62,
+          0.0
+        ],
+        [
+          2.8702,
+          7.7216,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Powder room right | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Powder room right | wall",
+      "bounds_m": [
+        [
+          3.4036,
+          6.2484,
+          0.0
+        ],
+        [
+          3.556,
+          6.9342,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "SCALE_REF_1m_cube",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [],
+      "mesh": "SCALE_REF_1m_cube",
+      "bounds_m": [
+        [
+          -2.0,
+          6.0,
+          0.0
+        ],
+        [
+          -1.0,
+          7.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Window F | powder room | glass",
+      "bounds_m": [
+        [
+          2.5146,
+          6.166866,
+          1.856232
+        ],
+        [
+          3.069336,
+          6.177534,
+          2.410968
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | jamb",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          1.8288
+        ],
+        [
+          2.5146,
+          6.193536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | jamb.001",
+      "bounds_m": [
+        [
+          3.069336,
+          6.150864,
+          1.8288
+        ],
+        [
+          3.096768,
+          6.193536,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | rail",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          1.8288
+        ],
+        [
+          3.096768,
+          6.193536,
+          1.856232
+        ]
+      ]
+    },
+    {
+      "name": "Window F | powder room | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Window F | powder room | rail.001",
+      "bounds_m": [
+        [
+          2.487168,
+          6.150864,
+          2.410968
+        ],
+        [
+          3.096768,
+          6.193536,
+          2.4384
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/pipe001-powder-room-v3.1/Modelo-VIII-v3.1-powder-room.fbx",
+    "bytes": 172380,
+    "sha256": "140d434ec626449cc9a0106bee18137ae093b56ff4e0445fb9911427bc55238c"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Carport back wall | sill wall",
+      "Carport back wall | wall",
+      "Carport back wall | wall.001",
+      "Door 7 | powder room | door leaf",
+      "Door 7 | powder room | handle",
+      "Door 7 | powder room | jamb",
+      "Door 7 | powder room | jamb.001",
+      "Door 7 | powder room | rail",
+      "Door 7 | powder room | rail.001",
+      "GF powder lavatory v2",
+      "GF powder lavatory v2 | faucet",
+      "GF powder lavatory v2 | waste trap",
+      "GF powder toilet v2",
+      "GF powder toilet v2 | bowl",
+      "GF powder toilet v2 | connector",
+      "GF powder toilet v2 | flush button",
+      "GF powder toilet v2 | open seat",
+      "GF powder toilet v2 | tank",
+      "GF powder toilet v2 | tank lid",
+      "GF powder toilet v2 | water surface",
+      "Ground floor finish",
+      "Ground slab | footprint A-1",
+      "Powder room left | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "SCALE_REF_1m_cube",
+      "Window F | powder room | glass",
+      "Window F | powder room | jamb",
+      "Window F | powder room | jamb.001",
+      "Window F | powder room | rail",
+      "Window F | powder room | rail.001"
+    ],
+    "geometry_names": [
+      "Carport back wall | sill wall",
+      "Carport back wall | wall",
+      "Carport back wall | wall.001",
+      "Door 7 | powder room | door leaf",
+      "Door 7 | powder room | handle",
+      "Door 7 | powder room | jamb",
+      "Door 7 | powder room | jamb.001",
+      "Door 7 | powder room | rail",
+      "Door 7 | powder room | rail.001",
+      "GF powder lavatory v2",
+      "GF powder lavatory v2 | faucet",
+      "GF powder lavatory v2 | waste trap",
+      "GF powder toilet v2 | bowl",
+      "GF powder toilet v2 | connector",
+      "GF powder toilet v2 | flush button",
+      "GF powder toilet v2 | open seat",
+      "GF powder toilet v2 | tank",
+      "GF powder toilet v2 | tank lid",
+      "GF powder toilet v2 | water surface",
+      "Ground floor finish",
+      "Ground slab | footprint A-1",
+      "Powder room left | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "SCALE_REF_1m_cube",
+      "Window F | powder room | glass",
+      "Window F | powder room | jamb",
+      "Window F | powder room | jamb.001",
+      "Window F | powder room | rail",
+      "Window F | powder room | rail.001"
+    ],
+    "scale_reference_extent_cm": [
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "status": "passed"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pipe001-powder-room-v3.1",
+  "purpose": "PIPE-001 reimport proof (plan S03): the powder room selection of pipe001-powder-room, exported from the v3.1 master with stable mesh names, for a fresh Interchange import with the 'Preserve Editor Changed Properties' strategy, a test edit and reimport",
+  "drawing_reference": "A-1 floor plan (PDF 2); A-5 powder room plan/elevations (PDF 6)",
+  "include_prefixes": [
+    "Ground slab | footprint A-1",
+    "Ground floor finish",
+    "Carport back wall |",
+    "Powder room left |",
+    "Powder room rear |",
+    "Powder room right |",
+    "Window F | powder room |",
+    "Door 7 | powder room |",
+    "GF powder toilet v2",
+    "GF powder lavatory v2"
+  ],
+  "exclude_names": [
+    "Carport back wall | wall.002",
+    "Carport back wall | wall.003"
+  ],
+  "scale_reference": {
+    "name": "SCALE_REF_1m_cube",
+    "min_corner_m": [
+      -2.0,
+      6.0,
+      0.0
+    ],
+    "size_m": 1.0
+  },
+  "stable_mesh_names": true,
+  "output_fbx": "exports/pipe001-powder-room-v3.1/Modelo-VIII-v3.1-powder-room.fbx",
+  "output_record": "exports/pipe001-powder-room-v3.1/export-record.json",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  }
+}

@@ -1,0 +1,250 @@
+{
+ "run_at_utc": "2026-11-03T00:04:14+00:00",
+ "mode": "check",
+ "content": "/Game/House/Architecture/PowderRoom",
+ "level": "/Game/House/Maps/L_PIPE001_PowderRoom_v31",
+ "applied": {},
+ "meshes": {
+  "Carport_back_wall___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Carport_back_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Carport_back_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Door_7___powder_room___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": true,
+   "breaks": []
+  },
+  "Door_7___powder_room___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Door_7___powder_room___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Door_7___powder_room___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Door_7___powder_room___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Door_7___powder_room___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_lavatory_v2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_lavatory_v2___faucet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_lavatory_v2___waste_trap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___bowl": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___connector": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___flush_button": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___open_seat": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___tank": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___tank_lid": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "GF_powder_toilet_v2___water_surface": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Ground_floor_finish": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Ground_slab___footprint_A-1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Powder_room_left___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Powder_room_rear___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Powder_room_right___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "SCALE_REF_1m_cube": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Window_F___powder_room___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Window_F___powder_room___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Window_F___powder_room___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Window_F___powder_room___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  },
+  "Window_F___powder_room___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "door_leaf": false,
+   "breaks": []
+  }
+ },
+ "meshes_breaking_a_rule": []
+}

@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "plan_session": "S03",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_PIPE001_PowderRoom_v31",
+ "content": "/Game/House/Architecture/PowderRoom",
+ "fbx": "exports/pipe001-powder-room-v3.1/Modelo-VIII-v3.1-powder-room.fbx",
+ "note": "Assembled by hand from the run reports and read-only MCP queries made during the session. The script-written evidence is the unreal-verify-*.json reports and unreal-mesh-rules-check-final.json. The first import's own report was overwritten by the reimports; import_fbx_scene.py and apply_mesh_rules.py now keep one report per run.",
+ "first_import": {
+  "command": "import_fbx_scene.py --fbx exports/pipe001-powder-room-v3.1/Modelo-VIII-v3.1-powder-room.fbx --level /Game/House/Maps/L_PIPE001_PowderRoom_v31 --content /Game/House/Architecture/PowderRoom --player-start 321 -840 100",
+  "pipelines": [
+   "/Interchange/Pipelines/DefaultFBXOBJSceneAssetsPipeline",
+   "/Game/House/Pipelines/House_SceneLevel_PreserveEditorChanges"
+  ],
+  "level_pipeline_reimport_strategy": "APPLY_EDITOR_CHANGED_PROPERTIES",
+  "assets": {
+   "StaticMesh": 30,
+   "MaterialInstanceConstant": 9,
+   "InterchangeSceneImportAsset": 1
+  },
+  "static_mesh_names": "all 30 equal their Blender object names (sanitised); no _001-style suffixes",
+  "verify": "unreal-verify-first-import.json: 7/7 passed, max drift 0.0 cm, mesh_assets_named_after_meshes passed. Taken after the test overrides were applied, before any reimport. Its record field names export-record.json, which a later export rewrote with the same geometry.",
+  "log_warnings": {
+   "normal_and_tangent_warnings": 40,
+   "meshes": 20,
+   "on": "Door 7 and Window F parts and toilet parts (bevelled), the lavatory, the ground floor finish (7.6 mm thick) and the 1 m cube (no UVs, hence degenerate tangents)",
+   "nanite_material": "Window F glass: translucent material on a Nanite mesh (fixed by the mesh rules)"
+  },
+  "lit_view": "Door 7 seen from the corridor (work/s03-door7-lit.png, not committed): no visible shading faults; the Normals view mode could not be set through MCP and was not inspected"
+ },
+ "presentation_overrides": {
+  "material": "/Game/House/Materials/MI_S03_PresentationTest (BasicShapeMaterial, Color 1/0.35/0)",
+  "on": [
+   "GF powder lavatory v2 (moved by the test edit)",
+   "Powder room left | wall (not edited)"
+  ],
+  "method": "component OverrideMaterials set through MCP ObjectTools"
+ },
+ "collision": {
+  "before_rules": "owner pressed Play: the character fell through the floor (imported meshes have no simple collision)",
+  "rules": {
+   "script": "apply_mesh_rules.py --content /Game/House/Architecture/PowderRoom",
+   "complex_as_simple": 30,
+   "nanite_off": [
+    "GF_powder_toilet_v2___water_surface",
+    "Window_F___powder_room___glass"
+   ],
+   "no_collision_meshes": [
+    "Door_7___powder_room___door_leaf"
+   ],
+   "nanite_off_note": "set by the first, slot-name version of the rule. The final blend-mode check counts only the glass as translucent: Interchange made the water material opaque. So Nanite off on the water is harmless, not required",
+   "no_collision_meshes_policy": "D019 (provisional): door leaves are modelled closed, so they get no collision"
+  },
+  "per_actor_attempt": "a first version set NoCollision on the door-leaf actor; the editor showed NoCollision but Play/Simulate traces still hit the leaf, because imported components have bUseDefaultCollision=true and take the mesh's collision at play time; the rule now sets the mesh's default instance",
+  "after_rules": "owner pressed Play: the character stood on the floor and the walls blocked it",
+  "simulate_traces_after_rules": {
+   "through_door_centre_x321_z20_50_120_200_230": "clear",
+   "inside_jambs_x291_300_343_351_z120": "clear",
+   "into_jambs_x289_x354_z120_cm": 70.79,
+   "into_rear_wall_x245_z50_120_200_cm": 67.84,
+   "down_onto_floor_from_z200_cm": 199.238
+  },
+  "door_7_clear_width_cm": 63.1,
+  "template_capsules": {
+   "BP_ThirdPersonCharacter": {
+    "radius_cm": 35,
+    "half_height_cm": 90
+   },
+   "BP_FirstPersonCharacter": {
+    "radius_cm": 34,
+    "half_height_cm": 96
+   }
+  },
+  "walkthrough_finding": "both template characters (68-70 cm wide) are wider than Door 7's 63.1 cm clear opening, so walking through it needs a narrower walkthrough pawn (plan S12)"
+ },
+ "test_edit": {
+  "source": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "copy": "work/s03/Modelo-VIII-v3.1-s03-test.blend (discarded after the test)",
+  "moved": [
+   {
+    "object": "GF powder lavatory v2",
+    "offset_m": [
+     0.05000000074505806,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "object": "GF powder lavatory v2 | faucet",
+    "offset_m": [
+     0.05000000074505806,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "object": "GF powder lavatory v2 | waste trap",
+    "offset_m": [
+     0.05000000074505806,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "export_record": "export-record-test-edit.json (12/12 passed)"
+ },
+ "reimport_edit": {
+  "verify": "unreal-verify-after-edit-reimport.json: 7/7 passed against the edited record, max drift 0.0 cm (lavatory, faucet and trap +5.0 cm in X)",
+  "assets_added": [],
+  "assets_removed": [],
+  "overrides_kept": true,
+  "rules_kept": {
+   "complex_as_simple": 30,
+   "nanite_off": 2,
+   "door_leaf_default": "NoCollision"
+  },
+  "simulate_traces": {
+   "through_door_centre_x321_z20_50_120_200_230": "clear",
+   "inside_jambs_x291_300_343_351_z120": "clear",
+   "into_jambs_x289_x354_z120_cm": 70.79,
+   "into_rear_wall_x245_z50_120_200_cm": 67.84,
+   "down_onto_floor_from_z200_cm": 199.238
+  }
+ },
+ "reimport_revert": {
+  "export": "re-exported from the unchanged master to the same FBX path (export-record.json, 12/12)",
+  "verify": "unreal-verify-after-revert-reimport.json: 7/7 passed against the master record, max drift 0.0 cm (lavatory back at x 279.197 cm)",
+  "assets_added": [],
+  "assets_removed": [],
+  "assets_after": {
+   "InterchangeSceneImportAsset": 1,
+   "MaterialInstanceConstant": 9,
+   "StaticMesh": 30
+  },
+  "overrides_kept": true,
+  "rules_kept": {
+   "complex_as_simple": 30,
+   "nanite_off": 2,
+   "door_leaf_default": "NoCollision"
+  }
+ },
+ "archive": "ModelVIII-20261102T234628Z.zip after the main test; ModelVIII-20261103T000702Z.zip after the final check run (unreal/archives.json)",
+ "fbx_hashes": {
+  "why_they_differ": "every export rewrites the FBX, which embeds the export time, so each run has a new SHA-256 with the same geometry (record bounds equal)",
+  "first_import": "2380d119720e\u2026",
+  "edit_reimport": "140d434e\u2026",
+  "revert_reimport": "d4951a8c\u2026",
+  "final_reimport_and_committed_file": "b0b5b6578510\u2026 (export-record.json)"
+ },
+ "checkout_dialogs": "4 'Unable to Check Out From Revision Control' dialogs (each import, each reimport, one rules run); the owner answered OK each time",
+ "final_check_run": {
+  "why": "after the code review hardened the three Unreal scripts, so they had run in Unreal before S08 relies on them",
+  "reimport": "import_fbx_scene.py --reimport ... --level ...: done; assets unchanged (30 StaticMesh, 9 MaterialInstanceConstant, 1 SceneImport)",
+  "rules_check": "unreal-mesh-rules-check-final.json: 30 meshes, 0 breaking a rule (30 complex-as-simple, door leaf NO_COLLISION, Nanite off on 2)",
+  "verify": "unreal-verify-final.json: 8/8 passed, including the new no_mesh_actors_outside_record; FBX hash matches the committed file",
+  "archive": "ModelVIII-20261103T000702Z.zip"
+ },
+ "not_tested": [
+  "objects added, deleted or renamed in Blender (S09 should test these; re-run apply_mesh_rules.py after every reimport so new meshes get the rules)",
+  "the Normals view mode",
+  "walking through Door 7 (template characters are too wide)"
+ ]
+}

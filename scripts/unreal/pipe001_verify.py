@@ -1,24 +1,37 @@
-"""PIPE-001 Unreal checks: run inside the Unreal Editor after pipe001_import.py.
+"""Check an imported level against a Blender export record: run inside the Unreal Editor with the level open.
 
     py "<repo>/scripts/unreal/pipe001_verify.py"
+    py "<repo>/scripts/unreal/pipe001_verify.py" --record exports/<id>/export-record.json --output work/<name>.json
 
-Matches every mesh in exports/pipe001-powder-room/export-record.json to an
-actor in the open level and compares world bounds. Blender metres become
-centimetres; the right- to left-handed conversion is expected to negate Y, and
-both Y mappings are scored so the result shows which one Unreal used. Writes
-work/unreal-pipe001-verify.json and never saves assets or the level.
+Matches every mesh in the record (default: exports/pipe001-powder-room/export-record.json) to an actor in the
+open level and compares world bounds. Blender metres become centimetres; the right- to left-handed conversion is
+expected to negate Y, and both Y mappings are scored so the result shows which one Unreal used. When the
+record's spec sets stable_mesh_names, each actor's static mesh asset must carry its mesh's name. Every level
+actor with a static mesh must belong to the record, so an object deleted in Blender cannot linger unnoticed
+(actors labelled in --allow, such as staging, are left out). Checks for the PIPE-001 slab, 1 m cube and toilet
+run only when those objects are in the record. Writes the report (default: work/unreal-pipe001-verify.json) and
+never saves assets or the level.
 """
 
+import argparse
 from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
+import sys
 
 import unreal
 
 REPO = Path(__file__).resolve().parents[2]
-RECORD = REPO / "exports/pipe001-powder-room/export-record.json"
-OUTPUT = REPO / "work/unreal-pipe001-verify.json"
+parser = argparse.ArgumentParser(prog="pipe001_verify.py")
+parser.add_argument("--record", default="exports/pipe001-powder-room/export-record.json")
+parser.add_argument("--output", default="work/unreal-pipe001-verify.json")
+parser.add_argument("--allow", nargs="*", default=[], help="actor label prefixes that are not part of the import")
+args = parser.parse_args(sys.argv[1:])
+RECORD = (REPO / args.record).resolve()
+OUTPUT = (REPO / args.output).resolve()
+if not RECORD.is_relative_to(REPO) or not OUTPUT.is_relative_to(REPO / "work"):
+    raise RuntimeError("--record must be inside the repository and --output under work/")
 TOLERANCE_CM = 0.5
 SLAB = "Ground slab | footprint A-1"
 CUBE = "SCALE_REF_1m_cube"
@@ -105,6 +118,21 @@ def main():
           {"max_drift_cm": negated, "compared": len(matched)}, f"<= {TOLERANCE_CM} cm")
     check(checks, "y_kept_mapping_rejected", kept is not None and kept > TOLERANCE_CM,
           {"max_drift_cm": kept}, "differs, proving the Y flip is real")
+    spec = REPO / record.get("spec", "")
+    stable = spec.is_file() and json.loads(spec.read_text()).get("stable_mesh_names", False)
+    named = [(o, next((m for m in meshes if m["name"] == o["name"]), {}).get("mesh")) for o in matched]
+    named = [(o, mesh) for o, mesh in named if mesh]
+    if stable:
+        wrong = {o["name"]: o["static_meshes"] for o, mesh in named
+                 if [key(p.split(".")[-1]) for p in o["static_meshes"]] != [key(mesh)]}
+        check(checks, "mesh_assets_named_after_meshes", not wrong, wrong, f"{len(named)} meshes, asset name = mesh name")
+
+    expected_keys = {key(obj["name"]) for obj in meshes}
+    allowed = tuple(key(prefix) for prefix in args.allow)
+    stale = sorted(a.get_actor_label() for a in actors
+                   if any(c.static_mesh for c in a.get_components_by_class(unreal.StaticMeshComponent))
+                   and key(a.get_actor_label()) not in expected_keys and not key(a.get_actor_label()).startswith(allowed or ("\0",)))
+    check(checks, "no_mesh_actors_outside_record", not stale, stale, "every mesh actor belongs to the record")
 
     if CUBE in boxes:
         size = [round(b - a, 3) for a, b in zip(*boxes[CUBE])]
@@ -122,13 +150,14 @@ def main():
         "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "engine_version": unreal.SystemLibrary.get_engine_version(),
         "level": unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).get_current_level().get_path_name(),
+        "record": RECORD.relative_to(REPO).as_posix(),
         "fbx_sha256": record["fbx"].get("sha256"),
         "tolerance_cm": TOLERANCE_CM,
         "checks": checks,
         "objects": objects,
         "level_actor_labels": sorted(a.get_actor_label() for a in actors),
     }
-    OUTPUT.parent.mkdir(exist_ok=True)
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(report, indent=2) + "\n")
     for item in checks:
         unreal.log(f"PIPE001 verify: {item['status']} {item['name']} {item['actual']}")

@@ -14,6 +14,34 @@
    "git_head": "6ac5263bebfc1972c3234d541b9546b483e76bc3",
    "git_tree_had_changes": true,
    "note": "S02 baseline: project moved to unreal/ModelVIII, First Person pack added, House folders created"
+  },
+  {
+   "name": "ModelVIII-20261102T234628Z.zip",
+   "created_utc": "2026-11-02T23:46:28+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 77886488,
+   "sha256": "4f429cdc4d7d5e165858ac0bd4c518cf2854f57158fda5e0e2c4615496e5ba8e",
+   "files": 637,
+   "tree_sha256": "52ab0fbb341d4cd0e9c21a63b4c953994cb07872137bec15033c83d9998f4af3",
+   "git_head": "bccd68124ad459435185a19544c02695626343de",
+   "git_tree_had_changes": true,
+   "note": "S03: PIPE-001 v3.1 powder room imported with stable names and the preserve reimport pipeline, mesh rules applied, edit and revert reimports"
+  },
+  {
+   "name": "ModelVIII-20261103T000702Z.zip",
+   "created_utc": "2026-11-03T00:07:02+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 77865856,
+   "sha256": "152ea36d16550088c0b0a58bb1833f46a31c9f905fc81402cf4910b3a594d747",
+   "files": 637,
+   "tree_sha256": "1c675185beec9acde706f590399b3a243e547bbfd15c1ff78de937a0db6943ba",
+   "git_head": "bccd68124ad459435185a19544c02695626343de",
+   "git_tree_had_changes": true,
+   "note": "S03 final: reimport with the hardened scripts; Unreal now matches the committed FBX"
   }
  ]
 }

@@ -160,3 +160,12 @@ USD loses on actor structure (no per-object actors to stage or edit), names, and
   - Static mesh asset names follow FBX mesh names. 38 of the 92 came in with `_001`…`_003` suffixes (`Kitchen_island_001`) from the exporter's evaluated copies.
   - No collision was generated: 0 simple shapes, default trace flag. S08 or S12 must add collision.
   - Interchange put up "Unable to Check Out From Revision Control" dialogs for the level, even with revision control off. Each needs an OK, so an unattended import must avoid or answer them.
+
+## D019 — door leaves without collision (provisional, 2026-11-02, plan S03; for the owner to confirm in S12)
+
+The model's doors are closed: Door 7's leaf fills its opening. For the walkthrough to pass through doorways, `scripts/unreal/apply_mesh_rules.py` gives every mesh named "… door leaf" no collision by default. Walls, jambs and frames keep exact-shape collision.
+
+- **Consequence:** the player walks through every closed door, exterior doors included, and could leave the house through the closed front door.
+- **Where it is set:** on the static mesh's default collision, not on the actor. Imported actors use their mesh's default collision (`bUseDefaultCollision`), so a per-actor setting is overridden when the game starts (found in S03).
+- **To revisit in S12 (TOUR-001):** model doors open, or keep exterior doors solid, if the owner prefers. That change goes in the rule's word list or in the Blender model.
+

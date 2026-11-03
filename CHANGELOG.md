@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-11-02 — plan S03: PIPE-001 reimport proof
+
+- **`scripts/fbx_export.py`:** new spec option `stable_mesh_names`. It gives each exported mesh, in memory, a modifier-free mesh named after its object, and checks the FBX geometry names. `run_fbx_export.py` gained `--record`.
+- **New export:** `exports/pipe001-powder-room-v3.1/`, the PIPE-001 selection from the v3.1 master with stable names.
+- **New scripts:**
+  - `scripts/unreal/import_fbx_scene.py`: import into a new level with the house pipeline, "Preserve Editor Changed Properties", or reimport through the SceneImport asset;
+  - `scripts/unreal/apply_mesh_rules.py`: exact-shape collision, Nanite off for glass and water, no collision on door leaves (set on the mesh);
+  - `scripts/make_test_revision.py`: a throwaway copy of the master with objects moved, under `work/`.
+- **Verify script:** `scripts/unreal/pipe001_verify.py` takes `--record` and `--output`, and checks mesh asset names.
+- **Proof:** the v3.1 powder room imported into `L_PIPE001_PowderRoom_v31` with all 30 meshes named after their objects. A 5 cm lavatory edit and its revert were reimported, each passing 7/7 at 0.0 cm. Overrides, collision, Nanite and the door rule survived, and no asset was added or lost. PIPE-001 is done; the procedure is in BLENDER_TO_UNREAL.md.
+- **After the code review:**
+  - `import_fbx_scene.py` requires `--level` for reimports and exactly one SceneImport asset, builds the pipeline before the level, fails loudly and keeps one report per run;
+  - `apply_mesh_rules.py` reads blend modes, gained a read-only `--check` and keeps one report per run;
+  - the verify script fails on mesh actors outside the record;
+  - the export checks for duplicate and clashing Unreal names, and the launcher warns when a test export overwrote the spec's FBX.
+  A final run in Unreal passed: reimport, rules check 30/30, verify 8/8.
+- **Findings:**
+  - imported actors take their mesh's collision (`bUseDefaultCollision`), so collision rules belong on meshes and must be re-applied after reimports;
+  - the template characters are wider than Door 7 (TOUR-001, S12);
+  - door leaves have no collision (D019, provisional).
+- **Backlog:** added IMPORT-001 (checkout dialogs) and IMPORT-002 (Normals review). PIPE-001 is done with exceptions.
+- Archived the Unreal project again (`unreal/archives.json`).
+
 ## 2026-11-02 — plan S02: Unreal project baseline
 
 - Moved the owner's Unreal project from the repository root to `unreal/ModelVIII/` (D013), with the editor closed.
