@@ -97,7 +97,19 @@ python3 scripts/run_format_test.py
   - custom properties, on the objects that carry them;
   - bounds.
 
-  It does not test Unreal (S07b).
+  It also writes `source-objects.json` (each mesh's names, materials, parent and bounds) beside the exports. `--edit` first applies S07b's Blender edits in memory: two walls moved 10 cm, one wall's mesh raised 5 cm. It writes to `work/format-test/edited/` by default, with the record inside it, and lists the edits in `edits.json`. The launcher refuses an edited export into `work/format-test` or a plain one into `work/format-test/edited`.
+- **Unreal format test (S07b):** first make the plain and the edited exports (HANDOFF.md lists the commands). Then, in the Unreal editor's Output Log (Cmd), run `py "<repo>/scripts/unreal/s07b_format_test.py" --reset`.
+
+  For each pass (FBX default, FBX with "Preserve Editor Changed Properties", USD), the script:
+  - imports into a new level under `/Game/Tests/S07b`;
+  - matches every source mesh to one actor;
+  - compares bounds with Blender Y negated; `bounds_within_tolerance` is true when every matched mesh is within 0.5 cm. It also compares asset names, slot names, parents, UVs and collision;
+  - makes six Unreal-side edits (`UNREAL_EDITS`: material override, 50 cm move up, mesh-slot material), each on an object whose Blender change is known, swaps in the edited export and reimports;
+  - reports, for each edited object, its bounds change and whether the Blender change arrived and the Unreal edit survived (null when the edit could not be made). It also gives the level actor counts, the unchanged asset paths and the drift of the unedited objects. The six edited objects are left out of that drift; they are judged by their change from the first import instead.
+
+  The script stops first if a level outside `/Game/Tests/S07b` has unsaved changes, because each pass opens a new level.
+
+  The full report goes to `work/format-test/unreal-format-test.json`. `evidence/v3/unreal-format-test.json` is its summary, without the per-actor rows, plus input hashes. Interchange may show "Unable to Check Out From Revision Control" dialogs, and each needs an OK. The USD pass needs the USD Importer plugin.
 - **Trial builds:** a build with `--output` under work/ writes its record beside it in work/ unless `--record` is given. Each stage can only write its own model (`v3` or `v3.1`) or a file under work/.
 
 ## FBX export checks

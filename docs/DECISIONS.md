@@ -117,9 +117,9 @@ The architect RFIs (RFI-001…010) remain open with their stated defaults.
 
 Start with Lumen software ray tracing on the M4/16 GB environment and test a modest scene first. Epic lists software Lumen support on Apple Silicon; hardware RT support is experimental in current Mac documentation. Epic's documented Path Tracer requirements list Windows/DirectX 12. Re-check the installed UE release before choosing rendering features. Blender Cycles/Metal is another final-render option; Unreal is not required for photorealism. Sources are linked in BLENDER_TO_UNREAL.md.
 
-## D018 — export format and grouping (provisional, 2026-11-01, plan S07a)
+## D018 — export format and grouping (provisional 2026-11-01, plan S07a; confirmed by the Unreal test 2026-11-02, plan S07b)
 
-**Provisional choice: FBX, one file per numbered collection.**
+**Choice: FBX, one file per numbered collection, imported with Interchange scene import (File → Import Into Level) and a scene pipeline whose reimport strategy is "Preserve Editor Changed Properties".**
 
 S07a's Blender-side test (`python3 scripts/run_format_test.py`, record `evidence/v3/format-test-record.json`) exported 92 meshes from v3.1, both ways. They are collection 06 plus collection 09, which holds the 22 parented fixture parts; 30 of the 92 carry custom properties. Each file was re-imported into an empty Blender session:
 
@@ -133,5 +133,30 @@ S07a's Blender-side test (`python3 scripts/run_format_test.py`, record `evidence
 The FBX run used PIPE-001's settings with `use_custom_props` turned on. PIPE-001's spec had it off, and S08 should turn it on.
 
 - **Why FBX:** it keeps Blender's names and matches the import path PIPE-001 already verified in UE 5.8.4 (scale, Y flip, Interchange). Per collection keeps each reimport small and lets sessions update one part of the house.
-- **Condition:** because Unreal asset names follow mesh-data names (PIPE-001), the S08 export must apply modifiers into meshes that carry the original names. It must not let the exporter's temporary `.001` copies through.
-- **Still to test (S07b):** Unreal-side import and reimport of both formats, which needs the editor running; the MCP server was not reachable during S07a. If USD reimports more reliably there, D018 is revisited before S08.
+- **Condition:** because Unreal asset names follow mesh-data names (PIPE-001, confirmed in S07b), the S08 export must apply modifiers into meshes that carry the original names. It must not let the exporter's temporary `.001` copies through.
+- **Unreal test (S07b, UE 5.8.4, `scripts/unreal/s07b_format_test.py`, record `evidence/v3/unreal-format-test.json`):** the same 92 meshes were imported into scratch levels under `/Game/Tests/S07b`.
+
+  Six Unreal-side edits were made, each on an object whose Blender change is known:
+  - a material override on a wall Blender moves 10 cm, and on an unchanged wall;
+  - a 50 cm move up on a wall Blender also moves 10 cm, and on an unchanged wall;
+  - a material on the mesh asset of the wall whose mesh Blender raises 5 cm, and of the unchanged kitchen island.
+
+  The scene was then reimported from the Blender-edited file:
+
+| | FBX, default scene pipelines | FBX, "Preserve Editor Changed Properties" | USD (USD Importer plugin's stage importer) |
+| --- | --- | --- | --- |
+| First import | 92 actors, one per object, labelled with the object name (`\|` and spaces become `_`); bounds within 0.005 cm with Blender Y negated; 92 static meshes, 10 material instances named after the Blender materials; slot names = Blender material names; 22 of 22 parents; UVs on all 92 | same | one actor, `root`, with 74 static mesh components named `<prim>_0`; 64 static meshes; 20 material instances (`MI_…` plus `…_TwoSided` copies). Blender reads 92 meshes back from the same file, so the drop to 74 happens in Unreal's importer; the cause is not established |
+| Blender mesh raise (+5 cm), on a mesh with an Unreal material | arrived; the material stayed | arrived; the material stayed | the edits could not be made: no per-object actors |
+| Blender move (+10 cm), on an actor with an Unreal material override | **not applied**: the default strategy, "Apply No Properties", leaves actor transforms as they were; the override stayed | arrived; the override stayed | as above |
+| Blender move (+10 cm), on an actor also moved 50 cm up in Unreal | not applied; the Unreal move stayed | **not applied**: the Unreal move stayed. The editor-changed transform wins over the Blender move | as above |
+| Unreal edits on unchanged objects | all kept | all kept | as above |
+| After reimport | 92 of 92 asset paths unchanged; 103 level actors before and after; unchanged objects within 0.005 cm | same | the level's actor list held 12 entries for 9 actors, with `root` among the repeated ones; 4 more static meshes and 10 more material instances |
+
+USD loses on actor structure (no per-object actors to stage or edit), names, and the extra assets its reimport creates. Interchange's own USD translator is a separate plugin, InterchangeOpenUSD, which is experimental in 5.8.4 and was not tried. The USD Importer plugin was enabled only for this test, with the owner's approval, and disabled again.
+- **Conditions for S08:**
+  - Set the scene level pipeline's `ReimportPropertyStrategy` to "Preserve Editor Changed Properties" at the first import. Interchange stores the pipeline with the import, so later reimports reuse it.
+  - Under that strategy, an actor whose transform was changed in Unreal kept it through the reimport tested: a Blender move of the same object did not arrive. That was one reimport, with the Unreal move vertical and the Blender move horizontal. Stage by adding Unreal-side actors or materials, not by moving imported actors.
+  - Reimport the way the editor does (Reimport on the `SceneImport_<file>` asset). From Python that is `import_scene` with the asset as `reimport_asset`. `InterchangeManager.reimport_asset()` on that asset reimported the meshes but left the level without any imported actors.
+  - Static mesh asset names follow FBX mesh names. 38 of the 92 came in with `_001`…`_003` suffixes (`Kitchen_island_001`) from the exporter's evaluated copies.
+  - No collision was generated: 0 simple shapes, default trace flag. S08 or S12 must add collision.
+  - Interchange put up "Unable to Check Out From Revision Control" dialogs for the level, even with revision control off. Each needs an OK, so an unattended import must avoid or answer them.

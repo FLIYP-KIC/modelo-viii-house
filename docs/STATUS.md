@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-01. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
+Updated: 2026-11-02. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: reviewed Blender visualization. The export format is confirmed (D018, S07b): FBX scene import and reimport worked in Unreal 5.8.4 on two test collections. The full house is not yet in Unreal (S08).
 
 ## Current assets
 
@@ -20,7 +20,7 @@ Updated: 2026-11-01. Revision: v3.1 (export-ready v3: S06a corrections, S06b eng
 
 Generic fixtures, simplified construction, provisional finishes and virtual furniture remain. Hidden structure/services, roof drainage falls, precise weatherproofing and site survey are incomplete. Door sizes, stair annotations, front glazing head heights and printed area totals require reconciliation. No construction certification is implied.
 
-No .uproject is committed. UE 5.8.4 is installed on the owner's M4 Mac mini and a local project exists (see below), but its content is not in the repository and no reimport has been shown. The Blender MCP connection does not itself establish Unreal control.
+No .uproject is committed. UE 5.8.4 is installed on the owner's M4 Mac mini and a local project exists (see below), but its content is not in the repository. A scene reimport has been shown only on S07b's two test collections, not on the house. The Blender MCP connection does not itself establish Unreal control.
 
 ## PIPE-001 FBX export (Blender side)
 
@@ -156,15 +156,31 @@ v3.1 is v3 made ready to export. Nothing moved: the room audit is identical to v
 - **Normals and walls:** normals are consistent, no wall is open, and only a hidden 9.96 cm stub and a 2" shower curb are under 10 cm.
 - **Cleanup:** two empty v2 meshes are removed.
 - **Materials:** `exports/material-map.json` plans the Unreal material for each Blender material (proposed).
-- **Export format (D018, provisional):** FBX, one file per collection. In the Blender test on 92 meshes, FBX kept names, materials, UVs, parents and custom properties; USD rewrote every name. FBX's evaluated meshes carry `.001` names, so S08 must export them under the original names. The Unreal-side check is S07b and needs the editor running.
+- **Export format:** FBX, one file per collection (D018), confirmed by S07b below.
+
+## Unreal format test (S07b, done 2026-11-02)
+
+The 92 meshes of collections 06 and 09 were imported into scratch levels under `/Game/Tests/S07b` in the owner's local project, which is not in Git. Six Unreal-side edits were made, and the scene was reimported after Blender edits: two walls moved 10 cm, one wall's mesh raised 5 cm. `scripts/unreal/s07b_format_test.py` ran the test; its record is `evidence/v3/unreal-format-test.json`.
+
+- **FBX:** every object arrived as its own actor, named after the object:
+  - positions within 0.005 cm (Blender Y becomes Unreal −Y, as in PIPE-001);
+  - materials named after the Blender ones;
+  - 22 of 22 parent links kept, and UVs on every mesh.
+
+  On reimport, a wall whose mesh was raised 5 cm in Blender updated and kept the material given to it in Unreal. Material overrides and Unreal-side moves also survived. A wall moved in Blender moved only with the "Preserve Editor Changed Properties" reimport setting, so S08 must use it. Even then, an actor that had also been moved in Unreal kept its Unreal position in the reimport tested.
+- **USD** (the USD Importer plugin, switched on for the test only): everything became one `root` actor with 74 parts named `…_0`, so none of the Unreal-side edits could be made. Its reimport added 4 meshes and 10 material copies, and the level's actor list then had 3 repeated entries, `root` among them.
+- **For S08:**
+  - mesh asset names still carry `_001` suffixes on bevelled meshes, so export them under the object names;
+  - no collision is generated;
+  - scripted imports show "Unable to Check Out" dialogs that need an OK.
 
 ## Next milestone
 
-Plan sessions S02, S03 and S07b (S00, S01, S04, S05, S05b, S06a, S06b and S07a are done; PR #1–#9 merged on 2026-11-01).
+Plan sessions S02, S03 and then S08 (S00, S01, S04, S05, S05b, S06a, S06b, S07a and S07b are done; PR #1–#9 merged on 2026-11-01).
 
 - **S02:** the Unreal project baseline, now unblocked.
-- **S03:** finishing PIPE-001 (stable mesh names, reimport cycle, door collision).
-- **S07b:** the Unreal-side FBX/USD import test, which confirms or revises D018 before S08. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+- **S03:** finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S07b's script already shows a working reimport route, which S03 can reuse.
+- **S08:** the full-house export and import, under D018's conditions; it needs S03. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

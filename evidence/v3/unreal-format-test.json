@@ -1,0 +1,1715 @@
+{
+ "schema_version": 1,
+ "plan_session": "S07b",
+ "produced_by": "scripts/unreal/s07b_format_test.py --reset (UE Output Log, Python), after scripts/run_format_test.py --record work/format-test/format-test-record.json and scripts/run_format_test.py --edit",
+ "assembly": "this file is work/format-test/unreal-format-test.json without the per-actor rows (level_actors), plus the input block below; regenerate both with the same commands",
+ "inputs": {
+  "master_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "master_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "collections": [
+   "06 Ground floor - interior partitions",
+   "09 Kitchen laundry and bathroom fixtures"
+  ],
+  "fbx_sha256": "e4be993eb5c62bf8eefb4fb6a81933d108e423a4f1d4c873f210e0967a39ec03",
+  "usdc_sha256": "dde30f655f441619db17f8ff46bc7d49364339648c287fa2a287a1ce5dcffb84",
+  "edited_fbx_sha256": "6d0d6bfe0ea90911b9f696a35b238e61346b561819888263fc7c4da3acbe57ae",
+  "edited_usdc_sha256": "813ebd458356fafaa609ef6b3b0949c32bd4a4b21b929676203a515369d69b50",
+  "blender_usd_round_trip_meshes_back": 92
+ },
+ "unreal": {
+  "checked_at_utc": "2026-11-02T16:47:23+00:00",
+  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+  "tolerance_cm": 0.5,
+  "presentation_marker_material": "/Engine/BasicShapes/BasicShapeMaterial",
+  "unreal_move_cm": 50.0,
+  "blender_edits": {
+   "moved": [
+    {
+     "object": "Powder room rear | wall",
+     "offset_m": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "object": "Under-stair closet left | wall",
+     "offset_m": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "mesh_raised": {
+    "object": "Kitchen stair wall | wall",
+    "rise_m": 0.05
+   }
+  },
+  "unreal_edits": [
+   {
+    "object": "Powder room rear | wall",
+    "edit": "override"
+   },
+   {
+    "object": "Powder room right | wall",
+    "edit": "override"
+   },
+   {
+    "object": "Under-stair closet left | wall",
+    "edit": "move_up"
+   },
+   {
+    "object": "Under-stair closet side | wall",
+    "edit": "move_up"
+   },
+   {
+    "object": "Kitchen stair wall | wall",
+    "edit": "mesh_slot"
+   },
+   {
+    "object": "Kitchen island",
+    "edit": "mesh_slot"
+   }
+  ],
+  "formats": {
+   "fbx": {
+    "level": "/Game/Tests/S07b/Maps/L_S07b_FBX",
+    "content": "/Game/Tests/S07b/FBX",
+    "import": {
+     "route": "Interchange import_scene",
+     "pipelines": "project default scene stack (BaseEngine.ini)",
+     "translator_found": true,
+     "import_scene_returned": true
+    },
+    "first_import": {
+     "level_actor_entries": 103,
+     "level_actors_distinct": 103,
+     "actors_with_meshes": 92,
+     "static_mesh_components": 92,
+     "assets_by_class": {
+      "InterchangeSceneImportAsset": 1,
+      "MaterialInstanceConstant": 10,
+      "StaticMesh": 92
+     },
+     "material_assets": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop",
+      "Warm_white_plaster",
+      "White_porcelain"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 92,
+     "unmatched": [],
+     "bounds_drift_excludes": [],
+     "max_bounds_drift_cm_y_negated": 0.005,
+     "bounds_within_tolerance": true,
+     "y_kept_mapping_max_drift_cm": 2481.614,
+     "mesh_asset_named_as_object": 54,
+     "mesh_asset_names_differing": [
+      "Door 7 | powder room | door leaf -> Door_7___powder_room___door_leaf_001",
+      "Door 7 | powder room | handle -> Door_7___powder_room___handle_001",
+      "Door 7 | powder room | jamb -> Door_7___powder_room___jamb_002",
+      "Door 7 | powder room | jamb.001 -> Door_7___powder_room___jamb_003",
+      "Door 7 | powder room | rail -> Door_7___powder_room___rail_002",
+      "Door 7 | powder room | rail.001 -> Door_7___powder_room___rail_003",
+      "Dryer -> Dryer_001",
+      "Fridge -> Fridge_001",
+      "GF powder toilet v2 | connector -> GF_powder_toilet_v2___connector_002",
+      "GF powder toilet v2 | flush button -> GF_powder_toilet_v2___flush_button_002",
+      "GF powder toilet v2 | tank -> GF_powder_toilet_v2___tank_002",
+      "GF powder toilet v2 | tank lid -> GF_powder_toilet_v2___tank_lid_002",
+      "Kitchen cooktop v2 -> Kitchen_cooktop_v2_002",
+      "Kitchen island -> Kitchen_island_001",
+      "Kitchen island stone top -> Kitchen_island_stone_top_001",
+      "Kitchen right base -> Kitchen_right_base_001",
+      "Kitchen right base stone top -> Kitchen_right_base_stone_top_001",
+      "Kitchen sink base -> Kitchen_sink_base_001",
+      "Kitchen sink base stone top -> Kitchen_sink_base_stone_top_001",
+      "Kitchen tall cabinet | appliance housing -> Kitchen_tall_cabinet___appliance_housing_002",
+      "Kitchen wall cabinet | over refrigerator -> Kitchen_wall_cabinet___over_refrigerator_001",
+      "Kitchen wall cabinets | right wall -> Kitchen_wall_cabinets___right_wall_001",
+      "Kitchen wall cabinets | sink wall -> Kitchen_wall_cabinets___sink_wall_001",
+      "Laundry utility sink v2 | base -> Laundry_utility_sink_v2___base_002",
+      "Laundry utility sink v2 | rim -> Laundry_utility_sink_v2___rim_002",
+      "Primary toilet v2 | connector -> Primary_toilet_v2___connector_002",
+      "Primary toilet v2 | flush button -> Primary_toilet_v2___flush_button_002",
+      "Primary toilet v2 | tank -> Primary_toilet_v2___tank_002",
+      "Primary toilet v2 | tank lid -> Primary_toilet_v2___tank_lid_002",
+      "Primary vanity v2 | cabinet -> Primary_vanity_v2___cabinet_002",
+      "Primary vanity v2 | worktop -> Primary_vanity_v2___worktop_002",
+      "UF shared toilet v2 | connector -> UF_shared_toilet_v2___connector_002",
+      "UF shared toilet v2 | flush button -> UF_shared_toilet_v2___flush_button_002",
+      "UF shared toilet v2 | tank -> UF_shared_toilet_v2___tank_002",
+      "UF shared toilet v2 | tank lid -> UF_shared_toilet_v2___tank_lid_002",
+      "UF shared vanity v2 | cabinet -> UF_shared_vanity_v2___cabinet_002",
+      "UF shared vanity v2 | top -> UF_shared_vanity_v2___top_002",
+      "Washing machine -> Washing_machine_001"
+     ],
+     "slot_names_match_blender_materials": 92,
+     "slot_name_examples": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop"
+     ],
+     "objects_with_parents": 22,
+     "parents_kept": 22,
+     "meshes_with_uvs": 92,
+     "collision": {
+      "CTF_USE_DEFAULT, simple shapes 0": 92
+     }
+    },
+    "unreal_edits": {
+     "Powder room rear | wall": {
+      "edit": "override",
+      "applied": true
+     },
+     "Powder room right | wall": {
+      "edit": "override",
+      "applied": true
+     },
+     "Under-stair closet left | wall": {
+      "edit": "move_up",
+      "applied": true
+     },
+     "Under-stair closet side | wall": {
+      "edit": "move_up",
+      "applied": true
+     },
+     "Kitchen stair wall | wall": {
+      "edit": "mesh_slot",
+      "applied": true
+     },
+     "Kitchen island": {
+      "edit": "mesh_slot",
+      "applied": true
+     }
+    },
+    "reimport": {
+     "route": "import_scene with the SceneImport asset as reimport_asset (editor Reimport)",
+     "ok": true
+    },
+    "after_reimport": {
+     "level_actor_entries": 103,
+     "level_actors_distinct": 103,
+     "actors_with_meshes": 92,
+     "static_mesh_components": 92,
+     "assets_by_class": {
+      "InterchangeSceneImportAsset": 1,
+      "MaterialInstanceConstant": 10,
+      "StaticMesh": 92
+     },
+     "material_assets": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop",
+      "Warm_white_plaster",
+      "White_porcelain"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 92,
+     "unmatched": [],
+     "bounds_drift_excludes": [
+      "Kitchen island",
+      "Kitchen stair wall | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "Under-stair closet left | wall",
+      "Under-stair closet side | wall"
+     ],
+     "max_bounds_drift_cm_y_negated": 0.005,
+     "bounds_within_tolerance": true,
+     "y_kept_mapping_max_drift_cm": 2481.614,
+     "mesh_asset_named_as_object": 54,
+     "mesh_asset_names_differing": [
+      "Door 7 | powder room | door leaf -> Door_7___powder_room___door_leaf_001",
+      "Door 7 | powder room | handle -> Door_7___powder_room___handle_001",
+      "Door 7 | powder room | jamb -> Door_7___powder_room___jamb_002",
+      "Door 7 | powder room | jamb.001 -> Door_7___powder_room___jamb_003",
+      "Door 7 | powder room | rail -> Door_7___powder_room___rail_002",
+      "Door 7 | powder room | rail.001 -> Door_7___powder_room___rail_003",
+      "Dryer -> Dryer_001",
+      "Fridge -> Fridge_001",
+      "GF powder toilet v2 | connector -> GF_powder_toilet_v2___connector_002",
+      "GF powder toilet v2 | flush button -> GF_powder_toilet_v2___flush_button_002",
+      "GF powder toilet v2 | tank -> GF_powder_toilet_v2___tank_002",
+      "GF powder toilet v2 | tank lid -> GF_powder_toilet_v2___tank_lid_002",
+      "Kitchen cooktop v2 -> Kitchen_cooktop_v2_002",
+      "Kitchen island -> Kitchen_island_001",
+      "Kitchen island stone top -> Kitchen_island_stone_top_001",
+      "Kitchen right base -> Kitchen_right_base_001",
+      "Kitchen right base stone top -> Kitchen_right_base_stone_top_001",
+      "Kitchen sink base -> Kitchen_sink_base_001",
+      "Kitchen sink base stone top -> Kitchen_sink_base_stone_top_001",
+      "Kitchen tall cabinet | appliance housing -> Kitchen_tall_cabinet___appliance_housing_002",
+      "Kitchen wall cabinet | over refrigerator -> Kitchen_wall_cabinet___over_refrigerator_001",
+      "Kitchen wall cabinets | right wall -> Kitchen_wall_cabinets___right_wall_001",
+      "Kitchen wall cabinets | sink wall -> Kitchen_wall_cabinets___sink_wall_001",
+      "Laundry utility sink v2 | base -> Laundry_utility_sink_v2___base_002",
+      "Laundry utility sink v2 | rim -> Laundry_utility_sink_v2___rim_002",
+      "Primary toilet v2 | connector -> Primary_toilet_v2___connector_002",
+      "Primary toilet v2 | flush button -> Primary_toilet_v2___flush_button_002",
+      "Primary toilet v2 | tank -> Primary_toilet_v2___tank_002",
+      "Primary toilet v2 | tank lid -> Primary_toilet_v2___tank_lid_002",
+      "Primary vanity v2 | cabinet -> Primary_vanity_v2___cabinet_002",
+      "Primary vanity v2 | worktop -> Primary_vanity_v2___worktop_002",
+      "UF shared toilet v2 | connector -> UF_shared_toilet_v2___connector_002",
+      "UF shared toilet v2 | flush button -> UF_shared_toilet_v2___flush_button_002",
+      "UF shared toilet v2 | tank -> UF_shared_toilet_v2___tank_002",
+      "UF shared toilet v2 | tank lid -> UF_shared_toilet_v2___tank_lid_002",
+      "UF shared vanity v2 | cabinet -> UF_shared_vanity_v2___cabinet_002",
+      "UF shared vanity v2 | top -> UF_shared_vanity_v2___top_002",
+      "Washing machine -> Washing_machine_001"
+     ],
+     "slot_names_match_blender_materials": 92,
+     "slot_name_examples": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop"
+     ],
+     "objects_with_parents": 22,
+     "parents_kept": 22,
+     "meshes_with_uvs": 92,
+     "collision": {
+      "CTF_USE_DEFAULT, simple shapes 0": 92
+     },
+     "actors_with_meshes_before_after": [
+      92,
+      92
+     ],
+     "duplicated_labels_after": [],
+     "mesh_asset_paths_unchanged": 92,
+     "edit_cases": {
+      "Kitchen island": {
+       "blender_change": null,
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      },
+      "Kitchen stair wall | wall": {
+       "blender_change": "mesh raised",
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        5.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        5.0
+       ],
+       "blender_change_arrived": true,
+       "unreal_edit_survived": true
+      },
+      "Powder room rear | wall": {
+       "blender_change": "move",
+       "unreal_edit": "override",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": false,
+       "unreal_edit_survived": true
+      },
+      "Powder room right | wall": {
+       "blender_change": null,
+       "unreal_edit": "override",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      },
+      "Under-stair closet left | wall": {
+       "blender_change": "move",
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "blender_change_arrived": false,
+       "unreal_edit_survived": true
+      },
+      "Under-stair closet side | wall": {
+       "blender_change": null,
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      }
+     }
+    }
+   },
+   "fbx_preserve": {
+    "level": "/Game/Tests/S07b/Maps/L_S07b_FBX_PRESERVE",
+    "content": "/Game/Tests/S07b/FBX_PRESERVE",
+    "import": {
+     "route": "Interchange import_scene",
+     "pipelines": [
+      "/Interchange/Pipelines/DefaultFBXOBJSceneAssetsPipeline.DefaultFBXOBJSceneAssetsPipeline",
+      "/Game/Tests/S07b/Pipelines/S07b_SceneLevel_PreserveEditorChanges.S07b_SceneLevel_PreserveEditorChanges"
+     ],
+     "level_pipeline_reimport_strategy": "APPLY_EDITOR_CHANGED_PROPERTIES",
+     "translator_found": true,
+     "import_scene_returned": true
+    },
+    "first_import": {
+     "level_actor_entries": 103,
+     "level_actors_distinct": 103,
+     "actors_with_meshes": 92,
+     "static_mesh_components": 92,
+     "assets_by_class": {
+      "InterchangeSceneImportAsset": 1,
+      "MaterialInstanceConstant": 10,
+      "StaticMesh": 92
+     },
+     "material_assets": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop",
+      "Warm_white_plaster",
+      "White_porcelain"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 92,
+     "unmatched": [],
+     "bounds_drift_excludes": [],
+     "max_bounds_drift_cm_y_negated": 0.005,
+     "bounds_within_tolerance": true,
+     "y_kept_mapping_max_drift_cm": 2481.614,
+     "mesh_asset_named_as_object": 54,
+     "mesh_asset_names_differing": [
+      "Door 7 | powder room | door leaf -> Door_7___powder_room___door_leaf_001",
+      "Door 7 | powder room | handle -> Door_7___powder_room___handle_001",
+      "Door 7 | powder room | jamb -> Door_7___powder_room___jamb_002",
+      "Door 7 | powder room | jamb.001 -> Door_7___powder_room___jamb_003",
+      "Door 7 | powder room | rail -> Door_7___powder_room___rail_002",
+      "Door 7 | powder room | rail.001 -> Door_7___powder_room___rail_003",
+      "Dryer -> Dryer_001",
+      "Fridge -> Fridge_001",
+      "GF powder toilet v2 | connector -> GF_powder_toilet_v2___connector_002",
+      "GF powder toilet v2 | flush button -> GF_powder_toilet_v2___flush_button_002",
+      "GF powder toilet v2 | tank -> GF_powder_toilet_v2___tank_002",
+      "GF powder toilet v2 | tank lid -> GF_powder_toilet_v2___tank_lid_002",
+      "Kitchen cooktop v2 -> Kitchen_cooktop_v2_002",
+      "Kitchen island -> Kitchen_island_001",
+      "Kitchen island stone top -> Kitchen_island_stone_top_001",
+      "Kitchen right base -> Kitchen_right_base_001",
+      "Kitchen right base stone top -> Kitchen_right_base_stone_top_001",
+      "Kitchen sink base -> Kitchen_sink_base_001",
+      "Kitchen sink base stone top -> Kitchen_sink_base_stone_top_001",
+      "Kitchen tall cabinet | appliance housing -> Kitchen_tall_cabinet___appliance_housing_002",
+      "Kitchen wall cabinet | over refrigerator -> Kitchen_wall_cabinet___over_refrigerator_001",
+      "Kitchen wall cabinets | right wall -> Kitchen_wall_cabinets___right_wall_001",
+      "Kitchen wall cabinets | sink wall -> Kitchen_wall_cabinets___sink_wall_001",
+      "Laundry utility sink v2 | base -> Laundry_utility_sink_v2___base_002",
+      "Laundry utility sink v2 | rim -> Laundry_utility_sink_v2___rim_002",
+      "Primary toilet v2 | connector -> Primary_toilet_v2___connector_002",
+      "Primary toilet v2 | flush button -> Primary_toilet_v2___flush_button_002",
+      "Primary toilet v2 | tank -> Primary_toilet_v2___tank_002",
+      "Primary toilet v2 | tank lid -> Primary_toilet_v2___tank_lid_002",
+      "Primary vanity v2 | cabinet -> Primary_vanity_v2___cabinet_002",
+      "Primary vanity v2 | worktop -> Primary_vanity_v2___worktop_002",
+      "UF shared toilet v2 | connector -> UF_shared_toilet_v2___connector_002",
+      "UF shared toilet v2 | flush button -> UF_shared_toilet_v2___flush_button_002",
+      "UF shared toilet v2 | tank -> UF_shared_toilet_v2___tank_002",
+      "UF shared toilet v2 | tank lid -> UF_shared_toilet_v2___tank_lid_002",
+      "UF shared vanity v2 | cabinet -> UF_shared_vanity_v2___cabinet_002",
+      "UF shared vanity v2 | top -> UF_shared_vanity_v2___top_002",
+      "Washing machine -> Washing_machine_001"
+     ],
+     "slot_names_match_blender_materials": 92,
+     "slot_name_examples": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop"
+     ],
+     "objects_with_parents": 22,
+     "parents_kept": 22,
+     "meshes_with_uvs": 92,
+     "collision": {
+      "CTF_USE_DEFAULT, simple shapes 0": 92
+     }
+    },
+    "unreal_edits": {
+     "Powder room rear | wall": {
+      "edit": "override",
+      "applied": true
+     },
+     "Powder room right | wall": {
+      "edit": "override",
+      "applied": true
+     },
+     "Under-stair closet left | wall": {
+      "edit": "move_up",
+      "applied": true
+     },
+     "Under-stair closet side | wall": {
+      "edit": "move_up",
+      "applied": true
+     },
+     "Kitchen stair wall | wall": {
+      "edit": "mesh_slot",
+      "applied": true
+     },
+     "Kitchen island": {
+      "edit": "mesh_slot",
+      "applied": true
+     }
+    },
+    "reimport": {
+     "route": "import_scene with the SceneImport asset as reimport_asset (editor Reimport)",
+     "ok": true
+    },
+    "after_reimport": {
+     "level_actor_entries": 103,
+     "level_actors_distinct": 103,
+     "actors_with_meshes": 92,
+     "static_mesh_components": 92,
+     "assets_by_class": {
+      "InterchangeSceneImportAsset": 1,
+      "MaterialInstanceConstant": 10,
+      "StaticMesh": 92
+     },
+     "material_assets": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop",
+      "Warm_white_plaster",
+      "White_porcelain"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 92,
+     "unmatched": [],
+     "bounds_drift_excludes": [
+      "Kitchen island",
+      "Kitchen stair wall | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "Under-stair closet left | wall",
+      "Under-stair closet side | wall"
+     ],
+     "max_bounds_drift_cm_y_negated": 0.005,
+     "bounds_within_tolerance": true,
+     "y_kept_mapping_max_drift_cm": 2481.614,
+     "mesh_asset_named_as_object": 54,
+     "mesh_asset_names_differing": [
+      "Door 7 | powder room | door leaf -> Door_7___powder_room___door_leaf_001",
+      "Door 7 | powder room | handle -> Door_7___powder_room___handle_001",
+      "Door 7 | powder room | jamb -> Door_7___powder_room___jamb_002",
+      "Door 7 | powder room | jamb.001 -> Door_7___powder_room___jamb_003",
+      "Door 7 | powder room | rail -> Door_7___powder_room___rail_002",
+      "Door 7 | powder room | rail.001 -> Door_7___powder_room___rail_003",
+      "Dryer -> Dryer_001",
+      "Fridge -> Fridge_001",
+      "GF powder toilet v2 | connector -> GF_powder_toilet_v2___connector_002",
+      "GF powder toilet v2 | flush button -> GF_powder_toilet_v2___flush_button_002",
+      "GF powder toilet v2 | tank -> GF_powder_toilet_v2___tank_002",
+      "GF powder toilet v2 | tank lid -> GF_powder_toilet_v2___tank_lid_002",
+      "Kitchen cooktop v2 -> Kitchen_cooktop_v2_002",
+      "Kitchen island -> Kitchen_island_001",
+      "Kitchen island stone top -> Kitchen_island_stone_top_001",
+      "Kitchen right base -> Kitchen_right_base_001",
+      "Kitchen right base stone top -> Kitchen_right_base_stone_top_001",
+      "Kitchen sink base -> Kitchen_sink_base_001",
+      "Kitchen sink base stone top -> Kitchen_sink_base_stone_top_001",
+      "Kitchen tall cabinet | appliance housing -> Kitchen_tall_cabinet___appliance_housing_002",
+      "Kitchen wall cabinet | over refrigerator -> Kitchen_wall_cabinet___over_refrigerator_001",
+      "Kitchen wall cabinets | right wall -> Kitchen_wall_cabinets___right_wall_001",
+      "Kitchen wall cabinets | sink wall -> Kitchen_wall_cabinets___sink_wall_001",
+      "Laundry utility sink v2 | base -> Laundry_utility_sink_v2___base_002",
+      "Laundry utility sink v2 | rim -> Laundry_utility_sink_v2___rim_002",
+      "Primary toilet v2 | connector -> Primary_toilet_v2___connector_002",
+      "Primary toilet v2 | flush button -> Primary_toilet_v2___flush_button_002",
+      "Primary toilet v2 | tank -> Primary_toilet_v2___tank_002",
+      "Primary toilet v2 | tank lid -> Primary_toilet_v2___tank_lid_002",
+      "Primary vanity v2 | cabinet -> Primary_vanity_v2___cabinet_002",
+      "Primary vanity v2 | worktop -> Primary_vanity_v2___worktop_002",
+      "UF shared toilet v2 | connector -> UF_shared_toilet_v2___connector_002",
+      "UF shared toilet v2 | flush button -> UF_shared_toilet_v2___flush_button_002",
+      "UF shared toilet v2 | tank -> UF_shared_toilet_v2___tank_002",
+      "UF shared toilet v2 | tank lid -> UF_shared_toilet_v2___tank_lid_002",
+      "UF shared vanity v2 | cabinet -> UF_shared_vanity_v2___cabinet_002",
+      "UF shared vanity v2 | top -> UF_shared_vanity_v2___top_002",
+      "Washing machine -> Washing_machine_001"
+     ],
+     "slot_names_match_blender_materials": 92,
+     "slot_name_examples": [
+      "Appliance_dark_metal",
+      "Clear_blue-green_architectural_glass",
+      "Dark_bronze_aluminum",
+      "Fixture___Chrome",
+      "Fixture___Water",
+      "Interior_pale_oak",
+      "Light_limestone_floor",
+      "Pale_stone_worktop"
+     ],
+     "objects_with_parents": 22,
+     "parents_kept": 22,
+     "meshes_with_uvs": 92,
+     "collision": {
+      "CTF_USE_DEFAULT, simple shapes 0": 92
+     },
+     "actors_with_meshes_before_after": [
+      92,
+      92
+     ],
+     "duplicated_labels_after": [],
+     "mesh_asset_paths_unchanged": 92,
+     "edit_cases": {
+      "Kitchen island": {
+       "blender_change": null,
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      },
+      "Kitchen stair wall | wall": {
+       "blender_change": "mesh raised",
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        5.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        5.0
+       ],
+       "blender_change_arrived": true,
+       "unreal_edit_survived": true
+      },
+      "Powder room rear | wall": {
+       "blender_change": "move",
+       "unreal_edit": "override",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        10.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        10.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": true,
+       "unreal_edit_survived": true
+      },
+      "Powder room right | wall": {
+       "blender_change": null,
+       "unreal_edit": "override",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      },
+      "Under-stair closet left | wall": {
+       "blender_change": "move",
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "blender_change_arrived": false,
+       "unreal_edit_survived": true
+      },
+      "Under-stair closet side | wall": {
+       "blender_change": null,
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": true,
+       "delta_min_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "delta_max_cm": [
+        0.0,
+        0.0,
+        50.0
+       ],
+       "blender_change_arrived": null,
+       "unreal_edit_survived": true
+      }
+     }
+    }
+   },
+   "usd": {
+    "level": "/Game/Tests/S07b/Maps/L_S07b_USD",
+    "content": "/Game/Tests/S07b/USD",
+    "import": {
+     "route": "USD stage importer (AssetImportTask)",
+     "imported_objects": 85,
+     "import_scene_returned": true
+    },
+    "first_import": {
+     "level_actor_entries": 9,
+     "level_actors_distinct": 9,
+     "actors_with_meshes": 1,
+     "static_mesh_components": 74,
+     "assets_by_class": {
+      "MaterialInstanceConstant": 20,
+      "StaticMesh": 64,
+      "Texture2D": 1
+     },
+     "material_assets": [
+      "MI_Appliance_dark_metal",
+      "MI_Appliance_dark_metal_3_TwoSided",
+      "MI_Clear_blue_green_architectural_glass",
+      "MI_Clear_blue_green_architectural_glass_3_TwoSided",
+      "MI_Dark_bronze_aluminum",
+      "MI_Dark_bronze_aluminum_3_TwoSided",
+      "MI_Fixture___Chrome",
+      "MI_Fixture___Chrome_3_TwoSided",
+      "MI_Fixture___Water",
+      "MI_Fixture___Water_3_TwoSided",
+      "MI_Interior_pale_oak",
+      "MI_Interior_pale_oak_3_TwoSided",
+      "MI_Light_limestone_floor",
+      "MI_Light_limestone_floor_3_TwoSided",
+      "MI_Pale_stone_worktop",
+      "MI_Pale_stone_worktop_3_TwoSided",
+      "MI_Warm_white_plaster",
+      "MI_Warm_white_plaster_3_TwoSided",
+      "MI_White_porcelain",
+      "MI_White_porcelain_3_TwoSided"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 0,
+     "unmatched": [
+      {
+       "object": "Powder room left | wall",
+       "matches": 0
+      },
+      {
+       "object": "Powder room rear | wall",
+       "matches": 0
+      },
+      {
+       "object": "Powder room right | wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink low return | wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen stair wall | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet rear | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet side | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet left | wall",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | jamb",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | jamb.001",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | rail",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | rail.001",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | door leaf",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | handle",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink base",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink base stone top",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen right base",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen right base stone top",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen island",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen island stone top",
+       "matches": 0
+      },
+      {
+       "object": "Fridge",
+       "matches": 0
+      },
+      {
+       "object": "Master shower floor",
+       "matches": 0
+      },
+      {
+       "object": "Master shower screen",
+       "matches": 0
+      },
+      {
+       "object": "Shared shower floor",
+       "matches": 0
+      },
+      {
+       "object": "Shared shower screen",
+       "matches": 0
+      },
+      {
+       "object": "Washing machine",
+       "matches": 0
+      },
+      {
+       "object": "Laundry circular door",
+       "matches": 0
+      },
+      {
+       "object": "Dryer",
+       "matches": 0
+      },
+      {
+       "object": "Laundry circular door.001",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.001",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.002",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.003",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.004",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.005",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.006",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.007",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.008",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.009",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.010",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.011",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "Primary bidet v2 | ceramic",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | cabinet",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | worktop",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | basin 1",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | basin 2",
+       "matches": 0
+      },
+      {
+       "object": "GF powder lavatory v2",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | cabinet",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | top",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | basin",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | base",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | rim",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | tub",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink v2 | bowl 1",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink v2 | bowl 2",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.001",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.002",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.003",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen tall cabinet | appliance housing",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinets | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinets | right wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinet | over refrigerator",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | right wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | tall cabinet and refrigerator",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen backsplash | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen backsplash | right wall",
+       "matches": 0
+      },
+      {
+       "object": "UF shared bath mirror",
+       "matches": 0
+      },
+      {
+       "object": "Laundry wire shelf",
+       "matches": 0
+      }
+     ],
+     "bounds_drift_excludes": [],
+     "max_bounds_drift_cm_y_negated": null,
+     "bounds_within_tolerance": false,
+     "y_kept_mapping_max_drift_cm": null,
+     "mesh_asset_named_as_object": 0,
+     "mesh_asset_names_differing": [],
+     "slot_names_match_blender_materials": 0,
+     "slot_name_examples": [],
+     "objects_with_parents": 0,
+     "parents_kept": 0,
+     "meshes_with_uvs": 0,
+     "collision": {}
+    },
+    "unreal_edits": {
+     "Powder room rear | wall": {
+      "edit": "override",
+      "applied": false,
+      "reason": "0 matching actors"
+     },
+     "Powder room right | wall": {
+      "edit": "override",
+      "applied": false,
+      "reason": "0 matching actors"
+     },
+     "Under-stair closet left | wall": {
+      "edit": "move_up",
+      "applied": false,
+      "reason": "0 matching actors"
+     },
+     "Under-stair closet side | wall": {
+      "edit": "move_up",
+      "applied": false,
+      "reason": "0 matching actors"
+     },
+     "Kitchen stair wall | wall": {
+      "edit": "mesh_slot",
+      "applied": false,
+      "reason": "0 matching actors"
+     },
+     "Kitchen island": {
+      "edit": "mesh_slot",
+      "applied": false,
+      "reason": "0 matching actors"
+     }
+    },
+    "reimport": {
+     "route": "USD stage importer (AssetImportTask), replace policies",
+     "ok": true
+    },
+    "after_reimport": {
+     "level_actor_entries": 12,
+     "level_actors_distinct": 9,
+     "actors_with_meshes": 2,
+     "static_mesh_components": 148,
+     "assets_by_class": {
+      "MaterialInstanceConstant": 30,
+      "StaticMesh": 68,
+      "Texture2D": 1
+     },
+     "material_assets": [
+      "MI_Appliance_dark_metal",
+      "MI_Appliance_dark_metal_3_TwoSided",
+      "MI_Appliance_dark_metal_4_TwoSided",
+      "MI_Clear_blue_green_architectural_glass",
+      "MI_Clear_blue_green_architectural_glass_3_TwoSided",
+      "MI_Clear_blue_green_architectural_glass_4_TwoSided",
+      "MI_Dark_bronze_aluminum",
+      "MI_Dark_bronze_aluminum_3_TwoSided",
+      "MI_Dark_bronze_aluminum_4_TwoSided",
+      "MI_Fixture___Chrome",
+      "MI_Fixture___Chrome_3_TwoSided",
+      "MI_Fixture___Chrome_4_TwoSided",
+      "MI_Fixture___Water",
+      "MI_Fixture___Water_3_TwoSided",
+      "MI_Fixture___Water_4_TwoSided",
+      "MI_Interior_pale_oak",
+      "MI_Interior_pale_oak_3_TwoSided",
+      "MI_Interior_pale_oak_4_TwoSided",
+      "MI_Light_limestone_floor",
+      "MI_Light_limestone_floor_3_TwoSided",
+      "MI_Light_limestone_floor_4_TwoSided",
+      "MI_Pale_stone_worktop",
+      "MI_Pale_stone_worktop_3_TwoSided",
+      "MI_Pale_stone_worktop_4_TwoSided",
+      "MI_Warm_white_plaster",
+      "MI_Warm_white_plaster_3_TwoSided",
+      "MI_Warm_white_plaster_4_TwoSided",
+      "MI_White_porcelain",
+      "MI_White_porcelain_3_TwoSided",
+      "MI_White_porcelain_4_TwoSided"
+     ],
+     "objects_expected": 92,
+     "objects_matched_once": 0,
+     "unmatched": [
+      {
+       "object": "Powder room left | wall",
+       "matches": 0
+      },
+      {
+       "object": "Powder room rear | wall",
+       "matches": 0
+      },
+      {
+       "object": "Powder room right | wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink low return | wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen stair wall | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet rear | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet side | wall",
+       "matches": 0
+      },
+      {
+       "object": "Under-stair closet left | wall",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | jamb",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | jamb.001",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | rail",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | rail.001",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | door leaf",
+       "matches": 0
+      },
+      {
+       "object": "Door 7 | powder room | handle",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink base",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink base stone top",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen right base",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen right base stone top",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen island",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen island stone top",
+       "matches": 0
+      },
+      {
+       "object": "Fridge",
+       "matches": 0
+      },
+      {
+       "object": "Master shower floor",
+       "matches": 0
+      },
+      {
+       "object": "Master shower screen",
+       "matches": 0
+      },
+      {
+       "object": "Shared shower floor",
+       "matches": 0
+      },
+      {
+       "object": "Shared shower screen",
+       "matches": 0
+      },
+      {
+       "object": "Washing machine",
+       "matches": 0
+      },
+      {
+       "object": "Laundry circular door",
+       "matches": 0
+      },
+      {
+       "object": "Dryer",
+       "matches": 0
+      },
+      {
+       "object": "Laundry circular door.001",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.001",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.002",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.003",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.004",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.005",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.006",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.007",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.008",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.009",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.010",
+       "matches": 0
+      },
+      {
+       "object": "Wardrobe shelf.011",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "GF powder toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "UF shared toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | tank",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | tank lid",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | connector",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | bowl",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | open seat",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | water surface",
+       "matches": 0
+      },
+      {
+       "object": "Primary toilet v2 | flush button",
+       "matches": 0
+      },
+      {
+       "object": "Primary bidet v2 | ceramic",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | cabinet",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | worktop",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | basin 1",
+       "matches": 0
+      },
+      {
+       "object": "Primary vanity v2 | basin 2",
+       "matches": 0
+      },
+      {
+       "object": "GF powder lavatory v2",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | cabinet",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | top",
+       "matches": 0
+      },
+      {
+       "object": "UF shared vanity v2 | basin",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | base",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | rim",
+       "matches": 0
+      },
+      {
+       "object": "Laundry utility sink v2 | tub",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink v2 | bowl 1",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen sink v2 | bowl 2",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.001",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.002",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen cooktop v2 | burner.003",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen tall cabinet | appliance housing",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinets | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinets | right wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen wall cabinet | over refrigerator",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | right wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen bulkhead | tall cabinet and refrigerator",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen backsplash | sink wall",
+       "matches": 0
+      },
+      {
+       "object": "Kitchen backsplash | right wall",
+       "matches": 0
+      },
+      {
+       "object": "UF shared bath mirror",
+       "matches": 0
+      },
+      {
+       "object": "Laundry wire shelf",
+       "matches": 0
+      }
+     ],
+     "bounds_drift_excludes": [
+      "Kitchen island",
+      "Kitchen stair wall | wall",
+      "Powder room rear | wall",
+      "Powder room right | wall",
+      "Under-stair closet left | wall",
+      "Under-stair closet side | wall"
+     ],
+     "max_bounds_drift_cm_y_negated": null,
+     "bounds_within_tolerance": false,
+     "y_kept_mapping_max_drift_cm": null,
+     "mesh_asset_named_as_object": 0,
+     "mesh_asset_names_differing": [],
+     "slot_names_match_blender_materials": 0,
+     "slot_name_examples": [],
+     "objects_with_parents": 0,
+     "parents_kept": 0,
+     "meshes_with_uvs": 0,
+     "collision": {},
+     "actors_with_meshes_before_after": [
+      1,
+      2
+     ],
+     "duplicated_labels_after": [
+      "root"
+     ],
+     "mesh_asset_paths_unchanged": 0,
+     "edit_cases": {
+      "Kitchen island": {
+       "blender_change": null,
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      },
+      "Kitchen stair wall | wall": {
+       "blender_change": "mesh raised",
+       "unreal_edit": "mesh_slot",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      },
+      "Powder room rear | wall": {
+       "blender_change": "move",
+       "unreal_edit": "override",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      },
+      "Powder room right | wall": {
+       "blender_change": null,
+       "unreal_edit": "override",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      },
+      "Under-stair closet left | wall": {
+       "blender_change": "move",
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      },
+      "Under-stair closet side | wall": {
+       "blender_change": null,
+       "unreal_edit": "move_up",
+       "unreal_edit_applied": false,
+       "delta_min_cm": null,
+       "delta_max_cm": null,
+       "blender_change_arrived": null,
+       "unreal_edit_survived": null
+      }
+     }
+    }
+   }
+  }
+ },
+ "after_the_run": "/Game/Tests/S07b/USD (99 assets) and L_S07b_USD were deleted with MCP AssetTools.delete calls, and USDImporter was removed from ModelVIII.uproject again; the FBX levels and the preserve pipeline asset are kept locally",
+ "earlier_runs": [
+  "run 1: StaticMesh has no get_num_uv_channels in Python (fixed: StaticMeshEditorSubsystem); USD had no Interchange translator (InterchangeOpenUSD is a separate experimental plugin), so USD moved to the USD Importer's stage importer",
+  "runs 2-4: --reset left level packages behind (fixed: delete the .umap assets explicitly)",
+  "run 3: InterchangeManager.reimport_asset() on the SceneImport asset reimported the meshes but left the level with no imported actors; the editor's Reimport uses import_scene with reimport_asset set, which later runs use",
+  "run 5: the first complete run; a code review then found the Unreal-side edits were all on objects Blender did not change and that USD edits were never applied, so the edit cases were redesigned for this run"
+ ]
+}

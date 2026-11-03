@@ -62,7 +62,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S06b | Engineer-sheet elements in v3 (element-positions.json: lights, devices, plumbing, A/C, roof drains) | 1 | S06a | Review of changes | M | done (169 elements placed, EP-01 ok; v3 room audit 169 ok / 1 wrong (RFI-003) / 1 missing (S16)) |
 | S07 | Export-readiness pass (names, UVs, normals, materials) | 1 | S06b | — | M | split into S07a and S07b (2026-11-01) |
 | S07a | v3.1: stable mesh names, UVs at 1 m, normals, thin walls, material map, Blender-side FBX vs USD test | 1 | S06b | — | M | done (391 renamed, 0 mismatches, 0 meshes without UVs; D018 provisional: FBX per collection) |
-| S07b | Unreal-side FBX vs USD import and reimport test; confirm or revise D018 | 1 | S07a, Unreal editor running | — | S | proposed |
+| S07b | Unreal-side FBX vs USD import and reimport test; confirm or revise D018 | 1 | S07a, Unreal editor running | — | S | done (D018 confirmed: FBX; reimport needs "Preserve Editor Changed Properties"; evidence/v3/unreal-format-test.json) |
 | S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07b | — | L | proposed |
 | S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | proposed |
 | S10 | Look-dev foundation (render settings, master materials, texture sourcing) | [3 Realism](phase-3-realism.md) | S08, S01 | — | L | proposed |
@@ -166,6 +166,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-01 | S06 split into S06a (architectural corrections, done: v3 built by `scripts/run_build_v3.py`, 33 checks fixed, F-22 found and fixed) and S06b (placing the 169 tabulated engineer-sheet elements); S07 now depends on S06b | Corrections and element placement are separate reviews of the same binary | Claude Code |
 | 2026-11-01 | S06b done: the 169 tabulated elements are placed in v3 by `scripts/place_elements.py` within the v3 build, with a ±5 cm position check (EP-01). F-23 (porch canopy, A-2) was found and fixed | E-1's porch light had no ceiling | Claude Code |
 | 2026-11-01 | PR #1–#9 merged at the owner's request. S07 split into S07a (done: v3.1 export-ready by `run_build_v3.py --stage export`; D018 provisional) and S07b (Unreal-side format test); S08 now depends on S07b | The Unreal editor was not running, so only the Blender side of the FBX/USD test could run | Claude Code |
+| 2026-11-02 | S07b done: D018 confirmed (FBX per collection). Conditions for S08: the "Preserve Editor Changed Properties" reimport strategy, reimport through the SceneImport asset, evaluated meshes under object names, collision | Unreal test on 92 meshes: the default strategy ignored Blender moves; USD merged everything into one actor, so no Unreal-side edit could be made, and its reimport added assets | Claude Code |
 
 ## Related documents
 

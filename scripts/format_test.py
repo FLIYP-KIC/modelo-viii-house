@@ -2,7 +2,9 @@
 
 Exports the collections both ways, then re-imports each file into an empty session and compares what came
 back with the source: object and mesh names, parents, material names, UV maps, custom properties and
-bounds. Unreal-side import and reimport behaviour is a separate test (S07b) that needs the editor.
+bounds. Writes the source description to <out>/source-objects.json for the Unreal side (S07b,
+scripts/unreal/s07b_format_test.py), and the edits made, if any, to <out>/edits.json. --edit first applies
+the small S07b reimport edits in memory: two objects moved, one mesh raised.
 """
 import argparse
 from datetime import datetime, timezone
@@ -12,13 +14,18 @@ import re
 import sys
 
 import bpy
+from mathutils import Matrix, Vector
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENE = "Modelo VIII - Architectural Model"
+# S07b edits, metres. The second moved wall is also moved in Unreal, to test a Blender/Unreal transform conflict.
+MOVES = (("Powder room rear | wall", (0.10, 0.0, 0.0)), ("Under-stair closet left | wall", (0.10, 0.0, 0.0)))
+RAISE = ("Kitchen stair wall | wall", 0.05)  # mesh vertices up: the asset changes, the object transform does not
 parser = argparse.ArgumentParser()
 parser.add_argument("--collections", required=True, help="collection names separated by ';'")
 parser.add_argument("--out", required=True)
 parser.add_argument("--record", required=True)
+parser.add_argument("--edit", action="store_true", help="apply the S07b reimport edits before exporting")
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
 out = (ROOT / args.out).resolve()
 out.mkdir(parents=True, exist_ok=True)
@@ -65,6 +72,28 @@ def usd_name(name):
     return re.sub(r"[^A-Za-z0-9_]", "_", name)
 
 
+def apply_edits(members):
+    """The S07b reimport edits, in memory only: world-space moves of whole objects and a world-space rise of one mesh."""
+    exported = {o.name for o in members}
+    for name in [n for n, _ in MOVES] + [RAISE[0]]:
+        if name not in exported:
+            raise RuntimeError(f"edit target {name} is not in the exported collections")
+    for name, offset in MOVES:
+        moved = bpy.data.objects[name]
+        moved.matrix_world = Matrix.Translation(Vector(offset)) @ moved.matrix_world
+    name, rise = RAISE
+    raised = bpy.data.objects[name]
+    if raised.data.users != 1:
+        raise RuntimeError(f"{name} shares its mesh; editing it would change other objects")
+    local = raised.matrix_world.to_3x3().inverted() @ Vector((0.0, 0.0, rise))
+    for vertex in raised.data.vertices:
+        vertex.co += local
+    raised.data.update()
+    bpy.context.view_layer.update()
+    return {"moved": [{"object": n, "offset_m": list(o)} for n, o in MOVES],
+            "mesh_raised": {"object": RAISE[0], "rise_m": rise}}
+
+
 def compare(original, imported):
     """Match each source object to its import, by exact name or else by its USD-sanitised name."""
     match = {n: n if n in imported else usd_name(n) for n in original if n in imported or usd_name(n) in imported}
@@ -104,7 +133,11 @@ try:
     for o in members:
         o.select_set(True)
     bpy.context.view_layer.objects.active = members[0]
+    if args.edit:
+        record["edits"] = apply_edits(members)
     original = describe(members)
+    (out / "source-objects.json").write_text(json.dumps(original, indent=1) + "\n", encoding="utf-8")
+    (out / "edits.json").write_text(json.dumps(record.get("edits", {}), indent=1) + "\n", encoding="utf-8")
     fbx, usd = out / "format-test.fbx", out / "format-test.usdc"
     fbx_settings = json.loads((ROOT / "exports/pipe001-powder-room/export-spec.json").read_text(encoding="utf-8"))["fbx_settings"]
     fbx_settings = {**fbx_settings, "use_custom_props": True}  # PIPE-001's spec had it off; S08 should turn it on

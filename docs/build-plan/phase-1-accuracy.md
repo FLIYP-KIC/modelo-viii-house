@@ -254,4 +254,15 @@ PIPE-001 also logged degenerate-tangent warnings on meshes without good UVs.
 - **Format test:** `python3 scripts/run_format_test.py` gives D018, provisionally FBX per collection; see DECISIONS.md.
 - **Curves:** the 8 tap and trap curves are left for conversion at export.
 
-**S07b (next):** with the Unreal editor running and the MCP server on 127.0.0.1:8100, import `work/format-test/format-test.fbx` and `.usdc` (re-create them with `run_format_test.py`) into a scratch level. Compare asset names, material slots, scale and collision, then reimport each after a small Blender edit. Confirm or revise D018.
+**Result, S07b (2026-11-02):** done; D018 confirmed.
+
+- **Run:** `scripts/unreal/s07b_format_test.py`, run from the editor's Output Log, imported the 92 test meshes three ways into `/Game/Tests/S07b`. It made six Unreal-side edits, each paired with a known Blender change, and reimported after the Blender edits. The record is `evidence/v3/unreal-format-test.json`.
+- **FBX:** one actor per object, bounds within 0.005 cm (Y negated), material and slot names from Blender, 22 of 22 parents, UVs on all.
+  - A Blender mesh change arrived on reimport, and the material given to that mesh in Unreal stayed.
+  - A Blender move arrived only with the level pipeline's reimport strategy set to "Preserve Editor Changed Properties". It did not arrive on an actor that had also been moved in Unreal.
+- **USD** (stage importer): one `root` actor with 74 components and `_0` names, so the edits could not be made. Its reimport added 4 meshes and 10 material instances, and the level's actor list then had 3 repeated entries, `root` among them.
+- **Found for S08:**
+  - `InterchangeManager.reimport_asset()` on the SceneImport asset empties the level; the editor's route is `import_scene` with `reimport_asset` set;
+  - no collision is generated;
+  - 38 bevelled meshes still import as `_001`…;
+  - scripted imports show "Unable to Check Out" dialogs.
