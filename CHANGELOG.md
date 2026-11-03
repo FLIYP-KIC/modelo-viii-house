@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-03 — question sheet update; the carport door answered (D022)
+
+- **RFI.md:**
+  - RFI-006 is answered: the owner confirmed a glass sectional garage door (D022).
+  - New RFI-014: that door's size, header, track headroom, motor position and glass.
+  - New RFI-015: six electrical symbols that land on a window or past a wall end in the model (from S06b's placement).
+  - RFI-010 now notes the roof A/C unit drawn on a drain, and the solar riser in the parapet.
+  - RFI-001 now records A-1's 3'-8" Door 1 opening against A-6's 3'-3" rough opening.
+  - New section: "What each open item could mean on site", a construction watch list.
+- **D022:** records the carport answer, and the owner's confirmation that the walkthrough and the accuracy work stay in scope.
+
 ## 2026-11-02 — plan S08: the whole house in Unreal
 
 - **Export:** `exports/house-v3.1/` holds 14 FBX groups from the v3.1 master: collections 01–09 and 12–15, plus the porch steps. That is 626 meshes and 4 empties. `scripts/run_house_export.py` exports them all and cross-checks the groups. `fbx_export.py` gained `include_collections`, `skip_hidden`, an optional scale reference, and handling of Blender's 63-byte name limit.
