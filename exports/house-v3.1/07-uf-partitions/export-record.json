@@ -1,0 +1,2934 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-07-uf-partitions",
+  "exported_at_utc": "2026-11-03T01:53:35+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/07-uf-partitions/export-spec.json",
+  "drawing_reference": "A-2 upper floor plan",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 116
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 116,
+      "expected": 116
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 116,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 116,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Bathroom stair wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bathroom stair wall | wall",
+      "bounds_m": [
+        [
+          4.4704,
+          8.609585,
+          2.5908
+        ],
+        [
+          7.5184,
+          8.761984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bathroom toilet partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bathroom toilet partition | wall",
+      "bounds_m": [
+        [
+          5.7912,
+          9.574783,
+          2.5908
+        ],
+        [
+          5.8928,
+          10.285984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 1 closet left | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 1 closet left | wall",
+      "bounds_m": [
+        [
+          4.3688,
+          12.015216,
+          2.5908
+        ],
+        [
+          4.4704,
+          12.624816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 2 closet back | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 2 closet back | wall",
+      "bounds_m": [
+        [
+          0.1524,
+          11.913615,
+          2.5908
+        ],
+        [
+          1.0668,
+          12.015216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 2 closet back | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 2 closet back | wall.001",
+      "bounds_m": [
+        [
+          1.8796,
+          11.913615,
+          2.5908
+        ],
+        [
+          2.5908,
+          12.015216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 2 closet right | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 2 closet right | wall",
+      "bounds_m": [
+        [
+          1.8796,
+          10.16,
+          2.5908
+        ],
+        [
+          1.9812,
+          11.913615,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 3 hall wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 3 hall wall | wall",
+      "bounds_m": [
+        [
+          3.4036,
+          5.588,
+          2.5908
+        ],
+        [
+          3.556,
+          9.3472,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 3 rear wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 3 rear wall | wall",
+      "bounds_m": [
+        [
+          0.1524,
+          10.058399,
+          2.5908
+        ],
+        [
+          2.5908,
+          10.16,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 3 wardrobe back | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 3 wardrobe back | wall",
+      "bounds_m": [
+        [
+          1.27,
+          6.4516,
+          2.5908
+        ],
+        [
+          2.794,
+          6.5532,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom 3 wardrobe left | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom 3 wardrobe left | wall",
+      "bounds_m": [
+        [
+          1.27,
+          5.9436,
+          2.5908
+        ],
+        [
+          1.4224,
+          6.4516,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Bedroom central partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Bedroom central partition | wall",
+      "bounds_m": [
+        [
+          3.4036,
+          11.914,
+          2.5908
+        ],
+        [
+          3.556,
+          15.672816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | glass",
+      "bounds_m": [
+        [
+          4.497832,
+          12.568682,
+          2.618232
+        ],
+        [
+          5.204968,
+          12.57935,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | glass.001",
+      "bounds_m": [
+        [
+          5.259832,
+          12.568682,
+          2.618232
+        ],
+        [
+          5.966968,
+          12.57935,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | glass.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | glass.002",
+      "bounds_m": [
+        [
+          6.021832,
+          12.568682,
+          2.618232
+        ],
+        [
+          6.728968,
+          12.57935,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | glass.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | glass.003",
+      "bounds_m": [
+        [
+          6.783832,
+          12.568682,
+          2.618232
+        ],
+        [
+          7.490968,
+          12.57935,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | handle",
+      "bounds_m": [
+        [
+          5.147056,
+          12.535915,
+          3.5052
+        ],
+        [
+          5.165344,
+          12.612116,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | handle.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | handle.001",
+      "bounds_m": [
+        [
+          5.909056,
+          12.535915,
+          3.5052
+        ],
+        [
+          5.927344,
+          12.612116,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | handle.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | handle.002",
+      "bounds_m": [
+        [
+          6.671056,
+          12.535915,
+          3.5052
+        ],
+        [
+          6.689344,
+          12.612116,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | handle.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | handle.003",
+      "bounds_m": [
+        [
+          7.433056,
+          12.535915,
+          3.5052
+        ],
+        [
+          7.451344,
+          12.612116,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | jamb",
+      "bounds_m": [
+        [
+          4.4704,
+          12.55268,
+          2.5908
+        ],
+        [
+          4.497832,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | jamb.001",
+      "bounds_m": [
+        [
+          7.490968,
+          12.55268,
+          2.5908
+        ],
+        [
+          7.5184,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | mullion",
+      "bounds_m": [
+        [
+          5.218684,
+          12.55268,
+          2.5908
+        ],
+        [
+          5.246116,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | mullion.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | mullion.001",
+      "bounds_m": [
+        [
+          5.980684,
+          12.55268,
+          2.5908
+        ],
+        [
+          6.008116,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | mullion.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | mullion.002",
+      "bounds_m": [
+        [
+          6.742684,
+          12.55268,
+          2.5908
+        ],
+        [
+          6.770116,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | rail",
+      "bounds_m": [
+        [
+          4.4704,
+          12.55268,
+          2.5908
+        ],
+        [
+          7.5184,
+          12.595351,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Closet 8 | bedroom 1 | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 8 | bedroom 1 | rail.001",
+      "bounds_m": [
+        [
+          4.4704,
+          12.55268,
+          4.950968
+        ],
+        [
+          7.5184,
+          12.595351,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 9 | linen | glass",
+      "bounds_m": [
+        [
+          2.534666,
+          10.187432,
+          2.618232
+        ],
+        [
+          2.545334,
+          11.009376,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Closet 9 | linen | glass.001",
+      "bounds_m": [
+        [
+          2.534666,
+          11.06424,
+          2.618232
+        ],
+        [
+          2.545334,
+          11.886184,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | handle",
+      "bounds_m": [
+        [
+          2.5019,
+          10.951464,
+          3.5052
+        ],
+        [
+          2.5781,
+          10.969751,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | handle.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | handle.001",
+      "bounds_m": [
+        [
+          2.5019,
+          11.828272,
+          3.5052
+        ],
+        [
+          2.5781,
+          11.84656,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | jamb",
+      "bounds_m": [
+        [
+          2.518664,
+          10.16,
+          2.5908
+        ],
+        [
+          2.561336,
+          10.187431,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | jamb.001",
+      "bounds_m": [
+        [
+          2.518664,
+          11.886185,
+          2.5908
+        ],
+        [
+          2.561336,
+          11.913616,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | mullion",
+      "bounds_m": [
+        [
+          2.518664,
+          11.023092,
+          2.5908
+        ],
+        [
+          2.561336,
+          11.050524,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | rail",
+      "bounds_m": [
+        [
+          2.518664,
+          10.16,
+          2.5908
+        ],
+        [
+          2.561336,
+          11.913616,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Closet 9 | linen | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Closet 9 | linen | rail.001",
+      "bounds_m": [
+        [
+          2.518664,
+          10.16,
+          4.950968
+        ],
+        [
+          2.561336,
+          11.913616,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 1 | door leaf",
+      "bounds_m": [
+        [
+          3.583549,
+          11.948961,
+          2.618232
+        ],
+        [
+          4.341485,
+          11.979441,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Bedroom 1 | handle",
+      "bounds_m": [
+        [
+          4.283573,
+          11.926101,
+          3.5052
+        ],
+        [
+          4.301861,
+          12.002301,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 1 | jamb",
+      "bounds_m": [
+        [
+          3.556117,
+          11.942865,
+          2.5908
+        ],
+        [
+          3.583549,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 1 | jamb.001",
+      "bounds_m": [
+        [
+          4.341485,
+          11.942865,
+          2.5908
+        ],
+        [
+          4.368917,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 1 | rail",
+      "bounds_m": [
+        [
+          3.556117,
+          11.942865,
+          2.5908
+        ],
+        [
+          4.368917,
+          11.985537,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 1 | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 1 | rail.001",
+      "bounds_m": [
+        [
+          3.556117,
+          11.942865,
+          4.950968
+        ],
+        [
+          4.368917,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | door leaf",
+      "bounds_m": [
+        [
+          1.094232,
+          11.949176,
+          2.618232
+        ],
+        [
+          1.852168,
+          11.979655,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | handle",
+      "bounds_m": [
+        [
+          1.794256,
+          11.926315,
+          3.5052
+        ],
+        [
+          1.812544,
+          12.002516,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | jamb",
+      "bounds_m": [
+        [
+          1.0668,
+          11.94308,
+          2.5908
+        ],
+        [
+          1.094232,
+          11.985751,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | jamb.001",
+      "bounds_m": [
+        [
+          1.852168,
+          11.94308,
+          2.5908
+        ],
+        [
+          1.8796,
+          11.985751,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | rail",
+      "bounds_m": [
+        [
+          1.0668,
+          11.94308,
+          2.5908
+        ],
+        [
+          1.8796,
+          11.985751,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 closet | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 closet | rail.001",
+      "bounds_m": [
+        [
+          1.0668,
+          11.94308,
+          4.950968
+        ],
+        [
+          1.8796,
+          11.985751,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 | door leaf",
+      "bounds_m": [
+        [
+          2.618515,
+          11.948961,
+          2.618232
+        ],
+        [
+          3.376451,
+          11.979441,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Bedroom 2 | handle",
+      "bounds_m": [
+        [
+          2.658139,
+          11.926101,
+          3.5052
+        ],
+        [
+          2.676427,
+          12.002301,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 | jamb",
+      "bounds_m": [
+        [
+          3.376451,
+          11.942865,
+          2.5908
+        ],
+        [
+          3.403883,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 | jamb.001",
+      "bounds_m": [
+        [
+          2.591083,
+          11.942865,
+          2.5908
+        ],
+        [
+          2.618515,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 | rail",
+      "bounds_m": [
+        [
+          2.591084,
+          11.942865,
+          2.5908
+        ],
+        [
+          3.403883,
+          11.985537,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 2 | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 2 | rail.001",
+      "bounds_m": [
+        [
+          2.591084,
+          11.942865,
+          4.950968
+        ],
+        [
+          3.403883,
+          11.985537,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | door leaf",
+      "bounds_m": [
+        [
+          3.46456,
+          4.802632,
+          2.618232
+        ],
+        [
+          3.49504,
+          5.560568,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | handle",
+      "bounds_m": [
+        [
+          3.4417,
+          5.502656,
+          3.5052
+        ],
+        [
+          3.5179,
+          5.520944,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | jamb",
+      "bounds_m": [
+        [
+          3.458464,
+          4.7752,
+          2.5908
+        ],
+        [
+          3.501136,
+          4.802632,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | jamb.001",
+      "bounds_m": [
+        [
+          3.458464,
+          5.560568,
+          2.5908
+        ],
+        [
+          3.501136,
+          5.588,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | rail",
+      "bounds_m": [
+        [
+          3.458464,
+          4.7752,
+          2.5908
+        ],
+        [
+          3.501136,
+          5.588,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 wardrobe | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 wardrobe | rail.001",
+      "bounds_m": [
+        [
+          3.458464,
+          4.7752,
+          4.950968
+        ],
+        [
+          3.501136,
+          5.588,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 | door leaf",
+      "bounds_m": [
+        [
+          3.46456,
+          9.374632,
+          2.618232
+        ],
+        [
+          3.49504,
+          10.132568,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Bedroom 3 | handle",
+      "bounds_m": [
+        [
+          3.4417,
+          10.074656,
+          3.5052
+        ],
+        [
+          3.5179,
+          10.092944,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 | jamb",
+      "bounds_m": [
+        [
+          3.458464,
+          9.3472,
+          2.5908
+        ],
+        [
+          3.501136,
+          9.374632,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 | jamb.001",
+      "bounds_m": [
+        [
+          3.458464,
+          10.132568,
+          2.5908
+        ],
+        [
+          3.501136,
+          10.16,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 | rail",
+      "bounds_m": [
+        [
+          3.458464,
+          9.3472,
+          2.5908
+        ],
+        [
+          3.501136,
+          10.16,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Bedroom 3 | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Bedroom 3 | rail.001",
+      "bounds_m": [
+        [
+          3.458464,
+          9.3472,
+          4.950968
+        ],
+        [
+          3.501136,
+          10.16,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Laundry | door leaf",
+      "bounds_m": [
+        [
+          4.50596,
+          11.128248,
+          2.618232
+        ],
+        [
+          4.53644,
+          11.886185,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Laundry | handle",
+      "bounds_m": [
+        [
+          4.4831,
+          11.828272,
+          3.5052
+        ],
+        [
+          4.5593,
+          11.84656,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Laundry | jamb",
+      "bounds_m": [
+        [
+          4.499864,
+          11.100817,
+          2.5908
+        ],
+        [
+          4.542536,
+          11.128248,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Laundry | jamb.001",
+      "bounds_m": [
+        [
+          4.499864,
+          11.886185,
+          2.5908
+        ],
+        [
+          4.542536,
+          11.913616,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Laundry | rail",
+      "bounds_m": [
+        [
+          4.499864,
+          11.100817,
+          2.5908
+        ],
+        [
+          4.542536,
+          11.913616,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Laundry | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Laundry | rail.001",
+      "bounds_m": [
+        [
+          4.499864,
+          11.100817,
+          4.950968
+        ],
+        [
+          4.542536,
+          11.913616,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master WC | door leaf",
+      "bounds_m": [
+        [
+          2.287632,
+          2.93156,
+          2.618232
+        ],
+        [
+          2.918568,
+          2.96204,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Master WC | handle",
+      "bounds_m": [
+        [
+          2.327056,
+          2.9087,
+          3.5052
+        ],
+        [
+          2.345344,
+          2.9849,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master WC | jamb",
+      "bounds_m": [
+        [
+          2.2602,
+          2.925464,
+          2.5908
+        ],
+        [
+          2.287632,
+          2.968136,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master WC | jamb.001",
+      "bounds_m": [
+        [
+          2.918568,
+          2.925464,
+          2.5908
+        ],
+        [
+          2.946,
+          2.968136,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master WC | rail",
+      "bounds_m": [
+        [
+          2.2602,
+          2.925464,
+          2.5908
+        ],
+        [
+          2.946,
+          2.968136,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master WC | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master WC | rail.001",
+      "bounds_m": [
+        [
+          2.2602,
+          2.925464,
+          4.950968
+        ],
+        [
+          2.946,
+          2.968136,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bath | door leaf",
+      "bounds_m": [
+        [
+          3.08356,
+          3.837432,
+          2.618232
+        ],
+        [
+          3.11404,
+          4.595368,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Master bath | handle",
+      "bounds_m": [
+        [
+          3.0607,
+          4.537456,
+          3.5052
+        ],
+        [
+          3.1369,
+          4.555744,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bath | jamb",
+      "bounds_m": [
+        [
+          3.077464,
+          3.81,
+          2.5908
+        ],
+        [
+          3.120136,
+          3.837432,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bath | jamb.001",
+      "bounds_m": [
+        [
+          3.077464,
+          4.595368,
+          2.5908
+        ],
+        [
+          3.120136,
+          4.6228,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bath | rail",
+      "bounds_m": [
+        [
+          3.077464,
+          3.81,
+          2.5908
+        ],
+        [
+          3.120136,
+          4.6228,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bath | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bath | rail.001",
+      "bounds_m": [
+        [
+          3.077464,
+          3.81,
+          4.950968
+        ],
+        [
+          3.120136,
+          4.6228,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bedroom | door leaf",
+      "bounds_m": [
+        [
+          3.583432,
+          4.68376,
+          2.618232
+        ],
+        [
+          4.341368,
+          4.71424,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Master bedroom | handle",
+      "bounds_m": [
+        [
+          4.283456,
+          4.6609,
+          3.5052
+        ],
+        [
+          4.301744,
+          4.7371,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bedroom | jamb",
+      "bounds_m": [
+        [
+          3.556,
+          4.677664,
+          2.5908
+        ],
+        [
+          3.583432,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bedroom | jamb.001",
+      "bounds_m": [
+        [
+          4.341368,
+          4.677664,
+          2.5908
+        ],
+        [
+          4.3688,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bedroom | rail",
+      "bounds_m": [
+        [
+          3.556,
+          4.677664,
+          2.5908
+        ],
+        [
+          4.3688,
+          4.720336,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master bedroom | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master bedroom | rail.001",
+      "bounds_m": [
+        [
+          3.556,
+          4.677664,
+          4.950968
+        ],
+        [
+          4.3688,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master wardrobe | door leaf",
+      "bounds_m": [
+        [
+          4.599432,
+          4.68376,
+          2.618232
+        ],
+        [
+          5.357368,
+          4.71424,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Master wardrobe | handle",
+      "bounds_m": [
+        [
+          5.299456,
+          4.6609,
+          3.5052
+        ],
+        [
+          5.317744,
+          4.7371,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master wardrobe | jamb",
+      "bounds_m": [
+        [
+          4.572,
+          4.677664,
+          2.5908
+        ],
+        [
+          4.599432,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master wardrobe | jamb.001",
+      "bounds_m": [
+        [
+          5.357368,
+          4.677664,
+          2.5908
+        ],
+        [
+          5.3848,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master wardrobe | rail",
+      "bounds_m": [
+        [
+          4.572,
+          4.677664,
+          2.5908
+        ],
+        [
+          5.3848,
+          4.720336,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Master wardrobe | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Master wardrobe | rail.001",
+      "bounds_m": [
+        [
+          4.572,
+          4.677664,
+          4.950968
+        ],
+        [
+          5.3848,
+          4.720336,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | door leaf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Shared bath | door leaf",
+      "bounds_m": [
+        [
+          4.50596,
+          8.789415,
+          2.618232
+        ],
+        [
+          4.53644,
+          9.547352,
+          4.950968
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Interior door | Shared bath | handle",
+      "bounds_m": [
+        [
+          4.4831,
+          9.48944,
+          3.5052
+        ],
+        [
+          4.5593,
+          9.507728,
+          3.71856
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Shared bath | jamb",
+      "bounds_m": [
+        [
+          4.499864,
+          8.761984,
+          2.5908
+        ],
+        [
+          4.542536,
+          8.789415,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Shared bath | jamb.001",
+      "bounds_m": [
+        [
+          4.499864,
+          9.547352,
+          2.5908
+        ],
+        [
+          4.542536,
+          9.574783,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Shared bath | rail",
+      "bounds_m": [
+        [
+          4.499864,
+          8.761984,
+          2.5908
+        ],
+        [
+          4.542536,
+          9.574783,
+          2.618232
+        ]
+      ]
+    },
+    {
+      "name": "Interior door | Shared bath | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Interior door | Shared bath | rail.001",
+      "bounds_m": [
+        [
+          4.499864,
+          8.761984,
+          4.950968
+        ],
+        [
+          4.542536,
+          9.574783,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "name": "Laundry and bath corridor wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Laundry and bath corridor wall | wall",
+      "bounds_m": [
+        [
+          4.4704,
+          9.574784,
+          2.5908
+        ],
+        [
+          4.572,
+          11.100816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Laundry bathroom partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Laundry bathroom partition | wall",
+      "bounds_m": [
+        [
+          4.572,
+          10.285984,
+          2.5908
+        ],
+        [
+          7.5184,
+          10.387585,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Laundry rear | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Laundry rear | wall",
+      "bounds_m": [
+        [
+          4.3688,
+          11.913615,
+          2.5908
+        ],
+        [
+          7.5184,
+          12.015216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master WC privacy wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master WC privacy wall | wall",
+      "bounds_m": [
+        [
+          2.9464,
+          2.9972,
+          2.5908
+        ],
+        [
+          3.048,
+          3.81,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master WC privacy wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master WC privacy wall | wall.001",
+      "bounds_m": [
+        [
+          2.9464,
+          1.2192,
+          2.5908
+        ],
+        [
+          3.048,
+          2.3114,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bathroom WC wall | jamb return",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bathroom WC wall | jamb return",
+      "bounds_m": [
+        [
+          2.946,
+          2.8956,
+          2.5908
+        ],
+        [
+          3.048,
+          2.9972,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bathroom WC wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bathroom WC wall | wall",
+      "bounds_m": [
+        [
+          1.4224,
+          2.8956,
+          2.5908
+        ],
+        [
+          2.26,
+          2.9972,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bathroom partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bathroom partition | wall",
+      "bounds_m": [
+        [
+          3.048,
+          0.4572,
+          2.5908
+        ],
+        [
+          3.1496,
+          3.81,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bedroom north partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bedroom north partition | wall",
+      "bounds_m": [
+        [
+          1.4224,
+          4.6228,
+          2.5908
+        ],
+        [
+          3.556,
+          4.7752,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bedroom north partition | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bedroom north partition | wall.001",
+      "bounds_m": [
+        [
+          4.3688,
+          4.6228,
+          2.5908
+        ],
+        [
+          4.572,
+          4.7752,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master bedroom north partition | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master bedroom north partition | wall.002",
+      "bounds_m": [
+        [
+          5.3848,
+          4.6978,
+          2.5908
+        ],
+        [
+          7.5184,
+          4.8502,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master closet left partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master closet left partition | wall",
+      "bounds_m": [
+        [
+          4.4704,
+          4.7752,
+          2.5908
+        ],
+        [
+          4.572,
+          6.374384,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master closet rear partition | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master closet rear partition | wall",
+      "bounds_m": [
+        [
+          4.4704,
+          6.374384,
+          2.5908
+        ],
+        [
+          4.572,
+          6.526784,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master closet rear partition | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master closet rear partition | wall.001",
+      "bounds_m": [
+        [
+          5.5372,
+          6.374384,
+          2.5908
+        ],
+        [
+          7.5184,
+          6.526784,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "Master shower glass base | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Master shower glass base | wall",
+      "bounds_m": [
+        [
+          1.4224,
+          1.1684,
+          2.5908
+        ],
+        [
+          3.048,
+          1.2192,
+          2.63652
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+    "bytes": 509516,
+    "sha256": "acc9176fb9b9477fb4dce3e67d9b6e9e2385901927d32029b1dcab3a6477d54d"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Bathroom stair wall | wall",
+      "Bathroom toilet partition | wall",
+      "Bedroom 1 closet left | wall",
+      "Bedroom 2 closet back | wall",
+      "Bedroom 2 closet back | wall.001",
+      "Bedroom 2 closet right | wall",
+      "Bedroom 3 hall wall | wall",
+      "Bedroom 3 rear wall | wall",
+      "Bedroom 3 wardrobe back | wall",
+      "Bedroom 3 wardrobe left | wall",
+      "Bedroom central partition | wall",
+      "Closet 8 | bedroom 1 | glass",
+      "Closet 8 | bedroom 1 | glass.001",
+      "Closet 8 | bedroom 1 | glass.002",
+      "Closet 8 | bedroom 1 | glass.003",
+      "Closet 8 | bedroom 1 | handle",
+      "Closet 8 | bedroom 1 | handle.001",
+      "Closet 8 | bedroom 1 | handle.002",
+      "Closet 8 | bedroom 1 | handle.003",
+      "Closet 8 | bedroom 1 | jamb",
+      "Closet 8 | bedroom 1 | jamb.001",
+      "Closet 8 | bedroom 1 | mullion",
+      "Closet 8 | bedroom 1 | mullion.001",
+      "Closet 8 | bedroom 1 | mullion.002",
+      "Closet 8 | bedroom 1 | rail",
+      "Closet 8 | bedroom 1 | rail.001",
+      "Closet 9 | linen | glass",
+      "Closet 9 | linen | glass.001",
+      "Closet 9 | linen | handle",
+      "Closet 9 | linen | handle.001",
+      "Closet 9 | linen | jamb",
+      "Closet 9 | linen | jamb.001",
+      "Closet 9 | linen | mullion",
+      "Closet 9 | linen | rail",
+      "Closet 9 | linen | rail.001",
+      "Interior door | Bedroom 1 | door leaf",
+      "Interior door | Bedroom 1 | handle",
+      "Interior door | Bedroom 1 | jamb",
+      "Interior door | Bedroom 1 | jamb.001",
+      "Interior door | Bedroom 1 | rail",
+      "Interior door | Bedroom 1 | rail.001",
+      "Interior door | Bedroom 2 closet | door leaf",
+      "Interior door | Bedroom 2 closet | handle",
+      "Interior door | Bedroom 2 closet | jamb",
+      "Interior door | Bedroom 2 closet | jamb.001",
+      "Interior door | Bedroom 2 closet | rail",
+      "Interior door | Bedroom 2 closet | rail.001",
+      "Interior door | Bedroom 2 | door leaf",
+      "Interior door | Bedroom 2 | handle",
+      "Interior door | Bedroom 2 | jamb",
+      "Interior door | Bedroom 2 | jamb.001",
+      "Interior door | Bedroom 2 | rail",
+      "Interior door | Bedroom 2 | rail.001",
+      "Interior door | Bedroom 3 wardrobe | door leaf",
+      "Interior door | Bedroom 3 wardrobe | handle",
+      "Interior door | Bedroom 3 wardrobe | jamb",
+      "Interior door | Bedroom 3 wardrobe | jamb.001",
+      "Interior door | Bedroom 3 wardrobe | rail",
+      "Interior door | Bedroom 3 wardrobe | rail.001",
+      "Interior door | Bedroom 3 | door leaf",
+      "Interior door | Bedroom 3 | handle",
+      "Interior door | Bedroom 3 | jamb",
+      "Interior door | Bedroom 3 | jamb.001",
+      "Interior door | Bedroom 3 | rail",
+      "Interior door | Bedroom 3 | rail.001",
+      "Interior door | Laundry | door leaf",
+      "Interior door | Laundry | handle",
+      "Interior door | Laundry | jamb",
+      "Interior door | Laundry | jamb.001",
+      "Interior door | Laundry | rail",
+      "Interior door | Laundry | rail.001",
+      "Interior door | Master WC | door leaf",
+      "Interior door | Master WC | handle",
+      "Interior door | Master WC | jamb",
+      "Interior door | Master WC | jamb.001",
+      "Interior door | Master WC | rail",
+      "Interior door | Master WC | rail.001",
+      "Interior door | Master bath | door leaf",
+      "Interior door | Master bath | handle",
+      "Interior door | Master bath | jamb",
+      "Interior door | Master bath | jamb.001",
+      "Interior door | Master bath | rail",
+      "Interior door | Master bath | rail.001",
+      "Interior door | Master bedroom | door leaf",
+      "Interior door | Master bedroom | handle",
+      "Interior door | Master bedroom | jamb",
+      "Interior door | Master bedroom | jamb.001",
+      "Interior door | Master bedroom | rail",
+      "Interior door | Master bedroom | rail.001",
+      "Interior door | Master wardrobe | door leaf",
+      "Interior door | Master wardrobe | handle",
+      "Interior door | Master wardrobe | jamb",
+      "Interior door | Master wardrobe | jamb.001",
+      "Interior door | Master wardrobe | rail",
+      "Interior door | Master wardrobe | rail.001",
+      "Interior door | Shared bath | door leaf",
+      "Interior door | Shared bath | handle",
+      "Interior door | Shared bath | jamb",
+      "Interior door | Shared bath | jamb.001",
+      "Interior door | Shared bath | rail",
+      "Interior door | Shared bath | rail.001",
+      "Laundry and bath corridor wall | wall",
+      "Laundry bathroom partition | wall",
+      "Laundry rear | wall",
+      "Master WC privacy wall | wall",
+      "Master WC privacy wall | wall.001",
+      "Master bathroom WC wall | jamb return",
+      "Master bathroom WC wall | wall",
+      "Master bathroom partition | wall",
+      "Master bedroom north partition | wall",
+      "Master bedroom north partition | wall.001",
+      "Master bedroom north partition | wall.002",
+      "Master closet left partition | wall",
+      "Master closet rear partition | wall",
+      "Master closet rear partition | wall.001",
+      "Master shower glass base | wall"
+    ],
+    "geometry_names": [
+      "Bathroom stair wall | wall",
+      "Bathroom toilet partition | wall",
+      "Bedroom 1 closet left | wall",
+      "Bedroom 2 closet back | wall",
+      "Bedroom 2 closet back | wall.001",
+      "Bedroom 2 closet right | wall",
+      "Bedroom 3 hall wall | wall",
+      "Bedroom 3 rear wall | wall",
+      "Bedroom 3 wardrobe back | wall",
+      "Bedroom 3 wardrobe left | wall",
+      "Bedroom central partition | wall",
+      "Closet 8 | bedroom 1 | glass",
+      "Closet 8 | bedroom 1 | glass.001",
+      "Closet 8 | bedroom 1 | glass.002",
+      "Closet 8 | bedroom 1 | glass.003",
+      "Closet 8 | bedroom 1 | handle",
+      "Closet 8 | bedroom 1 | handle.001",
+      "Closet 8 | bedroom 1 | handle.002",
+      "Closet 8 | bedroom 1 | handle.003",
+      "Closet 8 | bedroom 1 | jamb",
+      "Closet 8 | bedroom 1 | jamb.001",
+      "Closet 8 | bedroom 1 | mullion",
+      "Closet 8 | bedroom 1 | mullion.001",
+      "Closet 8 | bedroom 1 | mullion.002",
+      "Closet 8 | bedroom 1 | rail",
+      "Closet 8 | bedroom 1 | rail.001",
+      "Closet 9 | linen | glass",
+      "Closet 9 | linen | glass.001",
+      "Closet 9 | linen | handle",
+      "Closet 9 | linen | handle.001",
+      "Closet 9 | linen | jamb",
+      "Closet 9 | linen | jamb.001",
+      "Closet 9 | linen | mullion",
+      "Closet 9 | linen | rail",
+      "Closet 9 | linen | rail.001",
+      "Interior door | Bedroom 1 | door leaf",
+      "Interior door | Bedroom 1 | handle",
+      "Interior door | Bedroom 1 | jamb",
+      "Interior door | Bedroom 1 | jamb.001",
+      "Interior door | Bedroom 1 | rail",
+      "Interior door | Bedroom 1 | rail.001",
+      "Interior door | Bedroom 2 closet | door leaf",
+      "Interior door | Bedroom 2 closet | handle",
+      "Interior door | Bedroom 2 closet | jamb",
+      "Interior door | Bedroom 2 closet | jamb.001",
+      "Interior door | Bedroom 2 closet | rail",
+      "Interior door | Bedroom 2 closet | rail.001",
+      "Interior door | Bedroom 2 | door leaf",
+      "Interior door | Bedroom 2 | handle",
+      "Interior door | Bedroom 2 | jamb",
+      "Interior door | Bedroom 2 | jamb.001",
+      "Interior door | Bedroom 2 | rail",
+      "Interior door | Bedroom 2 | rail.001",
+      "Interior door | Bedroom 3 wardrobe | door leaf",
+      "Interior door | Bedroom 3 wardrobe | handle",
+      "Interior door | Bedroom 3 wardrobe | jamb",
+      "Interior door | Bedroom 3 wardrobe | jamb.001",
+      "Interior door | Bedroom 3 wardrobe | rail",
+      "Interior door | Bedroom 3 wardrobe | rail.001",
+      "Interior door | Bedroom 3 | door leaf",
+      "Interior door | Bedroom 3 | handle",
+      "Interior door | Bedroom 3 | jamb",
+      "Interior door | Bedroom 3 | jamb.001",
+      "Interior door | Bedroom 3 | rail",
+      "Interior door | Bedroom 3 | rail.001",
+      "Interior door | Laundry | door leaf",
+      "Interior door | Laundry | handle",
+      "Interior door | Laundry | jamb",
+      "Interior door | Laundry | jamb.001",
+      "Interior door | Laundry | rail",
+      "Interior door | Laundry | rail.001",
+      "Interior door | Master WC | door leaf",
+      "Interior door | Master WC | handle",
+      "Interior door | Master WC | jamb",
+      "Interior door | Master WC | jamb.001",
+      "Interior door | Master WC | rail",
+      "Interior door | Master WC | rail.001",
+      "Interior door | Master bath | door leaf",
+      "Interior door | Master bath | handle",
+      "Interior door | Master bath | jamb",
+      "Interior door | Master bath | jamb.001",
+      "Interior door | Master bath | rail",
+      "Interior door | Master bath | rail.001",
+      "Interior door | Master bedroom | door leaf",
+      "Interior door | Master bedroom | handle",
+      "Interior door | Master bedroom | jamb",
+      "Interior door | Master bedroom | jamb.001",
+      "Interior door | Master bedroom | rail",
+      "Interior door | Master bedroom | rail.001",
+      "Interior door | Master wardrobe | door leaf",
+      "Interior door | Master wardrobe | handle",
+      "Interior door | Master wardrobe | jamb",
+      "Interior door | Master wardrobe | jamb.001",
+      "Interior door | Master wardrobe | rail",
+      "Interior door | Master wardrobe | rail.001",
+      "Interior door | Shared bath | door leaf",
+      "Interior door | Shared bath | handle",
+      "Interior door | Shared bath | jamb",
+      "Interior door | Shared bath | jamb.001",
+      "Interior door | Shared bath | rail",
+      "Interior door | Shared bath | rail.001",
+      "Laundry and bath corridor wall | wall",
+      "Laundry bathroom partition | wall",
+      "Laundry rear | wall",
+      "Master WC privacy wall | wall",
+      "Master WC privacy wall | wall.001",
+      "Master bathroom WC wall | jamb return",
+      "Master bathroom WC wall | wall",
+      "Master bathroom partition | wall",
+      "Master bedroom north partition | wall",
+      "Master bedroom north partition | wall.001",
+      "Master bedroom north partition | wall.002",
+      "Master closet left partition | wall",
+      "Master closet rear partition | wall",
+      "Master closet rear partition | wall.001",
+      "Master shower glass base | wall"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

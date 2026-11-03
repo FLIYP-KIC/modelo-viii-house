@@ -1,0 +1,1902 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-05-uf-openings",
+  "exported_at_utc": "2026-11-03T01:53:34+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/05-uf-openings/export-spec.json",
+  "drawing_reference": "A-2; A-6 door and window schedules (PDF 7)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 73
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 73,
+      "expected": 73
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 73,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 73,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "UF A master front glazing | fixed-light divider",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | fixed-light divider",
+      "bounds_m": [
+        [
+          3.1496,
+          0.664464,
+          3.5306
+        ],
+        [
+          4.9784,
+          0.707136,
+          3.554984
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF A master front glazing | glass",
+      "bounds_m": [
+        [
+          3.177032,
+          0.680466,
+          2.948432
+        ],
+        [
+          4.036568,
+          0.691134,
+          5.027168
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF A master front glazing | glass.001",
+      "bounds_m": [
+        [
+          4.091432,
+          0.680466,
+          2.948432
+        ],
+        [
+          4.950968,
+          0.691134,
+          5.027168
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | jamb",
+      "bounds_m": [
+        [
+          3.1496,
+          0.664464,
+          2.921
+        ],
+        [
+          3.177032,
+          0.707136,
+          5.0546
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | jamb.001",
+      "bounds_m": [
+        [
+          4.950968,
+          0.664464,
+          2.921
+        ],
+        [
+          4.9784,
+          0.707136,
+          5.0546
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | mullion",
+      "bounds_m": [
+        [
+          4.050284,
+          0.664464,
+          2.921
+        ],
+        [
+          4.077716,
+          0.707136,
+          5.0546
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | rail",
+      "bounds_m": [
+        [
+          3.1496,
+          0.664464,
+          2.921
+        ],
+        [
+          4.9784,
+          0.707136,
+          2.948432
+        ]
+      ]
+    },
+    {
+      "name": "UF A master front glazing | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF A master front glazing | rail.001",
+      "bounds_m": [
+        [
+          3.1496,
+          0.664464,
+          5.027168
+        ],
+        [
+          4.9784,
+          0.707136,
+          5.0546
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | fixed-light divider",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF B entry bay glazing | fixed-light divider",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          3.556
+        ],
+        [
+          1.143,
+          6.041136,
+          3.580384
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF B entry bay glazing | glass",
+      "bounds_m": [
+        [
+          0.179832,
+          6.014466,
+          2.948432
+        ],
+        [
+          1.115568,
+          6.025134,
+          5.052568
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF B entry bay glazing | jamb",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          2.921
+        ],
+        [
+          0.179832,
+          6.041136,
+          5.08
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF B entry bay glazing | jamb.001",
+      "bounds_m": [
+        [
+          1.115568,
+          5.998464,
+          2.921
+        ],
+        [
+          1.143,
+          6.041136,
+          5.08
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF B entry bay glazing | rail",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          2.921
+        ],
+        [
+          1.143,
+          6.041136,
+          2.948432
+        ]
+      ]
+    },
+    {
+      "name": "UF B entry bay glazing | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF B entry bay glazing | rail.001",
+      "bounds_m": [
+        [
+          0.1524,
+          5.998464,
+          5.052568
+        ],
+        [
+          1.143,
+          6.041136,
+          5.08
+        ]
+      ]
+    },
+    {
+      "name": "UF C master side window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF C master side window | glass",
+      "bounds_m": [
+        [
+          7.589266,
+          3.963416,
+          3.532632
+        ],
+        [
+          7.599934,
+          4.670552,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF C master side window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF C master side window | jamb",
+      "bounds_m": [
+        [
+          7.573264,
+          3.935984,
+          3.5052
+        ],
+        [
+          7.615936,
+          3.963416,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF C master side window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF C master side window | jamb.001",
+      "bounds_m": [
+        [
+          7.573264,
+          4.670552,
+          3.5052
+        ],
+        [
+          7.615936,
+          4.697984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF C master side window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF C master side window | rail",
+      "bounds_m": [
+        [
+          7.573264,
+          3.935984,
+          3.5052
+        ],
+        [
+          7.615936,
+          4.697984,
+          3.532632
+        ]
+      ]
+    },
+    {
+      "name": "UF C master side window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF C master side window | rail.001",
+      "bounds_m": [
+        [
+          7.573264,
+          3.935984,
+          5.001768
+        ],
+        [
+          7.615936,
+          4.697984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D left window | glass",
+      "bounds_m": [
+        [
+          0.070866,
+          12.042648,
+          3.685032
+        ],
+        [
+          0.081534,
+          12.749784,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D left window | glass.001",
+      "bounds_m": [
+        [
+          0.070866,
+          6.123432,
+          3.685032
+        ],
+        [
+          0.081534,
+          6.830568,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | jamb",
+      "bounds_m": [
+        [
+          0.054864,
+          12.015216,
+          3.6576
+        ],
+        [
+          0.097536,
+          12.042647,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | jamb.001",
+      "bounds_m": [
+        [
+          0.054864,
+          12.749784,
+          3.6576
+        ],
+        [
+          0.097536,
+          12.777216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | jamb.002",
+      "bounds_m": [
+        [
+          0.054864,
+          6.096,
+          3.6576
+        ],
+        [
+          0.097536,
+          6.123432,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | jamb.003",
+      "bounds_m": [
+        [
+          0.054864,
+          6.830568,
+          3.6576
+        ],
+        [
+          0.097536,
+          6.858,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | rail",
+      "bounds_m": [
+        [
+          0.054864,
+          12.015217,
+          3.6576
+        ],
+        [
+          0.097536,
+          12.777216,
+          3.685032
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | rail.001",
+      "bounds_m": [
+        [
+          0.054864,
+          12.015217,
+          5.001768
+        ],
+        [
+          0.097536,
+          12.777216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | rail.002",
+      "bounds_m": [
+        [
+          0.054864,
+          6.096,
+          3.6576
+        ],
+        [
+          0.097536,
+          6.858,
+          3.685032
+        ]
+      ]
+    },
+    {
+      "name": "UF D left window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | rail.003",
+      "bounds_m": [
+        [
+          0.054864,
+          6.096,
+          5.001768
+        ],
+        [
+          0.097536,
+          6.858,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D paired rear window | glass",
+      "bounds_m": [
+        [
+          1.043432,
+          15.743682,
+          3.685032
+        ],
+        [
+          1.750568,
+          15.75435,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D paired rear window | glass.001",
+      "bounds_m": [
+        [
+          1.805432,
+          15.743682,
+          3.685032
+        ],
+        [
+          2.512568,
+          15.75435,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | glass.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D paired rear window | glass.002",
+      "bounds_m": [
+        [
+          4.802632,
+          15.743682,
+          3.685032
+        ],
+        [
+          5.509768,
+          15.75435,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | glass.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D paired rear window | glass.003",
+      "bounds_m": [
+        [
+          5.564632,
+          15.743682,
+          3.685032
+        ],
+        [
+          6.271768,
+          15.75435,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | jamb",
+      "bounds_m": [
+        [
+          1.016,
+          15.72768,
+          3.6576
+        ],
+        [
+          1.043432,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | jamb.001",
+      "bounds_m": [
+        [
+          2.512568,
+          15.72768,
+          3.6576
+        ],
+        [
+          2.54,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | jamb.002",
+      "bounds_m": [
+        [
+          4.7752,
+          15.72768,
+          3.6576
+        ],
+        [
+          4.802632,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | jamb.003",
+      "bounds_m": [
+        [
+          6.271768,
+          15.72768,
+          3.6576
+        ],
+        [
+          6.2992,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | mullion",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | mullion",
+      "bounds_m": [
+        [
+          1.764284,
+          15.72768,
+          3.6576
+        ],
+        [
+          1.791716,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | mullion.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | mullion.001",
+      "bounds_m": [
+        [
+          5.523484,
+          15.72768,
+          3.6576
+        ],
+        [
+          5.550916,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | rail",
+      "bounds_m": [
+        [
+          1.016,
+          15.72768,
+          3.6576
+        ],
+        [
+          2.54,
+          15.770351,
+          3.685032
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | rail.001",
+      "bounds_m": [
+        [
+          1.016,
+          15.72768,
+          5.001768
+        ],
+        [
+          2.54,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | rail.002",
+      "bounds_m": [
+        [
+          4.7752,
+          15.72768,
+          3.6576
+        ],
+        [
+          6.2992,
+          15.770351,
+          3.685032
+        ]
+      ]
+    },
+    {
+      "name": "UF D paired rear window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | rail.003",
+      "bounds_m": [
+        [
+          4.7752,
+          15.72768,
+          5.001768
+        ],
+        [
+          6.2992,
+          15.770351,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D right window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF D right window | glass",
+      "bounds_m": [
+        [
+          7.589266,
+          12.652248,
+          3.685032
+        ],
+        [
+          7.599934,
+          13.359385,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF D right window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D right window | jamb",
+      "bounds_m": [
+        [
+          7.573264,
+          12.624816,
+          3.6576
+        ],
+        [
+          7.615936,
+          12.652247,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D right window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D right window | jamb.001",
+      "bounds_m": [
+        [
+          7.573264,
+          13.359385,
+          3.6576
+        ],
+        [
+          7.615936,
+          13.386816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF D right window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D right window | rail",
+      "bounds_m": [
+        [
+          7.573264,
+          12.624817,
+          3.6576
+        ],
+        [
+          7.615936,
+          13.386816,
+          3.685032
+        ]
+      ]
+    },
+    {
+      "name": "UF D right window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D right window | rail.001",
+      "bounds_m": [
+        [
+          7.573264,
+          12.624817,
+          5.001768
+        ],
+        [
+          7.615936,
+          13.386816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF E bathroom high window | glass",
+      "bounds_m": [
+        [
+          1.340866,
+          3.252216,
+          4.447032
+        ],
+        [
+          1.351534,
+          4.416552,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF E bathroom high window | glass.001",
+      "bounds_m": [
+        [
+          1.340866,
+          1.653032,
+          4.447032
+        ],
+        [
+          1.351534,
+          2.817368,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | jamb",
+      "bounds_m": [
+        [
+          1.324864,
+          3.224784,
+          4.4196
+        ],
+        [
+          1.367536,
+          3.252216,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | jamb.001",
+      "bounds_m": [
+        [
+          1.324864,
+          4.416552,
+          4.4196
+        ],
+        [
+          1.367536,
+          4.443984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | jamb.002",
+      "bounds_m": [
+        [
+          1.324864,
+          1.6256,
+          4.4196
+        ],
+        [
+          1.367536,
+          1.653032,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | jamb.003",
+      "bounds_m": [
+        [
+          1.324864,
+          2.817368,
+          4.4196
+        ],
+        [
+          1.367536,
+          2.8448,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | rail",
+      "bounds_m": [
+        [
+          1.324864,
+          3.224784,
+          4.4196
+        ],
+        [
+          1.367536,
+          4.443984,
+          4.447032
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | rail.001",
+      "bounds_m": [
+        [
+          1.324864,
+          3.224784,
+          5.001768
+        ],
+        [
+          1.367536,
+          4.443984,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | rail.002",
+      "bounds_m": [
+        [
+          1.324864,
+          1.6256,
+          4.4196
+        ],
+        [
+          1.367536,
+          2.8448,
+          4.447032
+        ]
+      ]
+    },
+    {
+      "name": "UF E bathroom high window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF E bathroom high window | rail.003",
+      "bounds_m": [
+        [
+          1.324864,
+          1.6256,
+          5.001768
+        ],
+        [
+          1.367536,
+          2.8448,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF F service window | glass",
+      "bounds_m": [
+        [
+          7.589266,
+          11.331449,
+          4.447032
+        ],
+        [
+          7.599934,
+          11.886184,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | glass.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF F service window | glass.001",
+      "bounds_m": [
+        [
+          7.589266,
+          9.248649,
+          4.447032
+        ],
+        [
+          7.599934,
+          9.803384,
+          5.001768
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | jamb",
+      "bounds_m": [
+        [
+          7.573264,
+          11.304016,
+          4.4196
+        ],
+        [
+          7.615936,
+          11.331448,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | jamb.001",
+      "bounds_m": [
+        [
+          7.573264,
+          11.886185,
+          4.4196
+        ],
+        [
+          7.615936,
+          11.913616,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | jamb.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | jamb.002",
+      "bounds_m": [
+        [
+          7.573264,
+          9.221216,
+          4.4196
+        ],
+        [
+          7.615936,
+          9.248648,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | jamb.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | jamb.003",
+      "bounds_m": [
+        [
+          7.573264,
+          9.803384,
+          4.4196
+        ],
+        [
+          7.615936,
+          9.830815,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | rail",
+      "bounds_m": [
+        [
+          7.573264,
+          11.304016,
+          4.4196
+        ],
+        [
+          7.615936,
+          11.913616,
+          4.447032
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | rail.001",
+      "bounds_m": [
+        [
+          7.573264,
+          11.304016,
+          5.001768
+        ],
+        [
+          7.615936,
+          11.913616,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | rail.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | rail.002",
+      "bounds_m": [
+        [
+          7.573264,
+          9.221216,
+          4.4196
+        ],
+        [
+          7.615936,
+          9.830816,
+          4.447032
+        ]
+      ]
+    },
+    {
+      "name": "UF F service window | rail.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF F service window | rail.003",
+      "bounds_m": [
+        [
+          7.573264,
+          9.221216,
+          5.001768
+        ],
+        [
+          7.615936,
+          9.830816,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "UF G stair fixed light | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "UF G stair fixed light | glass",
+      "bounds_m": [
+        [
+          7.589266,
+          7.342632,
+          3.507232
+        ],
+        [
+          7.599934,
+          7.897368,
+          4.976368
+        ]
+      ]
+    },
+    {
+      "name": "UF G stair fixed light | jamb",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF G stair fixed light | jamb",
+      "bounds_m": [
+        [
+          7.573264,
+          7.3152,
+          3.4798
+        ],
+        [
+          7.615936,
+          7.342632,
+          5.0038
+        ]
+      ]
+    },
+    {
+      "name": "UF G stair fixed light | jamb.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF G stair fixed light | jamb.001",
+      "bounds_m": [
+        [
+          7.573264,
+          7.897368,
+          3.4798
+        ],
+        [
+          7.615936,
+          7.9248,
+          5.0038
+        ]
+      ]
+    },
+    {
+      "name": "UF G stair fixed light | rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF G stair fixed light | rail",
+      "bounds_m": [
+        [
+          7.573264,
+          7.3152,
+          3.4798
+        ],
+        [
+          7.615936,
+          7.9248,
+          3.507232
+        ]
+      ]
+    },
+    {
+      "name": "UF G stair fixed light | rail.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF G stair fixed light | rail.001",
+      "bounds_m": [
+        [
+          7.573264,
+          7.3152,
+          4.976367
+        ],
+        [
+          7.615936,
+          7.9248,
+          5.0038
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
+    "bytes": 349516,
+    "sha256": "47f99addf42a26d3a0b5cb94162d31514f689498d66e5d2101b90a6bff95ee08"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "UF A master front glazing | fixed-light divider",
+      "UF A master front glazing | glass",
+      "UF A master front glazing | glass.001",
+      "UF A master front glazing | jamb",
+      "UF A master front glazing | jamb.001",
+      "UF A master front glazing | mullion",
+      "UF A master front glazing | rail",
+      "UF A master front glazing | rail.001",
+      "UF B entry bay glazing | fixed-light divider",
+      "UF B entry bay glazing | glass",
+      "UF B entry bay glazing | jamb",
+      "UF B entry bay glazing | jamb.001",
+      "UF B entry bay glazing | rail",
+      "UF B entry bay glazing | rail.001",
+      "UF C master side window | glass",
+      "UF C master side window | jamb",
+      "UF C master side window | jamb.001",
+      "UF C master side window | rail",
+      "UF C master side window | rail.001",
+      "UF D left window | glass",
+      "UF D left window | glass.001",
+      "UF D left window | jamb",
+      "UF D left window | jamb.001",
+      "UF D left window | jamb.002",
+      "UF D left window | jamb.003",
+      "UF D left window | rail",
+      "UF D left window | rail.001",
+      "UF D left window | rail.002",
+      "UF D left window | rail.003",
+      "UF D paired rear window | glass",
+      "UF D paired rear window | glass.001",
+      "UF D paired rear window | glass.002",
+      "UF D paired rear window | glass.003",
+      "UF D paired rear window | jamb",
+      "UF D paired rear window | jamb.001",
+      "UF D paired rear window | jamb.002",
+      "UF D paired rear window | jamb.003",
+      "UF D paired rear window | mullion",
+      "UF D paired rear window | mullion.001",
+      "UF D paired rear window | rail",
+      "UF D paired rear window | rail.001",
+      "UF D paired rear window | rail.002",
+      "UF D paired rear window | rail.003",
+      "UF D right window | glass",
+      "UF D right window | jamb",
+      "UF D right window | jamb.001",
+      "UF D right window | rail",
+      "UF D right window | rail.001",
+      "UF E bathroom high window | glass",
+      "UF E bathroom high window | glass.001",
+      "UF E bathroom high window | jamb",
+      "UF E bathroom high window | jamb.001",
+      "UF E bathroom high window | jamb.002",
+      "UF E bathroom high window | jamb.003",
+      "UF E bathroom high window | rail",
+      "UF E bathroom high window | rail.001",
+      "UF E bathroom high window | rail.002",
+      "UF E bathroom high window | rail.003",
+      "UF F service window | glass",
+      "UF F service window | glass.001",
+      "UF F service window | jamb",
+      "UF F service window | jamb.001",
+      "UF F service window | jamb.002",
+      "UF F service window | jamb.003",
+      "UF F service window | rail",
+      "UF F service window | rail.001",
+      "UF F service window | rail.002",
+      "UF F service window | rail.003",
+      "UF G stair fixed light | glass",
+      "UF G stair fixed light | jamb",
+      "UF G stair fixed light | jamb.001",
+      "UF G stair fixed light | rail",
+      "UF G stair fixed light | rail.001"
+    ],
+    "geometry_names": [
+      "UF A master front glazing | fixed-light divider",
+      "UF A master front glazing | glass",
+      "UF A master front glazing | glass.001",
+      "UF A master front glazing | jamb",
+      "UF A master front glazing | jamb.001",
+      "UF A master front glazing | mullion",
+      "UF A master front glazing | rail",
+      "UF A master front glazing | rail.001",
+      "UF B entry bay glazing | fixed-light divider",
+      "UF B entry bay glazing | glass",
+      "UF B entry bay glazing | jamb",
+      "UF B entry bay glazing | jamb.001",
+      "UF B entry bay glazing | rail",
+      "UF B entry bay glazing | rail.001",
+      "UF C master side window | glass",
+      "UF C master side window | jamb",
+      "UF C master side window | jamb.001",
+      "UF C master side window | rail",
+      "UF C master side window | rail.001",
+      "UF D left window | glass",
+      "UF D left window | glass.001",
+      "UF D left window | jamb",
+      "UF D left window | jamb.001",
+      "UF D left window | jamb.002",
+      "UF D left window | jamb.003",
+      "UF D left window | rail",
+      "UF D left window | rail.001",
+      "UF D left window | rail.002",
+      "UF D left window | rail.003",
+      "UF D paired rear window | glass",
+      "UF D paired rear window | glass.001",
+      "UF D paired rear window | glass.002",
+      "UF D paired rear window | glass.003",
+      "UF D paired rear window | jamb",
+      "UF D paired rear window | jamb.001",
+      "UF D paired rear window | jamb.002",
+      "UF D paired rear window | jamb.003",
+      "UF D paired rear window | mullion",
+      "UF D paired rear window | mullion.001",
+      "UF D paired rear window | rail",
+      "UF D paired rear window | rail.001",
+      "UF D paired rear window | rail.002",
+      "UF D paired rear window | rail.003",
+      "UF D right window | glass",
+      "UF D right window | jamb",
+      "UF D right window | jamb.001",
+      "UF D right window | rail",
+      "UF D right window | rail.001",
+      "UF E bathroom high window | glass",
+      "UF E bathroom high window | glass.001",
+      "UF E bathroom high window | jamb",
+      "UF E bathroom high window | jamb.001",
+      "UF E bathroom high window | jamb.002",
+      "UF E bathroom high window | jamb.003",
+      "UF E bathroom high window | rail",
+      "UF E bathroom high window | rail.001",
+      "UF E bathroom high window | rail.002",
+      "UF E bathroom high window | rail.003",
+      "UF F service window | glass",
+      "UF F service window | glass.001",
+      "UF F service window | jamb",
+      "UF F service window | jamb.001",
+      "UF F service window | jamb.002",
+      "UF F service window | jamb.003",
+      "UF F service window | rail",
+      "UF F service window | rail.001",
+      "UF F service window | rail.002",
+      "UF F service window | rail.003",
+      "UF G stair fixed light | glass",
+      "UF G stair fixed light | jamb",
+      "UF G stair fixed light | jamb.001",
+      "UF G stair fixed light | rail",
+      "UF G stair fixed light | rail.001"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

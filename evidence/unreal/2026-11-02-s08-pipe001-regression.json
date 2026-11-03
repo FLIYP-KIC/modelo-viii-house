@@ -1,0 +1,929 @@
+{
+  "checked_at_utc": "2026-11-03T02:44:15+00:00",
+  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+  "level": "/Game/House/Maps/L_PIPE001_PowderRoom_v31.L_PIPE001_PowderRoom_v31:PersistentLevel",
+  "record": "exports/pipe001-powder-room-v3.1/export-record.json",
+  "fbx_sha256": "b0b5b65785108b73da15cf01ccd99abe5637a1de8e71eb22a459520292f1ba22",
+  "tolerance_cm": 0.5,
+  "checks": [
+    {
+      "name": "every_mesh_matched_once",
+      "status": "passed",
+      "actual": {},
+      "expected": "30 meshes"
+    },
+    {
+      "name": "bounds_match_blender_with_y_negated",
+      "status": "passed",
+      "actual": {
+        "max_drift_cm": 0.0,
+        "compared": 30
+      },
+      "expected": "<= 0.5 cm"
+    },
+    {
+      "name": "y_kept_mapping_rejected",
+      "status": "passed",
+      "actual": {
+        "max_drift_cm": 1597.7616
+      },
+      "expected": "differs, proving the Y flip is real"
+    },
+    {
+      "name": "mesh_assets_named_after_meshes",
+      "status": "passed",
+      "actual": {},
+      "expected": "30 meshes, asset name = mesh name"
+    },
+    {
+      "name": "no_mesh_actors_outside_record",
+      "status": "passed",
+      "actual": [],
+      "expected": "every mesh actor belongs to the record"
+    },
+    {
+      "name": "scale_reference_100cm",
+      "status": "passed",
+      "actual": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "expected": [
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "name": "slab_width_767_08cm",
+      "status": "passed",
+      "actual": 767.08,
+      "expected": 767.08
+    },
+    {
+      "name": "toilet_faces_minus_y",
+      "status": "passed",
+      "actual": {
+        "bowl_minus_tank_cm": [
+          -0.0,
+          -33.53,
+          -29.26
+        ]
+      },
+      "expected": "Blender +Y -> Unreal -Y"
+    }
+  ],
+  "objects": [
+    {
+      "name": "Carport back wall | sill wall",
+      "matches": 1,
+      "actor_label": "Carport_back_wall___sill_wall",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Carport_back_wall___sill_wall.Carport_back_wall___sill_wall"
+      ],
+      "materials": [
+        "Warm_white_plaster"
+      ],
+      "bounds_cm": [
+        [
+          248.717,
+          -624.84,
+          -0.0
+        ],
+        [
+          309.677,
+          -609.6,
+          182.88
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Carport back wall | wall",
+      "matches": 1,
+      "actor_label": "Carport_back_wall___wall",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Carport_back_wall___wall.Carport_back_wall___wall"
+      ],
+      "materials": [
+        "Warm_white_plaster"
+      ],
+      "bounds_cm": [
+        [
+          142.037,
+          -624.84,
+          -0.0
+        ],
+        [
+          248.717,
+          -609.6,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Carport back wall | wall.001",
+      "matches": 1,
+      "actor_label": "Carport_back_wall___wall_001",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Carport_back_wall___wall_001.Carport_back_wall___wall_001"
+      ],
+      "materials": [
+        "Warm_white_plaster"
+      ],
+      "bounds_cm": [
+        [
+          309.677,
+          -624.84,
+          -0.0
+        ],
+        [
+          355.6,
+          -609.6,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Door 7 | powder room | door leaf",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___door_leaf",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___door_leaf.Door_7___powder_room___door_leaf"
+      ],
+      "materials": [
+        "Interior_pale_oak"
+      ],
+      "bounds_cm": [
+        [
+          289.763,
+          -768.604,
+          2.743
+        ],
+        [
+          352.857,
+          -765.556,
+          236.017
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Door 7 | powder room | handle",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___handle",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___handle.Door_7___powder_room___handle"
+      ],
+      "materials": [
+        "Dark_bronze_aluminum"
+      ],
+      "bounds_cm": [
+        [
+          347.066,
+          -770.89,
+          91.44
+        ],
+        [
+          348.894,
+          -763.27,
+          112.776
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Door 7 | powder room | jamb",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___jamb",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___jamb.Door_7___powder_room___jamb"
+      ],
+      "materials": [
+        "Interior_pale_oak"
+      ],
+      "bounds_cm": [
+        [
+          287.02,
+          -769.214,
+          -0.0
+        ],
+        [
+          289.763,
+          -764.946,
+          238.76
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Door 7 | powder room | jamb.001",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___jamb_001",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___jamb_001.Door_7___powder_room___jamb_001"
+      ],
+      "materials": [
+        "Interior_pale_oak"
+      ],
+      "bounds_cm": [
+        [
+          352.857,
+          -769.214,
+          -0.0
+        ],
+        [
+          355.6,
+          -764.946,
+          238.76
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Door 7 | powder room | rail",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___rail",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___rail.Door_7___powder_room___rail"
+      ],
+      "materials": [
+        "Interior_pale_oak"
+      ],
+      "bounds_cm": [
+        [
+          287.02,
+          -769.214,
+          -0.0
+        ],
+        [
+          355.6,
+          -764.946,
+          2.743
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Door 7 | powder room | rail.001",
+      "matches": 1,
+      "actor_label": "Door_7___powder_room___rail_001",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Door_7___powder_room___rail_001.Door_7___powder_room___rail_001"
+      ],
+      "materials": [
+        "Interior_pale_oak"
+      ],
+      "bounds_cm": [
+        [
+          287.02,
+          -769.214,
+          236.017
+        ],
+        [
+          355.6,
+          -764.946,
+          238.76
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "GF powder lavatory v2",
+      "matches": 1,
+      "actor_label": "GF_powder_lavatory_v2",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_lavatory_v2.GF_powder_lavatory_v2"
+      ],
+      "materials": [
+        "MI_S03_PresentationTest"
+      ],
+      "bounds_cm": [
+        [
+          279.197,
+          -676.148,
+          60.35
+        ],
+        [
+          330.403,
+          -624.332,
+          76.2
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1300.48
+    },
+    {
+      "name": "GF powder lavatory v2 | faucet",
+      "matches": 1,
+      "actor_label": "GF_powder_lavatory_v2___faucet",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_lavatory_v2___faucet.GF_powder_lavatory_v2___faucet"
+      ],
+      "materials": [
+        "Fixture___Chrome"
+      ],
+      "bounds_cm": [
+        [
+          303.733,
+          -644.143,
+          76.2
+        ],
+        [
+          305.867,
+          -625.959,
+          97.644
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1270.1016
+    },
+    {
+      "name": "GF powder lavatory v2 | waste trap",
+      "matches": 1,
+      "actor_label": "GF_powder_lavatory_v2___waste_trap",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_lavatory_v2___waste_trap.GF_powder_lavatory_v2___waste_trap"
+      ],
+      "materials": [
+        "Fixture___Chrome"
+      ],
+      "bounds_cm": [
+        [
+          303.428,
+          -651.545,
+          42.892
+        ],
+        [
+          306.172,
+          -627.888,
+          65.532
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1279.4325
+    },
+    {
+      "name": "GF powder toilet v2 | bowl",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___bowl",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___bowl.GF_powder_toilet_v2___bowl"
+      ],
+      "materials": [
+        "White_porcelain"
+      ],
+      "bounds_cm": [
+        [
+          215.494,
+          -697.078,
+          2.438
+        ],
+        [
+          261.823,
+          -643.433,
+          38.1
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1340.5106
+    },
+    {
+      "name": "GF powder toilet v2 | connector",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___connector",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___connector.GF_powder_toilet_v2___connector"
+      ],
+      "materials": [
+        "White_porcelain"
+      ],
+      "bounds_cm": [
+        [
+          226.466,
+          -664.159,
+          2.438
+        ],
+        [
+          250.85,
+          -639.775,
+          28.956
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1303.9346
+    },
+    {
+      "name": "GF powder toilet v2 | flush button",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___flush_button",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___flush_button.GF_powder_toilet_v2___flush_button"
+      ],
+      "materials": [
+        "Fixture___Chrome"
+      ],
+      "bounds_cm": [
+        [
+          235.915,
+          -639.166,
+          74.066
+        ],
+        [
+          241.402,
+          -634.898,
+          74.676
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1274.0641
+    },
+    {
+      "name": "GF powder toilet v2 | open seat",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___open_seat",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___open_seat.GF_powder_toilet_v2___open_seat"
+      ],
+      "materials": [
+        "White_porcelain"
+      ],
+      "bounds_cm": [
+        [
+          214.884,
+          -697.687,
+          38.71
+        ],
+        [
+          262.433,
+          -642.823,
+          41.758
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1340.5105
+    },
+    {
+      "name": "GF powder toilet v2 | tank",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___tank",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___tank.GF_powder_toilet_v2___tank"
+      ],
+      "materials": [
+        "White_porcelain"
+      ],
+      "bounds_cm": [
+        [
+          214.579,
+          -646.176,
+          27.432
+        ],
+        [
+          262.738,
+          -627.278,
+          71.628
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1273.4546
+    },
+    {
+      "name": "GF powder toilet v2 | tank lid",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___tank_lid",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___tank_lid.GF_powder_toilet_v2___tank_lid"
+      ],
+      "materials": [
+        "White_porcelain"
+      ],
+      "bounds_cm": [
+        [
+          213.817,
+          -647.09,
+          71.628
+        ],
+        [
+          263.5,
+          -626.364,
+          74.066
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1273.4544
+    },
+    {
+      "name": "GF powder toilet v2 | water surface",
+      "matches": 1,
+      "actor_label": "GF_powder_toilet_v2___water_surface",
+      "actor_class": "StaticMeshActor",
+      "parent": "GF_powder_toilet_v2",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/GF_powder_toilet_v2___water_surface.GF_powder_toilet_v2___water_surface"
+      ],
+      "materials": [
+        "Fixture___Water"
+      ],
+      "bounds_cm": [
+        [
+          231.038,
+          -680.009,
+          24.384
+        ],
+        [
+          246.278,
+          -660.502,
+          24.536
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1340.5105
+    },
+    {
+      "name": "Ground floor finish",
+      "matches": 1,
+      "actor_label": "Ground_floor_finish",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Ground_floor_finish.Ground_floor_finish"
+      ],
+      "materials": [
+        "Light_limestone_floor"
+      ],
+      "bounds_cm": [
+        [
+          0.0,
+          -1597.762,
+          0.0
+        ],
+        [
+          767.08,
+          0.0,
+          0.762
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1597.7616
+    },
+    {
+      "name": "Ground slab | footprint A-1",
+      "matches": 1,
+      "actor_label": "Ground_slab___footprint_A-1",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Ground_slab___footprint_A-1.Ground_slab___footprint_A-1"
+      ],
+      "materials": [
+        "Concrete"
+      ],
+      "bounds_cm": [
+        [
+          0.0,
+          -1597.762,
+          -15.24
+        ],
+        [
+          767.08,
+          0.0,
+          0.0
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1597.7616
+    },
+    {
+      "name": "Powder room left | wall",
+      "matches": 1,
+      "actor_label": "Powder_room_left___wall",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Powder_room_left___wall.Powder_room_left___wall"
+      ],
+      "materials": [
+        "MI_S03_PresentationTest"
+      ],
+      "bounds_cm": [
+        [
+          187.757,
+          -772.16,
+          0.0
+        ],
+        [
+          202.997,
+          -624.84,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1397.0
+    },
+    {
+      "name": "Powder room rear | wall",
+      "matches": 1,
+      "actor_label": "Powder_room_rear___wall",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Powder_room_rear___wall.Powder_room_rear___wall"
+      ],
+      "materials": [
+        "Warm_white_plaster"
+      ],
+      "bounds_cm": [
+        [
+          202.997,
+          -772.16,
+          -0.0
+        ],
+        [
+          287.02,
+          -762.0,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1534.16
+    },
+    {
+      "name": "Powder room right | wall",
+      "matches": 1,
+      "actor_label": "Powder_room_right___wall",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Powder_room_right___wall.Powder_room_right___wall"
+      ],
+      "materials": [
+        "Warm_white_plaster"
+      ],
+      "bounds_cm": [
+        [
+          340.36,
+          -693.42,
+          0.0
+        ],
+        [
+          355.6,
+          -624.84,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1318.26
+    },
+    {
+      "name": "SCALE_REF_1m_cube",
+      "matches": 1,
+      "actor_label": "SCALE_REF_1m_cube",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/SCALE_REF_1m_cube.SCALE_REF_1m_cube"
+      ],
+      "materials": [
+        "WorldGridMaterial"
+      ],
+      "bounds_cm": [
+        [
+          -200.0,
+          -700.0,
+          0.0
+        ],
+        [
+          -100.0,
+          -600.0,
+          100.0
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1300.0
+    },
+    {
+      "name": "Window F | powder room | glass",
+      "matches": 1,
+      "actor_label": "Window_F___powder_room___glass",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Window_F___powder_room___glass.Window_F___powder_room___glass"
+      ],
+      "materials": [
+        "Clear_blue-green_architectural_glass"
+      ],
+      "bounds_cm": [
+        [
+          251.46,
+          -617.753,
+          185.623
+        ],
+        [
+          306.934,
+          -616.687,
+          241.097
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Window F | powder room | jamb",
+      "matches": 1,
+      "actor_label": "Window_F___powder_room___jamb",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Window_F___powder_room___jamb.Window_F___powder_room___jamb"
+      ],
+      "materials": [
+        "Dark_bronze_aluminum"
+      ],
+      "bounds_cm": [
+        [
+          248.717,
+          -619.354,
+          182.88
+        ],
+        [
+          251.46,
+          -615.086,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Window F | powder room | jamb.001",
+      "matches": 1,
+      "actor_label": "Window_F___powder_room___jamb_001",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Window_F___powder_room___jamb_001.Window_F___powder_room___jamb_001"
+      ],
+      "materials": [
+        "Dark_bronze_aluminum"
+      ],
+      "bounds_cm": [
+        [
+          306.934,
+          -619.354,
+          182.88
+        ],
+        [
+          309.677,
+          -615.086,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Window F | powder room | rail",
+      "matches": 1,
+      "actor_label": "Window_F___powder_room___rail",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Window_F___powder_room___rail.Window_F___powder_room___rail"
+      ],
+      "materials": [
+        "Dark_bronze_aluminum"
+      ],
+      "bounds_cm": [
+        [
+          248.717,
+          -619.354,
+          182.88
+        ],
+        [
+          309.677,
+          -615.086,
+          185.623
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    },
+    {
+      "name": "Window F | powder room | rail.001",
+      "matches": 1,
+      "actor_label": "Window_F___powder_room___rail_001",
+      "actor_class": "StaticMeshActor",
+      "parent": "RootNode",
+      "static_meshes": [
+        "/Game/House/Architecture/PowderRoom/Window_F___powder_room___rail_001.Window_F___powder_room___rail_001"
+      ],
+      "materials": [
+        "Dark_bronze_aluminum"
+      ],
+      "bounds_cm": [
+        [
+          248.717,
+          -619.354,
+          241.097
+        ],
+        [
+          309.677,
+          -615.086,
+          243.84
+        ]
+      ],
+      "drift_cm_y_negated": 0.0,
+      "drift_cm_y_kept": 1234.44
+    }
+  ],
+  "level_actor_labels": [
+    "Carport_back_wall___sill_wall",
+    "Carport_back_wall___wall",
+    "Carport_back_wall___wall_001",
+    "DirectionalLight",
+    "Door_7___powder_room___door_leaf",
+    "Door_7___powder_room___handle",
+    "Door_7___powder_room___jamb",
+    "Door_7___powder_room___jamb_001",
+    "Door_7___powder_room___rail",
+    "Door_7___powder_room___rail_001",
+    "ExponentialHeightFog",
+    "GF_powder_lavatory_v2",
+    "GF_powder_lavatory_v2___faucet",
+    "GF_powder_lavatory_v2___waste_trap",
+    "GF_powder_toilet_v2",
+    "GF_powder_toilet_v2___bowl",
+    "GF_powder_toilet_v2___connector",
+    "GF_powder_toilet_v2___flush_button",
+    "GF_powder_toilet_v2___open_seat",
+    "GF_powder_toilet_v2___tank",
+    "GF_powder_toilet_v2___tank_lid",
+    "GF_powder_toilet_v2___water_surface",
+    "Ground_floor_finish",
+    "Ground_slab___footprint_A-1",
+    "PlayerStart",
+    "Powder_room_left___wall",
+    "Powder_room_rear___wall",
+    "Powder_room_right___wall",
+    "RootNode",
+    "SCALE_REF_1m_cube",
+    "SkyAtmosphere",
+    "SkyLight",
+    "VolumetricCloud",
+    "Window_F___powder_room___glass",
+    "Window_F___powder_room___jamb",
+    "Window_F___powder_room___jamb_001",
+    "Window_F___powder_room___rail",
+    "Window_F___powder_room___rail_001"
+  ]
+}

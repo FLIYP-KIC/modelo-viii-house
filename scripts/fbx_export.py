@@ -1,4 +1,9 @@
-"""Export one room plus a 1 m reference to FBX, then re-read the file. Run through run_fbx_export.py; never saves the input file.
+"""Export a selection plus an optional 1 m reference to FBX, then re-read the file. Run through run_fbx_export.py; never saves the input file.
+
+The spec selects objects by "include_prefixes" (object-name prefixes), "include_collections" (every object in those
+collections, nested ones included), or both, minus "exclude_names". Selected objects hidden in the viewport or for
+rendering fail the visibility check, unless the spec sets "skip_hidden": true; then they are left out and listed in
+the record (S08).
 
 With "stable_mesh_names": true in the spec, each exported mesh first gets, in memory, a modifier-free mesh named after
 its object, so FBX geometry names (and Unreal static mesh asset names, which follow them) equal object names; the
@@ -19,6 +24,7 @@ from mathutils import Vector
 ROOT = Path(__file__).resolve().parents[1]
 FBX_CM_PER_METRE = 100.0
 TOLERANCE_M = 0.001
+BLENDER_NAME_BYTES = 63
 project = json.loads((ROOT / "project.json").read_text(encoding="utf-8"))
 parser = argparse.ArgumentParser()
 parser.add_argument("--spec", required=True)
@@ -28,7 +34,7 @@ spec = json.loads((ROOT / args.spec).read_text(encoding="utf-8"))
 source = Path(bpy.data.filepath).resolve()
 fbx_path = ROOT / spec["output_fbx"]
 record_path = ROOT / (args.record or spec["output_record"])
-reference = spec["scale_reference"]
+reference = spec.get("scale_reference")
 record = {
     "schema_version": 1,
     "export_id": spec["id"],
@@ -66,10 +72,22 @@ def bounds(obj, depsgraph):
 
 
 def select_objects(scene):
-    chosen = [obj for obj in scene.objects if obj.name.startswith(tuple(spec["include_prefixes"])) and obj.name not in spec["exclude_names"]]
-    unmatched = [prefix for prefix in spec["include_prefixes"] if not any(obj.name.startswith(prefix) for obj in chosen)]
+    prefixes = tuple(spec.get("include_prefixes", []))
+    collections = spec.get("include_collections", [])
+    missing = [name for name in collections if name not in bpy.data.collections]
+    check("selection_collections_found", not missing, missing, [])
+    members = {obj.name for name in collections if name in bpy.data.collections for obj in bpy.data.collections[name].all_objects}
+    chosen = [obj for obj in scene.objects if (obj.name in members or (prefixes and obj.name.startswith(prefixes)))
+              and obj.name not in spec.get("exclude_names", [])]
+    unmatched = [prefix for prefix in prefixes if not any(obj.name.startswith(prefix) for obj in chosen)]
     check("selection_prefixes_matched", not unmatched, unmatched, [])
-    hidden = [obj.name for obj in chosen if obj.hide_get() or obj.hide_viewport]
+    check("selection_not_empty", bool(chosen), len(chosen))
+    hidden = [obj.name for obj in chosen if obj.hide_get() or obj.hide_viewport or obj.hide_render]
+    if spec.get("skip_hidden"):
+        record["skipped_hidden"] = sorted(hidden)
+        hidden_children = [obj.name for obj in chosen if obj.parent and obj.parent.name in hidden and obj.name not in hidden]
+        check("skipped_objects_have_no_exported_children", not hidden_children, hidden_children, [])
+        return [obj for obj in chosen if obj.name not in hidden]
     check("selection_visible", not hidden, hidden, [])
     return chosen
 
@@ -137,12 +155,14 @@ def fbx_contents(path):
     links = [(c.props[1], c.props[2]) for c in child(root, b"Connections").elems if c.props[0] == b"OO"]
     names = {uid: model.props[1].split(b"\x00\x01")[0].decode() for uid, model in models.items()}
     geometry_names = sorted(g.props[1].split(b"\x00\x01")[0].decode() for g in geometries.values())
-    ref_id = next(uid for uid, name in names.items() if name == reference["name"])
-    geometry = next(geometries[c] for c, parent in links if parent == ref_id and c in geometries)
-    vertices = child(geometry, b"Vertices").props[0]
-    scaling = properties(models[ref_id]).get("Lcl Scaling", [1.0, 1.0, 1.0])
     unit = settings["UnitScaleFactor"][0]
-    extent_cm = [round((max(vertices[i::3]) - min(vertices[i::3])) * scaling[i] * unit, 4) for i in range(3)]
+    extent_cm = None
+    if reference:
+        ref_id = next(uid for uid, name in names.items() if name == reference["name"])
+        geometry = next(geometries[c] for c, parent in links if parent == ref_id and c in geometries)
+        vertices = child(geometry, b"Vertices").props[0]
+        scaling = properties(models[ref_id]).get("Lcl Scaling", [1.0, 1.0, 1.0])
+        extent_cm = [round((max(vertices[i::3]) - min(vertices[i::3])) * scaling[i] * unit, 4) for i in range(3)]
     axes = {key: settings[key][0] for key in ("UpAxis", "UpAxisSign", "FrontAxis", "FrontAxisSign", "CoordAxis", "CoordAxisSign") if key in settings}
     return {"fbx_version": version, "unit_scale_factor_cm": unit, "axes": axes, "model_names": sorted(names.values()),
             "geometry_names": geometry_names, "scale_reference_extent_cm": extent_cm}
@@ -156,7 +176,8 @@ try:
     curves = [obj for obj in chosen if obj.type == "CURVE"]
     converted = {obj.name for obj in curves}  # Capture before mesh_from_curve renames the curve sources.
     chosen = [obj for obj in chosen if obj.type != "CURVE"] + [mesh_from_curve(obj, depsgraph) for obj in curves]
-    chosen.append(scale_reference(scene))
+    if reference:
+        chosen.append(scale_reference(scene))
     bpy.context.view_layer.update()
     depsgraph = bpy.context.evaluated_depsgraph_get()
     if spec.get("stable_mesh_names"):
@@ -188,8 +209,9 @@ try:
     contents = fbx_contents(fbx_path)
     record["fbx_contents"] = contents
     check("fbx_unit_scale_cm_per_unit", abs(contents["unit_scale_factor_cm"] - FBX_CM_PER_METRE) < 1e-6, contents["unit_scale_factor_cm"], FBX_CM_PER_METRE)
-    expected_cm = reference["size_m"] * FBX_CM_PER_METRE
-    check("fbx_scale_reference_is_100_cm", all(abs(v - expected_cm) < 0.01 for v in contents["scale_reference_extent_cm"]), contents["scale_reference_extent_cm"], [expected_cm] * 3)
+    if reference:
+        expected_cm = reference["size_m"] * FBX_CM_PER_METRE
+        check("fbx_scale_reference_is_100_cm", all(abs(v - expected_cm) < 0.01 for v in contents["scale_reference_extent_cm"]), contents["scale_reference_extent_cm"], [expected_cm] * 3)
     check("fbx_model_set_matches_export", contents["model_names"] == sorted(row["name"] for row in exported), len(contents["model_names"]), len(exported))
     if spec.get("stable_mesh_names"):
         meshes = sorted(row["name"] for row in exported if row["type"] == "MESH")
@@ -206,6 +228,19 @@ try:
     bpy.ops.import_scene.fbx(filepath=str(fbx_path))
     depsgraph = bpy.context.evaluated_depsgraph_get()
     imported = {obj.name: obj for obj in bpy.context.scene.objects}
+    # Blender's FBX reader keeps at most 63 bytes of a name, as <first 55 characters>_<7-character hash>. The FBX
+    # itself holds the full name (fbx_model_set_matches_export), so map the shortened name back for this re-read.
+    truncated = {}
+    for row in exported:
+        name = row["name"]
+        if name not in imported and len(name.encode()) > BLENDER_NAME_BYTES:
+            stem = name.encode()[:BLENDER_NAME_BYTES - 8].decode(errors="ignore")
+            found = [n for n in imported if n.startswith(stem + "_") and len(n.encode()) <= BLENDER_NAME_BYTES]
+            if len(found) == 1:
+                truncated[name] = found[0]
+                imported[name] = imported[found[0]]
+    if truncated:
+        record["blender_reimport_truncated_names"] = truncated
     missing = [row["name"] for row in exported if row["name"] not in imported]
     check("reimport_object_names", not missing, missing, [])
     drift = {}

@@ -94,3 +94,5 @@ S02 tested this. The committed `.uproject` and `Config/`, plus the first archive
 - **MCP:** see BLENDER_TO_UNREAL.md, "Driving Unreal through MCP", for the rules. The server listens only once a project is open; the Project Browser alone has no server.
 - **Imports:** MCP cannot import files, because its `execute_tool_script` is sandboxed without the `unreal` module. Imports and other editor-Python scripts run as `py "<script>"` in the Output Log's Cmd box.
 - **Launching:** from a terminal, `open -a "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor.app" --args "$PWD/unreal/ModelVIII/ModelVIII.uproject"`.
+- **Opening by hand:** double-click `unreal/ModelVIII/ModelVIII.uproject` in Finder, or use Browse… in the Project Browser. A shortcut that still names the project's location from before S02 (for example the Epic Games Launcher's tile) launches the editor with only the name `ModelVIII`. The editor then looks in its own install folder and quits with "Failed to open descriptor file" (S08).
+- **The house:** open `/Game/House/Maps/L_House`. Its 14 sub-levels load with it (D021).

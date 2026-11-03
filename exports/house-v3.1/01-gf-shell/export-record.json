@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-01-gf-shell",
+  "exported_at_utc": "2026-11-03T01:53:31+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/01-gf-shell/export-spec.json",
+  "drawing_reference": "A-1 ground floor plan (PDF 2); A-3/A-4 elevations and sections",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 26
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_scale_reference_is_100_cm",
+      "passed": true,
+      "actual": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "expected": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 26,
+      "expected": 26
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 26,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 26,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [
+    "Front carport beam"
+  ],
+  "objects": [
+    {
+      "name": "Carport back wall | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | sill wall",
+      "bounds_m": [
+        [
+          2.487168,
+          6.096,
+          0.0
+        ],
+        [
+          3.096768,
+          6.2484,
+          1.8288
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall",
+      "bounds_m": [
+        [
+          1.420368,
+          6.096,
+          0.0
+        ],
+        [
+          2.487168,
+          6.2484,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall.001",
+      "bounds_m": [
+        [
+          3.096768,
+          6.096,
+          0.0
+        ],
+        [
+          3.556,
+          6.2484,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall.002",
+      "bounds_m": [
+        [
+          4.5212,
+          6.096,
+          0.0
+        ],
+        [
+          4.620768,
+          6.2484,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport back wall | wall.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport back wall | wall.003",
+      "bounds_m": [
+        [
+          5.535168,
+          6.401,
+          0.0
+        ],
+        [
+          7.5184,
+          6.5534,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport left front column",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport left front column",
+      "bounds_m": [
+        [
+          1.420368,
+          0.0,
+          0.0
+        ],
+        [
+          1.572768,
+          0.254,
+          2.5908
+        ]
+      ]
+    },
+    {
+      "name": "Carport left front pier | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport left front pier | wall",
+      "bounds_m": [
+        [
+          1.267968,
+          0.0,
+          0.0
+        ],
+        [
+          1.420368,
+          1.524,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Carport right front column",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Carport right front column",
+      "bounds_m": [
+        [
+          7.364984,
+          0.0,
+          0.0
+        ],
+        [
+          7.517384,
+          0.254,
+          2.5908
+        ]
+      ]
+    },
+    {
+      "name": "Entrance door wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Entrance door wall | wall.001",
+      "bounds_m": [
+        [
+          1.267968,
+          5.9436,
+          0.0
+        ],
+        [
+          1.420368,
+          6.096,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF left exterior | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF left exterior | sill wall",
+      "bounds_m": [
+        [
+          0.0,
+          12.3952,
+          0.0
+        ],
+        [
+          0.1524,
+          13.9192,
+          1.0668
+        ]
+      ]
+    },
+    {
+      "name": "GF left exterior | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF left exterior | sill wall.001",
+      "bounds_m": [
+        [
+          0.0,
+          7.7724,
+          0.0
+        ],
+        [
+          0.1524,
+          9.2964,
+          1.0668
+        ]
+      ]
+    },
+    {
+      "name": "GF left exterior | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF left exterior | wall",
+      "bounds_m": [
+        [
+          0.0,
+          13.9192,
+          0.0
+        ],
+        [
+          0.1524,
+          15.977616,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF left exterior | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF left exterior | wall.001",
+      "bounds_m": [
+        [
+          0.0,
+          9.2964,
+          0.0
+        ],
+        [
+          0.1524,
+          12.395201,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF left exterior | wall.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF left exterior | wall.002",
+      "bounds_m": [
+        [
+          0.0,
+          5.9436,
+          0.0
+        ],
+        [
+          0.1524,
+          7.7724,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "GF right exterior | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF right exterior | wall",
+      "bounds_m": [
+        [
+          7.5184,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          15.977616,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Ground floor finish",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Ground floor finish",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          15.977616,
+          0.00762
+        ]
+      ]
+    },
+    {
+      "name": "Ground slab | footprint A-1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Concrete"
+      ],
+      "mesh": "Ground slab | footprint A-1",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.1524
+        ],
+        [
+          7.6708,
+          15.977616,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Living room nib",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Living room nib",
+      "bounds_m": [
+        [
+          3.4036,
+          8.636,
+          0.0
+        ],
+        [
+          3.556,
+          9.5504,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Porch return | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Porch return | wall",
+      "bounds_m": [
+        [
+          1.267968,
+          4.2672,
+          0.0
+        ],
+        [
+          1.420368,
+          5.9436,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Rear left nib",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Rear left nib",
+      "bounds_m": [
+        [
+          3.4036,
+          13.986934,
+          0.0
+        ],
+        [
+          3.556,
+          15.1384,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Rear wall | sill wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Rear wall | sill wall",
+      "bounds_m": [
+        [
+          3.556,
+          14.986,
+          0.0
+        ],
+        [
+          4.315968,
+          15.138399,
+          1.0668
+        ]
+      ]
+    },
+    {
+      "name": "Rear wall | sill wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Rear wall | sill wall.001",
+      "bounds_m": [
+        [
+          6.7564,
+          14.986,
+          0.0
+        ],
+        [
+          7.5184,
+          15.138399,
+          1.0668
+        ]
+      ]
+    },
+    {
+      "name": "Rear wall | wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Rear wall | wall",
+      "bounds_m": [
+        [
+          3.4036,
+          14.986,
+          0.0
+        ],
+        [
+          3.556,
+          15.138399,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "Rear wall | wall.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Rear wall | wall.001",
+      "bounds_m": [
+        [
+          4.315968,
+          14.986,
+          0.0
+        ],
+        [
+          6.7564,
+          15.138399,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "SCALE_REF_1m_cube",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [],
+      "mesh": "SCALE_REF_1m_cube",
+      "bounds_m": [
+        [
+          -2.0,
+          6.0,
+          0.0
+        ],
+        [
+          -1.0,
+          7.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Tour | Shower control",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Tour | Brushed chrome"
+      ],
+      "mesh": "Tour | Shower control",
+      "bounds_m": [
+        [
+          2.07264,
+          0.402336,
+          3.59664
+        ],
+        [
+          2.19456,
+          0.438912,
+          3.71856
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+    "bytes": 93036,
+    "sha256": "dba03a58570308cf21dc534b4b740336616cb66e3d01761861b8f1cacaaddf41"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Carport back wall | sill wall",
+      "Carport back wall | wall",
+      "Carport back wall | wall.001",
+      "Carport back wall | wall.002",
+      "Carport back wall | wall.003",
+      "Carport left front column",
+      "Carport left front pier | wall",
+      "Carport right front column",
+      "Entrance door wall | wall.001",
+      "GF left exterior | sill wall",
+      "GF left exterior | sill wall.001",
+      "GF left exterior | wall",
+      "GF left exterior | wall.001",
+      "GF left exterior | wall.002",
+      "GF right exterior | wall",
+      "Ground floor finish",
+      "Ground slab | footprint A-1",
+      "Living room nib",
+      "Porch return | wall",
+      "Rear left nib",
+      "Rear wall | sill wall",
+      "Rear wall | sill wall.001",
+      "Rear wall | wall",
+      "Rear wall | wall.001",
+      "SCALE_REF_1m_cube",
+      "Tour | Shower control"
+    ],
+    "geometry_names": [
+      "Carport back wall | sill wall",
+      "Carport back wall | wall",
+      "Carport back wall | wall.001",
+      "Carport back wall | wall.002",
+      "Carport back wall | wall.003",
+      "Carport left front column",
+      "Carport left front pier | wall",
+      "Carport right front column",
+      "Entrance door wall | wall.001",
+      "GF left exterior | sill wall",
+      "GF left exterior | sill wall.001",
+      "GF left exterior | wall",
+      "GF left exterior | wall.001",
+      "GF left exterior | wall.002",
+      "GF right exterior | wall",
+      "Ground floor finish",
+      "Ground slab | footprint A-1",
+      "Living room nib",
+      "Porch return | wall",
+      "Rear left nib",
+      "Rear wall | sill wall",
+      "Rear wall | sill wall.001",
+      "Rear wall | wall",
+      "Rear wall | wall.001",
+      "SCALE_REF_1m_cube",
+      "Tour | Shower control"
+    ],
+    "scale_reference_extent_cm": [
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "status": "passed"
+}

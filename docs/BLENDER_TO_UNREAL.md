@@ -1,6 +1,6 @@
 # Blender → Unreal Engine 5 setup and update guide
 
-Status: first import proven on UE 5.8.4 (2026-11-01, powder room); reimport not yet demonstrated. Checked against Epic documentation on 2026-10-30. Check the exact installed release before following version-dependent menus.
+Status: powder-room import and reimport proven on UE 5.8.4 (S03); the whole house imported and checked (S08, 2026-11-02); a full-house edit reimport is S09. Checked against Epic documentation on 2026-10-30. Check the exact installed release before following version-dependent menus.
 
 ## Ownership
 
@@ -38,6 +38,17 @@ Blender is the architecture master. Unreal holds final presentation materials, l
    6. Don't move imported actors in Unreal. One moved there keeps its Unreal position, and a Blender move of it is ignored (S07b).
    7. Quit Unreal and run `python3 scripts/archive_unreal.py` (D013).
    - **Test edits:** never edit the master for a reimport test. `scripts/make_test_revision.py` saves a copy with objects moved under `work/`, to export with `run_fbx_export.py --model <copy> --record <test record>`. That export also overwrites the spec's FBX. Afterwards, re-export from the master without `--record`, check that `export-record.json` matches the FBX, reimport, and delete the copy.
+   **Full-house procedure (S08, D021; evidence in `exports/house-v3.1/`):**
+   1. Export every group: `python3 scripts/run_house_export.py`. It reads `exports/house-v3.1/groups.json`, runs `run_fbx_export.py` for each group's spec (collections selected with `include_collections`, hidden objects skipped and listed), and checks the groups against each other (`export-summary.json`). `--only 04 07` exports some groups.
+   2. Open the project by its `.uproject` (UNREAL_PROJECT.md), then in the Output Log (Cmd):
+      - `py "<repo>/scripts/unreal/import_house.py" --player-start 70 -700 110` creates `L_House` and imports each group into its own always-loaded sub-level. A repeat run skips groups already imported.
+      - `py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json` sets collision and Nanite on every group's meshes. It also saves the levels that marks as unsaved (added after S08's runs, not yet run on a real change; `verify_house.py` catches a level left unsaved).
+      - `py "<repo>/scripts/unreal/verify_house.py" --output work/<name>.json` checks every mesh against its record, plus the house checks (slabs, datums, toilets, window counts) and that the house's levels are saved.
+      - `py "<repo>/scripts/unreal/house_screenshots.py"` writes plan pictures of the whole house and each floor to `work/s08-screenshots/`. Without bounce light, the ground floor is partly lost in shadow.
+   3. After a Blender change: re-export the affected groups (`--only`), then with `L_House` open run `py "<repo>/scripts/unreal/import_house.py" --reimport --only <ids>`, the rules and the check. The reimport reads each group's FBX from the checkout the script is in, so it may differ from the path stored at import; the report records both. Only a no-change reimport of group 10 has been run (S08); S09 proves an edit.
+   4. Scripts save without a revision-control checkout, so no "Unable to Check Out" message appears (IMPORT-001). They stop if a level has unsaved changes; save them with `py unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, False)` if they are known changes.
+   5. Quit Unreal, then archive and prune from the checkout that holds the Unreal content (D013, D020).
+
 7. Select **Lumen** for Dynamic Global Illumination and Reflection Method under Project Settings → Rendering. Software Lumen needs mesh distance fields; enable/restart as required. Start with software ray tracing on the baseline M4 Mac. Epic currently lists 16 GB minimum/32 GB+ recommended memory, software Lumen on Apple Silicon, and experimental hardware RT support. Its published Path Tracer setup lists Windows/DirectX 12; do not build the Mac workflow around assumed Path Tracer parity. [Lumen setup](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine), [Path Tracer requirements](https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine).
 8. Set up sun/sky and real light-fixture positions, then controlled exposure. Use actual site orientation only when confirmed. Keep walls, floors and ceilings modular; Epic recommends walls at least 10 cm thick to reduce software Lumen light leaks. Do not distort source dimensions to conceal an import/lighting problem. [Lumen technical guidance](https://dev.epicgames.com/documentation/unreal-engine/lumen-technical-details-in-unreal-engine).
 9. Add collision that leaves doors clear and stairs traversable. Place Player Start at the entry; tune eye height, walking speed and character collision to the actual openings. Test every room with Play, WASD and mouse look. Keep architecture scale fixed when correcting movement problems.

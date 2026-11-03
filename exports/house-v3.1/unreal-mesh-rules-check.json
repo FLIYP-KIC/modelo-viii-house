@@ -1,0 +1,5033 @@
+{
+ "run_at_utc": "2026-11-03T02:02:30+00:00",
+ "mode": "check",
+ "content": [
+  "/Game/House/Architecture/01_GF_Shell",
+  "/Game/House/Architecture/02_UF_Shell",
+  "/Game/House/Architecture/03_Roof",
+  "/Game/House/Architecture/04_GF_Openings",
+  "/Game/House/Architecture/05_UF_Openings",
+  "/Game/House/Architecture/06_GF_Partitions",
+  "/Game/House/Architecture/07_UF_Partitions",
+  "/Game/House/Architecture/08_Stairs",
+  "/Game/House/Fixtures/09_Fixtures",
+  "/Game/House/Architecture/10_Porch_Steps",
+  "/Game/House/Fixtures/12_Lighting_Fixtures",
+  "/Game/House/Fixtures/13_Plumbing",
+  "/Game/House/Fixtures/14_Electrical_Devices",
+  "/Game/House/Fixtures/15_Mechanical"
+ ],
+ "level": "/Game/House/Maps/L_House",
+ "applied": {},
+ "meshes": {
+  "/Game/House/Architecture/01_GF_Shell/Carport_back_wall___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_back_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_back_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_back_wall___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_back_wall___wall_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_left_front_column": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_left_front_pier___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Carport_right_front_column": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Entrance_door_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_left_exterior___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_left_exterior___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_left_exterior___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_left_exterior___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_left_exterior___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/GF_right_exterior___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Ground_floor_finish": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Ground_slab___footprint_A-1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Living_room_nib": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Porch_return___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Rear_left_nib": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Rear_wall___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Rear_wall___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Rear_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Rear_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/SCALE_REF_1m_cube": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/01_GF_Shell/Tour___Shower_control": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/Porch_canopy___A-2_low_roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_front___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_left_return___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_left_return___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_left_return___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_left_return___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bathroom_left_return___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bedroom_front___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_bedroom_front___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_left_rear_side___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_left_rear_side___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_left_rear_side___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_left_rear_side___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_left_rear_side___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_porch_bay_front___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_porch_bay_front___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_rear_wall___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_rear_wall___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_rear_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_rear_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_rear_wall___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___head_wall_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___sill_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___sill_wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___sill_wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___sill_wall_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___sill_wall_004": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall_004": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/UF_right_side___wall_005": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/Upper_floor_finish": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/02_UF_Shell/Upper_floor_slab___6_in": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Carport_white_fascia": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Entry_bay_roof_cap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Facade_return_right": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_finish___drainage_falls_simplified": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet_004": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_parapet_005": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Roof_slab___5_in_nominal": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/Tall_front_facade___top_19_ft_6_in": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/White_frame_left_return": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/White_frame_lower_fascia": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/03_Roof/White_frame_upper_fascia": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_1___main_entrance___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___glass_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___glass_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___handle_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___handle_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___handle_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___mullion_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___mullion_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_2___rear_four-panel_glazing___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_3___carport_entrance___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Door_4___storage_sliding___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___glass_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___glass_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___mullion_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___fixed-light_divider": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___fixed-light_divider": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___glass_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___glass_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___mullion_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___jamb_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___jamb_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___rail_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___rail_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Kitchen_sink_low_return___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Kitchen_stair_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Powder_room_left___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Powder_room_rear___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Powder_room_right___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Under-stair_closet_left___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Under-stair_closet_rear___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/06_GF_Partitions/Under-stair_closet_side___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bathroom_stair_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bathroom_toilet_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_1_closet_left___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_2_closet_back___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_2_closet_back___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_2_closet_right___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_3_hall_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_3_rear_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_3_wardrobe_back___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_3_wardrobe_left___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Bedroom_central_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___glass_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___glass_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___handle_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___handle_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___handle_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___mullion_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___mullion_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_8___bedroom_1___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___glass": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___glass_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___handle_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___mullion": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Closet_9___linen___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_1___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_2_closet___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Bedroom_3_wardrobe___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Laundry___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bath___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_bedroom___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_wardrobe___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Master_WC___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___door_leaf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___handle": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___jamb": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___jamb_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Interior_door___Shared_bath___rail_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Laundry_and_bath_corridor_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Laundry_bathroom_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Laundry_rear___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bathroom_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bathroom_WC_wall___jamb_return": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bathroom_WC_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bedroom_north_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bedroom_north_partition___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_bedroom_north_partition___wall_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_closet_left_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_closet_rear_partition___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_closet_rear_partition___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_shower_glass_base___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_004": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_005": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_006": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_007": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_008": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_baluster_009": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_guard_top_rail": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_3": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_4": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_5": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_6": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_7": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_turn_landing": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_10": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_11": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_12": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_13": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_14": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_15": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_8": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_9": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Dryer": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Fridge": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_lavatory_v2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_lavatory_v2___faucet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_lavatory_v2___waste_trap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___bowl": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___connector": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___flush_button": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___open_seat": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___tank": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___tank_lid": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/GF_powder_toilet_v2___water_surface": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash___right_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash___sink_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_bulkhead___right_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_bulkhead___sink_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_bulkhead___tall_cabinet_and_refrigerator": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_island": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_island_stone_top": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_right_base": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_right_base_stone_top": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_base": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_base_stone_top": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___faucet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_tall_cabinet___appliance_housing": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinet___over_refrigerator": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___right_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___sink_wall": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_circular_door": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_circular_door_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___base": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___rim": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___tap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___tub": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Laundry_wire_shelf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Master_shower_floor": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Master_shower_screen": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_bidet_v2___ceramic": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_bidet_v2___tap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___bowl": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___connector": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___flush_button": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___open_seat": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___tank": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___tank_lid": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_toilet_v2___water_surface": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___basin_1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___basin_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___cabinet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___tap_1": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___tap_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___worktop": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Shared_shower_floor": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Shared_shower_screen": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": false,
+   "translucent": true,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_bath_mirror": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___bowl": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___connector": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___flush_button": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___open_seat": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___tank": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___tank_lid": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_toilet_v2___water_surface": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_vanity_v2___basin": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_vanity_v2___cabinet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_vanity_v2___tap": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/UF_shared_vanity_v2___top": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_001": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_002": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_003": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_004": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_005": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_006": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_007": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_008": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_009": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_010": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_011": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/09_Fixtures/Washing_machine": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/10_Porch_Steps/Porch_lower_step": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Architecture/10_Porch_Steps/Porch_upper_step": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-024___ceiling_light_fixture___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-025___ceiling_light_fixture___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-026___ceiling_light_fixture___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-027___ceiling_light_fixture___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-028___ceiling_light_fixture___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-029___ceiling_light_fixture___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-030___wall_light_fixture__sconce____Stair__17_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-031___ceiling_light_fixture___Storage_closet__8_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-032___ceiling_light_fixture___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-033___wall_light_fixture__sconce____Half_bath__6_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-034___ceiling_light_fixture___Porch__1_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-035___ceiling_light_fixture___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-036___ceiling_light_fixture___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-037___wall_light_fixture__sconce____Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-076___ceiling_light_fixture___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-077___ceiling_light_fixture___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-078___ceiling_light_fixture___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-079___ceiling_light_fixture___Walk-in_closet__13___bedroom_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-080___ceiling_light_fixture___Hall__18_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-081___wall_light_fixture__sconce____Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-082___ceiling_light_fixture___Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-083___ceiling_light_fixture___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-084___wall_light_fixture__sconce____Stair__17_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-085___ceiling_light_fixture___Hall__18_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-086___ceiling_light_fixture___Master_walk-in_closet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-087___wall_light_fixture__sconce____Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-088___ceiling_light_fixture___Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-089___ceiling_light_fixture___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/12_Lighting_Fixtures/E1-090___ceiling_light_fixture___Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-001___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-002___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-003___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-004___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-005___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-006___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-007___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-008___splash_block_18_x_18_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-009___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-010___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-011___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-012___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-013___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-014___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-015___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-016___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/A2-017___roof_drain___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-001___ball_valve_in_box__3_4_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-002___cleanout_flush_with_floor_or_grade__3_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-003___cleanout_flush_with_floor_or_grade__3_in___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-004___cleanout_flush_with_wall__2_in___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-005___cleanout_flush_with_wall__2_in___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-006___cleanout_flush_with_wall__2_in___Half_bath__6_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-007___hose_bib___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-008___hose_bib___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-009___roof_vent_pipe__2_in___Stair__17_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-010___roof_vent_pipe__2_in___Half_bath__6_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-011___water_meter___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-012___cleanout_flush_with_wall__2_in___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-013___cleanout_flush_with_wall__2_in___Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-014___cleanout_flush_with_wall__2_in___Walk-in_closet__13___bedroom_3": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-015___solar_water_heater_cold-water_stub___Closet__19_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-016___roof_vent_pipe__2_in___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-017___roof_vent_pipe__2_in___Walk-in_closet__13___bedroom_3": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/P1-018___water_heater_P-8___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/13_Plumbing/SOL-01___solar_water_heater__proposed__RFI-010____Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-001___carport_motor_control_junction_box___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-002___carport_motor_junction_box___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-003___duplex_receptacle___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-004___duplex_receptacle___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-005___duplex_receptacle___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-006___duplex_receptacle___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-007___duplex_receptacle___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-008___duplex_receptacle___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-009___duplex_receptacle___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-010___duplex_receptacle___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-011___duplex_receptacle___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-012___duplex_receptacle___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-013___duplex_receptacle___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-014___duplex_receptacle___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-015___duplex_receptacle___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-016___duplex_receptacle___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-017___duplex_receptacle___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-018___duplex_receptacle___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-019___duplex_receptacle___Storage_closet__8_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-020___duplex_receptacle___Half_bath__6_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-021___duplex_receptacle___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-022___duplex_receptacle___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-023___kitchen_hood_junction_box___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-038___load_centre__PA___200_A__40_spaces___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-039___meter_socket_with_main_breaker___Exterior": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-040___range_outlet__50_A___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-041___service_junction_box___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-042___service_junction_box___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-043___switch___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-044___switch___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-045___switch___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-046___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-047___switch___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-048___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-049___switch___Kitchen__5_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-050___switch___Stair__17_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-051___switch___Half_bath__6_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-052___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-053___switch___Storage_closet__8_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-054___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-055___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-056___switch___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-057___switch___Carport__7_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-058___dryer_outlet___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-059___duplex_receptacle___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-060___duplex_receptacle___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-061___duplex_receptacle___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-062___duplex_receptacle___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-063___duplex_receptacle___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-064___duplex_receptacle___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-065___duplex_receptacle___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-066___duplex_receptacle___Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-067___duplex_receptacle___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-068___duplex_receptacle___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-069___duplex_receptacle___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-070___duplex_receptacle___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-071___duplex_receptacle___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-072___duplex_receptacle___Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-073___duplex_receptacle___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-074___duplex_receptacle___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-075___duplex_receptacle___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-091___switch___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-092___switch___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-093___switch___Walk-in_closet__13___bedroom_2": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-094___switch___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-095___switch___Hall__18_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-096___switch___Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-097___switch___Bathroom__15_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-098___switch___Stair__17_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-099___switch___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-100___switch___Hall__18_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-101___switch___Master_walk-in_closet": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-102___switch___Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-103___switch___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-104___switch___Master_bathroom__16_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E1-105___water_heater_outlet__30_A___Laundry__14_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-001___low-voltage_outlet___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-002___low-voltage_outlet___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-003___low-voltage_outlet___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-004___low-voltage_outlet___Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-005___smoke_detector__interconnected____Living_room__2_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-006___low-voltage_outlet___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-007___low-voltage_outlet___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-008___low-voltage_outlet___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-009___low-voltage_outlet___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-010___low-voltage_outlet___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-011___low-voltage_outlet___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-012___low-voltage_outlet___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-013___low-voltage_outlet___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-014___smoke_detector__interconnected____Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-015___smoke_detector__interconnected____Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-016___smoke_detector__interconnected____Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/14_Electrical_Devices/E2-017___smoke_detector__interconnected____Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-001___A_C_wall-mounted_air_handler___Family_room__4_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-002___A_C_wall-mounted_air_handler___Dining_room__3_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-003___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-004___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-005___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-006___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-007___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-008___A_C_condensing_unit___Roof": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-009___A_C_wall-mounted_air_handler___Bedroom_2__10_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-010___A_C_wall-mounted_air_handler___Bedroom_1__9_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-011___A_C_wall-mounted_air_handler___Bedroom_3__11_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "/Game/House/Fixtures/15_Mechanical/M1-012___A_C_wall-mounted_air_handler___Master_bedroom__12_": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  }
+ },
+ "meshes_breaking_a_rule": []
+}

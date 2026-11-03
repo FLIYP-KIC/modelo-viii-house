@@ -2,8 +2,9 @@
 
 Run inside the Unreal Editor (Output Log, Cmd box):
 
-    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name>            apply (idempotent)
-    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> --check    read only
+    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>]            apply (idempotent)
+    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>] --check    read only
+    py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json [--check]          every group's folder (S08)
 
 Rules:
 - every static mesh under --content: exact-shape collision ("Use Complex Collision As Simple"), so walls and
@@ -13,11 +14,15 @@ Rules:
   water if the blend mode cannot be read): Nanite off, because Nanite does not render translucent materials;
 - meshes named "... door leaf": collision off by default, because the model's doors are closed (D019,
   provisional). This is set on the mesh, not the actor: imported actors use their mesh's default collision
-  (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03).
+  (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03). The same door's
+  "... handle" meshes get no collision too, or they would stand alone in the opening (S08); glass doors, which have
+  no "door leaf" mesh, keep their collision.
 
 Run it again after every reimport: meshes a reimport adds arrive with the pipeline's defaults. Applying saves only
-the meshes it changes. Both modes write work/unreal-mesh-rules-<apply|check>-<content folder>-<UTC>.json with
-every mesh's collision complexity, door-leaf collision and Nanite state; --check reports meshes that break a rule.
+the meshes it changes, and the levels those changes marked as unsaved (S08). Both modes write
+work/unreal-mesh-rules-<apply|check>-<content folder>-<UTC>.json with every mesh's collision complexity, door-rule
+collision and Nanite state; --check reports meshes that break a rule.
+With several folders the report is named after the first, with "-and-<n>-more".
 """
 
 import argparse
@@ -30,7 +35,8 @@ import unreal
 
 REPO = Path(__file__).resolve().parents[2]
 TRANSLUCENT_WORDS = ("glass", "water")
-NO_COLLISION_WORDS = ("door leaf",)
+DOOR_LEAF = "door_leaf"
+HANDLE = "handle"
 meshes_sub = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
 assets_lib = unreal.EditorAssetLibrary
 
@@ -39,6 +45,14 @@ def static_meshes(content):
     for path in assets_lib.list_assets(content, recursive=True, include_folder=False):
         if str(assets_lib.find_asset_data(path).asset_class_path.asset_name) == "StaticMesh":
             yield assets_lib.load_asset(path)
+
+
+def no_collision_names(meshes):
+    """Door leaves, and the handles of those same doors: 'Door_7___powder_room___door_leaf' and
+    'Door_7___powder_room___handle' (or '..._handle_001')."""
+    names = [m.get_name() for m in meshes]
+    doors = {n.lower().split(DOOR_LEAF)[0] for n in names if DOOR_LEAF in n.lower()}
+    return {n for n in names if DOOR_LEAF in n.lower() or any(n.lower().startswith(door + HANDLE) for door in doors)}
 
 
 def translucent_blend(material):
@@ -67,18 +81,14 @@ def is_translucent(mesh):
     return False
 
 
-def wants_no_collision(mesh):
-    return any(word in mesh.get_name().lower().replace("_", " ") for word in NO_COLLISION_WORDS)
-
-
-def state(mesh):
+def state(mesh, no_collision):
     body = mesh.get_editor_property("body_setup")
     complexity = meshes_sub.get_collision_complexity(mesh)
     enabled = body.get_editor_property("default_instance").get_editor_property("collision_enabled")
     return {"collision_complexity": getattr(complexity, "name", str(complexity)),
             "default_collision": getattr(enabled, "name", str(enabled)),
             "nanite": bool(meshes_sub.get_nanite_settings(mesh).get_editor_property("enabled")),
-            "translucent": is_translucent(mesh), "door_leaf": wants_no_collision(mesh)}
+            "translucent": is_translucent(mesh), "no_collision_by_rule": mesh.get_name() in no_collision}
 
 
 def breaks(row):
@@ -87,12 +97,12 @@ def breaks(row):
         problems.append("collision not complex-as-simple")
     if row["translucent"] and row["nanite"]:
         problems.append("translucent with Nanite on")
-    if row["door_leaf"] and row["default_collision"] != "NO_COLLISION":
-        problems.append("door leaf with collision")
+    if row["no_collision_by_rule"] and row["default_collision"] != "NO_COLLISION":
+        problems.append("door leaf or its handle with collision")
     return problems
 
 
-def apply_rules(mesh):
+def apply_rules(mesh, wants_no_collision):
     """set_editor_property sends the editor's change notifications, which rebuild the body setup's physics data;
     the StaticMeshEditorSubsystem setter rebuilds the mesh after a Nanite change. Returns the rules applied."""
     applied = []
@@ -100,7 +110,7 @@ def apply_rules(mesh):
     if body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE:
         body.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)
         applied.append("complex_as_simple")
-    if wants_no_collision(mesh):
+    if wants_no_collision:
         instance = body.get_editor_property("default_instance")
         if instance.get_editor_property("collision_enabled") != unreal.CollisionEnabled.NO_COLLISION:
             instance.set_editor_property("collision_profile_name", "NoCollision")
@@ -119,29 +129,52 @@ def apply_rules(mesh):
 
 def main():
     parser = argparse.ArgumentParser(prog="apply_mesh_rules.py")
-    parser.add_argument("--content", required=True)
+    parser.add_argument("--content", nargs="+", default=[])
+    parser.add_argument("--groups", help="a house groups.json under exports/: every group's content folder")
     parser.add_argument("--check", action="store_true", help="report only; change nothing")
     args = parser.parse_args(sys.argv[1:])
-    if not args.content.startswith("/Game/"):
-        raise RuntimeError("--content must be a folder under /Game/")
+    folders = list(args.content)
+    if args.groups:
+        groups = (REPO / args.groups).resolve()
+        if not groups.is_relative_to(REPO / "exports") or not groups.is_file():
+            raise RuntimeError("--groups must name an existing JSON file under exports/")
+        folders += [g["content"] for g in json.loads(groups.read_text(encoding="utf-8"))["groups"]]
+    if not folders or not all(f.startswith("/Game/") for f in folders):
+        raise RuntimeError("give --content folders under /Game/, or --groups")
+    dirty_before = {p.get_name() for p in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages()}
     applied, meshes = {}, {}
-    for mesh in static_meshes(args.content):
+    for content in folders:
+        found = list(static_meshes(content))
+        no_collision = no_collision_names(found)
+        for mesh in found:
+            name = f"{content.rstrip('/')}/{mesh.get_name()}" if len(folders) > 1 else mesh.get_name()
+            if not args.check:
+                applied[name] = apply_rules(mesh, mesh.get_name() in no_collision)
+            meshes[name] = row = state(mesh, no_collision)
+            row["breaks"] = breaks(row)
         if not args.check:
-            applied[mesh.get_name()] = apply_rules(mesh)
-        meshes[mesh.get_name()] = row = state(mesh)
-        row["breaks"] = breaks(row)
+            assets_lib.save_directory(content, only_if_is_dirty=True, recursive=True)  # also meshes left dirty by an interrupted run
+    saved_levels = []
     if not args.check:
-        assets_lib.save_directory(args.content, only_if_is_dirty=True, recursive=True)  # also meshes left dirty by an interrupted run
+        # Changing a mesh's collision or Nanite marks the levels that use it as changed (S08). Save those, and only
+        # those, without a revision-control checkout (IMPORT-001); levels with earlier unsaved changes are left alone.
+        caused = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages() if p.get_name() not in dirty_before]
+        if caused and not unreal.EditorLoadingAndSavingUtils.save_packages(caused, False):
+            raise RuntimeError(f"could not save {[p.get_name() for p in caused]}")
+        saved_levels = sorted(p.get_name() for p in caused)
     mode = "check" if args.check else "apply"
-    report = {"run_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "mode": mode, "content": args.content,
+    report = {"run_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "mode": mode,
+              "content": folders[0] if len(folders) == 1 else folders,
               "level": unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_path_name().split(".")[0],
-              "applied": {k: v for k, v in applied.items() if v}, "meshes": meshes,
+              "applied": {k: v for k, v in applied.items() if v}, "levels_saved": saved_levels, "meshes": meshes,
               "meshes_breaking_a_rule": sorted(name for name, row in meshes.items() if row["breaks"])}
     stamp = report["run_at_utc"].replace(":", "").replace("-", "").replace("+0000", "Z")
-    output = REPO / "work" / f"unreal-mesh-rules-{mode}-{args.content.rstrip('/').split('/')[-1]}-{stamp}.json"
+    label = folders[0].rstrip("/").split("/")[-1] + (f"-and-{len(folders) - 1}-more" if len(folders) > 1 else "")
+    output = REPO / "work" / f"unreal-mesh-rules-{mode}-{label}-{stamp}.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, indent=1) + "\n")
-    unreal.log(f"apply_mesh_rules ({mode}): {len(meshes)} meshes, {sum(len(v) for v in applied.values())} rule changes, "
+    unreal.log(f"apply_mesh_rules ({mode}): {len(meshes)} meshes in {len(folders)} folders, "
+               f"{sum(len(v) for v in applied.values())} rule changes, "
                f"{len(report['meshes_breaking_a_rule'])} breaking a rule; report {output}")
 
 

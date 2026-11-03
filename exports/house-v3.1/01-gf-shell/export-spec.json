@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "house-v3.1-01-gf-shell",
+  "purpose": "Plan S08 full-house import, group 01: 01 Ground floor - slab and exterior walls",
+  "drawing_reference": "A-1 ground floor plan (PDF 2); A-3/A-4 elevations and sections",
+  "include_collections": [
+    "01 Ground floor - slab and exterior walls"
+  ],
+  "exclude_names": [],
+  "skip_hidden": true,
+  "scale_reference": {
+    "name": "SCALE_REF_1m_cube",
+    "min_corner_m": [
+      -2.0,
+      6.0,
+      0.0
+    ],
+    "size_m": 1.0
+  },
+  "stable_mesh_names": true,
+  "output_fbx": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+  "output_record": "exports/house-v3.1/01-gf-shell/export-record.json",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  }
+}

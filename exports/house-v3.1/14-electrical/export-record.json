@@ -1,0 +1,2382 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-14-electrical",
+  "exported_at_utc": "2026-11-03T01:53:39+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/14-electrical/export-spec.json",
+  "drawing_reference": "E-1\u2026E-3 power and low-voltage plans (positions per E-x, \u00b15 cm)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 93
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 93,
+      "expected": 93
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 93,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 93,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "E1-001 | carport motor control junction box | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-001 | carport motor control junction box | Carport (7)",
+      "bounds_m": [
+        [
+          3.239,
+          6.076,
+          1.159
+        ],
+        [
+          3.359,
+          6.096,
+          1.279
+        ]
+      ]
+    },
+    {
+      "name": "E1-002 | carport motor junction box | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-002 | carport motor junction box | Carport (7)",
+      "bounds_m": [
+        [
+          4.432,
+          3.599,
+          2.4184
+        ],
+        [
+          4.552,
+          3.719,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-003 | duplex receptacle | Exterior",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-003 | duplex receptacle | Exterior",
+      "bounds_m": [
+        [
+          5.499,
+          15.138399,
+          0.3485
+        ],
+        [
+          5.569,
+          15.150398,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-004 | duplex receptacle | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-004 | duplex receptacle | Family room (4)",
+      "bounds_m": [
+        [
+          5.499,
+          14.974001,
+          0.3485
+        ],
+        [
+          5.569,
+          14.986,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-005 | duplex receptacle | Dining room (3)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-005 | duplex receptacle | Dining room (3)",
+      "bounds_m": [
+        [
+          0.1524,
+          14.42,
+          0.3485
+        ],
+        [
+          0.1644,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-006 | duplex receptacle | Dining room (3)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-006 | duplex receptacle | Dining room (3)",
+      "bounds_m": [
+        [
+          3.3916,
+          14.42,
+          0.3485
+        ],
+        [
+          3.4036,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-007 | duplex receptacle | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-007 | duplex receptacle | Family room (4)",
+      "bounds_m": [
+        [
+          3.556,
+          14.42,
+          0.3485
+        ],
+        [
+          3.568,
+          14.49,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-008 | duplex receptacle | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-008 | duplex receptacle | Family room (4)",
+      "bounds_m": [
+        [
+          7.5064,
+          13.248,
+          0.3485
+        ],
+        [
+          7.5184,
+          13.318,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-009 | duplex receptacle | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-009 | duplex receptacle | Kitchen (5)",
+      "bounds_m": [
+        [
+          7.5064,
+          11.118,
+          1.0095
+        ],
+        [
+          7.5184,
+          11.188,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-010 | duplex receptacle | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-010 | duplex receptacle | Living room (2)",
+      "bounds_m": [
+        [
+          0.1524,
+          10.771999,
+          0.3485
+        ],
+        [
+          0.1644,
+          10.841999,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-011 | duplex receptacle | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-011 | duplex receptacle | Kitchen (5)",
+      "bounds_m": [
+        [
+          7.5064,
+          10.024,
+          1.0095
+        ],
+        [
+          7.5184,
+          10.094,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-012 | duplex receptacle | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-012 | duplex receptacle | Living room (2)",
+      "bounds_m": [
+        [
+          3.3916,
+          8.954,
+          0.3485
+        ],
+        [
+          3.4036,
+          9.024,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-013 | duplex receptacle | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-013 | duplex receptacle | Kitchen (5)",
+      "bounds_m": [
+        [
+          4.89,
+          8.8,
+          1.0095
+        ],
+        [
+          4.96,
+          8.811999,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-014 | duplex receptacle | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-014 | duplex receptacle | Kitchen (5)",
+      "bounds_m": [
+        [
+          6.72,
+          8.8,
+          1.0095
+        ],
+        [
+          6.79,
+          8.811999,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-015 | duplex receptacle | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-015 | duplex receptacle | Kitchen (5)",
+      "bounds_m": [
+        [
+          5.66,
+          8.8,
+          1.0095
+        ],
+        [
+          5.73,
+          8.811999,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-016 | duplex receptacle | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-016 | duplex receptacle | Living room (2)",
+      "bounds_m": [
+        [
+          2.64,
+          7.7216,
+          0.3485
+        ],
+        [
+          2.71,
+          7.7336,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-017 | duplex receptacle | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-017 | duplex receptacle | Living room (2)",
+      "bounds_m": [
+        [
+          0.1524,
+          7.332,
+          0.3485
+        ],
+        [
+          0.1644,
+          7.402,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-018 | duplex receptacle | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-018 | duplex receptacle | Living room (2)",
+      "bounds_m": [
+        [
+          1.865568,
+          6.95,
+          0.3485
+        ],
+        [
+          1.877568,
+          7.02,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-019 | duplex receptacle | Storage closet (8)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-019 | duplex receptacle | Storage closet (8)",
+      "bounds_m": [
+        [
+          5.897,
+          6.5534,
+          0.3485
+        ],
+        [
+          5.967,
+          6.5654,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-020 | duplex receptacle | Half bath (6)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-020 | duplex receptacle | Half bath (6)",
+      "bounds_m": [
+        [
+          3.3916,
+          6.596,
+          1.0095
+        ],
+        [
+          3.4036,
+          6.666,
+          1.1245
+        ]
+      ]
+    },
+    {
+      "name": "E1-021 | duplex receptacle | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-021 | duplex receptacle | Carport (7)",
+      "bounds_m": [
+        [
+          1.420368,
+          5.148,
+          0.3485
+        ],
+        [
+          1.432368,
+          5.218,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-022 | duplex receptacle | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-022 | duplex receptacle | Carport (7)",
+      "bounds_m": [
+        [
+          7.5064,
+          3.292,
+          0.3485
+        ],
+        [
+          7.5184,
+          3.362,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E1-023 | kitchen hood junction box | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-023 | kitchen hood junction box | Kitchen (5)",
+      "bounds_m": [
+        [
+          5.005,
+          10.658,
+          2.4184
+        ],
+        [
+          5.125,
+          10.778001,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
+      "bounds_m": [
+        [
+          3.556,
+          8.929999,
+          1.149
+        ],
+        [
+          3.656,
+          9.29,
+          1.899
+        ]
+      ]
+    },
+    {
+      "name": "E1-039 | meter socket with main breaker | Exterior",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "E1-039 | meter socket with main breaker | Exterior",
+      "bounds_m": [
+        [
+          1.147968,
+          0.658,
+          1.334
+        ],
+        [
+          1.267968,
+          0.938,
+          1.714
+        ]
+      ]
+    },
+    {
+      "name": "E1-040 | range outlet, 50 A | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-040 | range outlet, 50 A | Kitchen (5)",
+      "bounds_m": [
+        [
+          5.015,
+          10.889,
+          0.25
+        ],
+        [
+          5.115,
+          10.989,
+          0.35
+        ]
+      ]
+    },
+    {
+      "name": "E1-041 | service junction box | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-041 | service junction box | Carport (7)",
+      "bounds_m": [
+        [
+          1.207968,
+          0.357,
+          0.225
+        ],
+        [
+          1.267968,
+          0.507,
+          0.375
+        ]
+      ]
+    },
+    {
+      "name": "E1-042 | service junction box | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-042 | service junction box | Carport (7)",
+      "bounds_m": [
+        [
+          1.207968,
+          0.036,
+          0.225
+        ],
+        [
+          1.267968,
+          0.186,
+          0.375
+        ]
+      ]
+    },
+    {
+      "name": "E1-043 | switch | Dining room (3)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-043 | switch | Dining room (3)",
+      "bounds_m": [
+        [
+          3.3916,
+          14.083,
+          1.1615
+        ],
+        [
+          3.4036,
+          14.153,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-044 | switch | Dining room (3)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-044 | switch | Dining room (3)",
+      "bounds_m": [
+        [
+          3.3916,
+          14.163,
+          1.1615
+        ],
+        [
+          3.4036,
+          14.233,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-045 | switch | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-045 | switch | Family room (4)",
+      "bounds_m": [
+        [
+          3.556,
+          14.123,
+          1.1615
+        ],
+        [
+          3.568,
+          14.193,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-046 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-046 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          3.556,
+          9.399,
+          1.1615
+        ],
+        [
+          3.568,
+          9.469,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-047 | switch | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-047 | switch | Kitchen (5)",
+      "bounds_m": [
+        [
+          4.57,
+          9.246,
+          1.1615
+        ],
+        [
+          4.582,
+          9.316,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-048 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-048 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          3.3916,
+          9.195,
+          1.1615
+        ],
+        [
+          3.4036,
+          9.264999,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-049 | switch | Kitchen (5)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-049 | switch | Kitchen (5)",
+      "bounds_m": [
+        [
+          5.091,
+          8.8,
+          1.1615
+        ],
+        [
+          5.161,
+          8.811999,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-050 | switch | Stair (17)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-050 | switch | Stair (17)",
+      "bounds_m": [
+        [
+          4.583,
+          8.624002,
+          1.1615
+        ],
+        [
+          4.653,
+          8.636001,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-051 | switch | Half bath (6)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-051 | switch | Half bath (6)",
+      "bounds_m": [
+        [
+          3.3916,
+          6.859,
+          1.1615
+        ],
+        [
+          3.4036,
+          6.929,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-052 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-052 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          3.556,
+          6.859,
+          1.1615
+        ],
+        [
+          3.568,
+          6.929,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-053 | switch | Storage closet (8)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-053 | switch | Storage closet (8)",
+      "bounds_m": [
+        [
+          5.65,
+          6.5534,
+          1.1615
+        ],
+        [
+          5.72,
+          6.5654,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-054 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-054 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          1.412184,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.482184,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-055 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-055 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          1.492184,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.562184,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-056 | switch | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-056 | switch | Living room (2)",
+      "bounds_m": [
+        [
+          1.594,
+          6.2484,
+          1.1615
+        ],
+        [
+          1.664,
+          6.2604,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-057 | switch | Carport (7)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-057 | switch | Carport (7)",
+      "bounds_m": [
+        [
+          3.465,
+          6.084,
+          1.1615
+        ],
+        [
+          3.535,
+          6.096,
+          1.2765
+        ]
+      ]
+    },
+    {
+      "name": "E1-058 | dryer outlet | Laundry (14)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-058 | dryer outlet | Laundry (14)",
+      "bounds_m": [
+        [
+          7.03,
+          10.387585,
+          3.6003
+        ],
+        [
+          7.14,
+          10.399584,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "name": "E1-059 | duplex receptacle | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-059 | duplex receptacle | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          1.742,
+          15.660817,
+          2.9393
+        ],
+        [
+          1.812,
+          15.672816,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-060 | duplex receptacle | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-060 | duplex receptacle | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          5.501,
+          15.660817,
+          2.9393
+        ],
+        [
+          5.571,
+          15.672816,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-061 | duplex receptacle | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-061 | duplex receptacle | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          3.3916,
+          14.178,
+          2.9393
+        ],
+        [
+          3.4036,
+          14.248,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-062 | duplex receptacle | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-062 | duplex receptacle | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          3.556,
+          14.115,
+          2.9393
+        ],
+        [
+          3.568,
+          14.184999,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-063 | duplex receptacle | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-063 | duplex receptacle | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          7.5064,
+          14.112,
+          2.9393
+        ],
+        [
+          7.5184,
+          14.181999,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-064 | duplex receptacle | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-064 | duplex receptacle | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          0.1524,
+          13.81,
+          2.9393
+        ],
+        [
+          0.1644,
+          13.88,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-065 | duplex receptacle | Laundry (14)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-065 | duplex receptacle | Laundry (14)",
+      "bounds_m": [
+        [
+          6.237,
+          10.387585,
+          3.6003
+        ],
+        [
+          6.307,
+          10.399584,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "name": "E1-066 | duplex receptacle | Bathroom (15)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-066 | duplex receptacle | Bathroom (15)",
+      "bounds_m": [
+        [
+          4.572,
+          9.923,
+          3.6003
+        ],
+        [
+          4.584,
+          9.993,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "name": "E1-067 | duplex receptacle | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-067 | duplex receptacle | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          1.336,
+          10.0464,
+          2.9393
+        ],
+        [
+          1.406,
+          10.058399,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-068 | duplex receptacle | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-068 | duplex receptacle | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          0.1524,
+          8.0025,
+          2.9393
+        ],
+        [
+          0.1644,
+          8.072499,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-069 | duplex receptacle | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-069 | duplex receptacle | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          3.3916,
+          8.043,
+          2.9393
+        ],
+        [
+          3.4036,
+          8.113,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-070 | duplex receptacle | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-070 | duplex receptacle | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          1.143,
+          6.096,
+          2.9393
+        ],
+        [
+          1.213,
+          6.108,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-071 | duplex receptacle | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-071 | duplex receptacle | Master bedroom (12)",
+      "bounds_m": [
+        [
+          6.263,
+          4.6858,
+          2.9393
+        ],
+        [
+          6.333,
+          4.6978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-072 | duplex receptacle | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-072 | duplex receptacle | Master bathroom (16)",
+      "bounds_m": [
+        [
+          1.793,
+          4.6108,
+          3.6003
+        ],
+        [
+          1.863,
+          4.6228,
+          3.7153
+        ]
+      ]
+    },
+    {
+      "name": "E1-073 | duplex receptacle | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-073 | duplex receptacle | Master bedroom (12)",
+      "bounds_m": [
+        [
+          7.5064,
+          2.988,
+          2.9393
+        ],
+        [
+          7.5184,
+          3.058,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-074 | duplex receptacle | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-074 | duplex receptacle | Master bedroom (12)",
+      "bounds_m": [
+        [
+          3.1496,
+          2.1,
+          2.9393
+        ],
+        [
+          3.1616,
+          2.17,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-075 | duplex receptacle | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-075 | duplex receptacle | Master bedroom (12)",
+      "bounds_m": [
+        [
+          5.095,
+          0.762,
+          2.9393
+        ],
+        [
+          5.165,
+          0.774,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E1-091 | switch | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-091 | switch | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          4.3568,
+          12.447001,
+          3.7523
+        ],
+        [
+          4.3688,
+          12.517,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-092 | switch | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-092 | switch | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          2.386,
+          12.015216,
+          3.7523
+        ],
+        [
+          2.456,
+          12.027215,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-093 | switch | Walk-in closet (13), bedroom 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-093 | switch | Walk-in closet (13), bedroom 2",
+      "bounds_m": [
+        [
+          0.879,
+          11.901616,
+          3.7523
+        ],
+        [
+          0.949,
+          11.913615,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-094 | switch | Laundry (14)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-094 | switch | Laundry (14)",
+      "bounds_m": [
+        [
+          4.572,
+          10.821,
+          3.7523
+        ],
+        [
+          4.584,
+          10.891,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-095 | switch | Hall (18)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-095 | switch | Hall (18)",
+      "bounds_m": [
+        [
+          3.556,
+          9.277201,
+          3.7523
+        ],
+        [
+          3.568,
+          9.3472,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-096 | switch | Bathroom (15)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-096 | switch | Bathroom (15)",
+      "bounds_m": [
+        [
+          4.572,
+          9.703,
+          3.7523
+        ],
+        [
+          4.584,
+          9.773,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-097 | switch | Bathroom (15)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-097 | switch | Bathroom (15)",
+      "bounds_m": [
+        [
+          5.8928,
+          9.703,
+          3.7523
+        ],
+        [
+          5.9048,
+          9.773,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-098 | switch | Stair (17)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-098 | switch | Stair (17)",
+      "bounds_m": [
+        [
+          4.572,
+          6.456784,
+          3.7523
+        ],
+        [
+          4.584,
+          6.526784,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-099 | switch | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-099 | switch | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          3.3916,
+          6.576,
+          3.7523
+        ],
+        [
+          3.4036,
+          6.646,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-100 | switch | Hall (18)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-100 | switch | Hall (18)",
+      "bounds_m": [
+        [
+          4.4584,
+          6.374384,
+          3.7523
+        ],
+        [
+          4.4704,
+          6.444384,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-101 | switch | Master walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-101 | switch | Master walk-in closet",
+      "bounds_m": [
+        [
+          5.485,
+          4.8502,
+          3.7523
+        ],
+        [
+          5.555,
+          4.8622,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-102 | switch | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-102 | switch | Master bathroom (16)",
+      "bounds_m": [
+        [
+          2.9344,
+          3.629,
+          3.7523
+        ],
+        [
+          2.9464,
+          3.699,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-103 | switch | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-103 | switch | Master bedroom (12)",
+      "bounds_m": [
+        [
+          3.1496,
+          3.629,
+          3.7523
+        ],
+        [
+          3.1616,
+          3.699,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-104 | switch | Master bathroom (16)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-104 | switch | Master bathroom (16)",
+      "bounds_m": [
+        [
+          2.19,
+          2.8836,
+          3.7523
+        ],
+        [
+          2.26,
+          2.8956,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "name": "E1-105 | water heater outlet, 30 A | Laundry (14)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E1-105 | water heater outlet, 30 A | Laundry (14)",
+      "bounds_m": [
+        [
+          5.272,
+          10.387585,
+          4.5143
+        ],
+        [
+          5.342,
+          10.399584,
+          4.6293
+        ]
+      ]
+    },
+    {
+      "name": "E2-001 | low-voltage outlet | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-001 | low-voltage outlet | Family room (4)",
+      "bounds_m": [
+        [
+          3.556,
+          14.533,
+          0.3485
+        ],
+        [
+          3.568,
+          14.603,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E2-002 | low-voltage outlet | Family room (4)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-002 | low-voltage outlet | Family room (4)",
+      "bounds_m": [
+        [
+          7.5064,
+          13.328,
+          0.3485
+        ],
+        [
+          7.5184,
+          13.398,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E2-003 | low-voltage outlet | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-003 | low-voltage outlet | Living room (2)",
+      "bounds_m": [
+        [
+          0.1524,
+          10.852,
+          0.3485
+        ],
+        [
+          0.1644,
+          10.922,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E2-004 | low-voltage outlet | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-004 | low-voltage outlet | Living room (2)",
+      "bounds_m": [
+        [
+          2.72,
+          7.7216,
+          0.3485
+        ],
+        [
+          2.79,
+          7.7336,
+          0.4635
+        ]
+      ]
+    },
+    {
+      "name": "E2-005 | smoke detector (interconnected) | Living room (2)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-005 | smoke detector (interconnected) | Living room (2)",
+      "bounds_m": [
+        [
+          3.687,
+          9.029,
+          2.4034
+        ],
+        [
+          3.817,
+          9.158999,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "name": "E2-006 | low-voltage outlet | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-006 | low-voltage outlet | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          0.1524,
+          14.189,
+          2.9393
+        ],
+        [
+          0.1644,
+          14.259,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-007 | low-voltage outlet | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-007 | low-voltage outlet | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          7.5064,
+          14.192,
+          2.9393
+        ],
+        [
+          7.5184,
+          14.262,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-008 | low-voltage outlet | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-008 | low-voltage outlet | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          3.3916,
+          13.908,
+          2.9393
+        ],
+        [
+          3.4036,
+          13.978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-009 | low-voltage outlet | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-009 | low-voltage outlet | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          3.556,
+          13.908,
+          2.9393
+        ],
+        [
+          3.568,
+          13.978,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-010 | low-voltage outlet | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-010 | low-voltage outlet | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          0.1524,
+          8.0825,
+          2.9393
+        ],
+        [
+          0.1644,
+          8.1525,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-011 | low-voltage outlet | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-011 | low-voltage outlet | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          3.3916,
+          7.903,
+          2.9393
+        ],
+        [
+          3.4036,
+          7.973,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-012 | low-voltage outlet | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-012 | low-voltage outlet | Master bedroom (12)",
+      "bounds_m": [
+        [
+          7.5064,
+          2.695,
+          2.9393
+        ],
+        [
+          7.5184,
+          2.765,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-013 | low-voltage outlet | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-013 | low-voltage outlet | Master bedroom (12)",
+      "bounds_m": [
+        [
+          3.1496,
+          2.249,
+          2.9393
+        ],
+        [
+          3.1616,
+          2.319,
+          3.0543
+        ]
+      ]
+    },
+    {
+      "name": "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+      "bounds_m": [
+        [
+          3.14,
+          14.39,
+          4.9942
+        ],
+        [
+          3.27,
+          14.52,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+      "bounds_m": [
+        [
+          3.685,
+          14.39,
+          4.9942
+        ],
+        [
+          3.815,
+          14.52,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+      "bounds_m": [
+        [
+          3.14,
+          7.022,
+          4.9942
+        ],
+        [
+          3.27,
+          7.152,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "name": "E2-017 | smoke detector (interconnected) | Master bedroom (12)",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "E2-017 | smoke detector (interconnected) | Master bedroom (12)",
+      "bounds_m": [
+        [
+          3.279,
+          3.212,
+          4.9942
+        ],
+        [
+          3.409,
+          3.342,
+          5.0292
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+    "bytes": 362716,
+    "sha256": "79973706f337553721c9034f5de1c175462976684c77a3b3ea4e03f6955a9ed9"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "E1-001 | carport motor control junction box | Carport (7)",
+      "E1-002 | carport motor junction box | Carport (7)",
+      "E1-003 | duplex receptacle | Exterior",
+      "E1-004 | duplex receptacle | Family room (4)",
+      "E1-005 | duplex receptacle | Dining room (3)",
+      "E1-006 | duplex receptacle | Dining room (3)",
+      "E1-007 | duplex receptacle | Family room (4)",
+      "E1-008 | duplex receptacle | Family room (4)",
+      "E1-009 | duplex receptacle | Kitchen (5)",
+      "E1-010 | duplex receptacle | Living room (2)",
+      "E1-011 | duplex receptacle | Kitchen (5)",
+      "E1-012 | duplex receptacle | Living room (2)",
+      "E1-013 | duplex receptacle | Kitchen (5)",
+      "E1-014 | duplex receptacle | Kitchen (5)",
+      "E1-015 | duplex receptacle | Kitchen (5)",
+      "E1-016 | duplex receptacle | Living room (2)",
+      "E1-017 | duplex receptacle | Living room (2)",
+      "E1-018 | duplex receptacle | Living room (2)",
+      "E1-019 | duplex receptacle | Storage closet (8)",
+      "E1-020 | duplex receptacle | Half bath (6)",
+      "E1-021 | duplex receptacle | Carport (7)",
+      "E1-022 | duplex receptacle | Carport (7)",
+      "E1-023 | kitchen hood junction box | Kitchen (5)",
+      "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
+      "E1-039 | meter socket with main breaker | Exterior",
+      "E1-040 | range outlet, 50 A | Kitchen (5)",
+      "E1-041 | service junction box | Carport (7)",
+      "E1-042 | service junction box | Carport (7)",
+      "E1-043 | switch | Dining room (3)",
+      "E1-044 | switch | Dining room (3)",
+      "E1-045 | switch | Family room (4)",
+      "E1-046 | switch | Living room (2)",
+      "E1-047 | switch | Kitchen (5)",
+      "E1-048 | switch | Living room (2)",
+      "E1-049 | switch | Kitchen (5)",
+      "E1-050 | switch | Stair (17)",
+      "E1-051 | switch | Half bath (6)",
+      "E1-052 | switch | Living room (2)",
+      "E1-053 | switch | Storage closet (8)",
+      "E1-054 | switch | Living room (2)",
+      "E1-055 | switch | Living room (2)",
+      "E1-056 | switch | Living room (2)",
+      "E1-057 | switch | Carport (7)",
+      "E1-058 | dryer outlet | Laundry (14)",
+      "E1-059 | duplex receptacle | Bedroom 2 (10)",
+      "E1-060 | duplex receptacle | Bedroom 1 (9)",
+      "E1-061 | duplex receptacle | Bedroom 2 (10)",
+      "E1-062 | duplex receptacle | Bedroom 1 (9)",
+      "E1-063 | duplex receptacle | Bedroom 1 (9)",
+      "E1-064 | duplex receptacle | Bedroom 2 (10)",
+      "E1-065 | duplex receptacle | Laundry (14)",
+      "E1-066 | duplex receptacle | Bathroom (15)",
+      "E1-067 | duplex receptacle | Bedroom 3 (11)",
+      "E1-068 | duplex receptacle | Bedroom 3 (11)",
+      "E1-069 | duplex receptacle | Bedroom 3 (11)",
+      "E1-070 | duplex receptacle | Bedroom 3 (11)",
+      "E1-071 | duplex receptacle | Master bedroom (12)",
+      "E1-072 | duplex receptacle | Master bathroom (16)",
+      "E1-073 | duplex receptacle | Master bedroom (12)",
+      "E1-074 | duplex receptacle | Master bedroom (12)",
+      "E1-075 | duplex receptacle | Master bedroom (12)",
+      "E1-091 | switch | Bedroom 1 (9)",
+      "E1-092 | switch | Bedroom 2 (10)",
+      "E1-093 | switch | Walk-in closet (13), bedroom 2",
+      "E1-094 | switch | Laundry (14)",
+      "E1-095 | switch | Hall (18)",
+      "E1-096 | switch | Bathroom (15)",
+      "E1-097 | switch | Bathroom (15)",
+      "E1-098 | switch | Stair (17)",
+      "E1-099 | switch | Bedroom 3 (11)",
+      "E1-100 | switch | Hall (18)",
+      "E1-101 | switch | Master walk-in closet",
+      "E1-102 | switch | Master bathroom (16)",
+      "E1-103 | switch | Master bedroom (12)",
+      "E1-104 | switch | Master bathroom (16)",
+      "E1-105 | water heater outlet, 30 A | Laundry (14)",
+      "E2-001 | low-voltage outlet | Family room (4)",
+      "E2-002 | low-voltage outlet | Family room (4)",
+      "E2-003 | low-voltage outlet | Living room (2)",
+      "E2-004 | low-voltage outlet | Living room (2)",
+      "E2-005 | smoke detector (interconnected) | Living room (2)",
+      "E2-006 | low-voltage outlet | Bedroom 2 (10)",
+      "E2-007 | low-voltage outlet | Bedroom 1 (9)",
+      "E2-008 | low-voltage outlet | Bedroom 2 (10)",
+      "E2-009 | low-voltage outlet | Bedroom 1 (9)",
+      "E2-010 | low-voltage outlet | Bedroom 3 (11)",
+      "E2-011 | low-voltage outlet | Bedroom 3 (11)",
+      "E2-012 | low-voltage outlet | Master bedroom (12)",
+      "E2-013 | low-voltage outlet | Master bedroom (12)",
+      "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+      "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+      "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+      "E2-017 | smoke detector (interconnected) | Master bedroom (12)"
+    ],
+    "geometry_names": [
+      "E1-001 | carport motor control junction box | Carport (7)",
+      "E1-002 | carport motor junction box | Carport (7)",
+      "E1-003 | duplex receptacle | Exterior",
+      "E1-004 | duplex receptacle | Family room (4)",
+      "E1-005 | duplex receptacle | Dining room (3)",
+      "E1-006 | duplex receptacle | Dining room (3)",
+      "E1-007 | duplex receptacle | Family room (4)",
+      "E1-008 | duplex receptacle | Family room (4)",
+      "E1-009 | duplex receptacle | Kitchen (5)",
+      "E1-010 | duplex receptacle | Living room (2)",
+      "E1-011 | duplex receptacle | Kitchen (5)",
+      "E1-012 | duplex receptacle | Living room (2)",
+      "E1-013 | duplex receptacle | Kitchen (5)",
+      "E1-014 | duplex receptacle | Kitchen (5)",
+      "E1-015 | duplex receptacle | Kitchen (5)",
+      "E1-016 | duplex receptacle | Living room (2)",
+      "E1-017 | duplex receptacle | Living room (2)",
+      "E1-018 | duplex receptacle | Living room (2)",
+      "E1-019 | duplex receptacle | Storage closet (8)",
+      "E1-020 | duplex receptacle | Half bath (6)",
+      "E1-021 | duplex receptacle | Carport (7)",
+      "E1-022 | duplex receptacle | Carport (7)",
+      "E1-023 | kitchen hood junction box | Kitchen (5)",
+      "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
+      "E1-039 | meter socket with main breaker | Exterior",
+      "E1-040 | range outlet, 50 A | Kitchen (5)",
+      "E1-041 | service junction box | Carport (7)",
+      "E1-042 | service junction box | Carport (7)",
+      "E1-043 | switch | Dining room (3)",
+      "E1-044 | switch | Dining room (3)",
+      "E1-045 | switch | Family room (4)",
+      "E1-046 | switch | Living room (2)",
+      "E1-047 | switch | Kitchen (5)",
+      "E1-048 | switch | Living room (2)",
+      "E1-049 | switch | Kitchen (5)",
+      "E1-050 | switch | Stair (17)",
+      "E1-051 | switch | Half bath (6)",
+      "E1-052 | switch | Living room (2)",
+      "E1-053 | switch | Storage closet (8)",
+      "E1-054 | switch | Living room (2)",
+      "E1-055 | switch | Living room (2)",
+      "E1-056 | switch | Living room (2)",
+      "E1-057 | switch | Carport (7)",
+      "E1-058 | dryer outlet | Laundry (14)",
+      "E1-059 | duplex receptacle | Bedroom 2 (10)",
+      "E1-060 | duplex receptacle | Bedroom 1 (9)",
+      "E1-061 | duplex receptacle | Bedroom 2 (10)",
+      "E1-062 | duplex receptacle | Bedroom 1 (9)",
+      "E1-063 | duplex receptacle | Bedroom 1 (9)",
+      "E1-064 | duplex receptacle | Bedroom 2 (10)",
+      "E1-065 | duplex receptacle | Laundry (14)",
+      "E1-066 | duplex receptacle | Bathroom (15)",
+      "E1-067 | duplex receptacle | Bedroom 3 (11)",
+      "E1-068 | duplex receptacle | Bedroom 3 (11)",
+      "E1-069 | duplex receptacle | Bedroom 3 (11)",
+      "E1-070 | duplex receptacle | Bedroom 3 (11)",
+      "E1-071 | duplex receptacle | Master bedroom (12)",
+      "E1-072 | duplex receptacle | Master bathroom (16)",
+      "E1-073 | duplex receptacle | Master bedroom (12)",
+      "E1-074 | duplex receptacle | Master bedroom (12)",
+      "E1-075 | duplex receptacle | Master bedroom (12)",
+      "E1-091 | switch | Bedroom 1 (9)",
+      "E1-092 | switch | Bedroom 2 (10)",
+      "E1-093 | switch | Walk-in closet (13), bedroom 2",
+      "E1-094 | switch | Laundry (14)",
+      "E1-095 | switch | Hall (18)",
+      "E1-096 | switch | Bathroom (15)",
+      "E1-097 | switch | Bathroom (15)",
+      "E1-098 | switch | Stair (17)",
+      "E1-099 | switch | Bedroom 3 (11)",
+      "E1-100 | switch | Hall (18)",
+      "E1-101 | switch | Master walk-in closet",
+      "E1-102 | switch | Master bathroom (16)",
+      "E1-103 | switch | Master bedroom (12)",
+      "E1-104 | switch | Master bathroom (16)",
+      "E1-105 | water heater outlet, 30 A | Laundry (14)",
+      "E2-001 | low-voltage outlet | Family room (4)",
+      "E2-002 | low-voltage outlet | Family room (4)",
+      "E2-003 | low-voltage outlet | Living room (2)",
+      "E2-004 | low-voltage outlet | Living room (2)",
+      "E2-005 | smoke detector (interconnected) | Living room (2)",
+      "E2-006 | low-voltage outlet | Bedroom 2 (10)",
+      "E2-007 | low-voltage outlet | Bedroom 1 (9)",
+      "E2-008 | low-voltage outlet | Bedroom 2 (10)",
+      "E2-009 | low-voltage outlet | Bedroom 1 (9)",
+      "E2-010 | low-voltage outlet | Bedroom 3 (11)",
+      "E2-011 | low-voltage outlet | Bedroom 3 (11)",
+      "E2-012 | low-voltage outlet | Master bedroom (12)",
+      "E2-013 | low-voltage outlet | Master bedroom (12)",
+      "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
+      "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
+      "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
+      "E2-017 | smoke detector (interconnected) | Master bedroom (12)"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}

@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-02 — plan S08: the whole house in Unreal
+
+- **Export:** `exports/house-v3.1/` holds 14 FBX groups from the v3.1 master: collections 01–09 and 12–15, plus the porch steps. That is 626 meshes and 4 empties. `scripts/run_house_export.py` exports them all and cross-checks the groups. `fbx_export.py` gained `include_collections`, `skip_hidden`, an optional scale reference, and handling of Blender's 63-byte name limit.
+- **Unreal:**
+  - `L_House` holds lighting and staging, with one always-loaded sub-level per group (D021). It is built by `scripts/unreal/import_house.py`, which also reimports groups.
+  - The check is `scripts/unreal/verify_house.py`, which passed 18/18 with a maximum drift of 0.0001 cm. It covers the slabs, floor heights, toilet facings and window counts.
+  - Plan pictures come from `scripts/unreal/house_screenshots.py`.
+- **IMPORT-001 fixed:** the scripts no longer call `save_current_level()`, which checks a level out even with revision control off. No "Unable to Check Out" message appeared.
+- **Mesh rules:** `apply_mesh_rules.py` takes `--groups` and several folders, and gives door handles no collision along with their leaves (D019 addendum). It now also saves the levels its changes mark as unsaved; that has not yet run on a real change.
+- **Tests:** a no-change reimport of the porch steps passed; the powder-room check passes 8/8; the owner's Play test was fine.
+- **Backup:** `ModelVIII-20261103T025955Z.zip` (milestone); the S02 archive was pruned to the Trash.
+
 ## 2026-11-02 — PR #10–#13 merged; Unreal backup cleanup rule (D020)
 
 - At the owner's request, merged PR #10–#13 (S07a, S07b, S02, S03) into main in order, each CI-green, with merge commits; branches kept. main then equalled the S03 head, and CI on main passed.

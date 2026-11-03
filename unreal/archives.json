@@ -14,7 +14,8 @@
    "git_head": "6ac5263bebfc1972c3234d541b9546b483e76bc3",
    "git_tree_had_changes": true,
    "note": "S02 baseline: project moved to unreal/ModelVIII, First Person pack added, House folders created",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-03T03:00:09+00:00"
   },
   {
    "name": "ModelVIII-20261102T234628Z.zip",
@@ -44,6 +45,21 @@
    "git_head": "bccd68124ad459435185a19544c02695626343de",
    "git_tree_had_changes": true,
    "note": "S03 final: reimport with the hardened scripts; Unreal now matches the committed FBX",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261103T025955Z.zip",
+   "created_utc": "2026-11-03T02:59:55+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 89572996,
+   "sha256": "f6227b77865018ca13069eabc824d67638b5e6842b957e1665afe7e7e97ac435",
+   "files": 1336,
+   "tree_sha256": "b87b9613391443a209e2a2480d649a3a75670c77fab6e8323b6da9a7bc03af3c",
+   "git_head": "cbd73c471deccf1d5e9490587a81b9dffa6c4cf2",
+   "git_tree_had_changes": false,
+   "note": "S08: full v3.1 house imported into L_House with 14 sub-levels (626 meshes), mesh rules applied, verify 18/18, porch-steps reimport test; start of phase 2 import",
    "milestone": true
   }
  ]

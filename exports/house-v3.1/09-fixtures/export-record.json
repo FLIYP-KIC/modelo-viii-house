@@ -1,0 +1,2256 @@
+{
+  "schema_version": 1,
+  "export_id": "house-v3.1-09-fixtures",
+  "exported_at_utc": "2026-11-03T01:53:37+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "scene": "Modelo VIII - Architectural Model",
+  "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
+  "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
+  "fbx_settings": {
+    "object_types": [
+      "EMPTY",
+      "MESH"
+    ],
+    "use_mesh_modifiers": true,
+    "mesh_smooth_type": "FACE",
+    "global_scale": 1.0,
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "bake_space_transform": false,
+    "use_custom_props": true,
+    "add_leaf_bones": false,
+    "bake_anim": false,
+    "path_mode": "AUTO",
+    "embed_textures": false
+  },
+  "scope": "Blender-side export and FBX re-read only; Unreal import/reimport not run by this script",
+  "unreal": {
+    "version": null,
+    "import": "not run",
+    "reimport": "not run"
+  },
+  "checks": [
+    {
+      "name": "selection_collections_found",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_prefixes_matched",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "selection_not_empty",
+      "passed": true,
+      "actual": 90
+    },
+    {
+      "name": "skipped_objects_have_no_exported_children",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "mesh_names_equal_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "curves_converted_to_mesh",
+      "passed": true,
+      "actual": [
+        "GF powder lavatory v2 | faucet",
+        "GF powder lavatory v2 | waste trap",
+        "Kitchen sink v2 | faucet",
+        "Laundry utility sink v2 | tap",
+        "Primary bidet v2 | tap",
+        "Primary vanity v2 | tap 1",
+        "Primary vanity v2 | tap 2",
+        "UF shared vanity v2 | tap"
+      ]
+    },
+    {
+      "name": "fbx_written",
+      "passed": true,
+      "actual": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx"
+    },
+    {
+      "name": "fbx_unit_scale_cm_per_unit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "fbx_model_set_matches_export",
+      "passed": true,
+      "actual": 90,
+      "expected": 90
+    },
+    {
+      "name": "fbx_geometry_names_equal_object_names",
+      "passed": true,
+      "actual": "same names, different counts",
+      "expected": []
+    },
+    {
+      "name": "unreal_asset_names_unique",
+      "passed": true,
+      "actual": {},
+      "expected": {}
+    },
+    {
+      "name": "reimport_object_names",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "reimport_bounds_within_1mm",
+      "passed": true,
+      "actual": {
+        "compared": 86,
+        "over_tolerance_m": {}
+      },
+      "expected": {
+        "compared": 86,
+        "over_tolerance_m": {}
+      }
+    },
+    {
+      "name": "input_model_unchanged",
+      "passed": true,
+      "actual": "sha256 compared after export"
+    }
+  ],
+  "skipped_hidden": [],
+  "objects": [
+    {
+      "name": "Dryer",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Dryer",
+      "bounds_m": [
+        [
+          6.673088,
+          10.393003,
+          2.5908
+        ],
+        [
+          7.418155,
+          11.036469,
+          3.45948
+        ]
+      ]
+    },
+    {
+      "name": "Fridge",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Fridge",
+      "bounds_m": [
+        [
+          6.882384,
+          10.668,
+          0.0
+        ],
+        [
+          7.484533,
+          11.633,
+          1.81
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder lavatory v2",
+      "bounds_m": [
+        [
+          2.791968,
+          6.24332,
+          0.603504
+        ],
+        [
+          3.304032,
+          6.76148,
+          0.762
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2 | faucet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder lavatory v2 | faucet",
+      "bounds_m": [
+        [
+          3.037332,
+          6.25959,
+          0.762
+        ],
+        [
+          3.058668,
+          6.441426,
+          0.976438
+        ]
+      ]
+    },
+    {
+      "name": "GF powder lavatory v2 | waste trap",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder lavatory v2 | waste trap",
+      "bounds_m": [
+        [
+          3.034284,
+          6.27888,
+          0.428915
+        ],
+        [
+          3.061716,
+          6.515445,
+          0.65532
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2",
+      "type": "EMPTY",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": []
+    },
+    {
+      "name": "GF powder toilet v2 | bowl",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | bowl",
+      "bounds_m": [
+        [
+          2.154936,
+          6.434329,
+          0.024384
+        ],
+        [
+          2.618232,
+          6.970777,
+          0.381
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | connector",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | connector",
+      "bounds_m": [
+        [
+          2.264664,
+          6.397753,
+          0.024384
+        ],
+        [
+          2.508504,
+          6.641593,
+          0.28956
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | flush button",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "GF powder toilet v2 | flush button",
+      "bounds_m": [
+        [
+          2.359152,
+          6.348985,
+          0.740664
+        ],
+        [
+          2.414016,
+          6.391656,
+          0.74676
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | open seat",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | open seat",
+      "bounds_m": [
+        [
+          2.14884,
+          6.428233,
+          0.387096
+        ],
+        [
+          2.624328,
+          6.976872,
+          0.417576
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | tank",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | tank",
+      "bounds_m": [
+        [
+          2.145792,
+          6.272785,
+          0.27432
+        ],
+        [
+          2.627376,
+          6.461761,
+          0.71628
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | tank lid",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "GF powder toilet v2 | tank lid",
+      "bounds_m": [
+        [
+          2.138172,
+          6.26364,
+          0.71628
+        ],
+        [
+          2.634996,
+          6.470904,
+          0.740664
+        ]
+      ]
+    },
+    {
+      "name": "GF powder toilet v2 | water surface",
+      "type": "MESH",
+      "parent": "GF powder toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Water"
+      ],
+      "mesh": "GF powder toilet v2 | water surface",
+      "bounds_m": [
+        [
+          2.310384,
+          6.605017,
+          0.24384
+        ],
+        [
+          2.462784,
+          6.800088,
+          0.245364
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen backsplash | right wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Kitchen backsplash | right wall",
+      "bounds_m": [
+        [
+          7.506,
+          8.8,
+          0.914
+        ],
+        [
+          7.518,
+          9.906,
+          1.524
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen backsplash | sink wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Kitchen backsplash | sink wall",
+      "bounds_m": [
+        [
+          4.57,
+          8.788,
+          0.914
+        ],
+        [
+          7.518,
+          8.8,
+          1.524
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen bulkhead | right wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Kitchen bulkhead | right wall",
+      "bounds_m": [
+        [
+          7.213,
+          9.093,
+          2.286
+        ],
+        [
+          7.518,
+          9.906,
+          2.438
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen bulkhead | sink wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Kitchen bulkhead | sink wall",
+      "bounds_m": [
+        [
+          4.57,
+          8.788,
+          2.286
+        ],
+        [
+          7.518,
+          9.093,
+          2.438
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen bulkhead | tall cabinet and refrigerator",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Kitchen bulkhead | tall cabinet and refrigerator",
+      "bounds_m": [
+        [
+          6.882,
+          9.906,
+          2.286
+        ],
+        [
+          7.518,
+          11.633,
+          2.438
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen cooktop v2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Kitchen cooktop v2",
+      "bounds_m": [
+        [
+          4.722368,
+          10.440416,
+          0.920496
+        ],
+        [
+          5.484368,
+          11.023601,
+          0.935736
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen cooktop v2 | burner",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen cooktop v2 | burner",
+      "bounds_m": [
+        [
+          4.826,
+          10.522713,
+          0.93726
+        ],
+        [
+          4.954016,
+          10.650728,
+          0.94488
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen cooktop v2 | burner.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen cooktop v2 | burner.001",
+      "bounds_m": [
+        [
+          4.826,
+          10.813289,
+          0.93726
+        ],
+        [
+          4.954016,
+          10.941304,
+          0.94488
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen cooktop v2 | burner.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen cooktop v2 | burner.002",
+      "bounds_m": [
+        [
+          5.25272,
+          10.522713,
+          0.93726
+        ],
+        [
+          5.380735,
+          10.650728,
+          0.94488
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen cooktop v2 | burner.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen cooktop v2 | burner.003",
+      "bounds_m": [
+        [
+          5.25272,
+          10.813289,
+          0.93726
+        ],
+        [
+          5.380735,
+          10.941304,
+          0.94488
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen island",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen island",
+      "bounds_m": [
+        [
+          4.315968,
+          10.414,
+          0.0
+        ],
+        [
+          5.890768,
+          11.43,
+          0.86868
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen island stone top",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Kitchen island stone top",
+      "bounds_m": [
+        [
+          4.299035,
+          10.397066,
+          0.86868
+        ],
+        [
+          5.907701,
+          11.446934,
+          0.9144
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen right base",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen right base",
+      "bounds_m": [
+        [
+          6.882384,
+          9.422384,
+          0.0
+        ],
+        [
+          7.5184,
+          9.906,
+          0.86868
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen right base stone top",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Kitchen right base stone top",
+      "bounds_m": [
+        [
+          6.86545,
+          9.405451,
+          0.86868
+        ],
+        [
+          7.535333,
+          9.906,
+          0.9144
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink base",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen sink base",
+      "bounds_m": [
+        [
+          4.569968,
+          8.788401,
+          0.0
+        ],
+        [
+          7.5184,
+          9.422384,
+          0.86868
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink base stone top",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop",
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen sink base stone top",
+      "bounds_m": [
+        [
+          4.57,
+          8.771024,
+          0.86868
+        ],
+        [
+          7.535334,
+          9.440115,
+          0.9144
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink v2 | bowl 1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen sink v2 | bowl 1",
+      "bounds_m": [
+        [
+          5.329936,
+          8.921495,
+          0.77724
+        ],
+        [
+          5.6896,
+          9.348216,
+          0.92202
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink v2 | bowl 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen sink v2 | bowl 2",
+      "bounds_m": [
+        [
+          5.76072,
+          8.921495,
+          0.77724
+        ],
+        [
+          6.120384,
+          9.348216,
+          0.92202
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen sink v2 | faucet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Kitchen sink v2 | faucet",
+      "bounds_m": [
+        [
+          5.711444,
+          8.847491,
+          0.9144
+        ],
+        [
+          5.738876,
+          9.0717,
+          1.289384
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen tall cabinet | appliance housing",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen tall cabinet | appliance housing",
+      "bounds_m": [
+        [
+          6.882,
+          9.906,
+          0.0
+        ],
+        [
+          7.518,
+          10.668,
+          2.286
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen wall cabinet | over refrigerator",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen wall cabinet | over refrigerator",
+      "bounds_m": [
+        [
+          6.882,
+          10.668,
+          1.829
+        ],
+        [
+          7.518,
+          11.633,
+          2.286
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen wall cabinets | right wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen wall cabinets | right wall",
+      "bounds_m": [
+        [
+          7.213,
+          9.093,
+          1.524
+        ],
+        [
+          7.518,
+          9.906,
+          2.286
+        ]
+      ]
+    },
+    {
+      "name": "Kitchen wall cabinets | sink wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Kitchen wall cabinets | sink wall",
+      "bounds_m": [
+        [
+          4.57,
+          8.788,
+          1.524
+        ],
+        [
+          7.518,
+          9.093,
+          2.286
+        ]
+      ]
+    },
+    {
+      "name": "Laundry circular door",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Laundry circular door",
+      "bounds_m": [
+        [
+          6.028605,
+          11.039326,
+          2.843784
+        ],
+        [
+          6.437037,
+          11.057613,
+          3.252216
+        ]
+      ]
+    },
+    {
+      "name": "Laundry circular door.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Laundry circular door.001",
+      "bounds_m": [
+        [
+          6.841405,
+          11.039326,
+          2.843784
+        ],
+        [
+          7.249837,
+          11.057613,
+          3.252216
+        ]
+      ]
+    },
+    {
+      "name": "Laundry utility sink v2 | base",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Laundry utility sink v2 | base",
+      "bounds_m": [
+        [
+          4.596384,
+          10.39368,
+          2.5908
+        ],
+        [
+          5.477256,
+          11.036808,
+          3.33756
+        ]
+      ]
+    },
+    {
+      "name": "Laundry utility sink v2 | rim",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Laundry utility sink v2 | rim",
+      "bounds_m": [
+        [
+          4.596384,
+          10.39368,
+          3.33756
+        ],
+        [
+          5.477256,
+          11.036808,
+          3.3528
+        ]
+      ]
+    },
+    {
+      "name": "Laundry utility sink v2 | tap",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Laundry utility sink v2 | tap",
+      "bounds_m": [
+        [
+          4.942332,
+          10.444493,
+          3.3528
+        ],
+        [
+          4.963668,
+          10.647667,
+          3.664774
+        ]
+      ]
+    },
+    {
+      "name": "Laundry utility sink v2 | tub",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Laundry utility sink v2 | tub",
+      "bounds_m": [
+        [
+          4.703064,
+          10.512552,
+          3.3528
+        ],
+        [
+          5.202936,
+          10.975847,
+          3.48996
+        ]
+      ]
+    },
+    {
+      "name": "Laundry wire shelf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Laundry wire shelf",
+      "bounds_m": [
+        [
+          4.572,
+          10.388,
+          4.1148
+        ],
+        [
+          7.518,
+          10.693,
+          4.1348
+        ]
+      ]
+    },
+    {
+      "name": "Master shower floor",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Master shower floor",
+      "bounds_m": [
+        [
+          1.430867,
+          0.4572,
+          2.599944
+        ],
+        [
+          3.039533,
+          1.2192,
+          2.62128
+        ]
+      ]
+    },
+    {
+      "name": "Master shower screen",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Master shower screen",
+      "bounds_m": [
+        [
+          1.457621,
+          1.210733,
+          2.5908
+        ],
+        [
+          3.032421,
+          1.227667,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "Primary bidet v2",
+      "type": "EMPTY",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": []
+    },
+    {
+      "name": "Primary bidet v2 | ceramic",
+      "type": "MESH",
+      "parent": "Primary bidet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary bidet v2 | ceramic",
+      "bounds_m": [
+        [
+          1.456944,
+          1.532128,
+          2.615184
+        ],
+        [
+          2.078736,
+          1.97104,
+          2.962656
+        ]
+      ]
+    },
+    {
+      "name": "Primary bidet v2 | tap",
+      "type": "MESH",
+      "parent": "Primary bidet v2",
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Primary bidet v2 | tap",
+      "bounds_m": [
+        [
+          1.495044,
+          1.741438,
+          2.950464
+        ],
+        [
+          1.656588,
+          1.76173,
+          3.116503
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2",
+      "type": "EMPTY",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": []
+    },
+    {
+      "name": "Primary toilet v2 | bowl",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary toilet v2 | bowl",
+      "bounds_m": [
+        [
+          1.624393,
+          2.281936,
+          2.615184
+        ],
+        [
+          2.216722,
+          2.745232,
+          2.9718
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | connector",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary toilet v2 | connector",
+      "bounds_m": [
+        [
+          1.584007,
+          2.391664,
+          2.615184
+        ],
+        [
+          1.853248,
+          2.635504,
+          2.88036
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | flush button",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Primary toilet v2 | flush button",
+      "bounds_m": [
+        [
+          1.530159,
+          2.486152,
+          3.331464
+        ],
+        [
+          1.577276,
+          2.541016,
+          3.33756
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | open seat",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary toilet v2 | open seat",
+      "bounds_m": [
+        [
+          1.617662,
+          2.27584,
+          2.977896
+        ],
+        [
+          2.223453,
+          2.751328,
+          3.008376
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | tank",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary toilet v2 | tank",
+      "bounds_m": [
+        [
+          1.444752,
+          2.272792,
+          2.86512
+        ],
+        [
+          1.654683,
+          2.754376,
+          3.30708
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | tank lid",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary toilet v2 | tank lid",
+      "bounds_m": [
+        [
+          1.435608,
+          2.265172,
+          3.30708
+        ],
+        [
+          1.66478,
+          2.761996,
+          3.331464
+        ]
+      ]
+    },
+    {
+      "name": "Primary toilet v2 | water surface",
+      "type": "MESH",
+      "parent": "Primary toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Water"
+      ],
+      "mesh": "Primary toilet v2 | water surface",
+      "bounds_m": [
+        [
+          1.812861,
+          2.437384,
+          2.83464
+        ],
+        [
+          2.028254,
+          2.589784,
+          2.836164
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | basin 1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary vanity v2 | basin 1",
+      "bounds_m": [
+        [
+          1.5748,
+          3.999078,
+          3.3528
+        ],
+        [
+          1.903984,
+          4.482491,
+          3.5052
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | basin 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Primary vanity v2 | basin 2",
+      "bounds_m": [
+        [
+          1.5748,
+          3.135478,
+          3.3528
+        ],
+        [
+          1.903984,
+          3.618891,
+          3.5052
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | cabinet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Primary vanity v2 | cabinet",
+      "bounds_m": [
+        [
+          1.4224,
+          2.9972,
+          2.5908
+        ],
+        [
+          1.9808,
+          4.6228,
+          3.33756
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | tap 1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Primary vanity v2 | tap 1",
+      "bounds_m": [
+        [
+          1.467612,
+          4.230639,
+          3.3528
+        ],
+        [
+          1.650492,
+          4.25093,
+          3.634663
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | tap 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Primary vanity v2 | tap 2",
+      "bounds_m": [
+        [
+          1.467612,
+          3.367038,
+          3.3528
+        ],
+        [
+          1.650492,
+          3.38733,
+          3.634663
+        ]
+      ]
+    },
+    {
+      "name": "Primary vanity v2 | worktop",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "Primary vanity v2 | worktop",
+      "bounds_m": [
+        [
+          1.4224,
+          2.9972,
+          3.33756
+        ],
+        [
+          1.9808,
+          4.6228,
+          3.3528
+        ]
+      ]
+    },
+    {
+      "name": "Shared shower floor",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Shared shower floor",
+      "bounds_m": [
+        [
+          6.703229,
+          8.761984,
+          2.599944
+        ],
+        [
+          7.583763,
+          10.285984,
+          2.62128
+        ]
+      ]
+    },
+    {
+      "name": "Shared shower screen",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Shared shower screen",
+      "bounds_m": [
+        [
+          6.747933,
+          8.784336,
+          2.5908
+        ],
+        [
+          6.764867,
+          10.257536,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "name": "UF shared bath mirror",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "UF shared bath mirror",
+      "bounds_m": [
+        [
+          4.6863,
+          10.276,
+          3.3528
+        ],
+        [
+          5.2197,
+          10.286,
+          4.6738
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2",
+      "type": "EMPTY",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": []
+    },
+    {
+      "name": "UF shared toilet v2 | bowl",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared toilet v2 | bowl",
+      "bounds_m": [
+        [
+          6.042151,
+          9.566212,
+          2.615184
+        ],
+        [
+          6.505448,
+          10.091484,
+          2.9718
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | connector",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared toilet v2 | connector",
+      "bounds_m": [
+        [
+          6.15188,
+          9.888538,
+          2.615184
+        ],
+        [
+          6.39572,
+          10.127298,
+          2.88036
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | flush button",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "UF shared toilet v2 | flush button",
+      "bounds_m": [
+        [
+          6.246367,
+          10.133266,
+          3.331464
+        ],
+        [
+          6.301232,
+          10.17505,
+          3.33756
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | open seat",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared toilet v2 | open seat",
+      "bounds_m": [
+        [
+          6.036056,
+          9.560243,
+          2.977896
+        ],
+        [
+          6.511544,
+          10.097452,
+          3.008376
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | tank",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared toilet v2 | tank",
+      "bounds_m": [
+        [
+          6.033008,
+          10.064623,
+          2.86512
+        ],
+        [
+          6.514592,
+          10.249408,
+          3.30708
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | tank lid",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared toilet v2 | tank lid",
+      "bounds_m": [
+        [
+          6.025388,
+          10.05567,
+          3.30708
+        ],
+        [
+          6.522212,
+          10.258553,
+          3.331464
+        ]
+      ]
+    },
+    {
+      "name": "UF shared toilet v2 | water surface",
+      "type": "MESH",
+      "parent": "UF shared toilet v2",
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Water"
+      ],
+      "mesh": "UF shared toilet v2 | water surface",
+      "bounds_m": [
+        [
+          6.1976,
+          9.733344,
+          2.83464
+        ],
+        [
+          6.35,
+          9.924352,
+          2.836164
+        ]
+      ]
+    },
+    {
+      "name": "UF shared vanity v2 | basin",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "UF shared vanity v2 | basin",
+      "bounds_m": [
+        [
+          4.708246,
+          9.753702,
+          3.3528
+        ],
+        [
+          5.191658,
+          10.084715,
+          3.5052
+        ]
+      ]
+    },
+    {
+      "name": "UF shared vanity v2 | cabinet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "UF shared vanity v2 | cabinet",
+      "bounds_m": [
+        [
+          4.572,
+          9.676486,
+          2.5908
+        ],
+        [
+          5.7912,
+          10.286086,
+          3.33756
+        ]
+      ]
+    },
+    {
+      "name": "UF shared vanity v2 | tap",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": true,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "UF shared vanity v2 | tap",
+      "bounds_m": [
+        [
+          4.939284,
+          10.048254,
+          3.3528
+        ],
+        [
+          4.96062,
+          10.220946,
+          3.634294
+        ]
+      ]
+    },
+    {
+      "name": "UF shared vanity v2 | top",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "UF shared vanity v2 | top",
+      "bounds_m": [
+        [
+          4.572,
+          9.676486,
+          3.33756
+        ],
+        [
+          5.7912,
+          10.286086,
+          3.3528
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf",
+      "bounds_m": [
+        [
+          4.624155,
+          12.323403,
+          2.7432
+        ],
+        [
+          7.452021,
+          12.492736,
+          2.764536
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.001",
+      "bounds_m": [
+        [
+          4.624155,
+          12.323403,
+          4.4196
+        ],
+        [
+          7.452021,
+          12.492736,
+          4.440936
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.002",
+      "bounds_m": [
+        [
+          4.624155,
+          12.323403,
+          4.7244
+        ],
+        [
+          7.452021,
+          12.492736,
+          4.745736
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.003",
+      "bounds_m": [
+        [
+          0.187621,
+          10.240602,
+          2.7432
+        ],
+        [
+          1.830155,
+          10.460735,
+          2.764536
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.004",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.004",
+      "bounds_m": [
+        [
+          0.187621,
+          10.240602,
+          4.4196
+        ],
+        [
+          1.830155,
+          10.460735,
+          4.440936
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.005",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.005",
+      "bounds_m": [
+        [
+          0.187621,
+          10.240602,
+          4.7244
+        ],
+        [
+          1.830155,
+          10.460735,
+          4.745736
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.006",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.006",
+      "bounds_m": [
+        [
+          1.508421,
+          6.261269,
+          2.7432
+        ],
+        [
+          2.710688,
+          6.430603,
+          2.764536
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.007",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.007",
+      "bounds_m": [
+        [
+          1.508421,
+          6.261269,
+          4.4196
+        ],
+        [
+          2.710688,
+          6.430603,
+          4.440936
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.008",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.008",
+      "bounds_m": [
+        [
+          1.508421,
+          6.261269,
+          4.7244
+        ],
+        [
+          2.710688,
+          6.430603,
+          4.745736
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.009",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.009",
+      "bounds_m": [
+        [
+          4.641088,
+          6.091936,
+          2.7432
+        ],
+        [
+          7.452021,
+          6.26127,
+          2.764536
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.010",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.010",
+      "bounds_m": [
+        [
+          4.641088,
+          6.091936,
+          4.4196
+        ],
+        [
+          7.452021,
+          6.26127,
+          4.440936
+        ]
+      ]
+    },
+    {
+      "name": "Wardrobe shelf.011",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "Wardrobe shelf.011",
+      "bounds_m": [
+        [
+          4.641088,
+          6.091936,
+          4.7244
+        ],
+        [
+          7.452021,
+          6.26127,
+          4.745736
+        ]
+      ]
+    },
+    {
+      "name": "Washing machine",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Washing machine",
+      "bounds_m": [
+        [
+          5.860288,
+          10.393003,
+          2.5908
+        ],
+        [
+          6.605355,
+          11.036469,
+          3.45948
+        ]
+      ]
+    }
+  ],
+  "fbx": {
+    "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+    "bytes": 501356,
+    "sha256": "a69ff223edf3c369f5f45cc595bc795ffaafd284b48e2559138f56db04a4df48"
+  },
+  "fbx_contents": {
+    "fbx_version": 7400,
+    "unit_scale_factor_cm": 100.0,
+    "axes": {
+      "UpAxis": 1,
+      "UpAxisSign": 1,
+      "FrontAxis": 2,
+      "FrontAxisSign": 1,
+      "CoordAxis": 0,
+      "CoordAxisSign": 1
+    },
+    "model_names": [
+      "Dryer",
+      "Fridge",
+      "GF powder lavatory v2",
+      "GF powder lavatory v2 | faucet",
+      "GF powder lavatory v2 | waste trap",
+      "GF powder toilet v2",
+      "GF powder toilet v2 | bowl",
+      "GF powder toilet v2 | connector",
+      "GF powder toilet v2 | flush button",
+      "GF powder toilet v2 | open seat",
+      "GF powder toilet v2 | tank",
+      "GF powder toilet v2 | tank lid",
+      "GF powder toilet v2 | water surface",
+      "Kitchen backsplash | right wall",
+      "Kitchen backsplash | sink wall",
+      "Kitchen bulkhead | right wall",
+      "Kitchen bulkhead | sink wall",
+      "Kitchen bulkhead | tall cabinet and refrigerator",
+      "Kitchen cooktop v2",
+      "Kitchen cooktop v2 | burner",
+      "Kitchen cooktop v2 | burner.001",
+      "Kitchen cooktop v2 | burner.002",
+      "Kitchen cooktop v2 | burner.003",
+      "Kitchen island",
+      "Kitchen island stone top",
+      "Kitchen right base",
+      "Kitchen right base stone top",
+      "Kitchen sink base",
+      "Kitchen sink base stone top",
+      "Kitchen sink v2 | bowl 1",
+      "Kitchen sink v2 | bowl 2",
+      "Kitchen sink v2 | faucet",
+      "Kitchen tall cabinet | appliance housing",
+      "Kitchen wall cabinet | over refrigerator",
+      "Kitchen wall cabinets | right wall",
+      "Kitchen wall cabinets | sink wall",
+      "Laundry circular door",
+      "Laundry circular door.001",
+      "Laundry utility sink v2 | base",
+      "Laundry utility sink v2 | rim",
+      "Laundry utility sink v2 | tap",
+      "Laundry utility sink v2 | tub",
+      "Laundry wire shelf",
+      "Master shower floor",
+      "Master shower screen",
+      "Primary bidet v2",
+      "Primary bidet v2 | ceramic",
+      "Primary bidet v2 | tap",
+      "Primary toilet v2",
+      "Primary toilet v2 | bowl",
+      "Primary toilet v2 | connector",
+      "Primary toilet v2 | flush button",
+      "Primary toilet v2 | open seat",
+      "Primary toilet v2 | tank",
+      "Primary toilet v2 | tank lid",
+      "Primary toilet v2 | water surface",
+      "Primary vanity v2 | basin 1",
+      "Primary vanity v2 | basin 2",
+      "Primary vanity v2 | cabinet",
+      "Primary vanity v2 | tap 1",
+      "Primary vanity v2 | tap 2",
+      "Primary vanity v2 | worktop",
+      "Shared shower floor",
+      "Shared shower screen",
+      "UF shared bath mirror",
+      "UF shared toilet v2",
+      "UF shared toilet v2 | bowl",
+      "UF shared toilet v2 | connector",
+      "UF shared toilet v2 | flush button",
+      "UF shared toilet v2 | open seat",
+      "UF shared toilet v2 | tank",
+      "UF shared toilet v2 | tank lid",
+      "UF shared toilet v2 | water surface",
+      "UF shared vanity v2 | basin",
+      "UF shared vanity v2 | cabinet",
+      "UF shared vanity v2 | tap",
+      "UF shared vanity v2 | top",
+      "Wardrobe shelf",
+      "Wardrobe shelf.001",
+      "Wardrobe shelf.002",
+      "Wardrobe shelf.003",
+      "Wardrobe shelf.004",
+      "Wardrobe shelf.005",
+      "Wardrobe shelf.006",
+      "Wardrobe shelf.007",
+      "Wardrobe shelf.008",
+      "Wardrobe shelf.009",
+      "Wardrobe shelf.010",
+      "Wardrobe shelf.011",
+      "Washing machine"
+    ],
+    "geometry_names": [
+      "Dryer",
+      "Fridge",
+      "GF powder lavatory v2",
+      "GF powder lavatory v2 | faucet",
+      "GF powder lavatory v2 | waste trap",
+      "GF powder toilet v2 | bowl",
+      "GF powder toilet v2 | connector",
+      "GF powder toilet v2 | flush button",
+      "GF powder toilet v2 | open seat",
+      "GF powder toilet v2 | tank",
+      "GF powder toilet v2 | tank lid",
+      "GF powder toilet v2 | water surface",
+      "Kitchen backsplash | right wall",
+      "Kitchen backsplash | sink wall",
+      "Kitchen bulkhead | right wall",
+      "Kitchen bulkhead | sink wall",
+      "Kitchen bulkhead | tall cabinet and refrigerator",
+      "Kitchen cooktop v2",
+      "Kitchen cooktop v2 | burner",
+      "Kitchen cooktop v2 | burner.001",
+      "Kitchen cooktop v2 | burner.002",
+      "Kitchen cooktop v2 | burner.003",
+      "Kitchen island",
+      "Kitchen island stone top",
+      "Kitchen right base",
+      "Kitchen right base stone top",
+      "Kitchen sink base",
+      "Kitchen sink base stone top",
+      "Kitchen sink v2 | bowl 1",
+      "Kitchen sink v2 | bowl 2",
+      "Kitchen sink v2 | faucet",
+      "Kitchen tall cabinet | appliance housing",
+      "Kitchen wall cabinet | over refrigerator",
+      "Kitchen wall cabinets | right wall",
+      "Kitchen wall cabinets | sink wall",
+      "Laundry circular door",
+      "Laundry circular door.001",
+      "Laundry utility sink v2 | base",
+      "Laundry utility sink v2 | rim",
+      "Laundry utility sink v2 | tap",
+      "Laundry utility sink v2 | tub",
+      "Laundry wire shelf",
+      "Master shower floor",
+      "Master shower screen",
+      "Primary bidet v2 | ceramic",
+      "Primary bidet v2 | tap",
+      "Primary toilet v2 | bowl",
+      "Primary toilet v2 | connector",
+      "Primary toilet v2 | flush button",
+      "Primary toilet v2 | open seat",
+      "Primary toilet v2 | tank",
+      "Primary toilet v2 | tank lid",
+      "Primary toilet v2 | water surface",
+      "Primary vanity v2 | basin 1",
+      "Primary vanity v2 | basin 2",
+      "Primary vanity v2 | cabinet",
+      "Primary vanity v2 | tap 1",
+      "Primary vanity v2 | tap 2",
+      "Primary vanity v2 | worktop",
+      "Shared shower floor",
+      "Shared shower screen",
+      "UF shared bath mirror",
+      "UF shared toilet v2 | bowl",
+      "UF shared toilet v2 | connector",
+      "UF shared toilet v2 | flush button",
+      "UF shared toilet v2 | open seat",
+      "UF shared toilet v2 | tank",
+      "UF shared toilet v2 | tank lid",
+      "UF shared toilet v2 | water surface",
+      "UF shared vanity v2 | basin",
+      "UF shared vanity v2 | cabinet",
+      "UF shared vanity v2 | tap",
+      "UF shared vanity v2 | top",
+      "Wardrobe shelf",
+      "Wardrobe shelf.001",
+      "Wardrobe shelf.002",
+      "Wardrobe shelf.003",
+      "Wardrobe shelf.004",
+      "Wardrobe shelf.005",
+      "Wardrobe shelf.006",
+      "Wardrobe shelf.007",
+      "Wardrobe shelf.008",
+      "Wardrobe shelf.009",
+      "Wardrobe shelf.010",
+      "Wardrobe shelf.011",
+      "Washing machine"
+    ],
+    "scale_reference_extent_cm": null
+  },
+  "status": "passed"
+}
