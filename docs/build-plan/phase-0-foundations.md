@@ -100,7 +100,7 @@ Until now Unreal was driven by typing `py "<script>"` into the Output Log throug
 
 **Goal:** a clean, documented Unreal project in the agreed place, with settings fixed for the whole build.
 
-**Depends on:** S00, S01, and PR #1 merged.
+**Depends on:** S00, S01, and PR #1 merged (merged 2026-11-01).
 
 **Context brief:** the local project `ModelVIII/` (UE 5.8.4, Third Person, Blueprint) sits at the repository root and holds the PIPE-001 test level `/Game/House/Maps/L_PIPE001_PowderRoom` and assets in `/Game/House/PowderRoom`. unreal/README.md says projects belong under `unreal/`. Generated folders (DerivedDataCache, Intermediate, Saved, Binaries) are git-ignored.
 

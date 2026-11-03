@@ -1,10 +1,10 @@
 # Current status
 
-Updated: 2026-11-01. Revision: v3 (plan S06a corrections and S06b engineer-sheet elements). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
+Updated: 2026-11-01. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: reviewed Blender visualization; the powder room FBX imports into Unreal 5.8.4 at correct scale and orientation; reimport not yet demonstrated.
 
 ## Current assets
 
-- Geometry master: [Modelo-VIII-reviewed-v3.blend](../assets/models/Modelo-VIII-reviewed-v3.blend), scene `Modelo VIII - Architectural Model`. It is built from the unchanged [v2 master](../assets/models/Modelo-VIII-reviewed-v2.blend) by `scripts/run_build_v3.py` (S06a). Previews: [ground](../assets/previews/house-ground-floor-v3.png), [upper](../assets/previews/house-upper-floor-v3.png).
+- Geometry master: [Modelo-VIII-reviewed-v3.1.blend](../assets/models/Modelo-VIII-reviewed-v3.1.blend), scene `Modelo VIII - Architectural Model`. It is made from [v3](../assets/models/Modelo-VIII-reviewed-v3.blend) by `python3 scripts/run_build_v3.py --stage export` (S07a). It is built from the unchanged [v2 master](../assets/models/Modelo-VIII-reviewed-v2.blend) by `scripts/run_build_v3.py` (S06a). Previews: [ground](../assets/previews/house-ground-floor-v3.png), [upper](../assets/previews/house-upper-floor-v3.png).
 - Presentation checkpoint: [Modelo-VIII-marketing-tour-v2.blend](../assets/models/Modelo-VIII-marketing-tour-v2.blend), scene `Marketing Walkthrough`. **Stale since v3**: it predates the S06a corrections.
 - Current video: [walkthrough v2](../assets/video/Modelo-VIII-walkthrough-v2.mp4), 60 seconds, 1280×720, H.264 at 24 fps, AAC stereo. Original frames were 6 fps, interpolated during encoding.
 - The two Blender files are separate copies. Future changes require an explicit presentation refresh.
@@ -147,10 +147,27 @@ They come with these additions and limits:
 - **Heights:** those the sheets do not give are labelled `proposed`.
 - **Results:** room audit of v3: 169 ok, 1 wrong (ST-02, RFI-003), 1 missing (the appliance models, S16) over 171 checks. The new position check EP-01 confirms every element within 5 cm of its drawn spot along the checked axes; 7 items moved to fit and are listed. Master audit 25/25.
 
+## Export readiness (S07a, done 2026-11-01)
+
+v3.1 is v3 made ready to export. Nothing moved: the room audit is identical to v3's and the master audit passes 25/25.
+
+- **Names:** every mesh's data now has its object's name (391 renamed), so Unreal asset names stay stable.
+- **UVs:** every mesh has UVs. Architecture (373 meshes) has a box projection at 1 UV unit = 1 m, for tiling textures. 222 other meshes had none and got the same projection; 26 fixtures keep their own. No material reads UVs yet, so nothing looks different.
+- **Normals and walls:** normals are consistent, no wall is open, and only a hidden 9.96 cm stub and a 2" shower curb are under 10 cm.
+- **Cleanup:** two empty v2 meshes are removed.
+- **Materials:** `exports/material-map.json` plans the Unreal material for each Blender material (proposed).
+- **Export format (D018, provisional):** FBX, one file per collection. In the Blender test on 92 meshes, FBX kept names, materials, UVs, parents and custom properties; USD rewrote every name. FBX's evaluated meshes carry `.001` names, so S08 must export them under the original names. The Unreal-side check is S07b and needs the editor running.
+
 ## Next milestone
 
-Plan sessions S02–S03 and S07 (S00, S01, S04, S05, S05b, S06a and S06b are done). S02–S03 cover the Unreal project baseline and finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S07 is the export-readiness pass on v3: names, UVs, normals and materials. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan sessions S02, S03 and S07b (S00, S01, S04, S05, S05b, S06a, S06b and S07a are done; PR #1–#9 merged on 2026-11-01).
+
+- **S02:** the Unreal project baseline, now unblocked.
+- **S03:** finishing PIPE-001 (stable mesh names, reimport cycle, door collision).
+- **S07b:** the Unreal-side FBX/USD import test, which confirms or revises D018 before S08. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 
 Published to the private FLIYP-KIC/modelo-viii-house repository on 2026-10-30; initial local and remote main hashes matched. GitHub Actions is configured and was triggered. Read the run for the current commit to establish its latest result. GitHub reports branch protection requires Pro for this private repository, so CI and PR rules currently rely on the working agreement rather than an enforced merge gate. [Verified settings and commands](REPOSITORY_SETTINGS.md).
+
+On 2026-11-01 the owner asked for the completed stack to be merged. PR #1–#9 (PIPE-001 through S06b) were merged to main in order, each with a merge commit after its CI passed. Branches are kept. main then equalled the S06b head, and CI on main passed.

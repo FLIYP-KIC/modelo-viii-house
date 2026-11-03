@@ -148,6 +148,11 @@
       "sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1"
     },
     {
+      "path": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+      "bytes": 926256,
+      "sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a"
+    },
+    {
       "path": "assets/models/Modelo-VIII-reviewed-v3.blend",
       "bytes": 810643,
       "sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd"
@@ -293,14 +298,29 @@
       "sha256": "9620b281b9d6c925025faacea9daaa775a41772d3a66ae754875c1147a95f1e4"
     },
     {
+      "path": "evidence/v3/export-prep-record.json",
+      "bytes": 1727,
+      "sha256": "1aed0cb05352e1b1a88eff308156660f18f5c89f3ab53cc09ecdcafdf5649be6"
+    },
+    {
+      "path": "evidence/v3/format-test-record.json",
+      "bytes": 3673,
+      "sha256": "9528f9916b61da8faa7c5136e045a4139241eb8d34a957bc35db92c65b5f788f"
+    },
+    {
       "path": "evidence/v3/master-audit.json",
-      "bytes": 4776,
-      "sha256": "8e2f5885f7c3d22ec68f7b231120017339548253b2ed597d7eb64aa582bcf633"
+      "bytes": 4778,
+      "sha256": "4abb67c3c0003b273e17cc3b8439979670dd0ef78831c24f349540c36718799f"
     },
     {
       "path": "evidence/v3/room-audit-v2.json",
       "bytes": 56880,
       "sha256": "8269425ea23a37a9633c40274373114ce89a7abeacc0111f2d867e38464157ae"
+    },
+    {
+      "path": "evidence/v3/room-audit-v3.1.json",
+      "bytes": 61062,
+      "sha256": "f975a3d9175c6c3555418c433dd83e99bfeda45acfbad9757d0151730a99bce6"
     },
     {
       "path": "evidence/v3/room-audit-v3.json",
@@ -316,6 +336,11 @@
       "path": "exports/README.md",
       "bytes": 1183,
       "sha256": "74fbb23feeba742495169f423ecde4bed67b859260ac48d0e4291f457314ae00"
+    },
+    {
+      "path": "exports/material-map.json",
+      "bytes": 4793,
+      "sha256": "f44a1235a52fc04e17d7aee33d80aa858adcfd4369eb997b2ac7dd7ef74a2159"
     },
     {
       "path": "exports/pipe001-powder-room/Modelo-VIII-v2-powder-room.fbx",

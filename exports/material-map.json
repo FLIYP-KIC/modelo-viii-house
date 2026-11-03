@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "purpose": "Plan S07: map each material used by the master scene to a planned Unreal master-material family and instance name, for S08/S10",
+  "status": "proposed",
+  "families": {
+    "M_Arch_Opaque": "Opaque PBR: base colour or texture, roughness, normal; world-aligned or UV0 at 1 UV unit = 1 m",
+    "M_Arch_Wood": "Opaque PBR with a grain direction parameter",
+    "M_Arch_Metal": "Metallic PBR",
+    "M_Arch_Ceramic": "Opaque glossy PBR",
+    "M_Arch_Glass": "Translucent (or thin translucent) glass; not on Nanite meshes",
+    "M_Arch_Water": "Translucent water surface"
+  },
+  "notes": [
+    "Names follow Unreal conventions: master materials M_, instances MI_. Final products follow FIN-001 and RFI-008/009; looks are approved from S11 (LOOK-001).",
+    "Blender keeps its simple colour materials; this table is the hand-over for import, not a change to the .blend.",
+    "Materials not used by the master scene (the Tour | staging set and the default 'Material') are left to the presentation work."
+  ],
+  "materials": [
+    {
+      "blender": "Warm white plaster",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Plaster_WarmWhite",
+      "used_on": "walls, ceilings, parapets, bulkheads",
+      "drawing_finish": "A-6: 3/8\" smooth cement plaster, white matte paint on interior walls and ceilings"
+    },
+    {
+      "blender": "Concrete",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Concrete_Exposed",
+      "used_on": "slab edges, exterior concrete, splash blocks, meter boxes",
+      "drawing_finish": "A-3: exposed concrete texture at the front bay; A-6: polished concrete in the carport and storage"
+    },
+    {
+      "blender": "Facade tile - provisional finish",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_FacadeTile_Proposed",
+      "used_on": "the 19'-6\" front volume",
+      "drawing_finish": "A-3: tile selected by developer (RFI-008)"
+    },
+    {
+      "blender": "Roof waterproofing",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Roof_Waterproofing",
+      "used_on": "roof finish",
+      "drawing_finish": "A-2 falls and ridge not yet modelled (F-11 note)"
+    },
+    {
+      "blender": "Neutral display ground",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Ground_Illustrative",
+      "used_on": "display ground (illustrative site, D012/D017)"
+    },
+    {
+      "blender": "Light limestone floor",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_FloorTile_Ceramic",
+      "used_on": "floor finishes, stair treads, porch",
+      "drawing_finish": "A-6: ceramic tile over cement bond, 3\" tile base; non-slip at the porch (RFI-009)"
+    },
+    {
+      "blender": "Pale stone worktop",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Worktop_Stone",
+      "used_on": "kitchen counters, island, backsplash",
+      "drawing_finish": "A-5 shows a backsplash; product not specified (RFI-009)"
+    },
+    {
+      "blender": "Interior pale oak",
+      "unreal_family": "M_Arch_Wood",
+      "unreal_instance": "MI_Wood_PaleOak",
+      "used_on": "doors, cabinets, vanities"
+    },
+    {
+      "blender": "Dark bronze aluminum",
+      "unreal_family": "M_Arch_Metal",
+      "unreal_instance": "MI_Aluminium_DarkBronze",
+      "used_on": "window and door frames",
+      "drawing_finish": "A-6: bronze-painted aluminium frames"
+    },
+    {
+      "blender": "Fixture | Chrome",
+      "unreal_family": "M_Arch_Metal",
+      "unreal_instance": "MI_Metal_Chrome",
+      "used_on": "taps, hose bibs, cleanouts, roof drains and vents, mirror, wire shelf"
+    },
+    {
+      "blender": "Appliance dark metal",
+      "unreal_family": "M_Arch_Metal",
+      "unreal_instance": "MI_Metal_ApplianceDark",
+      "used_on": "fridge, meter socket, condensing units, solar heater"
+    },
+    {
+      "blender": "Tour | Brushed chrome",
+      "unreal_family": "M_Arch_Metal",
+      "unreal_instance": "MI_Metal_BrushedChrome",
+      "used_on": "one v2 tour object in collection 01 (Tour | Shower control)"
+    },
+    {
+      "blender": "White porcelain",
+      "unreal_family": "M_Arch_Ceramic",
+      "unreal_instance": "MI_Porcelain_White",
+      "used_on": "sanitary ware, light fixtures, switch and outlet plates, A/C heads"
+    },
+    {
+      "blender": "Clear blue-green architectural glass",
+      "unreal_family": "M_Arch_Glass",
+      "unreal_instance": "MI_Glass_Clear",
+      "used_on": "window and door glazing, shower screens",
+      "drawing_finish": "Translucent: keep off Nanite meshes (PIPE-001 finding)"
+    },
+    {
+      "blender": "Fixture | Water",
+      "unreal_family": "M_Arch_Water",
+      "unreal_instance": "MI_Water_Still",
+      "used_on": "WC water surfaces"
+    }
+  ]
+}

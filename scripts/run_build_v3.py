@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Build the v3 master from the v2 master in background Blender, with embedded automatic scripts disabled.
+"""Build a master revision in background Blender, with embedded automatic scripts disabled.
 
-The input file is opened read-only and must keep its SHA-256; the new model is saved separately.
+Stages: `v3` builds v3 from the v2 master (build_v3.py: S06 corrections and elements); `export` builds
+v3.1 from v3 (prepare_export.py: S07 names, UVs and normals). The input file is opened read-only and
+must keep its SHA-256; the new model is saved separately.
 """
 import argparse
 import hashlib
@@ -13,6 +15,12 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+STAGES = {  # stage: (script, source, output, record)
+    "v3": ("build_v3.py", "assets/models/Modelo-VIII-reviewed-v2.blend", "assets/models/Modelo-VIII-reviewed-v3.blend",
+           "evidence/v3/build-v3-record.json"),
+    "export": ("prepare_export.py", "assets/models/Modelo-VIII-reviewed-v3.blend", "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+               "evidence/v3/export-prep-record.json"),
+}
 
 
 def inside(path, roots):
@@ -25,18 +33,23 @@ def digest(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", default="assets/models/Modelo-VIII-reviewed-v2.blend")
-    parser.add_argument("--output", default="assets/models/Modelo-VIII-reviewed-v3.blend")
-    parser.add_argument("--record", default="evidence/v3/build-v3-record.json")
+    parser.add_argument("--stage", choices=STAGES, default="v3")
+    parser.add_argument("--source")
+    parser.add_argument("--output")
+    parser.add_argument("--record")
     parser.add_argument("--previews", default="", help="folder under assets/ or work/ for the floor previews; omit to skip rendering")
     parser.add_argument("--force", action="store_true", help="replace an existing output model")
     args = parser.parse_args()
-    source, output, record = ((ROOT / value).resolve() for value in (args.source, args.output, args.record))
+    script, *defaults = STAGES[args.stage]
+    chosen = [value or default for value, default in zip((args.source, args.output, args.record), defaults)]
+    if args.output and not args.record and Path(args.output).parts[:1] == ("work",):  # a trial build keeps its record in work/ too
+        chosen[2] = str(Path(args.output).with_name(Path(args.output).stem + "-record.json"))
+    source, output, record = ((ROOT / value).resolve() for value in chosen)
     if not source.is_relative_to(ROOT) or not source.is_file() or source.suffix != ".blend":
         parser.error("--source must name an existing .blend inside this repository")
-    allowed = (inside(output, {"work"}) or (output.parent == ROOT / "assets/models" and output.name.startswith("Modelo-VIII-reviewed-v3")))
+    allowed = inside(output, {"work"}) or output == (ROOT / defaults[1]).resolve()  # each stage writes only its own model
     if output == source or not allowed or output.suffix != ".blend" or (output.exists() and os.path.samefile(output, source)):
-        parser.error("--output must be a .blend under work/ or assets/models/Modelo-VIII-reviewed-v3*.blend, never the source")
+        parser.error(f"--output must be a .blend under work/ or {defaults[1]}, never the source")
     if output.exists() and not args.force:
         parser.error(f"{output.relative_to(ROOT)} exists; pass --force to rebuild it")
     if not inside(record, {"evidence", "work"}) or record.suffix != ".json":
@@ -51,7 +64,7 @@ def main():
     before = digest(source)
     record.unlink(missing_ok=True)  # never report a previous run's record as this one's
     command = [str(blender), "--background", "--factory-startup", "--disable-autoexec", str(source), "--python-exit-code", "1",
-               "--python", str(ROOT / "scripts/build_v3.py"), "--", "--output", output.relative_to(ROOT).as_posix(),
+               "--python", str(ROOT / "scripts" / script), "--", "--output", output.relative_to(ROOT).as_posix(),
                "--record", record.relative_to(ROOT).as_posix(),
                "--previews", previews.relative_to(ROOT).as_posix() if previews else ""]
     print("Building", output.relative_to(ROOT), "from", source.relative_to(ROOT), flush=True)
@@ -70,7 +83,8 @@ def main():
     else:
         report["status"] = "failed"
     record.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    print(f"{report['status'].upper()}: {len(report.get('changes', []))} changes; record {record.relative_to(ROOT)}")
+    summary = f"{len(report['changes'])} changes" if "changes" in report else f"{report.get('names', {}).get('renamed', 0)} meshes renamed"
+    print(f"{report['status'].upper()}: {summary}; record {record.relative_to(ROOT)}")
     if report.get("error"):
         print("  error:", report["error"], file=sys.stderr)
     return 0 if built else 1
