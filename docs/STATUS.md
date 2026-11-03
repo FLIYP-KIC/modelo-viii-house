@@ -209,4 +209,6 @@ Plan session S08 next (S00–S07b are done; PR #1–#9 merged on 2026-11-01).
 
 Published to the private FLIYP-KIC/modelo-viii-house repository on 2026-10-30; initial local and remote main hashes matched. GitHub Actions is configured and was triggered. Read the run for the current commit to establish its latest result. GitHub reports branch protection requires Pro for this private repository, so CI and PR rules currently rely on the working agreement rather than an enforced merge gate. [Verified settings and commands](REPOSITORY_SETTINGS.md).
 
+On 2026-11-02 the owner asked for PR #10–#13 (S07a, S07b, S02, S03) to be merged. They were merged in order with merge commits, branches kept; main then equalled the S03 head, and CI on main passed.
+
 On 2026-11-01 the owner asked for the completed stack to be merged. PR #1–#9 (PIPE-001 through S06b) were merged to main in order, each with a merge commit after its CI passed. Branches are kept. main then equalled the S06b head, and CI on main passed.

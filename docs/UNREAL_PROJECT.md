@@ -53,6 +53,7 @@ Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: w
 python3 scripts/archive_unreal.py --status      # is the project unchanged since the last archive?
 python3 scripts/archive_unreal.py --note "why"  # quit Unreal first; writes the zip and its record
 python3 scripts/archive_unreal.py --verify "<zip>"
+python3 scripts/archive_unreal.py --prune       # D020: keep the 3 newest and milestones, Trash the rest
 ```
 
 - **Where:** archives go to `~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives/` (iCloud Drive), named `ModelVIII-<UTC time>.zip`.
@@ -66,6 +67,12 @@ python3 scripts/archive_unreal.py --verify "<zip>"
   - The zip's own SHA-256 repeats only with the same Python and zlib.
 - **Record:** `unreal/archives.json` gives each archive's size, SHA-256, file count and tree hash. It also gives `git_head` and whether the working tree had changes, because an archive is usually made before its session's commit; the commit that adds the entry is the one to pair it with.
 - **After each archive:** run `python3 scripts/update_manifest.py`, then commit `unreal/archives.json` together with `assets/manifest.json`. Otherwise `check_project.py` reports the record as changed. The same applies whenever the editor rewrites a `Config/` file: those files are hash-registered on purpose, so a settings change is always a deliberate commit.
+- **Cleanup (D020):** after each new archive, run `--prune`.
+  - It keeps the 3 newest archives and every milestone. Make a milestone with `--milestone` at the end of a plan phase, before a bulk change, or before a hand-over.
+  - It moves the rest to the macOS Trash, never deleting them outright, and marks their record entries `pruned_utc`.
+  - It acts only when the newest archive verifies and the other kept archives are on this Mac.
+  - It never overwrites anything in the Trash, and it reports, without marking, any archive iCloud has offloaded.
+  - The first milestone is `ModelVIII-20261103T000702Z.zip`, the end of phase 0.
 - **When to archive:**
   - after any session that changes Content;
   - before a bulk change;

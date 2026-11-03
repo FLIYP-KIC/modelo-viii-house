@@ -13,7 +13,8 @@
    "tree_sha256": "ce6860f618738a08246481aa31402e824ee5cc92c4663d462155a212dac357c8",
    "git_head": "6ac5263bebfc1972c3234d541b9546b483e76bc3",
    "git_tree_had_changes": true,
-   "note": "S02 baseline: project moved to unreal/ModelVIII, First Person pack added, House folders created"
+   "note": "S02 baseline: project moved to unreal/ModelVIII, First Person pack added, House folders created",
+   "milestone": false
   },
   {
    "name": "ModelVIII-20261102T234628Z.zip",
@@ -27,7 +28,8 @@
    "tree_sha256": "52ab0fbb341d4cd0e9c21a63b4c953994cb07872137bec15033c83d9998f4af3",
    "git_head": "bccd68124ad459435185a19544c02695626343de",
    "git_tree_had_changes": true,
-   "note": "S03: PIPE-001 v3.1 powder room imported with stable names and the preserve reimport pipeline, mesh rules applied, edit and revert reimports"
+   "note": "S03: PIPE-001 v3.1 powder room imported with stable names and the preserve reimport pipeline, mesh rules applied, edit and revert reimports",
+   "milestone": false
   },
   {
    "name": "ModelVIII-20261103T000702Z.zip",
@@ -41,7 +43,8 @@
    "tree_sha256": "1c675185beec9acde706f590399b3a243e547bbfd15c1ff78de937a0db6943ba",
    "git_head": "bccd68124ad459435185a19544c02695626343de",
    "git_tree_had_changes": true,
-   "note": "S03 final: reimport with the hardened scripts; Unreal now matches the committed FBX"
+   "note": "S03 final: reimport with the hardened scripts; Unreal now matches the committed FBX",
+   "milestone": true
   }
  ]
 }

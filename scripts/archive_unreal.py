@@ -5,6 +5,12 @@
     python3 scripts/archive_unreal.py --verify ZIP         check a zip against unreal/archives.json
     python3 scripts/archive_unreal.py --restore ZIP        verify, then unpack Content/ into the project
     python3 scripts/archive_unreal.py --status             is the project unchanged since the last archive?
+    python3 scripts/archive_unreal.py --prune              keep the 3 newest archives and milestones; Trash the rest
+
+D020: add --milestone when archiving at the end of a plan phase, before a bulk change or before a hand-over.
+--prune acts only when the newest archive verifies and the other kept archives are on this Mac; it moves the other
+archives to the macOS Trash (never overwriting or deleting) and marks their record entries "pruned_utc", so the
+history stays. An archive not on this Mac (offloaded by iCloud) is reported and left unmarked.
 
 Git keeps the .uproject and Config/; the zip holds those too, plus Content/ and any Plugins/, so a Git
 checkout plus one archive rebuilds the project's files (empty folders are not archived). Left out: the
@@ -35,6 +41,8 @@ GENERATED = {"DerivedDataCache", "Intermediate", "Saved", "Binaries", ".vs"}
 RESTORED = {"Content", "Plugins"}  # Git provides the .uproject and Config/
 ZIP_TIME = (1980, 1, 1, 0, 0, 0)  # fixed, so the zip's bytes depend only on its files (and zlib)
 BLOCK = 1024 * 1024
+KEEP_NEWEST = 3  # D020
+TRASH = Path.home() / ".Trash"
 
 
 def file_hash(path):
@@ -143,7 +151,7 @@ def editor_running():
     return subprocess.run(["pgrep", "-x", "UnrealEditor"], capture_output=True).returncode == 0
 
 
-def archive(project, dest, record, note="", now=None):
+def archive(project, dest, record, note="", now=None, milestone=False):
     """Write <dest>/<project>-<UTC time>.zip, check it, then append its entry to the record. Returns the entry."""
     now = now or datetime.now(timezone.utc)
     data = load_record(record)  # fail before writing anything if the record is unreadable
@@ -178,6 +186,7 @@ def archive(project, dest, record, note="", now=None):
         "git_head": commit,
         "git_tree_had_changes": dirty,
         "note": note,
+        "milestone": milestone,
     }
     data["archives"].append(entry)
     save_record(record, data)
@@ -255,6 +264,48 @@ def restore(path, project, record):
     return len(members), checkout_differences(path, project)
 
 
+def trash_target(trash, name):
+    """A Trash path that does not exist yet, so nothing already in the Trash is overwritten."""
+    target, stem, suffix, n = trash / name, Path(name).stem, Path(name).suffix, 1
+    while target.exists():
+        target, n = trash / f"{stem} ({n}){suffix}", n + 1
+    return target
+
+
+def prune(dest, record, trash=TRASH, keep_newest=KEEP_NEWEST, now=None):
+    """Move archives that D020 does not keep to the Trash and mark them pruned.
+    Acts only when the newest archive verifies and every other kept archive is present as a file. An entry whose
+    zip is not on this Mac (deleted, or offloaded by iCloud) is reported, not marked. The record is saved after
+    each move. Returns (names moved, names not found)."""
+    now = now or datetime.now(timezone.utc)
+    data = load_record(record)
+    live = [e for e in data["archives"] if not e.get("pruned_utc")]
+    if not live:
+        return [], []
+    newest = dest / live[-1]["name"]
+    problems = verify(newest, record)
+    if problems:
+        raise ValueError(f"the newest archive {newest.name} does not verify, so nothing is pruned: {'; '.join(problems)}")
+    keep = {e["name"] for e in live[-keep_newest:]} | {e["name"] for e in live if e.get("milestone")}
+    absent = sorted(name for name in keep if not (dest / name).is_file())
+    if absent:
+        raise ValueError(f"kept archives are not on this Mac ({', '.join(absent)}); download them from iCloud first")
+    moved, missing = [], []
+    for entry in live:
+        if entry["name"] in keep:
+            continue
+        source = dest / entry["name"]
+        if not source.is_file():
+            missing.append(entry["name"])
+            continue
+        trash.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(source), str(trash_target(trash, source.name)))
+        entry["pruned_utc"] = now.isoformat(timespec="seconds")
+        save_record(record, data)
+        moved.append(entry["name"])
+    return moved, missing
+
+
 def status(project, record):
     archives = load_record(record)["archives"]
     if not archives:
@@ -282,9 +333,17 @@ def run(args, parser):
     if args.status:
         print(status(PROJECT, RECORD))
         return 0
+    if args.prune:
+        moved, missing = prune(args.dest, RECORD)
+        print(f"Moved {len(moved)} archives to the Trash: {', '.join(moved)}" if moved else "Nothing moved (D020 keeps the rest)")
+        if missing:
+            print(f"Not on this Mac, left unmarked: {', '.join(missing)} (offloaded by iCloud or deleted; download and prune again)")
+        if moved:
+            print("Next: python3 scripts/update_manifest.py, then commit unreal/archives.json and assets/manifest.json.")
+        return 0
     if editor_running() and not args.allow_running_editor:
         parser.error("Unreal Editor is running; quit it so Content/ is fully saved, then archive")
-    entry = archive(PROJECT, args.dest, RECORD, note=args.note)
+    entry = archive(PROJECT, args.dest, RECORD, note=args.note, milestone=args.milestone)
     print(f"Archived {entry['files']} files to {entry['location']}/{entry['name']} "
           f"({entry['bytes']:,} bytes, SHA-256 {entry['sha256']}); recorded in {RECORD.relative_to(ROOT)}.")
     print("Next: python3 scripts/update_manifest.py, then commit unreal/archives.json and assets/manifest.json.")
@@ -297,11 +356,15 @@ def main():
     action.add_argument("--verify", type=Path, metavar="ZIP")
     action.add_argument("--restore", type=Path, metavar="ZIP")
     action.add_argument("--status", action="store_true")
+    action.add_argument("--prune", action="store_true", help="D020: keep the 3 newest and milestones, Trash the rest")
+    parser.add_argument("--milestone", action="store_true", help="mark the new archive as kept by --prune (D020)")
     parser.add_argument("--note", default="", help="why this archive was made")
     parser.add_argument("--dest", type=Path, default=Path(os.environ.get("MODELO_ARCHIVE_DIR", DEST)))
     parser.add_argument("--allow-running-editor", action="store_true",
                         help="archive while Unreal runs (only if everything is saved)")
     args = parser.parse_args()
+    if args.milestone and (args.verify or args.restore or args.status or args.prune):
+        parser.error("--milestone only applies when making a new archive")
     try:
         return run(args, parser)
     except (OSError, ValueError, zipfile.BadZipFile) as error:

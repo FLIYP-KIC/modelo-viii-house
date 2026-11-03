@@ -34,6 +34,7 @@ These are the project's canonical working rules. Provider-specific entry files o
 - Do not install add-ons, copy third-party assets or incur paid services just because a guide mentions them. Record source, license and redistribution constraints for assets actually adopted.
 - Before installing or using any skill, plugin, MCP server, add-on, CLI tool or downloaded asset, complete docs/TOOLING_SECURITY.md and get an `approved` register row (D009).
 - Large build work follows the session plan in docs/build-plan/: pick up only a session whose dependencies are done, and update its tracker row.
+- Unreal backups (D013, D020): after any session that changes Unreal content, quit Unreal and run `python3 scripts/archive_unreal.py` (add `--milestone` at the end of a plan phase, before a bulk change or before a hand-over). Then run `python3 scripts/archive_unreal.py --prune`. It keeps the 3 newest archives plus every milestone and moves the rest to the macOS Trash, never deleting outright; their entries stay in `unreal/archives.json`, marked pruned. Commit the record with the refreshed manifest.
 
 ## Verification before reporting completion
 

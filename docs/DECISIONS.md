@@ -169,3 +169,17 @@ The model's doors are closed: Door 7's leaf fills its opening. For the walkthrou
 - **Where it is set:** on the static mesh's default collision, not on the actor. Imported actors use their mesh's default collision (`bUseDefaultCollision`), so a per-actor setting is overridden when the game starts (found in S03).
 - **To revisit in S12 (TOUR-001):** model doors open, or keep exterior doors solid, if the owner prefers. That change goes in the rule's word list or in the Blender model.
 
+## D020 — Unreal backup retention (owner request, 2026-11-02)
+
+Backups are needed whenever Unreal content changes (D013), so they pile up. About 78 MB each in 2026-11. The rule for keeping them:
+
+- **Keep:**
+  - the **3 newest** archives;
+  - every archive marked as a **milestone**: made with `--milestone` at the end of a plan phase, before a bulk change, or before handing the project to another machine.
+- **Prune the rest** with `python3 scripts/archive_unreal.py --prune`, run after each new archive:
+  - it acts only when the newest archive verifies against its record and every other kept archive is on this Mac;
+  - it moves the others to the macOS Trash, so they stay recoverable until the Trash is emptied. It never deletes them outright and never overwrites anything already in the Trash;
+  - it reports, and leaves unmarked, an archive whose zip is not on this Mac (offloaded by iCloud or deleted);
+  - it marks their entries in `unreal/archives.json` with the date pruned, keeping the history (name, hash, size, note).
+- **First milestone:** `ModelVIII-20261103T000702Z.zip`, the end of phase 0 (S00–S03 done).
+
