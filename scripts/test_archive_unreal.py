@@ -167,6 +167,54 @@ class ArchiveTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             au.collect(self.project)
 
+    def test_prune_keeps_newest_three_and_milestones_and_moves_the_rest_to_trash(self):
+        trash = Path(self.tmp.name) / "Trash"
+        stamps = [datetime(2026, 11, day, tzinfo=timezone.utc) for day in range(1, 7)]
+        names = []
+        for i, when in enumerate(stamps):
+            entry = au.archive(self.project, self.dest, self.record, now=when, milestone=(i == 1))
+            names.append(entry["name"])
+        moved, missing = au.prune(self.dest, self.record, trash=trash, now=stamps[-1])
+        self.assertEqual((moved, missing), ([names[0], names[2]], []))
+        self.assertEqual(sorted(p.name for p in trash.iterdir()), sorted(moved))
+        self.assertEqual(sorted(p.name for p in self.dest.iterdir()), sorted([names[1]] + names[3:]))
+        entries = {e["name"]: e for e in json.loads(self.record.read_text())["archives"]}
+        self.assertEqual(sorted(n for n, e in entries.items() if e.get("pruned_utc")), sorted(moved))
+        self.assertEqual(au.prune(self.dest, self.record, trash=trash), ([], []))
+
+    def test_prune_never_overwrites_the_trash_and_skips_missing_files(self):
+        trash = Path(self.tmp.name) / "Trash"
+        names = [au.archive(self.project, self.dest, self.record, now=datetime(2026, 11, d, tzinfo=timezone.utc))["name"]
+                 for d in range(1, 6)]
+        trash.mkdir()
+        (trash / names[0]).write_text("an older copy already in the Trash")
+        (self.dest / names[1]).unlink()  # offloaded by iCloud
+        moved, missing = au.prune(self.dest, self.record, trash=trash)
+        self.assertEqual((moved, missing), ([names[0]], [names[1]]))
+        self.assertEqual((trash / names[0]).read_text(), "an older copy already in the Trash")
+        self.assertTrue((trash / names[0].replace(".zip", " (1).zip")).is_file())
+        entries = {e["name"]: e for e in json.loads(self.record.read_text())["archives"]}
+        self.assertNotIn("pruned_utc", entries[names[1]])
+
+    def test_prune_refuses_when_a_kept_archive_is_missing(self):
+        names = [au.archive(self.project, self.dest, self.record, now=datetime(2026, 11, d, tzinfo=timezone.utc))["name"]
+                 for d in range(1, 5)]
+        (self.dest / names[2]).unlink()
+        with self.assertRaises(ValueError):
+            au.prune(self.dest, self.record, trash=Path(self.tmp.name) / "Trash")
+        self.assertTrue((self.dest / names[0]).is_file())
+
+    def test_prune_refuses_when_the_newest_archive_does_not_verify(self):
+        trash = Path(self.tmp.name) / "Trash"
+        for day in (1, 2, 3, 4):
+            _, path = self.make(now=datetime(2026, 11, day, tzinfo=timezone.utc))
+        raw = bytearray(path.read_bytes())
+        raw[-30] ^= 0xFF
+        path.write_bytes(bytes(raw))
+        with self.assertRaises(ValueError):
+            au.prune(self.dest, self.record, trash=trash)
+        self.assertFalse(trash.exists())
+
     @unittest.skipUnless(os.environ.get("RUN_SLOW_TESTS"), "set RUN_SLOW_TESTS=1 to archive a >2 GiB file")
     def test_file_over_2_gib_uses_zip64(self):
         with (self.project / "Content/Big.uasset").open("wb") as big:

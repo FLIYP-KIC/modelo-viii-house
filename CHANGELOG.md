@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-02 — PR #10–#13 merged; Unreal backup cleanup rule (D020)
+
+- At the owner's request, merged PR #10–#13 (S07a, S07b, S02, S03) into main in order, each CI-green, with merge commits; branches kept. main then equalled the S03 head, and CI on main passed.
+- Added D020 and an AGENTS.md rule.
+  - Unreal backups keep the 3 newest archives plus milestones.
+  - `python3 scripts/archive_unreal.py --prune` moves the rest to the macOS Trash and marks them pruned in `unreal/archives.json`.
+  - `--milestone` marks an archive to keep.
+  - 2 new tests.
+- Marked `ModelVIII-20261103T000702Z.zip` (the end of phase 0) as the first milestone. A first `--prune` moved nothing.
+
 ## 2026-11-02 — plan S03: PIPE-001 reimport proof
 
 - **`scripts/fbx_export.py`:** new spec option `stable_mesh_names`. It gives each exported mesh, in memory, a modifier-free mesh named after its object, and checks the FBX geometry names. `run_fbx_export.py` gained `--record`.
