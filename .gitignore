@@ -22,7 +22,11 @@ renders/
 .idea/
 .vscode/
 
-# Unreal generated files; source/content/config remain tracked
+# Unreal (D013): Git keeps each project's .uproject and Config/ only. Content (.uasset/.umap) lives in the
+# dated iCloud archives listed in unreal/archives.json (scripts/archive_unreal.py); generated folders never.
+unreal/**/Content/
+*.uasset
+*.umap
 **/DerivedDataCache/
 **/Intermediate/
 **/Saved/

@@ -42,7 +42,7 @@ A beautiful render is not evidence of accuracy. An accurate model is not evidenc
 - Drawing PDF, 19 pages. Sheet labels found in its text: A-1…A-7 (architecture), S-1…S-4 (structural), E-1…E-3 (electrical and low voltage) and P-1…P-9 (plumbing; some labels may be cross-references). Titles include roof drainage, tile selection and planting. Only the A sheets have been used so far.
 - PIPE-001: the powder room imports into UE 5.8.4 with exact bounds, 100 cm per metre and the expected Y flip (`exports/pipe001-powder-room/unreal-import-check.json`). Reimport is not yet proven.
 - Hardware: M4 Mac mini, 16 GB (Epic's minimum; 32 GB recommended), macOS 26.5.2, UE 5.8.4, Xcode 26.1.1 and Metal toolchain, Blender 5.2.3 LTS.
-- Unreal project: local `ModelVIII/` at the repository root, Third Person template, untracked.
+- Unreal project: `unreal/ModelVIII/` since S02. Git tracks the .uproject and Config/; content is in iCloud archives (D013, docs/UNREAL_PROJECT.md).
 
 ## Phases and sessions
 
@@ -52,7 +52,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | --- | --- | --- | --- | --- | --- | --- |
 | S00 | Owner decisions and scope lock | [0 Foundations](phase-0-foundations.md) | — | **Yes** | S | done (D010–D014) |
 | S01 | Tool vetting and installation | 0 | S00 | Install approval | M | done (D015) |
-| S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged (done 2026-11-01) | — | M | proposed, unblocked |
+| S02 | Unreal project baseline | 0 | S00, S01, PR #1 merged (done 2026-11-01) | — | M | done (project at unreal/ModelVIII; First Person pack; settings in docs/UNREAL_PROJECT.md; first iCloud archive recorded; PIPE-001 verify 6/6 after the move) |
 | S03 | Finish PIPE-001 (stable names, reimport, collision) | 0 | S02 | — | M | proposed |
 | S04 | Drawing register and RFI list | [1 Accuracy](phase-1-accuracy.md) | S00 | Architect answers (async) | M | done (RFI-001…010, OQ-1…4 open) |
 | S05 | Room-by-room accuracy audit, part a (plan dimensions, openings, levels, presence) | 1 | S04 | — | L | done (95 ok / 8 wrong / 14 missing; docs/ACCURACY_FINDINGS.md) |
@@ -167,6 +167,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-01 | S06b done: the 169 tabulated elements are placed in v3 by `scripts/place_elements.py` within the v3 build, with a ±5 cm position check (EP-01). F-23 (porch canopy, A-2) was found and fixed | E-1's porch light had no ceiling | Claude Code |
 | 2026-11-01 | PR #1–#9 merged at the owner's request. S07 split into S07a (done: v3.1 export-ready by `run_build_v3.py --stage export`; D018 provisional) and S07b (Unreal-side format test); S08 now depends on S07b | The Unreal editor was not running, so only the Blender side of the FBX/USD test could run | Claude Code |
 | 2026-11-02 | S07b done: D018 confirmed (FBX per collection). Conditions for S08: the "Preserve Editor Changed Properties" reimport strategy, reimport through the SceneImport asset, evaluated meshes under object names, collision | Unreal test on 92 meshes: the default strategy ignored Blender moves; USD merged everything into one actor, so no Unreal-side edit could be made, and its reimport added assets | Claude Code |
+| 2026-11-02 | S02 done: project at `unreal/ModelVIII`, First Person pack, settings recorded (docs/UNREAL_PROJECT.md), iCloud archive routine with a tested restore. Auto exposure off and the TAA/TSR comparison move to S09 | Turning auto exposure off before any level has a post-process volume renders every level white | Claude Code |
 
 ## Related documents
 

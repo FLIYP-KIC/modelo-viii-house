@@ -20,7 +20,7 @@ Statuses describe repository evidence, not assumptions about software installed 
 | TOUR-001 | Planned | Continuous interactive walkthrough | Player start, suitable eye height, openings/stairs collision test, reachable rooms |
 | TOUR-002 | Planned | Final marketing cinematics (1080p, ~90 s, music only per D010) | Approved look, native frame renders, complete decode and all-shot review; existing video is concept quality |
 | PIPE-002 | Planned | Portable supported rebuild/export pipeline | Migrate historical snippets deliberately; validate from a clean project before calling reproducible |
-| STORE-001 | Decided (D013) | Binary storage strategy | Git keeps config/scripts/evidence; Unreal content in dated iCloud Drive archives with recorded hashes; implement in S02 |
+| STORE-001 | Done (D013, S02) | Binary storage strategy | Git keeps config/scripts/evidence; Unreal content in dated iCloud Drive archives with recorded hashes. S02 implemented the routine (`scripts/archive_unreal.py`, `unreal/archives.json`, ignore rules) and tested a restore |
 
 Plan sessions that close these items:
 

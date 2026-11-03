@@ -20,7 +20,7 @@ Updated: 2026-11-02. Revision: v3.1 (export-ready v3: S06a corrections, S06b eng
 
 Generic fixtures, simplified construction, provisional finishes and virtual furniture remain. Hidden structure/services, roof drainage falls, precise weatherproofing and site survey are incomplete. Door sizes, stair annotations, front glazing head heights and printed area totals require reconciliation. No construction certification is implied.
 
-No .uproject is committed. UE 5.8.4 is installed on the owner's M4 Mac mini and a local project exists (see below), but its content is not in the repository. A scene reimport has been shown only on S07b's two test collections, not on the house. The Blender MCP connection does not itself establish Unreal control.
+UE 5.8.4 is installed on the owner's M4 Mac mini. The project is at `unreal/ModelVIII/` (S02): Git holds its .uproject and Config/, and its content is in dated iCloud archives (D013, [UNREAL_PROJECT.md](UNREAL_PROJECT.md)). A scene reimport has been shown only on S07b's two test collections, not on the house. The Blender MCP connection does not itself establish Unreal control.
 
 ## PIPE-001 FBX export (Blender side)
 
@@ -174,11 +174,18 @@ The 92 meshes of collections 06 and 09 were imported into scratch levels under `
   - no collision is generated;
   - scripted imports show "Unable to Check Out" dialogs that need an OK.
 
+## Unreal project baseline (S02, done 2026-11-02)
+
+- **Location:** the project moved from the repository root to `unreal/ModelVIII/`. The powder-room check passes 6 of 6 there, with all 30 meshes exactly where they were.
+- **First Person:** the First Person pack is added.
+- **Settings:** recorded in [UNREAL_PROJECT.md](UNREAL_PROJECT.md). Lumen runs on software ray tracing (D008), with distance fields, virtual shadow maps and TSR. Auto exposure stays on until the lighting session (S09), because switching it off now would make every existing level render white.
+- **Folders:** `/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` are created.
+- **Storage:** Git tracks only the .uproject and Config/. `scripts/archive_unreal.py` made the first iCloud Drive archive, recorded in `unreal/archives.json` (594 files, 77 MB). A restore from it rebuilt an identical file tree (empty folders aside).
+
 ## Next milestone
 
-Plan sessions S02, S03 and then S08 (S00, S01, S04, S05, S05b, S06a, S06b, S07a and S07b are done; PR #1–#9 merged on 2026-11-01).
+Plan sessions S03 and then S08 (S00, S01, S02, S04, S05, S05b, S06a, S06b, S07a and S07b are done; PR #1–#9 merged on 2026-11-01).
 
-- **S02:** the Unreal project baseline, now unblocked.
 - **S03:** finishing PIPE-001 (stable mesh names, reimport cycle, door collision). S07b's script already shows a working reimport route, which S03 can reuse.
 - **S08:** the full-house export and import, under D018's conditions; it needs S03. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 

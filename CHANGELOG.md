@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-02 — plan S02: Unreal project baseline
+
+- Moved the owner's Unreal project from the repository root to `unreal/ModelVIII/` (D013), with the editor closed.
+  - The First Person pack is added, and `/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` is created.
+  - `pipe001_verify.py` passes 6/6 from the new place (`evidence/unreal/2026-11-02-s02-pipe001-verify-after-move.json`).
+- Committed the `.uproject` and `Config/`. `.gitignore` now ignores Unreal `Content/`, `.uasset` and `.umap`, and `scripts/update_manifest.py` skips them.
+- Config changes:
+  - Lumen set explicitly to software ray tracing (D008);
+  - the Android file server off, with an empty security token so none is committed.
+- Added `scripts/archive_unreal.py` (archive, verify, restore, status) and its tests, `scripts/test_archive_unreal.py`, which now run in CI.
+  - The first iCloud Drive archive is recorded in `unreal/archives.json`.
+  - A restore test rebuilt an identical file tree (empty folders are not archived).
+- Added docs/UNREAL_PROJECT.md: location, fixed settings, content layout, archive and restore. Auto exposure stays on until S09, recorded there with the reason.
+
 ## 2026-11-02 — plan S07b: Unreal-side format test; D018 confirmed
 
 - Added `scripts/unreal/s07b_format_test.py`, run in the editor's Output Log. In scratch levels under `/Game/Tests/S07b`, it imports the 92-mesh test export three ways:

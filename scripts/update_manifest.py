@@ -16,8 +16,10 @@ def registered_files(root=ROOT):
                 continue
             if any(part in {"__pycache__", "DerivedDataCache", "Intermediate", "Saved", "Binaries", ".vs"} for part in path.parts):
                 continue
-            if path.suffix in {".pyc", ".log", ".tmp", ".bak"}:
+            if path.name.startswith(".") or path.suffix in {".pyc", ".log", ".tmp", ".bak", ".uasset", ".umap"}:
                 continue
+            if directory == "unreal" and "Content" in path.relative_to(root / directory).parts:
+                continue  # Unreal content is archived, not committed (D013)
             yield path
 
 

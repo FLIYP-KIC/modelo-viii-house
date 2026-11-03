@@ -23,6 +23,8 @@ jobs:
         run: python3 scripts/check_project.py
       - name: Test handoff policy against Git histories
         run: python3 scripts/test_handoff_policy.py -v
+      - name: Test the Unreal archive routine
+        run: python3 scripts/test_archive_unreal.py -v
       - name: Verify PR handoff updates
         if: github.event_name == 'pull_request'
         env:
