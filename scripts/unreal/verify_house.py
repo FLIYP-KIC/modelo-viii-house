@@ -9,6 +9,8 @@ case and punctuation, as pipe001_verify.py does), compares world bounds with Ble
 negated), and checks that the actor sits in the group's sub-level and that its static mesh asset carries the mesh's
 name inside the group's content folder. Every level actor with a static mesh must belong to a record (actors
 labelled with an --allow prefix, such as staging, are left out). The house's levels must have no unsaved changes.
+With --records <folder under work/>, a group's test record there (<id>-export-record.json, from run_house_export.py
+--records) replaces its committed one (plan S09).
 
 House checks, against project.json "expected": the 1 m cube is 100 cm; the ground, upper and roof slabs are
 767.08 cm wide with tops at 0, 259.08 and 515.62 cm; the three toilets face Unreal -Y (ground floor powder room),
@@ -103,7 +105,10 @@ def verify_group(group, by_key, common, boxes):
                        or not assets[0].startswith(group["content"].rstrip("/") + "/")):
             wrong_asset[obj["name"]] = assets
         rows.append(row)
+    expected = {key(o["mesh"]) for o in meshes if o.get("mesh")}
+    orphans = [n for n in common.assets_by_class(group["content"]).get("StaticMesh", []) if key(n) not in expected]
     summary = {"id": group["id"], "level": group["level"], "content": group["content"], "record_meshes": len(meshes),
+               "orphan_mesh_assets": orphans,
                "matched_once": len(rows), "missing": missing, "duplicated": duplicated, "max_drift_cm": round(worst, 4),
                "in_wrong_level": wrong_level, "wrong_mesh_asset": wrong_asset,
                "fbx_sha256": group["record"]["fbx"]["sha256"]}
@@ -143,9 +148,12 @@ def main():
     parser.add_argument("--groups", default="exports/house-v3.1/groups.json")
     parser.add_argument("--output", default="work/unreal-house-verify.json")
     parser.add_argument("--allow", nargs="*", default=[], help="actor label prefixes that are not part of the import")
+    parser.add_argument("--records", help="folder under work/ with test records that replace the committed ones")
     args = parser.parse_args(sys.argv[1:])
     output = common.repo_path(args.output, ".json", "work", must_exist=False)
     house, groups = common.load_groups(args.groups)
+    if args.records:
+        common.use_test_records(groups, args.records)
     expected = json.loads((common.REPO / "project.json").read_text(encoding="utf-8"))["expected"]
     world = common.editor_world()
     actors = unreal.get_editor_subsystem(unreal.EditorActorSubsystem).get_all_level_actors()
@@ -173,6 +181,9 @@ def main():
           {s["id"]: s["in_wrong_level"] for s in summaries if s["in_wrong_level"]}, "each group's actors in its own sub-level")
     check(checks, "mesh_assets_named_after_meshes", not any(s["wrong_mesh_asset"] for s in summaries),
           {s["id"]: s["wrong_mesh_asset"] for s in summaries if s["wrong_mesh_asset"]}, "asset name = mesh name, in the group's folder")
+    check(checks, "no_orphan_mesh_assets", not any(s["orphan_mesh_assets"] for s in summaries),
+          {s["id"]: s["orphan_mesh_assets"] for s in summaries if s["orphan_mesh_assets"]},
+          "every mesh asset in a group's folder belongs to its record (import_house.py --delete-orphans removes the rest)")
     expected_keys = {key(o["name"]) for g in groups for o in g["record"]["objects"]}
     allowed = tuple(k for k in (key(p) for p in args.allow) if k) or ("\0",)  # an empty prefix would allow everything
     stale = sorted(a.get_actor_label() for a in actors if mesh_components(a)
@@ -185,6 +196,7 @@ def main():
 
     report = {"checked_at_utc": common.now_utc(), "engine_version": unreal.SystemLibrary.get_engine_version(),
               "persistent_level": common.package_name(world), "groups_file": args.groups, "tolerance_cm": TOLERANCE_CM,
+              "test_records": {g["id"]: g["record_source"] for g in groups if "record_source" in g},
               "checks": checks, "groups": summaries, "objects": objects,
               "level_actor_count": len(actors), "mesh_actor_count": sum(1 for a in actors if mesh_components(a))}
     output.parent.mkdir(parents=True, exist_ok=True)

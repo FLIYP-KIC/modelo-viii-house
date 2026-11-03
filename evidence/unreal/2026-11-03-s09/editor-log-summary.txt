@@ -1,0 +1,20 @@
+Editor log: /Users/foleyfamily/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log, S09 session (2026-11-03)
+Unable to Check Out lines: 0
+LogPython Error lines: 0
+Commands run:
+Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --apply
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 04
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --check
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 01 04 06
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --check
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --remove
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --apply
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 01 04 06
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --check
+Cmd: py "<repo>/scripts/unreal/import_house.py" --delete-orphans --only 04 06
+Cmd: py "<repo>/scripts/unreal/s09_overrides.py" --remove
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/s09-verify-final.json

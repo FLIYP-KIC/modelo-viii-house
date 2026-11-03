@@ -196,8 +196,12 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - one per numbered collection, 01–09 and 12–15;
   - group 10, the two porch steps from collection `10 Presentation`. Its ground, driveway and walkway are site work for S15, and its cameras and lights belong to Unreal.
 - **Why:** a group can be reimported, hidden or checked on its own, and presentation work never edits a level that a reimport writes.
-- **Tested:** the plan's fallback, one level with outliner folders, was not needed. Import, rules, check and a group reimport worked with sub-levels (S08).
-- **How:** scripts set the group's sub-level current before an import or reimport (`import_house.py`), because Interchange places new actors in the current level.
+- **Tested:** the plan's fallback, one level with outliner folders, was not needed. Import, rules, check and a group reimport worked with sub-levels (S08); reimports keep Unreal-side overrides only with the route under "Reimport" below (S09).
+- **How:** scripts set the group's sub-level current before an import (`import_house.py`), because Interchange places new actors in the current level.
+- **Reimport (S09, 2026-11-03):** a reimport opens the group's sub-level on its own, then reopens `L_House` (`import_house.py --reimport`).
+  - Interchange finds each previously imported actor by "<world package>.<level>.<actor>", using the import level's world. A streamed sub-level's world is `L_House`'s, but the actors were recorded under their sub-level's package.
+  - With `L_House` open, no actor was found, so every actor of a reimported group was replaced. The Blender moves, reshapes, deletes and renames still arrived, but all material overrides set in Unreal were lost, even on a group with no change (S09, rounds 1–2).
+  - With the sub-level opened on its own, all four overrides survived, including one on an actor Blender moved (round 3). The layout stays as above; the one-level fallback was not needed.
 - **Consequence:** materials are imported per group: 44 material instances for 14 Blender materials. S10 should assign shared master materials, rather than edit those copies.
 
 ## D022 — the carport has a glass sectional garage door (owner confirmed, 2026-11-03; answers RFI-006)
@@ -208,5 +212,5 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - the headroom its tracks and opener need;
   - the motor position;
   - the glass type.
-- **In the model:** the door is added in plan session S09 through the build scripts, closed, filling the modelled 8'-0" opening between the front piers (RFI-003's default; A-3's 7'-1" stays an RFI-014 question). It has clear glass in a `proposed` dark bronze frame. Its size is provisional until RFI-014 is answered. Tracks and opener are not modelled.
+- **In the model:** the door is added in plan session S09 through the build scripts, closed, filling the modelled opening between the carport's two front columns: 19'-0" wide by 8'-0" high (5.79 × 2.43 m; RFI-003's default height; A-3's 7'-1" stays an RFI-014 question). It has clear glass in a `proposed` dark bronze frame. Its size is provisional until RFI-014 is answered. Tracks and opener are not modelled.
 - **Also confirmed the same day:** the owner keeps D010's three deliverables (cinematic video, in-editor walkthrough, stills) and the 1:1 accuracy work (D011). The walkthrough's collision work (D019, TOUR-001) therefore stays in scope.

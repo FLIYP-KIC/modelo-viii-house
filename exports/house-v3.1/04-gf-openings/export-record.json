@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-04-gf-openings",
-  "exported_at_utc": "2026-11-03T01:53:33+00:00",
+  "exported_at_utc": "2026-11-03T21:48:26+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
   "drawing_reference": "A-1; A-6 door and window schedules (PDF 7)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 62
+      "actual": 64
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 62,
-      "expected": 62
+      "actual": 64,
+      "expected": 64
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 62,
+        "compared": 64,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 62,
+        "compared": 64,
         "over_tolerance_m": {}
       }
     },
@@ -143,7 +143,12 @@
           6.025134,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f0e7610d6a853c22c0f9ebe9c0a1ae68227f2aed67af4c8533d637dfa29f8f44"
+      }
     },
     {
       "name": "Door 1 | main entrance | handle",
@@ -165,7 +170,12 @@
           6.0579,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b599f0d5a090305e59b8680732df7d8000b4cde24b1bc240376ee84df1d30519"
+      }
     },
     {
       "name": "Door 1 | main entrance | jamb",
@@ -187,7 +197,12 @@
           6.041136,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0a3e26b966020bc78013f3f47ebf4593c1ea70e2a3455096f9e1ba183f411e8a"
+      }
     },
     {
       "name": "Door 1 | main entrance | jamb.001",
@@ -209,7 +224,12 @@
           6.041136,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7ea3c2949f249819b0836e0461e547d254fa53735e71d1dd5645659b68dcdfc4"
+      }
     },
     {
       "name": "Door 1 | main entrance | rail",
@@ -231,7 +251,12 @@
           6.041136,
           0.027432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5138c4b99c54bb4bb2dc8667180ad7afdd45f43f435cee8bae2b797025f3dd7e"
+      }
     },
     {
       "name": "Door 1 | main entrance | rail.001",
@@ -253,7 +278,12 @@
           6.041136,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "bd8276d395cb0afff8977021bc1699daa1d538d22a1d726f73e14519556f4d63"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | glass",
@@ -275,7 +305,12 @@
           15.067533,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9ecaa232ed0906875d9d20b02ee69613ecf3fadc7d31116467150e3f0079772c"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | glass.001",
@@ -297,7 +332,12 @@
           15.067533,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "51d2c5bf37dde9bae7e42bd42649508e8b4bcc17690b95ac3887bad7154fe1d1"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | glass.002",
@@ -319,7 +359,12 @@
           15.067533,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0129870c15070f0f7d318f759a3ce5ed47247beb9d5bd9d0f1c97805c345b2ae"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | glass.003",
@@ -341,7 +386,12 @@
           15.067533,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ca0ddede5fc2499b102e2464d3f1844b28d5b9503a9d738a26ed307cfac9b1e3"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | handle",
@@ -363,7 +413,12 @@
           15.1003,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7ae5c80cde58d5d9f239172aab582d0b4846f2c92aa02fd8f7035546940b37c0"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | handle.001",
@@ -385,7 +440,12 @@
           15.1003,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b011a31ef7403619f31687c82bae1949e74bea9d9833f535332c8f0a338c0116"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | handle.002",
@@ -407,7 +467,12 @@
           15.1003,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2a713ffdb3496b77907caa247d0caabb3a7b657c9fecc376a4acd9db25a0b041"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | handle.003",
@@ -429,7 +494,12 @@
           15.1003,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7d135c773cf18a06acd29e399c432c5565d74ac1eaf3d8411d99b2772f4aa5c4"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | jamb",
@@ -451,7 +521,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "80cba1b9340c04e5b1e2f402c3a72f116af190dcbf8c0f9546d69af018a81d6f"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | jamb.001",
@@ -473,7 +548,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "41ece0e2319c9dbf2ee26f288bdb7cb2ee22727056f746f47763deb84dd133c9"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | mullion",
@@ -495,7 +575,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "502cfb08b1150951355a36dc0c5bbf9fe6252ef1c678651d8127d1e59d521191"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | mullion.001",
@@ -517,7 +602,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f5313dd9f09f14b8c0fc595a416964b8d865e09111043a4942d1507eb02df000"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | mullion.002",
@@ -539,7 +629,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "eb50bf9e68a498d0ccccb08ae8edfc8bc0070b37e7f68623f66dd341a9add698"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | rail",
@@ -561,7 +656,12 @@
           15.083535,
           0.027432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "a608fb37fe6815644186ef0c2337e92e7dff28005e6937f9ab5d31f67bff6a31"
+      }
     },
     {
       "name": "Door 2 | rear four-panel glazing | rail.001",
@@ -583,7 +683,12 @@
           15.083535,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b689fe8c2cef55628c355c16b14663b7051b1e16ebbeebfb57a14620dfec69ec"
+      }
     },
     {
       "name": "Door 3 | carport entrance | glass",
@@ -605,7 +710,12 @@
           6.177534,
           2.360168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "fdb3e8b2c096420a5545ad9ef318f2f090b41fb38210aec1c6df472d25b841d1"
+      }
     },
     {
       "name": "Door 3 | carport entrance | handle",
@@ -627,7 +737,12 @@
           6.2103,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6af497b7e332eaaf5d403ee69af50a5ef042ce22352b8b02ec8a7ca718b90cc1"
+      }
     },
     {
       "name": "Door 3 | carport entrance | jamb",
@@ -649,7 +764,12 @@
           6.193536,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e0c4a1320c37163ee3f018a55d8b042b84dc765311c1461822290c84713d2ab9"
+      }
     },
     {
       "name": "Door 3 | carport entrance | jamb.001",
@@ -671,7 +791,12 @@
           6.193536,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2abf1428e1eda7d0ff52b8f3e9a3dbd0a0765328d0958ace82b772ec10be3b5a"
+      }
     },
     {
       "name": "Door 3 | carport entrance | rail",
@@ -693,7 +818,12 @@
           6.193536,
           0.027432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "974e1de9935f6ddcd9f8a7ddccac0e15fd0c8381320b096d5a65595809e67134"
+      }
     },
     {
       "name": "Door 3 | carport entrance | rail.001",
@@ -715,7 +845,12 @@
           6.193536,
           2.3876
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "107d0b575422590c0d59dc732125e84ed45c599d130085feff992bcd26ee4faf"
+      }
     },
     {
       "name": "Door 4 | storage sliding | door leaf",
@@ -737,7 +872,12 @@
           6.49244,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "50df3834f21a8f9ef63dc4940db7c08d79bae6798c5e6297e65577b402dd788b"
+      }
     },
     {
       "name": "Door 4 | storage sliding | handle",
@@ -759,7 +899,12 @@
           6.5153,
           1.12776
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9ef60b2746343495aef9e0b18bcb4d76a57cb2aad4cc4f75c29638b0683a53ab"
+      }
     },
     {
       "name": "Door 4 | storage sliding | jamb",
@@ -781,7 +926,12 @@
           6.498536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f6a7740bbaec6ec2337774331217dc22295a9967b5d1bfa5bd1fc6be2ab77643"
+      }
     },
     {
       "name": "Door 4 | storage sliding | jamb.001",
@@ -803,7 +953,12 @@
           6.498536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "226fc2533ac93d020a598de7d3ebaea8b4e615755a3ef9454133eddd855efddd"
+      }
     },
     {
       "name": "Door 4 | storage sliding | rail",
@@ -825,7 +980,12 @@
           6.498536,
           0.027432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "10a9365f2779224e89e97e182509c52dad7bc22802af1344a0608d94b749e1e6"
+      }
     },
     {
       "name": "Door 4 | storage sliding | rail.001",
@@ -847,7 +1007,12 @@
           6.498536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8bb8a3159b980816233718fc5fc7e2913dccdc21ace73b8cb753c38866d28be9"
+      }
     },
     {
       "name": "GF D paired side window | glass",
@@ -869,7 +1034,12 @@
           13.129768,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ed43100ae86eddfa94adaa10e0bf945db6dd71b6ee91d1c530ad5ab09a039611"
+      }
     },
     {
       "name": "GF D paired side window | glass.001",
@@ -891,7 +1061,12 @@
           13.891768,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "038410e7bdb73aa8ac9be402ea655bad4e8ca346989c1c4ca9f9fdcf4e9fa4ee"
+      }
     },
     {
       "name": "GF D paired side window | glass.002",
@@ -913,7 +1088,12 @@
           8.506968,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "26e683bae8c36227b076c703fb08dfaf8586c40ed12bd34d1edc0b295b3a8765"
+      }
     },
     {
       "name": "GF D paired side window | glass.003",
@@ -935,7 +1115,12 @@
           9.268968,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "29717665ac0ba1ecdd6b3b6e0a87898ee05750fe5a55341aa36478df4e49f3b7"
+      }
     },
     {
       "name": "GF D paired side window | jamb",
@@ -957,7 +1142,12 @@
           12.422632,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "42d2931b74ebbef3a47ddc90751a6e43b53f4268b6bb71c54e5215c44026c7ba"
+      }
     },
     {
       "name": "GF D paired side window | jamb.001",
@@ -979,7 +1169,12 @@
           13.9192,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9fd4f1af383ebb78b9d37bb2b2a3ba5836f0490764a62273df0c4f7695ce5dce"
+      }
     },
     {
       "name": "GF D paired side window | jamb.002",
@@ -1001,7 +1196,12 @@
           7.799832,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1554519ea599fdcbe0315e6ce6749beb20ea67ca9cd9e9d53a56326756812f9f"
+      }
     },
     {
       "name": "GF D paired side window | jamb.003",
@@ -1023,7 +1223,12 @@
           9.2964,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8a3061ae7fbec5e0afc2020344ab3363ca0ad75c022a17b95919216c07b298dd"
+      }
     },
     {
       "name": "GF D paired side window | mullion",
@@ -1045,7 +1250,12 @@
           13.170916,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1042359689028b2270784e4ad3a762b6d1edf13f64df8e21f6215ae8b8699f79"
+      }
     },
     {
       "name": "GF D paired side window | mullion.001",
@@ -1067,7 +1277,12 @@
           8.548116,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7cc80a9657f1fcba7805e51bca27168af62f1cd5b74e4f973dfa4787f23d2757"
+      }
     },
     {
       "name": "GF D paired side window | rail",
@@ -1089,7 +1304,12 @@
           13.9192,
           1.094232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3344caaf7106015bc78d2fc26f11b4e4eb44f01e9abbea4ab2bda519484004de"
+      }
     },
     {
       "name": "GF D paired side window | rail.001",
@@ -1111,7 +1331,12 @@
           13.9192,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "85a8cc421064ae9fba07bf05751aa1a8d10a086900862703e1c2acb840846970"
+      }
     },
     {
       "name": "GF D paired side window | rail.002",
@@ -1133,7 +1358,12 @@
           9.2964,
           1.094232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "370327df5eb39e0676dac7c0a78cbb0c2cf587c372587e840e2b1405c979cc5c"
+      }
     },
     {
       "name": "GF D paired side window | rail.003",
@@ -1155,7 +1385,12 @@
           9.2964,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "07e886396cfb358c9c6c4eed4ab83d41e42017e5ad707f8fba28edb817e7eec3"
+      }
     },
     {
       "name": "GF D rear window | glass",
@@ -1177,7 +1412,12 @@
           15.067533,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "30b989ecd183b8253be0a7ed6365a0e1b74864e197bff7eb1df1509f6adca899"
+      }
     },
     {
       "name": "GF D rear window | glass.001",
@@ -1199,7 +1439,12 @@
           15.067533,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "99a7c92ca1fcdaefa605d385672204f59d62defc7b5c7b1d5ac35f4f17f67ade"
+      }
     },
     {
       "name": "GF D rear window | jamb",
@@ -1221,7 +1466,12 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "789438288f85ddbd7d9c7ff2ec8a5cda3f98fa28719fd1946eeb113b2059ae0a"
+      }
     },
     {
       "name": "GF D rear window | jamb.001",
@@ -1243,7 +1493,12 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1890a59069e5b89d3c0423668c46aad6b2c346b1bb06f74f768a2820ed7c1114"
+      }
     },
     {
       "name": "GF D rear window | jamb.002",
@@ -1265,7 +1520,12 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1166fed8d493002aefbfd280e1585f3c6cdd487ffa5b1005970e91bf4f1e144e"
+      }
     },
     {
       "name": "GF D rear window | jamb.003",
@@ -1287,7 +1547,12 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "427e9fbca9ee26d8863ef3240a3999cb6e66119ab758e445c6ecad5e642d1aad"
+      }
     },
     {
       "name": "GF D rear window | rail",
@@ -1309,7 +1574,12 @@
           15.083535,
           1.094232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f1168c7b5ed85796be85aed149cdba911de8525aad9f06143e16e9bb5c706f1b"
+      }
     },
     {
       "name": "GF D rear window | rail.001",
@@ -1331,7 +1601,12 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "de44260f23b8e922c7947fb417cf248e7277f6fabe2a54e9d985964ae1c58fa7"
+      }
     },
     {
       "name": "GF D rear window | rail.002",
@@ -1353,7 +1628,12 @@
           15.083535,
           1.094232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4d012f290950c3d29aa2f79baac78d55385c79bf08ed0f601193b9ba2797bc8b"
+      }
     },
     {
       "name": "GF D rear window | rail.003",
@@ -1375,7 +1655,66 @@
           15.083535,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "cefda18981e132040b39797938cf5ec80e32ff57d368ee4a78072c1d74ce53bf"
+      }
+    },
+    {
+      "name": "Garage door | carport glass sectional | frame",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "Garage door | carport glass sectional | frame",
+      "bounds_m": [
+        [
+          1.5728,
+          0.14,
+          0.0076
+        ],
+        [
+          7.365,
+          0.185,
+          2.4384
+        ]
+      ],
+      "geometry": {
+        "vertices": 288,
+        "faces": 216,
+        "sha256": "66b10a7da2196f47e29413c0db713205f778d8c2821e1ca9a2eae91b67eabdae"
+      }
+    },
+    {
+      "name": "Garage door | carport glass sectional | glass",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Clear blue-green architectural glass"
+      ],
+      "mesh": "Garage door | carport glass sectional | glass",
+      "bounds_m": [
+        [
+          1.6228,
+          0.1595,
+          0.0576
+        ],
+        [
+          7.315,
+          0.1655,
+          2.3884
+        ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 144,
+        "sha256": "0fa92f293db7c33f255dc9b27c7b1cdb1dcf93d4b4a5ad4c0b8e5eb6858c8a3f"
+      }
     },
     {
       "name": "Window F | powder room | glass",
@@ -1397,7 +1736,12 @@
           6.177534,
           2.410968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "425672971a9675130b38a324f67b9d1c5d80546786f81bbf5205e4175ade0d46"
+      }
     },
     {
       "name": "Window F | powder room | jamb",
@@ -1419,7 +1763,12 @@
           6.193536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3bf26a01704d59c16b3e9d1ffc4aec9e842e7c98a5c86df36a86b4defefe277b"
+      }
     },
     {
       "name": "Window F | powder room | jamb.001",
@@ -1441,7 +1790,12 @@
           6.193536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c329d38e5ba342eb14fbd56863c937880696ab605d271ca7c966df95822f386a"
+      }
     },
     {
       "name": "Window F | powder room | rail",
@@ -1463,7 +1817,12 @@
           6.193536,
           1.856232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "99e731be0095ac76d3d32d670b61081b1d13d0cde9795d6c824f9010fb987b6d"
+      }
     },
     {
       "name": "Window F | powder room | rail.001",
@@ -1485,13 +1844,18 @@
           6.193536,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8c2f163271874b2b3e59600b861fbaf8bc829db74044f194e22d200c45da9275"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-    "bytes": 300076,
-    "sha256": "0a2d3b41f6069f9946393abfc56b27c37bca5f0a41c8f806623b7ecf836db987"
+    "bytes": 314636,
+    "sha256": "280fd9e67b8f0a0b3c4d3957c375cc039866610b2e0107504714642746e7bf04"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -1562,6 +1926,8 @@
       "GF D rear window | rail.001",
       "GF D rear window | rail.002",
       "GF D rear window | rail.003",
+      "Garage door | carport glass sectional | frame",
+      "Garage door | carport glass sectional | glass",
       "Window F | powder room | glass",
       "Window F | powder room | jamb",
       "Window F | powder room | jamb.001",
@@ -1626,6 +1992,8 @@
       "GF D rear window | rail.001",
       "GF D rear window | rail.002",
       "GF D rear window | rail.003",
+      "Garage door | carport glass sectional | frame",
+      "Garage door | carport glass sectional | glass",
       "Window F | powder room | glass",
       "Window F | powder room | jamb",
       "Window F | powder room | jamb.001",

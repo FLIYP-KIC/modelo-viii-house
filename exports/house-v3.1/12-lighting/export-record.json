@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-12-lighting",
-  "exported_at_utc": "2026-11-03T01:53:38+00:00",
+  "exported_at_utc": "2026-11-03T20:15:03+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/12-lighting/export-spec.json",
   "drawing_reference": "E-1/E-2 lighting plans (positions per E-x, \u00b15 cm)",
@@ -143,7 +143,12 @@
           15.743,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "66b514b31b0fda93bacd5ed7930a79fcf35bfacf65c230b0405d3e670d50d379"
+      }
     },
     {
       "name": "E1-025 | ceiling light fixture | Dining room (3)",
@@ -165,7 +170,12 @@
           13.318,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bbdcaf46797e7e3abc562683223558ba9a1a409fd7b8f0e6ec7897dacde51182"
+      }
     },
     {
       "name": "E1-026 | ceiling light fixture | Family room (4)",
@@ -187,7 +197,12 @@
           13.318,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "08a080353b64c1e21d326c5b5583cddded0d88fc789ae83c542c6a50c59a8420"
+      }
     },
     {
       "name": "E1-027 | ceiling light fixture | Kitchen (5)",
@@ -209,7 +224,12 @@
           10.068999,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "09022d5cad38002da7a169fa2a7725d0e82aefdc14690e1384ea0478b1b0c668"
+      }
     },
     {
       "name": "E1-028 | ceiling light fixture | Living room (2)",
@@ -231,7 +251,12 @@
           10.002,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b8b7f7fc0bae147a9eb05d69b067f66ae1a8a5fbacc0ae676d8e6718424988ca"
+      }
     },
     {
       "name": "E1-029 | ceiling light fixture | Living room (2)",
@@ -253,7 +278,12 @@
           8.33,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6a616796aed45f6a467ce6fd6c9685e86e805fd7e2042acfc3a17457df65920d"
+      }
     },
     {
       "name": "E1-030 | wall light fixture (sconce) | Stair (17)",
@@ -275,7 +305,12 @@
           7.697,
           2.275
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "639b45090b650bc30e78190b401cbbe5956d3ed5c997ddc0140ea69282363232"
+      }
     },
     {
       "name": "E1-031 | ceiling light fixture | Storage closet (8)",
@@ -297,7 +332,12 @@
           7.066,
           1.40208
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "27e415ff8a756d09243081bc8c7696d9ae09e52b33af54914c5ac5e7a7993933"
+      }
     },
     {
       "name": "E1-032 | ceiling light fixture | Living room (2)",
@@ -319,7 +359,12 @@
           6.983,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b5b8e90fc8fdb26adef994e1b869256834cbeb6d2366d4a81ffe525f9eeba5b3"
+      }
     },
     {
       "name": "E1-033 | wall light fixture (sconce) | Half bath (6)",
@@ -341,7 +386,12 @@
           6.348401,
           2.275
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5f9d22a0840eb195190cd43a0e74a7a3ec4b6e2b09db979641c34f0cf5fff046"
+      }
     },
     {
       "name": "E1-034 | ceiling light fixture | Porch (1)",
@@ -363,7 +413,12 @@
           5.257,
           2.4638
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "21e49efeaed338c95ab89392e12f3b6e1f9a9473ca3f857edcada267b59cddb5"
+      }
     },
     {
       "name": "E1-035 | ceiling light fixture | Carport (7)",
@@ -385,7 +440,12 @@
           3.477,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0a562c7db2a8158e4ca428a55cd3da08fc8dfd90b03599cc9ed240af808ffe92"
+      }
     },
     {
       "name": "E1-036 | ceiling light fixture | Carport (7)",
@@ -407,7 +467,12 @@
           3.477,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e8e26a2531c504d5a406a2375078d36fcab7877ca328f91f4eefb23d74efa57f"
+      }
     },
     {
       "name": "E1-037 | wall light fixture (sconce) | Exterior",
@@ -429,7 +494,12 @@
           1.32,
           2.275
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "aead64868fbed156268937a68579245ce0dc401226b61474ca28f9863f196795"
+      }
     },
     {
       "name": "E1-076 | ceiling light fixture | Bedroom 1 (9)",
@@ -451,7 +521,12 @@
           14.299999,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d50d0ce779c68f97ad8c5c74c29d5fd33865e68c31eb76d2208a343044782979"
+      }
     },
     {
       "name": "E1-077 | ceiling light fixture | Bedroom 2 (10)",
@@ -473,7 +548,12 @@
           13.995,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a5d553f8f692db2a9cce07afbc6e3d5cec5aa455c991a31b9c3a98fb8b404e16"
+      }
     },
     {
       "name": "E1-078 | ceiling light fixture | Laundry (14)",
@@ -495,7 +575,12 @@
           11.302999,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "841547610dce457ccaef08380110e3f3e1aba1362a23b568469d792ac9c9c1f6"
+      }
     },
     {
       "name": "E1-079 | ceiling light fixture | Walk-in closet (13), bedroom 2",
@@ -517,7 +602,12 @@
           11.188999,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d8e95bf48e6b2b077aab559ca0bb47bc03544d835477c448942b7014cb6144fd"
+      }
     },
     {
       "name": "E1-080 | ceiling light fixture | Hall (18)",
@@ -539,7 +629,12 @@
           11.186999,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1ca4e09865bfcd874e3138a573c4959e8457775044b30e010519fd9ed0037beb"
+      }
     },
     {
       "name": "E1-081 | wall light fixture (sconce) | Bathroom (15)",
@@ -561,7 +656,12 @@
           10.285984,
           4.8658
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b461a132fc83d46dc3d43f52e99d2691d86d30d9b2e69ff714a8304c4941b996"
+      }
     },
     {
       "name": "E1-082 | ceiling light fixture | Bathroom (15)",
@@ -583,7 +683,12 @@
           9.677,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "46648996f6e23e18abf48a1a1d7ae82120bcb90e047e27460669743aaf5c487d"
+      }
     },
     {
       "name": "E1-083 | ceiling light fixture | Bedroom 3 (11)",
@@ -605,7 +710,12 @@
           8.455999,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8a3fdaa8b342e38d8f8a7ff0763e883abec72105c7924715a440c60156f8fa33"
+      }
     },
     {
       "name": "E1-084 | wall light fixture (sconce) | Stair (17)",
@@ -627,7 +737,12 @@
           8.1248,
           4.8658
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0ab18fb313588b20d2fa77861e06eee40c3adaa85a7190122d4b0fa42dda3eda"
+      }
     },
     {
       "name": "E1-085 | ceiling light fixture | Hall (18)",
@@ -649,7 +764,12 @@
           7.72,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "83aa89433d329adde00526004e307b269d41c1503de498e8b38bce7ffe35ce0a"
+      }
     },
     {
       "name": "E1-086 | ceiling light fixture | Master walk-in closet",
@@ -671,7 +791,12 @@
           5.763,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "eca4ef8fad40b0523ca48a7f595653438ef4b3002d27160ba912f93fba8aae3c"
+      }
     },
     {
       "name": "E1-087 | wall light fixture (sconce) | Master bathroom (16)",
@@ -693,7 +818,12 @@
           3.224784,
           4.8658
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1dd53ba537e5e50d06911500402fbd09d8567d2aee7a38e09d473ec9c760a861"
+      }
     },
     {
       "name": "E1-088 | ceiling light fixture | Master bathroom (16)",
@@ -715,7 +845,12 @@
           3.961,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c8d15f2b772f62b310bb3bfb2be347574705dbb645f7db347c93081740fff42f"
+      }
     },
     {
       "name": "E1-089 | ceiling light fixture | Master bedroom (12)",
@@ -737,7 +872,12 @@
           2.88,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "53176f4b2621770c343698881440ffed6eb7abd5a3d5dcd49d377766418572be"
+      }
     },
     {
       "name": "E1-090 | ceiling light fixture | Master bathroom (16)",
@@ -759,13 +899,18 @@
           1.827,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "df7e31f2b8ed79da35714ec3d3db83f0845c5c9c4477adf52fc5e3526a91ae11"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
     "bytes": 123660,
-    "sha256": "8f80d6476ce0eef2b93c62a54f1f7df0383e245db6e26fd775a92ac5a7549d36"
+    "sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
   },
   "fbx_contents": {
     "fbx_version": 7400,

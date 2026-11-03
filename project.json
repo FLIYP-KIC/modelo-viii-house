@@ -3,9 +3,9 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-11-02",
+  "status_updated": "2026-11-03",
   "current_revision": "v3.1",
-  "stage": "v3.1_full_house_in_unreal",
+  "stage": "v3.1_full_house_update_loop_proven",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "source_pages": 19,
   "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
@@ -41,5 +41,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Full-house update-loop proof and runbook (S09), then look-dev (S10)"
+  "next_milestone": "Look-dev foundation (S10), then the living/kitchen reference room (S11)"
 }

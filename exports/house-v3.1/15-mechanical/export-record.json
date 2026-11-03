@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-15-mechanical",
-  "exported_at_utc": "2026-11-03T01:53:40+00:00",
+  "exported_at_utc": "2026-11-03T20:15:05+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/15-mechanical/export-spec.json",
   "drawing_reference": "M-1 mechanical plan (generic units, D017)",
@@ -143,7 +143,12 @@
           13.5575,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "195214f7775fd66009369f2479a3f9587dbb29de28b5091b7bd35cac6014796d"
+      }
     },
     {
       "name": "M1-002 | A/C wall-mounted air handler | Dining room (3)",
@@ -165,7 +170,12 @@
           11.4605,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "949e0943cc36208ee3cde7cc3a92fafd4f1f9a14eabe10847efc3eb570a0e184"
+      }
     },
     {
       "name": "M1-003 | A/C condensing unit | Roof",
@@ -187,7 +197,12 @@
           14.0905,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9123d0b4cbe24d39af1dd693eab37a3d40954f0e0298542a771c0f07cf75d99c"
+      }
     },
     {
       "name": "M1-004 | A/C condensing unit | Roof",
@@ -209,7 +224,12 @@
           14.0905,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ed2f97f8f19db7e8a7f77f6bb18fa223354cb9b859e11b37e6df8ca68742d040"
+      }
     },
     {
       "name": "M1-005 | A/C condensing unit | Roof",
@@ -231,7 +251,12 @@
           13.558499,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d7fd1dfc14ff788df0a0f4c13b771f6cd239befe3b15ec427bc495f5ee8269b8"
+      }
     },
     {
       "name": "M1-006 | A/C condensing unit | Roof",
@@ -253,7 +278,12 @@
           11.461499,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ff4b5729d67a991bad12f34e0a8e6e8fd9f1b2199cb564bf67bff181a61325f4"
+      }
     },
     {
       "name": "M1-007 | A/C condensing unit | Roof",
@@ -275,7 +305,12 @@
           8.556499,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0fc3aa50377d0037a2a689d0eb02b48782f0cb01a0767bf1aa37bc01dc5b7889"
+      }
     },
     {
       "name": "M1-008 | A/C condensing unit | Roof",
@@ -297,7 +332,12 @@
           2.9925,
           5.715344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9bab40fe0cc9286d41dcf55b24603c77de8ff54f58327ec9c00e85e91c246f94"
+      }
     },
     {
       "name": "M1-009 | A/C wall-mounted air handler | Bedroom 2 (10)",
@@ -319,7 +359,12 @@
           14.089499,
           4.8768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f779f59b8694449163843aa99d3860145f8dd6c4672bee72686c6af24af9a542"
+      }
     },
     {
       "name": "M1-010 | A/C wall-mounted air handler | Bedroom 1 (9)",
@@ -341,7 +386,12 @@
           14.089499,
           4.8768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2793196159992062ab2b0f78e922f5e756ebf12ed624034464ccf1cc7791e62b"
+      }
     },
     {
       "name": "M1-011 | A/C wall-mounted air handler | Bedroom 3 (11)",
@@ -363,7 +413,12 @@
           8.5555,
           4.8768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "efbaa9a6017ee94e0980a32fc6f18bc48e3670d8f7f22462a1c5c17ba57fa4f0"
+      }
     },
     {
       "name": "M1-012 | A/C wall-mounted air handler | Master bedroom (12)",
@@ -385,13 +440,18 @@
           2.9915,
           4.8768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "95e8e6aea4c0788b37e4c4e9d4ba841e1c5a773d92cc76a3320cbcbcfb05ef68"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
     "bytes": 58076,
-    "sha256": "a9779feb81d65ae3c997657f2b0c0ff358557c1a61549e2708866065461e5b53"
+    "sha256": "c29bb373c61189e75327a761f117b0532c42ea5b50128267325d080382e50615"
   },
   "fbx_contents": {
     "fbx_version": 7400,

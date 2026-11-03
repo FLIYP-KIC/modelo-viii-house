@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-02T03:32:58+00:00",
+  "built_at_utc": "2026-11-03T20:06:48+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a and S06b: architectural corrections F-01...F-06 and F-14...F-23, then the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b and S09: architectural corrections F-01...F-06 and F-14...F-23, the owner's carport garage door (D022), then the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -15,13 +15,13 @@
     {
       "scene": "Review - Ground floor",
       "cut_height_m": 1.0058,
-      "copies": 146,
+      "copies": 148,
       "preview": "assets/previews/house-ground-floor-v3.png"
     },
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 325,
+      "copies": 326,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
@@ -5093,8 +5093,44 @@
           5.5153
         ]
       ]
+    },
+    {
+      "fix": "D022",
+      "object": "Garage door | carport glass sectional | frame",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          -2.8961,
+          -0.0225,
+          -1.2154
+        ],
+        [
+          2.8961,
+          0.0225,
+          1.2154
+        ]
+      ]
+    },
+    {
+      "fix": "D022",
+      "object": "Garage door | carport glass sectional | glass",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          -2.8461,
+          -0.003,
+          -1.1654
+        ],
+        [
+          2.8461,
+          0.003,
+          1.1654
+        ]
+      ]
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd"
+  "output_sha256": "99d82daed7ed5753039309d626e3b611f03550e2ee360ff051f2edba5eeb2ff5"
 }

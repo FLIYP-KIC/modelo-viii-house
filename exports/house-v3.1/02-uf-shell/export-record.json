@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-02-uf-shell",
-  "exported_at_utc": "2026-11-03T01:53:32+00:00",
+  "exported_at_utc": "2026-11-03T20:14:57+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
   "drawing_reference": "A-2 upper floor plan; A-3/A-4",
@@ -143,7 +143,12 @@
           5.944,
           2.921
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6942b73214ea8eaa56419cee5499c3fd2c549d65f0ac2b8163f1d25425e4f97b"
+      }
     },
     {
       "name": "UF bathroom front | wall",
@@ -165,7 +170,12 @@
           0.4572,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c642c12d8739fdc5ca304cf837e98703f9a60cf7ffac70f7594edb81b6f009e9"
+      }
     },
     {
       "name": "UF bathroom left return | sill wall",
@@ -187,7 +197,12 @@
           4.443984,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4e02964bfb9290d4986e35ccedafcaea405d9d8ef46c8bfe69be8c21e8b3cf5e"
+      }
     },
     {
       "name": "UF bathroom left return | sill wall.001",
@@ -209,7 +224,12 @@
           2.8448,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5cfa58ee956c8bf12063200d00a6b79e298ff1a75c2ede45be28842c82db8c20"
+      }
     },
     {
       "name": "UF bathroom left return | wall",
@@ -231,7 +251,12 @@
           5.9436,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1a8cc27fabb506891692e40351b4ff8a23ebd8e0d9e2d89012a4001de9947619"
+      }
     },
     {
       "name": "UF bathroom left return | wall.001",
@@ -253,7 +278,12 @@
           3.224784,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0ff62077190b0af7ecde273feda373822f970928b639664b419c0f1a17a92e8f"
+      }
     },
     {
       "name": "UF bathroom left return | wall.002",
@@ -275,7 +305,12 @@
           1.6256,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "c1d4dd5d34f359c8daf7c39aa9774a0e1f7d0407e1defe9466f5a336d746b449"
+      }
     },
     {
       "name": "UF bedroom front | sill wall",
@@ -297,7 +332,12 @@
           0.762,
           2.921
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4cfd33424d8e61ab088ede2e8c955a00319092e0fae679ec002c9892fa4f469b"
+      }
     },
     {
       "name": "UF bedroom front | wall",
@@ -319,7 +359,12 @@
           0.762,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9d026a4f1533aefe6670e9e91bd3b648d30cc8c3b82f8dacf60e256847d30f87"
+      }
     },
     {
       "name": "UF left rear side | sill wall",
@@ -341,7 +386,12 @@
           12.777216,
           3.6576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ee48d49be394c5d42ff2b5d7c99036be8de259001f5c320bdd7eb90ead31034a"
+      }
     },
     {
       "name": "UF left rear side | sill wall.001",
@@ -363,7 +413,12 @@
           6.858,
           3.6576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bd8bc3e3d0c953bc2bb464213a6d054a91f516b246664ddf383577df4c9aa247"
+      }
     },
     {
       "name": "UF left rear side | wall",
@@ -385,7 +440,12 @@
           15.977615,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "a4a8aacef1d1e8e88850630dc59b1235abbd88b8ff7376e600d4696b581181d4"
+      }
     },
     {
       "name": "UF left rear side | wall.001",
@@ -407,7 +467,12 @@
           12.015217,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "895e6c5178b6d95c7bc741451e2ba8dd3f76c15bf6e3980585cf39b1f0dd9d46"
+      }
     },
     {
       "name": "UF left rear side | wall.002",
@@ -429,7 +494,12 @@
           6.096,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0afa0557dca54a85bb518dc0d78854cd47aaa9d28fa635a71958267985d8c8cd"
+      }
     },
     {
       "name": "UF porch bay front | sill wall",
@@ -451,7 +521,12 @@
           6.096,
           2.921
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8858641279c96e85b3114f01831dfe508ff418351422104ecdae4ee56fa54e36"
+      }
     },
     {
       "name": "UF porch bay front | wall.001",
@@ -473,7 +548,12 @@
           6.096,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "4f074dd3ff8a28329dd4e3e48b3a3b162e1c42ba4e96f2e6d125242ae1a42b13"
+      }
     },
     {
       "name": "UF rear wall | sill wall",
@@ -495,7 +575,12 @@
           15.825215,
           3.6576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b0e330fa5e13076f1019b7e783d9a3ba010a243fe1a24e3b61b9b9fa73c50318"
+      }
     },
     {
       "name": "UF rear wall | sill wall.001",
@@ -517,7 +602,12 @@
           15.825215,
           3.6576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ee614e01585c61a186e65240cc7157ae0f320ab38e986cbeb22eb93b88b93ad6"
+      }
     },
     {
       "name": "UF rear wall | wall",
@@ -539,7 +629,12 @@
           15.825215,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "be7d332ffa110a5a79f3084c5bbce5dd1640875f025ebf6ccc5da0885b911a98"
+      }
     },
     {
       "name": "UF rear wall | wall.001",
@@ -561,7 +656,12 @@
           15.825215,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "638ceaf31af53ff497f1659f0bcb9cff3747b3f9e601936fae791569da9a8605"
+      }
     },
     {
       "name": "UF rear wall | wall.002",
@@ -583,7 +683,12 @@
           15.825215,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2c9d185774027c73227c02bafc10db6012cb3643ee86354bd24632bbc25133aa"
+      }
     },
     {
       "name": "UF right side | head wall.003",
@@ -605,7 +710,12 @@
           7.925,
           5.029
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c66240b4e042011bd790a4938ef4b46a9e22f205008df85c18245da91ccc00f6"
+      }
     },
     {
       "name": "UF right side | sill wall",
@@ -627,7 +737,12 @@
           13.386816,
           3.6576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "edbc2f60baa38a3df1424dc32cd6c0bbb3ea57bdc222b947777aea2e107dac68"
+      }
     },
     {
       "name": "UF right side | sill wall.001",
@@ -649,7 +764,12 @@
           11.913615,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4dbf5bb331b19d3676333368c3cb6fc6a6cd1dfbc9d3fdd734692e42f953be6a"
+      }
     },
     {
       "name": "UF right side | sill wall.002",
@@ -671,7 +791,12 @@
           9.830816,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "30d8a12357162d10b8ab34ca0d7eeb12ba4e0651fa2fa977105857786c4731e1"
+      }
     },
     {
       "name": "UF right side | sill wall.003",
@@ -693,7 +818,12 @@
           7.924799,
           3.4798
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ea02b1353346c3d9dec571c9cbd61b4b3039c087152fc7a7b51d69bbb99fe3d8"
+      }
     },
     {
       "name": "UF right side | sill wall.004",
@@ -715,7 +845,12 @@
           4.697984,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "cc7a1ff8cd8cb7958708b4dc0aa89fbdf0331ae6f1f3c5aa6bb3a9691660a83a"
+      }
     },
     {
       "name": "UF right side | wall",
@@ -737,7 +872,12 @@
           15.977615,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "f4694e7f75268d5978736a5fc5652b889b40aac3a920b6f9a55b0dd96c0fe0ca"
+      }
     },
     {
       "name": "UF right side | wall.001",
@@ -759,7 +899,12 @@
           12.624816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a69bd9ef5d5666e13cfce8c4e641007b87a6bd52b4c796c2481204519ae6dbdb"
+      }
     },
     {
       "name": "UF right side | wall.002",
@@ -781,7 +926,12 @@
           11.304016,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "98833d860d6baf95f3801a13613b5afb324335274c2da09f9b88d3943ccbe8e0"
+      }
     },
     {
       "name": "UF right side | wall.003",
@@ -803,7 +953,12 @@
           9.221215,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "89bfd27dcaa803695662a5325380925451be25865ab909e2bb8662026b7c3035"
+      }
     },
     {
       "name": "UF right side | wall.004",
@@ -825,7 +980,12 @@
           7.3152,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "041194138975b0c9d7779df52b581b80566d480e3e40fc891369961d54bebded"
+      }
     },
     {
       "name": "UF right side | wall.005",
@@ -847,7 +1007,12 @@
           3.935984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bd43aaed551893832ced71861198a1580abac0939ac5e131428bb266187d6e11"
+      }
     },
     {
       "name": "Upper floor finish",
@@ -870,7 +1035,12 @@
           15.977616,
           2.59842
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 21,
+        "faces": 14,
+        "sha256": "5546e80a04be067a9cfad9bd22bbad19cb086f1d60741a489acb6313fb631e2e"
+      }
     },
     {
       "name": "Upper floor slab | 6 in",
@@ -893,13 +1063,18 @@
           15.977616,
           2.5908
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 21,
+        "faces": 14,
+        "sha256": "b35fc982061f1b212f360991536d9fcf1d7c23c5a4017675b79ffb838933d002"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
     "bytes": 120540,
-    "sha256": "1dadce90f57129b655aa869c61b1e0c99fa7931395f8cfcf9d2d18b5248839f6"
+    "sha256": "7a600192931f30c25ab2ab15abfda3cfb5c48f1e6af0a71c8ff5c6d7a8a900fd"
   },
   "fbx_contents": {
     "fbx_version": 7400,

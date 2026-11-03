@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "house": "house-v3.1",
+  "groups_file": "exports/house-v3.1/groups.json",
+  "totals": {
+    "objects": 631,
+    "meshes": 627,
+    "empties": 4
+  },
+  "checks": [
+    {
+      "name": "every_group_passed",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "no_object_in_two_groups",
+      "passed": true,
+      "actual": {}
+    },
+    {
+      "name": "scale_reference_in_one_group",
+      "passed": true,
+      "actual": [
+        "01"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "01",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 26,
+      "meshes": 26,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [
+        "Front carport beam"
+      ],
+      "fbx": {
+        "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+        "bytes": 93036,
+        "sha256": "10f4fc2b6ce2b32770c784c6c5f55f79c78f4bb58b84193236955fd51f5d3a67"
+      }
+    },
+    {
+      "id": "02",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 35,
+      "meshes": 35,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+        "bytes": 120540,
+        "sha256": "7a600192931f30c25ab2ab15abfda3cfb5c48f1e6af0a71c8ff5c6d7a8a900fd"
+      }
+    },
+    {
+      "id": "03",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 15,
+      "meshes": 15,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+        "bytes": 61580,
+        "sha256": "da6e02154a8e84f21a51781f27407fda3d87a0a360f14b19ec7b09dd562473c7"
+      }
+    },
+    {
+      "id": "04",
+      "status": "passed",
+      "input_sha256": "e23b0b7756f6f80acff2ffb88641c09150a40ef4095046862828366ace9d6629",
+      "objects": 63,
+      "meshes": 63,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+        "bytes": 310012,
+        "sha256": "02cba55cb9a2e9d5f09f8796b74db40b6211e6ba99cf97a2ea675731e2e67403"
+      }
+    },
+    {
+      "id": "05",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 73,
+      "meshes": 73,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
+        "bytes": 349516,
+        "sha256": "6ca2706e0b21b0379f40117f318476ab52f1d7175953d5faa2c6ed77011a63b5"
+      }
+    },
+    {
+      "id": "06",
+      "status": "passed",
+      "input_sha256": "e23b0b7756f6f80acff2ffb88641c09150a40ef4095046862828366ace9d6629",
+      "objects": 14,
+      "meshes": 14,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+        "bytes": 66828,
+        "sha256": "e932ae2a2e49d7d0786dfff041acd627f7e970b0ca82f7b44aad4dfdca2a2d60"
+      }
+    },
+    {
+      "id": "07",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 116,
+      "meshes": 116,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+        "bytes": 509516,
+        "sha256": "8ebf11c257aff44d402a5c1cb1552f76d2e6423dd9a8c54f0b2caad8de1ba208"
+      }
+    },
+    {
+      "id": "08",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 27,
+      "meshes": 27,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+        "bytes": 130956,
+        "sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
+      }
+    },
+    {
+      "id": "09",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 90,
+      "meshes": 86,
+      "empties": 4,
+      "converted_from_curve": 8,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+        "bytes": 501356,
+        "sha256": "08c6ba202575586b2c905a9a5ec819365f17a42136ff9f4ceecbc94fb46e0ada"
+      }
+    },
+    {
+      "id": "10",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 2,
+      "meshes": 2,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
+        "bytes": 21996,
+        "sha256": "b7b21482f7bbcb134af3203c7757608fe5c4950d3c8e85f0757235e7c69b62ec"
+      }
+    },
+    {
+      "id": "12",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 29,
+      "meshes": 29,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
+        "bytes": 123660,
+        "sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
+      }
+    },
+    {
+      "id": "13",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 36,
+      "meshes": 36,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
+        "bytes": 151164,
+        "sha256": "56d78cd94827e3c719214a630f2917642a1f279762e69fef967b8269ac26e186"
+      }
+    },
+    {
+      "id": "14",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 93,
+      "meshes": 93,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+        "bytes": 362716,
+        "sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
+      }
+    },
+    {
+      "id": "15",
+      "status": "passed",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 12,
+      "meshes": 12,
+      "empties": 0,
+      "converted_from_curve": 0,
+      "skipped_hidden": [],
+      "fbx": {
+        "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
+        "bytes": 58076,
+        "sha256": "c29bb373c61189e75327a761f117b0532c42ea5b50128267325d080382e50615"
+      }
+    }
+  ],
+  "changes_since_previous_export": {
+    "04": {
+      "added": [],
+      "removed": [
+        "Door 4 | storage sliding | handle"
+      ],
+      "changed": [
+        "Door 3 | carport entrance | glass",
+        "Door 3 | carport entrance | handle",
+        "Door 3 | carport entrance | jamb",
+        "Door 3 | carport entrance | jamb.001",
+        "Door 3 | carport entrance | rail",
+        "Door 3 | carport entrance | rail.001"
+      ]
+    },
+    "06": {
+      "added": [
+        "Under-stair closet side | wall renamed S09"
+      ],
+      "removed": [
+        "Under-stair closet side | wall"
+      ],
+      "changed": [
+        "Powder room right | wall"
+      ]
+    }
+  },
+  "changed_groups": [
+    "04",
+    "06"
+  ],
+  "status": "passed"
+}

@@ -103,6 +103,16 @@ def check_repository(root):
                 errors.append(f"Blender evidence is missing passing checks: {audit_key}")
     except (OSError, ValueError, KeyError, TypeError) as exc:
         errors.append(f"Invalid project configuration: {exc}")
+    # A test export (run_house_export.py --model) overwrites a group's FBX but writes its record under work/; an FBX
+    # left like that no longer matches its committed record, and Unreal would reimport the test geometry (S09).
+    for record_path in sorted((root / "exports").rglob("export-record.json")):
+        try:
+            record = json.loads(record_path.read_text(encoding="utf-8"))
+            fbx = safe_path(root, record["fbx"]["path"])
+            if not fbx.is_file() or digest(fbx) != record["fbx"]["sha256"]:
+                errors.append(f"FBX does not match its export record: {record_path.relative_to(root).as_posix()}")
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            errors.append(f"Unreadable export record {record_path.relative_to(root).as_posix()}: {exc}")
     try:
         manifest = json.loads((root / "assets/manifest.json").read_text(encoding="utf-8"))
         if manifest.get("schema_version") != 1 or manifest.get("algorithm") != "sha256":

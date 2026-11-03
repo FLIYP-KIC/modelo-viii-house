@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-05-uf-openings",
-  "exported_at_utc": "2026-11-03T01:53:34+00:00",
+  "exported_at_utc": "2026-11-03T20:14:59+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/05-uf-openings/export-spec.json",
   "drawing_reference": "A-2; A-6 door and window schedules (PDF 7)",
@@ -143,7 +143,12 @@
           0.707136,
           3.554984
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "556ea778a0d9ca8ad539aa39071357a5fa1dc718c6b0ded88e3f350a68c62168"
+      }
     },
     {
       "name": "UF A master front glazing | glass",
@@ -165,7 +170,12 @@
           0.691134,
           5.027168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0068882daf915ffae050349fdc53ecf1bc6652890ca489163d242b2b8552d0e3"
+      }
     },
     {
       "name": "UF A master front glazing | glass.001",
@@ -187,7 +197,12 @@
           0.691134,
           5.027168
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "049c723405655c6e73683a0fcb0f3699aee6b1e6cd7a7599b06e18907e27aa91"
+      }
     },
     {
       "name": "UF A master front glazing | jamb",
@@ -209,7 +224,12 @@
           0.707136,
           5.0546
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d3b7610359c5141e997e6bf2583c9148b87368ebe0b906670c8e0e9b041598ff"
+      }
     },
     {
       "name": "UF A master front glazing | jamb.001",
@@ -231,7 +251,12 @@
           0.707136,
           5.0546
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ceed770ee7f30025ad763c23e9486e1e92010925f44489dc0e648cf02e4ec907"
+      }
     },
     {
       "name": "UF A master front glazing | mullion",
@@ -253,7 +278,12 @@
           0.707136,
           5.0546
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b7bba562eb3d0872f783cc3350be0ceb89b1bdc15b1c3aa5df1a118a892a525c"
+      }
     },
     {
       "name": "UF A master front glazing | rail",
@@ -275,7 +305,12 @@
           0.707136,
           2.948432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7618ec329b710d665eb8d97f7e04c9c5ee443648a677f6c7710b9c428ce9abce"
+      }
     },
     {
       "name": "UF A master front glazing | rail.001",
@@ -297,7 +332,12 @@
           0.707136,
           5.0546
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "177258bbb5745c0036b1d0fe3216196dedbcd753ac34920d6c85c142321af84e"
+      }
     },
     {
       "name": "UF B entry bay glazing | fixed-light divider",
@@ -319,7 +359,12 @@
           6.041136,
           3.580384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5bcaa4db490366ed64afeb8d28d3d79ac241bfc517b15704c5857a258d6c0f36"
+      }
     },
     {
       "name": "UF B entry bay glazing | glass",
@@ -341,7 +386,12 @@
           6.025134,
           5.052568
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6419175d9dcd4d48844fc550384a817c365cde9cb0ca9f3d2306b98216d53497"
+      }
     },
     {
       "name": "UF B entry bay glazing | jamb",
@@ -363,7 +413,12 @@
           6.041136,
           5.08
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "dac5b0ee94d63f4bcfd3bb4efeec4dc8e7682b8ba944d16a6ca15a70d5a0b592"
+      }
     },
     {
       "name": "UF B entry bay glazing | jamb.001",
@@ -385,7 +440,12 @@
           6.041136,
           5.08
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "41cf5cb763aa582fba882d43c9bfd80f4f6b9ac26fb1a2490366487e9e7ecd53"
+      }
     },
     {
       "name": "UF B entry bay glazing | rail",
@@ -407,7 +467,12 @@
           6.041136,
           2.948432
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6c67a1220fca70ebdd65191326481cfaf98f7f3ef63900bb933c3f1e8d7d03c0"
+      }
     },
     {
       "name": "UF B entry bay glazing | rail.001",
@@ -429,7 +494,12 @@
           6.041136,
           5.08
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "21458158eab467e202134205f4d47f2a622cc4bf250904595d60953a1a73b87a"
+      }
     },
     {
       "name": "UF C master side window | glass",
@@ -451,7 +521,12 @@
           4.670552,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4790f71d0d6e9740319211a484ed8f263706226038f8a1311b1b3aea3ade9cd0"
+      }
     },
     {
       "name": "UF C master side window | jamb",
@@ -473,7 +548,12 @@
           3.963416,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "487d5e9e854008a67790479ac6ee9dca97deff66eeee22e478d52e812c24e9f3"
+      }
     },
     {
       "name": "UF C master side window | jamb.001",
@@ -495,7 +575,12 @@
           4.697984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1edefdd0fc7ce06e4e862067759d9e98c66016b26f130ea77a3e8d89878cbd6e"
+      }
     },
     {
       "name": "UF C master side window | rail",
@@ -517,7 +602,12 @@
           4.697984,
           3.532632
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c60e4d560f89a2db4cee24f986a99f671d91c06e7366da3d3afb6a7d7c0cbe44"
+      }
     },
     {
       "name": "UF C master side window | rail.001",
@@ -539,7 +629,12 @@
           4.697984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "548e7b9e46a5a92e49de73486e79ac5bc67a3b032f53924b4b9dac0ff09e8fcd"
+      }
     },
     {
       "name": "UF D left window | glass",
@@ -561,7 +656,12 @@
           12.749784,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7238cf20dcac03fa9abc117860cc9c3b4c75311a86b8000eb55c10ae49297afa"
+      }
     },
     {
       "name": "UF D left window | glass.001",
@@ -583,7 +683,12 @@
           6.830568,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "dcf6ef1b036b499f91d46a219b6a7ff106b37d4d74e62ba4b2aa5038d55be0c6"
+      }
     },
     {
       "name": "UF D left window | jamb",
@@ -605,7 +710,12 @@
           12.042647,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3f085dcd9ac59f973501c1c3bb67afecdfcaf2176a9a5b00443b22ab3af84d26"
+      }
     },
     {
       "name": "UF D left window | jamb.001",
@@ -627,7 +737,12 @@
           12.777216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7cb171294e0ba00a2dc5ca9a847c1c87351a231ed1344b922ab3adc805bddca9"
+      }
     },
     {
       "name": "UF D left window | jamb.002",
@@ -649,7 +764,12 @@
           6.123432,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ec6bd8b259b7b595bcb662db16aca4efb7f7a2a52654d7725340670d567c16c2"
+      }
     },
     {
       "name": "UF D left window | jamb.003",
@@ -671,7 +791,12 @@
           6.858,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4273714ac826290d747210c01eb2cdc20dba7a374dab5334609693975bf611e3"
+      }
     },
     {
       "name": "UF D left window | rail",
@@ -693,7 +818,12 @@
           12.777216,
           3.685032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "14657a168cab31af78dcf4a0771c86c2d823435c9d9658cc4a87e5f57c20814e"
+      }
     },
     {
       "name": "UF D left window | rail.001",
@@ -715,7 +845,12 @@
           12.777216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "53cc9adc32cb4aa20b441a222ebb5660e051658fe496ac0df40c50f54069ce39"
+      }
     },
     {
       "name": "UF D left window | rail.002",
@@ -737,7 +872,12 @@
           6.858,
           3.685032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3344b23b925a1c740064a364d679ff0875e0600e675093204b1383d4bc4d3726"
+      }
     },
     {
       "name": "UF D left window | rail.003",
@@ -759,7 +899,12 @@
           6.858,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2e7116deb1be8626951dc6e7063e4ca3c9dfdf2c275e486338cec70c67d5fb12"
+      }
     },
     {
       "name": "UF D paired rear window | glass",
@@ -781,7 +926,12 @@
           15.75435,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "38844a2c1410c05616a546a32f93c2d0d755426db2a27bffea9d074acaaaae04"
+      }
     },
     {
       "name": "UF D paired rear window | glass.001",
@@ -803,7 +953,12 @@
           15.75435,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "aa45e7f41ad267463d846ccabbd1ce6ab741b397b4d648428a8ba1ee370102c4"
+      }
     },
     {
       "name": "UF D paired rear window | glass.002",
@@ -825,7 +980,12 @@
           15.75435,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ffb67245d36105a65257f1e865d289cc527ae964178f4a6db6888ecfeae5c891"
+      }
     },
     {
       "name": "UF D paired rear window | glass.003",
@@ -847,7 +1007,12 @@
           15.75435,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d4d918d859e973adfbc9793b9c62846a2b443219ab065fb262b8300101950472"
+      }
     },
     {
       "name": "UF D paired rear window | jamb",
@@ -869,7 +1034,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4f57b9d92414895eb372aa13c3fed109db629bcaf9268e9ebf171f42258c920d"
+      }
     },
     {
       "name": "UF D paired rear window | jamb.001",
@@ -891,7 +1061,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "610002dafb99945ef087529944036fdeba016f91f928e798bc4a9b2a4d0ce002"
+      }
     },
     {
       "name": "UF D paired rear window | jamb.002",
@@ -913,7 +1088,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "98fb510b51f963525199e99a3ecd4205bc2721ee49e6222c87b7a65883f20f9c"
+      }
     },
     {
       "name": "UF D paired rear window | jamb.003",
@@ -935,7 +1115,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0fe9d8c93aa4faeab39babd5d611f39020c32c107dee9876f44289626f3697d8"
+      }
     },
     {
       "name": "UF D paired rear window | mullion",
@@ -957,7 +1142,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5be60a53a225aed08a5facb9e5a4ffe0bec8b89127ebea702b2c79d66feb3d8d"
+      }
     },
     {
       "name": "UF D paired rear window | mullion.001",
@@ -979,7 +1169,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "031ea57438629527b260b510679c1c2514ae0b9155bf16f6981c003dd2b28db1"
+      }
     },
     {
       "name": "UF D paired rear window | rail",
@@ -1001,7 +1196,12 @@
           15.770351,
           3.685032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5fbaf3abe7479489ee1341bafee425aede0a619e06698140a318852f2718bd8b"
+      }
     },
     {
       "name": "UF D paired rear window | rail.001",
@@ -1023,7 +1223,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "634976e0b5e637b98039ddc3f5ab67ad3ea7b02b973a7f1d5787a54eca985be8"
+      }
     },
     {
       "name": "UF D paired rear window | rail.002",
@@ -1045,7 +1250,12 @@
           15.770351,
           3.685032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "be867829d92d1019e7cd92259295cd515df8b44e241f56c0eef6b359c6d9937a"
+      }
     },
     {
       "name": "UF D paired rear window | rail.003",
@@ -1067,7 +1277,12 @@
           15.770351,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "fbc4d0b6eaf842bef5e919ba8a681b46eafaabe9cbed021f79084e72d920d2a5"
+      }
     },
     {
       "name": "UF D right window | glass",
@@ -1089,7 +1304,12 @@
           13.359385,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "74472636391dd25b2f3fbcab5f084dd11a8963873d3c2556b3380952f7825520"
+      }
     },
     {
       "name": "UF D right window | jamb",
@@ -1111,7 +1331,12 @@
           12.652247,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "079b62087ed11f5b2b105fba8956158e547ac2eddecea44f3576b6ad279fd337"
+      }
     },
     {
       "name": "UF D right window | jamb.001",
@@ -1133,7 +1358,12 @@
           13.386816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9cd498f8adff0731fa53da30581e01895d01b2c3f54b5b931c270461bd8d0b82"
+      }
     },
     {
       "name": "UF D right window | rail",
@@ -1155,7 +1385,12 @@
           13.386816,
           3.685032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "206a937d65f9891610b8cd30071b9f8edb34ddb2f327216bcd907555b9af3362"
+      }
     },
     {
       "name": "UF D right window | rail.001",
@@ -1177,7 +1412,12 @@
           13.386816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d49f723d375f11208f59cb0cf7d169b8218ab43501b3fe1911b65c95c4148c96"
+      }
     },
     {
       "name": "UF E bathroom high window | glass",
@@ -1199,7 +1439,12 @@
           4.416552,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8bcee07dbc66b3a2e358bd9c45b6e0518c28ad7a82f05589ba8d850f466fe963"
+      }
     },
     {
       "name": "UF E bathroom high window | glass.001",
@@ -1221,7 +1466,12 @@
           2.817368,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "fc12d2a64819e5e3ae4fcfcb7b0c99d438e1dfe012397d00edb1962245e26e25"
+      }
     },
     {
       "name": "UF E bathroom high window | jamb",
@@ -1243,7 +1493,12 @@
           3.252216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "66f636ac2cae3b7c74142bcf08b8b96b017349401f720180e91bdad4e8bb0b2a"
+      }
     },
     {
       "name": "UF E bathroom high window | jamb.001",
@@ -1265,7 +1520,12 @@
           4.443984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0fd5630dd3235807242f7eabc188d52176e5e144d50a2d0b2fd64ada5c9f0617"
+      }
     },
     {
       "name": "UF E bathroom high window | jamb.002",
@@ -1287,7 +1547,12 @@
           1.653032,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9de22cdab073b530c9f6af7b14a70825774f2a840208e92a73aa91437e292bac"
+      }
     },
     {
       "name": "UF E bathroom high window | jamb.003",
@@ -1309,7 +1574,12 @@
           2.8448,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "11464c0fbd3414b7c653838feae6bab358649c6309415de7d6bc8522197a0479"
+      }
     },
     {
       "name": "UF E bathroom high window | rail",
@@ -1331,7 +1601,12 @@
           4.443984,
           4.447032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6456143072043df036728ddf8ba224bd69c37cb3afcca7aa76e8cd1f5ad815ef"
+      }
     },
     {
       "name": "UF E bathroom high window | rail.001",
@@ -1353,7 +1628,12 @@
           4.443984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f0cc730879693ff5400257757e672ade9b6b2080218cecd4f2c22090c2e27f53"
+      }
     },
     {
       "name": "UF E bathroom high window | rail.002",
@@ -1375,7 +1655,12 @@
           2.8448,
           4.447032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "610730c6f9fb2707a6f5be76d0a5f39fd5b0ffe25d17a0b0705efa0f023587ba"
+      }
     },
     {
       "name": "UF E bathroom high window | rail.003",
@@ -1397,7 +1682,12 @@
           2.8448,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0a3750fb534acfbfa852d12780bb6e856c6e57e3c788da5ad85649b1e2c10555"
+      }
     },
     {
       "name": "UF F service window | glass",
@@ -1419,7 +1709,12 @@
           11.886184,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "a38f811474196822696ea5bc0c7577affb29e0089bd91f2a72b140f4825878f0"
+      }
     },
     {
       "name": "UF F service window | glass.001",
@@ -1441,7 +1736,12 @@
           9.803384,
           5.001768
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e50f7c6cb30a2e8ddee121708437756e8ec1fd6a15d6e6933adde127890e2e57"
+      }
     },
     {
       "name": "UF F service window | jamb",
@@ -1463,7 +1763,12 @@
           11.331448,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "a5f27ec6d0fc6ada24ef818d9c3b3da5313e30edf82c9996cc227ad687dc93cb"
+      }
     },
     {
       "name": "UF F service window | jamb.001",
@@ -1485,7 +1790,12 @@
           11.913616,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d1b418d0928443dd5cc71e7aadbaf81b6246fabdb9fc34d3ef80c563db7727c2"
+      }
     },
     {
       "name": "UF F service window | jamb.002",
@@ -1507,7 +1817,12 @@
           9.248648,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "bab23205ca5b2e2a4faf5e221014f0f801cacffa276904e1a54517c67267be46"
+      }
     },
     {
       "name": "UF F service window | jamb.003",
@@ -1529,7 +1844,12 @@
           9.830815,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9fb79507ba63cbdc192c0b7716f4c51b775f90f78b5b777f2e45d3e1bf4353ae"
+      }
     },
     {
       "name": "UF F service window | rail",
@@ -1551,7 +1871,12 @@
           11.913616,
           4.447032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8bb3683c1bb0982322035aea58bd72c27f4c39714e28d51d5d15a11d3c0bc17d"
+      }
     },
     {
       "name": "UF F service window | rail.001",
@@ -1573,7 +1898,12 @@
           11.913616,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5626a5f12624eda08c6b833c9af89826b98af2ff7c98c829c71be9199c613fcc"
+      }
     },
     {
       "name": "UF F service window | rail.002",
@@ -1595,7 +1925,12 @@
           9.830816,
           4.447032
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "cd1698fb15de7f0eccf3ab0b1913941ef839115773e0172cdc00d4a7492a5692"
+      }
     },
     {
       "name": "UF F service window | rail.003",
@@ -1617,7 +1952,12 @@
           9.830816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c955a3993c3bbc3b37a2df33d5c746e2cf838280104ecf1cafe9e421f002e20c"
+      }
     },
     {
       "name": "UF G stair fixed light | glass",
@@ -1639,7 +1979,12 @@
           7.897368,
           4.976368
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "cdb3bdcca3fdcf1e83d1ffddb31904f0c7fce686e2eb386773ce4e63eda01a9c"
+      }
     },
     {
       "name": "UF G stair fixed light | jamb",
@@ -1661,7 +2006,12 @@
           7.342632,
           5.0038
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0a1218c6b8120024178414b30fe6fdace6bc6c31b9f5efb048569cd50f23983f"
+      }
     },
     {
       "name": "UF G stair fixed light | jamb.001",
@@ -1683,7 +2033,12 @@
           7.9248,
           5.0038
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "cf56a080af665913b158f5acf31fad05fd322b64adda85aeb02c7668f21c99e6"
+      }
     },
     {
       "name": "UF G stair fixed light | rail",
@@ -1705,7 +2060,12 @@
           7.9248,
           3.507232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7af5f43fad552bab893d629dfbd22a865ff1e19b8d3351049ebd111d7dbca1dc"
+      }
     },
     {
       "name": "UF G stair fixed light | rail.001",
@@ -1727,13 +2087,18 @@
           7.9248,
           5.0038
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c9e61431a31e4af4886669431982851251601e2a09d28656ea88a41f98b91e7b"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
     "bytes": 349516,
-    "sha256": "47f99addf42a26d3a0b5cb94162d31514f689498d66e5d2101b90a6bff95ee08"
+    "sha256": "6ca2706e0b21b0379f40117f318476ab52f1d7175953d5faa2c6ed77011a63b5"
   },
   "fbx_contents": {
     "fbx_version": 7400,

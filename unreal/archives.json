@@ -30,7 +30,8 @@
    "git_head": "bccd68124ad459435185a19544c02695626343de",
    "git_tree_had_changes": true,
    "note": "S03: PIPE-001 v3.1 powder room imported with stable names and the preserve reimport pipeline, mesh rules applied, edit and revert reimports",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-03T21:54:48+00:00"
   },
   {
    "name": "ModelVIII-20261103T000702Z.zip",
@@ -61,6 +62,21 @@
    "git_tree_had_changes": false,
    "note": "S08: full v3.1 house imported into L_House with 14 sub-levels (626 meshes), mesh rules applied, verify 18/18, porch-steps reimport test; start of phase 2 import",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261103T215420Z.zip",
+   "created_utc": "2026-11-03T21:54:20+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 89665956,
+   "sha256": "3dad3f5d4d4adee0b61873e0d5aed98158b77a00d17f817df0294aa6d803b769",
+   "files": 1338,
+   "tree_sha256": "ab3e0c3633e9710794d03fb243db07e10dc4eefb3d5efb1796297c904cf76074",
+   "git_head": "cbd73c471deccf1d5e9490587a81b9dffa6c4cf2",
+   "git_tree_had_changes": false,
+   "note": "S09: glass garage door (D022) reimported into group 04; update-loop test (overrides, move, stretch, delete, rename) and revert; sub-level reimport fix; final verify 19/19",
+   "milestone": false
   }
  ]
 }

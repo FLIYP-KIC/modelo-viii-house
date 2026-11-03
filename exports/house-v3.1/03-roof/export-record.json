@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-03-roof",
-  "exported_at_utc": "2026-11-03T01:53:33+00:00",
+  "exported_at_utc": "2026-11-03T20:14:57+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/03-roof/export-spec.json",
   "drawing_reference": "A-2 roof plan; A-3/A-4",
@@ -143,7 +143,12 @@
           0.0,
           2.8448
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9e037ab17f302d0f8c70bdfc21f08daf827fc99f746e709dea6ba0be84f4f1dc"
+      }
     },
     {
       "name": "Entry bay roof cap",
@@ -165,7 +170,12 @@
           6.2484,
           5.4864
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "70c56c8f92751d7fc3dd35ad0e6ebb738af7ef231baea1b9e2deee7632b21b48"
+      }
     },
     {
       "name": "Facade return right",
@@ -187,7 +197,12 @@
           2.286,
           5.9436
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3702a66f2c7f3e986c6c86d5cba5598bb2e3a273ec5c820ede6fdf3d81ef0f6a"
+      }
     },
     {
       "name": "Roof finish | drainage falls simplified",
@@ -209,7 +224,12 @@
           15.977616,
           5.165344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 8,
+        "sha256": "9a000f47d92dcbd68aeaaeb61e12314487afe17caab4a931a40f78742e9cb1b8"
+      }
     },
     {
       "name": "Roof parapet",
@@ -231,7 +251,12 @@
           15.978,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2eb7c2f6a89159c50a8f376158e0cf0b20744e15f11657b011ef1e7d340151d8"
+      }
     },
     {
       "name": "Roof parapet.001",
@@ -253,7 +278,12 @@
           15.978,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f405ee5ef105cebe01d989b123730f2c96429556cfdda5c24417cf360852beb8"
+      }
     },
     {
       "name": "Roof parapet.002",
@@ -275,7 +305,12 @@
           0.0004,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "563fe133899b630f45335588e530ac710c806543838872356222c5d49c6973c0"
+      }
     },
     {
       "name": "Roof parapet.003",
@@ -297,7 +332,12 @@
           6.0964,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "34ab79c06059d147055bbdfcc12013f1aac89d406fbea38d93df7af7b2a4b418"
+      }
     },
     {
       "name": "Roof parapet.004",
@@ -319,7 +359,12 @@
           6.0964,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3c4213517cfd0cad895b805f92c1074f441f42e99a8dc323f73486f15b9eb0f3"
+      }
     },
     {
       "name": "Roof parapet.005",
@@ -341,7 +386,12 @@
           15.978,
           5.3594
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2a49908452cd27cdb0fb478b5202472e4dec490a6bd2543f280db013a4525811"
+      }
     },
     {
       "name": "Roof slab | 5 in nominal",
@@ -363,7 +413,12 @@
           15.977616,
           5.1562
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 8,
+        "sha256": "2453b83dc3c0cd1ae55a11977e725b960296b591aba173a8a563cc03f539098f"
+      }
     },
     {
       "name": "Tall front facade | top 19 ft 6 in",
@@ -385,7 +440,12 @@
           0.762,
           5.9436
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8bf8bbbb687e1638a867d38d68f5e46877d4af99ef1ffecb057ef5d68b8bd750"
+      }
     },
     {
       "name": "White frame left return",
@@ -407,7 +467,12 @@
           0.762,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "735a53f6a48f50a32dcd95a6b3f86f492790d893094d1fe1cd892e94097edb83"
+      }
     },
     {
       "name": "White frame lower fascia",
@@ -429,7 +494,12 @@
           0.762,
           2.92608
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "393bde6da6b8923586bb6ef4ee5707146a8a12fc801d906b9c9094dbdba7202b"
+      }
     },
     {
       "name": "White frame upper fascia",
@@ -451,13 +521,18 @@
           0.762,
           5.4864
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "d992ab890aa7be88c4db066a87ea1099a7530b31e69b0a8c6be64906f81a43b8"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
     "bytes": 61580,
-    "sha256": "6d157212cb8cf4df3d8d4b54497398b7909b6f09c773b907ee66513ca289ba45"
+    "sha256": "da6e02154a8e84f21a51781f27407fda3d87a0a360f14b19ec7b09dd562473c7"
   },
   "fbx_contents": {
     "fbx_version": 7400,

@@ -71,6 +71,24 @@ def bounds(obj, depsgraph):
         evaluated.to_mesh_clear()
 
 
+def geometry(obj, depsgraph):
+    """Vertex and face counts, and a SHA-256 of the evaluated world-space vertices (to 0.1 mm) and faces: a change in
+    shape that keeps the bounds (a moved vertex, a new cut-out) changes it. Compared between exports by
+    run_house_export.py (plan S09)."""
+    evaluated = obj.evaluated_get(depsgraph)
+    mesh = evaluated.to_mesh()
+    try:
+        digest = hashlib.sha256()
+        for vertex in mesh.vertices:
+            point = evaluated.matrix_world @ vertex.co
+            digest.update(("%d,%d,%d;" % tuple(round(point[i] * 10000) for i in range(3))).encode())
+        for polygon in mesh.polygons:
+            digest.update((",".join(map(str, polygon.vertices)) + ";").encode())
+        return {"vertices": len(mesh.vertices), "faces": len(mesh.polygons), "sha256": digest.hexdigest()}
+    finally:
+        evaluated.to_mesh_clear()
+
+
 def select_objects(scene):
     prefixes = tuple(spec.get("include_prefixes", []))
     collections = spec.get("include_collections", [])
@@ -193,6 +211,7 @@ try:
         if obj.type == "MESH":
             row["mesh"] = obj.data.name
             row["bounds_m"] = bounds(obj, depsgraph)
+            row["geometry"] = geometry(obj, depsgraph)
         exported.append(row)
     record["objects"] = exported
     check("curves_converted_to_mesh", bool(converted) == bool(curves) and all(scene.objects[name].type == "MESH" for name in converted), sorted(converted))

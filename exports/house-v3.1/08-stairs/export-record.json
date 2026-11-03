@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-08-stairs",
-  "exported_at_utc": "2026-11-03T01:53:36+00:00",
+  "exported_at_utc": "2026-11-03T20:15:01+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/08-stairs/export-spec.json",
   "drawing_reference": "A-1/A-2 stair; A-7",
@@ -143,7 +143,12 @@
           7.55142,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "f922fb922b3b88d32aabde4c4ca39618813ee57518732f052600b4b1c5bcf325"
+      }
     },
     {
       "name": "Stair guard baluster.001",
@@ -165,7 +170,12 @@
           7.672775,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "01537dc028959da02a9b437edaca50aa57407d787e0d7bd36791df8335c0b680"
+      }
     },
     {
       "name": "Stair guard baluster.002",
@@ -187,7 +197,12 @@
           7.794131,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "f463e69abb6592570ac109084a8b7e9b98442d66549f565cfd36537cb0957c2d"
+      }
     },
     {
       "name": "Stair guard baluster.003",
@@ -209,7 +224,12 @@
           7.915486,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "f5757d866fc4da9bbec528ef9ec4aa5d12a9f9c0df294482fd2fccb2b1caae49"
+      }
     },
     {
       "name": "Stair guard baluster.004",
@@ -231,7 +251,12 @@
           8.036842,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "b0f952db9661d165570b02174668a1207d06c8f8b7c2d39a77eaf216cbe699aa"
+      }
     },
     {
       "name": "Stair guard baluster.005",
@@ -253,7 +278,12 @@
           8.158197,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "9cebfb745aa9f10dfc247e06a6e67dc2800427f28f196ca3ac17489ef24008e5"
+      }
     },
     {
       "name": "Stair guard baluster.006",
@@ -275,7 +305,12 @@
           8.279553,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "9a6859b7e5927f999aa1362e4896d541f18ca2d5174ac5a498d8e7a322c1a648"
+      }
     },
     {
       "name": "Stair guard baluster.007",
@@ -297,7 +332,12 @@
           8.400908,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "3661541ccf297241c0c54ded2f0efa23806e9af2d73df52d123e4b973d96ba84"
+      }
     },
     {
       "name": "Stair guard baluster.008",
@@ -319,7 +359,12 @@
           8.522264,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "d7b044b3fffba0f3ffbb500191c22df9d10138e2c876b1ce7c1039e60d458b28"
+      }
     },
     {
       "name": "Stair guard baluster.009",
@@ -341,7 +386,12 @@
           8.64362,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "19fc0a50bce9372899285916f107311f9bd8298dc4aa39e7c9ee628e786a4eba"
+      }
     },
     {
       "name": "Stair guard top rail",
@@ -363,7 +413,12 @@
           8.636,
           3.514344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7f5bab25c89c56d144760ebbbdd3764aab0e287abc31a98ba30dc945184b570e"
+      }
     },
     {
       "name": "Stair lower flight tread 1",
@@ -385,7 +440,12 @@
           8.636001,
           0.17272
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8f64d85478881058676b83ae4e37f372813270e22e14e41fec99935e341d3f88"
+      }
     },
     {
       "name": "Stair lower flight tread 2",
@@ -407,7 +467,12 @@
           8.636001,
           0.34544
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6fb9a35219e78d19167a3ba24ab67b896d58e374c00df1cef84c0e89adcd6bf9"
+      }
     },
     {
       "name": "Stair lower flight tread 3",
@@ -429,7 +494,12 @@
           8.636001,
           0.51816
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "fa1d53d50744515f57f63742e92db23e63f42e9fc5171e68fa3fff3f27c84d0f"
+      }
     },
     {
       "name": "Stair lower flight tread 4",
@@ -451,7 +521,12 @@
           8.636001,
           0.69088
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d6ec9a8110955352a46f003c0fda5bc385adfadd702c5c680ea930b19b2cd039"
+      }
     },
     {
       "name": "Stair lower flight tread 5",
@@ -473,7 +548,12 @@
           8.636001,
           0.8636
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "aced02c0a008c82f831f4efd5260a80ddac95c2730acfaa56f111b1fe9aa47c8"
+      }
     },
     {
       "name": "Stair lower flight tread 6",
@@ -495,7 +575,12 @@
           8.636001,
           1.03632
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e525aacaf55da15057ad107de25b49940cdf5c13a2df352fb3d67d1ce30fa741"
+      }
     },
     {
       "name": "Stair lower flight tread 7",
@@ -517,7 +602,12 @@
           8.636001,
           1.20904
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f5b76f4fcd819c2a159733cde610d743e7e6518726b5f1add7ec593280c55908"
+      }
     },
     {
       "name": "Stair turn landing",
@@ -539,7 +629,12 @@
           8.636,
           1.20904
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b122302705d8e6e3feda72d798e7fd8279e3eb5b54bbfa9cd0dc0288198e3b0d"
+      }
     },
     {
       "name": "Stair upper flight tread 10",
@@ -561,7 +656,12 @@
           7.5438,
           1.7272
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "548c085083fc7fedccf8ac5f7d888e53003e8b38f713788efdbe036ae1129710"
+      }
     },
     {
       "name": "Stair upper flight tread 11",
@@ -583,7 +683,12 @@
           7.5438,
           1.89992
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0c6d426e0429ee0ad11e1b15f94cc4148e6f5d1e29ec5132124c9350e7ad948f"
+      }
     },
     {
       "name": "Stair upper flight tread 12",
@@ -605,7 +710,12 @@
           7.5438,
           2.07264
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8827223331c9546371bfd1ce7d4f1c0ddab3a5d23327626fcf7d247e79cb5194"
+      }
     },
     {
       "name": "Stair upper flight tread 13",
@@ -627,7 +737,12 @@
           7.5438,
           2.24536
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6a9b42212b166d11bed2d24b2ab7045df78dabe244033b5215850acc436b4b88"
+      }
     },
     {
       "name": "Stair upper flight tread 14",
@@ -649,7 +764,12 @@
           7.5438,
           2.41808
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b0367ee9ff38e5de033e1ccfd67a05e8a9f24e2980d0b7f6bbb4111e110acac4"
+      }
     },
     {
       "name": "Stair upper flight tread 15",
@@ -671,7 +791,12 @@
           7.5438,
           2.5908
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6cf20b3e681f5d8d0ad1ed3b38fddb1b51a3e394a30e9981232ebfb120da2488"
+      }
     },
     {
       "name": "Stair upper flight tread 8",
@@ -693,7 +818,12 @@
           7.5438,
           1.38176
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "172a762d72ae922cb5de5ae26ce3207eb08e851cfca42ce359ebf6f592a7973c"
+      }
     },
     {
       "name": "Stair upper flight tread 9",
@@ -715,13 +845,18 @@
           7.5438,
           1.55448
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "27d5e0d1f35c366497e1c8469f08c7bc73d2e8f1cd3a875067aa7488a11acb4a"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
     "bytes": 130956,
-    "sha256": "902a3486bc09592acb0d985c8ce5ddcdf30a1013e045d5096c4c86746aaceb8c"
+    "sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
   },
   "fbx_contents": {
     "fbx_version": 7400,

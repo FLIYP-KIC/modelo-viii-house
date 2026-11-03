@@ -1,7 +1,8 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-23 from docs/ACCURACY_FINDINGS.md, places
-the engineer-sheet elements of evidence/v3/element-positions.json (place_elements.py), rebuilds the
+Applies the drawing corrections F-01...F-06 and F-14...F-23 from docs/ACCURACY_FINDINGS.md, the owner's
+design answers (D022: the carport's glass garage door), places the engineer-sheet elements of
+evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
 record lists each change with its world bounds before and after.
@@ -93,14 +94,24 @@ def translate(fix, objects, delta):
         log(fix, o, "moved by " + ", ".join(f"{v:+.4f}" for v in delta) + " m", before)
 
 
-def box_mesh(name, inverse, low, high):
-    """A box between two world-space corners, in the local space given by `inverse`."""
-    corners = [inverse @ Vector((x, y, z)) for x in (low[0], high[0]) for y in (low[1], high[1]) for z in (low[2], high[2])]
-    faces = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+BOX_FACES = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+
+
+def boxes_mesh(name, inverse, boxes):
+    """One mesh of boxes, each between two world-space corners, in the local space given by `inverse`."""
+    corners, faces = [], []
+    for low, high in boxes:
+        faces += [tuple(len(corners) + i for i in face) for face in BOX_FACES]
+        corners += [inverse @ Vector((x, y, z)) for x in (low[0], high[0]) for y in (low[1], high[1]) for z in (low[2], high[2])]
     mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(corners, [], faces)
     mesh.update()
     return mesh
+
+
+def box_mesh(name, inverse, low, high):
+    """A box between two world-space corners, in the local space given by `inverse`."""
+    return boxes_mesh(name, inverse, [(low, high)])
 
 
 def set_box(fix, name, low, high):
@@ -117,6 +128,20 @@ def set_box(fix, name, low, high):
         bpy.data.meshes.remove(old)
         mesh.name = data_name
     log(fix, o, "rebuilt as a box", before)
+
+
+def add_boxes(fix, name, boxes, material, collection):
+    """A new object made of boxes, with its origin at the centre of their bounds."""
+    low = Vector(tuple(min(box[0][i] for box in boxes) for i in range(3)))
+    high = Vector(tuple(max(box[1][i] for box in boxes) for i in range(3)))
+    middle = (low + high) / 2
+    mesh = boxes_mesh(name, Matrix.Translation(-middle), boxes)
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    o.location = middle
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
 
 
 def add_box(fix, name, low, high, material, collection, bevel_like=None):
@@ -294,6 +319,35 @@ def fix_porch_canopy():
             "Warm white plaster", "02 Upper floor - slab and exterior walls")
 
 
+# --- D022 carport garage door: the owner's glass sectional overhead door (RFI-006), closed, filling the modelled 8'-0"
+# opening between the carport front columns (RFI-003 default). Size, header and glass are provisional (RFI-014);
+# tracks and opener are not modelled. Four sections, each a frame of rails and stiles around six glass lites.
+GARAGE_X = (1.5728, 7.365)    # inner faces of the left and right carport front columns
+GARAGE_Y = (0.140, 0.185)     # a 4.5 cm leaf inside the columns' 10" depth, behind the fascia
+GARAGE_Z = (0.0076, 2.4384)   # ground floor finish to the upper slab's underside
+GARAGE_SECTIONS, GARAGE_LITES, GARAGE_BAR, GARAGE_GLASS = 4, 6, 0.05, 0.006
+
+
+def fix_garage_door():
+    (x0, x1), (y0, y1), (z0, z1) = GARAGE_X, GARAGE_Y, GARAGE_Z
+    height = (z1 - z0) / GARAGE_SECTIONS
+    lite = (x1 - x0 - (GARAGE_LITES + 1) * GARAGE_BAR) / GARAGE_LITES
+    mid = (y0 + y1) / 2
+    frame, glass = [], []
+    for section in range(GARAGE_SECTIONS):
+        bottom, top = z0 + section * height, z0 + (section + 1) * height
+        frame += [((x0, y0, bottom), (x1, y1, bottom + GARAGE_BAR)), ((x0, y0, top - GARAGE_BAR), (x1, y1, top))]
+        for i in range(GARAGE_LITES + 1):
+            left = x0 + i * (lite + GARAGE_BAR)
+            frame.append(((left, y0, bottom + GARAGE_BAR), (left + GARAGE_BAR, y1, top - GARAGE_BAR)))
+            if i < GARAGE_LITES:
+                glass.append(((left + GARAGE_BAR, mid - GARAGE_GLASS / 2, bottom + GARAGE_BAR),
+                              (left + GARAGE_BAR + lite, mid + GARAGE_GLASS / 2, top - GARAGE_BAR)))
+    collection = "04 Ground floor - windows and doors"
+    add_boxes("D022", "Garage door | carport glass sectional | frame", frame, "Dark bronze aluminum", collection)
+    add_boxes("D022", "Garage door | carport glass sectional | glass", glass, "Clear blue-green architectural glass", collection)
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -387,13 +441,13 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a and S06b: architectural corrections F-01...F-06 and F-14...F-23, then the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b and S09: architectural corrections F-01...F-06 and F-14...F-23, the owner's carport garage door (D022), then the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_piers, fix_grade, fix_bedroom_doors, fix_master_wc,
                  fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
-                 fix_parapets, fix_front_edge, fix_porch_canopy, fix_engineer_elements):
+                 fix_parapets, fix_front_edge, fix_porch_canopy, fix_engineer_elements, fix_garage_door):  # door last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

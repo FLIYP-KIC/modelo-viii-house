@@ -1,6 +1,6 @@
 # Blender → Unreal Engine 5 setup and update guide
 
-Status: powder-room import and reimport proven on UE 5.8.4 (S03); the whole house imported and checked (S08, 2026-11-02); a full-house edit reimport is S09. Checked against Epic documentation on 2026-10-30. Check the exact installed release before following version-dependent menus.
+Status: powder-room import and reimport proven on UE 5.8.4 (S03); the whole house imported and checked (S08, 2026-11-02); design changes reimported group by group with Unreal-side overrides kept (S09, 2026-11-03, [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md)). Checked against Epic documentation on 2026-10-30. Check the exact installed release before following version-dependent menus.
 
 ## Ownership
 
@@ -42,10 +42,10 @@ Blender is the architecture master. Unreal holds final presentation materials, l
    1. Export every group: `python3 scripts/run_house_export.py`. It reads `exports/house-v3.1/groups.json`, runs `run_fbx_export.py` for each group's spec (collections selected with `include_collections`, hidden objects skipped and listed), and checks the groups against each other (`export-summary.json`). `--only 04 07` exports some groups.
    2. Open the project by its `.uproject` (UNREAL_PROJECT.md), then in the Output Log (Cmd):
       - `py "<repo>/scripts/unreal/import_house.py" --player-start 70 -700 110` creates `L_House` and imports each group into its own always-loaded sub-level. A repeat run skips groups already imported.
-      - `py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json` sets collision and Nanite on every group's meshes. It also saves the levels that marks as unsaved (added after S08's runs, not yet run on a real change; `verify_house.py` catches a level left unsaved).
+      - `py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json` sets collision and Nanite on every group's meshes. It also saves the levels that marks as unsaved (first run on a real change in S09: `L_House_04_GF_Openings`; `verify_house.py` catches a level left unsaved).
       - `py "<repo>/scripts/unreal/verify_house.py" --output work/<name>.json` checks every mesh against its record, plus the house checks (slabs, datums, toilets, window counts) and that the house's levels are saved.
       - `py "<repo>/scripts/unreal/house_screenshots.py"` writes plan pictures of the whole house and each floor to `work/s08-screenshots/`. Without bounce light, the ground floor is partly lost in shadow.
-   3. After a Blender change: re-export the affected groups (`--only`), then with `L_House` open run `py "<repo>/scripts/unreal/import_house.py" --reimport --only <ids>`, the rules and the check. The reimport reads each group's FBX from the checkout the script is in, so it may differ from the path stored at import; the report records both. Only a no-change reimport of group 10 has been run (S08); S09 proves an edit.
+   3. After a Blender change, follow [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md) (S09). It covers the export that lists the groups to reimport, then `import_house.py --reimport --only <ids>`, which opens each group's sub-level on its own so Unreal-side overrides survive (D021). Then the rules, `--delete-orphans` after Blender deletes or renames, and the check. The reimport reads each group's FBX from the checkout the script is in, so it may differ from the path stored at import; the report records both.
    4. Scripts save without a revision-control checkout, so no "Unable to Check Out" message appears (IMPORT-001). They stop if a level has unsaved changes; save them with `py unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, False)` if they are known changes.
    5. Quit Unreal, then archive and prune from the checkout that holds the Unreal content (D013, D020).
 

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-03T01:53:37+00:00",
+  "exported_at_utc": "2026-11-03T20:15:01+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -152,7 +152,12 @@
           11.036469,
           3.45948
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ea2fcb86f3b4bda2af41835af24268f59370f35cb6f3e11022466d2272b4d66e"
+      }
     },
     {
       "name": "Fridge",
@@ -174,7 +179,12 @@
           11.633,
           1.81
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f109f25e444b3121aa3c2e89562e350acd7a9ddff3b935d29bb75ada4bac6119"
+      }
     },
     {
       "name": "GF powder lavatory v2",
@@ -196,7 +206,12 @@
           6.76148,
           0.762
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 146,
+        "sha256": "228e10b4e2280c4f2d0f9112c137bc0ba750724c5a900c70d5e7355adde88807"
+      }
     },
     {
       "name": "GF powder lavatory v2 | faucet",
@@ -218,7 +233,12 @@
           6.441426,
           0.976438
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "48b41b53ad660604be701b4172b7dd86169d51aa3127a73c01dab0cc2a65ad7b"
+      }
     },
     {
       "name": "GF powder lavatory v2 | waste trap",
@@ -240,7 +260,12 @@
           6.515445,
           0.65532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 30,
+        "faces": 20,
+        "sha256": "fb113c9a56848aa25c5fb64e380428f9f0ece21a98ca87c1a01ad3666b663f9a"
+      }
     },
     {
       "name": "GF powder toilet v2",
@@ -269,7 +294,12 @@
           6.970777,
           0.381
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 288,
+        "faces": 242,
+        "sha256": "f98f14c5715a6b035eb7826292a9e3621a30d1be1857ef3c50a6b367ac361aec"
+      }
     },
     {
       "name": "GF powder toilet v2 | connector",
@@ -291,7 +321,12 @@
           6.641593,
           0.28956
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "d48f151b92a69e2dc456de5164aed820149f82f71cabe1c9507d81d369867830"
+      }
     },
     {
       "name": "GF powder toilet v2 | flush button",
@@ -313,7 +348,12 @@
           6.391656,
           0.74676
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "3036ccf5e969a7555c1a9b46d238524338bb7597e7e2640259b7978c59bbc856"
+      }
     },
     {
       "name": "GF powder toilet v2 | open seat",
@@ -335,7 +375,12 @@
           6.976872,
           0.417576
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 192,
+        "sha256": "1f42274e84e289386213c41760ee5f8cfd02e1bd580309a958dec995f7cb2ac6"
+      }
     },
     {
       "name": "GF powder toilet v2 | tank",
@@ -357,7 +402,12 @@
           6.461761,
           0.71628
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "faee567bd6b8ccf21fb1aaff9212f134f63a896ce3f52085e5ce513c7479a38b"
+      }
     },
     {
       "name": "GF powder toilet v2 | tank lid",
@@ -379,7 +429,12 @@
           6.470904,
           0.740664
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "f8462f8b7709d762a973e4d048635f763dd193389529fdcee148a171595189ed"
+      }
     },
     {
       "name": "GF powder toilet v2 | water surface",
@@ -401,7 +456,12 @@
           6.800088,
           0.245364
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "496fb91deaa1859e22e486a1607bc4358df9687267cc469e1d80fc5e2df1b429"
+      }
     },
     {
       "name": "Kitchen backsplash | right wall",
@@ -423,7 +483,12 @@
           9.906,
           1.524
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "74fe85451f4708c03ffbde94f9b87c70df4905392460e5983866003edc3946a8"
+      }
     },
     {
       "name": "Kitchen backsplash | sink wall",
@@ -445,7 +510,12 @@
           8.8,
           1.524
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "04d5f4da935b665a3a487aa1bc31ec81335a356fac811fb60e11bf40179d51d4"
+      }
     },
     {
       "name": "Kitchen bulkhead | right wall",
@@ -467,7 +537,12 @@
           9.906,
           2.438
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b6ddbb7a364e42581f7226d218ba429f5e48c2275a1e539157294f9db4fc1bc8"
+      }
     },
     {
       "name": "Kitchen bulkhead | sink wall",
@@ -489,7 +564,12 @@
           9.093,
           2.438
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "71414db08cc9e08b7485223d6a60144124513bb6a3c9dd92b0767206e88fa343"
+      }
     },
     {
       "name": "Kitchen bulkhead | tall cabinet and refrigerator",
@@ -511,7 +591,12 @@
           11.633,
           2.438
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "dc59b5c8b994983ff93b3a8262b1f056e8c5ebea0fb61d882b0839a4818f6d2d"
+      }
     },
     {
       "name": "Kitchen cooktop v2",
@@ -533,7 +618,12 @@
           11.023601,
           0.935736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "dade5b87733c2ad13a792abb825bbe7561db46145fcab5301004ae08d1183c33"
+      }
     },
     {
       "name": "Kitchen cooktop v2 | burner",
@@ -555,7 +645,12 @@
           10.650728,
           0.94488
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "8af62057caee783251482f646253e2b158c14061116fae86f3cd04cd643b3b2b"
+      }
     },
     {
       "name": "Kitchen cooktop v2 | burner.001",
@@ -577,7 +672,12 @@
           10.941304,
           0.94488
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "67261e78e74d5ac0ec7a53502327edb887d8d4a69ae785b34d66ad7bbc02cd83"
+      }
     },
     {
       "name": "Kitchen cooktop v2 | burner.002",
@@ -599,7 +699,12 @@
           10.650728,
           0.94488
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "5b949611d72431ac36407edc6196145468175d4ddec5ad2f5c89d39966ab3de1"
+      }
     },
     {
       "name": "Kitchen cooktop v2 | burner.003",
@@ -621,7 +726,12 @@
           10.941304,
           0.94488
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "a60a2899c59f9cfaece555c820aa38c16d9f031a63296d963a1039e0a7cff779"
+      }
     },
     {
       "name": "Kitchen island",
@@ -643,7 +753,12 @@
           11.43,
           0.86868
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "95fae23505571022cf5e83fbe90334e5df91e2fbaf71791c9f98d13846c41803"
+      }
     },
     {
       "name": "Kitchen island stone top",
@@ -665,7 +780,12 @@
           11.446934,
           0.9144
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "054febdff360200b589cbea586e88186526c7e4c847489fd8eb248358955a568"
+      }
     },
     {
       "name": "Kitchen right base",
@@ -687,7 +807,12 @@
           9.906,
           0.86868
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "80195711e73a121ec4c0180ec87ac029e9d2e9cf2b18e85dc11bb54a41ea7e4b"
+      }
     },
     {
       "name": "Kitchen right base stone top",
@@ -709,7 +834,12 @@
           9.906,
           0.9144
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d5dd6392e2e30f87b1a5c878f7d8dff3eb5ec8b62a66f69ae2a9b670768528cf"
+      }
     },
     {
       "name": "Kitchen sink base",
@@ -731,7 +861,12 @@
           9.422384,
           0.86868
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "046bceb8b7c6c10996e77bf183f0b99936614559dfe567dd171b537e13dd755a"
+      }
     },
     {
       "name": "Kitchen sink base stone top",
@@ -754,7 +889,12 @@
           9.440115,
           0.9144
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 168,
+        "faces": 162,
+        "sha256": "61133dfb352ffa3d332651f7f35e4111dfcabbcf8fcea8a4e5ef03980ef1f954"
+      }
     },
     {
       "name": "Kitchen sink v2 | bowl 1",
@@ -776,7 +916,12 @@
           9.348216,
           0.92202
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 66,
+        "sha256": "d0a93a8431125be47747fcaab137737e394e299ea7f98bb59eec80ef4f093c9a"
+      }
     },
     {
       "name": "Kitchen sink v2 | bowl 2",
@@ -798,7 +943,12 @@
           9.348216,
           0.92202
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 66,
+        "sha256": "5a2b1a8958d3345ef8757a8f132f1790f22ad59505b39c86675b2f6fd934325e"
+      }
     },
     {
       "name": "Kitchen sink v2 | faucet",
@@ -820,7 +970,12 @@
           9.0717,
           1.289384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "d9487b54ce211d57b11be97331fad033a75e2a4ab20b3ca5015f7a17183e8ed3"
+      }
     },
     {
       "name": "Kitchen tall cabinet | appliance housing",
@@ -842,7 +997,12 @@
           10.668,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "a820ac278f64d2fee3affe526a8444702d27c1d5ab714054ae6ce3db07215f64"
+      }
     },
     {
       "name": "Kitchen wall cabinet | over refrigerator",
@@ -864,7 +1024,12 @@
           11.633,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b88823d6eb207beb908a300972c73235bbbf8a5de30efd15767d7735aad1b3fd"
+      }
     },
     {
       "name": "Kitchen wall cabinets | right wall",
@@ -886,7 +1051,12 @@
           9.906,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2f0a9481c8a95b16441c89e20c45179e3eece2e2434eb342f07f1bacca4557f2"
+      }
     },
     {
       "name": "Kitchen wall cabinets | sink wall",
@@ -908,7 +1078,12 @@
           9.093,
           2.286
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "71ab693bbc3ea74d2961662fc0daa7b4c6765f0c1b19906e35198d620a522f27"
+      }
     },
     {
       "name": "Laundry circular door",
@@ -930,7 +1105,12 @@
           11.057613,
           3.252216
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "6862d277715fc44a4953d064369f8eaa59469bde54eacf6b370fb6b656b281d7"
+      }
     },
     {
       "name": "Laundry circular door.001",
@@ -952,7 +1132,12 @@
           11.057613,
           3.252216
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 26,
+        "sha256": "a2f122d9015188fed1668ef54a5c0adff7034752e5374661c8cc50a5abcb2b5a"
+      }
     },
     {
       "name": "Laundry utility sink v2 | base",
@@ -974,7 +1159,12 @@
           11.036808,
           3.33756
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "bc1f33a2833ba58119b355b09f00451a77567c30b0c999526e36a6ae5cf55d16"
+      }
     },
     {
       "name": "Laundry utility sink v2 | rim",
@@ -996,7 +1186,12 @@
           11.036808,
           3.3528
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "fd7635ea58ef0f06f7f6526b637661a0169fecd7a0e29350e67d700b03fa2128"
+      }
     },
     {
       "name": "Laundry utility sink v2 | tap",
@@ -1018,7 +1213,12 @@
           10.647667,
           3.664774
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "7d1f7fb06ca14c4a3f2427bd505446a86f9699b7550ddd3b7e20d5b43f29f544"
+      }
     },
     {
       "name": "Laundry utility sink v2 | tub",
@@ -1040,7 +1240,12 @@
           10.975847,
           3.48996
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 128,
+        "faces": 98,
+        "sha256": "adcf285c73d2a0185b895531abf31ff32752cfe11c3b4ce50430df97f9077c07"
+      }
     },
     {
       "name": "Laundry wire shelf",
@@ -1062,7 +1267,12 @@
           10.693,
           4.1348
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "447f17d6eba25e9c802e08666138a36a9337937bd766cbe398ed6237f3a8a0e9"
+      }
     },
     {
       "name": "Master shower floor",
@@ -1084,7 +1294,12 @@
           1.2192,
           2.62128
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9a6412262b457862dd2e77f562a20c3cb0069f2182655bf64926e0fe567e0793"
+      }
     },
     {
       "name": "Master shower screen",
@@ -1106,7 +1321,12 @@
           1.227667,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8cad0cb8bb0e6d44c0d89214a47d0b615c511e78e62f76bc2a36567a4a767231"
+      }
     },
     {
       "name": "Primary bidet v2",
@@ -1135,7 +1355,12 @@
           1.97104,
           2.962656
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 240,
+        "faces": 194,
+        "sha256": "2ef74a95b3b6c5cb18fbb6c7fb21c2b827db2d1850431eecd6ee2affd2af43b0"
+      }
     },
     {
       "name": "Primary bidet v2 | tap",
@@ -1157,7 +1382,12 @@
           1.76173,
           3.116503
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "15c6fcd42e67e834aa0a7ab4efa3c4ccc62343e9d5e7443cc08eb171e9d50a6b"
+      }
     },
     {
       "name": "Primary toilet v2",
@@ -1186,7 +1416,12 @@
           2.745232,
           2.9718
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 288,
+        "faces": 242,
+        "sha256": "8be97c00fba016575b8936e768c86c2906e59422a800d66c7cc4269b82e4ca10"
+      }
     },
     {
       "name": "Primary toilet v2 | connector",
@@ -1208,7 +1443,12 @@
           2.635504,
           2.88036
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "c2ae68c27b17c398296d4be5448c781afc9cfa594b1ebd4c5265834196958f8a"
+      }
     },
     {
       "name": "Primary toilet v2 | flush button",
@@ -1230,7 +1470,12 @@
           2.541016,
           3.33756
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "35d1af49dfce703b7e157d412044fa9d6a9eb6143978bd75ba1734a9cbfea1e5"
+      }
     },
     {
       "name": "Primary toilet v2 | open seat",
@@ -1252,7 +1497,12 @@
           2.751328,
           3.008376
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 192,
+        "sha256": "5272b377efb598b3abc081378b46d025bbcaef9b797869672a38e6d8a9fabb5d"
+      }
     },
     {
       "name": "Primary toilet v2 | tank",
@@ -1274,7 +1524,12 @@
           2.754376,
           3.30708
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "4dc66231c56ccbf4fafefb534335033487136773441044e393023272b76c1f27"
+      }
     },
     {
       "name": "Primary toilet v2 | tank lid",
@@ -1296,7 +1551,12 @@
           2.761996,
           3.331464
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "03587aab01864c47e0acb85a08d6ea3d8a9669ac83f3c7630fd54cd47e6fe7cc"
+      }
     },
     {
       "name": "Primary toilet v2 | water surface",
@@ -1318,7 +1578,12 @@
           2.589784,
           2.836164
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "5f920fadc743be796600ffa3330e734e60027b58acf08b0e5b8bcee1d12bff81"
+      }
     },
     {
       "name": "Primary vanity v2 | basin 1",
@@ -1340,7 +1605,12 @@
           4.482491,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 128,
+        "faces": 98,
+        "sha256": "cf6d3a5aee5911b5abb0a339c912ba9972170d8c3327fcc4e5869a81f5f8e108"
+      }
     },
     {
       "name": "Primary vanity v2 | basin 2",
@@ -1362,7 +1632,12 @@
           3.618891,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 128,
+        "faces": 98,
+        "sha256": "d49fe639b3e73b9b8e0279799d1481e53f9e9b90551a290b3b3ac0bfb8a0610f"
+      }
     },
     {
       "name": "Primary vanity v2 | cabinet",
@@ -1384,7 +1659,12 @@
           4.6228,
           3.33756
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "9c8ef8e9452de9f5182deae406cc272e7cccca7ac92973158a4042ff48e9525a"
+      }
     },
     {
       "name": "Primary vanity v2 | tap 1",
@@ -1406,7 +1686,12 @@
           4.25093,
           3.634663
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "129619d51922807650069bbe078a8e3dbd174f1ca6c6f77d8ff65dbeead72e0b"
+      }
     },
     {
       "name": "Primary vanity v2 | tap 2",
@@ -1428,7 +1713,12 @@
           3.38733,
           3.634663
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "e3267fc8ff1f6452392eac62acd7cbc3a436fc8c23d6ba64005b8b34d0987f74"
+      }
     },
     {
       "name": "Primary vanity v2 | worktop",
@@ -1450,7 +1740,12 @@
           4.6228,
           3.3528
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "a992acd2d3e2e1b4fbd15b29b27610359473962549ed26c5ab28bb3dbe7ec186"
+      }
     },
     {
       "name": "Shared shower floor",
@@ -1472,7 +1767,12 @@
           10.285984,
           2.62128
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "21185009d60922d515224f751994eb353e5c8d2f9737ecdf39cd8152674c8c5c"
+      }
     },
     {
       "name": "Shared shower screen",
@@ -1494,7 +1794,12 @@
           10.257536,
           4.4196
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "874bffc3ec1fd6d6999dba66172d7b2809fbea71965daaf2a8a2a625a707cb21"
+      }
     },
     {
       "name": "UF shared bath mirror",
@@ -1516,7 +1821,12 @@
           10.286,
           4.6738
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "73b9dbcc6fca8428e2788c6dd327599ef2e77b32bf843a8a52a155e654851482"
+      }
     },
     {
       "name": "UF shared toilet v2",
@@ -1545,7 +1855,12 @@
           10.091484,
           2.9718
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 288,
+        "faces": 242,
+        "sha256": "213a3a4908a30318a9646afd74cbc6b6c8447a6cf6fe1e79c431a6c36fe505c8"
+      }
     },
     {
       "name": "UF shared toilet v2 | connector",
@@ -1567,7 +1882,12 @@
           10.127298,
           2.88036
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "56abfad7c471a147123ad8425233abc9187c40505465f93e64e62ee24897862e"
+      }
     },
     {
       "name": "UF shared toilet v2 | flush button",
@@ -1589,7 +1909,12 @@
           10.17505,
           3.33756
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "8f8937b3c5035282748604140a5647001043682ed446f2e78d8910b07d1b48f9"
+      }
     },
     {
       "name": "UF shared toilet v2 | open seat",
@@ -1611,7 +1936,12 @@
           10.097452,
           3.008376
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 192,
+        "sha256": "c27ce9dace8e26be27e5e8f164ee68f1bafb6286297cc5a65788bd9093763592"
+      }
     },
     {
       "name": "UF shared toilet v2 | tank",
@@ -1633,7 +1963,12 @@
           10.249408,
           3.30708
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "fa86ba0d3830b30a7f1bc45c867ccd58d4827c60b7dcf97bae2ad54710cb0294"
+      }
     },
     {
       "name": "UF shared toilet v2 | tank lid",
@@ -1655,7 +1990,12 @@
           10.258553,
           3.331464
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "828c8180c84aa1284d321e7f26e71019185ffbe07a6617750b4e5e0af1338bee"
+      }
     },
     {
       "name": "UF shared toilet v2 | water surface",
@@ -1677,7 +2017,12 @@
           9.924352,
           2.836164
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 50,
+        "sha256": "8954277b3f0293d272835dac010628ea711308aa27cc006067ff89040365c39a"
+      }
     },
     {
       "name": "UF shared vanity v2 | basin",
@@ -1699,7 +2044,12 @@
           10.084715,
           3.5052
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 128,
+        "faces": 98,
+        "sha256": "486536e23ce031cd0c08482aa41bfdd40c709bcb0a149b97cb2e14e158a9e428"
+      }
     },
     {
       "name": "UF shared vanity v2 | cabinet",
@@ -1721,7 +2071,12 @@
           10.286086,
           3.33756
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "ad6e5e7ae9a3bafcd04b8941c510cd540b454f227c742a07dc7ad9f2da2fe4e4"
+      }
     },
     {
       "name": "UF shared vanity v2 | tap",
@@ -1743,7 +2098,12 @@
           10.220946,
           3.634294
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "c825dc0ade7f4f5a09b1f59b8c6b167e8de0fc22c28b47581054a7116552d308"
+      }
     },
     {
       "name": "UF shared vanity v2 | top",
@@ -1765,7 +2125,12 @@
           10.286086,
           3.3528
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 98,
+        "sha256": "b07ddfec753e586153ab9ddbcf0e0134a998a626232aca4e04157823d800f3f4"
+      }
     },
     {
       "name": "Wardrobe shelf",
@@ -1787,7 +2152,12 @@
           12.492736,
           2.764536
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "cb9ea530c92e2b6c49ee7a6f70c37baeaf943903a1b81e17d5cb27c8b32d4899"
+      }
     },
     {
       "name": "Wardrobe shelf.001",
@@ -1809,7 +2179,12 @@
           12.492736,
           4.440936
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "94bab8fb89040ba7fe29030465d2f3b07df5d9ae127493177a5475d3cd41346b"
+      }
     },
     {
       "name": "Wardrobe shelf.002",
@@ -1831,7 +2206,12 @@
           12.492736,
           4.745736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d85f7862159d396d906f8ca7ae1cb9de9c668db492d39896dde34624fa82da92"
+      }
     },
     {
       "name": "Wardrobe shelf.003",
@@ -1853,7 +2233,12 @@
           10.460735,
           2.764536
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f7088913e4d2f95fc4cf05cd6e50707cc45253be8c186637e618fa72f07be963"
+      }
     },
     {
       "name": "Wardrobe shelf.004",
@@ -1875,7 +2260,12 @@
           10.460735,
           4.440936
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "374eb88102dd16fadad4cd7fa21b9f988da052e07a322760ffafb447242a89d7"
+      }
     },
     {
       "name": "Wardrobe shelf.005",
@@ -1897,7 +2287,12 @@
           10.460735,
           4.745736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "97bc3467c11a33eaba86d5b1165fc9353fd56d6dd449b761d76157db4e1963f8"
+      }
     },
     {
       "name": "Wardrobe shelf.006",
@@ -1919,7 +2314,12 @@
           6.430603,
           2.764536
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b4b73ca2b98e98ee9bc1bc49ea53f7447352c103ede8f7439959d1d80ca93565"
+      }
     },
     {
       "name": "Wardrobe shelf.007",
@@ -1941,7 +2341,12 @@
           6.430603,
           4.440936
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4b05a956f9bc948002e157c89305d52d3e2d761a4d1e3db805bffef727fee1f8"
+      }
     },
     {
       "name": "Wardrobe shelf.008",
@@ -1963,7 +2368,12 @@
           6.430603,
           4.745736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3791f9ec207975eb2ee22576bd899bd024fd2274ec8c4e6933b6f5e8d0d95c58"
+      }
     },
     {
       "name": "Wardrobe shelf.009",
@@ -1985,7 +2395,12 @@
           6.26127,
           2.764536
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "85299e3fa52d1cdb277f6eef6ece03ed31a9356928e593fafee0f31646b34c4a"
+      }
     },
     {
       "name": "Wardrobe shelf.010",
@@ -2007,7 +2422,12 @@
           6.26127,
           4.440936
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0c204c6f626ffbb5e15df6c072aba0fa33c8b245233d36a98bb5ae07528923c4"
+      }
     },
     {
       "name": "Wardrobe shelf.011",
@@ -2029,7 +2449,12 @@
           6.26127,
           4.745736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "17b60f5a3a45b7b18a0376d6338a2d2ea30d7506de39b4d2c88295f93c2de145"
+      }
     },
     {
       "name": "Washing machine",
@@ -2051,13 +2476,18 @@
           11.036469,
           3.45948
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9a929c9645c502d4433d7361e8d7db6ed67c3b7e14333e72ceb1ac37105a9759"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
     "bytes": 501356,
-    "sha256": "a69ff223edf3c369f5f45cc595bc795ffaafd284b48e2559138f56db04a4df48"
+    "sha256": "08c6ba202575586b2c905a9a5ec819365f17a42136ff9f4ceecbc94fb46e0ada"
   },
   "fbx_contents": {
     "fbx_version": 7400,

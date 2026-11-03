@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-07-uf-partitions",
-  "exported_at_utc": "2026-11-03T01:53:35+00:00",
+  "exported_at_utc": "2026-11-03T20:15:00+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/07-uf-partitions/export-spec.json",
   "drawing_reference": "A-2 upper floor plan",
@@ -143,7 +143,12 @@
           8.761984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "796509840fd46e47fb1ee2767f82eee875d41ff96a532fb731a8551370263117"
+      }
     },
     {
       "name": "Bathroom toilet partition | wall",
@@ -165,7 +170,12 @@
           10.285984,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3794d7373275ea010cec4cb8da5e70f8debc612aa66fdf553f0aec78bce07677"
+      }
     },
     {
       "name": "Bedroom 1 closet left | wall",
@@ -187,7 +197,12 @@
           12.624816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7337789e2a7b9b71d6902ac0fa1eea35bce6652057ef0fa5a29e4b8b5c8fcfe7"
+      }
     },
     {
       "name": "Bedroom 2 closet back | wall",
@@ -209,7 +224,12 @@
           12.015216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f07b80cdc3289165ec06a443445e3c3d5ed10469ca9d63dd32eda470dbea3448"
+      }
     },
     {
       "name": "Bedroom 2 closet back | wall.001",
@@ -231,7 +251,12 @@
           12.015216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "05398a381928ba1fbfb4a070ce9bdc18400ad41625bc54e501c1011d2676bc2d"
+      }
     },
     {
       "name": "Bedroom 2 closet right | wall",
@@ -253,7 +278,12 @@
           11.913615,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f4388022da1a1a140a599cf4e4b494b2cf9160c19e0df8da03af2c54526e050c"
+      }
     },
     {
       "name": "Bedroom 3 hall wall | wall",
@@ -275,7 +305,12 @@
           9.3472,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "58654fb11fdb11b7b4b657550f169ba6a1c7ede488b4bca0a9f3a634099516ae"
+      }
     },
     {
       "name": "Bedroom 3 rear wall | wall",
@@ -297,7 +332,12 @@
           10.16,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5bfac962e4ea6579c414577574e3492cb95ed32035cc9ad205626ef1b102bc4c"
+      }
     },
     {
       "name": "Bedroom 3 wardrobe back | wall",
@@ -319,7 +359,12 @@
           6.5532,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "90a59a65cc4f85c47ddbc8af4c15eeb8af770b5eff7878b875616d6e0897f624"
+      }
     },
     {
       "name": "Bedroom 3 wardrobe left | wall",
@@ -341,7 +386,12 @@
           6.4516,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "55358d7f0244f834c5292b6075fefc04a533209ae700b4a218195e1bdd06f495"
+      }
     },
     {
       "name": "Bedroom central partition | wall",
@@ -363,7 +413,12 @@
           15.672816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "03f071a920083fb591e347561a91387ba6e285d632b71565a79ef91729aa2278"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | glass",
@@ -385,7 +440,12 @@
           12.57935,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b17c7ba355a4f43b9fc37b29f25f962df64ac15384c43d6382bff873ab78584f"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | glass.001",
@@ -407,7 +467,12 @@
           12.57935,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "51a0de20146588950a562d6617ed957930994ddbb8083f6b7f06899a0798eebe"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | glass.002",
@@ -429,7 +494,12 @@
           12.57935,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1be4f828f9fc277586a9c6ff83e8689d322b6c8f6e95aa53188853897e0685e1"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | glass.003",
@@ -451,7 +521,12 @@
           12.57935,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2dc07a9e041a772c49766931108af523d2b868c095f2679b356184c00b59ee86"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | handle",
@@ -473,7 +548,12 @@
           12.612116,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "05fac3a054cf8a2fcc854a7da3eb10862d3da81831f32ccbf0586d87f2183236"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | handle.001",
@@ -495,7 +575,12 @@
           12.612116,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "ebc2e6c4bd72fcf532def3ae7825814b5023c06f193636ca2f3214d1baacd157"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | handle.002",
@@ -517,7 +602,12 @@
           12.612116,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2d72adeb16112cfac5ba96bac57386691b99706feb376d0733eace5d9cf7a524"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | handle.003",
@@ -539,7 +629,12 @@
           12.612116,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "dae7e5676c3d5a3553cd740ed8098e0f7bfa5eee6b8e2dbbbed61c79cf3fd572"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | jamb",
@@ -561,7 +656,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "5911d120d5c627c1c780b48cec15e0c0f8a8751c9fc54ed9d57aede3d22f681d"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | jamb.001",
@@ -583,7 +683,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3fcff7107a7932b11fb39e6e536cc7c23f033d056b2ced1d413b2c08d2b0c1a9"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | mullion",
@@ -605,7 +710,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b4652ba5a9b937509f32df5a8d7c311e22d6a00abfd57e46f753b29e47908b2f"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | mullion.001",
@@ -627,7 +737,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b8b70545c40ba96731986992e5743adb1781bbf414e51d1e093f1b1996d2f85d"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | mullion.002",
@@ -649,7 +764,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "88455e8b8d4c11b2976a8c5a52f4169cbe01e11998bd75f92f633d0a4e1e65fb"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | rail",
@@ -671,7 +791,12 @@
           12.595351,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f92d4b5a93ba9c092a15961bf42183ad4a2563c50280ce73d623b76195f70c14"
+      }
     },
     {
       "name": "Closet 8 | bedroom 1 | rail.001",
@@ -693,7 +818,12 @@
           12.595351,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "51eccc4267b05676e4081f8846915c6e78611a78fb28b6bc2c92113c733abb14"
+      }
     },
     {
       "name": "Closet 9 | linen | glass",
@@ -715,7 +845,12 @@
           11.009376,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6b2bce1485df73a4d5ba7cb655338de46644971626410414e961bdc549bbe760"
+      }
     },
     {
       "name": "Closet 9 | linen | glass.001",
@@ -737,7 +872,12 @@
           11.886184,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6362b334c3497b1d5333d086111932e9226583f222573e0ba341ca1f80f049cb"
+      }
     },
     {
       "name": "Closet 9 | linen | handle",
@@ -759,7 +899,12 @@
           10.969751,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "06d323a86864f3b2efd2c89a30210caef2592ad62d34982c128a7e5ed115e3c2"
+      }
     },
     {
       "name": "Closet 9 | linen | handle.001",
@@ -781,7 +926,12 @@
           11.84656,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "24702bb60a24a6218fe3fc6c27c02abc7654707e8ac5955c4f2662710c41a778"
+      }
     },
     {
       "name": "Closet 9 | linen | jamb",
@@ -803,7 +953,12 @@
           10.187431,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d732e2a05d2351d12adfd5ab6f5f1b51ca0d8629bb6e7b9fb0deb7706c125a02"
+      }
     },
     {
       "name": "Closet 9 | linen | jamb.001",
@@ -825,7 +980,12 @@
           11.913616,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d856b5b5473c2dde787d864a89ed1aa371fb136d62c93182e132a0b14c90eefa"
+      }
     },
     {
       "name": "Closet 9 | linen | mullion",
@@ -847,7 +1007,12 @@
           11.050524,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "63a69478e4b4662169b1ea44172d2cae8873f3f82aba0adffaf31752f1613b16"
+      }
     },
     {
       "name": "Closet 9 | linen | rail",
@@ -869,7 +1034,12 @@
           11.913616,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8381116c41b8e1674d866756dbe938fc79ac40c3c49d544ef46a5aaee37a02de"
+      }
     },
     {
       "name": "Closet 9 | linen | rail.001",
@@ -891,7 +1061,12 @@
           11.913616,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f7985a1365f783ddc1d50d6f62a1d5045ad7ac0c07a63f52458c0338272d9a09"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | door leaf",
@@ -913,7 +1088,12 @@
           11.979441,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3e27ffbf86656b19874ccd8c736534344249449fd9c1af2bac3da0759485e708"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | handle",
@@ -935,7 +1115,12 @@
           12.002301,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e601ee548fb8d6e4629e913127798a8b82561ecf4e40f54e272885f48cb97c81"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | jamb",
@@ -957,7 +1142,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7f56ae79a009c8121683835720e1f7dc71cbcaeb627eeb10a799e721f80b2f8d"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | jamb.001",
@@ -979,7 +1169,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "07606ced2878e19afb0b109cfaed1d48dfb321225e9a846d9ccd7d4169be5106"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | rail",
@@ -1001,7 +1196,12 @@
           11.985537,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d559ea1c65a16535c53f14b54749e2fb053d016168c70ee25f6dc9ce9419cb09"
+      }
     },
     {
       "name": "Interior door | Bedroom 1 | rail.001",
@@ -1023,7 +1223,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "44dcb3d3199a65600e0af07581ef1827d4703d12ddfa8d8ca6f55558a08fc522"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | door leaf",
@@ -1045,7 +1250,12 @@
           11.979655,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7ca9d428f8ecb2550e70ba0c407d41144d9b8926a819ebc10070aed40eef64fb"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | handle",
@@ -1067,7 +1277,12 @@
           12.002516,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d3afdb73382014a9bf751f26ef7d706ff27e72cb30cb3ce70141e95c79eadcda"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | jamb",
@@ -1089,7 +1304,12 @@
           11.985751,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "81749c1071dca50525c77d9cc15adff0b6f4b7c4fa11f332f582cc63135bcda3"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | jamb.001",
@@ -1111,7 +1331,12 @@
           11.985751,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d87d6ba1d50c43ee763077cc893a5d0c5d0d91a0d5c73a66fbc4b1062befa549"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | rail",
@@ -1133,7 +1358,12 @@
           11.985751,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "01bd10f81eab0292b17f9f4f1aa46f172062f88c8db61577a4ab1ffae5ac7051"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 closet | rail.001",
@@ -1155,7 +1385,12 @@
           11.985751,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "9c8151539f8f1abc41fe48a4b8a717d9c93f070a6a0a8b26523ba70f3f9a5900"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | door leaf",
@@ -1177,7 +1412,12 @@
           11.979441,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1d6f6cbfcd15b82a2afc13d6677ddd89f1c1d0006d65980e714616a38bf01fef"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | handle",
@@ -1199,7 +1439,12 @@
           12.002301,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "50486e7b696bfa571646a83c37bf51f3c26b86e2dd1adf6c939db6cb1954931a"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | jamb",
@@ -1221,7 +1466,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "561d1288539f9a22b9c5c2cef062bb1e1ecedd3dbe2258eb4f1e7e4e5ebf7ae6"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | jamb.001",
@@ -1243,7 +1493,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d6794478f92cf4d690082bddb916b720843ae45c5634142b6b7f4b85b7bf7018"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | rail",
@@ -1265,7 +1520,12 @@
           11.985537,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b8ce05bd4718a513c91f782548644d2e51c6eeabc5fb9bab07a30181a5281dde"
+      }
     },
     {
       "name": "Interior door | Bedroom 2 | rail.001",
@@ -1287,7 +1547,12 @@
           11.985537,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "93c6be07e7f00c0640678d6278513b91af7a076464625383476f35a239cacee5"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | door leaf",
@@ -1309,7 +1574,12 @@
           5.560568,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7577b42bcf7081a4872655b9f3421596d4bddaaaac3586ea1d57f8bbfdedd50a"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | handle",
@@ -1331,7 +1601,12 @@
           5.520944,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1b5c10de05647128ac223d03cb996f4f84954c1fb70df8faede2c3d0d895c6ef"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | jamb",
@@ -1353,7 +1628,12 @@
           4.802632,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "de0d88984a8fee6d319c36d9dd84b5dfd5a8b51ba58413bcc692984d874e2c42"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | jamb.001",
@@ -1375,7 +1655,12 @@
           5.588,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7b6da27f73ffec9cce89a092bfdd9fcfd2c18d5070086b16efe915b27b4a6c6c"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | rail",
@@ -1397,7 +1682,12 @@
           5.588,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e5748e45ffe23db2723252b4fc2ef3c671bacfdcdad5493d794f7f21fe0c38ba"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 wardrobe | rail.001",
@@ -1419,7 +1709,12 @@
           5.588,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "98051dacb2d0645630def759cdc2baf530097a43ef61ef31d501b4cb654dd3b9"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | door leaf",
@@ -1441,7 +1736,12 @@
           10.132568,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2f6da887289ba6ced42972bd49ba916d50821af9fb68e8e7f852a2715d82b7b7"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | handle",
@@ -1463,7 +1763,12 @@
           10.092944,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c34cd982947267b0b644d9d7415635c7bebb1d9cf161b1eced2eac6ae7c7b46e"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | jamb",
@@ -1485,7 +1790,12 @@
           9.374632,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b7a77892b4a74f495aef7507bb4db30ebfb65142cce1b2089f48e3e8645bcafe"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | jamb.001",
@@ -1507,7 +1817,12 @@
           10.16,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4e704953cd1417ab9cd324dfbfe22a1fb1339866272ae68733200d4a8c6c643f"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | rail",
@@ -1529,7 +1844,12 @@
           10.16,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "af09fbd00c9047495dee6e39814847565fad6881d3115dda376029c928ab2b84"
+      }
     },
     {
       "name": "Interior door | Bedroom 3 | rail.001",
@@ -1551,7 +1871,12 @@
           10.16,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e485beb302659aadfb43577ae130eb27244af992df2bd9b273bc96728698de87"
+      }
     },
     {
       "name": "Interior door | Laundry | door leaf",
@@ -1573,7 +1898,12 @@
           11.886185,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "35c70b74ce1fa4e147892041791bd08434bc4c0fa47fc628ed173be19ff3e5f6"
+      }
     },
     {
       "name": "Interior door | Laundry | handle",
@@ -1595,7 +1925,12 @@
           11.84656,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "4aa964346eb4382cf67045d2b5b049784b1a03abb7017c212066f95d44b16737"
+      }
     },
     {
       "name": "Interior door | Laundry | jamb",
@@ -1617,7 +1952,12 @@
           11.128248,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f38af73596165835acb17864d169f669d8a16ede98087f6d1fbe0c4d19f79603"
+      }
     },
     {
       "name": "Interior door | Laundry | jamb.001",
@@ -1639,7 +1979,12 @@
           11.913616,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "eb87b00e4f131085eb92642111953d94fd9d88e4442e4a67b0fad6880a9fa747"
+      }
     },
     {
       "name": "Interior door | Laundry | rail",
@@ -1661,7 +2006,12 @@
           11.913616,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1ff8970c118a3864c2bb06135122c4cf363552ec297dd628482c022897b03979"
+      }
     },
     {
       "name": "Interior door | Laundry | rail.001",
@@ -1683,7 +2033,12 @@
           11.913616,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "505d257a5606932acc4de7c23c1d79204ab6fab2b3292405e16feb57e8bd3372"
+      }
     },
     {
       "name": "Interior door | Master WC | door leaf",
@@ -1705,7 +2060,12 @@
           2.96204,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e0e673f0a6bbc42e5708a90f526f8b4347223c7e3ab712c477589fcff7cc4a77"
+      }
     },
     {
       "name": "Interior door | Master WC | handle",
@@ -1727,7 +2087,12 @@
           2.9849,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1fc81eaae186290f85891177ef1034f7e13de6e89e8d651a3295b345c48b3d27"
+      }
     },
     {
       "name": "Interior door | Master WC | jamb",
@@ -1749,7 +2114,12 @@
           2.968136,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "f731f7b4ccbca15e3b0c70462f3f4b381895bfaf9f1fa48aa8c0d9be353b164e"
+      }
     },
     {
       "name": "Interior door | Master WC | jamb.001",
@@ -1771,7 +2141,12 @@
           2.968136,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "98a71b18d10f3821a0ac1d854dbe7a3c0c6d27a2b545656df3653ac658e6f4bd"
+      }
     },
     {
       "name": "Interior door | Master WC | rail",
@@ -1793,7 +2168,12 @@
           2.968136,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c8a6c1ddb2c9495225ac8e26732500785188970670fad78cc43673464c669a66"
+      }
     },
     {
       "name": "Interior door | Master WC | rail.001",
@@ -1815,7 +2195,12 @@
           2.968136,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c4641e85e5a243b3697f56c3993b961922e8e699b9b19056681c2138e1b7923d"
+      }
     },
     {
       "name": "Interior door | Master bath | door leaf",
@@ -1837,7 +2222,12 @@
           4.595368,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "129e3ba93630cd672a516de7a7a85702145c5461f99efa2846163f89d698e13b"
+      }
     },
     {
       "name": "Interior door | Master bath | handle",
@@ -1859,7 +2249,12 @@
           4.555744,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "913bc970b9f897a3489283fe69fc283f9b137acc5782603f4f7c0eb935df5daa"
+      }
     },
     {
       "name": "Interior door | Master bath | jamb",
@@ -1881,7 +2276,12 @@
           3.837432,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2adb76822f3bf882947258e6be28fdae3d4800b5529ffb0b15db0c708a112f1e"
+      }
     },
     {
       "name": "Interior door | Master bath | jamb.001",
@@ -1903,7 +2303,12 @@
           4.6228,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "b0434c0cb40d2144f250114ac3d65aa799a2afcace59fc045f132d585d4869ee"
+      }
     },
     {
       "name": "Interior door | Master bath | rail",
@@ -1925,7 +2330,12 @@
           4.6228,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "bfc42cbfa6a28d5c90ae91b3ea5b1ed094ac81a2727f8de90e062c28f8d09f17"
+      }
     },
     {
       "name": "Interior door | Master bath | rail.001",
@@ -1947,7 +2357,12 @@
           4.6228,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "404109a1a2bd63ccd71d63dc9e5df562159b385a85f337b34f17027b4f668a32"
+      }
     },
     {
       "name": "Interior door | Master bedroom | door leaf",
@@ -1969,7 +2384,12 @@
           4.71424,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d8010e5623412e9285946dd0fc238626467b95b45385b30606145c61f8cfdae9"
+      }
     },
     {
       "name": "Interior door | Master bedroom | handle",
@@ -1991,7 +2411,12 @@
           4.7371,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1f69ea009cae6c3868cdade3ebe2d032354005498452339d6315af8e9451b1f8"
+      }
     },
     {
       "name": "Interior door | Master bedroom | jamb",
@@ -2013,7 +2438,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "d3aa7ea983fc828a4be5a313dd7605e42d376ea246b783d342a7135d79075157"
+      }
     },
     {
       "name": "Interior door | Master bedroom | jamb.001",
@@ -2035,7 +2465,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e2f7094d9714c0b432afe45cd674b546d6c92fcbc0a694c28a8764857d99020c"
+      }
     },
     {
       "name": "Interior door | Master bedroom | rail",
@@ -2057,7 +2492,12 @@
           4.720336,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1e25401ddfae6d19601ff7f3bf73a2ed2d8fd896df351afc9959169325a70ad7"
+      }
     },
     {
       "name": "Interior door | Master bedroom | rail.001",
@@ -2079,7 +2519,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "fb181422c67ee0fa6d63ea042388525ea881ca9930dd63e105c3865519bac113"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | door leaf",
@@ -2101,7 +2546,12 @@
           4.71424,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "eb5f60b93c0d3fa1018afd9500dc3cc1487c4dd36bf0a2fc6b2203a9f2722358"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | handle",
@@ -2123,7 +2573,12 @@
           4.7371,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "3aa012eae4074afda84a06a07e892e7df4756c51af87116096bc9d0be9209e53"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | jamb",
@@ -2145,7 +2600,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1a5acad19f10ff1649d56d0ff9a3e317cf443069656426d3645ddac976036d9b"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | jamb.001",
@@ -2167,7 +2627,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6a611c60f8bf0489c285566dcc78dad4fe2f77714aeed221368d5c71b0e47623"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | rail",
@@ -2189,7 +2654,12 @@
           4.720336,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "697c7bad051e55e9cb9eaa8120bbdb7b953ca014a7460d7e88fa79ca1f17d91e"
+      }
     },
     {
       "name": "Interior door | Master wardrobe | rail.001",
@@ -2211,7 +2681,12 @@
           4.720336,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "0c2dae34fa572817f30e37fc5762ee7a60c1fa104609bbf0eee2b21adaabdd6c"
+      }
     },
     {
       "name": "Interior door | Shared bath | door leaf",
@@ -2233,7 +2708,12 @@
           9.547352,
           4.950968
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "678e1141602686234f8c6fddc607eb7c57821e674ce60f56828631157a814b6b"
+      }
     },
     {
       "name": "Interior door | Shared bath | handle",
@@ -2255,7 +2735,12 @@
           9.507728,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "6f0bf28c880097c594902c374d833682f6fa630aa8bb944a5fbd3b84c3b57276"
+      }
     },
     {
       "name": "Interior door | Shared bath | jamb",
@@ -2277,7 +2762,12 @@
           8.789415,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "1fe1df1cb6338c03057fbeaba09c504978a1539cabe72f76c3e73033865c75d4"
+      }
     },
     {
       "name": "Interior door | Shared bath | jamb.001",
@@ -2299,7 +2789,12 @@
           9.574783,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "bea83c60d86a9910407fe33e8d93bba751942e87bc6d42c62c7e316a8a61ebd7"
+      }
     },
     {
       "name": "Interior door | Shared bath | rail",
@@ -2321,7 +2816,12 @@
           9.574783,
           2.618232
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "711c93fb819f32e73e81b9b80776bdafac5bd42766ae00c2237ce37e0882f42f"
+      }
     },
     {
       "name": "Interior door | Shared bath | rail.001",
@@ -2343,7 +2843,12 @@
           9.574783,
           4.9784
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "c170a45b29f8827480d7f3445d8abf30228a4caf4ad4289556032f52ca9c8dbf"
+      }
     },
     {
       "name": "Laundry and bath corridor wall | wall",
@@ -2365,7 +2870,12 @@
           11.100816,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5a15c98d628915d38eb02fac902911a6696a655f6d8232baa2a49694c50e75e6"
+      }
     },
     {
       "name": "Laundry bathroom partition | wall",
@@ -2387,7 +2897,12 @@
           10.387585,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "cfb5af4e6bb2c55e6c7362546fbc896cd0111cd25777f45d81b3ca11eb634bc2"
+      }
     },
     {
       "name": "Laundry rear | wall",
@@ -2409,7 +2924,12 @@
           12.015216,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f5d140218832216be7a178b445aab2e2a8d76134aded2ed5e64f9ac25118dc64"
+      }
     },
     {
       "name": "Master WC privacy wall | wall",
@@ -2431,7 +2951,12 @@
           3.81,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "62bba0a67224fe0556e6101e95de371d544be5f95fe05ce0771e9857940e1f06"
+      }
     },
     {
       "name": "Master WC privacy wall | wall.001",
@@ -2453,7 +2978,12 @@
           2.3114,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e6c0236cff2d30eebfcdd1d283628a9f7a9217fe5be2050647ec9ebd99354d78"
+      }
     },
     {
       "name": "Master bathroom WC wall | jamb return",
@@ -2475,7 +3005,12 @@
           2.9972,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1f722400283f210bfcbf27229219b10761b02066fd816bb9ef60dfd1c01160dc"
+      }
     },
     {
       "name": "Master bathroom WC wall | wall",
@@ -2497,7 +3032,12 @@
           2.9972,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4f8aa95bee91716f2dd9f2b100eba1404134dadd4931dff92efb816c536e1767"
+      }
     },
     {
       "name": "Master bathroom partition | wall",
@@ -2519,7 +3059,12 @@
           3.81,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "1825b4b0cc283de3079bca3a6704bb1650a172d11ff96c276a1d5ad35d4e80d9"
+      }
     },
     {
       "name": "Master bedroom north partition | wall",
@@ -2541,7 +3086,12 @@
           4.7752,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0b6d731c9c4d87ab09c7a4cb0584dedaf81e4fe5183e33eeb855a52095cb936b"
+      }
     },
     {
       "name": "Master bedroom north partition | wall.001",
@@ -2563,7 +3113,12 @@
           4.7752,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3fbde5744375f96744772cb3267f44c5507f8b62dce7f314d9abf5baec539ecf"
+      }
     },
     {
       "name": "Master bedroom north partition | wall.002",
@@ -2585,7 +3140,12 @@
           4.8502,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "707a876cb63d1ab7fccd8e1751332d02f4d0280aa5587eabefe1448d0f7f8fa3"
+      }
     },
     {
       "name": "Master closet left partition | wall",
@@ -2607,7 +3167,12 @@
           6.374384,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "727f500226327750f9cfe2ddebe7e9fef33640b7d890814a4eb268f464d7b3d8"
+      }
     },
     {
       "name": "Master closet rear partition | wall",
@@ -2629,7 +3194,12 @@
           6.526784,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6ff16b5642539951895b8ef0020c51468d1440ffbf06ba72f7161657109a14c1"
+      }
     },
     {
       "name": "Master closet rear partition | wall.001",
@@ -2651,7 +3221,12 @@
           6.526784,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "88387abe3573c40c29f5ae7eb93a9cc7c3424696e47b4bfd6e1f0af2e0b7e5bf"
+      }
     },
     {
       "name": "Master shower glass base | wall",
@@ -2673,13 +3248,18 @@
           1.2192,
           2.63652
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "365d5900c55914cff571989d319519aae11502fffc072c3ed041756ef1cd067f"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
     "bytes": 509516,
-    "sha256": "acc9176fb9b9477fb4dce3e67d9b6e9e2385901927d32029b1dcab3a6477d54d"
+    "sha256": "8ebf11c257aff44d402a5c1cb1552f76d2e6423dd9a8c54f0b2caad8de1ba208"
   },
   "fbx_contents": {
     "fbx_version": 7400,
