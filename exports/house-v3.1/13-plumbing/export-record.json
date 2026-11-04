@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-13-plumbing",
-  "exported_at_utc": "2026-11-03T01:53:39+00:00",
+  "exported_at_utc": "2026-11-03T20:15:03+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/13-plumbing/export-spec.json",
   "drawing_reference": "P-1\u2026P-3 plumbing plans (positions per P-x, \u00b15 cm)",
@@ -143,7 +143,12 @@
           15.900599,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f3e70663b2a120edf9142ea79e0ef9ec6f11dbb49c7d42200eaa598400575323"
+      }
     },
     {
       "name": "A2-002 | splash block 18 x 18 in | Exterior",
@@ -165,7 +170,12 @@
           15.900599,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "70ef7c5372043d879c4dff00cd257c202bd01683b48744a2e57d8b9c0d1a7fd4"
+      }
     },
     {
       "name": "A2-003 | splash block 18 x 18 in | Exterior",
@@ -187,7 +197,12 @@
           11.1766,
           0.05762
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c4adc079df642224f53f79db8205431eef8e432357487945f0871bcce8c93494"
+      }
     },
     {
       "name": "A2-004 | splash block 18 x 18 in | Exterior",
@@ -209,7 +224,12 @@
           11.1766,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8e9d0173b95a8e36de2513da77c798ed152ec12ad8b40d905dafe5e2823d9cef"
+      }
     },
     {
       "name": "A2-005 | splash block 18 x 18 in | Exterior",
@@ -231,7 +251,12 @@
           6.4766,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ff0c0f4df0c7b95dabfbc206b847918352f1ab17ef5f9b82d0d4d87bca6688e8"
+      }
     },
     {
       "name": "A2-006 | splash block 18 x 18 in | Exterior",
@@ -253,7 +278,12 @@
           6.4766,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "250fb6c1bf8d0a9ca14e8c0b698e7f25d8345ac210e37d589c4125c826daac7b"
+      }
     },
     {
       "name": "A2-007 | splash block 18 x 18 in | Exterior",
@@ -275,7 +305,12 @@
           1.0126,
           -0.1532
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a45942b2ebdbed0647b90ee755e61f3709f6777caf1f9335c8e7d6f57f87c7d1"
+      }
     },
     {
       "name": "A2-008 | splash block 18 x 18 in | Exterior",
@@ -297,7 +332,12 @@
           0.9896,
           0.05762
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a6b3c4b15c3a594a0177677fa9930f8623b104045cecf757aadd5c63a2f29ffa"
+      }
     },
     {
       "name": "A2-009 | roof drain | Roof",
@@ -319,7 +359,12 @@
           15.749,
           5.195344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4aa2ab10970e2f53ed19851930e2e2526f445b5a92e303f47d03129916568cfa"
+      }
     },
     {
       "name": "A2-010 | roof drain | Roof",
@@ -341,7 +386,12 @@
           15.749,
           5.195343
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0bf2f0fc74583e6b6ce84ad944d90b99f4ed8a627ae4123c1b3b4c2f87232537"
+      }
     },
     {
       "name": "A2-011 | roof drain | Roof",
@@ -363,7 +413,12 @@
           11.025,
           5.195345
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4a402fcb99ebfb68e31d1f34425950b47cd327d4bb1435ab9f2266ea387740ab"
+      }
     },
     {
       "name": "A2-012 | roof drain | Roof",
@@ -385,7 +440,12 @@
           11.023,
           5.195343
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7fd39cb7f9e87eb49b1ddd3f2bc4c4d57cd982c503887da8c7b36091b91d272e"
+      }
     },
     {
       "name": "A2-013 | roof drain | Roof",
@@ -407,7 +467,12 @@
           6.425,
           5.195343
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "631e3354f56f2ccad8199440a4762cde4dab300f3840b931d71e851aa9a977f2"
+      }
     },
     {
       "name": "A2-014 | roof drain | Roof",
@@ -429,7 +494,12 @@
           6.325,
           5.195343
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0200c8531d2ca00a2ded31ff6c7a51d2bd544f27e5032382999847f4b8d650b6"
+      }
     },
     {
       "name": "A2-015 | roof drain | Roof",
@@ -451,7 +521,12 @@
           4.438,
           2.951001
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "13be6c53e49a99c48a20c9373576b2cad334edc8c2e8ac716fee9ee140a06767"
+      }
     },
     {
       "name": "A2-016 | roof drain | Roof",
@@ -473,7 +548,12 @@
           0.939,
           5.195344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c5ff9362c9cf5152367b5b0ba0484e48f014ab6dc4884696d52147bd8774bbbb"
+      }
     },
     {
       "name": "A2-017 | roof drain | Roof",
@@ -495,7 +575,12 @@
           0.938,
           5.195344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8c766bf397089afdadb7998429f2cdec7ddda15f00c22d51e318da301f30e593"
+      }
     },
     {
       "name": "P1-001 | ball valve in box, 3/4 in | Exterior",
@@ -517,7 +602,12 @@
           -4.23,
           -0.15288
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7a7e7568b6379745e9e9b0e2a277e22e6155c558c6442241ab7e4492568c1a83"
+      }
     },
     {
       "name": "P1-002 | cleanout flush with floor or grade, 3 in | Exterior",
@@ -539,7 +629,12 @@
           15.768001,
           0.01262
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "94baba74a09599becd9fc4690ca5cb07678a37cc6bac8d35e18b1327b055f10c"
+      }
     },
     {
       "name": "P1-003 | cleanout flush with floor or grade, 3 in | Exterior",
@@ -561,7 +656,12 @@
           -4.676,
           -0.168736
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "cadc4c8564dd9359a74ee02c07ec1b8ef013632d4b4df5ebc81006ef475ade56"
+      }
     },
     {
       "name": "P1-004 | cleanout flush with wall, 2 in | Kitchen (5)",
@@ -583,7 +683,12 @@
           9.13,
           0.36
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "76c73c266db40ebc3611af31f7b3a46ef9bed1ef7e8278a780c2afb45bcbdf88"
+      }
     },
     {
       "name": "P1-005 | cleanout flush with wall, 2 in | Kitchen (5)",
@@ -605,7 +710,12 @@
           8.796399,
           0.36
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1539877e33c420ca4f0e4885723f9e7198bc8406d4fcf41f8737157b6ad8c803"
+      }
     },
     {
       "name": "P1-006 | cleanout flush with wall, 2 in | Half bath (6)",
@@ -627,7 +737,12 @@
           6.256401,
           0.36
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2df00b007f29a607660fde5a213f2f0876da0017c1072581e1e1c7d4be8e11e4"
+      }
     },
     {
       "name": "P1-007 | hose bib | Exterior",
@@ -649,7 +764,12 @@
           15.2584,
           0.507
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ad90732beccfe148ed44e7f7857d4e88077f50abb6bf8b31341822a5ce92bed3"
+      }
     },
     {
       "name": "P1-008 | hose bib | Carport (7)",
@@ -671,7 +791,12 @@
           0.895,
           0.507
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "11907e1e6b569cc4ac824457dff74adec3513bf3436523c1895d3472e0f3572e"
+      }
     },
     {
       "name": "P1-009 | roof vent pipe, 2 in | Stair (17)",
@@ -693,7 +818,12 @@
           8.756,
           5.465344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "908bf8f1d59684c18400b3825d533912b8f2a4d39ba7e6275361324dc77e76d3"
+      }
     },
     {
       "name": "P1-010 | roof vent pipe, 2 in | Half bath (6)",
@@ -715,7 +845,12 @@
           6.229,
           5.465344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "caecd1cc8a4ca41f766f4375c7ca4dafff015045c326166390ae62fedafa4ab5"
+      }
     },
     {
       "name": "P1-011 | water meter | Exterior",
@@ -737,7 +872,12 @@
           -4.486,
           -0.15288
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2f2d1ce8c5865bc8ee9743721df97a3678b0a540aa754302002e363757b71224"
+      }
     },
     {
       "name": "P1-012 | cleanout flush with wall, 2 in | Laundry (14)",
@@ -759,7 +899,12 @@
           10.660001,
           2.9508
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "50ed9664b9999fb03ee1f860de56c5e3f31839923698b76e00a3e983ee39cf5a"
+      }
     },
     {
       "name": "P1-013 | cleanout flush with wall, 2 in | Bathroom (15)",
@@ -781,7 +926,12 @@
           10.285984,
           2.9508
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "476995d84d0dc3e33095db96a0002e139d9a6d038589159bdd8ef3d586b6a958"
+      }
     },
     {
       "name": "P1-014 | cleanout flush with wall, 2 in | Walk-in closet (13), bedroom 3",
@@ -803,7 +953,12 @@
           4.7832,
           2.9508
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4b67c0dae04a216f3ff5a5e9e90e2d9b81177060ebd9fa2d1cb7b121f6b6d79f"
+      }
     },
     {
       "name": "P1-015 | solar water heater cold-water stub | Closet (19)",
@@ -825,7 +980,12 @@
           11.9725,
           5.415344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "0479cb9f766b81fbd5aa9a3a3ed363d5565f042a9c4bdf9893fb0d5a39e2b621"
+      }
     },
     {
       "name": "P1-016 | roof vent pipe, 2 in | Laundry (14)",
@@ -847,7 +1007,12 @@
           10.441,
           5.465344
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "5cfd8b9c617ae7d5c9111e399e4ec47b1001e3ed651231b2e1aa0f1b9208afc9"
+      }
     },
     {
       "name": "P1-017 | roof vent pipe, 2 in | Walk-in closet (13), bedroom 3",
@@ -869,7 +1034,12 @@
           4.713,
           5.465345
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "b3b955a9c4043b5dd73a912550d0804dd12a331f2a397be792a36380e932ab22"
+      }
     },
     {
       "name": "P1-018 | water heater P-8 | Laundry (14)",
@@ -891,7 +1061,12 @@
           11.255,
           4.3158
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a71b8698951b4a87f41f411950866282bfa288e2c6ad09a9fc684f9229723adc"
+      }
     },
     {
       "name": "SOL-01 | solar water heater (proposed, RFI-010) | Roof",
@@ -913,13 +1088,18 @@
           12.200001,
           5.515345
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8f48378b9b765043e81ab82cfffc78ef8cbc76de916418d6f6c5874010dc10fb"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
     "bytes": 151164,
-    "sha256": "a980256432f97d011171c6c82387968c907fe6be58851c0dd3c09daad807dab4"
+    "sha256": "56d78cd94827e3c719214a630f2917642a1f279762e69fef967b8269ac26e186"
   },
   "fbx_contents": {
     "fbx_version": 7400,

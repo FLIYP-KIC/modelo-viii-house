@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-02T03:33:15+00:00",
+  "checked_at_utc": "2026-11-03T20:07:27+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "input_sha256": "8f3b7808b9abac3e69867481d7c96976df0a022a79a0aee3a177adcbd0a69cbd",
+  "input_sha256": "99d82daed7ed5753039309d626e3b611f03550e2ee360ff051f2edba5eeb2ff5",
   "spec": "evidence/v3/room-expectations.json",
   "tolerance_m": 0.01,
   "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",

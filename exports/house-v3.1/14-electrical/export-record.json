@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-14-electrical",
-  "exported_at_utc": "2026-11-03T01:53:39+00:00",
+  "exported_at_utc": "2026-11-03T20:15:04+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/14-electrical/export-spec.json",
   "drawing_reference": "E-1\u2026E-3 power and low-voltage plans (positions per E-x, \u00b15 cm)",
@@ -143,7 +143,12 @@
           6.096,
           1.279
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ba838ab44abdb9ab5a79a84f1e14946f2a4c8167b51e48c0dcbb7647040a6c6b"
+      }
     },
     {
       "name": "E1-002 | carport motor junction box | Carport (7)",
@@ -165,7 +170,12 @@
           3.719,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ecd672a76c53651dd5ab6b3a74802acd3ee1b8de9f98fc711ab01b8daa8a4f9d"
+      }
     },
     {
       "name": "E1-003 | duplex receptacle | Exterior",
@@ -187,7 +197,12 @@
           15.150398,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1b5b7c9f031b338d62a0ec75e39724e5f8eb834962b50ab1301645b7fd5a67a0"
+      }
     },
     {
       "name": "E1-004 | duplex receptacle | Family room (4)",
@@ -209,7 +224,12 @@
           14.986,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9a1358240048af8e650e1dccd183869aca06a44def73d05869ef45f1e4cdfc88"
+      }
     },
     {
       "name": "E1-005 | duplex receptacle | Dining room (3)",
@@ -231,7 +251,12 @@
           14.49,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1c6a68fa1ed5a82065c30a933ec7dc2dc6f7f2ebf2edc37ec13ce02acf50981e"
+      }
     },
     {
       "name": "E1-006 | duplex receptacle | Dining room (3)",
@@ -253,7 +278,12 @@
           14.49,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bfe49d1ff2a5f4da8f4f0fffb4e20ca3efea63f9c8c6da98e58844242e36f346"
+      }
     },
     {
       "name": "E1-007 | duplex receptacle | Family room (4)",
@@ -275,7 +305,12 @@
           14.49,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d88912632ebb9cb49ad3578b0b4974e3142a265a75d7f62959f1d0847149ce31"
+      }
     },
     {
       "name": "E1-008 | duplex receptacle | Family room (4)",
@@ -297,7 +332,12 @@
           13.318,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4972309bbb978f01cd9207ceb30dad5c28a8804d794c88961a4d3be7476a0571"
+      }
     },
     {
       "name": "E1-009 | duplex receptacle | Kitchen (5)",
@@ -319,7 +359,12 @@
           11.188,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "acaa7cbc844b0e3df40c57559b643207636de031af155fd0049ee2f8d875d587"
+      }
     },
     {
       "name": "E1-010 | duplex receptacle | Living room (2)",
@@ -341,7 +386,12 @@
           10.841999,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "25627615f1a2e63680e822dcacdab66aa3f1e69d60611fd285f5f0412368b3e2"
+      }
     },
     {
       "name": "E1-011 | duplex receptacle | Kitchen (5)",
@@ -363,7 +413,12 @@
           10.094,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "20a38995602f56ee4cebb22d80dca74e1b8f294c1be43f829559c9c480ebee55"
+      }
     },
     {
       "name": "E1-012 | duplex receptacle | Living room (2)",
@@ -385,7 +440,12 @@
           9.024,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "539551bdf4ff70127aac33877091c7ee2a408a6756cec83bf30230a06f2287f7"
+      }
     },
     {
       "name": "E1-013 | duplex receptacle | Kitchen (5)",
@@ -407,7 +467,12 @@
           8.811999,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "42482252a8d851610c042c661dc05898e8dcc94f1af75489c492dd1bf0a097c1"
+      }
     },
     {
       "name": "E1-014 | duplex receptacle | Kitchen (5)",
@@ -429,7 +494,12 @@
           8.811999,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e7c501a319cd0efaa70f0fab9046e39a9df868b06c624e6e31950241b73f04f3"
+      }
     },
     {
       "name": "E1-015 | duplex receptacle | Kitchen (5)",
@@ -451,7 +521,12 @@
           8.811999,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d2276ab7fc44b9888c4cd92e8beea682e67a90ab42cd872d43a02904ab52b3f0"
+      }
     },
     {
       "name": "E1-016 | duplex receptacle | Living room (2)",
@@ -473,7 +548,12 @@
           7.7336,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "54815744b86e83e534fac7051d81c2a01221c0816301e98ff23eafd09ef786ce"
+      }
     },
     {
       "name": "E1-017 | duplex receptacle | Living room (2)",
@@ -495,7 +575,12 @@
           7.402,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "923a193b3bae5470f8df1f4bdb2052e5f29d7033d7e81cffe933098528bff0bc"
+      }
     },
     {
       "name": "E1-018 | duplex receptacle | Living room (2)",
@@ -517,7 +602,12 @@
           7.02,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e3ba16c8a79b642c6b180680323717e506e2fa403cebc7a4a3a07c3105dfa993"
+      }
     },
     {
       "name": "E1-019 | duplex receptacle | Storage closet (8)",
@@ -539,7 +629,12 @@
           6.5654,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "321294019f040d77ee43d4f90f76ee76c4756690cd4e04b93857a656b5e9a19b"
+      }
     },
     {
       "name": "E1-020 | duplex receptacle | Half bath (6)",
@@ -561,7 +656,12 @@
           6.666,
           1.1245
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b2d53314d4e2a690bf509a12104aa1c18d4e81c950b6840d50ed23d2931c6552"
+      }
     },
     {
       "name": "E1-021 | duplex receptacle | Carport (7)",
@@ -583,7 +683,12 @@
           5.218,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "845ace1b9e7a5e251425a19e50e2792c540e9f5853f2baa0493c27f106ffa1ac"
+      }
     },
     {
       "name": "E1-022 | duplex receptacle | Carport (7)",
@@ -605,7 +710,12 @@
           3.362,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3ddd253baf808f446b460bde577538c46b4ec2282f54c8b19931a0c47364c5a9"
+      }
     },
     {
       "name": "E1-023 | kitchen hood junction box | Kitchen (5)",
@@ -627,7 +737,12 @@
           10.778001,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e0ed9456b5413af3aa4a0e239c3e7dfcdcda813d21ac5428b831a51b357dd791"
+      }
     },
     {
       "name": "E1-038 | load centre (PA), 200 A, 40 spaces | Living room (2)",
@@ -649,7 +764,12 @@
           9.29,
           1.899
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f46efb1af681e3959e3d58b3989ac446f5d19a3863518ed650da640752d287eb"
+      }
     },
     {
       "name": "E1-039 | meter socket with main breaker | Exterior",
@@ -671,7 +791,12 @@
           0.938,
           1.714
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "83c854fe0563e3304e19513e4eeade3b0f67890954fac9d6c3af316edf638385"
+      }
     },
     {
       "name": "E1-040 | range outlet, 50 A | Kitchen (5)",
@@ -693,7 +818,12 @@
           10.989,
           0.35
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c8505b5d3d21da74bc58cf1982c90370c4667d912d50eb8cce9f4041d1544b56"
+      }
     },
     {
       "name": "E1-041 | service junction box | Carport (7)",
@@ -715,7 +845,12 @@
           0.507,
           0.375
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "aa30e5ae0f63540104a0ba7913bc0572711153f0efbf3be5278b0464546e3413"
+      }
     },
     {
       "name": "E1-042 | service junction box | Carport (7)",
@@ -737,7 +872,12 @@
           0.186,
           0.375
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "55599809a3924ebed963fae5fcd52ecb945523a78d635476d82c1f9972d6861d"
+      }
     },
     {
       "name": "E1-043 | switch | Dining room (3)",
@@ -759,7 +899,12 @@
           14.153,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "83b0be9a7493509616794497787832004eaf348b3e5fcb854e48fbf7b67049c9"
+      }
     },
     {
       "name": "E1-044 | switch | Dining room (3)",
@@ -781,7 +926,12 @@
           14.233,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2ad12800778dfb5564294cafb9239695ef8f0eb4395335c4d8d7bef7a6177cc0"
+      }
     },
     {
       "name": "E1-045 | switch | Family room (4)",
@@ -803,7 +953,12 @@
           14.193,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0d5e2da1e6a7ba759a70dad6d7ad54df6f9b0b1a8ac1500164129da62ebd6b0c"
+      }
     },
     {
       "name": "E1-046 | switch | Living room (2)",
@@ -825,7 +980,12 @@
           9.469,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4a3eb7cf2bff56e03b9132df79dc500e408649c8dd78efa80c409cc3ff30afff"
+      }
     },
     {
       "name": "E1-047 | switch | Kitchen (5)",
@@ -847,7 +1007,12 @@
           9.316,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d2a527b3a3497b53f77e70ed0214728ff0ff0b493dd074d8b826425ee3b1e403"
+      }
     },
     {
       "name": "E1-048 | switch | Living room (2)",
@@ -869,7 +1034,12 @@
           9.264999,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3296a64860db3c8a77accf5696b9bcc6211181fcb444cd3b8b60a566fc1b8803"
+      }
     },
     {
       "name": "E1-049 | switch | Kitchen (5)",
@@ -891,7 +1061,12 @@
           8.811999,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "12126867ac221ed04b28f50070773ab1aa1dc523cb2271ab6935b24bbec11d33"
+      }
     },
     {
       "name": "E1-050 | switch | Stair (17)",
@@ -913,7 +1088,12 @@
           8.636001,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "fdfe358d2a4129a4d613444d68e339d02ae57808e5ad6d47644d2ba591551618"
+      }
     },
     {
       "name": "E1-051 | switch | Half bath (6)",
@@ -935,7 +1115,12 @@
           6.929,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c2e12b3f74a85028021f71f659c0864f7882dea3f3c17bd5e9d22009af597205"
+      }
     },
     {
       "name": "E1-052 | switch | Living room (2)",
@@ -957,7 +1142,12 @@
           6.929,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5bde751bca2d9ab4135cbd5fc90f2ca7118fb900499e1e6852ec33d899ac8c0e"
+      }
     },
     {
       "name": "E1-053 | switch | Storage closet (8)",
@@ -979,7 +1169,12 @@
           6.5654,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b7088663c7f7b25ec403a445a344492ebee64930869562b72ec002f662e7d73b"
+      }
     },
     {
       "name": "E1-054 | switch | Living room (2)",
@@ -1001,7 +1196,12 @@
           6.2604,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c75f3d44b24b1382c476842c369ce40bf17eaf431b474b1544fd30372d77d503"
+      }
     },
     {
       "name": "E1-055 | switch | Living room (2)",
@@ -1023,7 +1223,12 @@
           6.2604,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d5f525677b4ea3312b346ec1fd4c2f13c612a766794ea6357c8bf0132f704f63"
+      }
     },
     {
       "name": "E1-056 | switch | Living room (2)",
@@ -1045,7 +1250,12 @@
           6.2604,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "11609394a1fe51778f32a6dab1df11969905de679fc0563a71caf265b6372eb0"
+      }
     },
     {
       "name": "E1-057 | switch | Carport (7)",
@@ -1067,7 +1277,12 @@
           6.096,
           1.2765
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "916ffa0eee7a1af9d1b8d2a395c37be48419d4aacffc676728764510e2acdd98"
+      }
     },
     {
       "name": "E1-058 | dryer outlet | Laundry (14)",
@@ -1089,7 +1304,12 @@
           10.399584,
           3.7153
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f597ac1fc1193728fae28060479641b516a22c1b1f3b16dc8cfdf56d96f7f841"
+      }
     },
     {
       "name": "E1-059 | duplex receptacle | Bedroom 2 (10)",
@@ -1111,7 +1331,12 @@
           15.672816,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b96cf7e4b64ecbaea6dbabb405744ddfa0aceaffb8e5d2189329f97d13412222"
+      }
     },
     {
       "name": "E1-060 | duplex receptacle | Bedroom 1 (9)",
@@ -1133,7 +1358,12 @@
           15.672816,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9ed85e0f679147181fd8f3cb3a50899297a0f7aa1e701e55b41f5e146f304308"
+      }
     },
     {
       "name": "E1-061 | duplex receptacle | Bedroom 2 (10)",
@@ -1155,7 +1385,12 @@
           14.248,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "df30cb67dce0b5569bcbe2c2579f4580e3f6209412245883af162b2796cc828f"
+      }
     },
     {
       "name": "E1-062 | duplex receptacle | Bedroom 1 (9)",
@@ -1177,7 +1412,12 @@
           14.184999,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8fa19db4665bb445177741bc28f0b40d936dea26914dcf9ebd294edb0bea5e38"
+      }
     },
     {
       "name": "E1-063 | duplex receptacle | Bedroom 1 (9)",
@@ -1199,7 +1439,12 @@
           14.181999,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d2c306e0d08be35115d8f916f2db9be93b6aed1764baa84b4ff8d491de94d030"
+      }
     },
     {
       "name": "E1-064 | duplex receptacle | Bedroom 2 (10)",
@@ -1221,7 +1466,12 @@
           13.88,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3beefef1807358f6c29d4df9cec5bf280b673fcfbfbebc2392d6279b6e2bdddd"
+      }
     },
     {
       "name": "E1-065 | duplex receptacle | Laundry (14)",
@@ -1243,7 +1493,12 @@
           10.399584,
           3.7153
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3a53bf66af10e5427518068923bf953805571c31c702c51e21261baa4efc654f"
+      }
     },
     {
       "name": "E1-066 | duplex receptacle | Bathroom (15)",
@@ -1265,7 +1520,12 @@
           9.993,
           3.7153
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "68959fe1c91d0d15a8685cd8c52970e9e70b177ce93ec28d8e4e6df8e905374d"
+      }
     },
     {
       "name": "E1-067 | duplex receptacle | Bedroom 3 (11)",
@@ -1287,7 +1547,12 @@
           10.058399,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0b7c470117a337b16cb8f03d4782a28095d76e3c59ccbb5b484f11fe1010534b"
+      }
     },
     {
       "name": "E1-068 | duplex receptacle | Bedroom 3 (11)",
@@ -1309,7 +1574,12 @@
           8.072499,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9a69ccd66f8c00d05a3a089172d4a5aa10583bf0f20d77f10163fffc3c7b67da"
+      }
     },
     {
       "name": "E1-069 | duplex receptacle | Bedroom 3 (11)",
@@ -1331,7 +1601,12 @@
           8.113,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "20ac0a0d9fe4a841668aca7bb18cd1789a197e25888b69fa11082bbb4fbeaf7c"
+      }
     },
     {
       "name": "E1-070 | duplex receptacle | Bedroom 3 (11)",
@@ -1353,7 +1628,12 @@
           6.108,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0c6e7ea1b1afeb5599932b215a4fb1b5abf91c49e6b787cc597fd58050f1186a"
+      }
     },
     {
       "name": "E1-071 | duplex receptacle | Master bedroom (12)",
@@ -1375,7 +1655,12 @@
           4.6978,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4fa6ca61abf1e9e983313b18e2d233969724aea7ae9b4bf84bc2bbc8877ad4aa"
+      }
     },
     {
       "name": "E1-072 | duplex receptacle | Master bathroom (16)",
@@ -1397,7 +1682,12 @@
           4.6228,
           3.7153
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4288430ab515ad2f4aed4a119a3d601495f5741d3717077ef3fed01b76db697d"
+      }
     },
     {
       "name": "E1-073 | duplex receptacle | Master bedroom (12)",
@@ -1419,7 +1709,12 @@
           3.058,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d18f1d4edef474648304d167c2eaf986ad72253570e4e194d10762876518163a"
+      }
     },
     {
       "name": "E1-074 | duplex receptacle | Master bedroom (12)",
@@ -1441,7 +1736,12 @@
           2.17,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "aa1f3ff2866c1fd44791ebc68a95646abd8b0d0e68054356e1d86b1504141163"
+      }
     },
     {
       "name": "E1-075 | duplex receptacle | Master bedroom (12)",
@@ -1463,7 +1763,12 @@
           0.774,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d89e82f9bb7a2078c6e0716093d6454223029e47da615cc03ddd64577a1a9a40"
+      }
     },
     {
       "name": "E1-091 | switch | Bedroom 1 (9)",
@@ -1485,7 +1790,12 @@
           12.517,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "acce67831d1ea9c0dbd6ff95204831f0262bea64a260740e6519e7c04dcbe945"
+      }
     },
     {
       "name": "E1-092 | switch | Bedroom 2 (10)",
@@ -1507,7 +1817,12 @@
           12.027215,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9682c5792709e49d41f885211b0491f5c1e26611bf6cfecae7bba00cc916fa89"
+      }
     },
     {
       "name": "E1-093 | switch | Walk-in closet (13), bedroom 2",
@@ -1529,7 +1844,12 @@
           11.913615,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3b325786f9c25396a36cd3aa727b3dcba53bf63194d7e2366a4a5405688f6c7a"
+      }
     },
     {
       "name": "E1-094 | switch | Laundry (14)",
@@ -1551,7 +1871,12 @@
           10.891,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8183b3c4fb3ff13b8aade202bafa3b5c4b0311e61c50dd504e4ced8b69805b5d"
+      }
     },
     {
       "name": "E1-095 | switch | Hall (18)",
@@ -1573,7 +1898,12 @@
           9.3472,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bca6900202f4a9449ea9a2f7f5ddcd82ecb067f9671cfce384d7ef397495421c"
+      }
     },
     {
       "name": "E1-096 | switch | Bathroom (15)",
@@ -1595,7 +1925,12 @@
           9.773,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7aa7904b54a788f132fb524357c87fffa71e8249053a279677890b5a44d757e8"
+      }
     },
     {
       "name": "E1-097 | switch | Bathroom (15)",
@@ -1617,7 +1952,12 @@
           9.773,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "023df1c5a59e666c0298d1d76e721f8c8269d61a91a67523bc4883339ea23ff8"
+      }
     },
     {
       "name": "E1-098 | switch | Stair (17)",
@@ -1639,7 +1979,12 @@
           6.526784,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "53a017cd6f4678701332e59c1f4cb1b120c48574823141b61ac90957b8cf73b9"
+      }
     },
     {
       "name": "E1-099 | switch | Bedroom 3 (11)",
@@ -1661,7 +2006,12 @@
           6.646,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1ad00816137a1765d04604fd27b38633e8ddc5998c1c61bdb3fc7ebaa69e515e"
+      }
     },
     {
       "name": "E1-100 | switch | Hall (18)",
@@ -1683,7 +2033,12 @@
           6.444384,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "fd4cfe6d22e832373586a976f2b6efa88b2991bb682bd8451a690ccb57c48539"
+      }
     },
     {
       "name": "E1-101 | switch | Master walk-in closet",
@@ -1705,7 +2060,12 @@
           4.8622,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "7d507a8f9d92c7e1550fa4227138fd1ee98a485f5eda520031db6676eda0096e"
+      }
     },
     {
       "name": "E1-102 | switch | Master bathroom (16)",
@@ -1727,7 +2087,12 @@
           3.699,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5afcb7b6596eea9179b9b06d904b9992f73642e96a4fe2bdb8149c866867777a"
+      }
     },
     {
       "name": "E1-103 | switch | Master bedroom (12)",
@@ -1749,7 +2114,12 @@
           3.699,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "778ce9eaf1d9ff57edb602d567a2e9bdf3cce5a8176a75a7141e81207a0f73d3"
+      }
     },
     {
       "name": "E1-104 | switch | Master bathroom (16)",
@@ -1771,7 +2141,12 @@
           2.8956,
           3.8673
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f87d274f9e26de78049e0517d6c272f99e5348b9caba7abffc84b0776915d980"
+      }
     },
     {
       "name": "E1-105 | water heater outlet, 30 A | Laundry (14)",
@@ -1793,7 +2168,12 @@
           10.399584,
           4.6293
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b713bc82c835c0864ad8e8db8d9c411edec955094594323e10c2a2f1f2a1f0f5"
+      }
     },
     {
       "name": "E2-001 | low-voltage outlet | Family room (4)",
@@ -1815,7 +2195,12 @@
           14.603,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "de07d18157e284572302117fb16968f6be74f2c5a6963562c2d8f77f7affc98c"
+      }
     },
     {
       "name": "E2-002 | low-voltage outlet | Family room (4)",
@@ -1837,7 +2222,12 @@
           13.398,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c23d4678fd9af0f439813200d45412917673962a547967a39a2bd38d0d659066"
+      }
     },
     {
       "name": "E2-003 | low-voltage outlet | Living room (2)",
@@ -1859,7 +2249,12 @@
           10.922,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f7af9d20bee8a031599164f28e4cdbf46375a54066896a080422bd508409e5a9"
+      }
     },
     {
       "name": "E2-004 | low-voltage outlet | Living room (2)",
@@ -1881,7 +2276,12 @@
           7.7336,
           0.4635
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "bf7ba1b132faa57657253e2e209179ab22c261633e2ac2aae05ee7f1edbaf8c5"
+      }
     },
     {
       "name": "E2-005 | smoke detector (interconnected) | Living room (2)",
@@ -1903,7 +2303,12 @@
           9.158999,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "4ea6553e49126aa7613d44b72e35d89b70dc947b6c12fe7a331c329bb797b307"
+      }
     },
     {
       "name": "E2-006 | low-voltage outlet | Bedroom 2 (10)",
@@ -1925,7 +2330,12 @@
           14.259,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e6f009212afceece993f40b9548f5ba59732e4718713850ca80bb6798151c816"
+      }
     },
     {
       "name": "E2-007 | low-voltage outlet | Bedroom 1 (9)",
@@ -1947,7 +2357,12 @@
           14.262,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d2a723cb49d494f405bd28072a0aaf90bf989afe7c027d5bb4fd9985a3abcf95"
+      }
     },
     {
       "name": "E2-008 | low-voltage outlet | Bedroom 2 (10)",
@@ -1969,7 +2384,12 @@
           13.978,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ed4ac4c66fc464992bdcdfc893dd481b22b81d35b0521d65c73453474c3643a4"
+      }
     },
     {
       "name": "E2-009 | low-voltage outlet | Bedroom 1 (9)",
@@ -1991,7 +2411,12 @@
           13.978,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "45890141e9151bb5425fc7c04339ba4105e278c79a40f94b7e6e794dbc65f182"
+      }
     },
     {
       "name": "E2-010 | low-voltage outlet | Bedroom 3 (11)",
@@ -2013,7 +2438,12 @@
           8.1525,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d946c5acb631f1d3c8099b56b1677dd1e8f714f0d0e65492f109a517001d0d6c"
+      }
     },
     {
       "name": "E2-011 | low-voltage outlet | Bedroom 3 (11)",
@@ -2035,7 +2465,12 @@
           7.973,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6872b77955e2d3a58253df2bc261171433f07e76ecc6b6698d268e10bd51a83c"
+      }
     },
     {
       "name": "E2-012 | low-voltage outlet | Master bedroom (12)",
@@ -2057,7 +2492,12 @@
           2.765,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3c36083ff55a472de1f5f971acbeab8f9a82b3f6ac4d953a932d088b7f3a62f4"
+      }
     },
     {
       "name": "E2-013 | low-voltage outlet | Master bedroom (12)",
@@ -2079,7 +2519,12 @@
           2.319,
           3.0543
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "49d3f5877a0f835cd936b4e7f755f0bc0572c9dff1ac4593a1e99d736822c1ae"
+      }
     },
     {
       "name": "E2-014 | smoke detector (interconnected) | Bedroom 2 (10)",
@@ -2101,7 +2546,12 @@
           14.52,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "e59c8cdb76f9f074130f11a63b1ca2715ace165eb5c7f9be3812864c2b5a70b8"
+      }
     },
     {
       "name": "E2-015 | smoke detector (interconnected) | Bedroom 1 (9)",
@@ -2123,7 +2573,12 @@
           14.52,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "639802227cb43d6d7fa09d28d69e69e80d85a42a875d92ccaff2833ac43d06fb"
+      }
     },
     {
       "name": "E2-016 | smoke detector (interconnected) | Bedroom 3 (11)",
@@ -2145,7 +2600,12 @@
           7.152,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "d1baed917441fabda6d16f1b2b73d135c84c8f5005f72e1e37b6d2f1a9b91d08"
+      }
     },
     {
       "name": "E2-017 | smoke detector (interconnected) | Master bedroom (12)",
@@ -2167,13 +2627,18 @@
           3.342,
           5.0292
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 18,
+        "sha256": "9b536451332e09ee5e7d0c5cc647d6c9d2f0ecf3828197aaa634a4aabba280f5"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
     "bytes": 362716,
-    "sha256": "79973706f337553721c9034f5de1c175462976684c77a3b3ea4e03f6955a9ed9"
+    "sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
   },
   "fbx_contents": {
     "fbx_version": 7400,

@@ -51,6 +51,20 @@ def load_groups(groups_file, only=None):
     return house, selected
 
 
+def use_test_records(groups, records):
+    """Replace each group's committed record with its test record in a folder under work/, where one exists (S09).
+    Refuses a missing or empty folder, so a mistyped path cannot silently fall back to the committed records."""
+    folder = repo_path(records, under="work", must_exist=False)
+    found = sorted(folder.glob("*-export-record.json")) if folder.is_dir() else []
+    if not found:
+        raise RuntimeError(f"no test records (<id>-export-record.json) in {records}")
+    for group in groups:
+        test = folder / f"{group['id']}-export-record.json"
+        if test.is_file():
+            group["record"] = json.loads(test.read_text(encoding="utf-8"))
+            group["record_source"] = test.relative_to(REPO).as_posix()
+
+
 def editor_world():
     return unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 

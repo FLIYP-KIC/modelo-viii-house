@@ -1,0 +1,54 @@
+{
+ "run_at_utc": "2026-11-03T21:41:27+00:00",
+ "mode": "apply",
+ "state": {
+  "Powder room right | wall": {
+   "material_slot_0": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Kitchen stair wall | wall": {
+   "material_slot_0": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Ground floor finish": {
+   "material_slot_0": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Door 3 | carport entrance | jamb": {
+   "material_slot_0": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+   "location_cm": [
+    356.972,
+    -617.22,
+    119.38
+   ]
+  },
+  "S09 test light": {
+   "count": 1,
+   "location_cm": [
+    150.0,
+    -1100.0,
+    220.0
+   ]
+  },
+  "S09 test prop": {
+   "count": 1,
+   "location_cm": [
+    150.0,
+    -1100.0,
+    25.0
+   ]
+  }
+ }
+}

@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-03 — plan S09: the update loop, and the glass garage door
+
+- **Garage door (D022):** `build_v3.py` gained `fix_garage_door`, a glass sectional door with four sections of six lites in a bronze frame, filling the modelled carport opening between the front columns, 19'-0" × 8'-0" (provisional, RFI-014). The master stages were rebuilt; the audits are unchanged. In Unreal, group 04 was reimported with the door.
+- **Update runbook:** `docs/UPDATE_RUNBOOK.md`, followed in S09. It covers the decision, the build scripts, the rebuild and audits, the export, the reimport, the rules, the orphan clean-up, the check and the backup, plus rollback and test procedures.
+- **Sub-level reimport fix (D021):** `import_house.py --reimport` now opens each group's sub-level on its own. With `L_House` open, every reimported actor was replaced and all Unreal-side material overrides were lost. With the fix, all of them survived.
+- **Tools:**
+  - `run_house_export.py` lists the groups to reimport, comparing bounds, a new shape fingerprint, materials and parents, and flags an FBX left by a test. It also has a test mode (`--model`, `--records`).
+  - `make_test_revision.py` gained `--stretch`, `--delete` and `--rename`.
+  - `verify_house.py` gained `--records` and an orphan-asset check.
+  - `import_house.py` gained `--delete-orphans`.
+  - New `scripts/unreal/s09_overrides.py` applies, checks and removes test overrides.
+  - Export records now carry a geometry fingerprint per mesh.
+- **Results:** the test (a move, reshape, delete and rename) arrived and was reverted. The final check passed 19/19 (628 meshes). Backup `ModelVIII-20261103T215420Z.zip`; the S03 archive was pruned to the Trash.
+
 ## 2026-11-03 — question sheet update; the carport door answered (D022)
 
 - **RFI.md:**

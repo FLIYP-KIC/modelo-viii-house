@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-01-gf-shell",
-  "exported_at_utc": "2026-11-03T01:53:31+00:00",
+  "exported_at_utc": "2026-11-03T20:14:56+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/01-gf-shell/export-spec.json",
   "drawing_reference": "A-1 ground floor plan (PDF 2); A-3/A-4 elevations and sections",
@@ -159,7 +159,12 @@
           6.2484,
           1.8288
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "424e5940cd8bfe88f243c5fef454bf7870a3444cb3261efd59fe4e784c142a89"
+      }
     },
     {
       "name": "Carport back wall | wall",
@@ -181,7 +186,12 @@
           6.2484,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "40441f0b246ec3fdba77dae4b6cbbddc030402087d9b5b150a55dd63791958a7"
+      }
     },
     {
       "name": "Carport back wall | wall.001",
@@ -203,7 +213,12 @@
           6.2484,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "ac722430f874fdeafe8bd0b74d597a5b2e0f99cfc0a4ddd28b5dfd1e08b1768d"
+      }
     },
     {
       "name": "Carport back wall | wall.002",
@@ -225,7 +240,12 @@
           6.2484,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e8a5547c2af451c49a20d6b6d95c35c2da9851e357d015fa15c6da95dcfbc928"
+      }
     },
     {
       "name": "Carport back wall | wall.003",
@@ -247,7 +267,12 @@
           6.5534,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d017f7d06dbe08608a939ae23ee316189a9648c4480a00011b4b5ff839f66208"
+      }
     },
     {
       "name": "Carport left front column",
@@ -269,7 +294,12 @@
           0.254,
           2.5908
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "15cc862c43d31f8b06d4db09d27efca987cebcdd241ca641192d0cfe55617d08"
+      }
     },
     {
       "name": "Carport left front pier | wall",
@@ -291,7 +321,12 @@
           1.524,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "af9b8ec8d63de016791712f994630228ce05699c0e5069e6f17d9129023b09f0"
+      }
     },
     {
       "name": "Carport right front column",
@@ -313,7 +348,12 @@
           0.254,
           2.5908
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a85448c5e656e9a26edba02cb24a1dfb44cfa4bd75054cfac98736eb94f365a2"
+      }
     },
     {
       "name": "Entrance door wall | wall.001",
@@ -335,7 +375,12 @@
           6.096,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c4122a51811a5fd168ecc6b97771d7c306a408110de37f7a494eb841ff657f3e"
+      }
     },
     {
       "name": "GF left exterior | sill wall",
@@ -357,7 +402,12 @@
           13.9192,
           1.0668
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9ee87a1f5d77e09ddc93506387b14aab01b50b8d4db9fe0cd28d334418cf8c74"
+      }
     },
     {
       "name": "GF left exterior | sill wall.001",
@@ -379,7 +429,12 @@
           9.2964,
           1.0668
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "b33280dee121bf233d9d5661e1d46dfd7b2b662ae890e422f3ad43062786a36e"
+      }
     },
     {
       "name": "GF left exterior | wall",
@@ -401,7 +456,12 @@
           15.977616,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8d6f83b41018da0d570a10a8db2358cbbe49ab17b2e2f4577059052da03730db"
+      }
     },
     {
       "name": "GF left exterior | wall.001",
@@ -423,7 +483,12 @@
           12.395201,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "e1ec2f02e3057ee5737edcdd18799ce584a582f2bb1f8e068b4aa4780d16d8bf"
+      }
     },
     {
       "name": "GF left exterior | wall.002",
@@ -445,7 +510,12 @@
           7.7724,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "330746a74ab2be739915c812e7fcf898cc4931870872bcd3e9cb4e006eed7b37"
+      }
     },
     {
       "name": "GF right exterior | wall",
@@ -467,7 +537,12 @@
           15.977616,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e8ea79d2880e6561d67d94619c5a97fb28294f9f9cf4bc88d28ffea5ddaeaf05"
+      }
     },
     {
       "name": "Ground floor finish",
@@ -489,7 +564,12 @@
           15.977616,
           0.00762
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 8,
+        "sha256": "e09c91e01a2d498997b90066bc1b65a9489cbca6ac76a0442696fcdc984695ea"
+      }
     },
     {
       "name": "Ground slab | footprint A-1",
@@ -511,7 +591,12 @@
           15.977616,
           0.0
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 8,
+        "sha256": "c3ecab49cae77c368abd5c87835bd917f2f856b75adcadce7c0eb3064d943aa9"
+      }
     },
     {
       "name": "Living room nib",
@@ -533,7 +618,12 @@
           9.5504,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "038e98d1ee1f3f2f933e7b071267ce2cff7d41d9920b90a4d398040ede34bebf"
+      }
     },
     {
       "name": "Porch return | wall",
@@ -555,7 +645,12 @@
           5.9436,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f59d9f9f90bba5ab40984e4b6940ff64788051a2603360adb7a431e8b63d9fd3"
+      }
     },
     {
       "name": "Rear left nib",
@@ -577,7 +672,12 @@
           15.1384,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "5abab1d9851b22a86edf29b13eb0fbb2080f90cbf66fad309a7bcb503870438b"
+      }
     },
     {
       "name": "Rear wall | sill wall",
@@ -599,7 +699,12 @@
           15.138399,
           1.0668
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "3a9768bbbe6ecaabc1765e4b3ded4b36c9c80b563613a586824198e9c3191e63"
+      }
     },
     {
       "name": "Rear wall | sill wall.001",
@@ -621,7 +726,12 @@
           15.138399,
           1.0668
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "4944e91800925e8ec44d6c6f4f6b3ba0a1bf476c4ae1eeab0d117d6e3bf54f1c"
+      }
     },
     {
       "name": "Rear wall | wall",
@@ -643,7 +753,12 @@
           15.138399,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "67ba82086271892014f3d2c474af806a768b7ac8ed88143f33217389cfdc83ba"
+      }
     },
     {
       "name": "Rear wall | wall.001",
@@ -665,7 +780,12 @@
           15.138399,
           2.4384
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "0f905f355432797d043a7b5727196f5c848e1b036359f7fe2dc8a920f7f32680"
+      }
     },
     {
       "name": "SCALE_REF_1m_cube",
@@ -685,7 +805,12 @@
           7.0,
           1.0
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "83dbea2203408d55b7eae3ec686341af793bc9cfc2d57886fd6bdd1bd4ab1268"
+      }
     },
     {
       "name": "Tour | Shower control",
@@ -707,13 +832,18 @@
           0.438912,
           3.71856
         ]
-      ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6f2c03a326ebed1179c16f404b6107dad80e3e05be7f7136056707d732060465"
+      }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
     "bytes": 93036,
-    "sha256": "dba03a58570308cf21dc534b4b740336616cb66e3d01761861b8f1cacaaddf41"
+    "sha256": "10f4fc2b6ce2b32770c784c6c5f55f79c78f4bb58b84193236955fd51f5d3a67"
   },
   "fbx_contents": {
     "fbx_version": 7400,

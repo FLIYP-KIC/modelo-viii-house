@@ -1,0 +1,34 @@
+{
+ "run_at_utc": "2026-11-03T21:41:41+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "04",
+   "level": "/Game/House/Maps/L_House_04_GF_Openings",
+   "content": "/Game/House/Architecture/04_GF_Openings",
+   "scene_import_asset": "/Game/House/Architecture/04_GF_Openings/SceneImport_Modelo-VIII-v3_1-04-gf-openings.SceneImport_Modelo-VIII-v3_1-04-gf-openings",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 62
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 64
+   },
+   "assets_added": [
+    "Garage_door___carport_glass_sectional___frame",
+    "Garage_door___carport_glass_sectional___glass"
+   ],
+   "assets_removed": []
+  }
+ ]
+}

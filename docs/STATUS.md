@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-03. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender; materials, lighting and staging are still the plain imported ones.
+Updated: 2026-11-03. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Materials, lighting and staging are still the plain imported ones.
 
 ## Current assets
 
@@ -20,7 +20,7 @@ Updated: 2026-11-03. Revision: v3.1 (export-ready v3: S06a corrections, S06b eng
 
 Generic fixtures, simplified construction, provisional finishes and virtual furniture remain. Hidden structure/services, roof drainage falls, precise weatherproofing and site survey are incomplete. Door sizes, stair annotations, front glazing head heights and printed area totals require reconciliation. No construction certification is implied.
 
-UE 5.8.4 is installed on the owner's M4 Mac mini. The project is at `unreal/ModelVIII/` (S02): Git holds its .uproject and Config/, and its content is in dated iCloud archives (D013, [UNREAL_PROJECT.md](UNREAL_PROJECT.md)). A scene reimport has been shown only on S07b's two test collections, not on the house. The Blender MCP connection does not itself establish Unreal control.
+UE 5.8.4 is installed on the owner's M4 Mac mini. The project is at `unreal/ModelVIII/` (S02): Git holds its .uproject and Config/, and its content is in dated iCloud archives (D013, [UNREAL_PROJECT.md](UNREAL_PROJECT.md)). Scene reimports of the house, group by group, were proven in S09 ([UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md)). The Blender MCP connection does not itself establish Unreal control.
 
 ## PIPE-001 FBX export (Blender side)
 
@@ -232,11 +232,26 @@ The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshe
 - **Construction watch list:** the sheet now ends with "What each open item could mean on site", the risk on site and who it affects for every open RFI.
 - **Scope:** the owner keeps the walkthrough and the accuracy work (D022).
 
+## Update loop (S09, done 2026-11-03)
+
+- **Real change:** the glass sectional garage door (D022) went into the build scripts (`fix_garage_door`, run last). Both master stages were rebuilt.
+  - The new build record differs from the old one by the door's 2 objects only.
+  - The room audits are unchanged (169 ok / 1 wrong / 1 missing) and the master audit is 25/25.
+  - The export listed group 04 as the only one to reimport. In Unreal, the reimport added exactly the door's 2 meshes, and the check passed 18/18.
+- **Test:** a throwaway copy moved Door 3 by 10 cm, lengthened a powder-room wall 10 cm, deleted Door 4's handle and renamed the under-stair closet side wall. Every change arrived in Unreal, and the check passed 18/18 against the test records.
+- **Finding:** reimporting with `L_House` open replaced every actor of each reimported group. All four material overrides made in Unreal were lost, even on an unchanged group. The cause is in Interchange's actor lookup for streamed sub-levels (D021).
+- **Fix:** `import_house.py --reimport` now opens each group's sub-level on its own. With it, all four overrides survived, including on Door 3 as Blender moved it back. The persistent-level light and prop survived throughout.
+- **Leftovers:** Blender deletes and renames leave mesh assets behind. `verify_house.py` now reports them, and `import_house.py --delete-orphans` removes them.
+- **Result:** the house matches the master with the door, and the final check passed 19/19 (628 meshes).
+- **Tooling:**
+  - `run_house_export.py` lists the groups to reimport, comparing bounds, a shape fingerprint, materials and parents, and has a test mode;
+  - `make_test_revision.py` gained stretch, delete and rename;
+  - `s09_overrides.py` applies, checks and removes the representative Unreal-side work.
+- **Records:** the runbook is [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md); evidence is in `evidence/unreal/2026-11-03-s09/`. Backup: `ModelVIII-20261103T215420Z.zip`. [Session](sessions/2026-11-03-claude-s09-update-loop.md).
+
 ## Next milestone
 
-Plan session S09 next (S00–S08 are done).
-
-- **S09:** the full-house update loop proof and runbook. Make a Blender edit, re-export the affected groups and reimport them with `import_house.py --reimport --only …`. Overrides must survive. Prove that added, deleted and renamed objects reimport cleanly. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan session S10 next (S00–S09 are done): the look-dev foundation, with render settings, master materials and texture sourcing. Presentation materials go on imported actors (they survive reimports, S09) or in the persistent level, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

@@ -1,0 +1,46 @@
+{
+ "run_at_utc": "2026-11-03T21:52:01+00:00",
+ "mode": "remove",
+ "state": {
+  "Powder room right | wall": {
+   "material_slot_0": "/Game/House/Architecture/06_GF_Partitions/Warm_white_plaster.Warm_white_plaster",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Kitchen stair wall | wall": {
+   "material_slot_0": "/Game/House/Architecture/06_GF_Partitions/Warm_white_plaster.Warm_white_plaster",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Ground floor finish": {
+   "material_slot_0": "/Game/House/Architecture/01_GF_Shell/Light_limestone_floor.Light_limestone_floor",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Door 3 | carport entrance | jamb": {
+   "material_slot_0": "/Game/House/Architecture/04_GF_Openings/Dark_bronze_aluminum.Dark_bronze_aluminum",
+   "location_cm": [
+    356.972,
+    -617.22,
+    119.38
+   ]
+  },
+  "S09 test light": {
+   "count": 0,
+   "location_cm": null
+  },
+  "S09 test prop": {
+   "count": 0,
+   "location_cm": null
+  }
+ }
+}

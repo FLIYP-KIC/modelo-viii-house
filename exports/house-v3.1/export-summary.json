@@ -3,8 +3,8 @@
   "house": "house-v3.1",
   "groups_file": "exports/house-v3.1/groups.json",
   "totals": {
-    "objects": 630,
-    "meshes": 626,
+    "objects": 632,
+    "meshes": 628,
     "empties": 4
   },
   "checks": [
@@ -29,7 +29,7 @@
       "name": "one_master_file",
       "passed": true,
       "actual": [
-        "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a"
+        "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a"
       ]
     }
   ],
@@ -37,7 +37,7 @@
     {
       "id": "01",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 26,
       "meshes": 26,
       "empties": 0,
@@ -48,13 +48,13 @@
       "fbx": {
         "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
         "bytes": 93036,
-        "sha256": "dba03a58570308cf21dc534b4b740336616cb66e3d01761861b8f1cacaaddf41"
+        "sha256": "10f4fc2b6ce2b32770c784c6c5f55f79c78f4bb58b84193236955fd51f5d3a67"
       }
     },
     {
       "id": "02",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 35,
       "meshes": 35,
       "empties": 0,
@@ -63,13 +63,13 @@
       "fbx": {
         "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
         "bytes": 120540,
-        "sha256": "1dadce90f57129b655aa869c61b1e0c99fa7931395f8cfcf9d2d18b5248839f6"
+        "sha256": "7a600192931f30c25ab2ab15abfda3cfb5c48f1e6af0a71c8ff5c6d7a8a900fd"
       }
     },
     {
       "id": "03",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 15,
       "meshes": 15,
       "empties": 0,
@@ -78,28 +78,28 @@
       "fbx": {
         "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
         "bytes": 61580,
-        "sha256": "6d157212cb8cf4df3d8d4b54497398b7909b6f09c773b907ee66513ca289ba45"
+        "sha256": "da6e02154a8e84f21a51781f27407fda3d87a0a360f14b19ec7b09dd562473c7"
       }
     },
     {
       "id": "04",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
-      "objects": 62,
-      "meshes": 62,
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+      "objects": 64,
+      "meshes": 64,
       "empties": 0,
       "converted_from_curve": 0,
       "skipped_hidden": [],
       "fbx": {
         "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-        "bytes": 300076,
-        "sha256": "0a2d3b41f6069f9946393abfc56b27c37bca5f0a41c8f806623b7ecf836db987"
+        "bytes": 314636,
+        "sha256": "280fd9e67b8f0a0b3c4d3957c375cc039866610b2e0107504714642746e7bf04"
       }
     },
     {
       "id": "05",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 73,
       "meshes": 73,
       "empties": 0,
@@ -108,13 +108,13 @@
       "fbx": {
         "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
         "bytes": 349516,
-        "sha256": "47f99addf42a26d3a0b5cb94162d31514f689498d66e5d2101b90a6bff95ee08"
+        "sha256": "6ca2706e0b21b0379f40117f318476ab52f1d7175953d5faa2c6ed77011a63b5"
       }
     },
     {
       "id": "06",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 14,
       "meshes": 14,
       "empties": 0,
@@ -123,13 +123,13 @@
       "fbx": {
         "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
         "bytes": 66812,
-        "sha256": "f69296076705a90cf658210664e1351234188e8ef827ad496a9336480971eab5"
+        "sha256": "332a027fbfe6adc3abf92460a0e446b9898bf1bbfd9c403828861a81d2d847e7"
       }
     },
     {
       "id": "07",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 116,
       "meshes": 116,
       "empties": 0,
@@ -138,13 +138,13 @@
       "fbx": {
         "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
         "bytes": 509516,
-        "sha256": "acc9176fb9b9477fb4dce3e67d9b6e9e2385901927d32029b1dcab3a6477d54d"
+        "sha256": "8ebf11c257aff44d402a5c1cb1552f76d2e6423dd9a8c54f0b2caad8de1ba208"
       }
     },
     {
       "id": "08",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 27,
       "meshes": 27,
       "empties": 0,
@@ -153,13 +153,13 @@
       "fbx": {
         "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
         "bytes": 130956,
-        "sha256": "902a3486bc09592acb0d985c8ce5ddcdf30a1013e045d5096c4c86746aaceb8c"
+        "sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
       }
     },
     {
       "id": "09",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 90,
       "meshes": 86,
       "empties": 4,
@@ -168,13 +168,13 @@
       "fbx": {
         "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
         "bytes": 501356,
-        "sha256": "a69ff223edf3c369f5f45cc595bc795ffaafd284b48e2559138f56db04a4df48"
+        "sha256": "08c6ba202575586b2c905a9a5ec819365f17a42136ff9f4ceecbc94fb46e0ada"
       }
     },
     {
       "id": "10",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 2,
       "meshes": 2,
       "empties": 0,
@@ -183,13 +183,13 @@
       "fbx": {
         "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
         "bytes": 21996,
-        "sha256": "9c280e20cb7af44f7193fb3dcf6051f2476e43f4b17d9255081a02db4f7c40be"
+        "sha256": "b7b21482f7bbcb134af3203c7757608fe5c4950d3c8e85f0757235e7c69b62ec"
       }
     },
     {
       "id": "12",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 29,
       "meshes": 29,
       "empties": 0,
@@ -198,13 +198,13 @@
       "fbx": {
         "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
         "bytes": 123660,
-        "sha256": "8f80d6476ce0eef2b93c62a54f1f7df0383e245db6e26fd775a92ac5a7549d36"
+        "sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
       }
     },
     {
       "id": "13",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 36,
       "meshes": 36,
       "empties": 0,
@@ -213,13 +213,13 @@
       "fbx": {
         "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
         "bytes": 151164,
-        "sha256": "a980256432f97d011171c6c82387968c907fe6be58851c0dd3c09daad807dab4"
+        "sha256": "56d78cd94827e3c719214a630f2917642a1f279762e69fef967b8269ac26e186"
       }
     },
     {
       "id": "14",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 93,
       "meshes": 93,
       "empties": 0,
@@ -228,13 +228,13 @@
       "fbx": {
         "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
         "bytes": 362716,
-        "sha256": "79973706f337553721c9034f5de1c175462976684c77a3b3ea4e03f6955a9ed9"
+        "sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
       }
     },
     {
       "id": "15",
       "status": "passed",
-      "input_sha256": "921428ffb43705d8571800e1a5d1b085e1ce9c1c63b2e6806452950bcfcde23a",
+      "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
       "objects": 12,
       "meshes": 12,
       "empties": 0,
@@ -243,9 +243,27 @@
       "fbx": {
         "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
         "bytes": 58076,
-        "sha256": "a9779feb81d65ae3c997657f2b0c0ff358557c1a61549e2708866065461e5b53"
+        "sha256": "c29bb373c61189e75327a761f117b0532c42ea5b50128267325d080382e50615"
       }
     }
+  ],
+  "changes_since_previous_export": {
+    "04": {
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "fbx_on_disk_differed_from_record": true
+    },
+    "06": {
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "fbx_on_disk_differed_from_record": true
+    }
+  },
+  "changed_groups": [
+    "04",
+    "06"
   ],
   "status": "passed"
 }

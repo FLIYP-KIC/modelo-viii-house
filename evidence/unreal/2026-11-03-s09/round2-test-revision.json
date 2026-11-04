@@ -1,0 +1,70 @@
+{
+ "source": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+ "moved": [
+  {
+   "object": "Door 3 | carport entrance | jamb",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "object": "Door 3 | carport entrance | jamb.001",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "object": "Door 3 | carport entrance | rail",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "object": "Door 3 | carport entrance | rail.001",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "object": "Door 3 | carport entrance | glass",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "object": "Door 3 | carport entrance | handle",
+   "offset_m": [
+    0.10000000149011612,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "stretched": [
+  {
+   "object": "Powder room right | wall",
+   "axis": "y",
+   "delta_m": 0.1,
+   "vertices_moved": 4
+  }
+ ],
+ "deleted": [
+  "Door 4 | storage sliding | handle"
+ ],
+ "renamed": [
+  {
+   "from": "Under-stair closet side | wall",
+   "to": "Under-stair closet side | wall renamed S09"
+  }
+ ]
+}

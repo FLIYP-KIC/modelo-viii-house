@@ -1,9 +1,10 @@
 {
- "checked_at_utc": "2026-11-03T02:30:06+00:00",
+ "checked_at_utc": "2026-11-03T21:52:16+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
  "tolerance_cm": 0.5,
+ "test_records": {},
  "checks": [
   {
    "name": "persistent_level_open",
@@ -21,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "626 meshes"
+   "expected": "628 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 626
+    "compared": 628
    },
    "expected": "<= 0.5 cm"
   },
@@ -43,6 +44,12 @@
    "status": "passed",
    "actual": {},
    "expected": "asset name = mesh name, in the group's folder"
+  },
+  {
+   "name": "no_orphan_mesh_assets",
+   "status": "passed",
+   "actual": {},
+   "expected": "every mesh asset in a group's folder belongs to its record (import_house.py --delete-orphans removes the rest)"
   },
   {
    "name": "no_mesh_actors_outside_records",
@@ -173,182 +180,196 @@
    "level": "/Game/House/Maps/L_House_01_GF_Shell",
    "content": "/Game/House/Architecture/01_GF_Shell",
    "record_meshes": 26,
+   "orphan_mesh_assets": [],
    "matched_once": 26,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "dba03a58570308cf21dc534b4b740336616cb66e3d01761861b8f1cacaaddf41"
+   "fbx_sha256": "10f4fc2b6ce2b32770c784c6c5f55f79c78f4bb58b84193236955fd51f5d3a67"
   },
   {
    "id": "02",
    "level": "/Game/House/Maps/L_House_02_UF_Shell",
    "content": "/Game/House/Architecture/02_UF_Shell",
    "record_meshes": 35,
+   "orphan_mesh_assets": [],
    "matched_once": 35,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "1dadce90f57129b655aa869c61b1e0c99fa7931395f8cfcf9d2d18b5248839f6"
+   "fbx_sha256": "7a600192931f30c25ab2ab15abfda3cfb5c48f1e6af0a71c8ff5c6d7a8a900fd"
   },
   {
    "id": "03",
    "level": "/Game/House/Maps/L_House_03_Roof",
    "content": "/Game/House/Architecture/03_Roof",
    "record_meshes": 15,
+   "orphan_mesh_assets": [],
    "matched_once": 15,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "6d157212cb8cf4df3d8d4b54497398b7909b6f09c773b907ee66513ca289ba45"
+   "fbx_sha256": "da6e02154a8e84f21a51781f27407fda3d87a0a360f14b19ec7b09dd562473c7"
   },
   {
    "id": "04",
    "level": "/Game/House/Maps/L_House_04_GF_Openings",
    "content": "/Game/House/Architecture/04_GF_Openings",
-   "record_meshes": 62,
-   "matched_once": 62,
+   "record_meshes": 64,
+   "orphan_mesh_assets": [],
+   "matched_once": 64,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "0a2d3b41f6069f9946393abfc56b27c37bca5f0a41c8f806623b7ecf836db987"
+   "fbx_sha256": "280fd9e67b8f0a0b3c4d3957c375cc039866610b2e0107504714642746e7bf04"
   },
   {
    "id": "05",
    "level": "/Game/House/Maps/L_House_05_UF_Openings",
    "content": "/Game/House/Architecture/05_UF_Openings",
    "record_meshes": 73,
+   "orphan_mesh_assets": [],
    "matched_once": 73,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "47f99addf42a26d3a0b5cb94162d31514f689498d66e5d2101b90a6bff95ee08"
+   "fbx_sha256": "6ca2706e0b21b0379f40117f318476ab52f1d7175953d5faa2c6ed77011a63b5"
   },
   {
    "id": "06",
    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
    "content": "/Game/House/Architecture/06_GF_Partitions",
    "record_meshes": 14,
+   "orphan_mesh_assets": [],
    "matched_once": 14,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "f69296076705a90cf658210664e1351234188e8ef827ad496a9336480971eab5"
+   "fbx_sha256": "332a027fbfe6adc3abf92460a0e446b9898bf1bbfd9c403828861a81d2d847e7"
   },
   {
    "id": "07",
    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
    "content": "/Game/House/Architecture/07_UF_Partitions",
    "record_meshes": 116,
+   "orphan_mesh_assets": [],
    "matched_once": 116,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "acc9176fb9b9477fb4dce3e67d9b6e9e2385901927d32029b1dcab3a6477d54d"
+   "fbx_sha256": "8ebf11c257aff44d402a5c1cb1552f76d2e6423dd9a8c54f0b2caad8de1ba208"
   },
   {
    "id": "08",
    "level": "/Game/House/Maps/L_House_08_Stairs",
    "content": "/Game/House/Architecture/08_Stairs",
    "record_meshes": 27,
+   "orphan_mesh_assets": [],
    "matched_once": 27,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "902a3486bc09592acb0d985c8ce5ddcdf30a1013e045d5096c4c86746aaceb8c"
+   "fbx_sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
   },
   {
    "id": "09",
    "level": "/Game/House/Maps/L_House_09_Fixtures",
    "content": "/Game/House/Fixtures/09_Fixtures",
    "record_meshes": 86,
+   "orphan_mesh_assets": [],
    "matched_once": 86,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "a69ff223edf3c369f5f45cc595bc795ffaafd284b48e2559138f56db04a4df48"
+   "fbx_sha256": "08c6ba202575586b2c905a9a5ec819365f17a42136ff9f4ceecbc94fb46e0ada"
   },
   {
    "id": "10",
    "level": "/Game/House/Maps/L_House_10_Porch_Steps",
    "content": "/Game/House/Architecture/10_Porch_Steps",
    "record_meshes": 2,
+   "orphan_mesh_assets": [],
    "matched_once": 2,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "86db0180619d2b83f581cf591107d6e05cf81ffbb7064ea30b88fff8fdd70271"
+   "fbx_sha256": "b7b21482f7bbcb134af3203c7757608fe5c4950d3c8e85f0757235e7c69b62ec"
   },
   {
    "id": "12",
    "level": "/Game/House/Maps/L_House_12_Lighting_Fixtures",
    "content": "/Game/House/Fixtures/12_Lighting_Fixtures",
    "record_meshes": 29,
+   "orphan_mesh_assets": [],
    "matched_once": 29,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "8f80d6476ce0eef2b93c62a54f1f7df0383e245db6e26fd775a92ac5a7549d36"
+   "fbx_sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
   },
   {
    "id": "13",
    "level": "/Game/House/Maps/L_House_13_Plumbing",
    "content": "/Game/House/Fixtures/13_Plumbing",
    "record_meshes": 36,
+   "orphan_mesh_assets": [],
    "matched_once": 36,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "a980256432f97d011171c6c82387968c907fe6be58851c0dd3c09daad807dab4"
+   "fbx_sha256": "56d78cd94827e3c719214a630f2917642a1f279762e69fef967b8269ac26e186"
   },
   {
    "id": "14",
    "level": "/Game/House/Maps/L_House_14_Electrical_Devices",
    "content": "/Game/House/Fixtures/14_Electrical_Devices",
    "record_meshes": 93,
+   "orphan_mesh_assets": [],
    "matched_once": 93,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "79973706f337553721c9034f5de1c175462976684c77a3b3ea4e03f6955a9ed9"
+   "fbx_sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
   },
   {
    "id": "15",
    "level": "/Game/House/Maps/L_House_15_Mechanical",
    "content": "/Game/House/Fixtures/15_Mechanical",
    "record_meshes": 12,
+   "orphan_mesh_assets": [],
    "matched_once": 12,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "a9779feb81d65ae3c997657f2b0c0ff358557c1a61549e2708866065461e5b53"
+   "fbx_sha256": "c29bb373c61189e75327a761f117b0532c42ea5b50128267325d080382e50615"
   }
  ],
  "objects": {
@@ -3550,6 +3571,54 @@
      ]
     ],
     "drift_cm": 0.0001
+   },
+   {
+    "name": "Garage door | carport glass sectional | frame",
+    "actor_label": "Garage_door___carport_glass_sectional___frame",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___frame.Garage_door___carport_glass_sectional___frame"
+    ],
+    "materials": [
+     "Dark_bronze_aluminum"
+    ],
+    "bounds_cm": [
+     [
+      157.28,
+      -18.5,
+      0.76
+     ],
+     [
+      736.5,
+      -14.0,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Garage door | carport glass sectional | glass",
+    "actor_label": "Garage_door___carport_glass_sectional___glass",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___glass.Garage_door___carport_glass_sectional___glass"
+    ],
+    "materials": [
+     "Clear_blue-green_architectural_glass"
+    ],
+    "bounds_cm": [
+     [
+      162.28,
+      -16.55,
+      5.76
+     ],
+     [
+      731.5,
+      -15.95,
+      238.84
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Window F | powder room | glass",
@@ -15406,6 +15475,6 @@
    }
   ]
  },
- "level_actor_count": 650,
- "mesh_actor_count": 626
+ "level_actor_count": 652,
+ "mesh_actor_count": 628
 }
