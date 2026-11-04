@@ -199,3 +199,14 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Tested:** the plan's fallback, one level with outliner folders, was not needed. Import, rules, check and a group reimport worked with sub-levels (S08).
 - **How:** scripts set the group's sub-level current before an import or reimport (`import_house.py`), because Interchange places new actors in the current level.
 - **Consequence:** materials are imported per group: 44 material instances for 14 Blender materials. S10 should assign shared master materials, rather than edit those copies.
+
+## D022 — the carport has a glass sectional garage door (owner confirmed, 2026-11-03; answers RFI-006)
+
+- **Answer:** the owner confirmed the carport closes with a garage door of transparent glass panels. Each panel is hinged to the next, so the door rises overhead like a normal sectional garage door. This matches the T-1 marketing rendering and E-1 note A's carport motor junction box. It replaces RFI-006's default of an open carport.
+- **Still for the architect (RFI-014):**
+  - the door's size and header: A-3 draws a 7'-1" opening under a 1'-0" band, while S-2 draws no beam (RFI-003);
+  - the headroom its tracks and opener need;
+  - the motor position;
+  - the glass type.
+- **In the model:** the door is added in plan session S09 through the build scripts, closed, filling the modelled 8'-0" opening between the front piers (RFI-003's default; A-3's 7'-1" stays an RFI-014 question). It has clear glass in a `proposed` dark bronze frame. Its size is provisional until RFI-014 is answered. Tracks and opener are not modelled.
+- **Also confirmed the same day:** the owner keeps D010's three deliverables (cinematic video, in-editor walkthrough, stills) and the 1:1 accuracy work (D011). The walkthrough's collision work (D019, TOUR-001) therefore stays in scope.

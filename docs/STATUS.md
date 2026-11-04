@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-02. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender; materials, lighting and staging are still the plain imported ones.
+Updated: 2026-11-03. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender; materials, lighting and staging are still the plain imported ones.
 
 ## Current assets
 
@@ -60,10 +60,10 @@ All 19 pages are indexed in [DRAWING_REGISTER.md](DRAWING_REGISTER.md):
 - **Set identity:** the Montecentro house model (54 units, APM Homes; Lopez Engineering Group), sheets dated Sept 2024 and OGPe-stamped 2024-12-11.
 - **Finishes:** A-6 holds a finish schedule naming material types but not products.
 
-[RFI.md](RFI.md) lists ten questions for the architect and four owner questions. Key new items:
+[RFI.md](RFI.md) lists ten questions for the architect (fifteen since 2026-11-03, RFI-006 answered) and four owner questions. Key new items:
 
 - the side facades exist only as "corner options" (RFI-005);
-- a possible motorised carport door (RFI-006);
+- a possible motorised carport door (RFI-006; answered 2026-11-03: a glass sectional garage door, D022, with its size and headroom asked in RFI-014);
 - no light-fixture schedule (RFI-007);
 - solar water heater and A/C condensers on the roof (RFI-010);
 - the A/C units: the owner chose to model them as generic units (D017);
@@ -220,6 +220,17 @@ The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshe
   - walking every doorway (TOUR-001);
   - a Blender edit reimported into the house (S09).
 - **Backup:** `ModelVIII-20261103T025955Z.zip` (milestone). [Session](sessions/2026-11-02-claude-s08-full-house-import.md).
+
+## Question sheet update (2026-11-03)
+
+- **The architect/engineer question sheet ([RFI.md](RFI.md)) now has 15 RFIs:**
+  - RFI-006 is answered by the owner: the carport has a glass sectional garage door (D022).
+  - RFI-014 asks for that door's size, header, track headroom, motor position and glass.
+  - RFI-015 lists six electrical symbols that land on a window or past a wall end in the model (found in S06b).
+  - RFI-010 now notes a roof A/C unit drawn on a roof drain.
+  - RFI-001 now records the plan's 3'-8" Door 1 opening against the schedule's 3'-3".
+- **Construction watch list:** the sheet now ends with "What each open item could mean on site", the risk on site and who it affects for every open RFI.
+- **Scope:** the owner keeps the walkthrough and the accuracy work (D022).
 
 ## Next milestone
 
