@@ -1,0 +1,8 @@
+{
+ "run_at_utc": "2026-11-04T02:25:10+00:00",
+ "mode": "apply",
+ "mesh_asset": "/Game/House/Architecture/10_Porch_Steps/Porch_upper_step.Porch_upper_step",
+ "original_material": "/Game/House/Architecture/10_Porch_Steps/Light_limestone_floor.Light_limestone_floor",
+ "mesh_slot0_now": "/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial",
+ "actor_slot0_now": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic"
+}

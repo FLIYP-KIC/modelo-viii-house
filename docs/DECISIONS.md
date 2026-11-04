@@ -214,3 +214,16 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - the glass type.
 - **In the model:** the door is added in plan session S09 through the build scripts, closed, filling the modelled opening between the carport's two front columns: 19'-0" wide by 8'-0" high (5.79 × 2.43 m; RFI-003's default height; A-3's 7'-1" stays an RFI-014 question). It has clear glass in a `proposed` dark bronze frame. Its size is provisional until RFI-014 is answered. Tracks and opener are not modelled.
 - **Also confirmed the same day:** the owner keeps D010's three deliverables (cinematic video, in-editor walkthrough, stills) and the 1:1 accuracy work (D011). The walkthrough's collision work (D019, TOUR-001) therefore stays in scope.
+
+## D023 — the look-dev material system (S10, 2026-11-03; owner set the tile sizes; the looks stay `proposed` until S11)
+
+- **Source of truth:** `unreal/lookdev/materials.json` holds every master, instance and value; `scripts/unreal/lookdev_build.py` writes them into Unreal and reads them back. A value changed by hand in the editor is lost at the next build. The rulebook is [LOOKDEV.md](LOOKDEV.md).
+- **Masters:** five shared masters, `M_Arch_Opaque`, `M_Arch_Wood`, `M_Arch_Metal`, `M_Arch_Ceramic` and `M_Arch_Glass`. They take `exports/material-map.json`'s names rather than the plan's `M_Metal`/`M_Wood`/`M_Ceramic`. Water is an instance of the glass master (`MI_Water_Still`), not a sixth master.
+- **On the house:** one instance per Blender material, put on each imported actor's slot as an override by the re-runnable `scripts/unreal/lookdev_assign.py`.
+  - S09 proved actor overrides survive reimports. The 44 imported per-group materials stay untouched for comparison (D021).
+  - Material changes on mesh assets are not used. One survived a no-change reimport in S10, but a changing reimport is untested.
+  - After every reimport, run `lookdev_assign.py --apply`, then `--check` (UPDATE_RUNBOOK.md).
+- **Tile sizes (owner, 2026-11-03):** floor tile 60 × 60 cm with 3 mm joints, facade tile 30 × 60 cm with its long side horizontal. These are `proposed` defaults until RFI-008 and RFI-009 name the products. Tiles are a procedural grid, so a size change is a one-line edit.
+- **Nanite rule, both ways:** `apply_mesh_rules.py` turns Nanite off on meshes with a translucent material or a slot named "glass" or "water" (whole words), and back on for every other mesh. Translucent overrides do not change a mesh's own material, so the slot name has to count.
+- **Textures:** CC0 only (D014), each approved by the owner and checked (TOOLING_SECURITY.md), at 2K unless a close-up needs 4K. `lookdev_build.py` refuses a file whose SHA-256 is not in the download record. Files are not in Git (D013).
+- **Why:** later sessions only choose values in one file, the update loop keeps working, and nothing touches imported geometry.

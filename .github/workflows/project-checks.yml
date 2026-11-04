@@ -27,6 +27,8 @@ jobs:
         run: python3 scripts/test_archive_unreal.py -v
       - name: Test the house export's change detection
         run: python3 scripts/test_run_house_export.py -v
+      - name: Test the look-dev material data
+        run: python3 scripts/test_lookdev_data.py -v
       - name: Verify PR handoff updates
         if: github.event_name == 'pull_request'
         env:

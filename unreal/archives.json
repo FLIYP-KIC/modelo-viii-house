@@ -77,6 +77,21 @@
    "git_tree_had_changes": false,
    "note": "S09: glass garage door (D022) reimported into group 04; update-loop test (overrides, move, stretch, delete, rename) and revert; sub-level reimport fix; final verify 19/19",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261104T152614Z.zip",
+   "created_utc": "2026-11-04T15:26:14+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 168419094,
+   "sha256": "12d780522cfc03648bf707cd3104ac71026674341aab873ad267e15c590b946c",
+   "files": 1373,
+   "tree_sha256": "de605ac571da346354b6e7a08b4df116a019a957300fadd21841761cc56b8e38",
+   "git_head": "660fa421f92e2cbd9f5de5e01106bf5b37b408a4",
+   "git_tree_had_changes": false,
+   "note": "S10 look-dev foundation: 5 master materials, 15+3 instances, Poly Haven CC0 textures, L_LookDev, actor overrides on all 628 house slots, two-way Nanite rule; start of phase 3",
+   "milestone": true
   }
  ]
 }

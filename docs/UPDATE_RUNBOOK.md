@@ -1,6 +1,6 @@
 # Update runbook: a design change from Blender to Unreal
 
-Written and followed in plan session S09 (2026-11-03), on a real change and a test.
+Written and followed in plan session S09 (2026-11-03), on a real change and a test. S10 (2026-11-04) added the look-dev materials (step 5, item 5) and the two-way Nanite rule.
 
 - **Real change:** the carport's glass garage door (D022).
 - **Test:** a throwaway copy of the master with a door moved, a wall lengthened, a handle deleted and a wall renamed, reimported and then reverted.
@@ -17,7 +17,9 @@ Follow the runbook literally for every change to the house's geometry.
 | Material override on an actor Blender moves | yes | Round 3: Door 3 moved back 10 cm and kept its override |
 | Material override on an actor Blender renames | **no** | A rename makes a new actor; redo the override on it |
 | Lights, props and other actors in the persistent level `L_House` | yes | Put all presentation work there (D021) |
-| Collision and Nanite rules on meshes | yes, on existing meshes | New meshes arrive without them: always run `apply_mesh_rules.py` after a reimport |
+| Collision and Nanite rules on meshes | yes, on existing meshes | New meshes arrive without them: always run `apply_mesh_rules.py` after a reimport. Since S10 Nanite follows the materials both ways: off for translucent materials or slots named glass or water, on for every other mesh |
+| Look-dev material overrides (`lookdev_assign.py`, D023) | yes, as any actor override | S10: group 10's 2 overrides kept through a no-change reimport; the proof for changing reimports is S09's. A new or renamed object arrives without one: run `lookdev_assign.py --apply`, then `--check`, after every reimport |
+| A material set on a mesh asset | yes, after a no-change reimport (S10) | A reimport that changes that mesh is untested; use actor overrides instead (D023) |
 | An imported actor moved in Unreal | not tested on the per-sub-level route | In a single level (S07b) it kept its Unreal position and ignored a Blender move. Never move imported actors |
 
 | Blender change | Arrives in Unreal? |
@@ -93,12 +95,16 @@ python3 scripts/run_house_export.py
 4. If Blender deleted or renamed anything: `py "<repo>/scripts/unreal/import_house.py" --delete-orphans --only <ids>`.
    - It deletes only mesh assets that no record names, no actor in any loaded house level uses, and no other asset references.
    - It refuses to run unless every house sub-level is loaded.
-5. `py "<repo>/scripts/unreal/verify_house.py" --output work/<name>.json`. It must pass every check. Add `--allow "<label>"` for each staging actor with a mesh in the persistent level.
-6. Optional, not yet run in S09: `py "<repo>/scripts/unreal/house_screenshots.py"` for plan pictures.
+5. Look-dev materials: `py "<repo>/scripts/unreal/lookdev_assign.py" --apply`, then `py "<repo>/scripts/unreal/lookdev_assign.py" --check`.
+   - The check must say `passed`, with every slot but the 1 m scale cube's carrying an instance.
+   - If `--apply` stops on other overrides, find out who set them before using `--force`.
+   - A new Blender material has no instance yet: add it to `exports/material-map.json` and `unreal/lookdev/materials.json` (LOOKDEV.md), run `lookdev_build.py`, then apply again.
+6. `py "<repo>/scripts/unreal/verify_house.py" --output work/<name>.json`. It must pass every check. Add `--allow "<label>"` for each staging actor with a mesh in the persistent level.
+7. Optional, not yet run in S09: `py "<repo>/scripts/unreal/house_screenshots.py"` for plan pictures.
 
 ### 6. Back up and record
 
-1. Quit Unreal. Copy the passing verify report to `exports/house-v3.1/unreal-import-check.json` and into the session's evidence folder.
+1. Quit Unreal. Copy the passing verify report to `exports/house-v3.1/unreal-import-check.json` and into the session's evidence folder. Since S10 its `materials` lists show the look-dev instances on the actors, not the Blender materials.
 2. In the checkout that holds `unreal/ModelVIII/Content` (the main checkout), run `python3 scripts/archive_unreal.py --note "<what changed>"`.
 3. Copy only the new archive's entry into the working branch's `unreal/archives.json`. Copy the whole file only if both checkouts are on the same commit: in S09 the main checkout's older record lacked the S08 entry.
 4. Run `python3 scripts/archive_unreal.py --prune` **from the working-branch checkout**, which holds the merged record. Then run `python3 scripts/update_manifest.py` and `python3 scripts/check_project.py`.
@@ -127,18 +133,20 @@ python3 scripts/run_house_export.py
    - Delete orphans with `--delete-orphans --only <ids> --records work/<test>-records`.
 4. **Restore:** run `python3 scripts/run_house_export.py` (all groups), which lists the test's groups to reimport. Reimport them, then run the rules, `--delete-orphans` (without `--records`) and verify again. Delete the test records folder.
 5. Representative Unreal-side work for such a test: `scripts/unreal/s09_overrides.py --apply`, `--check` after each reimport, then `--remove`.
+6. `lookdev_assign.py` has no `--records` option: it reads the committed records, so it stops on a test's renamed or deleted objects ("actors not matched once"). Run it after the restore in item 4.
 
 ## Rules that do not change
 
 - **Imported actors:** never move or delete them in Unreal; change the house in Blender.
 - **Presentation work:** lighting, staging and cameras go in the persistent level `L_House`. Materials on imported actors survive only through `import_house.py --reimport`.
+- **Materials:** only through `unreal/lookdev/materials.json`, `lookdev_build.py` and `lookdev_assign.py` (D023, LOOKDEV.md); never by editing the imported materials or meshes.
 - **Mesh rules:** run `apply_mesh_rules.py` after every reimport.
 
 ## Not yet tested
 
 - a reimport whose FBX path differs from the one stored at import (another checkout or machine);
 - an actor moved in Unreal under the per-sub-level route;
-- a material set on a mesh asset under the per-sub-level route (S07b showed it surviving in a single level);
+- a reimport that changes a mesh carrying a mesh-asset material (a no-change reimport kept it, S10);
 - a reimport of all 14 groups in one run;
 - the rollback, and plan pictures since S08;
 - the changes made after S09's last Unreal run: `--delete-orphans`' referencer and loaded-level checks, its `--records` option, and the reopen-failure error. The core reimport route ran in round 3.

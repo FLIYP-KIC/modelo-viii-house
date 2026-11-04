@@ -1,6 +1,6 @@
 # Unreal project
 
-Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: where the project lives, its fixed settings, its folder layout, and how to rebuild it from Git and an archive. Decisions behind it: D008 (Mac rendering), D013 (storage and location), D015 (MCP), D018 (export format).
+Updated 2026-11-04 (plan S02; content layout and materials updated in S10). This page is the reference for the Unreal side: where the project lives, its fixed settings, its folder layout, and how to rebuild it from Git and an archive. Decisions behind it: D008 (Mac rendering), D013 (storage and location), D015 (MCP), D018 (export format).
 
 ## Location and contents
 
@@ -29,11 +29,11 @@ Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: w
 | Mesh distance fields | on (`r.GenerateMeshDistanceFields=True`) | DefaultEngine.ini | needed by software Lumen |
 | Virtual shadow maps | on (`r.Shadow.Virtual.Enable=1`) | DefaultEngine.ini | |
 | Static lighting | off (`r.AllowStaticLighting=False`) | DefaultEngine.ini | Lumen only |
-| Substrate materials | on (`r.Substrate=True`) | DefaultEngine.ini | template value; S10 builds materials for it |
+| Substrate materials | on (`r.Substrate=True`) | DefaultEngine.ini | template value. S10's masters use the classic material inputs, which UE 5.8 converts to Substrate when it compiles (LOOKDEV.md) |
 | Anti-aliasing | TSR (`r.AntiAliasingMethod` 4, engine default) | engine | the plan asks to test TAA against it; that is a lighting-stage test (S09) |
-| Auto exposure | **still on** (engine default) | engine | the plan's "manual exposure per post-process volume" moves to S09: turning auto exposure off now would render every existing level white until a volume sets exposure |
+| Auto exposure | **still on** in `L_House` (engine default) | engine | turning it off project-wide would render every level without a post-process volume white. `L_LookDev` has its own volume with manual exposure (S10); the house's exposure is set in S11 for the reference room and in S14 for the whole house |
 | World units | centimetres | engine | Blender metres × 100, Y negated on import (PIPE-001, S07b) |
-| Nanite | per mesh: on for opaque architecture, off for glass and translucent meshes | import pipeline (S08) | not a project switch |
+| Nanite | per mesh: off for translucent materials and for slots named glass or water, on for every other mesh | `apply_mesh_rules.py` (S08; both ways since S10, D023) | not a project switch |
 | Startup and default maps | `/Game/ThirdPerson/Lvl_ThirdPerson` | DefaultEngine.ini | switch to the house level once it exists (S08) |
 | Android file server | off (`bEnablePlugin=False`, empty `SecurityToken`) | DefaultEngine.ini | set in S02: no Android target, and an empty token stops Unreal writing a fresh one into the committed config. An empty token means no authentication, so if the plugin is ever turned on, set a token locally and never commit it |
 
@@ -41,9 +41,18 @@ Updated 2026-11-02 (plan S02). This page is the reference for the Unreal side: w
 
 `/Game/House/{Maps, Architecture, Materials, Textures, Fixtures, Staging, Lighting, Cinematics}` was created in S02.
 
-- **Maps:** `/Game/House/Maps` holds `L_PIPE001_PowderRoom_v31`, S03's powder room from v3.1, with assets in `/Game/House/Architecture/PowderRoom`. It also holds the first v2 import, `L_PIPE001_PowderRoom`, with assets in `/Game/House/PowderRoom`. That one is superseded, with unstable names and the default reimport strategy, and can be deleted once S08's levels exist.
+- **The house (S08, D021):** `/Game/House/Maps/L_House` and its 14 sub-levels `L_House_<id>_<name>`. Imported assets are in `/Game/House/Architecture/<id>_<name>` and `/Game/House/Fixtures/<id>_<name>`.
+- **Look-dev (S10, D023):**
+  - `/Game/House/Materials/Masters`: the five `M_Arch_*` masters;
+  - `/Game/House/Materials/Instances`: the 15 house instances;
+  - `/Game/House/Materials/LookDev`: the sky material and the look-dev helpers;
+  - `/Game/House/Textures/PolyHaven/<asset>`: the imported textures;
+  - `/Game/House/Maps/L_LookDev`: the review level.
+
+  All of them are made by scripts from `unreal/lookdev/`; see LOOKDEV.md.
+- **Older maps:** `/Game/House/Maps` also holds `L_PIPE001_PowderRoom_v31`, S03's powder room from v3.1, with assets in `/Game/House/Architecture/PowderRoom`. It also holds the first v2 import, `L_PIPE001_PowderRoom`, with assets in `/Game/House/PowderRoom`. That one is superseded, with unstable names and the default reimport strategy, and can be deleted once S08's levels exist.
 - **Pipelines:** `/Game/House/Pipelines/House_SceneLevel_PreserveEditorChanges` is the level pipeline with the "Preserve Editor Changed Properties" reimport strategy. `import_fbx_scene.py` creates it on first use and uses it for every house import.
-- **Test material:** `/Game/House/Materials/MI_S03_PresentationTest` is the orange override used to prove that overrides survive a reimport. Replace it when S10's materials arrive.
+- **Test material:** `/Game/House/Materials/MI_S03_PresentationTest` is the orange override used to prove that overrides survive a reimport. The house does not use it (S09's test overrides were removed, and S10's instances replace it); it can be deleted with the old powder-room levels.
 - **Tests:** S07b's test levels and assets are in `/Game/Tests/S07b`.
 - **Empty folders:** they are not in the archives, because a zip only carries files. They reappear as S08 imports into them.
 

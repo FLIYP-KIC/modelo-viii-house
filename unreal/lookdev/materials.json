@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "purpose": "Plan S10: the Unreal look-dev material system. Master materials, one instance per row of exports/material-map.json (plus look-dev helpers), and the texture sets they use. Built by scripts/unreal/lookdev_build.py; values follow docs/LOOKDEV.md.",
+ "status": "proposed",
+ "notes": [
+  "Colours are linear RGB (Unreal's colour picker shows linear values; sRGB 128 = linear 0.216).",
+  "Every finish is 'proposed' until the owner approves a look (S11, LOOK-001). Tile sizes are proposed until FIN-001 / RFI-008 / RFI-009 name products.",
+  "BaseTint multiplies a photo texture so its average colour lands on the wanted colour: tint = wanted / texture's linear mean (texture linear_mean below, measured in S10 on a 256 px copy).",
+  "The plan's M_Metal, M_Wood and M_Ceramic are named M_Arch_Metal, M_Arch_Wood and M_Arch_Ceramic, as exports/material-map.json names them. The map's M_Arch_Water family is an instance of M_Arch_Glass (MI_Water_Still): a still water surface needs nothing glass lacks."
+ ],
+ "folders": {
+  "masters": "/Game/House/Materials/Masters",
+  "instances": "/Game/House/Materials/Instances",
+  "lookdev": "/Game/House/Materials/LookDev",
+  "textures": "/Game/House/Textures/PolyHaven"
+ },
+ "texture_source_folder": "~/Tools/quarantine/2026-11-03-s10-polyhaven",
+ "textures": {
+  "painted_plaster_wall": {
+   "files": {"BaseColor": "painted_plaster_wall_diff_2k.jpg", "Normal": "painted_plaster_wall_nor_dx_2k.png", "ARM": "painted_plaster_wall_arm_2k.jpg"},
+   "covers_m": 2.0, "linear_mean": [0.407, 0.366, 0.35], "arm_roughness_mean": 0.92
+  },
+  "concrete_wall_008": {
+   "files": {"BaseColor": "concrete_wall_008_diff_2k.jpg", "Normal": "concrete_wall_008_nor_dx_2k.png", "ARM": "concrete_wall_008_arm_2k.jpg"},
+   "covers_m": 2.71, "linear_mean": [0.266, 0.237, 0.161], "arm_roughness_mean": 0.74
+  },
+  "oak_veneer_01": {
+   "files": {"BaseColor": "oak_veneer_01_diff_2k.jpg", "Normal": "oak_veneer_01_nor_dx_2k.png", "ARM": "oak_veneer_01_arm_2k.jpg"},
+   "covers_m": 1.83, "linear_mean": [0.359, 0.21, 0.097], "arm_roughness_mean": 0.53
+  },
+  "kloofendal_48d_partly_cloudy_puresky": {
+   "files": {"HDRI": "kloofendal_48d_partly_cloudy_puresky_2k.hdr"}
+  }
+ },
+ "default_texture_set": "painted_plaster_wall",
+ "masters": {
+  "M_Arch_Opaque": {"kind": "opaque", "tile_grid": true, "metallic": false, "grain": false,
+                    "use": "plaster, concrete, stone, tile, roofing, ground"},
+  "M_Arch_Wood": {"kind": "opaque", "tile_grid": false, "metallic": false, "grain": true,
+                  "use": "wood: doors, cabinets, vanities; GrainRotate90 turns the grain"},
+  "M_Arch_Metal": {"kind": "opaque", "tile_grid": false, "metallic": true, "grain": false,
+                   "use": "bare metal (Metallic 1) and painted or coated metal (Metallic 0)"},
+  "M_Arch_Ceramic": {"kind": "opaque", "tile_grid": false, "metallic": false, "grain": false,
+                     "use": "glazed porcelain: sanitary ware, plates, fittings"},
+  "M_Arch_Glass": {"kind": "glass",
+                   "use": "thin translucent, refraction-free architectural glass and still water; never on Nanite meshes"}
+ },
+ "parameters": {
+  "opaque": {
+   "scalars": {
+    "UVToMetres": {"default": 1.0, "range": [0.01, 100.0], "group": "1 Mapping", "why": "metres per UV unit: 1 on house meshes (S07a: 1 UV unit = 1 m); the scale of a stretched engine shape"},
+    "WorldAligned": {"default": 0.0, "range": [0.0, 1.0], "group": "1 Mapping", "why": "1 = map from world position (box projection, 1 m = 1 unit) instead of UVs"},
+    "TextureScale_m": {"default": 2.0, "range": [0.1, 10.0], "group": "1 Mapping", "why": "real size of one texture repeat; set to the texture's covers_m"},
+    "Roughness": {"default": 0.6, "range": [0.02, 1.0], "group": "2 Surface", "why": "average roughness; with ARMTex, the texture's variation is added around it"},
+    "RoughnessContrast": {"default": 1.0, "range": [0.0, 3.0], "group": "2 Surface"},
+    "ARMRoughnessMean": {"default": 0.5, "range": [0.0, 1.0], "group": "2 Surface", "why": "the ARM texture's mean roughness (arm_roughness_mean)"},
+    "AOStrength": {"default": 1.0, "range": [0.0, 1.0], "group": "2 Surface"},
+    "NormalStrength": {"default": 1.0, "range": [0.0, 2.0], "group": "2 Surface"},
+    "Specular": {"default": 0.5, "range": [0.3, 0.7], "group": "2 Surface", "why": "0.5 = F0 4 %, right for almost every non-metal; leave it unless a measured value says otherwise"},
+    "MacroAmount": {"default": 0.0, "range": [0.0, 0.3], "group": "3 Variation", "why": "large-scale brightness variation that breaks repetition"},
+    "MacroScale_m": {"default": 3.0, "range": [0.5, 20.0], "group": "3 Variation"}
+   },
+   "vectors": {
+    "BaseColor": {"default": [0.5, 0.5, 0.5], "group": "2 Surface", "why": "colour when no BaseColorTex is used; non-metals 0.02-0.85 linear"},
+    "BaseTint": {"default": [1.0, 1.0, 1.0], "group": "2 Surface", "why": "multiplies BaseColorTex"}
+   },
+   "textures": {"BaseColorTex": "BaseColor", "NormalTex": "Normal", "ARMTex": "ARM"},
+   "switches": {"UseBaseColorTex": false, "UseNormalTex": false, "UseARMTex": false}
+  },
+  "tile_grid": {
+   "scalars": {
+    "TileSizeU_cm": {"default": 60.0, "range": [1.0, 300.0], "group": "4 Tiles", "why": "tile size along U (horizontal on walls, X on floors)"},
+    "TileSizeV_cm": {"default": 60.0, "range": [1.0, 300.0], "group": "4 Tiles"},
+    "GroutWidth_mm": {"default": 3.0, "range": [0.0, 15.0], "group": "4 Tiles"},
+    "TileOffsetU_cm": {"default": 0.0, "range": [-300.0, 300.0], "group": "4 Tiles", "why": "setting-out: moves the joints"},
+    "TileOffsetV_cm": {"default": 0.0, "range": [-300.0, 300.0], "group": "4 Tiles"},
+    "TileTintVariation": {"default": 0.03, "range": [0.0, 0.2], "group": "4 Tiles", "why": "per-tile brightness spread, as in real batches"},
+    "GroutRoughness": {"default": 0.9, "range": [0.3, 1.0], "group": "4 Tiles"}
+   },
+   "vectors": {"GroutColor": {"default": [0.35, 0.34, 0.32], "group": "4 Tiles"}},
+   "switches": {"TileGrid": false}
+  },
+  "grain": {"scalars": {"GrainRotate90": {"default": 0.0, "range": [0.0, 1.0], "group": "1 Mapping", "why": "1 = grain along U instead of V"}}},
+  "metallic": {"scalars": {"Metallic": {"default": 1.0, "range": [0.0, 1.0], "group": "2 Surface", "why": "1 for bare metal, 0 for painted or powder-coated metal; avoid in-between values"}}},
+  "glass": {
+   "scalars": {
+    "Opacity": {"default": 0.12, "range": [0.02, 0.6], "group": "Glass"},
+    "Roughness": {"default": 0.02, "range": [0.0, 0.3], "group": "Glass"},
+    "Specular": {"default": 0.5, "range": [0.3, 1.0], "group": "Glass"}
+   },
+   "vectors": {"Tint": {"default": [0.85, 0.92, 0.9], "group": "Glass"}}
+  }
+ },
+ "instances": [
+  {"name": "MI_Plaster_WarmWhite", "parent": "M_Arch_Opaque", "blender": "Warm white plaster", "status": "proposed",
+   "texture_set": "painted_plaster_wall", "target_colour": [0.78, 0.76, 0.72],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "scalars": {"TextureScale_m": 2.0, "Roughness": 0.9, "ARMRoughnessMean": 0.92, "RoughnessContrast": 1.0, "NormalStrength": 0.35, "AOStrength": 0.5, "MacroAmount": 0.04, "MacroScale_m": 3.0},
+   "why": "A-6: smooth cement plaster with white matte paint; a matte paint is about 0.75-0.8 linear albedo and roughness 0.85-0.95"},
+  {"name": "MI_Concrete_Exposed", "parent": "M_Arch_Opaque", "blender": "Concrete", "status": "proposed",
+   "texture_set": "concrete_wall_008", "target_colour": [0.3, 0.29, 0.27],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "scalars": {"TextureScale_m": 2.71, "Roughness": 0.8, "ARMRoughnessMean": 0.74, "RoughnessContrast": 2.0, "NormalStrength": 1.0, "AOStrength": 1.0, "MacroAmount": 0.08, "MacroScale_m": 4.0},
+   "why": "A-3 exposed concrete at the front bay; A-6 polished concrete in the carport may get its own instance in S13"},
+  {"name": "MI_FacadeTile_Proposed", "parent": "M_Arch_Opaque", "blender": "Facade tile - provisional finish", "status": "proposed",
+   "base_colour": [0.42, 0.39, 0.35],
+   "switches": {"TileGrid": true},
+   "scalars": {"Roughness": 0.45, "TileSizeU_cm": 60.0, "TileSizeV_cm": 30.0, "GroutWidth_mm": 3.0, "TileTintVariation": 0.04, "GroutRoughness": 0.9, "MacroAmount": 0.03},
+   "vectors": {"GroutColor": [0.3, 0.29, 0.27]},
+   "why": "A-3: tile selected by the developer (RFI-008). Owner's proposed default 30 x 60 cm, laid long side horizontal (S10)"},
+  {"name": "MI_Roof_Waterproofing", "parent": "M_Arch_Opaque", "blender": "Roof waterproofing", "status": "proposed",
+   "texture_set": "concrete_wall_008", "base_colour": [0.62, 0.62, 0.6],
+   "switches": {"UseNormalTex": true},
+   "scalars": {"TextureScale_m": 2.71, "Roughness": 0.85, "NormalStrength": 0.3, "MacroAmount": 0.06},
+   "why": "a light elastomeric roof coating over concrete; product not specified"},
+  {"name": "MI_Ground_Illustrative", "parent": "M_Arch_Opaque", "blender": "Neutral display ground", "status": "proposed",
+   "base_colour": [0.22, 0.21, 0.19],
+   "scalars": {"Roughness": 0.95, "MacroAmount": 0.1, "MacroScale_m": 6.0},
+   "why": "illustrative site (D012, D017); the ground is not imported yet (S15), so nothing uses this instance in S10"},
+  {"name": "MI_FloorTile_Ceramic", "parent": "M_Arch_Opaque", "blender": "Light limestone floor", "status": "proposed",
+   "base_colour": [0.6, 0.56, 0.5],
+   "switches": {"TileGrid": true},
+   "scalars": {"Roughness": 0.35, "TileSizeU_cm": 60.0, "TileSizeV_cm": 60.0, "GroutWidth_mm": 3.0, "TileTintVariation": 0.03, "GroutRoughness": 0.9, "MacroAmount": 0.02},
+   "vectors": {"GroutColor": [0.42, 0.4, 0.37]},
+   "why": "A-6: ceramic tile over cement bond (RFI-009 for the product). Owner's proposed default 60 x 60 cm (S10)"},
+  {"name": "MI_Worktop_Stone", "parent": "M_Arch_Opaque", "blender": "Pale stone worktop", "status": "proposed",
+   "base_colour": [0.7, 0.68, 0.64],
+   "scalars": {"Roughness": 0.22, "MacroAmount": 0.03, "MacroScale_m": 1.0},
+   "why": "a honed pale quartz or stone; product not specified (RFI-009)"},
+  {"name": "MI_Wood_PaleOak", "parent": "M_Arch_Wood", "blender": "Interior pale oak", "status": "proposed",
+   "texture_set": "oak_veneer_01", "target_colour": [0.52, 0.37, 0.21],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "scalars": {"TextureScale_m": 1.83, "Roughness": 0.5, "ARMRoughnessMean": 0.53, "RoughnessContrast": 0.6, "NormalStrength": 0.6, "AOStrength": 0.5, "GrainRotate90": 0.0},
+   "why": "a satin-lacquered pale oak; the texture's grain runs along V, which is vertical on doors and cabinet fronts"},
+  {"name": "MI_Aluminium_DarkBronze", "parent": "M_Arch_Metal", "blender": "Dark bronze aluminum", "status": "proposed",
+   "base_colour": [0.045, 0.032, 0.022],
+   "scalars": {"Metallic": 0.0, "Roughness": 0.4},
+   "why": "A-6: bronze-painted aluminium frames: a paint, so Metallic 0"},
+  {"name": "MI_Metal_Chrome", "parent": "M_Arch_Metal", "blender": "Fixture | Chrome", "status": "proposed",
+   "base_colour": [0.55, 0.556, 0.554],
+   "scalars": {"Metallic": 1.0, "Roughness": 0.05},
+   "why": "polished chrome: measured F0 about 0.55 linear"},
+  {"name": "MI_Metal_ApplianceDark", "parent": "M_Arch_Metal", "blender": "Appliance dark metal", "status": "proposed",
+   "base_colour": [0.05, 0.05, 0.05],
+   "scalars": {"Metallic": 0.0, "Roughness": 0.4},
+   "why": "dark painted or coated appliance metal (fridge, meter socket, condensers, solar heater); products are N.I.C. staging (D017)"},
+  {"name": "MI_Metal_BrushedChrome", "parent": "M_Arch_Metal", "blender": "Tour | Brushed chrome", "status": "proposed",
+   "base_colour": [0.55, 0.556, 0.554],
+   "scalars": {"Metallic": 1.0, "Roughness": 0.25},
+   "why": "brushed chrome (one v2 tour object, the shower control)"},
+  {"name": "MI_Porcelain_White", "parent": "M_Arch_Ceramic", "blender": "White porcelain", "status": "proposed",
+   "base_colour": [0.8, 0.8, 0.78],
+   "scalars": {"Roughness": 0.06},
+   "why": "glazed vitreous china; the same instance stands in for plastic plates and fittings until S12"},
+  {"name": "MI_Glass_Clear", "parent": "M_Arch_Glass", "blender": "Clear blue-green architectural glass", "status": "proposed",
+   "scalars": {"Opacity": 0.12, "Roughness": 0.02, "Specular": 0.5},
+   "vectors": {"Tint": [0.85, 0.93, 0.92]},
+   "why": "clear float glass with its slight blue-green edge tint; refraction is left out on purpose (thin panes, and Lumen on this Mac)"},
+  {"name": "MI_Water_Still", "parent": "M_Arch_Glass", "blender": "Fixture | Water", "status": "proposed",
+   "scalars": {"Opacity": 0.25, "Roughness": 0.0, "Specular": 0.5},
+   "vectors": {"Tint": [0.9, 0.95, 0.95]},
+   "why": "still water in the WC bowls; F0 2 % in reality, kept at glass's 4 % for simplicity"}
+ ],
+ "lookdev_instances": [
+  {"name": "MI_LookDev_Grey18", "parent": "M_Arch_Opaque", "base_colour": [0.18, 0.18, 0.18],
+   "scalars": {"Roughness": 1.0}, "why": "18 % grey card"},
+  {"name": "MI_LookDev_ChromeBall", "parent": "M_Arch_Metal", "base_colour": [0.9, 0.9, 0.9],
+   "scalars": {"Metallic": 1.0, "Roughness": 0.02}, "why": "near-mirror ball (the range's minimum): shows what the lighting reflects"},
+  {"name": "MI_LookDev_FloorTile", "parent": "MI_FloorTile_Ceramic",
+   "scalars": {"UVToMetres": 6.0}, "why": "the floor tile on L_LookDev's 6 x 6 m floor (the engine plane, 1 m with UVs 0-1, scaled 6 times); same look as MI_FloorTile_Ceramic"}
+ ]
+}

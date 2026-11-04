@@ -1,0 +1,195 @@
+# Look-dev: the house's material system
+
+Written in plan session S10 (2026-11-03). This page is the rulebook for every later realism session (S11–S16): how
+the house's materials are organised, what each setting means, which values are physically sensible, and how to dress
+a room without breaking the update loop. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering),
+D013 (storage), D014 (free/CC0 only), D021 (level layout), D023 (this system).
+
+**Everything here is `proposed`** until the owner approves a look (S11, LOOK-001). Tile sizes stay proposed until
+the products are named (FIN-001, RFI-008, RFI-009).
+
+## The pieces
+
+| Piece | Where | Made by |
+| --- | --- | --- |
+| Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
+| House instances (15, one per Blender material) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
+| Textures | `/Game/House/Textures/PolyHaven/<asset>` | imported by `lookdev_build.py` from the checked downloads |
+| Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
+| Materials on the house | an override on each imported actor's material slot | `scripts/unreal/lookdev_assign.py` |
+
+**The JSON files are the source of truth.** Change a value in `materials.json`, then run `lookdev_build.py`: it
+clears every instance and sets it again from the file. A value changed by hand in the editor is lost at the next
+build. Experiment by hand, then copy the value you like into the file.
+
+## Naming
+
+- Master materials: `M_Arch_<Family>`. Instances: `MI_<Surface>_<Variant>`, for example `MI_Plaster_WarmWhite`.
+  Look-dev helpers: `MI_LookDev_<Name>`, `M_LookDev_<Name>`.
+- Textures: `T_<poly haven id>_<BaseColor | Normal | ARM | HDRI>`.
+- A room-specific variant is a child instance of the house instance: `MI_FloorTile_Ceramic_PrimaryBath`. Give it only
+  the values that differ; it inherits the rest.
+- Actors placed by look-dev scripts carry a label prefix (`LookDev `), so a re-run can find and replace them.
+
+## Master materials
+
+| Master | For | Notes |
+| --- | --- | --- |
+| `M_Arch_Opaque` | plaster, concrete, stone, tile, roofing, ground | photo texture or flat colour; optional procedural tile grid |
+| `M_Arch_Wood` | doors, cabinets, vanities | as Opaque without tiles, plus `GrainRotate90` |
+| `M_Arch_Metal` | bare metal and painted metal | adds `Metallic` |
+| `M_Arch_Ceramic` | sanitary ware, plates, fittings | as Opaque without tiles; glossy defaults come from the instance |
+| `M_Arch_Glass` | window and door glass, shower screens, still water | thin translucent, no refraction, lit per pixel; never on Nanite meshes. `apply_mesh_rules.py` finds those meshes by slot name, so a glass-master instance's Blender material must contain the word "glass" or "water" (and no other may); `test_lookdev_data.py` checks this |
+
+The plan named the last three masters `M_Metal`, `M_Wood` and `M_Ceramic`; they follow `exports/material-map.json`'s
+names instead. The map's `M_Arch_Water` family is an instance of the glass master (`MI_Water_Still`).
+
+The masters use Unreal's classic inputs. With Substrate on (UNREAL_PROJECT.md), UE 5.8 converts them to Substrate
+when it compiles; no Substrate nodes are needed. The graphs use stock nodes only: Unreal's Python cannot give a Custom
+(HLSL) node its inputs.
+
+## Settings and sensible ranges
+
+Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is linear 0.216).
+
+**Mapping**
+
+| Setting | Default | Range | Meaning |
+| --- | --- | --- | --- |
+| `UVToMetres` | 1 | 0.01–100 | metres per UV unit. House meshes have 1 UV unit = 1 m (S07a world box projection), so leave it at 1 there. On an engine shape scaled by S, use S |
+| `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs |
+| `TextureScale_m` | 2 | 0.1–10 | real size of one texture repeat. A texture set fills in its own size (`covers_m`) |
+| `GrainRotate90` (wood) | 0 | 0 or 1 | 1 turns the grain from V (vertical on doors) to U |
+
+**Surface**
+
+| Setting | Default | Range | Physically sensible |
+| --- | --- | --- | --- |
+| `BaseColor` | 0.5 grey | 0.02–0.9 for non-metals | charcoal 0.04, concrete 0.25–0.35, white paint 0.75–0.85, fresh snow 0.9 |
+| `BaseTint` | white | — | multiplies a photo texture. The build sets it to the target colour divided by the texture's average |
+| `Roughness` | 0.6 | 0.02–1 | polished stone or chrome 0.02–0.1, glazed tile 0.2–0.4, satin paint or lacquer 0.4–0.6, matte paint 0.85–0.95 |
+| `RoughnessContrast` / `ARMRoughnessMean` | 1 / 0.5 | 0–3 / 0–1 | with an ARM texture, roughness = `Roughness` + (texture − mean) × contrast |
+| `AOStrength` | 1 | 0–1 | how much of the texture's baked occlusion shows; Lumen adds its own, so 0.5 is often enough |
+| `NormalStrength` | 1 | 0–2 | painted plaster 0.2–0.4, wood 0.5–0.8, raw concrete 1 |
+| `Specular` | 0.5 | 0.3–0.7 | 0.5 is right for almost every non-metal (4 % reflectance); leave it |
+| `Metallic` (metal) | 1 | 0 or 1 | 1 for bare metal (chrome, steel), 0 for painted or powder-coated metal. Avoid in-between values |
+
+**Variation and tiles**
+
+| Setting | Default | Range | Meaning |
+| --- | --- | --- | --- |
+| `MacroAmount` / `MacroScale_m` | 0 / 3 | 0–0.3 / 0.5–20 | large, soft brightness variation that hides repetition |
+| `TileGrid` (switch) | off | — | draws a tile grid over the colour (Opaque only) |
+| `TileSizeU_cm`, `TileSizeV_cm` | 60, 60 | 1–300 | tile size. U is horizontal on walls and X on floors |
+| `GroutWidth_mm` | 3 | 0–15 | joint width |
+| `TileOffsetU_cm`, `TileOffsetV_cm` | 0 | ±300 | setting-out: moves the joints, for example to start a full tile at a doorway |
+| `TileTintVariation` | 0.03 | 0–0.2 | per-tile brightness spread, as in a real batch |
+| `GroutColor`, `GroutRoughness` | warm grey, 0.9 | — | |
+
+**Glass**
+
+| Setting | Default | Range | Meaning |
+| --- | --- | --- | --- |
+| `Tint` | pale blue-green | — | the glass colour seen through it |
+| `Opacity` | 0.12 | 0.02–0.6 | clear glass 0.08–0.15; the higher, the more reflective and tinted it reads |
+| `Roughness` | 0.02 | 0–0.3 | frosted glass 0.2–0.3 |
+| `Specular` | 0.5 | 0.3–1 | |
+
+`scripts/test_lookdev_data.py` checks every instance against these ranges in CI.
+
+## The instances (all `proposed`)
+
+| Instance | Blender material | Look | Main values |
+| --- | --- | --- | --- |
+| `MI_Plaster_WarmWhite` | Warm white plaster | white matte paint over smooth plaster (A-6) | Poly Haven Painted Plaster Wall, colour 0.78/0.76/0.72, roughness 0.9 |
+| `MI_Concrete_Exposed` | Concrete | exposed concrete (A-3) | Concrete Wall 008, 0.30/0.29/0.27, roughness 0.8 |
+| `MI_FacadeTile_Proposed` | Facade tile – provisional finish | 30 × 60 cm tile, long side horizontal (owner's proposed default, RFI-008) | warm grey 0.42/0.39/0.35, roughness 0.45 |
+| `MI_Roof_Waterproofing` | Roof waterproofing | light elastomeric coating | 0.62 grey, roughness 0.85 |
+| `MI_Ground_Illustrative` | Neutral display ground | illustrative ground (D012); not used until S15 | 0.22, roughness 0.95 |
+| `MI_FloorTile_Ceramic` | Light limestone floor | 60 × 60 cm ceramic tile (owner's proposed default, RFI-009) | 0.60/0.56/0.50, roughness 0.35, 3 mm joints |
+| `MI_Worktop_Stone` | Pale stone worktop | honed pale stone (RFI-009) | 0.70, roughness 0.22 |
+| `MI_Wood_PaleOak` | Interior pale oak | satin pale oak | Oak Veneer 01, 0.52/0.37/0.21, roughness 0.5 |
+| `MI_Aluminium_DarkBronze` | Dark bronze aluminum | bronze-painted aluminium frames (A-6) | Metallic 0, 0.045/0.032/0.022, roughness 0.4 |
+| `MI_Metal_Chrome` | Fixture \| Chrome | polished chrome | Metallic 1, 0.55, roughness 0.05 |
+| `MI_Metal_ApplianceDark` | Appliance dark metal | dark painted appliance metal (staging, D017) | Metallic 0, 0.05, roughness 0.4 |
+| `MI_Metal_BrushedChrome` | Tour \| Brushed chrome | brushed chrome | Metallic 1, roughness 0.25 |
+| `MI_Porcelain_White` | White porcelain | glazed vitreous china | 0.80, roughness 0.06 |
+| `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
+| `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
+
+The reasons for each value are in `materials.json` (`why`).
+
+## Textures
+
+- **Only registered, checked files.** Every texture needs a row in [ASSET_SOURCES.md](ASSET_SOURCES.md) and a pass
+  through [TOOLING_SECURITY.md](TOOLING_SECURITY.md) before use, and the owner's approval for the download.
+  `lookdev_build.py` refuses any file whose SHA-256 is not in the download record
+  (`evidence/lookdev/2026-11-03-s10-texture-downloads.json`).
+- **Size:** 2K by default on this 16 GB Mac. Go to 4K only for a surface seen close up in a shot, and record it.
+- **Maps:** colour (sRGB), normal (DirectX, as Poly Haven's `nor_dx`; never flip green), ARM (linear; R = ambient
+  occlusion, G = roughness, B = metallic).
+- **Not in Git** (D013): the downloads stay in `~/Tools/quarantine/<date>-<source>/`; the imported copies travel in
+  the Unreal archives.
+- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (Poly Haven's stated real size),
+  its `linear_mean` and its `arm_roughness_mean`. Measure those two on a 256 px copy (linear = sRGB decoded); the S10
+  session record shows how.
+
+## How to dress a room
+
+1. Decide the look in `L_LookDev` first: put the instance on a swatch, check it against the 1 m cube, the grey card and
+   the chrome ball.
+2. If only that room differs, make a child instance (`MI_<Surface>_<Variant>_<Room>`) in `materials.json`'s `instances`
+   list, with `parent` set to the house instance and **no** `blender` name (a `blender` name means "the house instance
+   for that material"). Then point
+   that room's actors at it. Extend `lookdev_assign.py` with a per-object override list rather than hand-assigning,
+   so a re-run keeps it.
+3. Never move, scale or edit an imported actor or mesh. Geometry changes go to Blender through
+   [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md).
+4. After every reimport, run `lookdev_assign.py --apply`, then `--check`. A Blender rename brings a new actor
+   without its override.
+5. Run `verify_house.py`: materials must not move geometry.
+6. Label what you show: finishes `proposed` until approved, furniture `staging`.
+
+## Checking scale and response (`L_LookDev`)
+
+- The floor is a 6 × 6 m engine plane in `MI_LookDev_FloorTile` (the floor tile with `UVToMetres` 6). Its joints fall
+  every 60 cm from the centre, so the 1 m cube, standing from x 0 to 100 cm, has one edge on a joint and spans 1⅔
+  tiles. A top view must show that.
+- The sample wall holds one 1 m engine cube per house instance. Engine cubes have UVs 0–1 per face, the same
+  1 UV unit = 1 m as the house.
+- The sky is the approved HDRI: a sky light uses it, and a large unlit sphere shows it. The exposure is manual, so
+  compare materials under the same light. Change it in `views.json` (`exposure.bias`).
+
+## Performance and what this Mac can do
+
+Baseline (S10, 2026-11-04), measured with `lookdev_fps.py`:
+
+- **Settings:** Play in a new editor window asked for at 1920 × 1080, which Unreal reported as 1920 × 956 (probably cut to fit the screen; the size is read in Unreal's interface units), Epic scalability, software Lumen, TSR.
+- **Timing:** 3 s warm-up, then every frame for 5 s.
+
+| Spot (`views.json`) | Mean fps | Slowest 5 % of frames |
+| --- | --- | --- |
+| House, front, street view | 31.4 | 40.0 ms |
+| House, front, raised three-quarter | 33.6 | 37.4 ms |
+| House, ground floor, living toward kitchen | 30.8 | 40.3 ms |
+| House, upper floor, hall | 36.3 | 35.1 ms |
+| `L_LookDev`, sample wall | 60.2 | 20.4 ms |
+
+- `L_LookDev`'s median was 61.9 fps, which is probably the editor's frame-rate smoothing limit (62 fps by default; `t.MaxFPS` was 0), so the room likely has headroom.
+- Frame times include the editor's own drawing.
+- At 1280 × 730 the house ran 34.4–41.1 fps.
+
+To measure, run `py "<repo>/scripts/unreal/lookdev_fps.py" --setup` once per editor session. It sets Play's new-window size to 1920 × 1080; the setting lasts at least for the editor session, and is undone by hand under Play → Advanced Settings → New Window Size. Then open the level, run `--spots house` (or `--spots lookdev`) and click Play within 2 minutes. Measure again after any change that could cost frame time: new textures above 2K, translucency, lights or Lumen settings. Compare like with like (same window size and scalability).
+
+| Expect | Limits on an M4 Mac mini with 16 GB (D008) |
+| --- | --- |
+| Convincing daylight interiors with soft bounce light (software Lumen) | No Path Tracer: it is Windows-only |
+| Good stills, and a video rendered offline with higher-quality settings than live play | Mirrors and glossy floors reflect softly and roughly; glass shows weak reflections |
+| A walkthrough that plays smoothly at modest settings | 16 GB of memory limits textures (2K, a few 4K close-ups); some shimmer or ghosting in motion, tuned in S14 |
+
+## Open questions carried forward
+
+- The imported normals' warnings (IMPORT-002) need a look in the Normals view with real materials.
+- Tile setting-out (where the first full tile starts) is S11's call, room by room.
+- The concrete in the carport may need its own polished instance (A-6) in S13.

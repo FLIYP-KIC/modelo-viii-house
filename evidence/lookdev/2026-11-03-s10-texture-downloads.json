@@ -1,0 +1,148 @@
+{
+ "session": "S10 (2026-11-03)",
+ "source": "Poly Haven public API (api.polyhaven.com/files/<id>), 2K files",
+ "licence": "CC0 1.0",
+ "owner_approval": "2026-11-03, in the S10 session: the four assets as listed in ASSET_SOURCES.md",
+ "quarantine_folder": "~/Tools/quarantine/2026-11-03-s10-polyhaven/",
+ "files": [
+  {
+   "asset": "painted_plaster_wall",
+   "map": "Diffuse",
+   "file": "painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+   "bytes": 3132937,
+   "expected_bytes": 3132937,
+   "md5": "32f4f4e5ded7d20e55e337004d0d9691",
+   "expected_md5": "32f4f4e5ded7d20e55e337004d0d9691",
+   "md5_match": true,
+   "sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be"
+  },
+  {
+   "asset": "painted_plaster_wall",
+   "map": "nor_dx",
+   "file": "painted_plaster_wall/painted_plaster_wall_nor_dx_2k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_nor_dx_2k.png",
+   "bytes": 22789119,
+   "expected_bytes": 22789119,
+   "md5": "8d007431481ffbff0e0d86684eb66e11",
+   "expected_md5": "8d007431481ffbff0e0d86684eb66e11",
+   "md5_match": true,
+   "sha256": "148d654923ae5a5c4f9c248fabc74e06898578e583b5671d6ffb4ee159b897fd"
+  },
+  {
+   "asset": "painted_plaster_wall",
+   "map": "arm",
+   "file": "painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+   "bytes": 2159906,
+   "expected_bytes": 2159906,
+   "md5": "b66f912016257faa7e71a1530e387545",
+   "expected_md5": "b66f912016257faa7e71a1530e387545",
+   "md5_match": true,
+   "sha256": "8d6a2e391e87130aabb1dc6fea23e6ebcc80aca6559a0aa82e57b75729055be5"
+  },
+  {
+   "asset": "concrete_wall_008",
+   "map": "Diffuse",
+   "file": "concrete_wall_008/concrete_wall_008_diff_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_diff_2k.jpg",
+   "bytes": 2666189,
+   "expected_bytes": 2666189,
+   "md5": "9e834dad5c07a3ba452a2ad0f1454c9f",
+   "expected_md5": "9e834dad5c07a3ba452a2ad0f1454c9f",
+   "md5_match": true,
+   "sha256": "a3eb7b24c5cf6f113ec9b3be8ab1715360ef3cbf4b1699979414e44341f54846"
+  },
+  {
+   "asset": "concrete_wall_008",
+   "map": "nor_dx",
+   "file": "concrete_wall_008/concrete_wall_008_nor_dx_2k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_wall_008/concrete_wall_008_nor_dx_2k.png",
+   "bytes": 14168235,
+   "expected_bytes": 14168235,
+   "md5": "4684cbfbcb8e0209651cedd2fb947794",
+   "expected_md5": "4684cbfbcb8e0209651cedd2fb947794",
+   "md5_match": true,
+   "sha256": "137d69eeddfbab832bfa7250899d89d7d2a90ab81080181fadb26786d11f5469"
+  },
+  {
+   "asset": "concrete_wall_008",
+   "map": "arm",
+   "file": "concrete_wall_008/concrete_wall_008_arm_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_arm_2k.jpg",
+   "bytes": 2585631,
+   "expected_bytes": 2585631,
+   "md5": "b2f992f83c82627c5e4a05ac0caff50d",
+   "expected_md5": "b2f992f83c82627c5e4a05ac0caff50d",
+   "md5_match": true,
+   "sha256": "98e5e8f447e2ce92bb0349cb0c8265ca0b67c6fe6f6a1be31c4be8e986aa47c7"
+  },
+  {
+   "asset": "oak_veneer_01",
+   "map": "Diffuse",
+   "file": "oak_veneer_01/oak_veneer_01_diff_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_diff_2k.jpg",
+   "bytes": 2831117,
+   "expected_bytes": 2831117,
+   "md5": "0ad13b8daf8dc00318a437f56e54c484",
+   "expected_md5": "0ad13b8daf8dc00318a437f56e54c484",
+   "md5_match": true,
+   "sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4"
+  },
+  {
+   "asset": "oak_veneer_01",
+   "map": "nor_dx",
+   "file": "oak_veneer_01/oak_veneer_01_nor_dx_2k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/oak_veneer_01/oak_veneer_01_nor_dx_2k.png",
+   "bytes": 20978969,
+   "expected_bytes": 20978969,
+   "md5": "f56e6efab5a891f4136eb33b7b306967",
+   "expected_md5": "f56e6efab5a891f4136eb33b7b306967",
+   "md5_match": true,
+   "sha256": "25e7eb16aaa9739ea7ee0becb6d342d52526c2a3e121029bb350db3a91596d59"
+  },
+  {
+   "asset": "oak_veneer_01",
+   "map": "arm",
+   "file": "oak_veneer_01/oak_veneer_01_arm_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_arm_2k.jpg",
+   "bytes": 4469311,
+   "expected_bytes": 4469311,
+   "md5": "e7f6ef48ffdc1b41aeff9bc6cb170532",
+   "expected_md5": "e7f6ef48ffdc1b41aeff9bc6cb170532",
+   "md5_match": true,
+   "sha256": "c1a3453f517fe566ca01f431c72b0ab29120ffce33922f88f3b1100a720b17ce"
+  },
+  {
+   "asset": "kloofendal_48d_partly_cloudy_puresky",
+   "map": "hdri",
+   "file": "kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+   "bytes": 5451493,
+   "expected_bytes": 5451493,
+   "md5": "2eba3a4d7eeb23cbfbeca364c97e7980",
+   "expected_md5": "2eba3a4d7eeb23cbfbeca364c97e7980",
+   "md5_match": true,
+   "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+  }
+ ],
+ "all_md5_match": true,
+ "total_bytes": 81232907,
+ "scan": {
+  "tool": "python3 -I scripts/scan_quarantine.py <folder>",
+  "summary": {
+   "executables": 0,
+   "scripts": 0,
+   "binaries": 10,
+   "links_outside": 0,
+   "files_with_hidden_unicode": 0,
+   "files_with_instruction_phrases": 0,
+   "files_with_risky_calls": 0,
+   "files_with_encoded_blobs": 0,
+   "files_with_urls": 0
+  },
+  "result": "the 10 'binaries' are the image files themselves (JPEG, 16-bit PNG, Radiance HDR, confirmed with file(1)); nothing else flagged"
+ },
+ "in_git": false,
+ "note": "The image files are not committed (D013). The imported copies travel in the Unreal archives."
+}

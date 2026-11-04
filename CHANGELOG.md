@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-11-04 — plan S10: the look-dev foundation
+
+- **Material system (D023):** `unreal/lookdev/materials.json` defines five master materials, 15 house instances and 3 look-dev helpers, with every parameter's default and sensible range.
+  - `scripts/unreal/lookdev_build.py` builds them from stock nodes (`lookdev_graph.py`) and reads every value back. The parameters are mapping in metres, tint, roughness, normal, ambient occlusion, a procedural tile grid, macro variation, wood grain, metal and thin glass.
+  - The rulebook is the new `docs/LOOKDEV.md`.
+- **Textures:** four Poly Haven CC0 sets at 2K, approved by the owner, MD5-checked and scanned (ASSET_SOURCES.md, TOOLING_SECURITY.md):
+  - painted plaster, Concrete Wall 008 and Oak Veneer 01;
+  - the Kloofendal partly cloudy sky HDRI.
+
+  Not in Git (D013). The tiles are procedural at the owner's sizes: floor 60 × 60 cm, facade 30 × 60 cm, both `proposed`.
+- **On the house:** `scripts/unreal/lookdev_assign.py` puts an instance on every imported actor's material slot as an override (628 of 629; the 1 m cube is the exception). It can also check them or take them off. The check stayed 19/19.
+- **Review level:** `scripts/unreal/lookdev_level.py` builds `L_LookDev`, with an HDRI sky, manual exposure, a tiled floor, a sample wall, a 1 m cube, a grey card and a chrome ball.
+- **Frame rates:** `scripts/unreal/lookdev_fps.py` measures fixed spots during Play. The house runs at 30.8–36.3 fps at 1920 × 956, and `L_LookDev` at 60 fps, probably the editor's frame-rate limit.
+- **Mesh rules:** `apply_mesh_rules.py` treats slots named "glass" or "water" (whole words) as translucent and sets Nanite both ways. The three WC water surfaces lost Nanite, and a false match on the roof's "waterproofing" slot was caught and reversed.
+- **Tests:** `scripts/test_lookdev_data.py` (8 tests, in CI) checks the material data against the map, the ranges and the texture record. `scripts/unreal/s10_mesh_material_test.py` showed a mesh-asset material surviving a no-change reimport.
+- **Backup:** `ModelVIII-20261104T152614Z.zip` (milestone, start of phase 3).
+
 ## 2026-11-03 — plan S09: the update loop, and the glass garage door
 
 - **Garage door (D022):** `build_v3.py` gained `fix_garage_door`, a glass sectional door with four sections of six lites in a bronze frame, filling the modelled carport opening between the front columns, 19'-0" × 8'-0" (provisional, RFI-014). The master stages were rebuilt; the audits are unchanged. In Unreal, group 04 was reimported with the door.

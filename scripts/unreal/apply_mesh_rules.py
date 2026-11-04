@@ -10,8 +10,10 @@ Rules:
 - every static mesh under --content: exact-shape collision ("Use Complex Collision As Simple"), so walls and
   floors block and door openings stay open. Interchange's import gave these meshes no simple collision at all
   (S07b, S03); its fallback option builds convex hulls, which would fill door and window openings;
-- meshes with a translucent material (blend mode translucent, additive or modulate; or a slot named for glass or
-  water if the blend mode cannot be read): Nanite off, because Nanite does not render translucent materials;
+- meshes with a translucent material (blend mode translucent, additive or modulate) or a slot named for glass or
+  water (since S10: the look-dev glass instance goes on those slots as an actor override): Nanite off, because Nanite
+  does not render translucent materials; every other mesh: Nanite on (UNREAL_PROJECT.md). Since S10 the rule works
+  both ways, so a mesh wrongly switched off is switched back on;
 - meshes named "... door leaf": collision off by default, because the model's doors are closed (D019,
   provisional). This is set on the mesh, not the actor: imported actors use their mesh's default collision
   (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03). The same door's
@@ -29,12 +31,13 @@ import argparse
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 import sys
 
 import unreal
 
 REPO = Path(__file__).resolve().parents[2]
-TRANSLUCENT_WORDS = ("glass", "water")
+TRANSLUCENT_WORDS = re.compile(r"(?<![a-z])(glass|water)(?![a-z])")  # whole words: not "Roof_waterproofing" (S10)
 DOOR_LEAF = "door_leaf"
 HANDLE = "handle"
 meshes_sub = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
@@ -71,12 +74,14 @@ def translucent_blend(material):
 
 
 def is_translucent(mesh):
+    """A slot named for glass or water counts even when its imported material is opaque: S10's look-dev overrides put
+    the translucent glass instance on those slots (actor overrides do not change the mesh's own material), and the
+    three WC water surfaces kept Nanite until then because their imported material was opaque."""
     for slot in mesh.get_editor_property("static_materials"):
+        if TRANSLUCENT_WORDS.search(str(slot.get_editor_property("material_slot_name")).lower()):
+            return True
         material = slot.get_editor_property("material_interface")
-        blend = translucent_blend(material) if material else None
-        if blend is None:
-            blend = any(word in str(slot.get_editor_property("material_slot_name")).lower() for word in TRANSLUCENT_WORDS)
-        if blend:
+        if material and translucent_blend(material):
             return True
     return False
 
@@ -97,6 +102,8 @@ def breaks(row):
         problems.append("collision not complex-as-simple")
     if row["translucent"] and row["nanite"]:
         problems.append("translucent with Nanite on")
+    if not row["translucent"] and not row["nanite"]:
+        problems.append("opaque with Nanite off")
     if row["no_collision_by_rule"] and row["default_collision"] != "NO_COLLISION":
         problems.append("door leaf or its handle with collision")
     return problems
@@ -118,10 +125,11 @@ def apply_rules(mesh, wants_no_collision):
             body.set_editor_property("default_instance", instance)
             applied.append("no_collision")
     nanite = meshes_sub.get_nanite_settings(mesh)
-    if is_translucent(mesh) and nanite.get_editor_property("enabled"):
-        nanite.set_editor_property("enabled", False)
+    wants_nanite = not is_translucent(mesh)
+    if nanite.get_editor_property("enabled") != wants_nanite:
+        nanite.set_editor_property("enabled", wants_nanite)
         meshes_sub.set_nanite_settings(mesh, nanite, True)
-        applied.append("nanite_off")
+        applied.append("nanite_on" if wants_nanite else "nanite_off")
     if applied:
         assets_lib.save_loaded_asset(mesh)
     return applied
