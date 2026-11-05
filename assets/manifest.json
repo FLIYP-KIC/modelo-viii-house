@@ -203,9 +203,19 @@
       "sha256": "b9113f6d427bc70ced3a5be414f4b21b22be7f5b1dd256ee54947e350e5d2fe5"
     },
     {
+      "path": "evidence/drawing-crops/A5-elevation-4-hi.png",
+      "bytes": 41461,
+      "sha256": "098464dc712b0ff53f72f20269028ed5612248620469aa1f3f73429d16148944"
+    },
+    {
       "path": "evidence/drawing-crops/A5-full.png",
       "bytes": 138025,
       "sha256": "769a0b9b6bca2591642d1eb277d3b495d54758d365e29e4d1ffb4f0fc75dd201"
+    },
+    {
+      "path": "evidence/drawing-crops/A5-kitchen-plan-hi.png",
+      "bytes": 46098,
+      "sha256": "da5d51823146a0dbb7306c2c8cd8ab18309dfb9996cd465857a3fd28aa9a7fc7"
     },
     {
       "path": "evidence/drawing-crops/A5-laundry.png",
@@ -511,6 +521,26 @@
       "path": "evidence/unreal/2026-11-04-stairs/editor-log-summary.txt",
       "bytes": 1394,
       "sha256": "56df812dc525885489f021fce03a9d4266bef3a58ee4260b288f3ad38adb275d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-05-s11/1-step1-editor-settings.txt",
+      "bytes": 1081,
+      "sha256": "980abd2a56025726f728814e90c1d1c8f098fdc75ccec57213a0b1e15e8274fd"
+    },
+    {
+      "path": "evidence/unreal/2026-11-05-s11/1-step1-views-lit.jpg",
+      "bytes": 323421,
+      "sha256": "094e80c74d5b27459977728c38fd0370cd3524da6b26abc8bdb4b88121703fbb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-05-s11/1-step1-views-normal.jpg",
+      "bytes": 198841,
+      "sha256": "c12a010f985e6d9db0b72028c7815dd49ae1a4f44f0983cb8577693989b04527"
+    },
+    {
+      "path": "evidence/unreal/2026-11-05-s11/1-step1-views.json",
+      "bytes": 2511,
+      "sha256": "51b09ab7536de180b942b13b735fe7adfe5570548b7c5ef35ee37ebbda4f0537"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
@@ -1019,8 +1049,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 1727,
-      "sha256": "dd84559eb30fd3f719cf74ec7a5fda5ef413191819789395009c39d91953bcac"
+      "bytes": 2670,
+      "sha256": "51ffb063ebe6680f893a21c082daf7a4a35d11ee5537b592464c30333a980a24"
     }
   ]
 }

@@ -72,15 +72,16 @@ Rules for every session in this phase:
 
 **Tasks:**
 
-1. Find what the area lacks in detail. Geometry details such as cabinet doors and gaps, worktop thickness, skirting and trim are modelled **in Blender** (a new revision) and reimported, following the runbook.
+1. Find what the area lacks in detail, and inspect the Normals view with the real materials (IMPORT-002; `scripts/unreal/s11_views.py`). Geometry details such as cabinet doors and gaps, worktop thickness, skirting and trim are modelled **in Blender** (a new revision) and reimported, following the runbook, together with any drawing errors found there (S11: F-27…F-29).
 2. Apply the final materials, tuning the instances only. Add decals or vertex variation where surfaces read as too clean.
-3. Light the area: sun/sky plus the E-sheet fixtures in this area, using physically based intensities. Set the exposure by hand.
-4. Produce for owner review:
+3. Stage the area lightly (D025): a few `staging` pieces (sofa, tables, chairs, rug, plants, worktop items) in a staging sub-level, after the owner approves the list and each download.
+4. Light the area: sun/sky plus the E-sheet fixtures in this area, using physically based intensities. Set the exposure by hand, with the staging in place.
+5. Produce for owner review:
    - a daytime wide still;
    - a close surface still (worktop or floor);
    - a 10–15 s moving-camera test.
    Use 1080p, rendered with Movie Render Queue.
-5. Run the review checklist and record the results. Present to the owner and record the decision and requested changes.
+6. Run the review checklist and record the results. Present to the owner and record the decision and requested changes.
 
 **Outputs:** stills and the clip (stored per STORE-001), checklist results, the owner decision in DECISIONS.md, LOOKDEV.md updated with the approved treatment.
 
@@ -230,7 +231,7 @@ Rules for every session in this phase:
 
 **Depends on:** S12. **Owner gate:** staging approval.
 
-**Context brief:** the existing tour .blend has provisional virtual staging that is not in the master. Furniture is staging, not architecture: it lives only in Unreal, under `/Game/House/Staging`, in its own sub-level.
+**Context brief:** the existing tour .blend has provisional virtual staging that is not in the master. Furniture is staging, not architecture: it lives only in Unreal, under `/Game/House/Staging`, in its own sub-level. S11 already placed a few pieces in the living, dining and kitchen (D025); keep or replace them.
 
 **Tasks:**
 

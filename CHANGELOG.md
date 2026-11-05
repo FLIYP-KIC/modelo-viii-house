@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-05 — plan S11 started: the living/kitchen reference room (LOOK-001), step 1
+
+- **Plan:** the owner chose to put a few `staging` pieces in the living, dining and kitchen during S11, before the light, and to leave the whole-house furnishing in S16 (D025; phase-3-realism.md and the plan log updated).
+- **Inspection pictures:** new `scripts/unreal/s11_views.py` (read-only) takes HighResShot pictures from six new `s11` spots in `unreal/lookdev/views.json`, in Lit and World Normal, and puts the viewport and the editor's background preference back afterwards. `scripts/test_lookdev_data.py` checks the spots' ids and positions.
+- **IMPORT-002:** no visible shading fault in the area's Normals view (`evidence/unreal/2026-11-05-s11/`); tangent bases are not shown directly.
+- **Findings (ACCURACY_FINDINGS.md, S11 review):** F-27 the island cabinet fills the whole 3'-4" top, where A-5 draws about 2'-0" with a seating overhang (provisional reading); F-28 the ceilings are bare concrete, where A-6 specifies plaster with white matte paint; F-29 no 3" tile base. Fixes are proposed for step 2 (the Blender half of plan task 1), pending the owner's approval.
+- **Unreal:** nothing changed or saved, so no backup was needed.
+
 ## 2026-11-04 — stair corrections from the owner's walkthrough (D024)
 
 - **Findings:** the owner saw something standing on the stair landing and an opening at the top of the second flight. Checked against A-1 and A-7, both were v2 errors, and a third was found: no guard between the flights (ACCURACY_FINDINGS.md, stair review).

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "purpose": "Plan S10: the look-dev level's layout and the fixed camera spots used for frame-rate measurements (scripts/unreal/lookdev_level.py, lookdev_fps.py). Unreal centimetres; rotations in degrees (pitch, yaw, roll). The house occupies x 0 to 767, y 0 to -1598 (Blender Y negated), ground floor at z 0, upper floor at 259.08.",
+ "purpose": "Plan S10: the look-dev level's layout and the fixed camera spots used for frame-rate measurements (scripts/unreal/lookdev_level.py, lookdev_fps.py), and plan S11's inspection spots in the living, dining and kitchen (scripts/unreal/s11_views.py; \"id\" names the pictures). Unreal centimetres; rotations in degrees (pitch, yaw, roll). The house occupies x 0 to 767, y 0 to -1598 (Blender Y negated), ground floor at z 0, upper floor at 259.08.",
  "lookdev": {
   "level": "/Game/House/Maps/L_LookDev",
   "label_prefix": "LookDev ",
@@ -22,6 +22,14 @@
    {"name": "front, raised three-quarter", "location": [1300, 1100, 700], "rotation": [-22, -130, 0]},
    {"name": "ground floor, living toward kitchen", "location": [180, -1480, 160], "rotation": [-5, 90, 0]},
    {"name": "upper floor, hall", "location": [383, -800, 419], "rotation": [-5, -90, 0]}
+  ],
+  "s11": [
+   {"id": "kitchen-wide", "name": "kitchen, wide from the family room", "location": [560, -1480, 160], "rotation": [-12, 90, 0]},
+   {"id": "kitchen-island", "name": "kitchen, island and worktop close", "location": [510, -1220, 150], "rotation": [-25, 90, 0]},
+   {"id": "kitchen-sink-wall", "name": "kitchen, sink wall from the aisle", "location": [640, -1100, 155], "rotation": [-10, 112, 0]},
+   {"id": "kitchen-from-living", "name": "kitchen, from the living room", "location": [130, -1080, 155], "rotation": [-8, 0, 0]},
+   {"id": "living-to-dining", "name": "living room, toward the dining and family rooms", "location": [150, -690, 160], "rotation": [-5, -75, 0]},
+   {"id": "dining-wall-base", "name": "dining room, wall base and floor", "location": [240, -1460, 90], "rotation": [-20, 180, 0]}
   ]
  }
 }

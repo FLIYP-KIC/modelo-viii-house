@@ -1,0 +1,262 @@
+"""Take plan S11's inspection pictures of the living, dining and kitchen (step 1; backlog IMPORT-002). Run inside the
+Unreal Editor (Output Log, Cmd box):
+
+    py "<repo>/scripts/unreal/s11_views.py" [--spots s11] [--modes lit normal] [--size 1920 1080] [--warmup 5]
+                                            [--first-warmup 10]
+
+If another level is open and has no unsaved changes, L_House is opened first and stays open. For each spot in
+unreal/lookdev/views.json ("spots" -> "s11") the level viewport camera moves there and the editor takes one screenshot
+(HighResShot) per mode: "lit", the normal lit view, and "normal", Buffer Visualization -> World Normal, the view
+IMPORT-002 asks for. After each move it waits --warmup seconds so Lumen, auto exposure and texture streaming settle;
+the first spot waits --first-warmup seconds, for the level's streaming and shaders (if the first lit picture still
+shows grey materials, run it again). Pictures go to work/s11-views-<UTC>/<id>-<mode>.png and a report to
+work/s11-views-<spots>-<UTC>.json; work/ is not in Git, so copy what is kept into evidence/.
+
+Nothing in the levels is changed or saved. Needs the editor's default single viewport with Realtime on (the default;
+the script does not switch it: EditorSetViewportRealtime raises an ensure when there is no override to clear). The
+engine's view-mode calls set every pane of the level editor, so in a four-pane layout every pane comes back in the
+perspective pane's mode. For the run the viewport shows game view (no editor icons), and the editor preference "Use Less
+CPU when in Background" (bThrottleCPUWhenNotForeground) is turned off in memory, because with it on the editor stops
+all viewport drawing whenever it is not the front app (EditorEngine.cpp), so no picture is taken. Unreal may then sit
+behind other windows, but keep part of its window visible and do not minimize it: macOS may stop drawing a window that
+is fully covered. Afterwards the camera, view mode, game view and that preference are put back
+(the preference is never saved to the config file); a Buffer Visualization view other than World Normal comes back as
+Lit, because Python cannot read which buffer was shown.
+"""
+
+import argparse
+from datetime import datetime, timezone
+import importlib.util
+import json
+from pathlib import Path
+import re
+import sys
+
+import unreal
+
+HOUSE_LEVEL = "/Game/House/Maps/L_House"
+MODES = {"lit": None, "normal": "WorldNormal"}  # None: the Lit view mode; otherwise a Buffer Visualization name
+VIEW_MODES = ("VMI_LIT", "VMI_VISUALIZE_BUFFER", "VMI_UNKNOWN")  # unreal.ViewModeIndex members the script uses
+SPOT_ID = re.compile(r"^[a-z0-9-]+$")
+MODE_SWITCH_S = 1.5  # same spot, another mode: only the view mode changes
+SAVE_STABLE_S = 0.5  # the picture's size must stay the same this long: it is written on a worker thread
+SAVE_TIMEOUT_S = 20.0
+PERFORMANCE_SETTINGS = "/Script/UnrealEd.EditorPerformanceSettings"
+THROTTLE = "bThrottleCPUWhenNotForeground"  # C++ name: the class is not exposed to Python by name (as in lookdev_fps)
+editor_sub = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
+levels_sub = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+_running = []  # keeps the active run alive between ticks; one at a time
+
+
+def load_common():
+    path = Path(__file__).with_name("house_unreal.py")
+    spec = importlib.util.spec_from_file_location("house_unreal", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def transform(spot):
+    pitch, yaw, roll = spot["rotation"]
+    return unreal.Vector(*spot["location"]), unreal.Rotator(roll=roll, pitch=pitch, yaw=yaw)
+
+
+def camera_info():
+    """The level viewport camera as (location, rotation). The C++ function returns a bool with two out values; the
+    Python wrapper may give (ok, location, rotation), (location, rotation) or None."""
+    found = editor_sub.get_level_viewport_camera_info()
+    if not found or (len(found) == 3 and not found[0]):
+        raise RuntimeError("no level viewport camera found: show the level viewport, then run this again")
+    return tuple(found[-2:])
+
+
+def check_view_modes():
+    """Fail before anything changes if this build's Python lacks the view-mode enum the restore needs."""
+    enum = getattr(unreal, "ViewModeIndex", None)
+    missing = [name for name in VIEW_MODES if enum is None or not hasattr(enum, name)]
+    if missing:
+        raise RuntimeError(f"unreal.ViewModeIndex lacks {missing} in this build; nothing was changed")
+
+
+def performance_settings():
+    """The editor's Performance preferences (class default object), loaded by path like lookdev_fps's Play settings."""
+    settings_class = unreal.load_class(None, PERFORMANCE_SETTINGS)
+    if settings_class is None:
+        raise RuntimeError(f"could not load {PERFORMANCE_SETTINGS}; nothing was changed")
+    settings = unreal.get_default_object(settings_class)
+    settings.get_editor_property(THROTTLE)  # fail here, before any change, if the property cannot be read
+    return settings
+
+
+def set_mode(mode):
+    buffer = MODES[mode]
+    if buffer is None:
+        unreal.AutomationLibrary.set_editor_viewport_view_mode(unreal.ViewModeIndex.VMI_LIT)
+    else:
+        unreal.AutomationLibrary.set_editor_viewport_visualize_buffer(buffer)
+
+
+class Run:
+    def __init__(self, common, label, spots, modes, size, warmup, first_warmup, out):
+        self.common, self.label, self.size, self.warmup, self.first_warmup, self.out = (
+            common, label, size, warmup, first_warmup, out)
+        self.shots = [(spot, mode) for spot in spots for mode in modes]
+        self.index, self.phase, self.clock, self.wait = 0, "move", 0.0, 0.0
+        self.path, self.last_size, self.stable_for, self.saved = None, -1, 0.0, []
+        self.performance = performance_settings()
+        self.before = {"camera": camera_info(), "view_mode": unreal.AutomationLibrary.get_editor_active_viewport_view_mode(),
+                       "game_view": levels_sub.editor_get_game_view(),
+                       "throttle_in_background": bool(self.performance.get_editor_property(THROTTLE))}
+        self.report = {"started_at_utc": common.now_utc(), "spots_set": label, "modes": list(modes), "size_px": list(size),
+                       "warmup_s": warmup, "first_warmup_s": first_warmup,
+                       "engine_version": unreal.SystemLibrary.get_engine_version(),
+                       "level": common.package_name(common.editor_world()), "folder": out.relative_to(common.REPO).as_posix()}
+        self.handle = None
+        try:  # the changes come last; if one fails, undo whatever was already changed and stop
+            self.performance.set_editor_property(THROTTLE, False)
+            levels_sub.editor_set_game_view(True)
+            self.handle = unreal.register_slate_post_tick_callback(self.tick)
+        except Exception:
+            if self.handle is not None:
+                unreal.unregister_slate_post_tick_callback(self.handle)
+                self.handle = None
+            self.restore()
+            raise
+
+    def tick(self, delta):
+        try:
+            self.step(delta)
+        except Exception as exc:  # report and stop rather than raising every frame
+            self.finish(f"error: {exc}")
+
+    def step(self, delta):
+        if editor_sub.get_game_world():
+            self.finish("Play was started during the run")
+            return
+        self.clock += delta
+        spot, mode = self.shots[self.index]
+        if self.phase == "move":
+            moved = self.index == 0 or self.shots[self.index - 1][0] is not spot
+            if moved:
+                editor_sub.set_level_viewport_camera_info(*transform(spot))
+            set_mode(mode)
+            self.wait = self.first_warmup if self.index == 0 else (self.warmup if moved else MODE_SWITCH_S)
+            self.phase, self.clock = "settle", 0.0
+        elif self.phase == "settle" and self.clock >= self.wait:
+            self.path, self.last_size, self.stable_for = self.out / f"{spot['id']}-{mode}.png", -1, 0.0
+            command = f'HighResShot {self.size[0]}x{self.size[1]} filename="{self.path.as_posix()}"'
+            unreal.SystemLibrary.execute_console_command(self.common.editor_world(), command)
+            self.phase, self.clock = "save", 0.0
+        elif self.phase == "save":
+            self.check_saved(spot, mode, delta)
+
+    def check_saved(self, spot, mode, delta):
+        size = self.path.stat().st_size if self.path.is_file() else 0
+        self.stable_for = self.stable_for + delta if size > 0 and size == self.last_size else 0.0
+        self.last_size = size
+        if self.stable_for >= SAVE_STABLE_S:
+            self.saved.append({"spot": spot["name"], "mode": mode, "file": self.path.relative_to(self.common.REPO).as_posix(),
+                               "bytes": size})
+            self.index += 1
+            self.phase = "move" if self.index < len(self.shots) else "done"
+            if self.phase == "done":
+                self.finish("passed")
+        elif self.clock > SAVE_TIMEOUT_S:
+            self.finish(f"{self.path.name} was not written within {SAVE_TIMEOUT_S:.0f} s (the editor may not be drawing: is "
+                        "its window minimized or completely covered? The request stays queued and may still write that file later)")
+
+    def restore(self):
+        """Put the viewport back, each step on its own so one failure does not skip the others. Returns the failures."""
+        failures = []
+        mode = self.before["view_mode"]
+        if mode in (unreal.ViewModeIndex.VMI_VISUALIZE_BUFFER, unreal.ViewModeIndex.VMI_UNKNOWN):
+            mode = unreal.ViewModeIndex.VMI_LIT
+        steps = [("view mode", lambda: unreal.AutomationLibrary.set_editor_viewport_view_mode(mode)),
+                 ("game view", lambda: levels_sub.editor_set_game_view(self.before["game_view"])),
+                 ("camera", lambda: editor_sub.set_level_viewport_camera_info(*self.before["camera"])),
+                 ("background setting", lambda: self.performance.set_editor_property(
+                     THROTTLE, self.before["throttle_in_background"]))]
+        for name, action in steps:
+            try:
+                action()
+            except Exception as exc:  # keep going: the other settings should still come back
+                failures.append(f"{name}: {exc}")
+        return failures
+
+    def finish(self, status):
+        if self.handle is not None:
+            unreal.unregister_slate_post_tick_callback(self.handle)
+            self.handle = None
+        try:
+            failures = self.restore()
+            if failures:
+                status += "; could not restore " + "; ".join(failures)
+            self.report.update({"finished_at_utc": self.common.now_utc(), "status": status, "pictures": self.saved,
+                                "throttle_in_background_before": self.before["throttle_in_background"],
+                                "expected": len(self.shots)})
+            output = self.common.write_report("s11-views", self.label, self.report)
+            unreal.log(f"s11_views: {status}; {len(self.saved)}/{len(self.shots)} pictures in {self.report['folder']}; "
+                       f"report {output}")
+        finally:
+            if self in _running:
+                _running.remove(self)
+
+
+def open_house(common):
+    level = common.package_name(common.editor_world())
+    if level == HOUSE_LEVEL:
+        return
+    common.refuse_unsaved_levels()
+    unreal.log(f"s11_views: opening {HOUSE_LEVEL} (the editor had {level} open); it stays open afterwards")
+    if not levels_sub.load_level(HOUSE_LEVEL) or common.package_name(common.editor_world()) != HOUSE_LEVEL:
+        raise RuntimeError(f"could not open {HOUSE_LEVEL}")
+
+
+def read_spots(common, views_file, name):
+    views = json.loads(common.repo_path(views_file, ".json", "unreal").read_text(encoding="utf-8"))
+    spots = views["spots"].get(name)
+    if not spots:
+        raise RuntimeError(f"{views_file} has no spots named {name!r}")
+    ids = [spot.get("id", "") for spot in spots]
+    if not all(SPOT_ID.match(i) for i in ids) or len(set(ids)) != len(ids):
+        raise RuntimeError(f"the {name!r} spots need unique ids of lower-case letters, digits and hyphens; found {ids}")
+    return spots
+
+
+def main():
+    common = load_common()
+    parser = argparse.ArgumentParser(prog="s11_views.py")
+    parser.add_argument("--spots", default="s11")
+    parser.add_argument("--modes", nargs="+", choices=sorted(MODES), default=["lit", "normal"])
+    parser.add_argument("--size", nargs=2, type=int, default=[1920, 1080], metavar=("WIDTH", "HEIGHT"))
+    parser.add_argument("--warmup", type=float, default=5.0)
+    parser.add_argument("--first-warmup", type=float, default=10.0)
+    parser.add_argument("--views", default="unreal/lookdev/views.json")
+    args = parser.parse_args(sys.argv[1:])
+    if _running:
+        raise RuntimeError("a picture run is already going; wait for its report")
+    if editor_sub.get_game_world():  # checked first: the editor-world lookup itself refuses to run during Play
+        raise RuntimeError("Play is running: stop it, then run this again")
+    if not all(64 <= n <= 7680 for n in args.size):
+        raise RuntimeError("--size must be between 64 and 7680 pixels each way")
+    if not (0 <= args.warmup <= 120 and 0 <= args.first_warmup <= 300):
+        raise RuntimeError("--warmup must be 0-120 s and --first-warmup 0-300 s")
+    check_view_modes()
+    spots = read_spots(common, args.views, args.spots)
+    open_house(common)
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    out = common.REPO / "work" / f"s11-views-{stamp}"
+    out.mkdir(parents=True, exist_ok=False)
+    try:
+        _running.append(Run(common, args.spots, spots, args.modes, args.size, args.warmup, args.first_warmup, out))
+    except Exception:
+        out.rmdir()  # still empty: the run never started
+        raise
+    shots = len(spots) * len(args.modes)
+    seconds = args.first_warmup + (len(spots) - 1) * args.warmup + (shots - len(spots)) * MODE_SWITCH_S + shots * 2
+    unreal.log(f"s11_views: taking {shots} pictures into {out.relative_to(common.REPO).as_posix()}, about {int(seconds)} s; "
+               "Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its "
+               "viewport alone until the report line appears")
+
+
+main()

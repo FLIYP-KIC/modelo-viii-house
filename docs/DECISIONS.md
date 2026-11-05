@@ -241,3 +241,12 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - No handrail is modelled.
 - **Route:** the update runbook, as for D022: the build scripts, both rebuild stages, the audits and the export, then a reimport of the changed Unreal groups with the look-dev materials reapplied.
 - **Why:** these are drawing corrections, so the model follows the drawings. The guard's look stays open until RFI-016 is answered.
+
+## D025 — a few staging pieces in the S11 reference room (owner approved, 2026-11-05)
+
+- **Trigger:** before S11 started, the owner asked whether to furnish the house before the realism tests.
+- **Answer:** the owner chose the middle path: a few `staging` pieces in the living, dining and kitchen during S11. Furnishing the whole house stays in S16.
+- **Scope:** about 8–10 free CC0 models: a sofa, coffee table, rug, an armchair or side table, plants, a dining table with chairs, a few worktop items, and island stools if the island has a seating side. Each passes TOOLING_SECURITY.md and gets an ASSET_SOURCES.md row and the owner's approval before download. They live only in Unreal, in a staging sub-level under `/Game/House/Staging`, never in the Blender master. S16 keeps or replaces them.
+- **Order:** a new S11 task between the materials and the light, so the exposure is set with the furniture in place. The piece list and style go to the owner first.
+- **Unchanged:** the appliances stay Blender placeholders until S16 (PR-09), and S16 still owns the whole-house staging and its approval.
+- **Why:** empty rooms read as unreal, and furniture changes the bounce light and exposure. Without it the look approval would be judged on pictures that undersell the finished room.

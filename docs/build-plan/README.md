@@ -169,6 +169,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-02 | S07b done: D018 confirmed (FBX per collection). Conditions for S08: the "Preserve Editor Changed Properties" reimport strategy, reimport through the SceneImport asset, evaluated meshes under object names, collision | Unreal test on 92 meshes: the default strategy ignored Blender moves; USD merged everything into one actor, so no Unreal-side edit could be made, and its reimport added assets | Claude Code |
 | 2026-11-02 | S02 done: project at `unreal/ModelVIII`, First Person pack, settings recorded (docs/UNREAL_PROJECT.md), iCloud archive routine with a tested restore. Auto exposure off and the TAA/TSR comparison move to S09 | Turning auto exposure off before any level has a post-process volume renders every level white | Claude Code |
 | 2026-11-02 | S03 done: the reimport loop works on the v3.1 powder room (a fresh import, because the v2 import used unstable names and the default reimport strategy). Collision rules are set on meshes. Door 7 is narrower than the template characters, so the walkthrough pawn size goes to S12 (TOUR-001) | The S03 plan predates S07b's reimport-strategy finding | Claude Code |
+| 2026-11-05 | S11 scope: a few `staging` pieces in the living, dining and kitchen, placed before the light (D025); S16 keeps or replaces them and still owns the whole-house staging | Owner choice: judge the look on a lightly furnished room, not an empty one | Claude Code |
 
 ## Related documents
 
