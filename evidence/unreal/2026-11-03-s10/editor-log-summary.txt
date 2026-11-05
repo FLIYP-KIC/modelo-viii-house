@@ -1,0 +1,41 @@
+Editor log: ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log, S10 session (opened 2026-11-03 22:08 local, closed 2026-11-04 11:26 local; UE 5.8.4)
+Unable to Check Out lines: 0
+LogPython Error lines: 27 (3 tracebacks, all from lookdev_fps.py before its fixes: unreal.LevelEditorPlaySettings not exposed; Python property name new_window_width not found; script run while Play was running. Fixed in the committed script.)
+Shader compile errors: 0 (the one line matching "shader…error" is lookdev_build.py's own reminder to watch for them)
+Warnings worth noting:
+  3 x 'Invalid material [MI_Water_Still] used on Nanite static mesh' (toilet water surfaces): fixed by the two-way Nanite rule (apply_mesh_rules.py now matches glass/water slot names as whole words)
+  nearly-zero normals/bi-normals on Roof_finish, the three toilet water surfaces and the porch steps: imported geometry, unchanged since S08 (IMPORT-002 covers the normals inspection)
+  audio-device and editor-layout warnings: unrelated to the house
+Commands run (in order; py lines typed by the owner):
+Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/s10-before.json
+Cmd: py "<repo>/scripts/unreal/lookdev_build.py"
+Cmd: py "<repo>/scripts/unreal/lookdev_level.py"
+Cmd: py unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).set_level_viewport_camera_info(unreal.Vector(0,-750,170), unreal.Rotator(roll=0,pitch=-8,yaw=90))
+Cmd: py unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).set_level_viewport_camera_info(unreal.Vector(0,0,450), unreal.Rotator(roll=0,pitch=-90,yaw=90))
+Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --apply
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --apply
+Cmd: py print("S10 unsaved:", [p.get_name() for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages()] + [p.get_name() for p in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages()])
+Cmd: py unreal.EditorLoadingAndSavingUtils.save_packages([p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages() if p.get_name().startswith("/Game/House/Materials/")], False)
+Cmd: py "<repo>/scripts/unreal/s10_mesh_material_test.py" --apply
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 10
+Cmd: py "<repo>/scripts/unreal/s10_mesh_material_test.py" --check
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --check
+Cmd: py "<repo>/scripts/unreal/s10_mesh_material_test.py" --remove
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/s10-after.json
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json --check
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/s10-after.json
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --setup
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --setup
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --setup
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_LookDev")
+Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots lookdev
+Cmd: py unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).set_level_viewport_camera_info(unreal.Vector(180, -1480, 160), unreal.Rotator(roll=0, pitch=-5, yaw=90))
+Not logged as 'Cmd: py' (multi-statement line): py import unreal; load_level L_House; set_level_viewport_camera_info(1300, 1100, 700 / pitch -22, yaw -130) for the front picture

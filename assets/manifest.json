@@ -238,6 +238,31 @@
       "sha256": "377ef127062d56b22df21bfc55a5598ef948cf09e9f54d87cf52e7d36a1190a2"
     },
     {
+      "path": "evidence/lookdev/2026-11-03-s10-lookdev-sample-wall.jpg",
+      "bytes": 160975,
+      "sha256": "aa05d21656061b604a14d8e19ae579d6ffeecb90ed9146fd476ac08c401420dc"
+    },
+    {
+      "path": "evidence/lookdev/2026-11-03-s10-lookdev-tile-scale-top.jpg",
+      "bytes": 140937,
+      "sha256": "2cf7c6728c2d5ac0e6ee723d7e2a96bfeda1141eac486fc80e921964a51a19eb"
+    },
+    {
+      "path": "evidence/lookdev/2026-11-03-s10-texture-downloads.json",
+      "bytes": 5959,
+      "sha256": "b4d77353e7111b12355122925d43d891cc0b63adc16e784a8109db9732395d6e"
+    },
+    {
+      "path": "evidence/lookdev/2026-11-04-s10-house-front-three-quarter.jpg",
+      "bytes": 47426,
+      "sha256": "aeabed380488c2c702a5521e5de3c607bcb7fe1b93533f580e1cf4667691c3cd"
+    },
+    {
+      "path": "evidence/lookdev/2026-11-04-s10-house-living-to-kitchen.jpg",
+      "bytes": 63424,
+      "sha256": "ea889784edf17ea37cb27ad5495e2eea4860291ca07d18e9c7ee8eea297810b3"
+    },
+    {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
       "bytes": 5978,
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"
@@ -366,6 +391,96 @@
       "path": "evidence/unreal/2026-11-03-s09/round3-verify-final.json",
       "bytes": 343057,
       "sha256": "17f2049d888db9cb4a3f47173c2e115d9e336f71536b141d523f8f4765dd7bf5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/1-verify-before.json",
+      "bytes": 343057,
+      "sha256": "461e8f4af920b7c5ca84ddf411dd5eb21fe7005a97b64e19cd8daa0b9ad1070d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/2-lookdev-build.json",
+      "bytes": 14374,
+      "sha256": "84d744b78dab430eada7cc97f3f42fc4854bc11679a446c130cfbf3dab541d02"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/3-lookdev-level.json",
+      "bytes": 1572,
+      "sha256": "9839fd5d649dae3472dba11207b0146b55a733d1a399f9dc92aaf7fb65e13198"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/4-overrides-apply-rerun.json",
+      "bytes": 1071,
+      "sha256": "d4c46e76105ecb199cfc31f3cfb63ba13aa6be081376666dfda5e1aeed40ff18"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/4-overrides-apply.json",
+      "bytes": 3032,
+      "sha256": "ea4993c46868681c2e4dd47152466fdf0633afc42f6ad4b6211c8cd4aff9e9d3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/5a-mesh-test-apply.json",
+      "bytes": 443,
+      "sha256": "01b29b7f7f548c4d9c1b958e36f8f700449c3901ee6d9ff93cd97ea42bf594d6"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/5b-mesh-test-reimport-10.json",
+      "bytes": 1279,
+      "sha256": "208e9ea85b54cc4626b3114ad0ffac5c8d1afa9b0bebab3d831e4d0fb513b6a9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/5c-mesh-test-check.json",
+      "bytes": 462,
+      "sha256": "382186516334efa748392f0d2824f734852b0ea5e5083f86335c51be956811a3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/5d-overrides-check-after-reimport.json",
+      "bytes": 1105,
+      "sha256": "0f367cca3ef77565ee718f1a2b48cc1d4b4701df3f3fdf30def25c55021c787e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/5e-mesh-test-remove.json",
+      "bytes": 470,
+      "sha256": "0a69e12057e8e493e63cac83f317941c95956f38bd325dcc0a4cbc22a546343d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/6a-mesh-rules-apply-roof-false-positive.json",
+      "bytes": 177091,
+      "sha256": "44f24a0c16139d568934bc311514e40c040d253504e31e2787792e0b4ec08b12"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/6c-mesh-rules-check.json",
+      "bytes": 176732,
+      "sha256": "a9cc7f614a7eaa991601822d5036ee2c334b71b108ca4956b88569d6f4ee008b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/6d-mesh-rules-apply-fixed.json",
+      "bytes": 176759,
+      "sha256": "5553b356008af752466058a912729ebab79476e0af7e9ea6b7c6380fede9f13f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/6e-verify-after.json",
+      "bytes": 343207,
+      "sha256": "772375cb5a8d335302acc9dbae25887edfab777b0a7c74571053e3d374bcdd79"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/7-fps-house-1280x730.json",
+      "bytes": 1465,
+      "sha256": "aafee456b128ce362f3a0f8ba96cf65565248bdc6077bef5dbcabe879e1e3411"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/7-fps-house-1920x956.json",
+      "bytes": 1465,
+      "sha256": "0dcdfc789a424e657b871b6b7d8464f9973f7235eb5ebf7b86b033f0b61a9f21"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/7-fps-lookdev-1920x956.json",
+      "bytes": 901,
+      "sha256": "4fbfb7f38e0535541c62b7f8819787759022190480a9ef662c2889d2f4e2f12c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-03-s10/editor-log-summary.txt",
+      "bytes": 3991,
+      "sha256": "e7fd3821efe41a408079cfb8575a64adf9dfb712d83eb82b9f9094aed2119e18"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
@@ -694,8 +809,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 343057,
-      "sha256": "17f2049d888db9cb4a3f47173c2e115d9e336f71536b141d523f8f4765dd7bf5"
+      "bytes": 343207,
+      "sha256": "772375cb5a8d335302acc9dbae25887edfab777b0a7c74571053e3d374bcdd79"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -839,8 +954,18 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 3759,
-      "sha256": "2af5593978f039c6412cb9b56647ff21b0c12f79def9686c87465444789a3047"
+      "bytes": 4530,
+      "sha256": "d0f494eb08c80c8c9ddbd051d3ce2644e158dbd2ba6fe2b90d258f5b6593ece9"
+    },
+    {
+      "path": "unreal/lookdev/materials.json",
+      "bytes": 13487,
+      "sha256": "3f7d091870b6df196ba1a4084e4c02d019784fd58983d2f1ea6872bcb76ca7a8"
+    },
+    {
+      "path": "unreal/lookdev/views.json",
+      "bytes": 1727,
+      "sha256": "dd84559eb30fd3f719cf74ec7a5fda5ef413191819789395009c39d91953bcac"
     }
   ]
 }

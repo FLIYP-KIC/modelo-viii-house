@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-03. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase: the whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Materials, lighting and staging are still the plain imported ones.
+Updated: 2026-11-04. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase 3, realism, has started. The whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Since S10 every surface wears a shared look-dev material (D023, [LOOKDEV.md](LOOKDEV.md)), all `proposed`. Lighting, exposure, site and staging are still the template's or missing.
 
 ## Current assets
 
@@ -249,9 +249,36 @@ The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshe
   - `s09_overrides.py` applies, checks and removes the representative Unreal-side work.
 - **Records:** the runbook is [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md); evidence is in `evidence/unreal/2026-11-03-s09/`. Backup: `ModelVIII-20261103T215420Z.zip`. [Session](sessions/2026-11-03-claude-s09-update-loop.md).
 
+## Look-dev foundation (S10, done 2026-11-04)
+
+- **Material system (D023):** five shared master materials (`M_Arch_Opaque`, `_Wood`, `_Metal`, `_Ceramic`, `_Glass`), 15 house instances (one per Blender material) and 3 look-dev helpers.
+  - All of them are written from one file, `unreal/lookdev/materials.json`, by `scripts/unreal/lookdev_build.py`, which reads every value back.
+  - The rulebook, with every setting's sensible range, is [LOOKDEV.md](LOOKDEV.md). Every look is `proposed` until the owner approves one in S11.
+- **Textures:** four Poly Haven CC0 sets at 2K, approved by the owner and checked (MD5, scan), registered in [ASSET_SOURCES.md](ASSET_SOURCES.md):
+  - painted plaster, exposed concrete and oak veneer;
+  - a partly cloudy sky HDRI.
+
+  Floor and facade tiles are a procedural grid at the owner's sizes: floor 60 × 60 cm, facade 30 × 60 cm (`proposed`, RFI-008/009). Porcelain and chrome are flat glossy colours.
+- **On the house:** `lookdev_assign.py` put an instance on 628 of 629 material slots as actor overrides. The 1 m scale cube is the one expected exception. The 44 imported materials are untouched.
+  - The 2 overrides in group 10 survived a no-change reimport of that group (S09 proved overrides survive changing reimports; the other groups were not reimported in S10).
+  - A material on a mesh asset also survived a no-change reimport, but actor overrides stay the rule.
+  - The check passed 19/19 afterwards, so the materials moved no geometry.
+- **Review level:** `/Game/House/Maps/L_LookDev` holds an HDRI sky with manual exposure, a 6 m tiled floor, a sample wall of 15 cubes, a 1 m cube, a grey card and a chrome ball. A top view confirmed **a 60 cm tile measures 60 cm**.
+- **Mesh rules:** Nanite now follows the materials both ways. 41 translucent meshes (glass, shower screens, the three WC water surfaces) have it off, every other mesh has it on, with 0 breaks. A false match on "Roof_waterproofing" was caught and fixed.
+- **Frame rates on this Mac** (Epic quality, software Lumen, a Play window asked for at 1920 × 1080 that Unreal reported as 1920 × 956):
+
+  | Where | fps |
+  | --- | --- |
+  | House, four spots | 30.8–36.3 |
+  | `L_LookDev` | 60 (median 61.9; probably the editor's frame-rate limit, so the room has headroom) |
+
+  Smooth enough to review and walk through. The film is rendered offline, frame by frame, so its quality does not depend on these numbers.
+- **Still plain:** light, sky and exposure are the template's (auto exposure on, a blue sky light), which makes walls read bluish and blotchy. There is no site yet. The imported normals are not yet inspected (IMPORT-002, now S11).
+- **Records:** evidence is in `evidence/unreal/2026-11-03-s10/` and `evidence/lookdev/`. Backup: `ModelVIII-20261104T152614Z.zip` (milestone). [Session](sessions/2026-11-03-claude-s10-look-dev.md).
+
 ## Next milestone
 
-Plan session S10 next (S00–S09 are done): the look-dev foundation, with render settings, master materials and texture sourcing. Presentation materials go on imported actors (they survive reimports, S09) or in the persistent level, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+Plan session S11 next (S00–S10 are done): the living/kitchen reference room (LOOK-001), the first owner look approval. It covers lighting and exposure for that room, the Normals-view check (IMPORT-002), and tuning the plaster and oak. Rooms are dressed only through [LOOKDEV.md](LOOKDEV.md) and `materials.json`, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

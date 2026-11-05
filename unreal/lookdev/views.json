@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "purpose": "Plan S10: the look-dev level's layout and the fixed camera spots used for frame-rate measurements (scripts/unreal/lookdev_level.py, lookdev_fps.py). Unreal centimetres; rotations in degrees (pitch, yaw, roll). The house occupies x 0 to 767, y 0 to -1598 (Blender Y negated), ground floor at z 0, upper floor at 259.08.",
+ "lookdev": {
+  "level": "/Game/House/Maps/L_LookDev",
+  "label_prefix": "LookDev ",
+  "floor": {"centre": [0, 0, 0], "size_m": 6, "material": "MI_LookDev_FloorTile"},
+  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270], "y": 350, "label_size_cm": 6},
+  "reference_cube": {"centre": [50, -50, 50], "material": "MI_LookDev_Grey18"},
+  "grey_card": {"centre": [-200, -150, 120], "scale": [0.3, 0.02, 0.4], "material": "MI_LookDev_Grey18"},
+  "chrome_ball": {"centre": [-100, -150, 120], "diameter_cm": 30, "material": "MI_LookDev_ChromeBall"},
+  "sky": {"hdri_set": "kloofendal_48d_partly_cloudy_puresky", "sky_light_intensity": 1.0, "backdrop_diameter_m": 2000, "backdrop_intensity": 1.0},
+  "exposure": {"method": "manual", "bias": 0.0},
+  "player_start": {"location": [0, -600, 100], "rotation": [0, 90, 0]}
+ },
+ "spots": {
+  "lookdev": [
+   {"name": "sample wall", "location": [0, -750, 170], "rotation": [-8, 90, 0]}
+  ],
+  "house": [
+   {"name": "front, street view", "location": [383, 1100, 170], "rotation": [-3, -90, 0]},
+   {"name": "front, raised three-quarter", "location": [1300, 1100, 700], "rotation": [-22, -130, 0]},
+   {"name": "ground floor, living toward kitchen", "location": [180, -1480, 160], "rotation": [-5, 90, 0]},
+   {"name": "upper floor, hall", "location": [383, -800, 419], "rotation": [-5, -90, 0]}
+  ]
+ }
+}

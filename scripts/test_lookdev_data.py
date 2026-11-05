@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Offline checks of the S10 look-dev data (unreal/lookdev/materials.json and views.json), run in CI:
+
+    python3 scripts/test_lookdev_data.py -v
+
+They cover what can be known without Unreal: every Blender material of the material map, and every material the
+house's export records name for its meshes, has an instance; every value an instance sets exists on its
+master and lies in the documented range; colours are physically plausible; every texture is registered in
+docs/ASSET_SOURCES.md and was a checked download; the look-dev level has room for every instance. Unreal-side
+results (compiles, assignment, frame rates) are in the session's reports, not here.
+"""
+
+import json
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+MATERIALS = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encoding="utf-8"))
+VIEWS = json.loads((ROOT / "unreal/lookdev/views.json").read_text(encoding="utf-8"))
+MAP = json.loads((ROOT / "exports/material-map.json").read_text(encoding="utf-8"))
+GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
+DOWNLOADS = json.loads((ROOT / "evidence/lookdev/2026-11-03-s10-texture-downloads.json").read_text(encoding="utf-8"))
+ASSET_SOURCES = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
+FAMILY_EXCEPTIONS = {"M_Arch_Water": "M_Arch_Glass"}  # materials.json notes: water is a glass instance
+NON_METAL_ALBEDO = (0.02, 0.9)
+
+
+def key(name):
+    return re.sub(r"[^a-z0-9]", "", str(name).lower())
+
+
+def master_parameters(master):
+    """{kind: {name: spec}} of what an instance of this master may set."""
+    spec = MATERIALS["masters"][master]
+    p = MATERIALS["parameters"]
+    if spec["kind"] == "glass":
+        return {"scalars": dict(p["glass"]["scalars"]), "vectors": dict(p["glass"]["vectors"]), "switches": {}}
+    scalars, vectors = dict(p["opaque"]["scalars"]), dict(p["opaque"]["vectors"])
+    switches = dict(p["opaque"]["switches"])
+    if spec["tile_grid"]:
+        scalars.update(p["tile_grid"]["scalars"])
+        vectors.update(p["tile_grid"]["vectors"])
+        switches.update(p["tile_grid"]["switches"])
+    if spec["grain"]:
+        scalars.update(p["grain"]["scalars"])
+    if spec["metallic"]:
+        scalars.update(p["metallic"]["scalars"])
+    return {"scalars": scalars, "vectors": vectors, "switches": switches}
+
+
+def root_master(name, rows):
+    while name not in MATERIALS["masters"]:
+        name = rows[name]["parent"]
+    return name
+
+
+class LookDevData(unittest.TestCase):
+    def setUp(self):
+        self.rows = {r["name"]: r for r in MATERIALS["instances"] + MATERIALS["lookdev_instances"]}
+
+    def test_every_material_map_row_has_its_instance(self):
+        house = [r for r in MATERIALS["instances"] if r.get("blender")]  # rows without one are room variants
+        by_blender = {r["blender"]: r for r in house}
+        self.assertEqual(len(by_blender), len(house), "one instance per Blender material")
+        for row in MAP["materials"]:
+            with self.subTest(blender=row["blender"]):
+                instance = by_blender.get(row["blender"])
+                self.assertIsNotNone(instance)
+                self.assertEqual(instance["name"], row["unreal_instance"])
+                self.assertEqual(instance["parent"], FAMILY_EXCEPTIONS.get(row["unreal_family"], row["unreal_family"]))
+        self.assertEqual(set(by_blender), {r["blender"] for r in MAP["materials"]}, "no instance without a map row")
+
+    def test_every_exported_material_maps_to_an_instance(self):
+        # The export records, not Unreal's check report: since S10 the check lists the instances the overrides put
+        # on the actors, while lookdev_assign.py matches slots by these Blender names. An empty slot (None) has
+        # no material and no actor slot in Unreal; the 1 m scale cube's record lists no material.
+        table = {key(r["blender"]) for r in MATERIALS["instances"] if r.get("blender")}
+        seen = set()
+        for group in GROUPS["groups"]:
+            spec = json.loads((ROOT / group["spec"]).read_text(encoding="utf-8"))
+            record = json.loads((ROOT / spec["output_record"]).read_text(encoding="utf-8"))
+            for obj in (o for o in record["objects"] if o["type"] == "MESH"):
+                for material in filter(None, obj.get("materials", [])):
+                    seen.add(material)
+                    self.assertIn(key(material), table, f"{group['id']} {obj['name']}: {material}")
+        self.assertGreaterEqual(len(seen), 14)
+
+    def test_glass_instances_and_glass_slot_names_agree(self):
+        # apply_mesh_rules.py turns Nanite off by slot name (Interchange names slots after the Blender materials),
+        # while lookdev_assign.py puts the glass master's instances on those slots. Both must pick the same slots,
+        # or a translucent instance lands on a Nanite mesh ("Invalid material used on Nanite", S10).
+        words = re.compile(r"(?<![a-z])(glass|water)(?![a-z])")
+        for row in (r for r in MATERIALS["instances"] if r.get("blender")):
+            with self.subTest(instance=row["name"]):
+                is_glass = MATERIALS["masters"][root_master(row["parent"], self.rows)]["kind"] == "glass"
+                self.assertEqual(is_glass, bool(words.search(row["blender"].lower())),
+                                 "a glass-master instance needs 'glass' or 'water' in its Blender material name, "
+                                 "and only those (or change apply_mesh_rules.py)")
+
+    def test_parents_exist_and_come_first(self):
+        built = set(MATERIALS["masters"])
+        for row in MATERIALS["instances"] + MATERIALS["lookdev_instances"]:
+            with self.subTest(instance=row["name"]):
+                self.assertIn(row["parent"], built)
+                self.assertTrue(row["name"].startswith("MI_"))
+                built.add(row["name"])
+
+    def test_values_exist_on_the_master_and_lie_in_range(self):
+        for name, row in self.rows.items():
+            allowed = master_parameters(root_master(row["parent"], self.rows))
+            for kind in ("scalars", "vectors", "switches"):
+                for parameter, value in row.get(kind, {}).items():
+                    with self.subTest(instance=name, parameter=parameter):
+                        self.assertIn(parameter, allowed[kind])
+                        if kind == "scalars":
+                            low, high = allowed[kind][parameter]["range"]
+                            self.assertTrue(low <= value <= high, f"{value} outside {low}-{high}")
+            if row.get("texture_set") or row.get("base_colour"):
+                self.assertIn("BaseColor", allowed["vectors"], name)
+
+    def test_colours_are_plausible(self):
+        for name, row in self.rows.items():
+            metallic = row.get("scalars", {}).get("Metallic", 0.0)
+            colours = [row[k] for k in ("base_colour", "target_colour") if k in row]
+            for colour in colours:
+                with self.subTest(instance=name):
+                    self.assertEqual(len(colour), 3)
+                    low, high = (0.5, 1.0) if metallic >= 0.5 else NON_METAL_ALBEDO
+                    self.assertTrue(all(low <= c <= high for c in colour), f"{colour} outside {low}-{high}")
+            if row.get("target_colour"):
+                mean = MATERIALS["textures"][row["texture_set"]]["linear_mean"]
+                tint = [t / m for t, m in zip(row["target_colour"], mean)]
+                self.assertTrue(all(0.25 <= t <= 4.0 for t in tint), f"{name}: tint {tint} is extreme")
+
+    def test_textures_are_registered_and_checked(self):
+        checked = {Path(r["file"]).name for r in DOWNLOADS["files"] if r["md5_match"]}
+        self.assertTrue(DOWNLOADS["all_md5_match"])
+        used = {r["texture_set"] for r in self.rows.values() if r.get("texture_set")}
+        used.add(MATERIALS["default_texture_set"])
+        used.add(VIEWS["lookdev"]["sky"]["hdri_set"])
+        for set_name in used:
+            with self.subTest(texture_set=set_name):
+                self.assertIn(set_name, MATERIALS["textures"])
+                self.assertIn(f"/Game/House/Textures/PolyHaven/{set_name}", ASSET_SOURCES)
+                for file_name in MATERIALS["textures"][set_name]["files"].values():
+                    self.assertIn(file_name, checked)
+
+    def test_lookdev_level_has_room_and_spots_are_valid(self):
+        wall = VIEWS["lookdev"]["sample_wall"]
+        self.assertGreaterEqual(len(wall["columns_x"]) * len(wall["rows_z"]), len(MATERIALS["instances"]))
+        for group, spots in VIEWS["spots"].items():
+            for spot in spots:
+                with self.subTest(group=group, spot=spot["name"]):
+                    self.assertEqual(len(spot["location"]), 3)
+                    self.assertEqual(len(spot["rotation"]), 3)
+                    self.assertTrue(-90 <= spot["rotation"][0] <= 90)
+        floor = VIEWS["lookdev"]["floor"]
+        self.assertEqual(self.rows[floor["material"]]["scalars"]["UVToMetres"], floor["size_m"],
+                         "the look-dev floor's UVToMetres must equal its size, or its tiles will not be to scale")
+
+
+if __name__ == "__main__":
+    unittest.main()

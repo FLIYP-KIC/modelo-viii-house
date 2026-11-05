@@ -3,9 +3,9 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-11-03",
+  "status_updated": "2026-11-04",
   "current_revision": "v3.1",
-  "stage": "v3.1_full_house_update_loop_proven",
+  "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "source_pages": 19,
   "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
@@ -20,6 +20,8 @@
   "unreal_project": "unreal/ModelVIII/ModelVIII.uproject",
   "unreal_house_level": "/Game/House/Maps/L_House",
   "unreal_house_groups": "exports/house-v3.1/groups.json",
+  "unreal_lookdev_level": "/Game/House/Maps/L_LookDev",
+  "lookdev_materials": "unreal/lookdev/materials.json",
   "geometry_units": "metres",
   "blender_unit_scale": 1,
   "display_units": "Imperial",
@@ -41,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Look-dev foundation (S10), then the living/kitchen reference room (S11)"
+  "next_milestone": "Living/kitchen reference room (S11, LOOK-001): the first owner look approval"
 }
