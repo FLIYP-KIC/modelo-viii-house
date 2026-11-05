@@ -1,7 +1,7 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-23 from docs/ACCURACY_FINDINGS.md, the owner's
-design answers (D022: the carport's glass garage door), places the engineer-sheet elements of
+Applies the drawing corrections F-01...F-06 and F-14...F-26 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+stair review of 2026-11-04), the owner's design answers (D022: the carport's glass garage door), places the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
@@ -138,6 +138,7 @@ def add_boxes(fix, name, boxes, material, collection):
     mesh = boxes_mesh(name, Matrix.Translation(-middle), boxes)
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
     o.location = middle
     bpy.data.collections[collection].objects.link(o)
     log(fix, o, "added", None)
@@ -150,6 +151,7 @@ def add_box(fix, name, low, high, material, collection, bevel_like=None):
     mesh = box_mesh(name, Matrix.Translation(-middle), low, high)
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
     o.location = middle
     bpy.data.collections[collection].objects.link(o)
     if bevel_like:
@@ -161,18 +163,50 @@ def add_box(fix, name, low, high, material, collection, bevel_like=None):
     return o
 
 
+def add_prism(fix, name, profile, y_range, material, collection):
+    """A new object: a closed x-z profile (world metres, in order around it) extruded across y_range, with its origin
+    at the centre of its bounds. Its two end faces are triangulated, so a profile with notches exports cleanly."""
+    xs, zs = [p[0] for p in profile], [p[1] for p in profile]
+    middle = Vector(((min(xs) + max(xs)) / 2, sum(y_range) / 2, (min(zs) + max(zs)) / 2))
+    bm = bmesh.new()
+    ends = [[bm.verts.new(Vector((x, y, z)) - middle) for x, z in profile] for y in y_range]
+    caps = [bm.faces.new(ends[0]), bm.faces.new(ends[1][::-1])]
+    for i in range(len(profile)):
+        j = (i + 1) % len(profile)
+        bm.faces.new((ends[0][j], ends[0][i], ends[1][i], ends[1][j]))
+    bmesh.ops.triangulate(bm, faces=caps, quad_method="BEAUTY", ngon_method="EAR_CLIP")
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name)
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
+    o.location = middle
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
+
+
 def duplicate(fix, source_name, name, centre, collection=None):
     """Copy an object (own mesh data) so its bounds centre lands on `centre`, in the source's collections unless one is given."""
     src = obj(source_name)
     new = src.copy()
     new.data = src.data.copy()
     new.name = name
+    require_name(new, name)
     for target in [bpy.data.collections[collection]] if collection else src.users_collection:
         target.objects.link(new)
     low, high = world_bounds(src)
     new.matrix_world = Matrix.Translation(Vector(centre) - (low + high) / 2) @ src.matrix_world
     log(fix, new, f"added as a copy of {source_name}", None)
     return new
+
+
+def require_name(o, name):
+    """Blender renames a new object whose name the file already uses (v2 keeps unused copies): refuse that."""
+    if o.name != name:
+        raise RuntimeError(f"{name} is already used in the source file; Blender named the new object {o.name}")
 
 
 def centre(o):
@@ -348,6 +382,49 @@ def fix_garage_door():
     add_boxes("D022", "Garage door | carport glass sectional | glass", glass, "Clear blue-green architectural glass", collection)
 
 
+# --- F-24 stair-closet right wall stops under the landing slab, 3'-7" (A-7 section A); v2 stood it 5'-0" high, so
+# 0.315 m of it stood on the landing. The landing itself stays a solid block (RFI-002), which hides the wall entirely.
+CLOSET_SIDE_TOP = 43 * 0.0254
+
+
+def fix_closet_side_wall():
+    set_face("F-24", "Under-stair closet side | wall", "z", "max", CLOSET_SIDE_TOP)
+
+
+# --- F-25 the 3'-2" block piece of the wall between the stair and the walk-in closet (A-1 and A-7: 4" + 3'-2" + 6'-6");
+# v2 left it out, a full-height opening. Runs before the engineer elements: the stair 3-way switch E1-098 is drawn on
+# this piece (RFI-015), which v2's gap pushed onto the end of the 4" piece.
+STAIR_CLOSET_PIECE = 3 * FT + 2 * 0.0254
+
+
+def fix_stair_closet_wall():
+    left, right = obj("Master closet rear partition | wall"), obj("Master closet rear partition | wall.001")
+    (_, left_high), (right_low, right_high) = world_bounds(left), world_bounds(right)
+    if abs(right_low.x - left_high.x - STAIR_CLOSET_PIECE) > 0.01:
+        raise RuntimeError(f"the stair / closet wall gap is {right_low.x - left_high.x:.4f} m, not 3'-2\"")
+    add_box("F-25", "Master closet rear partition | block wall at stair", (left_high.x, right_low.y, right_low.z),
+            (right_low.x, right_high.y, right_high.z), right.data.materials[0].name, right.users_collection[0].name)
+
+
+# --- F-26 guard wall between the two flights (A-7 plan and sections A, B): 4", from the landing edge to the hall-end
+# rail, its top 3'-0 3/4" above the upper flight's nosings. It rises from the closet rear wall, so it also closes the
+# closet under the upper flight from the lower flight, and fills the 4" slot beside the closet left wall's end. The
+# hall-end bronze rail stays as modelled (RFI-016). Runs after the engineer elements, as the garage door does.
+GUARD_HEIGHT = 3 * FT + 0.75 * 0.0254
+
+
+def fix_stair_guard():
+    (rear_low, rear_high), (left_low, _) = world_bounds(obj("Under-stair closet rear | wall")), world_bounds(obj("Under-stair closet left | wall"))
+    slab_low, _ = world_bounds(obj("Upper floor slab | 6 in"))
+    _, first = world_bounds(obj("Stair upper flight tread 8"))   # the upper flight rises toward -x: nosings at each tread's +x edge
+    _, last = world_bounds(obj("Stair upper flight tread 15"))
+    profile = [(first.x, rear_high.z), (first.x, first.z + GUARD_HEIGHT), (last.x, last.z + GUARD_HEIGHT),
+               (last.x, slab_low.z), (left_low.x, slab_low.z), (left_low.x, rear_low.z), (rear_low.x, rear_low.z),
+               (rear_low.x, rear_high.z)]
+    add_prism("F-26", "Stair guard wall | between flights", profile, (rear_low.y, rear_high.y), "Warm white plaster",
+              "08 Stairs and guardrails")
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -441,13 +518,14 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b and S09: architectural corrections F-01...F-06 and F-14...F-23, the owner's carport garage door (D022), then the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b and S09 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-26, the owner's carport garage door (D022), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
-    for step in (fix_kitchen_return, fix_storage_closet, fix_piers, fix_grade, fix_bedroom_doors, fix_master_wc,
-                 fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
-                 fix_parapets, fix_front_edge, fix_porch_canopy, fix_engineer_elements, fix_garage_door):  # door last: element placement casts rays
+    for step in (fix_kitchen_return, fix_storage_closet, fix_closet_side_wall, fix_piers, fix_grade, fix_bedroom_doors,
+                 fix_master_wc, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
+                 fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
+                 fix_garage_door, fix_stair_guard):  # door and guard last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-12-lighting",
-  "exported_at_utc": "2026-11-03T20:15:03+00:00",
+  "exported_at_utc": "2026-11-04T19:48:34+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/12-lighting/export-spec.json",
   "drawing_reference": "E-1/E-2 lighting plans (positions per E-x, \u00b15 cm)",
@@ -910,7 +910,7 @@
   "fbx": {
     "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
     "bytes": 123660,
-    "sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
+    "sha256": "687a3a0737962e37fb8d8ab702b89a6bff3fb85766451e2faef38ba823ec36e8"
   },
   "fbx_contents": {
     "fbx_version": 7400,

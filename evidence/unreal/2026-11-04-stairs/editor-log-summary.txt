@@ -1,0 +1,15 @@
+Editor log: ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log, stair-fix session (opened 2026-11-04 15:50 local, closed 2026-11-04 23:27 local; UE 5.8.4)
+Unable to Check Out lines: 0
+LogPython Error lines: 0 (0 tracebacks)
+Shader compile errors: 0
+'Invalid material ... used on Nanite static mesh' lines: 0
+Warnings worth noting:
+  420 nearly-zero normals/bi-normals lines (210 meshes, normals and bi-normals each) during the reimport of groups 06, 07, 08 and 14: doors, closet fronts, electrical devices and stair parts that already existed; the same kind of lines came with S09's reimports (211). The two new meshes (the 3'-2" wall piece and the guard wall) and the lowered closet side wall raised none. IMPORT-002 covers the normals inspection (S11)
+  audio-device, editor-layout, analytics/HTTP-shutdown and MCP-plugin notices: unrelated to the house
+Commands run (in order; py lines typed by the owner):
+Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 06 07 08 14
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --apply
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --check
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/stair-fixes-verify.json

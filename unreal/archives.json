@@ -92,6 +92,21 @@
    "git_tree_had_changes": false,
    "note": "S10 look-dev foundation: 5 master materials, 15+3 instances, Poly Haven CC0 textures, L_LookDev, actor overrides on all 628 house slots, two-way Nanite rule; start of phase 3",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261105T032813Z.zip",
+   "created_utc": "2026-11-05T03:28:13+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 168503337,
+   "sha256": "4b304d1335226ecf02aeb17170df666c473a9c12e57a8156b19143de96cb077f",
+   "files": 1376,
+   "tree_sha256": "bf2c96a1218f99f1967a2261b2cb566a0493435111e2de86f558c398c10567bd",
+   "git_head": "660fa421f92e2cbd9f5de5e01106bf5b37b408a4",
+   "git_tree_had_changes": false,
+   "note": "stair fixes F-24..F-26 (D024): groups 06, 07, 08, 14 reimported, look-dev on 630/631 slots, verify 19/19",
+   "milestone": false
   }
  ]
 }

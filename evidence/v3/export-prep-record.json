@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-03T20:07:06+00:00",
+  "built_at_utc": "2026-11-04T19:47:54+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
@@ -16,7 +16,7 @@
     "mismatches_after": []
   },
   "uvs_and_normals": {
-    "box_projected": 597,
+    "box_projected": 599,
     "fixture_uvs_kept": 26,
     "meshes_without_uvs_after": [],
     "faces_flipped_outward": {},
@@ -25,7 +25,7 @@
       "Kitchen sink v2 | bowl 2"
     ],
     "non_manifold_walls": [],
-    "architecture_uvs_replaced_or_added": 375
+    "architecture_uvs_replaced_or_added": 377
   },
   "walls_under_10_cm": [
     {
@@ -51,6 +51,6 @@
     "Laundry utility sink v2 | tap",
     "Kitchen sink v2 | faucet"
   ],
-  "input_sha256": "99d82daed7ed5753039309d626e3b611f03550e2ee360ff051f2edba5eeb2ff5",
-  "output_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a"
+  "input_sha256": "5715f92285a06bc71f134accf1469486f31d3f25c97a3aa20de224afdfc58710",
+  "output_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814"
 }

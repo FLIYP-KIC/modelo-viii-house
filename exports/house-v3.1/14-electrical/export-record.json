@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-14-electrical",
-  "exported_at_utc": "2026-11-03T20:15:04+00:00",
+  "exported_at_utc": "2026-11-04T19:48:35+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/14-electrical/export-spec.json",
   "drawing_reference": "E-1\u2026E-3 power and low-voltage plans (positions per E-x, \u00b15 cm)",
@@ -1970,20 +1970,20 @@
       "mesh": "E1-098 | switch | Stair (17)",
       "bounds_m": [
         [
-          4.572,
-          6.456784,
+          4.587,
+          6.526784,
           3.7523
         ],
         [
-          4.584,
-          6.526784,
+          4.657,
+          6.538784,
           3.8673
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "53a017cd6f4678701332e59c1f4cb1b120c48574823141b61ac90957b8cf73b9"
+        "sha256": "69d29dc24e5a99297033dab3f6138c3e172eeee25d2cd71937c024765fa03827"
       }
     },
     {
@@ -2637,8 +2637,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
-    "bytes": 362716,
-    "sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
+    "bytes": 362652,
+    "sha256": "2f44a21d8b4da86d610f27cb21925e5d269bed048176249b338e4fccf7279b3f"
   },
   "fbx_contents": {
     "fbx_version": 7400,

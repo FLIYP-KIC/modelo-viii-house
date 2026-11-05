@@ -8,7 +8,7 @@
   "Side facades of an interior (non-corner) lot: A-3 draws only the two corner-option elevations; blocked on RFI-005",
   "The 19'-6\" volume running about 20'-11\" back along the right side (A-3 right elevation, A-4 sections A and B, about 13'-2\" wide) against A-2 and v2, which show only the front facade and a 5'-0\" return: conflict in the drawings, RFI-003; not a check until answered",
   "Front entry bay glazing B and the lower edge of the tiled front volume (A-3 frontal elevation): part of RFI-003 (DRAW-003); values tabled in docs/ACCURACY_FINDINGS.md",
-  "Stair soffit, waist and guard heights (A-7, S-1 stair sections): the stair stays schematic under RFI-002 (DRAW-002)",
+  "Stair soffit and waist (A-7, S-1 stair sections): the stair stays schematic under RFI-002 (DRAW-002). Since the 2026-11-04 stair review the guard between the flights is checked at its top (UF-59); whether the hall-end guard is a rail or a solid 4\" wall is RFI-016",
   "S-3 roof beams and S-1 column sizes: columns 1-3 sit inside block walls (the nibs are checked by GF-08 and GF-18); S-3 was not read for dropped beams in S05b",
   "Mounting heights of switches, receptacles and smoke detectors: the E-3 notes were not read in S05b"
  ],
@@ -711,6 +711,20 @@
     "object": "Neutral ground | not surveyed terrain",
     "side": "max"
    }
+  },
+  {
+   "id": "GF-43",
+   "area": "Storage closet (8)",
+   "what": "closet right wall stops under the stair landing slab",
+   "sheet": "A-7",
+   "pdf_page": 8,
+   "expected": "3'-7\"",
+   "measure": {
+    "type": "level",
+    "object": "Under-stair closet side | wall",
+    "side": "max"
+   },
+   "note": "Found on the owner's walkthrough (stair review, 2026-11-04): v2 stood it 5'-0\" high, 0.315 m above the landing (F-24). A-7 section A dimensions it 3'-7\" to the landing slab; the model's landing stays a solid block (RFI-002)"
   },
   {
    "id": "UF-01",
@@ -2007,6 +2021,55 @@
     "object": "Master bathroom WC wall | wall"
    },
    "note": "A-5 chain 6\" + 2'-9\" + 2'-3\" opening + 4\"; A-1 vectors draw the wall to x 2.400 m (S06a)"
+  },
+  {
+   "id": "UF-57",
+   "area": "Stair (17) / W.I.C. (13)",
+   "what": "the 3'-2\" block piece of the stair / walk-in closet wall",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "3'-2\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Master closet rear partition | block wall at stair"
+   },
+   "note": "Found on the owner's walkthrough (stair review, 2026-11-04): A-1 and A-7 chain 4\" + 3'-2\" (concrete block) + 6'-6\"; v2 left the 3'-2\" piece out, a full-height opening (F-25)"
+  },
+  {
+   "id": "UF-58",
+   "area": "Stair (17) / W.I.C. (13)",
+   "what": "stair / walk-in closet wall continuous: the 3'-2\" piece meets the 6'-6\" piece",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Master closet rear partition | block wall at stair",
+     "max"
+    ],
+    "to": [
+     "Master closet rear partition | wall.001",
+     "min"
+    ]
+   },
+   "note": "With UF-57, the wall runs unbroken from the 4\" piece to the exterior wall (F-25)"
+  },
+  {
+   "id": "UF-59",
+   "area": "Stair (17)",
+   "what": "guard between the two flights: top 3'-0 3/4\" above the second floor at the top step",
+   "sheet": "A-7",
+   "pdf_page": 8,
+   "expected": "11'-6.75\"",
+   "measure": {
+    "type": "level",
+    "object": "Stair guard wall | between flights",
+    "side": "max"
+   },
+   "note": "Found on the owner's walkthrough (stair review, 2026-11-04): v2 had no guard on the upper flight's open side (F-26). A-7 sections A and B: a 4\" wall whose top runs 3'-0 3/4\" above the nosings, from the landing edge to the hall end (8'-6\" + 3'-0 3/4\")"
   },
   {
    "id": "K-01",
