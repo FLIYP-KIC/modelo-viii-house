@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-04. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase 3, realism, has started. The whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Since S10 every surface wears a shared look-dev material (D023, [LOOKDEV.md](LOOKDEV.md)), all `proposed`. Lighting, exposure, site and staging are still the template's or missing.
+Updated: 2026-11-04. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase 3, realism, has started. The whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Since S10 every surface wears a shared look-dev material (D023, [LOOKDEV.md](LOOKDEV.md)), all `proposed`. On 2026-11-04 three stair errors from v2, found on the owner's walkthrough, were fixed in the masters and in Unreal (D024). Lighting, exposure, site and staging are still the template's or missing.
 
 ## Current assets
 
@@ -275,6 +275,31 @@ The powder room was exported from v3.1 with stable mesh names. Unreal's 30 meshe
   Smooth enough to review and walk through. The film is rendered offline, frame by frame, so its quality does not depend on these numbers.
 - **Still plain:** light, sky and exposure are the template's (auto exposure on, a blue sky light), which makes walls read bluish and blotchy. There is no site yet. The imported normals are not yet inspected (IMPORT-002, now S11).
 - **Records:** evidence is in `evidence/unreal/2026-11-03-s10/` and `evidence/lookdev/`. Backup: `ModelVIII-20261104T152614Z.zip` (milestone). [Session](sessions/2026-11-03-claude-s10-look-dev.md).
+
+## Stair corrections (2026-11-04, D024)
+
+The owner saw two problems on the walkthroughs. The investigation found three errors, all carried over from v2, and the owner approved fixing all three ([ACCURACY_FINDINGS.md](ACCURACY_FINDINGS.md)):
+
+| Fix | What was wrong | What the build does now | Drawing |
+| --- | --- | --- | --- |
+| F-24 | The storage closet's side wall rose 5'-0" and stuck up through the landing | Lowers it to 3'-7", under the landing slab | A-7 section A |
+| F-25 | A 3'-2" piece of the stair / walk-in closet wall was missing, leaving an opening at the top of the second flight on the left | Adds the piece, floor to ceiling, like its neighbours (a block wall on A-1) | A-1, A-7 |
+| F-26 | The second flight's open side had no guard over the first flight | Adds a 4" plastered guard wall between the flights, its top 3'-0 3/4" above the nosings | A-7 plan, sections A and B |
+
+- **Side effect, intended:** the stair switch E1-098 now sits on the new wall piece at its drawn spot, so RFI-015 lists five symbols, not six.
+- **New question:** RFI-016 asks whether the stair guards are solid walls or railings, in what finish, and whether there is a handrail. Until it is answered, the hall end keeps v2's bronze rail and there is no handrail.
+- **Checks:**
+  - room audits 173 ok / 1 wrong / 1 missing of 175, with 4 new checks (GF-43, UF-57, UF-58, UF-59); the open items are unchanged (ST-02, PR-09);
+  - master audit 25/25;
+  - export 14 groups and 630 meshes.
+- **In Unreal:**
+  - groups 06, 07, 08 and 14 reimported, adding the 2 new meshes;
+  - mesh rules set on the 2 new meshes, 0 breaks;
+  - look-dev materials on 630 of 631 slots;
+  - verify 19/19.
+
+  Group 08 gained its own imported "Warm white plaster" material (45 imported materials now); the actor overrides cover it, as everywhere else.
+- **Records:** before/after pictures are in `evidence/v3/stair-review-2026-11-04/`, Unreal evidence is in `evidence/unreal/2026-11-04-stairs/`. Backup: `ModelVIII-20261105T032813Z.zip`. [Session](sessions/2026-11-04-claude-stair-fixes.md).
 
 ## Next milestone
 

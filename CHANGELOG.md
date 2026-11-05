@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-04 — stair corrections from the owner's walkthrough (D024)
+
+- **Findings:** the owner saw something standing on the stair landing and an opening at the top of the second flight. Checked against A-1 and A-7, both were v2 errors, and a third was found: no guard between the flights (ACCURACY_FINDINGS.md, stair review).
+- **Build (`scripts/build_v3.py`):**
+  - `fix_closet_side_wall` (F-24) lowers the storage closet's right wall from 5'-0" to 3'-7", under the landing;
+  - `fix_stair_closet_wall` (F-25) adds the missing 3'-2" piece of the stair / walk-in closet wall, before the engineer elements;
+  - `fix_stair_guard` (F-26) adds a 4" plastered guard wall between the flights, its top 3'-0 3/4" above the nosings, through a new `add_prism` helper;
+  - a new `require_name` guard stops the build if Blender renames a new object (v2 holds unused objects with the names it would take).
+- **Rebuilt:** both masters, the previews, the build and export-prep records. Stair switch E1-098 now sits on the new wall piece at its drawn spot (RFI-015 now lists five symbols).
+- **Checks:** room audits 173 ok / 1 wrong / 1 missing of 175 (new GF-43, UF-57, UF-58, UF-59), master audit 25/25, export 14 groups and 630 meshes. Before/after pictures and the new checks run on v2 are in `evidence/v3/stair-review-2026-11-04/`.
+- **Unreal:** groups 06, 07, 08 and 14 reimported, mesh rules and look-dev materials reapplied (630 of 631 slots), check 19/19. Evidence in `evidence/unreal/2026-11-04-stairs/`.
+- **Questions:** new RFI-016 on the stair guards' type and finish and the handrail.
+- **Backup:** `ModelVIII-20261105T032813Z.zip`.
+
 ## 2026-11-04 — plan S10: the look-dev foundation
 
 - **Material system (D023):** `unreal/lookdev/materials.json` defines five master materials, 15 house instances and 3 look-dev helpers, with every parameter's default and sensible range.

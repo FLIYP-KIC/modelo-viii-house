@@ -1,0 +1,102 @@
+{
+ "run_at_utc": "2026-11-05T01:49:51+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "06",
+   "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+   "content": "/Game/House/Architecture/06_GF_Partitions",
+   "scene_import_asset": "/Game/House/Architecture/06_GF_Partitions/SceneImport_Modelo-VIII-v3_1-06-gf-partitions.SceneImport_Modelo-VIII-v3_1-06-gf-partitions",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 14
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 14
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "07",
+   "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+   "content": "/Game/House/Architecture/07_UF_Partitions",
+   "scene_import_asset": "/Game/House/Architecture/07_UF_Partitions/SceneImport_Modelo-VIII-v3_1-07-uf-partitions.SceneImport_Modelo-VIII-v3_1-07-uf-partitions",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 116
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 117
+   },
+   "assets_added": [
+    "Master_closet_rear_partition___block_wall_at_stair"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "08",
+   "level": "/Game/House/Maps/L_House_08_Stairs",
+   "content": "/Game/House/Architecture/08_Stairs",
+   "scene_import_asset": "/Game/House/Architecture/08_Stairs/SceneImport_Modelo-VIII-v3_1-08-stairs.SceneImport_Modelo-VIII-v3_1-08-stairs",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 27
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 28
+   },
+   "assets_added": [
+    "Stair_guard_wall___between_flights",
+    "Warm_white_plaster"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "14",
+   "level": "/Game/House/Maps/L_House_14_Electrical_Devices",
+   "content": "/Game/House/Fixtures/14_Electrical_Devices",
+   "scene_import_asset": "/Game/House/Fixtures/14_Electrical_Devices/SceneImport_Modelo-VIII-v3_1-14-electrical.SceneImport_Modelo-VIII-v3_1-14-electrical",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 93
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 93
+   },
+   "assets_added": [],
+   "assets_removed": []
+  }
+ ]
+}

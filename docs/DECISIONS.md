@@ -227,3 +227,17 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Nanite rule, both ways:** `apply_mesh_rules.py` turns Nanite off on meshes with a translucent material or a slot named "glass" or "water" (whole words), and back on for every other mesh. Translucent overrides do not change a mesh's own material, so the slot name has to count.
 - **Textures:** CC0 only (D014), each approved by the owner and checked (TOOLING_SECURITY.md), at 2K unless a close-up needs 4K. `lookdev_build.py` refuses a file whose SHA-256 is not in the download record. Files are not in Git (D013).
 - **Why:** later sessions only choose values in one file, the update loop keeps working, and nothing touches imported geometry.
+
+## D024 — stair corrections from the owner's walkthrough (owner approved, 2026-11-04)
+
+- **Trigger:** on the Unreal walkthroughs the owner saw something standing on the stair landing and an opening at the top of the second flight. The check against A-1 and A-7 confirmed both and found a missing guard (ACCURACY_FINDINGS.md, stair review).
+- **Answer:** the owner asked for all three to be fixed before S11:
+  - F-24, the closet wall top lowered under the landing;
+  - F-25, the missing 3'-2" wall piece added;
+  - F-26, a guard wall added between the flights.
+- **Interpretation (provisional, RFI-016):**
+  - A-7 draws the divider as a solid 4" element with no material, so it is modelled as a plastered wall like the house's block walls.
+  - The hall-end guard stays v2's bronze rail, although A-7 may draw it solid too.
+  - No handrail is modelled.
+- **Route:** the update runbook, as for D022: the build scripts, both rebuild stages, the audits and the export, then a reimport of the changed Unreal groups with the look-dev materials reapplied.
+- **Why:** these are drawing corrections, so the model follows the drawings. The guard's look stays open until RFI-016 is answered.

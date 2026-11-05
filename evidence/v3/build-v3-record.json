@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-03T20:06:48+00:00",
+  "built_at_utc": "2026-11-04T19:47:37+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b and S09: architectural corrections F-01...F-06 and F-14...F-23, the owner's carport garage door (D022), then the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b and S09 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-26, the owner's carport garage door (D022), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -15,13 +15,13 @@
     {
       "scene": "Review - Ground floor",
       "cut_height_m": 1.0058,
-      "copies": 148,
+      "copies": 149,
       "preview": "assets/previews/house-ground-floor-v3.png"
     },
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 326,
+      "copies": 328,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
@@ -345,6 +345,35 @@
           6.8824,
           7.5448,
           1.524
+        ]
+      ]
+    },
+    {
+      "fix": "F-24",
+      "object": "Under-stair closet side | wall",
+      "action": "z max 1.5240 -> 1.0922 m",
+      "before": [
+        [
+          6.7808,
+          6.5532,
+          0.0
+        ],
+        [
+          6.8824,
+          7.5448,
+          1.524
+        ]
+      ],
+      "after": [
+        [
+          6.7808,
+          6.5532,
+          0.0
+        ],
+        [
+          6.8824,
+          7.5448,
+          1.0922
         ]
       ]
     },
@@ -2031,6 +2060,24 @@
           0.658,
           0.8385,
           0.2286
+        ]
+      ]
+    },
+    {
+      "fix": "F-25",
+      "object": "Master closet rear partition | block wall at stair",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          -0.4826,
+          -0.0762,
+          -1.2192
+        ],
+        [
+          0.4826,
+          0.0762,
+          1.2192
         ]
       ]
     },
@@ -4093,13 +4140,13 @@
       "before": null,
       "after": [
         [
-          4.572,
-          6.4568,
+          4.587,
+          6.5268,
           3.7523
         ],
         [
-          4.584,
-          6.5268,
+          4.657,
+          6.5388,
           3.8673
         ]
       ]
@@ -5129,8 +5176,26 @@
           1.1654
         ]
       ]
+    },
+    {
+      "fix": "F-26",
+      "object": "Stair guard wall | between flights",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          -0.9779,
+          -0.0508,
+          -1.7621
+        ],
+        [
+          0.9779,
+          0.0508,
+          1.7621
+        ]
+      ]
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "99d82daed7ed5753039309d626e3b611f03550e2ee360ff051f2edba5eeb2ff5"
+  "output_sha256": "5715f92285a06bc71f134accf1469486f31d3f25c97a3aa20de224afdfc58710"
 }

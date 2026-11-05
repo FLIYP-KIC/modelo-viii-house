@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-04T02:29:28+00:00",
+ "checked_at_utc": "2026-11-05T03:25:30+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -22,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "628 meshes"
+   "expected": "630 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 628
+    "compared": 630
    },
    "expected": "<= 0.5 cm"
   },
@@ -187,7 +187,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "10f4fc2b6ce2b32770c784c6c5f55f79c78f4bb58b84193236955fd51f5d3a67"
+   "fbx_sha256": "68ea8678a9bfd17968dbe48deeabd7feb3d75118a7aba10dd40f3e1f6c7aff28"
   },
   {
    "id": "02",
@@ -201,7 +201,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7a600192931f30c25ab2ab15abfda3cfb5c48f1e6af0a71c8ff5c6d7a8a900fd"
+   "fbx_sha256": "638192485012ab338b311a8e286f520ddc9d25343f88d275b2694572747f3333"
   },
   {
    "id": "03",
@@ -215,7 +215,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "da6e02154a8e84f21a51781f27407fda3d87a0a360f14b19ec7b09dd562473c7"
+   "fbx_sha256": "7486854457f02769a4cfa1eaabc38777064d592a8f28f8ca48bc81da325c85d2"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "280fd9e67b8f0a0b3c4d3957c375cc039866610b2e0107504714642746e7bf04"
+   "fbx_sha256": "7c487f8eb5525172dd93cfd25ce1967c2b8f102312b85bfad44f03d2580bca0e"
   },
   {
    "id": "05",
@@ -243,7 +243,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "6ca2706e0b21b0379f40117f318476ab52f1d7175953d5faa2c6ed77011a63b5"
+   "fbx_sha256": "6443be01045a4399b7ffeeec4d6bc8adb1b9b65b333e34d3a52de5cd3545cc38"
   },
   {
    "id": "06",
@@ -257,35 +257,35 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "332a027fbfe6adc3abf92460a0e446b9898bf1bbfd9c403828861a81d2d847e7"
+   "fbx_sha256": "fbcb61ee0d944bc44209f4f1f7e0278f90e2973e58b67b342750c772c3182c71"
   },
   {
    "id": "07",
    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
    "content": "/Game/House/Architecture/07_UF_Partitions",
-   "record_meshes": 116,
+   "record_meshes": 117,
    "orphan_mesh_assets": [],
-   "matched_once": 116,
+   "matched_once": 117,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "8ebf11c257aff44d402a5c1cb1552f76d2e6423dd9a8c54f0b2caad8de1ba208"
+   "fbx_sha256": "fdf2b630dd8f2b027d3cf59f367620ffdbbadf7d418b6d79fc8dc6f5b8e01aa9"
   },
   {
    "id": "08",
    "level": "/Game/House/Maps/L_House_08_Stairs",
    "content": "/Game/House/Architecture/08_Stairs",
-   "record_meshes": 27,
+   "record_meshes": 28,
    "orphan_mesh_assets": [],
-   "matched_once": 27,
+   "matched_once": 28,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
+   "fbx_sha256": "0d971b0822349b7d5b513981cd6b87f179f255429c94f74eed3a8a6314e066fb"
   },
   {
    "id": "09",
@@ -299,7 +299,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "08c6ba202575586b2c905a9a5ec819365f17a42136ff9f4ceecbc94fb46e0ada"
+   "fbx_sha256": "c231b916993c0cc4aac8b1c68e7859213b2b1c7075fbffe9beb1b0be8327e300"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b7b21482f7bbcb134af3203c7757608fe5c4950d3c8e85f0757235e7c69b62ec"
+   "fbx_sha256": "15dfa8704e1007c1cfc499869b0f2e02fb69a49642cdb68101e6ea6a9141b495"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "31fdf0b0273c202931f3a88f81546c61d46033fd9ff882896bf40d28642dcc0b"
+   "fbx_sha256": "687a3a0737962e37fb8d8ab702b89a6bff3fb85766451e2faef38ba823ec36e8"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "56d78cd94827e3c719214a630f2917642a1f279762e69fef967b8269ac26e186"
+   "fbx_sha256": "961bd758efd12505d00ddfad9d14f976bbc68a58fb0c0e305915d7d9bededd77"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "ff6b43b59205cd4e0174d6ce97642055c79d6a56774fab7d7128dd30434f280e"
+   "fbx_sha256": "2f44a21d8b4da86d610f27cb21925e5d269bed048176249b338e4fccf7279b3f"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "c29bb373c61189e75327a761f117b0532c42ea5b50128267325d080382e50615"
+   "fbx_sha256": "b32b6974d5a9ab3d776af9d5e08db112ee5ef4b05513af94f38ca3a1502b6be3"
   }
  ],
  "objects": {
@@ -5827,7 +5827,7 @@
      [
       688.238,
       -655.32,
-      152.4
+      109.22
      ]
     ],
     "drift_cm": 0.0
@@ -8547,6 +8547,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Master closet rear partition | block wall at stair",
+    "actor_label": "Master_closet_rear_partition___block_wall_at_stair",
+    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/07_UF_Partitions/Master_closet_rear_partition___block_wall_at_stair.Master_closet_rear_partition___block_wall_at_stair"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      457.2,
+      -652.678,
+      259.08
+     ],
+     [
+      553.72,
+      -637.438,
+      502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Master closet rear partition | wall",
     "actor_label": "Master_closet_rear_partition___wall",
     "level": "/Game/House/Maps/L_House_07_UF_Partitions",
@@ -8880,6 +8904,30 @@
       447.04,
       -754.38,
       351.434
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Stair guard wall | between flights",
+    "actor_label": "Stair_guard_wall___between_flights",
+    "level": "/Game/House/Maps/L_House_08_Stairs",
+    "static_meshes": [
+     "/Game/House/Architecture/08_Stairs/Stair_guard_wall___between_flights.Stair_guard_wall___between_flights"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      447.04,
+      -764.642,
+      -0.0
+     ],
+     [
+      642.62,
+      -754.482,
+      352.425
      ]
     ],
     "drift_cm": 0.0
@@ -14595,13 +14643,13 @@
     ],
     "bounds_cm": [
      [
-      457.2,
-      -652.678,
+      458.7,
+      -653.878,
       375.23
      ],
      [
-      458.4,
-      -645.678,
+      465.7,
+      -652.678,
       386.73
      ]
     ],
@@ -15475,6 +15523,6 @@
    }
   ]
  },
- "level_actor_count": 652,
- "mesh_actor_count": 628
+ "level_actor_count": 654,
+ "mesh_actor_count": 630
 }

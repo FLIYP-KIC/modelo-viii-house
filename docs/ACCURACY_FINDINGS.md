@@ -247,7 +247,7 @@ All 169 elements are placed within ±5 cm of their table rows on every axis chec
 | E1-087 (master vanity wall light) | Drawn over window E; moved 0.69 m to the wall between the two E windows |
 | E1-070 (bedroom 3 receptacle) | Drawn at the glazed bay; moved 0.47 m to the nearest solid piece |
 | E1-095 (hall 3-way switch) | Drawn past the end of the bedroom 3 hall wall; moved 0.70 m onto it |
-| E1-098 (stair 3-way switch) | Drawn past the end of the closet partition; moved 0.12 m |
+| E1-098 (stair 3-way switch) | Drawn past the end of the closet partition; moved 0.12 m. **Superseded 2026-11-04:** the partition's missing 3'-2" piece was added (F-25), and the switch now sits at its drawn spot |
 | A2-015 (porch roof drain) | Drawn on the step parapet; moved 0.15 m and 0.35 m so its whole footprint is on the canopy |
 
 Five roof items moved on one axis and stay checked on the other:
@@ -263,9 +263,22 @@ Five roof items moved on one axis and stay checked on the other:
 | v2 (unchanged) | 171 | 123 | 27 | 21 |
 | v3 after S06a | 169 | 156 | 1 | 12 |
 | v3 after S06b | 171 | 169 | 1 | 1 |
+| v3 after the stair review (2026-11-04) | 175 | 173 | 1 | 1 |
 
 - **Still open:**
   - ST-02 (carport opening; RFI-003);
   - PR-09, the microwave and oven models (F-08), staging for S16.
 - **No regressions:** no row changed status or value between the S06a and S06b v3 reports.
 - **Master audit:** 25/25.
+
+## Stair review (2026-11-04): three errors from the owner's walkthrough
+
+The owner noticed two problems while walking through the house in Unreal: something standing on the stair landing, and an opening on the left at the top of the second flight. Checking the stair against A-1 (PDF page 2) and A-7 (page 8) confirmed both and found a third. All three were already in v2 and were not caught by S05 or S06: the S05 checks measured the stair's treads and widths, not its walls and guards, and F-02 had asked for the under-stair wall heights to be re-checked against the stair, which was never done. The owner approved fixing all three the same day (D024).
+
+| # | Checks | Area | Severity | Drawing says | v2 model has | Fixed in v3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-24 | GF-43 | Storage closet (8) right wall, under the landing | wrong | A-7 section A: the closet's 4" right wall stops under the landing slab, 3'-7" above the ground floor, with an empty void beyond | The wall stands 5'-0" high (x 6.781–6.882 m since F-02), so its top 0.315 m stands on the landing, across the half where the second flight starts | Top lowered to 3'-7"; inside the solid landing block it is now hidden |
+| F-25 | UF-57, UF-58 | Wall between the stair and the walk-in closet (13) | missing | A-1 and A-7: one continuous wall, chain 4" + 3'-2" + 6'-6", the 3'-2" piece in concrete block | The 3'-2" piece is absent: a full-height opening (x 4.572–5.537 m) from the top of the second flight into the walk-in closet, whose floor ends at the open stairwell | Piece added, 6" thick like its neighbours, floor to ceiling. The stair 3-way switch E1-098, drawn on it, now sits at its drawn spot (RFI-015) |
+| F-26 | UF-59 | Guard between the two flights | missing | A-7 plan: a 4" divider between the flights, from the hall end to the landing. Sections A and B: a solid guard whose top runs 3'-0 3/4" above the nosings, rising from the landing | Only the closet rear wall, flat-topped at 1.097 m. The second flight's open side drops to the first flight with no guard, and from the first flight one sees into the closet under the second flight | A 4" plastered guard wall (y 7.545–7.646 m) from the landing edge (x 6.426 m) to the hall-end rail (x 4.470 m), standing on the closet rear wall, its top 3'-0 3/4" above the nosing line (2.315 m at the landing end, 3.524 m at the top; UF-59 checks the top, and ray casts at treads 8–14 measured 0.934 m above each nosing). It also closes the closet from the first flight and fills the 4" slot beside the closet left wall's end. The hall-end rail stays as v2 modelled it (RFI-016) |
+
+Each fix is a step in `scripts/build_v3.py` (`fix_closet_side_wall`, `fix_stair_closet_wall` before the engineer elements, `fix_stair_guard` after them). The landing stays a solid block from the floor and the stair's soffit and waist stay schematic under RFI-002.

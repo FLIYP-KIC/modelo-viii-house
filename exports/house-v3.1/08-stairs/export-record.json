@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-08-stairs",
-  "exported_at_utc": "2026-11-03T20:15:01+00:00",
+  "exported_at_utc": "2026-11-04T19:48:32+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/08-stairs/export-spec.json",
   "drawing_reference": "A-1/A-2 stair; A-7",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 27
+      "actual": 28
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 27,
-      "expected": 27
+      "actual": 28,
+      "expected": 28
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 27,
+        "compared": 28,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 27,
+        "compared": 28,
         "over_tolerance_m": {}
       }
     },
@@ -418,6 +418,33 @@
         "vertices": 8,
         "faces": 6,
         "sha256": "7f5bab25c89c56d144760ebbbdd3764aab0e287abc31a98ba30dc945184b570e"
+      }
+    },
+    {
+      "name": "Stair guard wall | between flights",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Stair guard wall | between flights",
+      "bounds_m": [
+        [
+          4.4704,
+          7.544816,
+          0.0
+        ],
+        [
+          6.4262,
+          7.646416,
+          3.52425
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 20,
+        "sha256": "36a9cc0e53c95eb6b930a080a30bc731b3e67b87c30b65e43ff471063fe23cb6"
       }
     },
     {
@@ -855,8 +882,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
-    "bytes": 130956,
-    "sha256": "822c64699e7faebab1da4d7e673c0b3189ca167520fe0a18b89db3b3e57c6a15"
+    "bytes": 135372,
+    "sha256": "0d971b0822349b7d5b513981cd6b87f179f255429c94f74eed3a8a6314e066fb"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -881,6 +908,7 @@
       "Stair guard baluster.008",
       "Stair guard baluster.009",
       "Stair guard top rail",
+      "Stair guard wall | between flights",
       "Stair lower flight tread 1",
       "Stair lower flight tread 2",
       "Stair lower flight tread 3",
@@ -910,6 +938,7 @@
       "Stair guard baluster.008",
       "Stair guard baluster.009",
       "Stair guard top rail",
+      "Stair guard wall | between flights",
       "Stair lower flight tread 1",
       "Stair lower flight tread 2",
       "Stair lower flight tread 3",

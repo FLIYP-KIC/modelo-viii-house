@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-06-gf-partitions",
-  "exported_at_utc": "2026-11-03T21:48:26+00:00",
+  "exported_at_utc": "2026-11-04T19:48:31+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "75775851a35cdfd4599b300d3acf48e7012145e6b7119458312749a29dbe6b7a",
+  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/06-gf-partitions/export-spec.json",
   "drawing_reference": "A-1 ground floor plan (PDF 2)",
@@ -492,20 +492,20 @@
         [
           6.882384,
           7.544816,
-          1.524
+          1.0922
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "bf04422b2a5c90eef04ed8f5b46ceda2393a8ba443830fa0612c5e14f57f974f"
+        "sha256": "49c503f3d3516004c9eb8eca0dd633fabc632f452e1a9bd543b4bb5dc783ad41"
       }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
-    "bytes": 66812,
-    "sha256": "332a027fbfe6adc3abf92460a0e446b9898bf1bbfd9c403828861a81d2d847e7"
+    "bytes": 66844,
+    "sha256": "fbcb61ee0d944bc44209f4f1f7e0278f90e2973e58b67b342750c772c3182c71"
   },
   "fbx_contents": {
     "fbx_version": 7400,
