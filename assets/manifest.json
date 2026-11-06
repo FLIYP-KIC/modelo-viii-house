@@ -543,6 +543,16 @@
       "sha256": "51b09ab7536de180b942b13b735fe7adfe5570548b7c5ef35ee37ebbda4f0537"
     },
     {
+      "path": "evidence/unreal/2026-11-06-s11-floor/floor-apply.json",
+      "bytes": 1404,
+      "sha256": "a189ea31f88ee44a8df7f14a2580295c38a56177d28c789f0f857fb95170c788"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/floor-check.json",
+      "bytes": 1406,
+      "sha256": "1d993ba9a95263b9a5a25c3843a59a2c8f5b5c361edd7959bd26665ae5398d95"
+    },
+    {
       "path": "evidence/unreal/2026-11-06-s11-floor/global-comparison.jpg",
       "bytes": 161894,
       "sha256": "8ee0f07a8aef2b042d14ca8f183594135fea3966f8367808b8f058815211739d"
@@ -553,6 +563,11 @@
       "sha256": "5645750e4a6ebb574d7cc6881bb385501722856157b6d3bc4ff3ac69d1114455"
     },
     {
+      "path": "evidence/unreal/2026-11-06-s11-floor/house-checks.json",
+      "bytes": 3250,
+      "sha256": "6658de9133fd44d2b925a4ed60cd0c47a6c9da882b8d7a574190a91389cd4dab"
+    },
+    {
       "path": "evidence/unreal/2026-11-06-s11-floor/kitchen-wide-local.jpg",
       "bytes": 160708,
       "sha256": "2784cd2e737378b58389c76c323d1906d641772512fc9eb5b0a778c1fbfeb46b"
@@ -561,6 +576,31 @@
       "path": "evidence/unreal/2026-11-06-s11-floor/kitchen-wide-local.json",
       "bytes": 3302,
       "sha256": "e0656a845ad7a0acaae09edd98e8095701c9f2cf5ea6aea7dcc8b04f06fdfb89"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/living-local.jpg",
+      "bytes": 156070,
+      "sha256": "f03eb0ed05a48621670e5c989525f604b800e360ebebb782b144b64d63fad363"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/living-local.json",
+      "bytes": 3312,
+      "sha256": "fac50532925b15b005e7f93cfac1cf352f309c203787c8a2fdb0dfbd4926d8a5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/saved-six-views-repeat.json",
+      "bytes": 1459,
+      "sha256": "e873fc11753df2348fe970d329303cbd7b59078a139dd38080d27caaabca8732"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/saved-six-views.jpg",
+      "bytes": 223917,
+      "sha256": "1e190c257f706997a5d6c290619ae7bddbcd614e894f65899b704f31b7248241"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/saved-six-views.json",
+      "bytes": 1459,
+      "sha256": "53dfb90cd5602a44f68914a739f028c69c1a57f323a00d110522842162b921db"
     },
     {
       "path": "evidence/unreal/2026-11-06-s11-step2/1a-lookdev-build-before-fix.json",
@@ -1129,8 +1169,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 6746,
-      "sha256": "6079a00e139966e520ea5aa01f96a6c5a6fd814645023223872e797aed219cea"
+      "bytes": 7522,
+      "sha256": "0fb0036f7effcff2b94c725966d717c78206ef443da1100d0f2c22a2ef12bfad"
     },
     {
       "path": "unreal/lookdev/materials.json",

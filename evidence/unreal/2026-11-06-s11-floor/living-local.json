@@ -1,0 +1,126 @@
+{
+ "started_at_utc": "2026-11-06T22:38:05+00:00",
+ "spots_set": "floor-local-test",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261106T223805Z",
+ "floor_actors": {
+  "Ground floor finish": {
+   "actor": "/Game/House/Maps/L_House_01_GF_Shell.L_House_01_GF_Shell:PersistentLevel.Ground_floor_finish_0",
+   "mesh": "/Game/House/Architecture/01_GF_Shell/Ground_floor_finish.Ground_floor_finish",
+   "bounds_cm": [
+    [
+     0.0,
+     -1597.7616,
+     0.0
+    ],
+    [
+     767.08,
+     0.0,
+     0.762
+    ]
+   ],
+   "materials": [
+    "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic"
+   ],
+   "nanite_enabled": true,
+   "position_precision": -2147483648,
+   "fallback_relative_error": 1.0
+  },
+  "Ground slab | footprint A-1": {
+   "actor": "/Game/House/Maps/L_House_01_GF_Shell.L_House_01_GF_Shell:PersistentLevel.Ground_slab___footprint_A-1_0",
+   "mesh": "/Game/House/Architecture/01_GF_Shell/Ground_slab___footprint_A-1.Ground_slab___footprint_A-1",
+   "bounds_cm": [
+    [
+     0.0,
+     -1597.7616,
+     -15.24
+    ],
+    [
+     767.08,
+     0.0,
+     0.0
+    ]
+   ],
+   "materials": [
+    "/Game/House/Materials/Instances/MI_Concrete_Exposed.MI_Concrete_Exposed"
+   ],
+   "nanite_enabled": true,
+   "position_precision": -2147483648,
+   "fallback_relative_error": 1.0
+  }
+ },
+ "nanite_before": 1,
+ "nanite_comparison": false,
+ "nanite_after": 1,
+ "finished_at_utc": "2026-11-06T22:38:39+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261106T223805Z/kitchen-from-living-lit-baseline.png",
+   "bytes": 2927907,
+   "condition": "baseline",
+   "component_disallow_nanite": {
+    "Ground floor finish": false,
+    "Ground slab | footprint A-1": false
+   }
+  },
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261106T223805Z/kitchen-from-living-lit-tile-fallback.png",
+   "bytes": 2785889,
+   "condition": "tile-fallback",
+   "component_disallow_nanite": {
+    "Ground floor finish": true,
+    "Ground slab | footprint A-1": false
+   }
+  },
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261106T223805Z/kitchen-from-living-lit-slab-fallback.png",
+   "bytes": 3010519,
+   "condition": "slab-fallback",
+   "component_disallow_nanite": {
+    "Ground floor finish": false,
+    "Ground slab | footprint A-1": true
+   }
+  },
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261106T223805Z/kitchen-from-living-lit-both-fallback.png",
+   "bytes": 2815036,
+   "condition": "both-fallback",
+   "component_disallow_nanite": {
+    "Ground floor finish": true,
+    "Ground slab | footprint A-1": true
+   }
+  },
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261106T223805Z/kitchen-from-living-lit-restored.png",
+   "bytes": 2999066,
+   "condition": "restored",
+   "component_disallow_nanite": {
+    "Ground floor finish": false,
+    "Ground slab | footprint A-1": false
+   }
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 5
+}

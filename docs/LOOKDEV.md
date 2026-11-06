@@ -137,6 +137,10 @@ The reasons for each value are in `materials.json` (`why`).
   its `linear_mean` and its `arm_roughness_mean`. Measure those two on a 256 px copy (linear = sRGB decoded); the S10
   session record shows how.
 
+## Ground-floor tile rendering
+
+On the imported group 01 ground-floor finish component, the look-dev pass sets `disallow_nanite`. The tile uses its fallback mesh while the slab and the rest of the house keep their existing settings. Two fixed-camera comparisons reproduced a mottled concrete-like band with the original tile setting. Switching only the tile to fallback cleared both views. `lookdev_assign.py --apply` sets the component flag, `--check` verifies it, and `--remove` clears it along with the look-dev materials. Reapply and check after a group 01 reimport. [S11 measurements and pictures](sessions/2026-11-06-codex-s11-floor.md)
+
 ## How to dress a room
 
 1. Decide the look in `L_LookDev` first: put the instance on a swatch, check it against the 1 m cube, the grey card and

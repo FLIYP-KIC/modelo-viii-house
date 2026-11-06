@@ -2,7 +2,7 @@
 
 ## 2026-11-06 — S11 kitchen floor comparison
 
-The fixed-camera comparison reproduced the concrete-looking band in the lit kitchen with Nanite on. Switching it off cleared the band. The new inspection modes record the render settings and restore them after capture. See the [session](docs/sessions/2026-11-06-codex-s11-floor.md).
+Fixed the concrete-looking bands across the ground-floor kitchen tile. Two camera angles isolated the tile component. After reopening, six views showed the saved result and the material and house audits passed. The verified milestone backup is `ModelVIII-20261106T224117Z.zip`. [Pictures and session](docs/sessions/2026-11-06-codex-s11-floor.md).
 
 ## 2026-11-06 — S11 paused after step 2: hand-over
 

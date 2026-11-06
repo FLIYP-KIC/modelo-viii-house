@@ -107,7 +107,8 @@
    "git_head": "660fa421f92e2cbd9f5de5e01106bf5b37b408a4",
    "git_tree_had_changes": false,
    "note": "stair fixes F-24..F-26 (D024): groups 06, 07, 08, 14 reimported, look-dev on 630/631 slots, verify 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-06T22:41:34+00:00"
   },
   {
    "name": "ModelVIII-20261106T215346Z.zip",
@@ -137,6 +138,21 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "Milestone before the hand-over to ChatGPT (AGENTS.md, D020): S11 paused after step 2 (D026); content unchanged since ModelVIII-20261106T215346Z.zip",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261106T224117Z.zip",
+   "created_utc": "2026-11-06T22:41:17+00:00",
+   "project": "ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 168924370,
+   "sha256": "a2b1ff11aa79529926a639f3cd8936c54d2d54e6a1c77a4fb911699b4c6013ef",
+   "files": 1394,
+   "tree_sha256": "b8d17904f46f1722e27f1047b92dcb32819aec7d19221e6272c67b903d37520c",
+   "git_head": "6e1950187e6901529b24540aa1ee76f442af0074",
+   "git_tree_had_changes": true,
+   "note": "S11 ground-floor tile component rendering fix, checked from the kitchen and living room. Populated ModelVIII project in the Blender checkout.",
    "milestone": true
   }
  ]
