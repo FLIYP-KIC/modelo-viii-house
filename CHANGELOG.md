@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-06 — Codex pause and return to Claude
+
+Recorded the owner-requested pause after the S11 floor correction, with the branch, live Unreal project, verified backup, open tests and next finish task in the [handoff](docs/sessions/2026-11-06-codex-pause-claude-handoff.md). The saved project matches the existing milestone backup. All binary claims are released.
+
 ## 2026-11-06 — S11 kitchen floor comparison
 
 Fixed the concrete-looking bands across the ground-floor kitchen tile. Two camera angles isolated the tile component. After reopening, six views showed the saved result and the material and house audits passed. The verified milestone backup is `ModelVIII-20261106T224117Z.zip`. [Pictures and session](docs/sessions/2026-11-06-codex-s11-floor.md).
