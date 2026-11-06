@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-11-05. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase 3, realism, has started. The whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Since S10 every surface wears a shared look-dev material (D023, [LOOKDEV.md](LOOKDEV.md)), all `proposed`. On 2026-11-04 three stair errors from v2, found on the owner's walkthrough, were fixed in the masters and in Unreal (D024). Lighting, exposure, site and staging are still the template's or missing. **S11 (the living/kitchen reference, LOOK-001) is in progress:** step 1 found the island built too deep (F-27, provisional), concrete instead of plaster on the ceilings (F-28) and no 3" tile base (F-29); the Normals-view check (IMPORT-002) showed no visible shading fault in that area; a few `staging` pieces join S11 (D025).
+Updated: 2026-11-06. Revision: v3.1 (export-ready v3: S06a corrections, S06b engineer-sheet elements, S07a names/UVs/normals). Phase 3, realism, has started. The whole v3.1 house is in Unreal 5.8.4 (S08), checked mesh by mesh against Blender. Since S09 it has the carport's glass garage door (D022), and design changes follow the proven [update runbook](UPDATE_RUNBOOK.md). Since S10 every surface wears a shared look-dev material (D023, [LOOKDEV.md](LOOKDEV.md)), all `proposed`. On 2026-11-04 three stair errors from v2, found on the owner's walkthrough, were fixed in the masters and in Unreal (D024). Lighting, exposure, site and staging are still the template's or missing. **S11 (the living/kitchen reference, LOOK-001) is in progress:** step 1 found the island built too deep (F-27, provisional), concrete instead of plaster on the ceilings (F-28) and no 3" tile base (F-29); the Normals-view check (IMPORT-002) showed no visible shading fault in that area; a few `staging` pieces join S11 (D025). Step 2 (D026) fixed the three and gave the kitchen doors, drawers, handles, toe kicks and a banded tile backsplash, in Blender and in Unreal (644 meshes, verify 19/19). It also found a floor flaw in Unreal, which step 3 starts with: parts of the tile floor render as the slab's concrete.
 
 ## Current assets
 
@@ -301,9 +301,23 @@ The owner saw two problems on the walkthroughs. The investigation found three er
   Group 08 gained its own imported "Warm white plaster" material (45 imported materials now); the actor overrides cover it, as everywhere else.
 - **Records:** before/after pictures are in `evidence/v3/stair-review-2026-11-04/`, Unreal evidence is in `evidence/unreal/2026-11-04-stairs/`. Backup: `ModelVIII-20261105T032813Z.zip`. [Session](sessions/2026-11-04-claude-stair-fixes.md).
 
+## Reference room (S11, in progress since 2026-11-05)
+
+The living, dining and kitchen are being brought to the first owner look approval (LOOK-001), in seven steps, each with its own owner gate ([session record](sessions/2026-11-05-claude-s11-living-kitchen.md)).
+
+- **Step 1, inspection (done):** the area was compared with A-5 and A-6, and 12 pictures were taken in Lit and World Normal (`scripts/unreal/s11_views.py`). It found F-27…F-29 and no visible shading fault (IMPORT-002).
+- **Step 2, Blender detail (done 2026-11-06, D026):**
+  - F-27: the island cabinet is now 2'-0" deep under the drawn top, with a 1'-3" overhang (`provisional`);
+  - F-28: plaster ceilings;
+  - F-29: a 3" tile base in the living, dining and family rooms;
+  - kitchen doors, drawers, handles and toe kicks, and a 4" stone band under linear backsplash tile.
+- **Step 2 checks:** room audits 181 ok / 1 wrong / 1 missing of 183; master audit 25/25; groups 01, 02, 03 and 09 reimported (644 meshes); look-dev on 646 of 647 slots; verify 19/19. Backup: `ModelVIII-20261106T215346Z.zip`.
+- **Look-dev fix:** rebuilding a master material left about half its old nodes behind (a UE 5.8 behaviour). `lookdev_graph.clear()` now removes them all.
+- **Open flaw:** in Unreal, parts of the tile floor render as the slab's concrete, and which parts changes with the camera and from one run to the next. In Blender and in the FBX the tile sits 7.6 mm above the slab, and verify's bounds check passed; the cause is not established yet. The S11 checklist forbids this, and step 3 starts with a test for it.
+
 ## Next milestone
 
-Plan session S11 next (S00–S10 are done): the living/kitchen reference room (LOOK-001), the first owner look approval. It covers lighting and exposure for that room, the Normals-view check (IMPORT-002), and tuning the plaster and oak. Rooms are dressed only through [LOOKDEV.md](LOOKDEV.md) and `materials.json`, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+S11 continues (S00–S10 are done) with step 3: the floor flaw first, then the materials in `materials.json`. After that come the `staging` pieces (D025), the light and manual exposure, the 1080p stills and clip, and the owner's look decision (LOOK-001). Rooms are dressed only through [LOOKDEV.md](LOOKDEV.md) and `materials.json`, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

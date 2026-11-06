@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-11-06 — S11 step 2: the reference room's Blender detail (D026)
+
+- **Owner approval:** the six-item list from step 1 (D026).
+- **Build:** new `scripts/room_detail.py` (pure geometry, tested in CI by the new `scripts/test_room_detail.py`), called by `build_v3.py`'s new `fix_reference_room` after the engineer elements:
+  - F-27: the island's top keeps the drawn 5'-2" × 3'-4" outline; the cabinet under it is 5'-0" × 2'-0", leaving a 1'-3" seating overhang (provisional);
+  - F-28: the slabs' downward faces take `Warm white plaster`; no geometry moves;
+  - F-29: a 3" tile base in the living, dining and family rooms and at the kitchen return;
+  - the kitchen cabinets get doors and drawers with 3 mm reveals, 4" toe kicks set back 3", and bar handles and pulls (`<cabinet> | handles`), each cabinet within its old bounds;
+  - the backsplash becomes a 4" stone band with 1'-8" of linear tile above it.
+- **New materials:** `Kitchen backsplash tile` and `Cabinet hardware`, with `proposed` instances `MI_Tile_KitchenBacksplash` and `MI_Metal_CabinetHardware` (materials.json, material-map.json); the look-dev sample wall gains a row.
+- **Build fix:** objects the build adds now get their world matrix at once. Before, `build-v3-record.json` logged local bounds for the 18 objects added since S06a, and the review scenes clipped them with stale positions; the two v3 review previews (`assets/previews/house-*-v3.png`) were regenerated.
+- **Checks:** room audits 181 ok / 1 wrong / 1 missing of 183 on v3 and v3.1 (K-01…K-04 now measure the island's top; new K-16…K-21, FN-01, FN-02; nothing lost), master audit 25/25, export 14 groups and 644 meshes. Groups to reimport: 01, 02, 03, 09.
+- **Look-dev fix:** `lookdev_graph.clear()`. UE 5.8's `delete_all_material_expressions` removes only about half the nodes per call, so each rerun of `lookdev_build.py` left about half of the old graph behind as orphan nodes (M_Arch_Opaque had 124 nodes after S10, then 185 and 216 after today's two runs). The two runs before the fix logged 793 "Failed to compile Material" warnings. The rerun with the fix brought the counts back to S10's (124, 85, 72, 71, 4) and logged none. New `scripts/test_lookdev_graph.py`, in CI.
+- **In Unreal** (seven `py` lines, run by the owner; evidence in `evidence/unreal/2026-11-06-s11-step2/`):
+  - groups 01, 02, 03 and 09 reimported: 14 meshes and 2 imported materials added, nothing removed;
+  - mesh rules set on the 14 new meshes, 0 breaks;
+  - look-dev on 646 of 647 slots (16 changed), check passed;
+  - verify 19/19 with 644 meshes, largest drift 0.0001 cm;
+  - 12 pictures, taken twice.
+- **Floor flaw found:** parts of the tile floor render as the slab's concrete, and which parts changes with the camera and between runs. In Blender and in the FBX the tile sits 7.6 mm above the slab, and verify's bounds check passed; the cause is not established. Step 1's pictures had it too. Step 1 had put it down to a ceiling reflection; the record now says that was wrong. Step 3 starts with a read-only test to find the cause.
+- **Backup:** `ModelVIII-20261106T215346Z.zip` (S11 steps 1 and 2); `--prune` moved one older backup to the Trash.
+
 ## 2026-11-05 — plan S11 started: the living/kitchen reference room (LOOK-001), step 1
 
 - **Plan:** the owner chose to put a few `staging` pieces in the living, dining and kitchen during S11, before the light, and to leave the whole-house furnishing in S16 (D025; phase-3-realism.md and the plan log updated).

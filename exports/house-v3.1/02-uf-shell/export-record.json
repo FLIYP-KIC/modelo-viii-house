@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-02-uf-shell",
-  "exported_at_utc": "2026-11-04T19:48:28+00:00",
+  "exported_at_utc": "2026-11-06T13:39:07+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
+  "input_sha256": "98436652dc82cb0bc3b455aff3beb75a51f25680db2f918912ece4984dc0490c",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
   "drawing_reference": "A-2 upper floor plan; A-3/A-4",
@@ -1049,7 +1049,7 @@
       "converted_from_curve": false,
       "materials": [
         "Concrete",
-        null
+        "Warm white plaster"
       ],
       "mesh": "Upper floor slab | 6 in",
       "bounds_m": [
@@ -1073,8 +1073,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
-    "bytes": 120540,
-    "sha256": "638192485012ab338b311a8e286f520ddc9d25343f88d275b2694572747f3333"
+    "bytes": 120700,
+    "sha256": "783a20a448c0322d0f70be22e47c42814781455747335bf9103193a8e7b88fc6"
   },
   "fbx_contents": {
     "fbx_version": 7400,

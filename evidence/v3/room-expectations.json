@@ -2074,28 +2074,30 @@
   {
    "id": "K-01",
    "area": "Kitchen (5)",
-   "what": "island length",
+   "what": "island length (the top)",
    "sheet": "A-5",
    "pdf_page": 6,
    "expected": "5'-2\"",
    "measure": {
     "type": "extent",
     "axis": "x",
-    "object": "Kitchen island"
-   }
+    "object": "Kitchen island stone top"
+   },
+   "note": "F-27 (S11): the drawn outline is the stone top's; the cabinet under it is K-16...K-18"
   },
   {
    "id": "K-02",
    "area": "Kitchen (5)",
-   "what": "island depth",
+   "what": "island depth (the top)",
    "sheet": "A-5",
    "pdf_page": 6,
    "expected": "3'-4\"",
    "measure": {
     "type": "extent",
     "axis": "y",
-    "object": "Kitchen island"
-   }
+    "object": "Kitchen island stone top"
+   },
+   "note": "F-27 (S11): the drawn outline is the stone top's; the cabinet under it is K-16...K-18"
   },
   {
    "id": "K-03",
@@ -2108,14 +2110,15 @@
     "type": "distance",
     "axis": "x",
     "from": [
-     "Kitchen island",
+     "Kitchen island stone top",
      "max"
     ],
     "to": [
      "Kitchen right base",
      "min"
     ]
-   }
+   },
+   "note": "F-27 (S11): measured from the island top, the drawn outline"
   },
   {
    "id": "K-04",
@@ -2132,10 +2135,11 @@
      "max"
     ],
     "to": [
-     "Kitchen island",
+     "Kitchen island stone top",
      "min"
     ]
-   }
+   },
+   "note": "F-27 (S11): measured to the island top, the drawn outline"
   },
   {
    "id": "K-05",
@@ -2304,6 +2308,98 @@
      "pantry"
     ]
    }
+  },
+  {
+   "id": "K-16",
+   "area": "Kitchen (5)",
+   "what": "island cabinet depth under the top",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "2'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Kitchen island"
+   },
+   "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional"
+  },
+  {
+   "id": "K-17",
+   "area": "Kitchen (5)",
+   "what": "island top overhang on the family-room side (seating)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-3\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Kitchen island",
+     "max"
+    ],
+    "to": [
+     "Kitchen island stone top",
+     "max"
+    ]
+   },
+   "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional"
+  },
+  {
+   "id": "K-18",
+   "area": "Kitchen (5)",
+   "what": "island cabinet length under the top",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "5'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Kitchen island"
+   },
+   "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional"
+  },
+  {
+   "id": "K-19",
+   "area": "Kitchen (5)",
+   "what": "backsplash band over the worktop (elevation 1)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "4\"",
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Kitchen backsplash | sink wall"
+   },
+   "note": "D026 (S11)"
+  },
+  {
+   "id": "K-20",
+   "area": "Kitchen (5)",
+   "what": "backsplash tile, band to wall cabinets (elevation 1)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": "1'-8\"",
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Kitchen backsplash tile | sink wall"
+   },
+   "note": "D026 (S11)"
+  },
+  {
+   "id": "K-21",
+   "area": "Kitchen (5)",
+   "what": "door and drawer handles (elevations 1-3)",
+   "sheet": "A-5",
+   "pdf_page": 6,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "| handles"
+    ]
+   },
+   "note": "D026 (S11): one handles object per cabinet"
   },
   {
    "id": "B-01",
@@ -2831,6 +2927,35 @@
     ]
    },
    "note": "Found in S06b: E-1's porch light had no ceiling (F-23)"
+  },
+  {
+   "id": "FN-01",
+   "area": "Living, dining, family room, kitchen",
+   "what": "ceramic tile base height",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "3\"",
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Tile base | kitchen return"
+   },
+   "note": "F-29 (S11): the S11 rooms only; the other rooms A-6 lists follow in S12"
+  },
+  {
+   "id": "FN-02",
+   "area": "Living, dining, family room, kitchen",
+   "what": "tile base along the walls",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": ">= 1",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "tile base"
+    ]
+   },
+   "note": "F-29 (S11)"
   }
  ]
 }

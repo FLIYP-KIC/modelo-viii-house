@@ -1,0 +1,115 @@
+{
+ "run_at_utc": "2026-11-06T17:16:04+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "01",
+   "level": "/Game/House/Maps/L_House_01_GF_Shell",
+   "content": "/Game/House/Architecture/01_GF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/01_GF_Shell/SceneImport_Modelo-VIII-v3_1-01-gf-shell.SceneImport_Modelo-VIII-v3_1-01-gf-shell",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 26
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 31
+   },
+   "assets_added": [
+    "Tile_base___family_room_and_dining_divider",
+    "Tile_base___kitchen_return",
+    "Tile_base___living__front_and_powder_room",
+    "Tile_base___living__wall_stub_by_the_kitchen",
+    "Tile_base___living_and_dining__left_side"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "02",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "content": "/Game/House/Architecture/02_UF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/02_UF_Shell/SceneImport_Modelo-VIII-v3_1-02-uf-shell.SceneImport_Modelo-VIII-v3_1-02-uf-shell",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 35
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 35
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "03",
+   "level": "/Game/House/Maps/L_House_03_Roof",
+   "content": "/Game/House/Architecture/03_Roof",
+   "scene_import_asset": "/Game/House/Architecture/03_Roof/SceneImport_Modelo-VIII-v3_1-03-roof.SceneImport_Modelo-VIII-v3_1-03-roof",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 15
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 15
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "09",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "content": "/Game/House/Fixtures/09_Fixtures",
+   "scene_import_asset": "/Game/House/Fixtures/09_Fixtures/SceneImport_Modelo-VIII-v3_1-09-fixtures.SceneImport_Modelo-VIII-v3_1-09-fixtures",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 9,
+    "StaticMesh": 86
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 11,
+    "StaticMesh": 95
+   },
+   "assets_added": [
+    "Cabinet_hardware",
+    "Kitchen_backsplash_tile",
+    "Kitchen_backsplash_tile___right_wall",
+    "Kitchen_backsplash_tile___sink_wall",
+    "Kitchen_island___handles",
+    "Kitchen_right_base___handles",
+    "Kitchen_sink_base___handles",
+    "Kitchen_tall_cabinet___appliance_housing___handles",
+    "Kitchen_wall_cabinet___over_refrigerator___handles",
+    "Kitchen_wall_cabinets___right_wall___handles",
+    "Kitchen_wall_cabinets___sink_wall___handles"
+   ],
+   "assets_removed": []
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-04T19:47:37+00:00",
+  "built_at_utc": "2026-11-06T13:38:47+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b and S09 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-26, the owner's carport garage door (D022), and the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-29, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -15,7 +15,7 @@
     {
       "scene": "Review - Ground floor",
       "cut_height_m": 1.0058,
-      "copies": 149,
+      "copies": 158,
       "preview": "assets/previews/house-ground-floor-v3.png"
     },
     {
@@ -811,14 +811,14 @@
       "before": null,
       "after": [
         [
-          -0.051,
-          -0.0508,
-          -1.2192
+          2.946,
+          2.8956,
+          2.5908
         ],
         [
-          0.051,
-          0.0508,
-          1.2192
+          3.048,
+          2.9972,
+          5.0292
         ]
       ]
     },
@@ -1053,14 +1053,14 @@
       "before": null,
       "after": [
         [
-          -0.318,
-          -0.381,
-          -1.143
+          6.882,
+          9.906,
+          0.0
         ],
         [
-          0.318,
-          0.381,
-          1.143
+          7.518,
+          10.668,
+          2.286
         ]
       ]
     },
@@ -1071,14 +1071,14 @@
       "before": null,
       "after": [
         [
-          -1.474,
-          -0.1525,
-          -0.381
+          4.57,
+          8.788,
+          1.524
         ],
         [
-          1.474,
-          0.1525,
-          0.381
+          7.518,
+          9.093,
+          2.286
         ]
       ]
     },
@@ -1089,14 +1089,14 @@
       "before": null,
       "after": [
         [
-          -0.1525,
-          -0.4065,
-          -0.381
+          7.213,
+          9.093,
+          1.524
         ],
         [
-          0.1525,
-          0.4065,
-          0.381
+          7.518,
+          9.906,
+          2.286
         ]
       ]
     },
@@ -1107,14 +1107,14 @@
       "before": null,
       "after": [
         [
-          -0.318,
-          -0.4825,
-          -0.2285
+          6.882,
+          10.668,
+          1.829
         ],
         [
-          0.318,
-          0.4825,
-          0.2285
+          7.518,
+          11.633,
+          2.286
         ]
       ]
     },
@@ -1125,14 +1125,14 @@
       "before": null,
       "after": [
         [
-          -1.474,
-          -0.1525,
-          -0.076
+          4.57,
+          8.788,
+          2.286
         ],
         [
-          1.474,
-          0.1525,
-          0.076
+          7.518,
+          9.093,
+          2.438
         ]
       ]
     },
@@ -1143,14 +1143,14 @@
       "before": null,
       "after": [
         [
-          -0.1525,
-          -0.4065,
-          -0.076
+          7.213,
+          9.093,
+          2.286
         ],
         [
-          0.1525,
-          0.4065,
-          0.076
+          7.518,
+          9.906,
+          2.438
         ]
       ]
     },
@@ -1161,14 +1161,14 @@
       "before": null,
       "after": [
         [
-          -0.318,
-          -0.8635,
-          -0.076
+          6.882,
+          9.906,
+          2.286
         ],
         [
-          0.318,
-          0.8635,
-          0.076
+          7.518,
+          11.633,
+          2.438
         ]
       ]
     },
@@ -1179,14 +1179,14 @@
       "before": null,
       "after": [
         [
-          -1.474,
-          -0.006,
-          -0.305
+          4.57,
+          8.788,
+          0.914
         ],
         [
-          1.474,
-          0.006,
-          0.305
+          7.518,
+          8.8,
+          1.524
         ]
       ]
     },
@@ -1197,14 +1197,14 @@
       "before": null,
       "after": [
         [
-          -0.006,
-          -0.553,
-          -0.305
+          7.506,
+          8.8,
+          0.914
         ],
         [
-          0.006,
-          0.553,
-          0.305
+          7.518,
+          9.906,
+          1.524
         ]
       ]
     },
@@ -1621,14 +1621,14 @@
       "before": null,
       "after": [
         [
-          -0.2667,
-          -0.005,
-          -0.6605
+          4.6863,
+          10.276,
+          3.3528
         ],
         [
-          0.2667,
-          0.005,
-          0.6605
+          5.2197,
+          10.286,
+          4.6738
         ]
       ]
     },
@@ -1639,14 +1639,14 @@
       "before": null,
       "after": [
         [
-          -1.473,
-          -0.1525,
-          -0.01
+          4.572,
+          10.388,
+          4.1148
         ],
         [
-          1.473,
-          0.1525,
-          0.01
+          7.518,
+          10.693,
+          4.1348
         ]
       ]
     },
@@ -1831,14 +1831,14 @@
       "before": null,
       "after": [
         [
-          -0.0765,
-          -0.305,
-          -0.0126
+          7.518,
+          7.315,
+          5.0038
         ],
         [
-          0.0765,
-          0.305,
-          0.0126
+          7.671,
+          7.925,
+          5.029
         ]
       ]
     },
@@ -2052,14 +2052,14 @@
       "before": null,
       "after": [
         [
-          -0.658,
-          -0.8385,
-          -0.2286
+          -0.046,
+          4.267,
+          2.4638
         ],
         [
-          0.658,
-          0.8385,
-          0.2286
+          1.27,
+          5.944,
+          2.921
         ]
       ]
     },
@@ -2070,14 +2070,14 @@
       "before": null,
       "after": [
         [
-          -0.4826,
-          -0.0762,
-          -1.2192
+          4.572,
+          6.3744,
+          2.5908
         ],
         [
-          0.4826,
-          0.0762,
-          1.2192
+          5.5372,
+          6.5268,
+          5.0292
         ]
       ]
     },
@@ -5148,14 +5148,14 @@
       "before": null,
       "after": [
         [
-          -2.8961,
-          -0.0225,
-          -1.2154
+          1.5728,
+          0.14,
+          0.0076
         ],
         [
-          2.8961,
-          0.0225,
-          1.2154
+          7.365,
+          0.185,
+          2.4384
         ]
       ]
     },
@@ -5166,14 +5166,14 @@
       "before": null,
       "after": [
         [
-          -2.8461,
-          -0.003,
-          -1.1654
+          1.6228,
+          0.1595,
+          0.0576
         ],
         [
-          2.8461,
-          0.003,
-          1.1654
+          7.315,
+          0.1655,
+          2.3884
         ]
       ]
     },
@@ -5184,18 +5184,647 @@
       "before": null,
       "after": [
         [
-          -0.9779,
-          -0.0508,
-          -1.7621
+          4.4704,
+          7.5448,
+          0.0
         ],
         [
-          0.9779,
-          0.0508,
-          1.7621
+          6.4262,
+          7.6464,
+          3.5243
+        ]
+      ]
+    },
+    {
+      "fix": "F-27",
+      "object": "Kitchen island stone top",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          4.299,
+          10.3971,
+          0.8687
+        ],
+        [
+          5.9077,
+          11.4469,
+          0.9144
+        ]
+      ],
+      "after": [
+        [
+          4.316,
+          10.414,
+          0.8687
+        ],
+        [
+          5.8908,
+          11.43,
+          0.9144
+        ]
+      ]
+    },
+    {
+      "fix": "F-27",
+      "object": "Kitchen island",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          4.316,
+          10.414,
+          0.0
+        ],
+        [
+          5.8908,
+          11.43,
+          0.8687
+        ]
+      ],
+      "after": [
+        [
+          4.3414,
+          10.4394,
+          0.0
+        ],
+        [
+          5.8654,
+          11.049,
+          0.8687
+        ]
+      ]
+    },
+    {
+      "fix": "F-28",
+      "object": "Upper floor slab | 6 in",
+      "action": "2 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          0.0,
+          -0.1524,
+          2.4384
+        ],
+        [
+          7.6708,
+          15.9776,
+          2.5908
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          -0.1524,
+          2.4384
+        ],
+        [
+          7.6708,
+          15.9776,
+          2.5908
+        ]
+      ]
+    },
+    {
+      "fix": "F-28",
+      "object": "Roof slab | 5 in nominal",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          0.0,
+          -0.1524,
+          5.0292
+        ],
+        [
+          7.6708,
+          15.9776,
+          5.1562
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          -0.1524,
+          5.0292
+        ],
+        [
+          7.6708,
+          15.9776,
+          5.1562
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | living and dining, left side",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.152,
+          6.041,
+          0.0076
+        ],
+        [
+          0.164,
+          15.041,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | living, front and powder room",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.256,
+          6.041,
+          0.0076
+        ],
+        [
+          2.87,
+          7.734,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | living, wall stub by the kitchen",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.392,
+          8.624,
+          0.0076
+        ],
+        [
+          3.568,
+          9.562,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | kitchen return",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.456,
+          8.636,
+          0.0076
+        ],
+        [
+          4.57,
+          9.434,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | family room and dining divider",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.392,
+          11.633,
+          0.0076
+        ],
+        [
+          7.518,
+          15.041,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen sink base",
+      "action": "rebuilt with 8 fronts and a toe kick; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          4.57,
+          8.7884,
+          0.0
+        ],
+        [
+          7.5184,
+          9.4224,
+          0.8687
+        ]
+      ],
+      "after": [
+        [
+          4.57,
+          8.7884,
+          0.0
+        ],
+        [
+          7.5184,
+          9.4224,
+          0.8687
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen sink base | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.863,
+          9.4224,
+          0.3035
+        ],
+        [
+          6.8505,
+          9.4544,
+          0.8372
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen right base",
+      "action": "rebuilt with 1 fronts and a toe kick; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          6.8824,
+          9.4224,
+          0.0
+        ],
+        [
+          7.5184,
+          9.906,
+          0.8687
+        ]
+      ],
+      "after": [
+        [
+          6.8824,
+          9.4224,
+          0.0
+        ],
+        [
+          7.5184,
+          9.906,
+          0.8687
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen right base | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          6.8504,
+          9.6002,
+          0.8172
+        ],
+        [
+          6.8824,
+          9.7282,
+          0.8272
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen tall cabinet | appliance housing",
+      "action": "rebuilt with 4 fronts and a toe kick; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          6.882,
+          9.906,
+          0.0
+        ],
+        [
+          7.518,
+          10.668,
+          2.286
+        ]
+      ],
+      "after": [
+        [
+          6.882,
+          9.906,
+          0.0
+        ],
+        [
+          7.518,
+          10.668,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen tall cabinet | appliance housing | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          6.85,
+          10.0325,
+          0.3905
+        ],
+        [
+          6.882,
+          10.5415,
+          1.6675
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinet | over refrigerator",
+      "action": "rebuilt with 1 fronts; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          6.882,
+          10.668,
+          1.829
+        ],
+        [
+          7.518,
+          11.633,
+          2.286
+        ]
+      ],
+      "after": [
+        [
+          6.882,
+          10.668,
+          1.829
+        ],
+        [
+          7.518,
+          11.633,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinet | over refrigerator | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          6.85,
+          11.0865,
+          1.8605
+        ],
+        [
+          6.882,
+          11.2145,
+          1.8705
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinets | right wall",
+      "action": "rebuilt with 2 fronts; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          7.213,
+          9.093,
+          1.524
+        ],
+        [
+          7.518,
+          9.906,
+          2.286
+        ]
+      ],
+      "after": [
+        [
+          7.213,
+          9.093,
+          1.524
+        ],
+        [
+          7.518,
+          9.906,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinets | right wall | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          7.181,
+          9.2323,
+          1.5555
+        ],
+        [
+          7.213,
+          9.7668,
+          1.5655
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinets | sink wall",
+      "action": "rebuilt with 7 fronts; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          4.57,
+          8.788,
+          1.524
+        ],
+        [
+          7.518,
+          9.093,
+          2.286
+        ]
+      ],
+      "after": [
+        [
+          4.57,
+          8.788,
+          1.524
+        ],
+        [
+          7.518,
+          9.093,
+          2.286
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen wall cabinets | sink wall | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.8765,
+          9.093,
+          1.5555
+        ],
+        [
+          6.9235,
+          9.125,
+          1.9465
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen island",
+      "action": "rebuilt with 5 fronts and a toe kick; bevel 7.6 to 2 mm",
+      "before": [
+        [
+          4.3414,
+          10.4394,
+          0.0
+        ],
+        [
+          5.8654,
+          11.049,
+          0.8687
+        ]
+      ],
+      "after": [
+        [
+          4.3414,
+          10.4394,
+          0.0
+        ],
+        [
+          5.8654,
+          11.049,
+          0.8687
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen island | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.6679,
+          10.4074,
+          0.3785
+        ],
+        [
+          5.5389,
+          10.4394,
+          0.8372
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen backsplash | sink wall",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          4.57,
+          8.788,
+          0.914
+        ],
+        [
+          7.518,
+          8.8,
+          1.524
+        ]
+      ],
+      "after": [
+        [
+          4.57,
+          8.788,
+          0.914
+        ],
+        [
+          7.518,
+          8.8,
+          1.0156
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen backsplash tile | sink wall",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.57,
+          8.788,
+          1.0156
+        ],
+        [
+          7.518,
+          8.8,
+          1.524
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen backsplash | right wall",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          7.506,
+          8.8,
+          0.914
+        ],
+        [
+          7.518,
+          9.906,
+          1.524
+        ]
+      ],
+      "after": [
+        [
+          7.506,
+          8.8,
+          0.914
+        ],
+        [
+          7.518,
+          9.906,
+          1.0156
+        ]
+      ]
+    },
+    {
+      "fix": "D026",
+      "object": "Kitchen backsplash tile | right wall",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          7.506,
+          8.8,
+          1.0156
+        ],
+        [
+          7.518,
+          9.906,
+          1.524
         ]
       ]
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "5715f92285a06bc71f134accf1469486f31d3f25c97a3aa20de224afdfc58710"
+  "output_sha256": "24bdaa1c24347bddd35eaed2aebd7733d784557d17d1a58585bce3b1b7161f1b"
 }

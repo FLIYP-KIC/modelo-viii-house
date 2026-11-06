@@ -250,3 +250,17 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Order:** a new S11 task between the materials and the light, so the exposure is set with the furniture in place. The piece list and style go to the owner first.
 - **Unchanged:** the appliances stay Blender placeholders until S16 (PR-09), and S16 still owns the whole-house staging and its approval.
 - **Why:** empty rooms read as unreal, and furniture changes the bounce light and exposure. Without it the look approval would be judged on pictures that undersell the finished room.
+
+## D026 — the S11 step 2 Blender detail list (owner approved, 2026-11-06)
+
+- **Trigger:** S11 step 1 compared the living, dining and kitchen with A-5 and A-6 and found three drawing errors (F-27…F-29) and kitchen joinery the model lacked. The owner approved the list of six changes on 2026-11-06 ("Approve the list").
+- **Answer, in the Blender build (`scripts/room_detail.py`, called by `build_v3.py`):**
+  1. F-27: the island's top keeps the drawn 5'-2" × 3'-4" outline; the cabinet under it is 5'-0" × 2'-0", 1" in from the aisle edge and both ends, leaving a 1'-3" seating overhang on the family-room side. `provisional`: A-5 shows it in its linework without a written dimension.
+  2. F-28: the slabs' downward faces (the ceilings, house-wide, carport included) take `Warm white plaster`; no geometry moves. The stair-well edges of the upper slab stay `Concrete` (S12).
+  3. F-29: a 3" base in the floor tile, 12 mm proud of the plaster, along the walls of the living, dining and family rooms and the kitchen return. The other rooms A-6 lists follow in S12.
+  4. Base cabinets (sink run, right base, tall cabinet, island): doors and drawers with 3 mm reveals, vertical bar handles and horizontal pulls, a 4" toe kick set back 3", laid out from A-5 elevations 1–3. The tall cabinet's microwave and oven zone (N.I.C.) is one plain panel until S16 (PR-09).
+  5. Wall cabinets: doors with handles, the two lift-up doors over the sink with long pulls, and the doors of the right-wall cabinets and the cabinet over the refrigerator. The door between the last drawn pair and the corner is not drawn (elevation 1 is cut at the right base) and follows the pairs.
+  6. Backsplash: a 4" stone band on the worktop, then 1'-8" of linear tile up to the wall cabinets, flush, so the receptacles on it stay where the engineer sheets put them.
+- **Two new Blender materials,** `Kitchen backsplash tile` and `Cabinet hardware`, each with its own `proposed` instance (`MI_Tile_KitchenBacksplash`, `MI_Metal_CabinetHardware`), so S11 step 3 can set their looks in `materials.json` without another Blender change. Their first values are stand-ins: a glazed 30 × 7.5 cm stack-bonded tile and brushed stainless steel; neither product is specified (RFI-009).
+- **Unchanged:** every cabinet keeps its v3 bounds, so the K checks still measure the drawn outlines (K-01…K-04 now measure the island's top). The fridge, microwave and oven stay staging (PR-09). Nothing is edited in Unreal: the change arrives by a reimport of groups 01, 02, 03 and 09 (UPDATE_RUNBOOK.md).
+- **Why:** the reference room is judged in close views; flat boxes, a concrete ceiling and a full-depth island would undersell it and misstate the drawings.

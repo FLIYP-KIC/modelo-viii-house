@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-03-roof",
-  "exported_at_utc": "2026-11-04T19:48:29+00:00",
+  "exported_at_utc": "2026-11-06T13:39:08+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
+  "input_sha256": "98436652dc82cb0bc3b455aff3beb75a51f25680db2f918912ece4984dc0490c",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/03-roof/export-spec.json",
   "drawing_reference": "A-2 roof plan; A-3/A-4",
@@ -399,7 +399,8 @@
       "parent": null,
       "converted_from_curve": false,
       "materials": [
-        "Concrete"
+        "Concrete",
+        "Warm white plaster"
       ],
       "mesh": "Roof slab | 5 in nominal",
       "bounds_m": [
@@ -531,8 +532,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
-    "bytes": 61580,
-    "sha256": "7486854457f02769a4cfa1eaabc38777064d592a8f28f8ca48bc81da325c85d2"
+    "bytes": 61708,
+    "sha256": "be7061ca64d4cb2066222a59fb2cece417d2621ce54d7216fa019afe86d9b546"
   },
   "fbx_contents": {
     "fbx_version": 7400,

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-04T19:48:10+00:00",
+  "checked_at_utc": "2026-11-06T13:39:05+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "input_sha256": "5715f92285a06bc71f134accf1469486f31d3f25c97a3aa20de224afdfc58710",
+  "input_sha256": "24bdaa1c24347bddd35eaed2aebd7733d784557d17d1a58585bce3b1b7161f1b",
   "spec": "evidence/v3/room-expectations.json",
   "tolerance_m": 0.01,
   "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",
@@ -1715,10 +1715,11 @@
     {
       "id": "K-01",
       "area": "Kitchen (5)",
-      "what": "island length",
+      "what": "island length (the top)",
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "5'-2\"",
+      "note": "F-27 (S11): the drawn outline is the stone top's; the cabinet under it is K-16...K-18",
       "expected_m": 1.5748,
       "actual_m": 1.5748,
       "actual_ft_in": "5'-2\"",
@@ -1728,10 +1729,11 @@
     {
       "id": "K-02",
       "area": "Kitchen (5)",
-      "what": "island depth",
+      "what": "island depth (the top)",
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "3'-4\"",
+      "note": "F-27 (S11): the drawn outline is the stone top's; the cabinet under it is K-16...K-18",
       "expected_m": 1.016,
       "actual_m": 1.016,
       "actual_ft_in": "3'-4\"",
@@ -1745,6 +1747,7 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "3'-3\"",
+      "note": "F-27 (S11): measured from the island top, the drawn outline",
       "expected_m": 0.9906,
       "actual_m": 0.9916,
       "actual_ft_in": "3'-3\"",
@@ -1758,6 +1761,7 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "3'-3\"",
+      "note": "F-27 (S11): measured to the island top, the drawn outline",
       "expected_m": 0.9906,
       "actual_m": 0.9916,
       "actual_ft_in": "3'-3\"",
@@ -1880,11 +1884,14 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": ">= 1",
-      "actual": 3,
+      "actual": 6,
       "matches": [
         "Kitchen wall cabinet | over refrigerator",
+        "Kitchen wall cabinet | over refrigerator | handles",
         "Kitchen wall cabinets | right wall",
-        "Kitchen wall cabinets | sink wall"
+        "Kitchen wall cabinets | right wall | handles",
+        "Kitchen wall cabinets | sink wall",
+        "Kitchen wall cabinets | sink wall | handles"
       ],
       "status": "ok"
     },
@@ -1895,8 +1902,10 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": ">= 1",
-      "actual": 2,
+      "actual": 4,
       "matches": [
+        "Kitchen backsplash tile | right wall",
+        "Kitchen backsplash tile | sink wall",
         "Kitchen backsplash | right wall",
         "Kitchen backsplash | sink wall"
       ],
@@ -1909,10 +1918,101 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": ">= 1",
-      "actual": 2,
+      "actual": 3,
       "matches": [
         "Kitchen bulkhead | tall cabinet and refrigerator",
-        "Kitchen tall cabinet | appliance housing"
+        "Kitchen tall cabinet | appliance housing",
+        "Kitchen tall cabinet | appliance housing | handles"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "K-16",
+      "area": "Kitchen (5)",
+      "what": "island cabinet depth under the top",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "2'-0\"",
+      "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional",
+      "expected_m": 0.6096,
+      "actual_m": 0.6096,
+      "actual_ft_in": "2'-0\"",
+      "delta_cm": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "K-17",
+      "area": "Kitchen (5)",
+      "what": "island top overhang on the family-room side (seating)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "1'-3\"",
+      "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional",
+      "expected_m": 0.381,
+      "actual_m": 0.381,
+      "actual_ft_in": "1'-3\"",
+      "delta_cm": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "K-18",
+      "area": "Kitchen (5)",
+      "what": "island cabinet length under the top",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "5'-0\"",
+      "note": "scaled from A-5's plan and elevations 3 and 4 (no written dimension); F-27, provisional",
+      "expected_m": 1.524,
+      "actual_m": 1.524,
+      "actual_ft_in": "5'-0\"",
+      "delta_cm": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "K-19",
+      "area": "Kitchen (5)",
+      "what": "backsplash band over the worktop (elevation 1)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "4\"",
+      "note": "D026 (S11)",
+      "expected_m": 0.1016,
+      "actual_m": 0.1016,
+      "actual_ft_in": "0'-4\"",
+      "delta_cm": -0.0,
+      "status": "ok"
+    },
+    {
+      "id": "K-20",
+      "area": "Kitchen (5)",
+      "what": "backsplash tile, band to wall cabinets (elevation 1)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "1'-8\"",
+      "note": "D026 (S11)",
+      "expected_m": 0.508,
+      "actual_m": 0.5084,
+      "actual_ft_in": "1'-8\"",
+      "delta_cm": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "K-21",
+      "area": "Kitchen (5)",
+      "what": "door and drawer handles (elevations 1-3)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "note": "D026 (S11): one handles object per cabinet",
+      "actual": 7,
+      "matches": [
+        "Kitchen island | handles",
+        "Kitchen right base | handles",
+        "Kitchen sink base | handles",
+        "Kitchen tall cabinet | appliance housing | handles",
+        "Kitchen wall cabinet | over refrigerator | handles",
+        "Kitchen wall cabinets | right wall | handles",
+        "Kitchen wall cabinets | sink wall | handles"
       ],
       "status": "ok"
     },
@@ -2381,10 +2481,42 @@
       "actual": 1,
       "missing": [],
       "status": "ok"
+    },
+    {
+      "id": "FN-01",
+      "area": "Living, dining, family room, kitchen",
+      "what": "ceramic tile base height",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "3\"",
+      "note": "F-29 (S11): the S11 rooms only; the other rooms A-6 lists follow in S12",
+      "expected_m": 0.0762,
+      "actual_m": 0.0762,
+      "actual_ft_in": "0'-3\"",
+      "delta_cm": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "FN-02",
+      "area": "Living, dining, family room, kitchen",
+      "what": "tile base along the walls",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "note": "F-29 (S11)",
+      "actual": 5,
+      "matches": [
+        "Tile base | family room and dining divider",
+        "Tile base | kitchen return",
+        "Tile base | living and dining, left side",
+        "Tile base | living, front and powder room",
+        "Tile base | living, wall stub by the kitchen"
+      ],
+      "status": "ok"
     }
   ],
   "summary": {
-    "ok": 173,
+    "ok": 181,
     "missing": 1,
     "wrong": 1
   },

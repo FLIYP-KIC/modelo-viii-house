@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-04T19:48:11+00:00",
+  "checked_at_utc": "2026-11-06T13:39:06+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
+  "input_sha256": "98436652dc82cb0bc3b455aff3beb75a51f25680db2f918912ece4984dc0490c",
   "scope": "Read-only regression checks; not a complete source drawing review or construction certification",
   "scenes": [
     "Marketing Walkthrough",
@@ -206,7 +206,7 @@
       "expected": []
     }
   ],
-  "master_scene_objects": 643,
+  "master_scene_objects": 657,
   "external_dependencies": [],
   "status": "passed"
 }

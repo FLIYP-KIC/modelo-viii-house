@@ -1,9 +1,9 @@
 """Material-graph building for the house's look-dev master materials (plan S10). Not run on its own: lookdev_build.py
 loads it by path.
 
-Each master is rebuilt from scratch on every run (its expressions are deleted, then recreated), so the graph always
-matches this file and unreal/lookdev/materials.json. Instances keep their own values: lookdev_build.py sets them after
-the masters compile.
+Each master is rebuilt from scratch on every run (all its expressions are deleted, see clear(), then recreated), so
+the graph always matches this file and unreal/lookdev/materials.json. Instances keep their own values:
+lookdev_build.py sets them after the masters compile.
 
 The project has Substrate on (r.Substrate=True, UNREAL_PROJECT.md). These masters use the classic inputs (Base Color,
 Roughness, Normal...): UE 5.8 converts them to a Substrate slab when it compiles the shader ("hidden material asset
@@ -251,10 +251,27 @@ def build_sky(material, cube):
     g.out(g.mul((sample, "RGB"), brightness), unreal.MaterialProperty.MP_EMISSIVE_COLOR)
 
 
+def clear(material):
+    """Delete every expression in the material. UE 5.8's delete_all_material_expressions removes expressions from the
+    list it is looping over (MaterialEditingLibrary.cpp DeleteAllMaterialExpressions), so one call leaves about half
+    of them behind; call it until none are left. Raises if a call removes nothing."""
+    before = left = mel.get_num_material_expressions(material)
+    passes = 0
+    while left:
+        mel.delete_all_material_expressions(material)
+        passes += 1
+        now = mel.get_num_material_expressions(material)
+        if now >= left:
+            raise RuntimeError(f"{material.get_name()}: {now} expressions left; "
+                               "delete_all_material_expressions removed none")
+        left = now
+    unreal.log(f"lookdev_graph: {material.get_name()}: cleared {before} expressions in {passes} passes")
+
+
 def rebuild(material, build, *args):
     """Clear the material's graph, build it again, compile, and return the errors found while translating the graph
     (an empty list when clean). Metal shader compile errors arrive later, asynchronously, in the Output Log."""
-    mel.delete_all_material_expressions(material)
+    clear(material)
     build(material, *args)
     mel.layout_material_expressions(material)
     return list(mel.recompile_material(material))

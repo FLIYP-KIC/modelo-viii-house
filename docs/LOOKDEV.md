@@ -13,7 +13,7 @@ the products are named (FIN-001, RFI-008, RFI-009).
 | Piece | Where | Made by |
 | --- | --- | --- |
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
-| House instances (15, one per Blender material) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| House instances (17, one per Blender material) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
 | Textures | `/Game/House/Textures/PolyHaven/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
@@ -108,12 +108,14 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `MI_Roof_Waterproofing` | Roof waterproofing | light elastomeric coating | 0.62 grey, roughness 0.85 |
 | `MI_Ground_Illustrative` | Neutral display ground | illustrative ground (D012); not used until S15 | 0.22, roughness 0.95 |
 | `MI_FloorTile_Ceramic` | Light limestone floor | 60 × 60 cm ceramic tile (owner's proposed default, RFI-009) | 0.60/0.56/0.50, roughness 0.35, 3 mm joints |
-| `MI_Worktop_Stone` | Pale stone worktop | honed pale stone (RFI-009) | 0.70, roughness 0.22 |
+| `MI_Worktop_Stone` | Pale stone worktop | honed pale stone (RFI-009); also the backsplash's 4" band | 0.70, roughness 0.22 |
+| `MI_Tile_KitchenBacksplash` | Kitchen backsplash tile | glazed linear tile above the band (A-5; RFI-009). Added in S11 step 2 (D026): a stand-in for step 3 | 0.72/0.70/0.66, roughness 0.12, 30 × 7.5 cm, 2 mm joints |
 | `MI_Wood_PaleOak` | Interior pale oak | satin pale oak | Oak Veneer 01, 0.52/0.37/0.21, roughness 0.5 |
 | `MI_Aluminium_DarkBronze` | Dark bronze aluminum | bronze-painted aluminium frames (A-6) | Metallic 0, 0.045/0.032/0.022, roughness 0.4 |
 | `MI_Metal_Chrome` | Fixture \| Chrome | polished chrome | Metallic 1, 0.55, roughness 0.05 |
 | `MI_Metal_ApplianceDark` | Appliance dark metal | dark painted appliance metal (staging, D017) | Metallic 0, 0.05, roughness 0.4 |
 | `MI_Metal_BrushedChrome` | Tour \| Brushed chrome | brushed chrome | Metallic 1, roughness 0.25 |
+| `MI_Metal_CabinetHardware` | Cabinet hardware | the kitchen's bar handles and pulls. Added in S11 step 2 (D026): brushed stainless as a stand-in for step 3 | Metallic 1, 0.56/0.57/0.58, roughness 0.3 |
 | `MI_Porcelain_White` | White porcelain | glazed vitreous china | 0.80, roughness 0.06 |
 | `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
 | `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
@@ -157,7 +159,8 @@ The reasons for each value are in `materials.json` (`why`).
   every 60 cm from the centre, so the 1 m cube, standing from x 0 to 100 cm, has one edge on a joint and spans 1⅔
   tiles. A top view must show that.
 - The sample wall holds one 1 m engine cube per house instance. Engine cubes have UVs 0–1 per face, the same
-  1 UV unit = 1 m as the house.
+  1 UV unit = 1 m as the house. S11 step 2 added a fourth row (`views.json`), room for 20; `L_LookDev` shows the two
+  new instances once `lookdev_level.py` runs again.
 - The sky is the approved HDRI: a sky light uses it, and a large unlit sphere shows it. The exposure is manual, so
   compare materials under the same light. Change it in `views.json` (`exposure.bias`).
 

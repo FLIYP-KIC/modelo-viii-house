@@ -1,7 +1,8 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-26 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
-stair review of 2026-11-04), the owner's design answers (D022: the carport's glass garage door), places the engineer-sheet elements of
+Applies the drawing corrections F-01...F-06 and F-14...F-29 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+stair review of 2026-11-04; F-27...F-29: the S11 reference room), the owner's design answers (D022: the carport's glass
+garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
@@ -21,6 +22,7 @@ from mathutils import Matrix, Vector
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import place_elements  # noqa: E402  (module beside this script, found once ROOT is known)
+import room_detail  # noqa: E402  (pure geometry of the S11 reference room, tested by test_room_detail.py)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -114,12 +116,12 @@ def box_mesh(name, inverse, low, high):
     return boxes_mesh(name, inverse, [(low, high)])
 
 
-def set_box(fix, name, low, high):
-    """Replace an object's mesh with a box, keeping its name, materials and modifiers."""
+def set_boxes(fix, name, boxes, action):
+    """Replace an object's mesh with boxes (world corners), keeping its name, materials and modifiers."""
     o = obj(name)
     before = snapshot(o)
     old = o.data
-    mesh = box_mesh(old.name + " v3", o.matrix_world.inverted(), low, high)
+    mesh = boxes_mesh(old.name + " v3", o.matrix_world.inverted(), boxes)
     for material in old.materials:
         mesh.materials.append(material)
     o.data = mesh
@@ -127,7 +129,12 @@ def set_box(fix, name, low, high):
         data_name = old.name
         bpy.data.meshes.remove(old)
         mesh.name = data_name
-    log(fix, o, "rebuilt as a box", before)
+    log(fix, o, action, before)
+
+
+def set_box(fix, name, low, high):
+    """Replace an object's mesh with a box, keeping its name, materials and modifiers."""
+    set_boxes(fix, name, [(low, high)], "rebuilt as a box")
 
 
 def add_boxes(fix, name, boxes, material, collection):
@@ -139,7 +146,7 @@ def add_boxes(fix, name, boxes, material, collection):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     log(fix, o, "added", None)
     return o
@@ -152,7 +159,7 @@ def add_box(fix, name, low, high, material, collection, bevel_like=None):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     if bevel_like:
         template = next(m for m in obj(bevel_like).modifiers if m.type == "BEVEL")
@@ -182,7 +189,7 @@ def add_prism(fix, name, profile, y_range, material, collection):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     log(fix, o, "added", None)
     return o
@@ -425,6 +432,141 @@ def fix_stair_guard():
               "08 Stairs and guardrails")
 
 
+# --- S11 step 2 (owner approval 2026-11-06, D026): F-27 island, F-28 ceilings, F-29 tile base, and the kitchen joinery
+# and backsplash, from room_detail.py. Runs after the engineer elements, as the garage door does: the fronts, tile base
+# and backsplash would otherwise move the wall items that rays place. Two new Blender materials give the backsplash
+# tile and the cabinet hardware their own Unreal instances (materials.json); their colours here are stand-ins.
+NEW_MATERIALS = {  # name: (colour, roughness, metallic)
+    "Kitchen backsplash tile": ((0.72, 0.70, 0.66), 0.15, 0.0),
+    "Cabinet hardware": ((0.56, 0.57, 0.58), 0.30, 1.0),
+}
+SLABS = ("Upper floor slab | 6 in", "Roof slab | 5 in nominal")
+
+
+def new_material(name, colour, roughness, metallic):
+    if bpy.data.materials.get(name) is not None:
+        raise RuntimeError(f"material {name} is already used in the source file")
+    material = bpy.data.materials.new(name)
+    material.diffuse_color = (*colour, 1.0)
+    shader = next(n for n in material.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+    shader.inputs["Base Color"].default_value = (*colour, 1.0)
+    shader.inputs["Roughness"].default_value = roughness
+    shader.inputs["Metallic"].default_value = metallic
+
+
+def add_prisms(fix, name, footprints, z_range, material, collection):
+    """A new object of upright prisms, one per x-y footprint (world metres, in order around it), with its origin at the
+    centre of their bounds."""
+    points = [p for footprint in footprints for p in footprint]
+    middle = Vector(((min(p[0] for p in points) + max(p[0] for p in points)) / 2,
+                     (min(p[1] for p in points) + max(p[1] for p in points)) / 2, sum(z_range) / 2))
+    bm = bmesh.new()
+    for footprint in footprints:
+        rings = [[bm.verts.new(Vector((x, y, z)) - middle) for x, y in footprint] for z in z_range]
+        bm.faces.new(rings[0][::-1])
+        bm.faces.new(rings[1])
+        for i in range(len(footprint)):
+            j = (i + 1) % len(footprint)
+            bm.faces.new((rings[0][i], rings[0][j], rings[1][j], rings[1][i]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name)
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
+
+
+def fix_island():
+    """F-27: the top takes the drawn 5'-2" x 3'-4" outline (the v2 cabinet's bounds); the cabinet shrinks inside it."""
+    low, high = world_bounds(obj("Kitchen island"))
+    (top_low, top_high), cabinet, spec = room_detail.island(tuple(low), tuple(high))
+    stone_low, stone_high = world_bounds(obj("Kitchen island stone top"))
+    set_box("F-27", "Kitchen island stone top", (*top_low, stone_low.z), (*top_high, stone_high.z))
+    set_box("F-27", "Kitchen island", *cabinet)
+    return spec
+
+
+def fix_ceilings():
+    """F-28: the slabs' downward faces, the ceilings, take the plaster finish (A-6); nothing moves."""
+    plaster = bpy.data.materials["Warm white plaster"]
+    for name in SLABS:
+        o = obj(name)
+        if o.data.users > 1 or any(slot.link != "DATA" for slot in o.material_slots):
+            raise RuntimeError(f"{name}: shared mesh or object-linked material slots")
+        before = snapshot(o)
+        materials = o.data.materials
+        slot = next((i for i, m in enumerate(materials) if m is None), None)  # v2 left an empty slot on the upper slab
+        if slot is not None and any(face.material_index == slot for face in o.data.polygons):
+            raise RuntimeError(f"{name}: faces already use the empty slot {slot}")
+        if slot is None:
+            materials.append(plaster)
+            slot = len(materials) - 1
+        else:
+            materials[slot] = plaster
+        turn = o.matrix_world.to_3x3()
+        down = [face for face in o.data.polygons if (turn @ face.normal).normalized().z < -0.99]
+        if not down:
+            raise RuntimeError(f"{name}: no downward faces")
+        for face in down:
+            face.material_index = slot
+        if any(materials[face.material_index] is None for face in o.data.polygons):
+            raise RuntimeError(f"{name}: a face is left on an empty slot")
+        log("F-28", o, f"{len(down)} downward faces to Warm white plaster (slot {slot}); geometry unchanged", before)
+
+
+def fix_tile_base():
+    """F-29: the 3" tile base in the floor tile, on the floor finish, in the S11 rooms."""
+    floor = obj("Ground floor finish")
+    top = world_bounds(floor)[1].z
+    for name, (points, closed) in room_detail.TILE_BASE.items():
+        add_prisms("F-29", name, room_detail.band_footprints(points, closed, room_detail.TILE_BASE_PROUD),
+                   (top, top + room_detail.TILE_BASE_HEIGHT), "Light limestone floor", floor.users_collection[0].name)
+
+
+def fix_joinery(cabinets):
+    """D026: each cabinet rebuilt as body, fronts and toe kick within its own bounds, with its handles as a new object."""
+    for spec in cabinets:
+        o = obj(spec.name)
+        low, high = world_bounds(o)
+        bounds = snapshot(o)
+        carcass, handles = room_detail.cabinet_boxes(spec, tuple(low), tuple(high))
+        bevel = next((m for m in o.modifiers if m.type == "BEVEL"), None)
+        if bevel is None:
+            raise RuntimeError(f"{spec.name}: no bevel modifier")
+        old_width, bevel.width = bevel.width, room_detail.EASE
+        set_boxes("D026", spec.name, carcass, f"rebuilt with {len(spec.fronts)} fronts" + (" and a toe kick" if spec.kick else "")
+                  + f"; bevel {old_width * 1000:.1f} to {room_detail.EASE * 1000:.0f} mm")
+        if snapshot(o) != bounds:
+            raise RuntimeError(f"{spec.name}: bounds changed from {bounds} to {snapshot(o)}")
+        if handles:
+            add_boxes("D026", spec.name + " | handles", handles, "Cabinet hardware", o.users_collection[0].name)
+
+
+def fix_backsplash():
+    """D026: each backsplash panel becomes the 4" stone band, with the linear tile above it as a new object."""
+    for side in ("sink wall", "right wall"):
+        name = f"Kitchen backsplash | {side}"
+        o = obj(name)
+        band, tile = room_detail.backsplash_parts(*(tuple(v) for v in world_bounds(o)))
+        set_box("D026", name, *band)
+        add_box("D026", f"Kitchen backsplash tile | {side}", *tile, "Kitchen backsplash tile", o.users_collection[0].name)
+
+
+def fix_reference_room():
+    for name, values in NEW_MATERIALS.items():
+        new_material(name, *values)
+    island = fix_island()
+    fix_ceilings()
+    fix_tile_base()
+    fix_joinery(room_detail.CABINETS + (island,))
+    fix_backsplash()
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -518,14 +660,14 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b and S09 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-26, the owner's carport garage door (D022), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-29, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_closet_side_wall, fix_piers, fix_grade, fix_bedroom_doors,
                  fix_master_wc, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard):  # door and guard last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_reference_room):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

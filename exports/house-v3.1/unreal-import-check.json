@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-05T03:25:30+00:00",
+ "checked_at_utc": "2026-11-06T19:46:06+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -22,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "630 meshes"
+   "expected": "644 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 630
+    "compared": 644
    },
    "expected": "<= 0.5 cm"
   },
@@ -179,15 +179,15 @@
    "id": "01",
    "level": "/Game/House/Maps/L_House_01_GF_Shell",
    "content": "/Game/House/Architecture/01_GF_Shell",
-   "record_meshes": 26,
+   "record_meshes": 31,
    "orphan_mesh_assets": [],
-   "matched_once": 26,
+   "matched_once": 31,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "68ea8678a9bfd17968dbe48deeabd7feb3d75118a7aba10dd40f3e1f6c7aff28"
+   "fbx_sha256": "e717db431198840d5d3e660c33958829caa489602ba8cd4c447d1a5874bfe53e"
   },
   {
    "id": "02",
@@ -201,7 +201,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "638192485012ab338b311a8e286f520ddc9d25343f88d275b2694572747f3333"
+   "fbx_sha256": "783a20a448c0322d0f70be22e47c42814781455747335bf9103193a8e7b88fc6"
   },
   {
    "id": "03",
@@ -215,7 +215,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7486854457f02769a4cfa1eaabc38777064d592a8f28f8ca48bc81da325c85d2"
+   "fbx_sha256": "be7061ca64d4cb2066222a59fb2cece417d2621ce54d7216fa019afe86d9b546"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7c487f8eb5525172dd93cfd25ce1967c2b8f102312b85bfad44f03d2580bca0e"
+   "fbx_sha256": "2dfbf0f6c321e7b766263809918b102cee01ad0e8bce3a0833f838de8691ac58"
   },
   {
    "id": "05",
@@ -243,7 +243,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "6443be01045a4399b7ffeeec4d6bc8adb1b9b65b333e34d3a52de5cd3545cc38"
+   "fbx_sha256": "4e7b02aa6827e1ceff39e0c6c88839ca7cd5fa47657f30064f490e85cfd7a9bb"
   },
   {
    "id": "06",
@@ -257,7 +257,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fbcb61ee0d944bc44209f4f1f7e0278f90e2973e58b67b342750c772c3182c71"
+   "fbx_sha256": "fcb64d31ab5cf82421ce145ef92a82e69eea53af9c98a94a162d8e7b91bf9329"
   },
   {
    "id": "07",
@@ -271,7 +271,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fdf2b630dd8f2b027d3cf59f367620ffdbbadf7d418b6d79fc8dc6f5b8e01aa9"
+   "fbx_sha256": "ac9f0900cea3b213e6754137e7e44c4fda9a859046374706ae2294fa939b7d5c"
   },
   {
    "id": "08",
@@ -285,21 +285,21 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "0d971b0822349b7d5b513981cd6b87f179f255429c94f74eed3a8a6314e066fb"
+   "fbx_sha256": "5b7c5985b011310b906aabd6177af1bdc80629423d5f64db63d928767d58d8bd"
   },
   {
    "id": "09",
    "level": "/Game/House/Maps/L_House_09_Fixtures",
    "content": "/Game/House/Fixtures/09_Fixtures",
-   "record_meshes": 86,
+   "record_meshes": 95,
    "orphan_mesh_assets": [],
-   "matched_once": 86,
+   "matched_once": 95,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "c231b916993c0cc4aac8b1c68e7859213b2b1c7075fbffe9beb1b0be8327e300"
+   "fbx_sha256": "1cc9c29a33f5b42f949680fb70cd9243d623551b2318ff9efbb42d7589b0dfd7"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "15dfa8704e1007c1cfc499869b0f2e02fb69a49642cdb68101e6ea6a9141b495"
+   "fbx_sha256": "58ac0a6da644f642575b66872206ef42e59e28bd71908a58e4f3e12f06b1743e"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "687a3a0737962e37fb8d8ab702b89a6bff3fb85766451e2faef38ba823ec36e8"
+   "fbx_sha256": "4a554a27426479d9cb2b74106ca7ad4af3ac68e40d361a0a977e4edd3fd2225f"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "961bd758efd12505d00ddfad9d14f976bbc68a58fb0c0e305915d7d9bededd77"
+   "fbx_sha256": "caed640507d91710c6a2e7dc86e6ff259b36ede7bf2e37edafc946d8834e6321"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "2f44a21d8b4da86d610f27cb21925e5d269bed048176249b338e4fccf7279b3f"
+   "fbx_sha256": "075b47c8ddd70f6e897352d4be2eac936ffc79ddd18e315096dcee8463586626"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b32b6974d5a9ab3d776af9d5e08db112ee5ef4b05513af94f38ca3a1502b6be3"
+   "fbx_sha256": "ae5fc3638b74403f6c8517b65b66e070a8d7eb71e485fb8afa0af7a1b5032e53"
   }
  ],
  "objects": {
@@ -970,6 +970,126 @@
       -100.0,
       -600.0,
       100.0
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | family room and dining divider",
+    "actor_label": "Tile_base___family_room_and_dining_divider",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___family_room_and_dining_divider.Tile_base___family_room_and_dining_divider"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      339.2,
+      -1504.1,
+      0.762
+     ],
+     [
+      751.8,
+      -1163.3,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | kitchen return",
+    "actor_label": "Tile_base___kitchen_return",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___kitchen_return.Tile_base___kitchen_return"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      445.6,
+      -943.4,
+      0.762
+     ],
+     [
+      457.0,
+      -863.6,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living and dining, left side",
+    "actor_label": "Tile_base___living_and_dining__left_side",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living_and_dining__left_side.Tile_base___living_and_dining__left_side"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      15.2,
+      -1504.1,
+      0.762
+     ],
+     [
+      16.4,
+      -604.1,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living, front and powder room",
+    "actor_label": "Tile_base___living__front_and_powder_room",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living__front_and_powder_room.Tile_base___living__front_and_powder_room"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      125.6,
+      -773.4,
+      0.762
+     ],
+     [
+      287.0,
+      -604.1,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living, wall stub by the kitchen",
+    "actor_label": "Tile_base___living__wall_stub_by_the_kitchen",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living__wall_stub_by_the_kitchen.Tile_base___living__wall_stub_by_the_kitchen"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      339.2,
+      -956.2,
+      0.762
+     ],
+     [
+      356.8,
+      -862.4,
+      8.382
      ]
     ],
     "drift_cm": 0.0
@@ -1824,7 +1944,8 @@
      "/Game/House/Architecture/02_UF_Shell/Upper_floor_slab___6_in.Upper_floor_slab___6_in"
     ],
     "materials": [
-     "MI_Concrete_Exposed"
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -2090,7 +2211,8 @@
      "/Game/House/Architecture/03_Roof/Roof_slab___5_in_nominal.Roof_slab___5_in_nominal"
     ],
     "materials": [
-     "MI_Concrete_Exposed"
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9604,7 +9726,55 @@
       24.536
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen backsplash tile | right wall",
+    "actor_label": "Kitchen_backsplash_tile___right_wall",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash_tile___right_wall.Kitchen_backsplash_tile___right_wall"
+    ],
+    "materials": [
+     "MI_Tile_KitchenBacksplash"
+    ],
+    "bounds_cm": [
+     [
+      750.6,
+      -990.6,
+      101.56
+     ],
+     [
+      751.8,
+      -880.0,
+      152.4
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen backsplash tile | sink wall",
+    "actor_label": "Kitchen_backsplash_tile___sink_wall",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash_tile___sink_wall.Kitchen_backsplash_tile___sink_wall"
+    ],
+    "materials": [
+     "MI_Tile_KitchenBacksplash"
+    ],
+    "bounds_cm": [
+     [
+      457.0,
+      -880.0,
+      101.56
+     ],
+     [
+      751.8,
+      -878.8,
+      152.4
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen backsplash | right wall",
@@ -9625,7 +9795,7 @@
      [
       751.8,
       -880.0,
-      152.4
+      101.56
      ]
     ],
     "drift_cm": 0.0
@@ -9649,7 +9819,7 @@
      [
       751.8,
       -878.8,
-      152.4
+      101.56
      ]
     ],
     "drift_cm": 0.0
@@ -9858,13 +10028,13 @@
     ],
     "bounds_cm": [
      [
-      431.597,
-      -1143.0,
+      434.137,
+      -1104.9,
       -0.0
      ],
      [
-      589.077,
-      -1041.4,
+      586.537,
+      -1043.94,
       86.868
      ]
     ],
@@ -9882,17 +10052,41 @@
     ],
     "bounds_cm": [
      [
-      429.903,
-      -1144.693,
+      431.597,
+      -1143.0,
       86.868
      ],
      [
-      590.77,
-      -1039.707,
+      589.077,
+      -1041.4,
       91.44
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen island | handles",
+    "actor_label": "Kitchen_island___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_island___handles.Kitchen_island___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      466.787,
+      -1043.94,
+      37.85
+     ],
+     [
+      553.887,
+      -1040.74,
+      83.718
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen right base",
@@ -9943,6 +10137,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen right base | handles",
+    "actor_label": "Kitchen_right_base___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_right_base___handles.Kitchen_right_base___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.038,
+      -972.819,
+      81.718
+     ],
+     [
+      688.238,
+      -960.019,
+      82.718
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen sink base",
     "actor_label": "Kitchen_sink_base",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -9964,7 +10182,7 @@
       86.868
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen sink base stone top",
@@ -9990,6 +10208,30 @@
      ]
     ],
     "drift_cm": 0.0001
+   },
+   {
+    "name": "Kitchen sink base | handles",
+    "actor_label": "Kitchen_sink_base___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_base___handles.Kitchen_sink_base___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      486.3,
+      -945.438,
+      30.35
+     ],
+     [
+      685.05,
+      -942.238,
+      83.718
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen sink v2 | bowl 1",
@@ -10088,6 +10330,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen tall cabinet | appliance housing | handles",
+    "actor_label": "Kitchen_tall_cabinet___appliance_housing___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_tall_cabinet___appliance_housing___handles.Kitchen_tall_cabinet___appliance_housing___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.0,
+      -1054.15,
+      39.05
+     ],
+     [
+      688.2,
+      -1003.25,
+      166.75
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen wall cabinet | over refrigerator",
     "actor_label": "Kitchen_wall_cabinet___over_refrigerator",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -10107,6 +10373,30 @@
       751.8,
       -1066.8,
       228.6
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen wall cabinet | over refrigerator | handles",
+    "actor_label": "Kitchen_wall_cabinet___over_refrigerator___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinet___over_refrigerator___handles.Kitchen_wall_cabinet___over_refrigerator___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.0,
+      -1121.45,
+      186.05
+     ],
+     [
+      688.2,
+      -1108.65,
+      187.05
      ]
     ],
     "drift_cm": 0.0
@@ -10136,6 +10426,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen wall cabinets | right wall | handles",
+    "actor_label": "Kitchen_wall_cabinets___right_wall___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___right_wall___handles.Kitchen_wall_cabinets___right_wall___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      718.1,
+      -976.675,
+      155.55
+     ],
+     [
+      721.3,
+      -923.225,
+      156.55
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen wall cabinets | sink wall",
     "actor_label": "Kitchen_wall_cabinets___sink_wall",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -10155,6 +10469,30 @@
       751.8,
       -878.8,
       228.6
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen wall cabinets | sink wall | handles",
+    "actor_label": "Kitchen_wall_cabinets___sink_wall___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___sink_wall___handles.Kitchen_wall_cabinets___sink_wall___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      487.65,
+      -912.5,
+      155.55
+     ],
+     [
+      692.35,
+      -909.3,
+      194.65
      ]
     ],
     "drift_cm": 0.0
@@ -15523,6 +15861,6 @@
    }
   ]
  },
- "level_actor_count": 654,
- "mesh_actor_count": 630
+ "level_actor_count": 668,
+ "mesh_actor_count": 644
 }

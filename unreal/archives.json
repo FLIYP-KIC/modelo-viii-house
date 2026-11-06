@@ -76,7 +76,8 @@
    "git_head": "cbd73c471deccf1d5e9490587a81b9dffa6c4cf2",
    "git_tree_had_changes": false,
    "note": "S09: glass garage door (D022) reimported into group 04; update-loop test (overrides, move, stretch, delete, rename) and revert; sub-level reimport fix; final verify 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-06T21:54:32+00:00"
   },
   {
    "name": "ModelVIII-20261104T152614Z.zip",
@@ -106,6 +107,21 @@
    "git_head": "660fa421f92e2cbd9f5de5e01106bf5b37b408a4",
    "git_tree_had_changes": false,
    "note": "stair fixes F-24..F-26 (D024): groups 06, 07, 08, 14 reimported, look-dev on 630/631 slots, verify 19/19",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261106T215346Z.zip",
+   "created_utc": "2026-11-06T21:53:46+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 168924332,
+   "sha256": "c89d7a57b3818b78dc4342aa4935996669856ba28781d8d7515cf2016c6c581c",
+   "files": 1394,
+   "tree_sha256": "885fd06e542aecdf37ce2ae7a5ed0f8127886d4b91e94cdbe45a5ab15f048151",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 steps 1-2 (D025, D026): look-dev materials rebuilt, groups 01 02 03 09 reimported, look-dev on 646/647 slots, verify 19/19",
    "milestone": false
   }
  ]
