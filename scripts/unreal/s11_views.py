@@ -4,6 +4,11 @@ Unreal Editor (Output Log, Cmd box):
     py "<repo>/scripts/unreal/s11_views.py" [--spots s11] [--modes lit normal] [--size 1920 1080] [--warmup 5]
                                             [--first-warmup 10]
 
+For the S11 step 3 floor check, use --floor-test alone. This captures kitchen-wide in Lit and Base Color at the
+current r.Nanite value, then with r.Nanite temporarily zero if it was enabled. The report includes both actors'
+world bounds, materials and mesh settings. With --floor-local-test instead, five Lit frames compare fallback on
+the tile, slab and both between two controls. This requires both actors visible, no local override and clean maps. The original console value is restored before the report is written.
+
 If another level is open and has no unsaved changes, L_House is opened first and stays open. For each spot in
 unreal/lookdev/views.json ("spots" -> "s11") the level viewport camera moves there and the editor takes one screenshot
 (HighResShot) per mode: "lit", the normal lit view, and "normal", Buffer Visualization -> World Normal, the view
@@ -35,7 +40,7 @@ import sys
 import unreal
 
 HOUSE_LEVEL = "/Game/House/Maps/L_House"
-MODES = {"lit": None, "normal": "WorldNormal"}  # None: the Lit view mode; otherwise a Buffer Visualization name
+MODES = {"lit": None, "normal": "WorldNormal", "basecolor": "BaseColor"}  # None: the Lit view mode; otherwise a Buffer Visualization name
 VIEW_MODES = ("VMI_LIT", "VMI_VISUALIZE_BUFFER", "VMI_UNKNOWN")  # unreal.ViewModeIndex members the script uses
 SPOT_ID = re.compile(r"^[a-z0-9-]+$")
 MODE_SWITCH_S = 1.5  # same spot, another mode: only the view mode changes
@@ -45,7 +50,9 @@ PERFORMANCE_SETTINGS = "/Script/UnrealEd.EditorPerformanceSettings"
 THROTTLE = "bThrottleCPUWhenNotForeground"  # C++ name: the class is not exposed to Python by name (as in lookdev_fps)
 editor_sub = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 levels_sub = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
-_running = []  # keeps the active run alive between ticks; one at a time
+# Unreal executes this file afresh for each Cmd entry. Keep the guard across invocations.
+_running = getattr(unreal, "_modelo_s11_active_views", [])
+unreal._modelo_s11_active_views = _running
 
 
 def load_common():
@@ -96,11 +103,74 @@ def set_mode(mode):
         unreal.AutomationLibrary.set_editor_viewport_visualize_buffer(buffer)
 
 
+def floor_state(components_by_label):
+    """Read the same two imported mesh actors used in S08 verification. Labels can be sanitized by Interchange."""
+    actors = unreal.get_editor_subsystem(unreal.EditorActorSubsystem).get_all_level_actors()
+    meshes = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
+    result = {}
+    for label in ("Ground floor finish", "Ground slab | footprint A-1"):
+        key = re.sub(r"[^a-z0-9]", "", label.lower())
+        found = [a for a in actors if re.sub(r"[^a-z0-9]", "", a.get_actor_label().lower()) == key]
+        if len(found) != 1:
+            raise RuntimeError(f"expected one {label} actor, found {len(found)}")
+        actor = found[0]
+        components = [c for c in actor.get_components_by_class(unreal.StaticMeshComponent) if c.static_mesh]
+        if len(components) != 1:
+            raise RuntimeError(f"expected one mesh component on {label}, found {len(components)}")
+        component = components[0]
+        components_by_label[label] = component
+        settings = meshes.get_nanite_settings(component.static_mesh)
+        origin, extent = actor.get_actor_bounds(False)
+        materials = [component.get_material(i) for i in range(component.get_num_materials())]
+        result[label] = {
+            "actor": actor.get_path_name(), "mesh": component.static_mesh.get_path_name(),
+            "bounds_cm": [[round(getattr(origin, axis) + sign * getattr(extent, axis), 4) for axis in "xyz"]
+                          for sign in (-1, 1)],
+            "materials": [m.get_path_name() if m else None for m in materials],
+            "nanite_enabled": bool(settings.get_editor_property("enabled")),
+            "position_precision": int(settings.get_editor_property("position_precision")),
+            "fallback_relative_error": float(settings.get_editor_property("fallback_relative_error")),
+        }
+    return result
+
+
+def nanite_value():
+    return unreal.SystemLibrary.get_console_variable_int_value("r.Nanite")
+
+
+def set_nanite(world, value):
+    unreal.SystemLibrary.execute_console_command(world, f"r.Nanite {value}")
+    if nanite_value() != value:
+        raise RuntimeError(f"could not set r.Nanite to {value}")
+
+
+def local_fallback(component, value):
+    """Refresh this component's renderer without a property edit transaction or an asset rebuild."""
+    if component.disallow_nanite != value:
+        component.disallow_nanite = value
+        # USceneComponent::OnVisibilityChanged calls MarkRenderStateDirty. Both calls are in the same tick.
+        try:
+            component.set_visibility(False)
+        finally:
+            component.set_visibility(True)
+        if component.disallow_nanite != value:
+            raise RuntimeError("could not set the component Nanite override")
+
+
 class Run:
-    def __init__(self, common, label, spots, modes, size, warmup, first_warmup, out):
+    def __init__(self, common, label, spots, modes, size, warmup, first_warmup, out, floor_test=False, local_test=False):
         self.common, self.label, self.size, self.warmup, self.first_warmup, self.out = (
             common, label, size, warmup, first_warmup, out)
-        self.shots = [(spot, mode) for spot in spots for mode in modes]
+        self.local_test = local_test
+        self.components = {}
+        self.original_nanite = nanite_value() if floor_test or local_test else None
+        self.changed_nanite = False
+        states = [self.original_nanite, 0] if self.original_nanite else [self.original_nanite]
+        if local_test:
+            if self.original_nanite != 1:
+                raise RuntimeError("the local comparison needs r.Nanite 1")
+            states = ["baseline", "tile-fallback", "slab-fallback", "both-fallback", "restored"]
+        self.shots = [(spot, mode, state) for spot in spots for state in states for mode in modes]
         self.index, self.phase, self.clock, self.wait = 0, "move", 0.0, 0.0
         self.path, self.last_size, self.stable_for, self.saved = None, -1, 0.0, []
         self.performance = performance_settings()
@@ -111,6 +181,14 @@ class Run:
                        "warmup_s": warmup, "first_warmup_s": first_warmup,
                        "engine_version": unreal.SystemLibrary.get_engine_version(),
                        "level": common.package_name(common.editor_world()), "folder": out.relative_to(common.REPO).as_posix()}
+        if floor_test or local_test:
+            self.report.update(floor_actors=floor_state(self.components), nanite_before=self.original_nanite,
+                               nanite_comparison=floor_test and len(states) == 2)
+        if local_test:
+            common.refuse_unsaved_levels()
+            for component in self.components.values():
+                if component.disallow_nanite or not component.is_visible():
+                    raise RuntimeError("the local test requires both components visible with no Nanite override")
         self.handle = None
         try:  # the changes come last; if one fails, undo whatever was already changed and stop
             self.performance.set_editor_property(THROTTLE, False)
@@ -134,16 +212,32 @@ class Run:
             self.finish("Play was started during the run")
             return
         self.clock += delta
-        spot, mode = self.shots[self.index]
+        spot, mode, state = self.shots[self.index]
         if self.phase == "move":
             moved = self.index == 0 or self.shots[self.index - 1][0] is not spot
             if moved:
                 editor_sub.set_level_viewport_camera_info(*transform(spot))
+            toggled = self.index > 0 and self.shots[self.index - 1][2] != state
+            if self.local_test:
+                local_fallback(self.components["Ground floor finish"], state in ("tile-fallback", "both-fallback"))
+                local_fallback(self.components["Ground slab | footprint A-1"], state in ("slab-fallback", "both-fallback"))
+            elif toggled:
+                self.changed_nanite = True  # restore even if readback fails
+                set_nanite(self.common.editor_world(), state)
             set_mode(mode)
-            self.wait = self.first_warmup if self.index == 0 else (self.warmup if moved else MODE_SWITCH_S)
+            self.wait = self.first_warmup if self.index == 0 else (self.warmup if moved or toggled else MODE_SWITCH_S)
             self.phase, self.clock = "settle", 0.0
         elif self.phase == "settle" and self.clock >= self.wait:
-            self.path, self.last_size, self.stable_for = self.out / f"{spot['id']}-{mode}.png", -1, 0.0
+            suffix = ""
+            if self.local_test:
+                if nanite_value() != self.original_nanite:
+                    raise RuntimeError("global Nanite changed during the local test")
+                suffix = f"-{state}"
+            elif state is not None:
+                if nanite_value() != state:
+                    raise RuntimeError(f"r.Nanite changed before the {mode} capture, expected {state}")
+                suffix = f"-nanite-{state}"
+            self.path, self.last_size, self.stable_for = self.out / f"{spot['id']}-{mode}{suffix}.png", -1, 0.0
             command = f'HighResShot {self.size[0]}x{self.size[1]} filename="{self.path.as_posix()}"'
             unreal.SystemLibrary.execute_console_command(self.common.editor_world(), command)
             self.phase, self.clock = "save", 0.0
@@ -157,6 +251,11 @@ class Run:
         if self.stable_for >= SAVE_STABLE_S:
             self.saved.append({"spot": spot["name"], "mode": mode, "file": self.path.relative_to(self.common.REPO).as_posix(),
                                "bytes": size})
+            if self.local_test:
+                self.saved[-1].update(condition=self.shots[self.index][2], component_disallow_nanite={
+                    label: component.disallow_nanite for label, component in self.components.items()})
+            elif self.original_nanite is not None:
+                self.saved[-1]["r.Nanite"] = self.shots[self.index][2]
             self.index += 1
             self.phase = "move" if self.index < len(self.shots) else "done"
             if self.phase == "done":
@@ -176,6 +275,12 @@ class Run:
                  ("camera", lambda: editor_sub.set_level_viewport_camera_info(*self.before["camera"])),
                  ("background setting", lambda: self.performance.set_editor_property(
                      THROTTLE, self.before["throttle_in_background"]))]
+        if self.local_test:
+            for label, component in self.components.items():
+                steps.append((label, lambda component=component: local_fallback(component, False)))
+            steps.append(("clean maps", self.common.refuse_unsaved_levels))
+        if self.changed_nanite:
+            steps.insert(0, ("r.Nanite", lambda: set_nanite(self.common.editor_world(), self.original_nanite)))
         for name, action in steps:
             try:
                 action()
@@ -191,6 +296,8 @@ class Run:
             failures = self.restore()
             if failures:
                 status += "; could not restore " + "; ".join(failures)
+            if self.original_nanite is not None:
+                self.report["nanite_after"] = nanite_value()
             self.report.update({"finished_at_utc": self.common.now_utc(), "status": status, "pictures": self.saved,
                                 "throttle_in_background_before": self.before["throttle_in_background"],
                                 "expected": len(self.shots)})
@@ -226,6 +333,10 @@ def read_spots(common, views_file, name):
 def main():
     common = load_common()
     parser = argparse.ArgumentParser(prog="s11_views.py")
+    test = parser.add_mutually_exclusive_group()
+    test.add_argument("--floor-local-test", action="store_true", help="compare fallback on the tile and slab components")
+    test.add_argument("--floor-test", action="store_true", help="compare kitchen floor rendering at a fixed camera")
+    parser.add_argument("--floor-camera", choices=("kitchen-wide", "kitchen-from-living"), default="kitchen-wide")
     parser.add_argument("--spots", default="s11")
     parser.add_argument("--modes", nargs="+", choices=sorted(MODES), default=["lit", "normal"])
     parser.add_argument("--size", nargs=2, type=int, default=[1920, 1080], metavar=("WIDTH", "HEIGHT"))
@@ -243,16 +354,25 @@ def main():
         raise RuntimeError("--warmup must be 0-120 s and --first-warmup 0-300 s")
     check_view_modes()
     spots = read_spots(common, args.views, args.spots)
+    if args.floor_test or args.floor_local_test:
+        spots = [spot for spot in spots if spot["id"] == args.floor_camera]
+        if len(spots) != 1:
+            raise RuntimeError(f"missing floor inspection spot {args.floor_camera}")
+        args.spots, args.modes = "floor-test", ["lit", "basecolor"]
+    if args.floor_local_test:
+        args.spots, args.modes = "floor-local-test", ["lit"]
     open_house(common)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out = common.REPO / "work" / f"s11-views-{stamp}"
     out.mkdir(parents=True, exist_ok=False)
     try:
-        _running.append(Run(common, args.spots, spots, args.modes, args.size, args.warmup, args.first_warmup, out))
+        run = Run(common, args.spots, spots, args.modes, args.size, args.warmup, args.first_warmup,
+                  out, args.floor_test, args.floor_local_test)
+        _running.append(run)
     except Exception:
         out.rmdir()  # still empty: the run never started
         raise
-    shots = len(spots) * len(args.modes)
+    shots = len(_running[-1].shots)
     seconds = args.first_warmup + (len(spots) - 1) * args.warmup + (shots - len(spots)) * MODE_SWITCH_S + shots * 2
     unreal.log(f"s11_views: taking {shots} pictures into {out.relative_to(common.REPO).as_posix()}, about {int(seconds)} s; "
                "Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its "

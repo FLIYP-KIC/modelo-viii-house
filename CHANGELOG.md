@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-06 — S11 kitchen floor comparison
+
+The fixed-camera comparison reproduced the concrete-looking band in the lit kitchen with Nanite on. Switching it off cleared the band. The new inspection modes record the render settings and restore them after capture. See the [session](docs/sessions/2026-11-06-codex-s11-floor.md).
+
 ## 2026-11-06 — S11 paused after step 2: hand-over
 
 - The owner stopped Claude's session after step 2 and is giving the project to ChatGPT for a while.

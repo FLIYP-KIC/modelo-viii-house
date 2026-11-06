@@ -6,6 +6,6 @@ Before editing a binary, check this file and remote issues/PRs. Add a row or an 
 
 | Asset | Worker / agent | Task and branch | Started (timezone) | Next check-in | Coordination link |
 | --- | --- | --- | --- | --- | --- |
-| None | — | — | — | — | — |
+| Unreal group 01 ground-floor shell sub-level | Codex | S11 tile rendering on PR #20 | 2026-11-06 18:38 AST | After apply, verification and backup | [S11 floor investigation](sessions/2026-11-06-codex-s11-floor.md) |
 
 These records do not enforce locks. Agents in separate clones can race. Serialize edits to the same .blend/.uasset/.umap and preserve independent alternatives when a collision occurs. Release claims in the finishing session record. Shared-scene collections inside a Blender file can affect multiple scenes; consider that ownership before editing.

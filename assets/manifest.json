@@ -543,6 +543,26 @@
       "sha256": "51b09ab7536de180b942b13b735fe7adfe5570548b7c5ef35ee37ebbda4f0537"
     },
     {
+      "path": "evidence/unreal/2026-11-06-s11-floor/global-comparison.jpg",
+      "bytes": 161894,
+      "sha256": "8ee0f07a8aef2b042d14ca8f183594135fea3966f8367808b8f058815211739d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/global-test.json",
+      "bytes": 2493,
+      "sha256": "5645750e4a6ebb574d7cc6881bb385501722856157b6d3bc4ff3ac69d1114455"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/kitchen-wide-local.jpg",
+      "bytes": 160708,
+      "sha256": "2784cd2e737378b58389c76c323d1906d641772512fc9eb5b0a778c1fbfeb46b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-06-s11-floor/kitchen-wide-local.json",
+      "bytes": 3302,
+      "sha256": "e0656a845ad7a0acaae09edd98e8095701c9f2cf5ea6aea7dcc8b04f06fdfb89"
+    },
+    {
       "path": "evidence/unreal/2026-11-06-s11-step2/1a-lookdev-build-before-fix.json",
       "bytes": 15454,
       "sha256": "a2dfb2f72719ea60ff6616228478cd89462e2297c03a8b7212478442e8316766"
