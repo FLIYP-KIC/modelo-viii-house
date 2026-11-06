@@ -1,4 +1,4 @@
-# Session: plan S11, the living/kitchen reference room (LOOK-001), in progress
+# Session: plan S11, the living/kitchen reference room (LOOK-001), paused after step 2
 
 ## Identity
 
@@ -12,9 +12,10 @@
   - furnish now or later: a few `staging` pieces in the living, dining and kitchen during S11; the whole house stays in S16 (D025);
   - start step 1 (the `py` line was run five times; see Evidence);
   - approve the step 2 list, all six items ("Approve the list", 2026-11-06; D026);
-  - run step 2's seven Unreal lines one at a time. Line 1 was pasted twice, and the mesh-rules line ran once more by accident before line 4; both are harmless (see Evidence). Then line 7 ran a second time to test the floor flaw, and the owner quit Unreal.
+  - run step 2's seven Unreal lines one at a time. Line 1 was pasted twice, and the mesh-rules line ran once more by accident before line 4; both are harmless (see Evidence). Then line 7 ran a second time to test the floor flaw, and the owner quit Unreal;
+  - stop for today (2026-11-06, about 18:10): "Make sure all of our logs in the repository are up to date. I am going to give chatgpt some time to work on it now and complete some works and steps." The session is paused after step 2 and handed over (see Hand-over).
 - **Branch and starting commit:** `agent/claude-s11-living-kitchen-2026-11-05` from main at `da326b9`, in the Claude Code worktree used since S08.
-- **Files/claims owned:** claimed in WORK_IN_PROGRESS.md: the v3 and v3.1 masters (rebuilt by scripts only) and the Unreal content of `unreal/ModelVIII` (main checkout).
+- **Files/claims owned:** claimed in WORK_IN_PROGRESS.md: the v3 and v3.1 masters (rebuilt by scripts only) and the Unreal content of `unreal/ModelVIII` (main checkout). **Released** at the hand-over on 2026-11-06 (the table is back to "None").
 
 ## S11 steps
 
@@ -24,7 +25,7 @@ The session works in steps, each with its own owner gate. They map to the plan's
 | --- | --- | --- | --- |
 | 1 | Task 1, first half | Inspection: compare the area with A-5 and A-6; the Normals-view check (IMPORT-002) | done |
 | 2 | Task 1, second half | Blender detail and the fixes F-27…F-29, both rebuild stages, audits, export, reimport (UPDATE_RUNBOOK.md) | done 2026-11-06 (D026); it found the floor flaw that step 3 starts with |
-| 3 | Task 2 | Materials (instances in `materials.json` only), after the floor flaw | next |
+| 3 | Task 2 | Materials (instances in `materials.json` only), after the floor flaw | next; not started (paused 2026-11-06) |
 | 4 | Task 3 | A few `staging` pieces (D025) | — |
 | 5 | Task 4 | Light and manual exposure | — |
 | 6 | Task 5 | The 1080p stills and clip (Movie Render Queue) | — |
@@ -99,6 +100,7 @@ The session works in steps, each with its own owner gate. They map to the plan's
 - **Step 2, Unreal:** lines 1–7 as in Evidence. The look-dev check and verify passed (646/647, 19/19).
 - **Step 2, checks run before the commit:** `test_room_detail.py` (18 tests), `test_lookdev_graph.py` (4), `test_lookdev_data.py` (8), `test_archive_unreal.py` (17, 1 skipped), `test_run_house_export.py` (8), `test_handoff_policy.py` (6), all OK; `ruff check scripts` clean; `update_manifest.py`, then `check_project.py`: PASS.
 - **Step 2, backup:** `ModelVIII-20261106T215346Z.zip` (steps 1 and 2), 1,394 files, 168.9 MB, made from the main checkout after the owner quit Unreal. Only its entry was copied into this branch's `unreal/archives.json`, and the main checkout's copy of that file was restored, so main is clean. `--verify` passed. `--prune`, run from this branch, moved `ModelVIII-20261103T215420Z.zip` to the Trash and marked it pruned. Five are kept: the three newest (one of them the S10 milestone) and the two older milestones.
+- **Hand-over backup:** `ModelVIII-20261106T220956Z.zip`, made with `--milestone` before the hand-over (AGENTS.md, D020), Unreal still closed. Its SHA-256 and tree hash equal those of `…215346Z.zip`, so the content was unchanged. `--verify` passed; `--prune` moved nothing. Six are kept: the three newest and three older milestones.
 
 ## Code review
 
@@ -160,6 +162,25 @@ The session works in steps, each with its own owner gate. They map to the plan's
 - The owner approved the island reading (F-27) as `provisional`: A-5 gives no dimension for the cabinet or the overhang.
 - RFI-007 (light fixture types) and RFI-009 (tile products) stay open; S11 uses `proposed` choices.
 
+## Hand-over (2026-11-06)
+
+The owner stopped the session after step 2 and is giving the project to ChatGPT for a while. The state it hands over:
+
+- **Git:** everything is committed and pushed on `agent/claude-s11-living-kitchen-2026-11-05`, draft PR #20 (not merged; CI passed on the step 2 commit `e66ca50`; this hand-over is the commit after it). main is still `da326b9` and has none of S11.
+- **Work from this branch, or a branch made from it, not from main.** main's `exports/house-v3.1/` FBX files are from before step 2, and main's `lookdev_graph.py` lacks `clear()`. A reimport or a `lookdev_build.py` run from main would put the pre-step-2 house back in Unreal, or grow orphan nodes in the masters again.
+- **Unreal:** the content is in the main checkout's `unreal/ModelVIII` and holds the step 2 state; Unreal is closed. Its newest backup is the milestone `ModelVIII-20261106T220956Z.zip`. The main checkout's `unreal/archives.json` lacks the two 2026-11-06 entries until PR #20 is merged. After a new backup there, copy only its entry into the working branch's record and prune from that branch, as this session did.
+- **FBX paths:** the SceneImport assets store this Claude worktree's FBX paths (`.claude/worktrees/modelo-viii-s08-export-22a6ad`). A reimport from another checkout is untested. Do a no-change `--reimport --only 10` there first and check its report (HANDOFF.md).
+- **Claims:** released. Claim in WORK_IN_PROGRESS.md before writing the masters or Unreal content.
+- **The owner's working rules for this project** (Identity above), which the next agent should keep:
+  - plain language and tables;
+  - one `py` line at a time, for the owner to paste into Unreal's Output Log;
+  - a code review before any new Unreal script runs and before every commit;
+  - a backup after Unreal changes, with Unreal closed;
+  - never edit imported geometry in Unreal, the v2 master, or Unreal content in Git;
+  - free/CC0 assets only, after the TOOLING_SECURITY.md checks and the owner's approval;
+  - merge only when the owner asks.
+- **Not kept in the repository:** the scratch scripts used to compare the two picture runs and to probe the floor in Blender. The method and numbers are in Evidence (line 7); the pictures themselves are in `work/` (not in Git) and in the evidence contact sheets.
+
 ## Next action
 
-- Step 3: first the floor test above and its fix, made in Blender or through Unreal settings, never by editing imported geometry. Then the materials in `materials.json`, with the step 2 picture notes (oak grain, sinks, plaster speckles, worktop, handle, tile courses). Each Unreal line is reviewed before the owner runs it.
+- Step 3: first the floor test above and its fix, made in Blender or through Unreal settings, never by editing imported geometry. Then the materials in `materials.json`, with the step 2 picture notes (oak grain, sinks, plaster speckles, worktop, handle, tile courses). Each Unreal line is reviewed before the owner runs it. Whoever continues (ChatGPT or Claude) should start from the hand-over above and HANDOFF.md.

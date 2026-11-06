@@ -123,6 +123,21 @@
    "git_tree_had_changes": false,
    "note": "S11 steps 1-2 (D025, D026): look-dev materials rebuilt, groups 01 02 03 09 reimported, look-dev on 646/647 slots, verify 19/19",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261106T220956Z.zip",
+   "created_utc": "2026-11-06T22:09:56+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 168924332,
+   "sha256": "c89d7a57b3818b78dc4342aa4935996669856ba28781d8d7515cf2016c6c581c",
+   "files": 1394,
+   "tree_sha256": "885fd06e542aecdf37ce2ae7a5ed0f8127886d4b91e94cdbe45a5ab15f048151",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "Milestone before the hand-over to ChatGPT (AGENTS.md, D020): S11 paused after step 2 (D026); content unchanged since ModelVIII-20261106T215346Z.zip",
+   "milestone": true
   }
  ]
 }

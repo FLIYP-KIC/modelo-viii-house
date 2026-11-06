@@ -1109,8 +1109,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 6002,
-      "sha256": "356d353a07e283b159d10050ffe5afd54125f268d184d1143ef54946cef8bcc8"
+      "bytes": 6746,
+      "sha256": "6079a00e139966e520ea5aa01f96a6c5a6fd814645023223872e797aed219cea"
     },
     {
       "path": "unreal/lookdev/materials.json",

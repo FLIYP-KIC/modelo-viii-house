@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-06 — S11 paused after step 2: hand-over
+
+- The owner stopped Claude's session after step 2 and is giving the project to ChatGPT for a while.
+- **Backup:** the milestone `ModelVIII-20261106T220956Z.zip` (D020, before a hand-over). Its content is the same as `…215346Z.zip`.
+- **Claims:** released (WORK_IN_PROGRESS.md).
+- **Records:** the S11 session record has a "Hand-over" section. HANDOFF.md says to continue from the S11 branch (PR #20), not main, and why.
+
 ## 2026-11-06 — S11 step 2: the reference room's Blender detail (D026)
 
 - **Owner approval:** the six-item list from step 1 (D026).
