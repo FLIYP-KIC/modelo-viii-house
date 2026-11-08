@@ -36,6 +36,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import time
 
 import unreal
 
@@ -46,6 +47,7 @@ SPOT_ID = re.compile(r"^[a-z0-9-]+$")
 MODE_SWITCH_S = 1.5  # same spot, another mode: only the view mode changes
 SAVE_STABLE_S = 0.5  # the picture's size must stay the same this long: it is written on a worker thread
 SAVE_TIMEOUT_S = 20.0
+STALE_MARGIN_S = 60.0  # past its longest possible length, a run counts as stranded (see clear_stale_runs)
 PERFORMANCE_SETTINGS = "/Script/UnrealEd.EditorPerformanceSettings"
 THROTTLE = "bThrottleCPUWhenNotForeground"  # C++ name: the class is not exposed to Python by name (as in lookdev_fps)
 editor_sub = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -171,6 +173,9 @@ class Run:
                 raise RuntimeError("the local comparison needs r.Nanite 1")
             states = ["baseline", "tile-fallback", "slab-fallback", "both-fallback", "restored"]
         self.shots = [(spot, mode, state) for spot in spots for state in states for mode in modes]
+        # the longest a run can take: every shot waits its warm-up and then times out
+        self.deadline = (time.monotonic() + first_warmup + len(self.shots) * (max(warmup, MODE_SWITCH_S) + SAVE_TIMEOUT_S)
+                         + STALE_MARGIN_S)
         self.index, self.phase, self.clock, self.wait = 0, "move", 0.0, 0.0
         self.path, self.last_size, self.stable_for, self.saved = None, -1, 0.0, []
         self.performance = performance_settings()
@@ -309,6 +314,22 @@ class Run:
                 _running.remove(self)
 
 
+def clear_stale_runs():
+    """Finish runs left in the guard past their longest possible length (their tick was dropped, for example when the
+    level changed mid-run), so one stranded run cannot block every later run until the editor restarts. finish() puts
+    their settings back and writes their report. The deadline is clock time, so a run whose editor stopped drawing for
+    a long while (window covered or minimized) is ended too; a picture it had already asked for may still be written.
+    An entry without a deadline comes from a version of this script that never left one behind, so it counts as stale."""
+    for run in [run for run in _running if time.monotonic() > getattr(run, "deadline", 0.0)]:
+        unreal.log_warning("s11_views: an earlier picture run never finished; ending it and putting its settings back")
+        try:
+            run.finish("abandoned: it never finished, so a later run ended it")
+        except Exception as exc:  # an entry from an older version of this script: drop it anyway
+            unreal.log_warning(f"s11_views: could not end the earlier run cleanly ({exc}); check the view settings by hand")
+        if run in _running:
+            _running.remove(run)
+
+
 def open_house(common):
     level = common.package_name(common.editor_world())
     if level == HOUSE_LEVEL:
@@ -344,6 +365,7 @@ def main():
     parser.add_argument("--first-warmup", type=float, default=10.0)
     parser.add_argument("--views", default="unreal/lookdev/views.json")
     args = parser.parse_args(sys.argv[1:])
+    clear_stale_runs()
     if _running:
         raise RuntimeError("a picture run is already going; wait for its report")
     if editor_sub.get_game_world():  # checked first: the editor-world lookup itself refuses to run during Play
@@ -355,6 +377,7 @@ def main():
     check_view_modes()
     spots = read_spots(common, args.views, args.spots)
     if args.floor_test or args.floor_local_test:
+        unreal.log("s11_views: a floor test uses its own camera and modes; --spots and --modes are ignored")
         spots = [spot for spot in spots if spot["id"] == args.floor_camera]
         if len(spots) != 1:
             raise RuntimeError(f"missing floor inspection spot {args.floor_camera}")

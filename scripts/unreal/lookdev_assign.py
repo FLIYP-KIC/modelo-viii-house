@@ -188,10 +188,16 @@ def main():
     if foreign and selected == "apply" and not args.force:
         raise RuntimeError(f"{len(foreign)} slots already carry another override, for example {foreign[:3]}; "
                            "nothing was changed. Rerun with --force to replace them")
-    floor = None
-    if any(group["level"] == FLOOR_SUBLEVEL for group in groups):
-        floor = floor_override(selected, *floor_component(rows, common))
+    # Find the floor component before anything changes, but change it only after the materials went through, so a
+    # failure in run() cannot leave the flag flipped in an unsaved sub-level.
+    floor_target = floor_component(rows, common) if any(g["level"] == FLOOR_SUBLEVEL for g in groups) else None
     changed, mismatched = run(selected, rows, table)
+    try:
+        floor = floor_override(selected, *floor_target) if floor_target else None
+    except Exception:  # keep the material changes consistent on disk, then stop
+        if changed:
+            common.save_packages(unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages())
+        raise
     if changed or (floor and floor["changed"]):
         common.save_packages(unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages())
     # The first use of an instance on a Nanite mesh switches on its Nanite usage flag, which marks the instance as
@@ -210,7 +216,11 @@ def main():
               "material_packages_saved" if selected != "check" else "material_packages_unsaved": sorted(p.get_name() for p in dirty_materials), "changed_slots": changed[:50], "mismatched": mismatched}
     floor_failed = floor is not None and not floor["passed"]
     report["status"] = "failed" if unexpected or floor_failed or (selected == "check" and mismatched) else "passed"
-    floor_result = floor["actual"] if floor else "outside selected groups"
+    floor_result = floor["actual"] if floor else "NOT CHECKED (no group in the ground-floor sub-level)"
+    if floor is None:
+        report["ground_floor_fallback"] = {"checked": False, "reason": f"no group in {FLOOR_SUBLEVEL}"}
+        unreal.log_warning("lookdev_assign: the ground floor's Nanite fallback was not checked: no group in "
+                           f"{args.groups} uses {FLOOR_SUBLEVEL}")
     output = common.write_report("lookdev-assign", selected, report)
     unreal.log(f"lookdev_assign ({selected}): {report['status']}; {report['slots_with_an_instance']}/{len(rows)} slots have an "
                f"instance, {len(changed)} changed, {len(mismatched)} mismatched; floor fallback {floor_result}; report {output}")

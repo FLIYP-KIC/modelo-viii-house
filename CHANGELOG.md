@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-08 — S11 step 3 started: review of Codex's scripts
+
+- Claude's code review of Codex's changes to `lookdev_assign.py` and `s11_views.py`: no serious faults; three medium ones fixed.
+  - `lookdev_assign.py` changes the ground-floor Nanite flag only after the material pass succeeds, and says so when a run does not check it.
+  - `s11_views.py` ends a stranded picture run (and puts its settings back) instead of blocking every later run until Unreal restarts.
+- Claude holds the Unreal content claim for step 3. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+
 ## 2026-11-06 — Codex pause and return to Claude
 
 Recorded the owner-requested pause after the S11 floor correction, with the branch, live Unreal project, verified backup, open tests and next finish task in the [handoff](docs/sessions/2026-11-06-codex-pause-claude-handoff.md). The saved project matches the existing milestone backup. All binary claims are released.
