@@ -31,7 +31,13 @@
   },
   "kloofendal_48d_partly_cloudy_puresky": {
    "files": {"HDRI": "kloofendal_48d_partly_cloudy_puresky_2k.hdr"}
-  }
+  },
+  "Marble021": {
+   "files": {"BaseColor": "Marble021_2K-JPG_Color.jpg", "Normal": "Marble021_2K-JPG_NormalDX.jpg"},
+   "source_folder": "~/Tools/quarantine/2026-11-09-s11-ambientcg", "evidence": "evidence/lookdev/2026-11-09-s11-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 1.2, "linear_mean": [0.902, 0.891, 0.876],
+   "why": "ambientCG Marble 021, the owner's worktop pick (S11 step 3). No ARM map: a honed top's roughness is even. ambientCG states no real size; 1.2 m is judged from its 2-5 mm pits and fine veins"}
  },
  "default_texture_set": "painted_plaster_wall",
  "masters": {
@@ -127,9 +133,10 @@
    "vectors": {"GroutColor": [0.42, 0.4, 0.37]},
    "why": "A-6: ceramic tile over cement bond (RFI-009 for the product). Owner's proposed default 60 x 60 cm (S10)"},
   {"name": "MI_Worktop_Stone", "parent": "M_Arch_Opaque", "blender": "Pale stone worktop", "status": "proposed",
-   "base_colour": [0.7, 0.68, 0.64],
-   "scalars": {"Roughness": 0.22, "MacroAmount": 0.03, "MacroScale_m": 1.0},
-   "why": "a honed pale quartz or stone; product not specified (RFI-009)"},
+   "texture_set": "Marble021", "target_colour": [0.8, 0.79, 0.77],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true},
+   "scalars": {"WorldAligned": 1.0, "Roughness": 0.22, "NormalStrength": 0.3, "MacroAmount": 0.03, "MacroScale_m": 1.0},
+   "why": "a honed pale stone; product not specified (RFI-009). S11 step 3: the owner chose ambientCG Marble 021, a white marble with fine grey and beige veins. Its average (0.90 linear) is brighter than real white stone, so it is toned to 0.80. Mapped from world position (WorldAligned): fixtures such as the v2 vanity and laundry tops keep their own UVs (prepare_export.py), whose scale is not known to be 1 UV unit = 1 m"},
   {"name": "MI_Tile_KitchenBacksplash", "parent": "M_Arch_Opaque", "blender": "Kitchen backsplash tile", "status": "proposed",
    "base_colour": [0.72, 0.7, 0.66], "switches": {"TileGrid": true},
    "scalars": {"Roughness": 0.12, "TileSizeU_cm": 30.0, "TileSizeV_cm": 7.5, "GroutWidth_mm": 2.0, "TileOffsetU_cm": 2.52, "TileOffsetV_cm": -1.56, "TileTintVariation": 0.03, "GroutRoughness": 0.9, "MacroAmount": 0.02},

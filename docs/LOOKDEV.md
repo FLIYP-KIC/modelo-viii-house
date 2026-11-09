@@ -15,7 +15,7 @@ the products are named (FIN-001, RFI-008, RFI-009).
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
 | House instances (17, one per Blender material) and room variants (1) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
-| Textures | `/Game/House/Textures/PolyHaven/<asset>` | imported by `lookdev_build.py` from the checked downloads |
+| Textures | `/Game/House/Textures/PolyHaven/<asset>`, `/Game/House/Textures/ambientCG/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
 | Materials on the house | an override on each imported actor's material slot | `scripts/unreal/lookdev_assign.py` |
 
@@ -27,7 +27,7 @@ build. Experiment by hand, then copy the value you like into the file.
 
 - Master materials: `M_Arch_<Family>`. Instances: `MI_<Surface>_<Variant>`, for example `MI_Plaster_WarmWhite`.
   Look-dev helpers: `MI_LookDev_<Name>`, `M_LookDev_<Name>`.
-- Textures: `T_<poly haven id>_<BaseColor | Normal | ARM | HDRI>`.
+- Textures: `T_<source's asset id>_<BaseColor | Normal | ARM | HDRI>`, for example `T_oak_veneer_01_ARM`, `T_Marble021_Normal`.
 - A room-specific variant is a child instance of the house instance: `MI_FloorTile_Ceramic_PrimaryBath`. Give it only
   the values that differ; it inherits the rest.
 - Actors placed by look-dev scripts carry a label prefix (`LookDev `), so a re-run can find and replace them.
@@ -58,7 +58,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | Setting | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | `UVToMetres` | 1 | 0.01–100 | metres per UV unit. House meshes have 1 UV unit = 1 m (S07a world box projection), so leave it at 1 there. On an engine shape scaled by S, use S |
-| `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs |
+| `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs. The normal map's directions still follow the mesh's own UVs, so keep `NormalStrength` low with it and check vertical faces |
 | `TextureScale_m` | 2 | 0.1–10 | real size of one texture repeat. A texture set fills in its own size (`covers_m`) |
 | `GrainRotate90` (wood) | 0 | 0 or 1 | 1 turns the grain from V (vertical on doors) to U |
 
@@ -110,7 +110,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `MI_Roof_Waterproofing` | Roof waterproofing | light elastomeric coating | 0.62 grey, roughness 0.85 |
 | `MI_Ground_Illustrative` | Neutral display ground | illustrative ground (D012); not used until S15 | 0.22, roughness 0.95 |
 | `MI_FloorTile_Ceramic` | Light limestone floor | 60 × 60 cm ceramic tile (owner's proposed default, RFI-009) | 0.60/0.56/0.50, roughness 0.35, 3 mm joints |
-| `MI_Worktop_Stone` | Pale stone worktop | honed pale stone (RFI-009); also the backsplash's 4" band | 0.70, roughness 0.22 |
+| `MI_Worktop_Stone` | Pale stone worktop | honed white marble (the owner's pick in S11 step 3; product RFI-009); also the backsplash's 4" band and the vanity and laundry tops | ambientCG Marble 021, toned to 0.80/0.79/0.77, roughness 0.22, normal 0.3, mapped from world position (`WorldAligned` 1) |
 | `MI_Tile_KitchenBacksplash` | Kitchen backsplash tile | glazed linear tile above the band (A-5; RFI-009). Added in S11 step 2 (D026); set out in step 3: a full course on the band, a joint on the sink's centre line | 0.72/0.70/0.66, roughness 0.12, 30 × 7.5 cm, 2 mm joints, offsets U 2.52 / V −1.56 cm, tint spread 0.03 |
 | `MI_Wood_PaleOak` | Interior pale oak | satin pale oak | Oak Veneer 01, 0.52/0.37/0.21, roughness 0.5; S11 step 3: figure halved (`TextureContrast` 0.5), normal 0.45 |
 | `MI_Aluminium_DarkBronze` | Dark bronze aluminum | bronze-painted aluminium frames (A-6) | Metallic 0, 0.045/0.032/0.022, roughness 0.4 |
@@ -134,16 +134,22 @@ The reasons for each value are in `materials.json` (`why`).
 
 - **Only registered, checked files.** Every texture needs a row in [ASSET_SOURCES.md](ASSET_SOURCES.md) and a pass
   through [TOOLING_SECURITY.md](TOOLING_SECURITY.md) before use, and the owner's approval for the download.
-  `lookdev_build.py` refuses any file whose SHA-256 is not in the download record
-  (`evidence/lookdev/2026-11-03-s10-texture-downloads.json`).
+  `lookdev_build.py` refuses any file whose SHA-256 is not in its set's download record
+  (`evidence/lookdev/2026-11-03-s10-texture-downloads.json` for the S10 Poly Haven sets,
+  `…/2026-11-09-s11-texture-downloads.json` for the ambientCG stone). A source that publishes no checksums (ambientCG)
+  is checked by its stated download size instead, and the SHA-256s are recorded on arrival (trust on first use: they
+  prove the files have not changed since, not where they came from).
+- **Archives:** take only the image maps out of a downloaded zip. Never open a `.blend` from one (it can carry Python).
 - **Size:** 2K by default on this 16 GB Mac. Go to 4K only for a surface seen close up in a shot, and record it.
 - **Maps:** colour (sRGB), normal (DirectX, as Poly Haven's `nor_dx`; never flip green), ARM (linear; R = ambient
   occlusion, G = roughness, B = metallic).
 - **Not in Git** (D013): the downloads stay in `~/Tools/quarantine/<date>-<source>/`; the imported copies travel in
   the Unreal archives.
-- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (Poly Haven's stated real size),
-  its `linear_mean` and its `arm_roughness_mean`. Measure those two on a 256 px copy (linear = sRGB decoded); the S10
-  session record shows how.
+- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (the source's stated real size, or
+  a judged one, said so in `why`), its `linear_mean` and, with an ARM map, its `arm_roughness_mean`. Measure those on a
+  256 px copy (linear = sRGB decoded); the S10 session record shows how. A set from another source or download names
+  its own `source_folder`, `evidence` and `unreal_folder`. A set may leave out a map; an instance must not switch on a
+  map its set lacks (`test_lookdev_data.py` checks).
 
 ## Ground-floor tile rendering
 

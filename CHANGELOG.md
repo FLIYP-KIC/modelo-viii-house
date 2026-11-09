@@ -7,7 +7,7 @@
   - oak with half the grain contrast, through a new `TextureContrast` setting;
   - satin steel for the sink bowls and burners, through the first room variant and a new `object_overrides` list (faucet stays chrome);
   - backsplash set out with a full course on the stone band and a joint on the sink's centre line.
-- Worktop: three free CC0 stone textures are with the owner to choose from; nothing is downloaded yet. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+- Worktop: the owner chose ambientCG Marble 021, a free CC0 white marble. It was downloaded, checked, scanned and registered (ASSET_SOURCES.md, TOOLING_SECURITY.md), toned to a real white-stone brightness, and set on the worktop material. `lookdev_build.py` now takes textures from a second source. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
 
 ## 2026-11-08 — S11 step 3 started: review of Codex's scripts
 

@@ -28,7 +28,7 @@ Records: Claude claimed the Unreal content for step 3 (WORK_IN_PROGRESS.md); STA
 | 1 | Plaster (`MI_Plaster_WarmWhite`) | flat paint colour 0.78/0.76/0.72 instead of the tinted photo; the photo's bumps (normal 0.35), roughness and faint macro variation stay |
 | 2 | Oak (`MI_Wood_PaleOak`) | new master settings `TextureContrast` (default 1, no change elsewhere) and `TextureMean` (set by the build from the texture's average); oak at contrast 0.5, normal 0.6 → 0.45 |
 | 3 | Sink bowls, the stone top's sink lining, four burners | new room variant `MI_Metal_Chrome_Kitchen` (satin stainless, roughness 0.35) and a new `object_overrides` list in `materials.json`; `lookdev_assign.py` applies, checks and removes it with the rest, and stops before any change if an override matches no slot; a new CI test checks the names against the export records. The faucet stays polished chrome |
-| 4 | Worktop | three free CC0 candidates shown to the owner; nothing downloaded |
+| 4 | Worktop (`MI_Worktop_Stone`) | the owner chose ambientCG Marble 021 (white marble, fine grey and beige veins) from three free CC0 candidates and approved its download. Toned from 0.90 to 0.80 linear, roughness 0.22, normal 0.3, mapped from world position so the vanity and laundry tops, which keep their own UVs, get the same scale. `lookdev_build.py` now takes a texture set from a second source (its own quarantine folder, download record and Unreal folder) and a set without an ARM map |
 | 5 | Handles | no change; recheck after the lighting step |
 | 6 | Backsplash | a full course on the stone band (`TileOffsetV_cm` −1.56), a vertical joint on the sink's centre line (`TileOffsetU_cm` 2.52), per-tile spread 0.06 → 0.03 |
 
@@ -66,6 +66,21 @@ the masters first), and a parent-order check already covered by `test_parents_ex
   From ambientCG (every asset CC0), three were shown to the owner: Marble 025 (almost plain pale grey with faint
   veins, the nearest to a honed pale quartz), Marble 021 (bright white with fine grey veins) and Granite 002 A (pale
   speckled granite). Each 2K-JPG download is a zip of about 10–12 MB; none of them states a real-world size.
+- **Marble 021 download (2026-11-09).** The owner first wrote "B: Marble025" (B was Marble 021 in the list), was
+  asked, and chose Marble 021. Licence read on docs.ambientcg.com/license: CC0 1.0 for every asset. The 2K-JPG zip
+  went into a new folder, `~/Tools/quarantine/2026-11-09-s11-ambientcg/`; its size, 11,433,854 bytes, matched
+  ambientCG's API (ambientCG publishes no checksums). It holds ten files: the maps, a preview, and `.blend`, `.usdc`,
+  `.mtlx` and `.tres` scene files. Only the colour and DirectX normal JPEGs were extracted (2048 × 2048, `file(1)`);
+  the `.blend` can carry Python and stays unopened. `scan_quarantine.py` flagged only the two JPEGs and the zip. The
+  colour map's linear mean is 0.902/0.891/0.876 (5th–99th percentile luminance 0.81–0.95): brighter than real white
+  stone, so it is toned to 0.80. Its pits and veins put one repeat at about 1.2 m, a judgement to check in the
+  pictures. Record: `evidence/lookdev/2026-11-09-s11-texture-downloads.json`; ASSET_SOURCES.md and the
+  TOOLING_SECURITY.md register are updated.
+- **Code review of the stone changes (2026-11-09):** no CRITICAL or HIGH findings; the reviewer re-hashed the two
+  maps and the zip and found them matching the record. Taken up: the size check plus recorded hashes is trust on
+  first use, now said so in TOOLING_SECURITY.md and LOOKDEV.md; the normal-map direction under world mapping is a
+  check for the pictures. Noted: the export records give the vanity and laundry tops this material, while
+  `exports/material-map.json`'s `used_on` lists only the kitchen; the records are what `lookdev_assign.py` uses.
 
 ## Validation
 
@@ -77,10 +92,11 @@ the masters first), and a parent-order check already covered by `test_parents_ex
 
 ## Open questions
 
-- Which worktop stone to download (owner). Its real-world size is not stated by ambientCG, so its `covers_m` will be
-  judged from the preview and checked in the pictures.
+- The stone's repeat size (1.2 m) is judged, not stated by ambientCG: check it in the pictures.
+- With `WorldAligned` the stone's normal map keeps the mesh's own tangent directions, so on the band and the worktop
+  edges its bumps may light from the wrong side; at strength 0.3 check it in the pictures, and set 0 if it shows.
 - From Codex's session: a fresh group 01 reimport with the floor override, and collision in Play, are still untested.
 
 ## Next action
 
-On the owner's stone pick: download it into a new quarantine folder, check and scan it (TOOLING_SECURITY.md), register it in ASSET_SOURCES.md, add it to `materials.json` (with `lookdev_build.py` taking a second texture source), review, then give the owner the Unreal lines one at a time: rebuild the materials, apply, check, the six pictures, the house check. Back up with Unreal closed afterwards.
+The owner runs the Unreal lines one at a time: rebuild the materials (imports the stone), apply, check, the six pictures, the house check. Compare the pictures with Codex's six saved views, then back up with Unreal closed.
