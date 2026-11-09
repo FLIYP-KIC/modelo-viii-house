@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-09 — S11 step 3: the approved finishes, ready for Unreal
+
+- The owner approved the finishes list. Changed in `unreal/lookdev/materials.json` and the scripts, not yet run in Unreal:
+  - plaster as a flat paint colour (the photo's stains showed as black specks);
+  - oak with half the grain contrast, through a new `TextureContrast` setting;
+  - satin steel for the sink bowls and burners, through the first room variant and a new `object_overrides` list (faucet stays chrome);
+  - backsplash set out with a full course on the stone band and a joint on the sink's centre line.
+- Worktop: three free CC0 stone textures are with the owner to choose from; nothing is downloaded yet. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+
 ## 2026-11-08 — S11 step 3 started: review of Codex's scripts
 
 - Claude's code review of Codex's changes to `lookdev_assign.py` and `s11_views.py`: no serious faults; three medium ones fixed.

@@ -12,8 +12,9 @@ From unreal/lookdev/materials.json it:
    while translating a graph. The Metal shaders then compile in the background: their errors, if any, appear later in
    the Output Log, so "passed" here does not yet prove the shaders compiled;
 3. creates or updates one material instance per row of the file, clearing its values and setting them again, so the
-   file stays the single source of every value, then reads every value back. A texture set fills BaseColorTex/NormalTex/ARMTex and TextureScale_m
-   (its covers_m); target_colour sets BaseTint = target / the texture's linear mean; base_colour sets BaseColor.
+   file stays the single source of every value, then reads every value back. A texture set fills BaseColorTex/NormalTex/ARMTex, TextureScale_m
+   (its covers_m) and TextureMean (its linear_mean); target_colour sets BaseTint = target / the texture's linear mean;
+   base_colour sets BaseColor.
 
 It never touches the house's levels or the imported materials. Writes work/lookdev-build-<UTC>.json.
 """
@@ -146,6 +147,7 @@ def instance_values(row, data, textures):
         spec = data["textures"][texture_set]
         maps = {f"{role}Tex": textures[texture_set][role] for role in ROLES}
         scalars.setdefault("TextureScale_m", spec["covers_m"])
+        vectors["TextureMean"] = spec["linear_mean"]  # TextureContrast scales the photo around it
         if "target_colour" in row:
             vectors["BaseTint"] = [round(t / m, 4) for t, m in zip(row["target_colour"], spec["linear_mean"])]
     if "base_colour" in row:

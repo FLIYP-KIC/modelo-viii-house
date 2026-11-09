@@ -8,7 +8,10 @@ Run inside the Unreal Editor with L_House open (Output Log, Cmd box):
 The instance for a slot comes from its Blender material: the mesh's material slot name (Interchange names slots after
 the Blender materials), else the name of the mesh asset's own material there, compared without case or punctuation
 with the "blender" names in unreal/lookdev/materials.json. Each match must be one of the materials the group's export
-record lists for that object, so a wrong match cannot pass silently.
+record lists for that object, so a wrong match cannot pass silently. The file's object_overrides then put a room
+variant (a child instance with no "blender" name, LOOKDEV.md) on the slots of one Blender material on named objects,
+for example satin steel on the kitchen's sink bowls; an override that matches no slot stops --apply and --check
+before any change, while --remove still takes off every room variant it finds.
 
 Why actor overrides: S09 proved that a material set on an imported actor survives import_house.py --reimport (each
 group's sub-level opened on its own, D021). The imported materials (44 per-group copies of 14 Blender materials) are
@@ -64,6 +67,34 @@ def instance_table(data):
     return table
 
 
+def override_table(data, group_ids, need_assets):
+    """{(group id, object name, key(blender material)): room variant asset path} from object_overrides, for the
+    selected groups. Each override must name a room variant (an instance row without a "blender" name) whose parent
+    is the house instance of the overridden Blender material. need_assets: the variants must exist (not for --remove,
+    which must still clear them when the file and the project disagree)."""
+    folder = data["folders"]["instances"]
+    variants = {r["name"]: r for r in data["instances"] if not r.get("blender")}
+    house = {key(r["blender"]): r["name"] for r in data["instances"] if r.get("blender")}
+    table = {}
+    for row in data.get("object_overrides", []):
+        if row["instance"] not in variants:
+            raise RuntimeError(f"object_overrides: {row['instance']} is not a room variant in materials.json")
+        if variants[row["instance"]]["parent"] != house.get(key(row["blender"])):
+            raise RuntimeError(f"object_overrides: {row['instance']} is not a child of the house instance for "
+                               f"'{row['blender']}'; it would land on the wrong material's slots")
+        if row["group"] not in group_ids:
+            continue
+        path = f"{folder}/{row['instance']}.{row['instance']}"
+        if need_assets and not unreal.EditorAssetLibrary.does_asset_exist(path):
+            raise RuntimeError(f"{path} does not exist; run lookdev_build.py first")
+        for name in row["objects"]:
+            slot = (row["group"], name, key(row["blender"]))
+            if slot in table:
+                raise RuntimeError(f"object_overrides: {row['group']} {name} ({row['blender']}) is listed twice")
+            table[slot] = path
+    return table
+
+
 def slot_material_key(component, index):
     """The slot's Blender material, as a key: from the slot name, else from the mesh's own material there."""
     names = component.get_material_slot_names()
@@ -73,12 +104,13 @@ def slot_material_key(component, index):
     return key(own.get_name()) if own else ""
 
 
-def plan(groups, table):
-    """Rows of (group id, object name, actor, component, slot index, wanted instance path or None, reason)."""
+def plan(groups, table, overrides):
+    """Rows of (group id, object name, actor, component, slot index, wanted instance path or None, reason), the
+    problems found, and the override keys that matched a slot."""
     by_key = {}
     for actor in actors_sub.get_all_level_actors():
         by_key.setdefault(key(actor.get_actor_label()), []).append(actor)
-    rows, problems = [], []
+    rows, problems, used = [], [], set()
     for group in groups:
         for obj in (o for o in group["record"]["objects"] if o["type"] == "MESH"):
             found = by_key.get(key(obj["name"]), [])
@@ -91,11 +123,16 @@ def plan(groups, table):
                     continue
                 for index in range(component.get_num_materials()):
                     slot = slot_material_key(component, index)
-                    wanted = table.get(slot) if slot in allowed else None
+                    override = (group["id"], obj["name"], slot)
+                    wanted = None
+                    if slot in allowed:
+                        wanted = overrides.get(override) or table.get(slot)
+                        if override in overrides:
+                            used.add(override)
                     reason = None if wanted else ("expected: scale reference" if obj["name"] in EXPECTED_WITHOUT_INSTANCE
                                                   else f"slot '{slot}' not in the record's {sorted(allowed)} or without an instance")
                     rows.append((group["id"], obj["name"], found[0], component, index, wanted, reason))
-    return rows, problems
+    return rows, problems, used
 
 
 def current(component, index):
@@ -103,10 +140,10 @@ def current(component, index):
     return material.get_path_name() if material else None
 
 
-def foreign_overrides(rows, table):
+def foreign_overrides(rows, ours):
     """Slots whose material is neither the mesh's own (imported) material nor one of these instances: an override
     someone set by hand or another script. --apply would replace it and --remove would not bring it back."""
-    ours, found = set(table.values()), []
+    found = []
     for group_id, name, _, component, index, _, _ in rows:
         own = component.static_mesh.get_material(index)
         now = current(component, index)
@@ -141,8 +178,7 @@ def floor_override(mode, actor, component):
             "changed": before != actual, "passed": actual == wanted}
 
 
-def run(mode, rows, table):
-    ours = set(table.values())
+def run(mode, rows, ours):
     changed, mismatched = [], []
     for group_id, name, actor, component, index, wanted, _ in rows:
         now = current(component, index)
@@ -181,17 +217,26 @@ def main():
         common.refuse_unsaved_levels()
     data = json.loads(common.repo_path(args.materials, ".json", "unreal").read_text(encoding="utf-8"))
     table = instance_table(data)
-    rows, problems = plan(groups, table)
+    overrides = override_table(data, {g["id"] for g in groups}, need_assets=selected != "remove")
+    # Every room variant in the file counts as ours, used or not, so one left on a slot after its override was
+    # dropped is still taken off by --remove and replaced by --apply instead of blocking it as someone else's.
+    instances = data["folders"]["instances"]
+    ours = set(table.values()) | {f"{instances}/{r['name']}.{r['name']}" for r in data["instances"] if not r.get("blender")}
+    rows, problems, used = plan(groups, table, overrides)
     if problems:
         raise RuntimeError(f"actors not matched once: {problems[:10]} ({len(problems)} in all); run verify_house.py")
-    foreign = foreign_overrides(rows, table)
+    unused = sorted(set(overrides) - used)
+    if unused and selected != "remove":  # --remove clears every variant it finds, matched or not
+        raise RuntimeError(f"object_overrides that match no slot (renamed object or material?): {unused[:10]}; "
+                           "nothing was changed. Fix unreal/lookdev/materials.json")
+    foreign = foreign_overrides(rows, ours)
     if foreign and selected == "apply" and not args.force:
         raise RuntimeError(f"{len(foreign)} slots already carry another override, for example {foreign[:3]}; "
                            "nothing was changed. Rerun with --force to replace them")
     # Find the floor component before anything changes, but change it only after the materials went through, so a
     # failure in run() cannot leave the flag flipped in an unsaved sub-level.
     floor_target = floor_component(rows, common) if any(g["level"] == FLOOR_SUBLEVEL for g in groups) else None
-    changed, mismatched = run(selected, rows, table)
+    changed, mismatched = run(selected, rows, ours)
     try:
         floor = floor_override(selected, *floor_target) if floor_target else None
     except Exception:  # keep the material changes consistent on disk, then stop

@@ -86,6 +86,32 @@ class LookDevData(unittest.TestCase):
                     self.assertIn(key(material), table, f"{group['id']} {obj['name']}: {material}")
         self.assertGreaterEqual(len(seen), 14)
 
+    def test_object_overrides_name_real_slots_and_room_variants(self):
+        # lookdev_assign.py stops when an override matches no slot; this catches it before Unreal. A room variant is a
+        # child of the house instance for the overridden Blender material (LOOKDEV.md, How to dress a room).
+        house = {key(r["blender"]): r["name"] for r in MATERIALS["instances"] if r.get("blender")}
+        records = {}
+        for group in GROUPS["groups"]:
+            spec = json.loads((ROOT / group["spec"]).read_text(encoding="utf-8"))
+            record = json.loads((ROOT / spec["output_record"]).read_text(encoding="utf-8"))
+            records[group["id"]] = {o["name"]: o.get("materials", []) for o in record["objects"] if o["type"] == "MESH"}
+        seen = set()
+        for row in MATERIALS.get("object_overrides", []):
+            with self.subTest(instance=row["instance"]):
+                variant = self.rows.get(row["instance"])
+                self.assertIsNotNone(variant, "the override's instance must be in materials.json")
+                self.assertNotIn("blender", variant, "a room variant has no 'blender' name")
+                self.assertEqual(variant["parent"], house.get(key(row["blender"])),
+                                 "a room variant is a child of the house instance for that Blender material")
+                self.assertIn(row["group"], records)
+                for name in row["objects"]:
+                    self.assertIn(name, records[row["group"]], f"{row['group']} {name} is not in the export record")
+                    self.assertIn(key(row["blender"]), {key(m) for m in records[row["group"]][name] if m},
+                                  f"{name} has no {row['blender']} slot")
+                    slot = (row["group"], name, key(row["blender"]))
+                    self.assertNotIn(slot, seen, f"{name} is overridden twice")
+                    seen.add(slot)
+
     def test_glass_instances_and_glass_slot_names_agree(self):
         # apply_mesh_rules.py turns Nanite off by slot name (Interchange names slots after the Blender materials),
         # while lookdev_assign.py puts the glass master's instances on those slots. Both must pick the same slots,

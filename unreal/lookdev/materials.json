@@ -6,6 +6,7 @@
   "Colours are linear RGB (Unreal's colour picker shows linear values; sRGB 128 = linear 0.216).",
   "Every finish is 'proposed' until the owner approves a look (S11, LOOK-001). Tile sizes are proposed until FIN-001 / RFI-008 / RFI-009 name products.",
   "BaseTint multiplies a photo texture so its average colour lands on the wanted colour: tint = wanted / texture's linear mean (texture linear_mean below, measured in S10 on a 256 px copy).",
+  "object_overrides put a room variant (a child instance with no 'blender' name) on the slots of one Blender material on the named objects; lookdev_assign.py applies, checks and removes them with the house instances (LOOKDEV.md, How to dress a room).",
   "The plan's M_Metal, M_Wood and M_Ceramic are named M_Arch_Metal, M_Arch_Wood and M_Arch_Ceramic, as exports/material-map.json names them. The map's M_Arch_Water family is an instance of M_Arch_Glass (MI_Water_Still): a still water surface needs nothing glass lacks."
  ],
  "folders": {
@@ -52,6 +53,7 @@
     "WorldAligned": {"default": 0.0, "range": [0.0, 1.0], "group": "1 Mapping", "why": "1 = map from world position (box projection, 1 m = 1 unit) instead of UVs"},
     "TextureScale_m": {"default": 2.0, "range": [0.1, 10.0], "group": "1 Mapping", "why": "real size of one texture repeat; set to the texture's covers_m"},
     "Roughness": {"default": 0.6, "range": [0.02, 1.0], "group": "2 Surface", "why": "average roughness; with ARMTex, the texture's variation is added around it"},
+    "TextureContrast": {"default": 1.0, "range": [0.0, 2.0], "group": "2 Surface", "why": "the photo texture's colour contrast around its average (TextureMean): 1 = as photographed, 0.5 = half the figure; BaseTint still lands the average on the target"},
     "RoughnessContrast": {"default": 1.0, "range": [0.0, 3.0], "group": "2 Surface"},
     "ARMRoughnessMean": {"default": 0.5, "range": [0.0, 1.0], "group": "2 Surface", "why": "the ARM texture's mean roughness (arm_roughness_mean)"},
     "AOStrength": {"default": 1.0, "range": [0.0, 1.0], "group": "2 Surface"},
@@ -62,7 +64,8 @@
    },
    "vectors": {
     "BaseColor": {"default": [0.5, 0.5, 0.5], "group": "2 Surface", "why": "colour when no BaseColorTex is used; non-metals 0.02-0.85 linear"},
-    "BaseTint": {"default": [1.0, 1.0, 1.0], "group": "2 Surface", "why": "multiplies BaseColorTex"}
+    "BaseTint": {"default": [1.0, 1.0, 1.0], "group": "2 Surface", "why": "multiplies BaseColorTex"},
+    "TextureMean": {"default": [0.5, 0.5, 0.5], "group": "2 Surface", "why": "the photo texture's linear average; the build sets it from the texture set's linear_mean"}
    },
    "textures": {"BaseColorTex": "BaseColor", "NormalTex": "Normal", "ARMTex": "ARM"},
    "switches": {"UseBaseColorTex": false, "UseNormalTex": false, "UseARMTex": false}
@@ -93,10 +96,10 @@
  },
  "instances": [
   {"name": "MI_Plaster_WarmWhite", "parent": "M_Arch_Opaque", "blender": "Warm white plaster", "status": "proposed",
-   "texture_set": "painted_plaster_wall", "target_colour": [0.78, 0.76, 0.72],
-   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "texture_set": "painted_plaster_wall", "base_colour": [0.78, 0.76, 0.72],
+   "switches": {"UseBaseColorTex": false, "UseNormalTex": true, "UseARMTex": true},
    "scalars": {"TextureScale_m": 2.0, "Roughness": 0.9, "ARMRoughnessMean": 0.92, "RoughnessContrast": 1.0, "NormalStrength": 0.35, "AOStrength": 0.5, "MacroAmount": 0.04, "MacroScale_m": 3.0},
-   "why": "A-6: smooth cement plaster with white matte paint; a matte paint is about 0.75-0.8 linear albedo and roughness 0.85-0.95"},
+   "why": "A-6: smooth cement plaster with white matte paint; a matte paint is about 0.75-0.8 linear albedo and roughness 0.85-0.95. S11 step 3: a flat paint colour, since the photo's stains, tinted about 1.9 times, showed as black specks; the texture's bumps and roughness stay"},
   {"name": "MI_Concrete_Exposed", "parent": "M_Arch_Opaque", "blender": "Concrete", "status": "proposed",
    "texture_set": "concrete_wall_008", "target_colour": [0.3, 0.29, 0.27],
    "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
@@ -129,14 +132,14 @@
    "why": "a honed pale quartz or stone; product not specified (RFI-009)"},
   {"name": "MI_Tile_KitchenBacksplash", "parent": "M_Arch_Opaque", "blender": "Kitchen backsplash tile", "status": "proposed",
    "base_colour": [0.72, 0.7, 0.66], "switches": {"TileGrid": true},
-   "scalars": {"Roughness": 0.12, "TileSizeU_cm": 30.0, "TileSizeV_cm": 7.5, "GroutWidth_mm": 2.0, "TileTintVariation": 0.06, "GroutRoughness": 0.9, "MacroAmount": 0.02},
+   "scalars": {"Roughness": 0.12, "TileSizeU_cm": 30.0, "TileSizeV_cm": 7.5, "GroutWidth_mm": 2.0, "TileOffsetU_cm": 2.52, "TileOffsetV_cm": -1.56, "TileTintVariation": 0.03, "GroutRoughness": 0.9, "MacroAmount": 0.02},
    "vectors": {"GroutColor": [0.55, 0.53, 0.5]},
-   "why": "A-5 elevations 1 and 2: linear tile above a 4\" band; product not specified (RFI-009). A glazed 30 x 7.5 cm stack-bonded stand-in, tuned in S11 step 3 (D026). Blender's stand-in colour is the same"},
+   "why": "A-5 elevations 1 and 2: linear tile above a 4\" band; product not specified (RFI-009). A glazed 30 x 7.5 cm stack-bonded stand-in, tuned in S11 step 3 (D026). Blender's stand-in colour is the same. Setting-out (S11 step 3): a joint on the band's top (z 1.0156 m) so a full course starts there, and a vertical joint on the sink's centre line (x 5.7252 m). The UVs are Blender's box projection, U = x and V = z in metres, and Unreal's import turns V into 1 - V, so the grid's V position is 100 - z cm"},
   {"name": "MI_Wood_PaleOak", "parent": "M_Arch_Wood", "blender": "Interior pale oak", "status": "proposed",
    "texture_set": "oak_veneer_01", "target_colour": [0.52, 0.37, 0.21],
    "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
-   "scalars": {"TextureScale_m": 1.83, "Roughness": 0.5, "ARMRoughnessMean": 0.53, "RoughnessContrast": 0.6, "NormalStrength": 0.6, "AOStrength": 0.5, "GrainRotate90": 0.0},
-   "why": "a satin-lacquered pale oak; the texture's grain runs along V, which is vertical on doors and cabinet fronts"},
+   "scalars": {"TextureScale_m": 1.83, "Roughness": 0.5, "ARMRoughnessMean": 0.53, "RoughnessContrast": 0.6, "NormalStrength": 0.45, "AOStrength": 0.5, "GrainRotate90": 0.0, "TextureContrast": 0.5},
+   "why": "a satin-lacquered pale oak; the texture's grain runs along V, which is vertical on doors and cabinet fronts. S11 step 3: half the photo's figure (TextureContrast 0.5) and a weaker normal (0.45), since the coarse grain read as busy"},
   {"name": "MI_Aluminium_DarkBronze", "parent": "M_Arch_Metal", "blender": "Dark bronze aluminum", "status": "proposed",
    "base_colour": [0.045, 0.032, 0.022],
    "scalars": {"Metallic": 0.0, "Roughness": 0.4},
@@ -168,7 +171,17 @@
   {"name": "MI_Water_Still", "parent": "M_Arch_Glass", "blender": "Fixture | Water", "status": "proposed",
    "scalars": {"Opacity": 0.25, "Roughness": 0.0, "Specular": 0.5},
    "vectors": {"Tint": [0.9, 0.95, 0.95]},
-   "why": "still water in the WC bowls; F0 2 % in reality, kept at glass's 4 % for simplicity"}
+   "why": "still water in the WC bowls; F0 2 % in reality, kept at glass's 4 % for simplicity"},
+  {"name": "MI_Metal_Chrome_Kitchen", "parent": "MI_Metal_Chrome", "status": "proposed",
+   "base_colour": [0.56, 0.57, 0.58],
+   "scalars": {"Roughness": 0.35},
+   "why": "S11 step 3, a room variant (object_overrides): satin stainless steel for the kitchen's sink bowls, the stone top's sink lining and the cooktop burners. Mirror chrome there reflected the oak and read as holes; a sink and burners are brushed or satin steel. The faucet stays polished chrome"}
+ ],
+ "object_overrides": [
+  {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",
+   "objects": ["Kitchen sink v2 | bowl 1", "Kitchen sink v2 | bowl 2", "Kitchen sink base stone top",
+               "Kitchen cooktop v2 | burner", "Kitchen cooktop v2 | burner.001", "Kitchen cooktop v2 | burner.002", "Kitchen cooktop v2 | burner.003"],
+   "why": "only the slots of this Blender material on these objects take the room variant; their other slots, and every other object, keep the house instance"}
  ],
  "lookdev_instances": [
   {"name": "MI_LookDev_Grey18", "parent": "M_Arch_Opaque", "base_colour": [0.18, 0.18, 0.18],

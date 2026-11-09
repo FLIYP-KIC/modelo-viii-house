@@ -180,9 +180,12 @@ def build_opaque(material, flags, params, textures):
     rotate = g.scalar("GrainRotate90", params["grain"]["scalars"]["GrainRotate90"]) if flags["grain"] else None
     uv_m, texture_uv = mapping(g, sc, rotate)
 
-    # Base colour: the photo texture times its tint, or a flat colour; then tiles; then the macro variation.
+    # Base colour: the photo texture, its figure scaled around its average (TextureContrast), times its tint; or a flat
+    # colour; then tiles; then the macro variation. The average stays put, so BaseTint = target / average still holds.
     photo = g.texture("BaseColorTex", *textures["BaseColor"], texture_uv)
-    colour = g.switch("UseBaseColorTex", switches["UseBaseColorTex"], g.mul((photo, "RGB"), vec["BaseTint"]), vec["BaseColor"])
+    mean = vec["TextureMean"]
+    figure = g.max(g.add(mean, g.mul(g.sub((photo, "RGB"), mean), sc["TextureContrast"])), 0.0)
+    colour = g.switch("UseBaseColorTex", switches["UseBaseColorTex"], g.mul(figure, vec["BaseTint"]), vec["BaseColor"])
     joint = None
     if flags["tile_grid"]:
         grid = params["tile_grid"]

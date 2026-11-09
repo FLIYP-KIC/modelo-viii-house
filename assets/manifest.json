@@ -1174,8 +1174,8 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 14467,
-      "sha256": "052bdb8ccc62b3cbbb265ceff921389e1e77b8e269056563989f595e0bd928f7"
+      "bytes": 16784,
+      "sha256": "cbe13b0e780074dcdea31070e25a5d36846d8a72710ebc309f7f804bb4213d87"
     },
     {
       "path": "unreal/lookdev/views.json",

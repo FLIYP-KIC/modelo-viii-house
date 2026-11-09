@@ -2,7 +2,7 @@
 
 ## Identity
 
-2026-11-08, America/Puerto_Rico (AST, UTC−4). Claude (Opus 5.5), in the worktree `.claude/worktrees/modelo-viii-s08-export-22a6ad` on `agent/claude-s11-living-kitchen-2026-11-05`, draft PR #20. It started at `d5ea0ac`, Codex's hand-back commit; the Codex clone (`~/Documents/Codex/modelo-viii-house`) was clean at the same commit.
+2026-11-08 and 2026-11-09, America/Puerto_Rico (AST, UTC−4). Claude (Opus 5.5), in the worktree `.claude/worktrees/modelo-viii-s08-export-22a6ad` on `agent/claude-s11-living-kitchen-2026-11-05`, draft PR #20. It started at `d5ea0ac`, Codex's hand-back commit; the Codex clone (`~/Documents/Codex/modelo-viii-house`) was clean at the same commit.
 
 ## Changes
 
@@ -20,6 +20,27 @@ A second pass on the fixes approved them, with two points (the warning's wording
 
 Records: Claude claimed the Unreal content for step 3 (WORK_IN_PROGRESS.md); STATUS, HANDOFF and CHANGELOG say step 3 has started.
 
+**2026-11-09: the finishes list.** The owner approved it, with the stone-texture route for the worktop. Changed in
+`unreal/lookdev/materials.json` and the scripts (not yet run in Unreal; all values stay `proposed`):
+
+| # | Surface | Change |
+| --- | --- | --- |
+| 1 | Plaster (`MI_Plaster_WarmWhite`) | flat paint colour 0.78/0.76/0.72 instead of the tinted photo; the photo's bumps (normal 0.35), roughness and faint macro variation stay |
+| 2 | Oak (`MI_Wood_PaleOak`) | new master settings `TextureContrast` (default 1, no change elsewhere) and `TextureMean` (set by the build from the texture's average); oak at contrast 0.5, normal 0.6 → 0.45 |
+| 3 | Sink bowls, the stone top's sink lining, four burners | new room variant `MI_Metal_Chrome_Kitchen` (satin stainless, roughness 0.35) and a new `object_overrides` list in `materials.json`; `lookdev_assign.py` applies, checks and removes it with the rest, and stops before any change if an override matches no slot; a new CI test checks the names against the export records. The faucet stays polished chrome |
+| 4 | Worktop | three free CC0 candidates shown to the owner; nothing downloaded |
+| 5 | Handles | no change; recheck after the lighting step |
+| 6 | Backsplash | a full course on the stone band (`TileOffsetV_cm` −1.56), a vertical joint on the sink's centre line (`TileOffsetU_cm` 2.52), per-tile spread 0.06 → 0.03 |
+
+LOOKDEV.md has the new settings, the room-variant table, the setting-out rule and the updated "How to dress a room".
+
+Code review of these changes (2026-11-09): no CRITICAL or HIGH findings; it confirmed the setting-out arithmetic
+against `tile_grid()`. Fixed: `--remove` no longer stops when an override matches no slot or its variant is
+missing, so it can always clear the variants (MEDIUM); the script itself now checks that a variant is a child of
+the house instance for the overridden material (MEDIUM); LOOKDEV.md says the setting-out rule holds in UV mode
+(LOW). Left: the build reads a missing master parameter back as its default (not new; the build always rebuilds
+the masters first), and a parent-order check already covered by `test_parents_exist_and_come_first`.
+
 ## Evidence
 
 - **Codex's work, checked on 2026-11-07:** the kitchen floor fix (`disallow_nanite` on the group 01 ground-floor finish component), its evidence, the milestone backup `ModelVIII-20261106T224117Z.zip` and the hand-back record. Its pictures, reports and backup check out; see the [floor session](2026-11-06-codex-s11-floor.md) and the [hand-back](2026-11-06-codex-pause-claude-handoff.md).
@@ -32,17 +53,34 @@ Records: Claude claimed the Unreal content for step 3 (WORK_IN_PROGRESS.md); STA
   - some bar handles read dark where they face the black refrigerator or a shaded corner;
   - the backsplash courses are not set out from the stone band (`TileOffsetV_cm` is 0): the joints fall at whole multiples of 7.5 cm in the UVs, so the course above the band is probably cut; and the per-tile colour spread reads as a patchwork.
 
+- **Backsplash setting-out (2026-11-09).** The tile mesh runs from the band's top, z 1.0156 m, to the wall cabinets
+  at 1.524 m (export record, group 09). Its UVs are Blender's box projection, U = x and V = z in metres. In Codex's
+  `kitchen-sink-wall-lit` picture the course above the band is about 0.75 of a full course. That fits Unreal's import
+  turning V into 1 − V: the joints then sit at 100 − 7.5k cm, so the first course is 5.9 cm, 0.79 of a course. Without
+  that turn it would be 3.4 cm (0.46). So a joint at height z needs `TileOffsetV_cm` = 100 − z, here −1.56. The sink's
+  centre line, from the two bowls and the faucet, is x 5.7252 m, so `TileOffsetU_cm` = 572.52 − 570 = 2.52. The end
+  pieces come out at 25.5 cm (left) and 29.3 cm (by the corner); the top course under the cabinets is cut to 5.8 cm.
+  The right-wall tile follows the same offset along y.
+- **Worktop candidates (2026-11-09).** Looked at ambientCG's and Poly Haven's catalogues through their public listings
+  and previews only. Poly Haven's stone textures are tiles with grout or dark stone, so none fits a seamless pale top.
+  From ambientCG (every asset CC0), three were shown to the owner: Marble 025 (almost plain pale grey with faint
+  veins, the nearest to a honed pale quartz), Marble 021 (bright white with fine grey veins) and Granite 002 A (pale
+  speckled granite). Each 2K-JPG download is a zip of about 10–12 MB; none of them states a real-world size.
+
 ## Validation
 
 - `ruff check scripts`, the six `scripts/test_*.py` files and `python3 scripts/check_project.py` pass.
 - The fixed scripts have not run in Unreal yet; they run with step 3's lines.
+- 2026-11-09: `ruff check scripts`, the six `scripts/test_*.py` files (with the new object-override test) and
+  `python3 scripts/check_project.py` pass. Nothing of the finishes list has run in Unreal yet.
 - The first push of this record failed CI's PR continuity check: the record lacked the required sections. This layout fixes it.
 
 ## Open questions
 
-- The owner's approval of the finishes list, and the worktop route: a free CC0 stone texture (candidates shown first, downloaded only on approval, D014) or a plain honed worktop.
+- Which worktop stone to download (owner). Its real-world size is not stated by ambientCG, so its `covers_m` will be
+  judged from the preview and checked in the pictures.
 - From Codex's session: a fresh group 01 reimport with the floor override, and collision in Play, are still untested.
 
 ## Next action
 
-On the owner's approval, change `materials.json` (and, for the plan's kitchen sink variant and texture contrast, `lookdev_assign.py`, `lookdev_graph.py` and `lookdev_build.py`), review them, then give the owner the Unreal lines one at a time: rebuild the materials, apply, check, the six pictures, the house check. Back up with Unreal closed afterwards.
+On the owner's stone pick: download it into a new quarantine folder, check and scan it (TOOLING_SECURITY.md), register it in ASSET_SOURCES.md, add it to `materials.json` (with `lookdev_build.py` taking a second texture source), review, then give the owner the Unreal lines one at a time: rebuild the materials, apply, check, the six pictures, the house check. Back up with Unreal closed afterwards.
