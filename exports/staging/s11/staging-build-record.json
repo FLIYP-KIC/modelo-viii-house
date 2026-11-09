@@ -1,0 +1,129 @@
+{
+ "scope": "S11 staging (D028): pieces built by script, never in the house master",
+ "blender": "5.2.3 LTS",
+ "pieces": [
+  {
+   "piece": "sofa",
+   "file": "exports/staging/s11/sofa.glb",
+   "bytes": 83908,
+   "sha256": "d362f3acccd4be1d5b4138386fc526f33e5d5d29e0a0ab5a004d368011ff7bb7",
+   "bounds_m": [
+    [
+     -1.05,
+     -0.45,
+     0.0
+    ],
+    [
+     1.05,
+     0.45,
+     0.8
+    ]
+   ],
+   "boxes": 14,
+   "vertices": 1344,
+   "faces": 1372,
+   "materials": [
+    "Staging fabric",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "dining_table",
+   "file": "exports/staging/s11/dining_table.glb",
+   "bytes": 54692,
+   "sha256": "435d1027a82dfb6ecd40b9bad02113a199a1061435dfcd68be89c7fbda7b80e4",
+   "bounds_m": [
+    [
+     -0.8,
+     -0.45,
+     0.0
+    ],
+    [
+     0.8,
+     0.45,
+     0.75
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 864,
+   "faces": 882,
+   "materials": [
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "dining_chair",
+   "file": "exports/staging/s11/dining_chair.glb",
+   "bytes": 37832,
+   "sha256": "6e3a8cf951613230bdc21669a57ed0fc7d45fd8d6b34b80e557053edbecbf9aa",
+   "bounds_m": [
+    [
+     -0.225,
+     -0.25,
+     0.0
+    ],
+    [
+     0.225,
+     0.2,
+     0.8
+    ]
+   ],
+   "boxes": 6,
+   "vertices": 576,
+   "faces": 588,
+   "materials": [
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "counter_stool",
+   "file": "exports/staging/s11/counter_stool.glb",
+   "bytes": 35364,
+   "sha256": "28482f4d6346b7427c281ee87c6fd8ed1be444ba6dee2cdc860b0bee71c51976",
+   "bounds_m": [
+    [
+     -0.2,
+     -0.2,
+     0.0
+    ],
+    [
+     0.2,
+     0.2,
+     0.65
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 512,
+   "faces": 514,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "rug",
+   "file": "exports/staging/s11/rug.glb",
+   "bytes": 7408,
+   "sha256": "c0977e515d0a05e69857cc6c314f91587101dc98055ee48e630928f2c30f8c7b",
+   "bounds_m": [
+    [
+     -1.0,
+     -1.1,
+     0.0
+    ],
+    [
+     1.0,
+     1.1,
+     0.008
+    ]
+   ],
+   "boxes": 1,
+   "vertices": 96,
+   "faces": 98,
+   "materials": [
+    "Staging jute"
+   ]
+  }
+ ],
+ "status": "built"
+}

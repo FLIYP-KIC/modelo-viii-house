@@ -37,7 +37,17 @@
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-ambientcg", "evidence": "evidence/lookdev/2026-11-09-s11-texture-downloads.json",
    "unreal_folder": "/Game/House/Textures/ambientCG",
    "covers_m": 1.2, "linear_mean": [0.902, 0.891, 0.876],
-   "why": "ambientCG Marble 021, the owner's worktop pick (S11 step 3). No ARM map: a honed top's roughness is even. ambientCG states no real size; 1.2 m is judged from its 2-5 mm pits and fine veins"}
+   "why": "ambientCG Marble 021, the owner's worktop pick (S11 step 3). No ARM map: a honed top's roughness is even. ambientCG states no real size; 1.2 m is judged from its 2-5 mm pits and fine veins"},
+  "cotton_jersey": {
+   "files": {"BaseColor": "cotton_jersey_diff_2k.jpg", "Normal": "cotton_jersey_nor_dx_2k.png", "ARM": "cotton_jersey_arm_2k.jpg"},
+   "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
+   "covers_m": 0.264, "linear_mean": [0.541, 0.405, 0.337], "arm_roughness_mean": 0.802,
+   "why": "Poly Haven Cotton Jersey (S11 staging, D028): the built sofa's woven upholstery"},
+  "hessian_380": {
+   "files": {"BaseColor": "hessian_380_diff_2k.jpg", "Normal": "hessian_380_nor_dx_2k.png", "ARM": "hessian_380_arm_2k.jpg"},
+   "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
+   "covers_m": 0.274, "linear_mean": [0.434, 0.28, 0.147], "arm_roughness_mean": 0.589,
+   "why": "Poly Haven Hessian 380 (S11 staging, D028): the built rug's flat-woven jute"}
  },
  "default_texture_set": "painted_plaster_wall",
  "masters": {
@@ -182,7 +192,17 @@
   {"name": "MI_Metal_Chrome_Kitchen", "parent": "MI_Metal_Chrome", "status": "proposed",
    "base_colour": [0.56, 0.57, 0.58],
    "scalars": {"Roughness": 0.35},
-   "why": "S11 step 3, a room variant (object_overrides): satin stainless steel for the kitchen's sink bowls, the stone top's sink lining and the cooktop burners. Mirror chrome there reflected the oak and read as holes; a sink and burners are brushed or satin steel. The faucet stays polished chrome"}
+   "why": "S11 step 3, a room variant (object_overrides): satin stainless steel for the kitchen's sink bowls, the stone top's sink lining and the cooktop burners. Mirror chrome there reflected the oak and read as holes; a sink and burners are brushed or satin steel. The faucet stays polished chrome"},
+  {"name": "MI_Staging_Linen", "parent": "M_Arch_Opaque", "status": "staging",
+   "texture_set": "cotton_jersey", "target_colour": [0.6, 0.57, 0.52],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "scalars": {"Roughness": 0.85, "ARMRoughnessMean": 0.802, "RoughnessContrast": 1.0, "NormalStrength": 0.8, "AOStrength": 0.6},
+   "why": "S11 staging (D028), no Blender material: the built sofa's light woven upholstery, placed by staging_place.py. Fabric is rough (0.8-0.9)"},
+  {"name": "MI_Staging_Jute", "parent": "M_Arch_Opaque", "status": "staging",
+   "texture_set": "hessian_380", "target_colour": [0.4, 0.3, 0.18],
+   "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
+   "scalars": {"Roughness": 0.9, "ARMRoughnessMean": 0.589, "RoughnessContrast": 1.0, "NormalStrength": 1.0, "AOStrength": 0.8},
+   "why": "S11 staging (D028), no Blender material: the built rug's natural flat-woven jute, placed by staging_place.py"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

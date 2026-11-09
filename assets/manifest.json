@@ -273,6 +273,11 @@
       "sha256": "ea889784edf17ea37cb27ad5495e2eea4860291ca07d18e9c7ee8eea297810b3"
     },
     {
+      "path": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
+      "bytes": 31121,
+      "sha256": "0b04152c35dfdafc561446d220dea7242617bc81a82bcd328ccf37929a9549e8"
+    },
+    {
       "path": "evidence/lookdev/2026-11-09-s11-texture-downloads.json",
       "bytes": 2378,
       "sha256": "54f79a9966edce8efade835660d2e492d9760622eb15b2aa24d09133f445bbd4"
@@ -1203,6 +1208,36 @@
       "sha256": "dbc76fd303ab3222ed46db79ef1258389e79526c3ea0b763940b48aec69b5b78"
     },
     {
+      "path": "exports/staging/s11/counter_stool.glb",
+      "bytes": 35364,
+      "sha256": "28482f4d6346b7427c281ee87c6fd8ed1be444ba6dee2cdc860b0bee71c51976"
+    },
+    {
+      "path": "exports/staging/s11/dining_chair.glb",
+      "bytes": 37832,
+      "sha256": "6e3a8cf951613230bdc21669a57ed0fc7d45fd8d6b34b80e557053edbecbf9aa"
+    },
+    {
+      "path": "exports/staging/s11/dining_table.glb",
+      "bytes": 54692,
+      "sha256": "435d1027a82dfb6ecd40b9bad02113a199a1061435dfcd68be89c7fbda7b80e4"
+    },
+    {
+      "path": "exports/staging/s11/rug.glb",
+      "bytes": 7408,
+      "sha256": "c0977e515d0a05e69857cc6c314f91587101dc98055ee48e630928f2c30f8c7b"
+    },
+    {
+      "path": "exports/staging/s11/sofa.glb",
+      "bytes": 83908,
+      "sha256": "d362f3acccd4be1d5b4138386fc526f33e5d5d29e0a0ab5a004d368011ff7bb7"
+    },
+    {
+      "path": "exports/staging/s11/staging-build-record.json",
+      "bytes": 2119,
+      "sha256": "59599cf5c5e9c434f8a96edafec294b5b87b23f00eb18ee327ea97cd8c70144f"
+    },
+    {
       "path": "unreal/ModelVIII/Config/DefaultEditor.ini",
       "bytes": 244,
       "sha256": "df3879def817b111e4f5b4ab6865f34e1de2776af182648e9303131a252be062"
@@ -1244,13 +1279,18 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 17842,
-      "sha256": "eec8037c1e3637eb902e03789c2f82ada351b7ca9e058e3c5aed056b4f5c67a0"
+      "bytes": 19785,
+      "sha256": "b3ee76056b28063ff71d8657af814a10b2f7c59b952fd71ee262c6741b6f2d5b"
     },
     {
       "path": "unreal/lookdev/views.json",
       "bytes": 2675,
       "sha256": "13b881d715d262f375f68bf712dd82fccc97feaf28a4f9f38884e5c4e8c85c41"
+    },
+    {
+      "path": "unreal/staging/staging.json",
+      "bytes": 6391,
+      "sha256": "146d61196e2576c9918edb31256d99262e04ccd183b5b5c6e9017b02a107e492"
     }
   ]
 }

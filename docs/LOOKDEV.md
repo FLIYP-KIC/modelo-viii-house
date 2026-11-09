@@ -13,7 +13,7 @@ the products are named (FIN-001, RFI-008, RFI-009).
 | Piece | Where | Made by |
 | --- | --- | --- |
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
-| House instances (17, one per Blender material) and room variants (1) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| House instances (17, one per Blender material), room variants (1) and staging instances (2) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
 | Textures | `/Game/House/Textures/PolyHaven/<asset>`, `/Game/House/Textures/ambientCG/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
@@ -128,6 +128,13 @@ Room variants (child instances with no Blender material; `object_overrides` in `
 | --- | --- | --- | --- |
 | `MI_Metal_Chrome_Kitchen` | `MI_Metal_Chrome` | the chrome slots of the kitchen's two sink bowls, the stone top's sink lining and the four cooktop burners (S11 step 3) | satin stainless steel, 0.56/0.57/0.58, roughness 0.35; the faucet stays polished chrome |
 
+Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
+
+| Instance | Look | Main values |
+| --- | --- | --- |
+| `MI_Staging_Linen` | the built sofa's light woven upholstery | Poly Haven Cotton Jersey, 0.60/0.57/0.52, roughness 0.85 |
+| `MI_Staging_Jute` | the built rug's flat-woven jute | Poly Haven Hessian 380, 0.40/0.30/0.18, roughness 0.9 |
+
 The reasons for each value are in `materials.json` (`why`).
 
 ## Textures
@@ -171,6 +178,24 @@ On the imported group 01 ground-floor finish component, the look-dev pass sets `
    without its override.
 5. Run `verify_house.py`: materials must not move geometry.
 6. Label what you show: finishes `proposed` until approved, furniture `staging`.
+
+## Staging (S11, D025, D028)
+
+Furniture and decor are `staging`, not architecture: they live only in Unreal, in the sub-level
+`/Game/House/Maps/L_House_Staging`, with their assets under `/Game/House/Staging`, and never in the Blender master.
+
+- **The list and the places** are in [unreal/staging/staging.json](../unreal/staging/staging.json): each piece's model,
+  room, position in house metres (floor tile top z 0.00762) and the direction its front faces in plan.
+- **Models** come from two routes (D028): checked Poly Haven CC0 downloads (ASSET_SOURCES.md), and plain pieces built
+  by `scripts/staging_pieces.py` + `scripts/staging_build.py` (run `python3 scripts/run_staging_build.py`) into
+  `exports/staging/s11/*.glb` where no suitable CC0 model exists. Every staging model's front is local -Y in house
+  terms, +Y in Unreal.
+- **Placing:** `py "<repo>/scripts/unreal/staging_place.py"` with L_House open. It checks every file against its
+  record, imports each model as one combined mesh (checking its size), and replaces the actors it placed before;
+  `--remove` takes them away. Afterwards `verify_house.py` needs `--allow "Staging"`.
+- **Checks:** `scripts/test_staging.py` keeps every piece on the floor or its support and clear of the house's walls,
+  cabinets, fixtures, devices and door swings, and of each other (the rug lies under furniture).
+- Collision and Nanite follow Interchange's defaults; they are not tuned for the walkthrough yet.
 
 ## Checking scale and response (`L_LookDev`)
 

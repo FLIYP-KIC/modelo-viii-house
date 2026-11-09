@@ -271,3 +271,12 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Answer, in the Blender build (`scripts/room_detail.py`, called by `build_v3.py`'s D026 joinery step):** the sink base's body is cut away under the bowls: from 1 cm below the bowls' bottom up to the body's top, over the bowls' combined footprint plus 1 cm, as a real sink cabinet is open there. The bowls' bounds are read from the model at build time.
 - **Unchanged:** the cabinet's bounds, fronts, handles and toe kick, the stone top and the bowls; nothing is visible from outside the closed cabinet. The change arrives by a reimport of group 09 (UPDATE_RUNBOOK.md).
 - **Why:** the reference room's sink is seen close up; a 5 cm bowl with a wooden floor misstates the fixture.
+
+## D028 — the S11 staging list and route (owner approved, 2026-11-09; amends D025)
+
+- **Trigger:** S11 step 4 (plan task 3, D025). Free CC0 furniture is scarce: Poly Haven's sofas, dining sets and stools are classic or antique and would fight the pale oak, white marble and white walls, and it has no rugs; ambientCG and Sketchfab offered nothing suitable. The owner approved "the mix" on 2026-11-09.
+- **Answer:** a warm modern style (pale oak, white, black metal, light woven fabric, plants in terracotta) from two routes, every piece labelled `staging`:
+  1. **Nine Poly Haven CC0 models** (2K glTF): `modern_arm_chair_01`, `side_table_01`, `coffee_table_round_01`, `potted_plant_01`, `potted_plant_02`, `ceramic_vase_01`, `potted_plant_04`, `wooden_bowl_01`, `wooden_cutting_board`.
+  2. **Simple pieces built by script** where no suitable CC0 model exists: a 3-seat sofa, an oak dining table with four chairs, two counter stools at the island's seating side, and a rug. They are made in Blender by their own script into their own export, never in the house master, and use two Poly Haven CC0 fabric textures (`cotton_jersey` for the sofa, `hessian_380` for the jute rug) plus the house's oak and dark-metal instances.
+- **Unchanged from D025:** each download passes TOOLING_SECURITY.md and gets an ASSET_SOURCES.md row; everything lives in Unreal in a staging sub-level under `/Game/House/Staging`; S16 keeps or replaces it.
+- **Why:** the reference room's look approval needs furniture that belongs in this house; mismatched antiques would undersell it as much as empty rooms.
