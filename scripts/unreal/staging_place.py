@@ -244,19 +244,20 @@ def save_levels(world, level, persistent):
 
 
 def built_instances(data):
+    """({slot: look-dev instance}, the instances' folder)."""
     lookdev = json.loads(common.repo_path("unreal/lookdev/materials.json", ".json", "unreal").read_text(encoding="utf-8"))
-    found = {}
+    found, folder = {}, lookdev["folders"]["instances"]
     for slot, name in data["built"]["materials"].items():
-        path = f"{lookdev['folders']['instances']}/{name}.{name}"
+        path = f"{folder}/{name}.{name}"
         if not assets_lib.does_asset_exist(path):
             raise RuntimeError(f"{path} does not exist; run lookdev_build.py first. Nothing was changed")
         found[slot] = assets_lib.load_asset(path)
-    return found
+    return found, folder
 
 
 def run_place(data, world, persistent, report):
     plans = {model: plan_model(data, model, spec) for model, spec in data["models"].items()}  # nothing changes yet
-    built = built_instances(data)
+    built, instances_folder = built_instances(data)
     pipelines = staging_pipelines(data) if any(p["state"] == "import" for p in plans.values()) else None
     meshes, models = {}, {}
     for model, item in plans.items():
@@ -285,7 +286,13 @@ def run_place(data, world, persistent, report):
     for actor in old:
         actors_sub.destroy_actor(actor)
     save_levels(world, level, persistent)
-    report.update({"removed": len(old), "sublevel_created": created, "models": models, "pieces": pieces, "placed": len(pieces)})
+    # An instance's first use on a Nanite mesh switches on its Nanite usage flag and marks it unsaved (S10, and the
+    # two staging fabrics in S11 step 4); save those instances, and only those, as lookdev_assign.py does.
+    dirty = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages() if p.get_name().startswith(f"{instances_folder}/")]
+    if dirty:
+        common.save_packages(dirty)
+    report.update({"removed": len(old), "sublevel_created": created, "models": models, "pieces": pieces, "placed": len(pieces),
+                   "material_packages_saved": sorted(p.get_name() for p in dirty)})
 
 
 def main():

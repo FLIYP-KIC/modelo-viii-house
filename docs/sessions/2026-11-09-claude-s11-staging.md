@@ -1,4 +1,4 @@
-# Claude: S11 step 4, the staging (in progress)
+# Claude: S11 step 4, the staging
 
 ## Identity
 
@@ -41,6 +41,25 @@ MD5 and size matching the API. Registered in ASSET_SOURCES.md and the TOOLING_SE
 - `scripts/test_staging.py` (in CI): sizes, fronts, the exports against their record, the conversions, and the
   layout against the house's export records.
 
+**In Unreal (2026-11-09).** Unreal was opened by its `.uproject`; the owner ran five lines:
+
+| # | Line | Result (UTC) |
+| --- | --- | --- |
+| 1 | `load_level("/Game/House/Maps/L_House")` | 22:55: 14 sub-levels, map check 0 errors |
+| 2 | `lookdev_build.py` | 22:56: passed; 6 masters, 23 instances, 18 textures (the two fabrics' six maps imported now) |
+| 3 | `staging_place.py` | 22:58: passed; the sub-level `L_House_Staging` created, 14 models imported, every mesh within 0.05 cm of its model's bounds (which confirms the axis conversion), 18 pieces placed, built pieces' slots on `MI_Staging_Linen`, `MI_Staging_Jute`, `MI_Wood_PaleOak`, `MI_Metal_ApplianceDark` |
+| 4 | `s11_views.py --modes lit` | 22:59: 6/6 ([six views with the staging](../../evidence/unreal/2026-11-09-s11-staging/six-views-with-staging.jpg)) |
+| 5 | `verify_house.py --allow "Staging"` | 23:00: 19/19; 644 house meshes as before, 662 mesh actors with the staging |
+
+Line 3 logged one warning per plant: Unreal finds the leaves' material (glTF alpha mask) unsupported on a Nanite
+mesh. The leaves render correctly in the pictures; left for the lighting and walkthrough work. On quitting, Unreal asked
+to save `MI_Staging_Jute` and `MI_Staging_Linen`: their first use on Nanite meshes set the instances' Nanite usage flag
+(as in S10). The owner saved them; `staging_place.py` now saves such instances itself, as `lookdev_assign.py` does.
+The log lines behind this table are in [editor-log-summary.txt](../../evidence/unreal/2026-11-09-s11-staging/editor-log-summary.txt).
+
+Backup after the owner quit Unreal: `ModelVIII-20261109T230249Z.zip` (383 MB, up from 174 MB with the staging models and
+their 2K textures), verified; its entry is copied to this branch's `unreal/archives.json`; the prune moved nothing.
+
 ## Evidence
 
 - **Room geometry for the layout**, from the export records: the living room's left wall has a paired window at
@@ -74,15 +93,15 @@ MD5 and size matching the API. Registered in ASSET_SOURCES.md and the TOOLING_SE
 - `python3 scripts/run_staging_build.py`: 5 pieces built (sofa 210 × 90 × 80 cm, table 160 × 90 × 75, chair 45 × 45 × 80,
   stool 40 × 40 × 65, rug 200 × 220 × 1); a second build gave byte-identical files for the unchanged pieces.
 - `ruff check scripts`, the seven `scripts/test_*.py` files and `python3 scripts/check_project.py` pass.
-- Nothing has run in Unreal yet.
+- In Unreal: the five lines above passed. Reports in `evidence/unreal/2026-11-09-s11-staging/`.
 
 ## Open questions
 
-- Interchange's glTF import from Python and its "combine" setting are untested in this project: `staging_place.py`
-  checks each mesh's bounds and stops before placing anything if the import differs.
+- The plants' leaf material is not Nanite-compatible (one warning each); they render correctly for now.
+- The built pieces read plain next to the scanned ones, as expected; the owner judges them in the look review.
 - Collision and Nanite of the staging meshes follow Interchange's defaults; walkthrough tuning is S14.
 
 ## Next action
 
-Code review, then the owner runs in Unreal: `lookdev_build.py` (the two fabric materials), `staging_place.py`, the six
-views and `verify_house.py --allow "Staging"`. Back up with Unreal closed afterwards.
+S11 step 5: light the area (sun, sky and the E-sheet fixtures, physically based intensities) and set the exposure by
+hand, with the staging in place.

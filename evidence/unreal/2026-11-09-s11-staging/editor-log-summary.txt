@@ -1,0 +1,20 @@
+Unreal editor log lines for S11 step 4 (2026-11-09, UTC), from ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log
+
+[2026.11.09-22.51.49:706][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.588ms to complete.
+[2026.11.09-22.55.20:498][438]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.09-22.55.21:313][438]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.261ms to complete.
+[2026.11.09-22.55.53:985][798]Cmd: py "<repo>/scripts/unreal/lookdev_build.py"
+[2026.11.09-22.56.04:199][798]LogSavePackage: Moving output files for package: /Game/House/Materials/Instances/MI_Staging_Linen
+[2026.11.09-22.56.04:370][798]LogSavePackage: Moving output files for package: /Game/House/Materials/Instances/MI_Staging_Jute
+[2026.11.09-22.56.04:604][798]LogPython: lookdev_build: 6 masters, 23 instances, 18 textures; report <repo>/work/lookdev-build-materials-20261109T225604Z.json. Shaders finish compiling in the background: look for red shader errors in the Output Log over the next minute
+[2026.11.09-22.57.53:507][535]Cmd: py "<repo>/scripts/unreal/staging_place.py"
+[2026.11.09-22.58.03:144][535]LogStaticMesh: Warning: Invalid material [potted_plant_01_leaves] used on Nanite static mesh [potted_plant_01_2k]. Only opaque or masked blend modes are currently supported, [BLEND_TranslucentColoredTransmittance] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nani
+[2026.11.09-22.58.06:498][535]LogStaticMesh: Warning: Invalid material [potted_plant_02_leaves] used on Nanite static mesh [potted_plant_02_2k]. Only opaque or masked blend modes are currently supported, [BLEND_TranslucentColoredTransmittance] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nani
+[2026.11.09-22.58.13:224][535]LogPython: staging_place (place): passed; 18 pieces placed, 0 removed, 14 models imported now; report <repo>/work/staging-place-place-20261109T225813Z.json
+[2026.11.09-22.58.48:045][ 34]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit
+[2026.11.09-22.59.28:881][ 79]LogPython: s11_views: passed; 6/6 pictures in work/s11-views-20261109T225848Z; report <repo>/work/s11-views-s11-20261109T225928Z.json
+[2026.11.09-23.00.50:065][722]LogPython: verify_house: 19/19 passed; report <repo>/work/s11-staging-house-verify.json
+[2026.11.09-23.02.24:710][177]LogSavePackage: Moving output files for package: /Game/House/Materials/Instances/MI_Staging_Jute
+[2026.11.09-23.02.24:741][177]LogSavePackage: Moving output files for package: /Game/House/Materials/Instances/MI_Staging_Linen
+
+House sub-levels requested by the load_level line: 14

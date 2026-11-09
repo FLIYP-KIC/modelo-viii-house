@@ -185,6 +185,21 @@
    "git_tree_had_changes": false,
    "note": "S11 F-30 fix (D027): group 09 reimported with the sink base open under its bowls; mesh rules 0 changes, lookdev apply/check passed (646/647), verify 19/19",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261109T230249Z.zip",
+   "created_utc": "2026-11-09T23:02:49+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 382730323,
+   "sha256": "e79bd1eb66d7c90ac59096588fc15205f20a5dae411103eee15b2d1d2f57aabf",
+   "files": 1476,
+   "tree_sha256": "abd38f15cf0c2a23e3b85f53441c27f4dd0145dd7cdebcc40fe3dccf115008bb",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 step 4 staging (D028): 14 staging models imported under /Game/House/Staging, 18 pieces in L_House_Staging; two staging fabric instances; verify 19/19 with --allow Staging",
+   "milestone": false
   }
  ]
 }

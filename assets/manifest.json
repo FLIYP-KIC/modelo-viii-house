@@ -683,6 +683,36 @@
       "sha256": "9180731e562bdf3d58e572572cb9a9ae0988e89286c35d946809a7f07bac360a"
     },
     {
+      "path": "evidence/unreal/2026-11-09-s11-staging/editor-log-summary.txt",
+      "bytes": 2831,
+      "sha256": "05a115d157ee74ed68e59a064d2e9d0e0dcc337767d7385614816711ed3e6a66"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-staging/house-verify-summary.json",
+      "bytes": 3326,
+      "sha256": "5c6eff3a0d9f80a318359eb5fab48d2647f2be579c6b5838632228f16b746ba5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-staging/lookdev-build.json",
+      "bytes": 20905,
+      "sha256": "a5f66cb97f14f535065715fca13b61c837128b3494f9f55dd4e177073c73a5f0"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-staging/six-views-with-staging.jpg",
+      "bytes": 285044,
+      "sha256": "e9eb4f905fbbbdcc22bf5b6a49cd6137a5adfba96b7d4948425d17e1bba1d13c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-staging/six-views.json",
+      "bytes": 1459,
+      "sha256": "0b2d825e4780f3f3056aa3300a435aff8d4cdad3701efa048ab86d19627ced41"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-staging/staging-place.json",
+      "bytes": 11103,
+      "sha256": "da1b61388b0dba9b58e3aac2663ea827a399429e0da87d6f6ce620d45d644151"
+    },
+    {
       "path": "evidence/unreal/2026-11-09-s11-step3/f30-house-verify-summary.json",
       "bytes": 3326,
       "sha256": "98a1f250371c213ba58bdf81ca76ce4ee90a214213e03549b9a55349fec8407d"
@@ -1274,8 +1304,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 9082,
-      "sha256": "65f106521d1807d6ccd6ad1ac74ca244adc53cbe5bcd1e4f6f30f340b5112d8b"
+      "bytes": 9854,
+      "sha256": "31a9ded857b8301fa98e42d93f3c8d309bc0c8f871f776ee7b22013ae3c51b27"
     },
     {
       "path": "unreal/lookdev/materials.json",

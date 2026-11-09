@@ -1,9 +1,10 @@
 # Changelog
 
-## 2026-11-09 — S11 step 4 started: the staging (D028)
+## 2026-11-09 — S11 step 4: the staging (D028)
 
 - The owner approved the staging mix: nine Poly Haven CC0 models (armchair, side table, coffee table, two plants, vase, succulent, bowl, cutting board) and simple pieces built by script where no suitable free model exists (sofa, oak dining table with four chairs, two counter stools, jute rug).
-- Downloaded and checked (all MD5s matched, scan clean), registered, built (`exports/staging/s11/`) and laid out (`unreal/staging/staging.json`), with a new Unreal script to place them in their own sub-level and a CI test that keeps every piece clear of the house. Not yet in Unreal. [Session](docs/sessions/2026-11-09-claude-s11-staging.md).
+- Downloaded and checked (all MD5s matched, scan clean), registered, built (`exports/staging/s11/`) and laid out (`unreal/staging/staging.json`), with a new Unreal script to place them in their own sub-level and a CI test that keeps every piece clear of the house. [Session](docs/sessions/2026-11-09-claude-s11-staging.md).
+- In Unreal: 18 pieces placed in `L_House_Staging`, six views ([pictures](evidence/unreal/2026-11-09-s11-staging/six-views-with-staging.jpg)), house check 19/19 with `--allow "Staging"`. Backup `ModelVIII-20261109T230249Z.zip`. Claims released.
 
 ## 2026-11-09 — F-30 fixed: the sink base is open under its bowls (D027)
 
