@@ -170,6 +170,21 @@
    "git_tree_had_changes": false,
    "note": "S11 step 3: the approved finishes (plaster, oak contrast, kitchen satin steel, backsplash setting-out, Marble 021 worktop); lookdev apply/check passed, verify 19/19",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261109T151825Z.zip",
+   "created_utc": "2026-11-09T15:18:25+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 173884859,
+   "sha256": "2b890562c34d747bb13749ac4586149b2e353f8fa60850a607015cab0e0bae0b",
+   "files": 1397,
+   "tree_sha256": "9cf57f140e390c90e093acc13b00fd5b602f912e2b15c211f13187a644d21d79",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 F-30 fix (D027): group 09 reimported with the sink base open under its bowls; mesh rules 0 changes, lookdev apply/check passed (646/647), verify 19/19",
+   "milestone": false
   }
  ]
 }

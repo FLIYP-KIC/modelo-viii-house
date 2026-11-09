@@ -678,6 +678,41 @@
       "sha256": "9180731e562bdf3d58e572572cb9a9ae0988e89286c35d946809a7f07bac360a"
     },
     {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-house-verify-summary.json",
+      "bytes": 3326,
+      "sha256": "98a1f250371c213ba58bdf81ca76ce4ee90a214213e03549b9a55349fec8407d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-lookdev-assign-apply.json",
+      "bytes": 1436,
+      "sha256": "c51c47eb845c098cfa3d643680cad6c7ada68ad8a556537056c795c46987540a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-lookdev-assign-check.json",
+      "bytes": 1438,
+      "sha256": "70044bf0112f8fcdbd81608b8652bf280213e833a709674461e790481d34180d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-mesh-rules-apply.json",
+      "bytes": 532,
+      "sha256": "fff7e191c87a027cea9b439b8a06dea125aa8cd6036ffde925d79884c56fb0d3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-reimport-09.json",
+      "bytes": 1248,
+      "sha256": "a122a7a754eeb05fcb34062c2906b97e0742e90a7713df6a07ac0065969b64b7"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-sink-before-after.jpg",
+      "bytes": 123332,
+      "sha256": "8e0101481a020fb217b0e7128d26159c90179a976e0927f5781e81781b3ee173"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/f30-six-views.json",
+      "bytes": 1459,
+      "sha256": "2024a1e9333edc5055b9d3427f6afe242955cf19f5234cb478dcad8f02114290"
+    },
+    {
       "path": "evidence/unreal/2026-11-09-s11-step3/house-verify-summary.json",
       "bytes": 3326,
       "sha256": "c53cd808a874d08c831bb8aaf8ecf1a570dde48dda74cb8b1b04df6f60a7df5b"
@@ -1204,8 +1239,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 8330,
-      "sha256": "c479c74e320f3229973c9a77d380b8ee8229f1e4aa0d6cc1cf4f957c43a28c69"
+      "bytes": 9082,
+      "sha256": "65f106521d1807d6ccd6ad1ac74ca244adc53cbe5bcd1e4f6f30f340b5112d8b"
     },
     {
       "path": "unreal/lookdev/materials.json",

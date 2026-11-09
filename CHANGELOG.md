@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-09 — F-30 fixed: the sink base is open under its bowls (D027)
+
+- The rebuilt sink base's body went up through both sink bowls, so the bowls showed an oak floor about 5 cm down. With the owner's approval its body is now cut away under the bowls; nothing changes outside the closed cabinet.
+- Both masters rebuilt (audits unchanged, master audit 25/25); only `Kitchen sink base` changed in the export. Group 09 reimported: mesh rules, look-dev apply and check, six views and house check (19/19) passed. [Sink before and after](evidence/unreal/2026-11-09-s11-step3/f30-sink-before-after.jpg). Backup `ModelVIII-20261109T151825Z.zip`. Claims released.
+
 ## 2026-11-09 — S11 step 3: the approved finishes, in Unreal
 
 - The owner approved the finishes list. Changed in `unreal/lookdev/materials.json` and the scripts, not yet run in Unreal:

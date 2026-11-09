@@ -1,4 +1,4 @@
-# Claude: S11 step 3, the finishes (done in Unreal; one geometry finding open)
+# Claude: S11 step 3, the finishes, and the F-30 sink fix
 
 ## Identity
 
@@ -70,6 +70,23 @@ there is at 0.7672 m, 1 cm under the bowls' 0.7772 m bottoms. Code review: no CR
 confirmed that only `Kitchen sink base` changed in the export records. Taken up: a clearer error for a cut that does
 not fit, and spacing in the tests.
 
+**2026-11-09: F-30 fix, the Unreal half.** Unreal was confirmed unchanged since the verified backup
+`ModelVIII-20261109T142459Z.zip` (its tree hash), then opened by its `.uproject`. The owner ran seven lines:
+
+| # | Line | Result (UTC) |
+| --- | --- | --- |
+| 1 | `load_level("/Game/House/Maps/L_House")` | 15:10: 14 sub-levels loaded, map check 0 errors |
+| 2 | `import_house.py --reimport --only 09` | 15:11: done; 95 meshes before and after, none added or removed |
+| 3 | `apply_mesh_rules.py --groups …` | 15:11: 644 meshes, 0 rule changes, 0 breaking a rule |
+| 4 | `lookdev_assign.py --apply` | 15:12: passed, 0 changed: every override, the kitchen steel and the floor fallback survived the reimport |
+| 5 | `lookdev_assign.py --check` | 15:12: passed, 646/647, 0 mismatched |
+| 6 | `s11_views.py --modes lit` | 15:14: 6/6; both bowls show full depth in satin steel ([before and after](../../evidence/unreal/2026-11-09-s11-step3/f30-sink-before-after.jpg)) |
+| 7 | `verify_house.py` | 15:16: 19/19, 644 meshes |
+
+The reimport's log repeats the known near-zero normal warnings on v2 fixtures (IMPORT-002); nothing new. Backup after the
+owner quit Unreal: `ModelVIII-20261109T151825Z.zip` (verified; the prune moved nothing). Reports:
+`evidence/unreal/2026-11-09-s11-step3/f30-*`. Claims released.
+
 ## Evidence
 
 - **Codex's work, checked on 2026-11-07:** the kitchen floor fix (`disallow_nanite` on the group 01 ground-floor finish component), its evidence, the milestone backup `ModelVIII-20261106T224117Z.zip` and the hand-back record. Its pictures, reports and backup check out; see the [floor session](2026-11-06-codex-s11-floor.md) and the [hand-back](2026-11-06-codex-pause-claude-handoff.md).
@@ -125,14 +142,13 @@ not fit, and spacing in the tests.
 ## Validation
 
 - `ruff check scripts`, the six `scripts/test_*.py` files and `python3 scripts/check_project.py` pass.
-- The fixed scripts have not run in Unreal yet; they run with step 3's lines.
+- The fixed scripts ran in Unreal on 2026-11-09 with step 3's lines (tables above).
 - 2026-11-09: `ruff check scripts`, the six `scripts/test_*.py` files (with the new object-override and map tests) and
   `python3 scripts/check_project.py` pass. In Unreal: build, apply, check, six views and house check passed (table above).
 - The first push of this record failed CI's PR continuity check: the record lacked the required sections. This layout fixes it.
 
 ## Open questions
 
-- F-30: the owner's approval of the sink-base fix (a Blender change, then a group 09 reimport).
 - The island's oak back panel still reads busy at a distance; the handles are to be rechecked after the lighting step.
 - The stone's repeat (1.2 m) is judged; it looks right in the pictures.
 - With `WorldAligned` the stone's normal map keeps the mesh's own tangent directions, so on the band and the worktop
@@ -141,4 +157,4 @@ not fit, and spacing in the tests.
 
 ## Next action
 
-Ask the owner to approve the F-30 fix (open the sink base's body under the bowls in `room_detail.py`/`build_v3.py`, rebuild both stages, export and reimport group 09, apply, check, verify). Then step 4, the `staging` pieces (D025).
+S11 step 4, the `staging` pieces (D025), after the owner's go-ahead.

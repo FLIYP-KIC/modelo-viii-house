@@ -1,0 +1,31 @@
+{
+ "run_at_utc": "2026-11-09T15:11:16+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "09",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "content": "/Game/House/Fixtures/09_Fixtures",
+   "scene_import_asset": "/Game/House/Fixtures/09_Fixtures/SceneImport_Modelo-VIII-v3_1-09-fixtures.SceneImport_Modelo-VIII-v3_1-09-fixtures",
+   "stored_source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source_changed": false,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 11,
+    "StaticMesh": 95
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 11,
+    "StaticMesh": 95
+   },
+   "assets_added": [],
+   "assets_removed": []
+  }
+ ]
+}
