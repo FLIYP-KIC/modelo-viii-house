@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-11-09 — S11 step 3: the approved finishes, ready for Unreal
+## 2026-11-09 — S11 step 3: the approved finishes, in Unreal
 
 - The owner approved the finishes list. Changed in `unreal/lookdev/materials.json` and the scripts, not yet run in Unreal:
   - plaster as a flat paint colour (the photo's stains showed as black specks);
@@ -8,6 +8,8 @@
   - satin steel for the sink bowls and burners, through the first room variant and a new `object_overrides` list (faucet stays chrome);
   - backsplash set out with a full course on the stone band and a joint on the sink's centre line.
 - Worktop: the owner chose ambientCG Marble 021, a free CC0 white marble. It was downloaded, checked, scanned and registered (ASSET_SOURCES.md, TOOLING_SECURITY.md), toned to a real white-stone brightness, and set on the worktop material. `lookdev_build.py` now takes textures from a second source. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+- In Unreal: build, apply (7 kitchen slots), check (646/647), six views and house check (19/19) passed; [before and after](evidence/unreal/2026-11-09-s11-step3/six-views-before-after.jpg). Backup `ModelVIII-20261109T142459Z.zip`.
+- New finding F-30: the sink cabinet's body fills the bottom of both sink bowls; the fix waits for the owner.
 
 ## 2026-11-08 — S11 step 3 started: review of Codex's scripts
 

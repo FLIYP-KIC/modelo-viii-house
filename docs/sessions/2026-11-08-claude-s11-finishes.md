@@ -1,4 +1,4 @@
-# Claude: S11 step 3, the finishes (in progress)
+# Claude: S11 step 3, the finishes (done in Unreal; one geometry finding open)
 
 ## Identity
 
@@ -41,6 +41,21 @@ the house instance for the overridden material (MEDIUM); LOOKDEV.md says the set
 (LOW). Left: the build reads a missing master parameter back as its default (not new; the build always rebuilds
 the masters first), and a parent-order check already covered by `test_parents_exist_and_come_first`.
 
+**2026-11-09: the finishes in Unreal.** The owner ran the five lines in the open editor (UE 5.8.4, open since
+2026-11-06), from this worktree:
+
+| # | Line | Result (UTC) |
+| --- | --- | --- |
+| 1 | `lookdev_build.py` | 13:59, passed: 6 masters, 21 instances, 12 textures (the stone's two maps imported now); no translation or shader errors in the log |
+| 2 | `lookdev_assign.py --apply` | 14:12, passed: 7 slots changed, exactly the override list (2 bowls, the stone top's sink lining, 4 burners); only `L_House_09_Fixtures` saved; floor fallback still on |
+| 3 | `lookdev_assign.py --check` | 14:14, passed: 646/647 slots have their instance, 0 mismatched (the 1 m cube is the expected one); nothing unsaved |
+| 4 | `s11_views.py --modes lit` | 14:16, passed: 6/6 pictures |
+| 5 | `verify_house.py` | 14:21, passed: 19/19, 644 meshes, bounds within 0.0001 cm |
+
+Backup after the owner quit Unreal: `ModelVIII-20261109T142459Z.zip` (173.9 MB, 1,397 files), made from the main
+checkout, verified, its entry copied to this branch's `unreal/archives.json`; the prune moved
+`ModelVIII-20261106T215346Z.zip` to the Trash (kept: the three newest and the milestones).
+
 ## Evidence
 
 - **Codex's work, checked on 2026-11-07:** the kitchen floor fix (`disallow_nanite` on the group 01 ground-floor finish component), its evidence, the milestone backup `ModelVIII-20261106T224117Z.zip` and the hand-back record. Its pictures, reports and backup check out; see the [floor session](2026-11-06-codex-s11-floor.md) and the [hand-back](2026-11-06-codex-pause-claude-handoff.md).
@@ -76,6 +91,17 @@ the masters first), and a parent-order check already covered by `test_parents_ex
   stone, so it is toned to 0.80. Its pits and veins put one repeat at about 1.2 m, a judgement to check in the
   pictures. Record: `evidence/lookdev/2026-11-09-s11-texture-downloads.json`; ASSET_SOURCES.md and the
   TOOLING_SECURITY.md register are updated.
+- **Pictures after the finishes (2026-11-09):** [six views, before and after](../../evidence/unreal/2026-11-09-s11-step3/six-views-before-after.jpg),
+  with the run reports beside it. Compared with Codex's six views of 2026-11-06:
+  - plaster: the specks and stains are gone; walls and ceilings read as even matte paint;
+  - oak: calmer; the island's back panel still reads busy from across the room;
+  - worktop: white marble with fine grey veins; the judged 1.2 m repeat looks right, and the band's bumps show no
+    wrong-side lighting at this distance;
+  - burners: steel discs instead of holes;
+  - backsplash: a full course on the band and a joint at the faucet, as computed; even colour;
+  - sink bowls: satin, but their floors show oak. Not a reflection: finding **F-30** (ACCURACY_FINDINGS.md). The
+    rebuilt sink base's body is solid up to 0.8687 m while the bowls go down to 0.7772 m, so the body's top cuts
+    through both bowls about 4.6 cm below the worktop.
 - **Code review of the stone changes (2026-11-09):** no CRITICAL or HIGH findings; the reviewer re-hashed the two
   maps and the zip and found them matching the record. Taken up: the size check plus recorded hashes is trust on
   first use, now said so in TOOLING_SECURITY.md and LOOKDEV.md; the normal-map direction under world mapping is a
@@ -86,17 +112,19 @@ the masters first), and a parent-order check already covered by `test_parents_ex
 
 - `ruff check scripts`, the six `scripts/test_*.py` files and `python3 scripts/check_project.py` pass.
 - The fixed scripts have not run in Unreal yet; they run with step 3's lines.
-- 2026-11-09: `ruff check scripts`, the six `scripts/test_*.py` files (with the new object-override test) and
-  `python3 scripts/check_project.py` pass. Nothing of the finishes list has run in Unreal yet.
+- 2026-11-09: `ruff check scripts`, the six `scripts/test_*.py` files (with the new object-override and map tests) and
+  `python3 scripts/check_project.py` pass. In Unreal: build, apply, check, six views and house check passed (table above).
 - The first push of this record failed CI's PR continuity check: the record lacked the required sections. This layout fixes it.
 
 ## Open questions
 
-- The stone's repeat size (1.2 m) is judged, not stated by ambientCG: check it in the pictures.
+- F-30: the owner's approval of the sink-base fix (a Blender change, then a group 09 reimport).
+- The island's oak back panel still reads busy at a distance; the handles are to be rechecked after the lighting step.
+- The stone's repeat (1.2 m) is judged; it looks right in the pictures.
 - With `WorldAligned` the stone's normal map keeps the mesh's own tangent directions, so on the band and the worktop
   edges its bumps may light from the wrong side; at strength 0.3 check it in the pictures, and set 0 if it shows.
 - From Codex's session: a fresh group 01 reimport with the floor override, and collision in Play, are still untested.
 
 ## Next action
 
-The owner runs the Unreal lines one at a time: rebuild the materials (imports the stone), apply, check, the six pictures, the house check. Compare the pictures with Codex's six saved views, then back up with Unreal closed.
+Ask the owner to approve the F-30 fix (open the sink base's body under the bowls in `room_detail.py`/`build_v3.py`, rebuild both stages, export and reimport group 09, apply, check, verify). Then step 4, the `staging` pieces (D025).

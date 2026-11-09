@@ -123,7 +123,8 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 steps 1-2 (D025, D026): look-dev materials rebuilt, groups 01 02 03 09 reimported, look-dev on 646/647 slots, verify 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-09T14:25:19+00:00"
   },
   {
    "name": "ModelVIII-20261106T220956Z.zip",
@@ -154,6 +155,21 @@
    "git_tree_had_changes": true,
    "note": "S11 ground-floor tile component rendering fix, checked from the kitchen and living room. Populated ModelVIII project in the Blender checkout.",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261109T142459Z.zip",
+   "created_utc": "2026-11-09T14:24:59+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 173929023,
+   "sha256": "ad122b6e436562adef1a4ca9d0ef8227c64007c78630745c1c15f106be42bac2",
+   "files": 1397,
+   "tree_sha256": "293e5acada3cd5ee3c56070c2321095bb38d95eccee0a487a723e9dbd71dcddb",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 step 3: the approved finishes (plaster, oak contrast, kitchen satin steel, backsplash setting-out, Marble 021 worktop); lookdev apply/check passed, verify 19/19",
+   "milestone": false
   }
  ]
 }

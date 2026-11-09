@@ -678,6 +678,36 @@
       "sha256": "9180731e562bdf3d58e572572cb9a9ae0988e89286c35d946809a7f07bac360a"
     },
     {
+      "path": "evidence/unreal/2026-11-09-s11-step3/house-verify-summary.json",
+      "bytes": 3326,
+      "sha256": "c53cd808a874d08c831bb8aaf8ecf1a570dde48dda74cb8b1b04df6f60a7df5b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/lookdev-assign-apply.json",
+      "bytes": 1723,
+      "sha256": "5ee6cafb51341b323fd1c450ed4b4429b5d268d81180eb360ea31a17e5a62ab2"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/lookdev-assign-check.json",
+      "bytes": 1438,
+      "sha256": "00137468278dae0d350daaf0aa2bd432a8644f1f54ceeb7b42f5e54fca90a127"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/lookdev-build.json",
+      "bytes": 17164,
+      "sha256": "d89ae9d1c7db78fdb9b49e18bd3aa76697c55beba986e5d2c99b3950a2367cce"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/six-views-before-after.jpg",
+      "bytes": 414424,
+      "sha256": "5209941ec4f62f769c76ee2eb02a60415b79c6d2bfedf37a96886cac818f2c99"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-step3/six-views.json",
+      "bytes": 1459,
+      "sha256": "82c574bc6574374e9c6a488c82c85709ee4027af7a8d7cb2822dddf0caf8e32c"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1174,8 +1204,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 7522,
-      "sha256": "0fb0036f7effcff2b94c725966d717c78206ef443da1100d0f2c22a2ef12bfad"
+      "bytes": 8330,
+      "sha256": "c479c74e320f3229973c9a77d380b8ee8229f1e4aa0d6cc1cf4f957c43a28c69"
     },
     {
       "path": "unreal/lookdev/materials.json",
