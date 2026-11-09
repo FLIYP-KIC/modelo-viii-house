@@ -534,12 +534,15 @@ def fix_joinery(cabinets):
         o = obj(spec.name)
         low, high = world_bounds(o)
         bounds = snapshot(o)
-        carcass, handles = room_detail.cabinet_boxes(spec, tuple(low), tuple(high))
+        bowls = room_detail.SINK_BOWLS.get(spec.name)  # D027: a sink base is open under its bowls
+        cutout = room_detail.sink_cutout([tuple(tuple(v) for v in world_bounds(obj(n))) for n in bowls]) if bowls else None
+        carcass, handles = room_detail.cabinet_boxes(spec, tuple(low), tuple(high), cutout)
         bevel = next((m for m in o.modifiers if m.type == "BEVEL"), None)
         if bevel is None:
             raise RuntimeError(f"{spec.name}: no bevel modifier")
         old_width, bevel.width = bevel.width, room_detail.EASE
         set_boxes("D026", spec.name, carcass, f"rebuilt with {len(spec.fronts)} fronts" + (" and a toe kick" if spec.kick else "")
+                  + (" and open under its bowls (D027)" if bowls else "")
                   + f"; bevel {old_width * 1000:.1f} to {room_detail.EASE * 1000:.0f} mm")
         if snapshot(o) != bounds:
             raise RuntimeError(f"{spec.name}: bounds changed from {bounds} to {snapshot(o)}")

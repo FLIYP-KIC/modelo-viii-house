@@ -12,6 +12,7 @@ in CI. Model metres: +x left to right on A-1, +y front (carport) to rear, +z up.
   handles and pulls. Each cabinet keeps its bounds, so the K checks still measure the drawn outline. Positions along
   each run are scaled from the elevations (3/8" = 1'-0"); see the S11 session record.
 - D026 backsplash (A-5 elevation 1): a 4" stone band on the worktop, then 1'-8" of linear tile up to the wall cabinets.
+- D027 (F-30): the sink base's body is cut away under the two sink bowls, which went down through its top.
 """
 from dataclasses import dataclass
 import math
@@ -37,6 +38,8 @@ PULL_FROM_TOP, PULL_FROM_BOTTOM = 0.045, 0.035
 LONG_PULL_MAX, LONG_PULL_SHARE = 0.60, 0.65   # the lift-up doors' pulls (elevation 1)
 DEEP_DRAWER = 0.20                    # a drawer this tall or taller has its pull near the top, a shallower one mid-height
 AXIS = {"x": 0, "y": 1}
+SINK_CLEARANCE = 0.01                 # D027: the sink base's body is cut back this far around and below its bowls
+SINK_BOWLS = {"Kitchen sink base": ("Kitchen sink v2 | bowl 1", "Kitchen sink v2 | bowl 2")}
 
 
 @dataclass(frozen=True)
@@ -166,9 +169,36 @@ def handle_boxes(normal_axis, sign, plane, u, z, handle):
     return [bar, *posts]
 
 
-def cabinet_boxes(spec, low, high):
+def sink_cutout(bowls):
+    """D027: the box (low, high) cut from a sink base's body: the bowls' combined bounds, SINK_CLEARANCE wider on every
+    side, below and above. `bowls` holds each bowl's world (low, high)."""
+    if not bowls:
+        raise ValueError("a sink cut-out needs at least one bowl")
+    low = tuple(min(b[0][i] for b in bowls) - SINK_CLEARANCE for i in range(3))
+    high = tuple(max(b[1][i] for b in bowls) + SINK_CLEARANCE for i in range(3))
+    return low, high
+
+
+def body_boxes(normal_axis, n, u, z, cut):
+    """The body box (ranges across the front, along the run, up) with the cut box (world low, high) taken out: the parts
+    either side of it along the run, the strips behind and in front of it, and what is left under it. The cut must lie
+    inside the body across and along it and reach up through the body's top, as a sink's does; otherwise ValueError."""
+    (n0, n1), (u0, u1), (z0, z1) = sorted(n), sorted(u), sorted(z)
+    a = AXIS[normal_axis]
+    (cn0, cn1), (cu0, cu1), cz0 = (cut[0][a], cut[1][a]), (cut[0][1 - a], cut[1][1 - a]), cut[0][2]
+    for what, fits in (("across the body", n0 + TOL < cn0 < cn1 < n1 - TOL), ("along the run", u0 + TOL < cu0 < cu1 < u1 - TOL),
+                       ("in height (it must start above the body's bottom and reach through its top)", z0 + TOL < cz0 < z1 <= cut[1][2])):
+        if not fits:
+            raise ValueError(f"the cut-out {cut} does not fit the body {what}")
+    parts = (((n0, n1), (u0, cu0), (z0, z1)), ((n0, n1), (cu1, u1), (z0, z1)),
+             ((n0, cn0), (cu0, cu1), (z0, z1)), ((cn1, n1), (cu0, cu1), (z0, z1)), ((cn0, cn1), (cu0, cu1), (z0, cz0)))
+    return [box(normal_axis, *part) for part in parts]
+
+
+def cabinet_boxes(spec, low, high, cutout=None):
     """(carcass boxes, handle boxes) for a cabinet whose bounds are `low`, `high`. The carcass keeps those bounds: a body
-    behind the fronts, the fronts flush with the old front plane, a toe kick set back, and blind stretches filled flush."""
+    behind the fronts, the fronts flush with the old front plane, a toe kick set back, and blind stretches filled flush.
+    `cutout` (world low, high), from sink_cutout(), is taken out of the body (D027)."""
     normal_axis, sign = spec.facing[1], 1.0 if spec.facing[0] == "+" else -1.0
     a = AXIS[normal_axis]
     plane, back = (high[a], low[a]) if sign > 0 else (low[a], high[a])
@@ -179,7 +209,8 @@ def cabinet_boxes(spec, low, high):
     body_low = KICK_HEIGHT if spec.kick else low[2]
     check_fronts(spec, run, body_low, high[2])
     behind = plane - sign * FRONT
-    boxes = [box(normal_axis, (back, behind), (u_low, u_high), (body_low, high[2]))]
+    body = ((back, behind), (u_low, u_high), (body_low, high[2]))
+    boxes = body_boxes(normal_axis, *body, cutout) if cutout else [box(normal_axis, *body)]
     boxes += [box(normal_axis, (behind, plane), part, (body_low, high[2]))
               for part in ((u_low, run[0]), (run[1], u_high)) if part[1] - part[0] > TOL]
     if spec.kick:

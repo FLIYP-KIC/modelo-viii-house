@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-06T13:38:47+00:00",
+  "built_at_utc": "2026-11-09T14:48:49+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
@@ -5404,7 +5404,7 @@
     {
       "fix": "D026",
       "object": "Kitchen sink base",
-      "action": "rebuilt with 8 fronts and a toe kick; bevel 7.6 to 2 mm",
+      "action": "rebuilt with 8 fronts and a toe kick and open under its bowls (D027); bevel 7.6 to 2 mm",
       "before": [
         [
           4.57,
@@ -5826,5 +5826,5 @@
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "24bdaa1c24347bddd35eaed2aebd7733d784557d17d1a58585bce3b1b7161f1b"
+  "output_sha256": "28a67c715fc82124d66a492d16bd784c819d2e0752183a8ef7c2ab5dfbc53b2d"
 }

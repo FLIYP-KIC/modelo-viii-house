@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-13-plumbing",
-  "exported_at_utc": "2026-11-06T13:39:14+00:00",
+  "exported_at_utc": "2026-11-09T14:49:32+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "98436652dc82cb0bc3b455aff3beb75a51f25680db2f918912ece4984dc0490c",
+  "input_sha256": "2f663b12dd7f1898e5e3d1f383fbd4146e78111949127f0202fc04a243f12253",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/13-plumbing/export-spec.json",
   "drawing_reference": "P-1\u2026P-3 plumbing plans (positions per P-x, \u00b15 cm)",
@@ -1099,7 +1099,7 @@
   "fbx": {
     "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
     "bytes": 151164,
-    "sha256": "caed640507d91710c6a2e7dc86e6ff259b36ede7bf2e37edafc946d8834e6321"
+    "sha256": "6ea133be234313e7cdba114cfc52b66d1c8ea25aa4039ebe07c0b8c720c270f5"
   },
   "fbx_contents": {
     "fbx_version": 7400,

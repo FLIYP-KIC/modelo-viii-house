@@ -56,6 +56,20 @@ Backup after the owner quit Unreal: `ModelVIII-20261109T142459Z.zip` (173.9 MB, 
 checkout, verified, its entry copied to this branch's `unreal/archives.json`; the prune moved
 `ModelVIII-20261106T215346Z.zip` to the Trash (kept: the three newest and the milestones).
 
+**2026-11-09: F-30 fix (D027), the Blender half.** The owner approved it ("Yes, fix it"). `room_detail.py` gained
+`sink_cutout()` and `body_boxes()`: the sink base's body loses a box over the two bowls' combined footprint plus 1 cm,
+from 1 cm below their bottom up through its top; `build_v3.py`'s D026 joinery step reads the bowls' bounds from the
+model. Seven new tests in `test_room_detail.py` (the bowls match the export record, no carcass box reaches into a
+bowl, bounds, fronts and handles unchanged, the body loses exactly the cut, bad cuts refused). A trial build differed
+from the committed record only in the sink base's action text; its bounds are unchanged. Both stages rebuilt; room
+audits 181 ok / 1 missing / 1 wrong on v3 and v3.1, as before (ST-02, PR-09); master audit 25/25. The export changed
+one object, `Kitchen sink base`: **groups to reimport in Unreal: ['09']**. The change is inside the closed cabinet, so
+the plan previews do not show it; the Unreal sink-wall picture does.
+A check in Blender of the rebuilt v3.1 master: no vertex of the sink base lies over the bowls, and its highest face
+there is at 0.7672 m, 1 cm under the bowls' 0.7772 m bottoms. Code review: no CRITICAL or HIGH findings; it
+confirmed that only `Kitchen sink base` changed in the export records. Taken up: a clearer error for a cut that does
+not fit, and spacing in the tests.
+
 ## Evidence
 
 - **Codex's work, checked on 2026-11-07:** the kitchen floor fix (`disallow_nanite` on the group 01 ground-floor finish component), its evidence, the milestone backup `ModelVIII-20261106T224117Z.zip` and the hand-back record. Its pictures, reports and backup check out; see the [floor session](2026-11-06-codex-s11-floor.md) and the [hand-back](2026-11-06-codex-pause-claude-handoff.md).

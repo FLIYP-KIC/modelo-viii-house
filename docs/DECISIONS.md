@@ -264,3 +264,10 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Two new Blender materials,** `Kitchen backsplash tile` and `Cabinet hardware`, each with its own `proposed` instance (`MI_Tile_KitchenBacksplash`, `MI_Metal_CabinetHardware`), so S11 step 3 can set their looks in `materials.json` without another Blender change. Their first values are stand-ins: a glazed 30 × 7.5 cm stack-bonded tile and brushed stainless steel; neither product is specified (RFI-009).
 - **Unchanged:** every cabinet keeps its v3 bounds, so the K checks still measure the drawn outlines (K-01…K-04 now measure the island's top). The fridge, microwave and oven stay staging (PR-09). Nothing is edited in Unreal: the change arrives by a reimport of groups 01, 02, 03 and 09 (UPDATE_RUNBOOK.md).
 - **Why:** the reference room is judged in close views; flat boxes, a concrete ceiling and a full-depth island would undersell it and misstate the drawings.
+
+## D027 — the sink base is open under the bowls (F-30, owner approved, 2026-11-09)
+
+- **Trigger:** S11 step 3's pictures (finding F-30): the sink base rebuilt in D026 is a solid body up to 0.8687 m, while the two sink bowls go down to 0.7772 m, so the body's top shows as an oak floor about 5 cm down in both bowls. The owner approved the fix on 2026-11-09 ("Yes, fix it").
+- **Answer, in the Blender build (`scripts/room_detail.py`, called by `build_v3.py`'s D026 joinery step):** the sink base's body is cut away under the bowls: from 1 cm below the bowls' bottom up to the body's top, over the bowls' combined footprint plus 1 cm, as a real sink cabinet is open there. The bowls' bounds are read from the model at build time.
+- **Unchanged:** the cabinet's bounds, fronts, handles and toe kick, the stone top and the bowls; nothing is visible from outside the closed cabinet. The change arrives by a reimport of group 09 (UPDATE_RUNBOOK.md).
+- **Why:** the reference room's sink is seen close up; a 5 cm bowl with a wooden floor misstates the fixture.

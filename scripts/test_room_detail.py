@@ -25,6 +25,10 @@ V3_BOUNDS = {  # as Blender reports them: the v2 cabinets sit up to 0.4 mm off t
 ISLAND_OUTLINE = ((4.315968, 10.414, 0.0), (5.890768, 11.43, 0.86868))
 MM = 0.0005
 RECORD = Path(__file__).resolve().parents[1] / "evidence/v3/build-v3-record.json"
+BOWLS = (  # Kitchen sink v2 | bowl 1 and 2, untouched by build_v3.py (group 09 export record)
+    ((5.329936, 8.921495, 0.77724), (5.6896, 9.348216, 0.92202)),
+    ((5.76072, 8.921495, 0.77724), (6.120384, 9.348216, 0.92202)),
+)
 
 
 def boxes_meet(a, b, clearance=0.0):
@@ -190,6 +194,65 @@ class Backsplash(unittest.TestCase):
     def test_a_panel_of_another_height_is_refused(self):
         with self.assertRaises(ValueError):
             rd.backsplash_parts((0.0, 0.0, 0.914), (1.0, 0.012, 1.5))
+
+
+def volume(boxes):
+    return sum((b[1][0] - b[0][0]) * (b[1][1] - b[0][1]) * (b[1][2] - b[0][2]) for b in boxes)
+
+
+class SinkBase(unittest.TestCase):
+    """D027 (F-30): the sink base's body is cut away under its bowls."""
+
+    def setUp(self):
+        self.spec = next(c for c in rd.CABINETS if c.name == "Kitchen sink base")
+        self.low, self.high = V3_BOUNDS[self.spec.name]
+        self.cut = rd.sink_cutout(BOWLS)
+        self.full, self.full_handles = rd.cabinet_boxes(self.spec, self.low, self.high)
+        self.carcass, self.handles = rd.cabinet_boxes(self.spec, self.low, self.high, self.cut)
+
+    def test_bowls_here_match_the_export_record(self):
+        root = Path(__file__).resolve().parents[1]
+        spec = json.loads((root / "exports/house-v3.1/09-fixtures/export-spec.json").read_text(encoding="utf-8"))
+        record = json.loads((root / spec["output_record"]).read_text(encoding="utf-8"))
+        found = {o["name"]: o["bounds_m"] for o in record["objects"] if "bounds_m" in o}  # empties have none
+        for name, (low, high) in zip(rd.SINK_BOWLS[self.spec.name], BOWLS):
+            with self.subTest(bowl=name):
+                for got, want in zip(found[name][0] + found[name][1], low + high):
+                    self.assertAlmostEqual(got, want, delta=MM)
+
+    def test_no_carcass_box_reaches_into_a_bowl(self):
+        for bowl in BOWLS:
+            for part in self.carcass:
+                self.assertFalse(boxes_meet(part, bowl), f"{part} meets {bowl}")
+
+    def test_the_uncut_body_did_reach_into_the_bowls(self):
+        self.assertTrue(any(boxes_meet(part, bowl) for part in self.full for bowl in BOWLS))
+
+    def test_the_cut_keeps_bounds_fronts_and_handles(self):
+        self.assertEqual(bounds(self.carcass), bounds(self.full))
+        self.assertEqual(self.handles, self.full_handles)
+        fronts = len(self.spec.fronts)
+        self.assertEqual(self.carcass[-fronts:], self.full[-fronts:])
+
+    def test_the_body_loses_exactly_the_cut_and_its_parts_do_not_overlap(self):
+        (cl, ch) = self.cut
+        removed = (ch[0] - cl[0]) * (ch[1] - cl[1]) * (self.high[2] - cl[2])
+        self.assertAlmostEqual(volume(self.full) - volume(self.carcass), removed, places=9)
+        body = self.carcass[:5]
+        for i, a in enumerate(body):
+            for b in body[i + 1:]:
+                self.assertFalse(boxes_meet(a, b), f"{a} overlaps {b}")
+
+    def test_a_cut_that_stops_short_or_leaves_the_body_is_refused(self):
+        for cut in (((5.3, 8.9, 0.5), (6.1, 9.3, 0.8)),     # stops below the body's top
+                    ((4.0, 8.9, 0.77), (6.1, 9.3, 0.93)),    # past the cabinet's end
+                    ((5.3, 8.7, 0.77), (6.1, 9.3, 0.93))):   # through the back
+            with self.subTest(cut=cut), self.assertRaises(ValueError):
+                rd.cabinet_boxes(self.spec, self.low, self.high, cut)
+
+    def test_a_sink_needs_a_bowl(self):
+        with self.assertRaises(ValueError):
+            rd.sink_cutout([])
 
 
 if __name__ == "__main__":
