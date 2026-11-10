@@ -280,3 +280,22 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   2. **Simple pieces built by script** where no suitable CC0 model exists: a 3-seat sofa, an oak dining table with four chairs, two counter stools at the island's seating side, and a rug. They are made in Blender by their own script into their own export, never in the house master, and use two Poly Haven CC0 fabric textures (`cotton_jersey` for the sofa, `hessian_380` for the jute rug) plus the house's oak and dark-metal instances.
 - **Unchanged from D025:** each download passes TOOLING_SECURITY.md and gets an ASSET_SOURCES.md row; everything lives in Unreal in a staging sub-level under `/Game/House/Staging`; S16 keeps or replaces it.
 - **Why:** the reference room's look approval needs furniture that belongs in this house; mismatched antiques would undersell it as much as empty rooms.
+
+## D029 — the site's location for the sun, and the assumed orientation (owner supplied, 2026-11-09; partly answers SITE-001)
+
+- **Trigger:** S11 step 5's lighting plan used Santa Isabel town's coordinates as an illustrative site. The owner approved the plan and gave the exact neighbourhood as a map link: "For the location this is the exact neighborhood."
+- **Answer:** the sun is worked out for **Urbanización Hacienda Isabel, Santa Isabel, Puerto Rico, 18.034° N, 66.368° W** (`unreal/lighting/lighting.json` → `site`). That is the map pin rounded to 0.001° (about 100 m); the rounding moves the sun by under 0.01°.
+- **Orientation, assumed:** in the satellite view (2026-11-09) the subdivision's streets run east–west, turned about 6° clockwise (±2°), and its houses face the streets. The lighting assumes a house on the north side of its street: the front faces 186° (south), the rear 6°, and the living and dining side windows 276° (west). A house across the street faces the other way, which is a one-value change (`plan_y_bearing_deg` 186). This stays an assumption until the owner names the lot.
+- **Unchanged:** the illustrative ground, neighbours and planting (D012, D017; S15). SITE-001 stays open for the lot, its orientation, boundaries and terrain. The side windows are drawn only as corner-lot options (RFI-005). On an interior lot a neighbour would shade them, which the scene does not model yet.
+- **Why:** at 18° N the sun's height and direction follow from the place, the date and the time. The real neighbourhood makes the daylight honest, apart from the lot's unknown orientation.
+
+## D030 — the S11 reference area's light and exposure (owner approved, 2026-11-09; plan S11 task 4)
+
+- **Trigger:** S11 step 5. The owner approved the lighting plan with the site changed to the neighbourhood (D029), chose the exposure from two brackets ("EV 11 (natural)"), walked through the lit area in Play, and approved it ("Approve the look").
+- **Answer, `proposed` until the look decision (LOOK-001):**
+  1. **Sun:** an atmosphere-sun directional light at 128,000 lux outside the atmosphere. It is set for 15 February 2026 at 3:30 pm AST: azimuth 237°, 38° up, from the south-west, through the side and front windows.
+  2. **Sky:** a real-time-capture sky light (intensity 1) of the template's sky atmosphere and clouds, with its lower half from the sky's own ground. The template's sun, sky light and height fog are switched off, not deleted.
+  3. **Exposure:** manual, **EV100 11**, from one unbound post-process volume. The first estimate, EV 8.5, was about 2.5 stops too bright for these white, well-glazed rooms.
+  4. **Fixtures:** the six E-1 ceiling outlets of the living, dining, family room and kitchen. They are assumed 12-inch LED flush mounts: 1,100 lm each (the kitchen 1,600 lm), 3000 K, rect lights with glowing faces (RFI-007). The everyday look `day` has them off; `day-lights-on` has them on.
+- **Route:** `unreal/lighting/lighting.json` → `scripts/unreal/lighting_place.py` → sub-level `L_House_Lighting` ([LIGHTING.md](LIGHTING.md)). Nothing in the house's imported groups changes (house check 19/19).
+- **Why:** physically based units and a fixed exposure give a believable daylight interior that stays consistent across views. The deliverables of step 6 render from it.

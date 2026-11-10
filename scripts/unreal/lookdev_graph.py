@@ -254,6 +254,18 @@ def build_sky(material, cube):
     g.out(g.mul((sample, "RGB"), brightness), unreal.MaterialProperty.MP_EMISSIVE_COLOR)
 
 
+def build_diffuser(material):
+    """M_Light_Diffuser (S11 step 5, lighting_place.py): a light fixture's glowing face, unlit, one-sided. Emissive is
+    Colour (a colour of luminance 1, lighting_math.temperature_rgb) times Luminance_nits; at Unreal's default lens
+    attenuation 1 cd/m2 is 1.0 at EV100 0, so the face matches the light's own luminance."""
+    material.set_editor_property("shading_model", unreal.MaterialShadingModel.MSM_UNLIT)
+    material.set_editor_property("two_sided", False)
+    g = Graph(material)
+    colour = g.vector("Colour", {"default": [1.0, 1.0, 1.0]})
+    brightness = g.scalar("Luminance_nits", {"default": 1000.0, "range": [0.0, 100000.0]})
+    g.out(g.mul(colour, brightness), unreal.MaterialProperty.MP_EMISSIVE_COLOR)  # the first output is RGB, as for Tint
+
+
 def clear(material):
     """Delete every expression in the material. UE 5.8's delete_all_material_expressions removes expressions from the
     list it is looping over (MaterialEditingLibrary.cpp DeleteAllMaterialExpressions), so one call leaves about half

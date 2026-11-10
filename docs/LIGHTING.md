@@ -1,0 +1,87 @@
+# Lighting: sun, sky, fixtures and exposure
+
+Written in plan session S11, step 5 (2026-11-09), for the living/kitchen reference area (LOOK-001). S14 extends it to
+the whole house. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering), D017 (generic site),
+D029 (the neighbourhood and the assumed orientation). The owner approved this lit look for the reference area on 2026-11-09 (D030). Like the materials, it stays `proposed` (the data's
+`status`) until the overall look decision closes LOOK-001 in S11 step 7.
+
+## The pieces
+
+| Piece | Where | Made by |
+| --- | --- | --- |
+| The data: site, sun, sky light, exposure, fixtures, looks | [unreal/lighting/lighting.json](../unreal/lighting/lighting.json) | edited by hand, checked by `scripts/test_lighting.py` in CI |
+| The maths: sun position, light direction, colour temperature, luminance, exposure | `scripts/lighting_math.py` | standard-library Python, used by the test and by Unreal |
+| Sun, sky light, exposure volume, fixture lights and their glowing faces | sub-level `/Game/House/Maps/L_House_Lighting`, outliner folder `Lighting`, labels `Lighting …` | `scripts/unreal/lighting_place.py` |
+| Face material `M_Light_Diffuser` and its instances `MI_LightFace_<type>_<lumens>lm` | `/Game/House/Lighting` | the same; graph in `lookdev_graph.build_diffuser` |
+| The template's sun, sky light and height fog | `L_House` (persistent level), switched off, not deleted | the same; `--remove` switches them back on |
+
+**The JSON file is the source of truth.** Change a value there, then run `lighting_place.py` again: it replaces every
+actor it placed before and reads every value back. A value changed by hand in the editor is lost at the next run.
+
+## Running it (L_House open, Output Log, Cmd box)
+
+```text
+py "<repo>/scripts/unreal/lighting_place.py"                       place the default look (lighting.json default_look)
+py "<repo>/scripts/unreal/lighting_place.py" --look day-lights-on  place another look
+py "<repo>/scripts/unreal/lighting_place.py" --check               compare the level with the data; changes nothing
+py "<repo>/scripts/unreal/lighting_place.py" --remove              take it away; the template's lights come back
+py "<repo>/scripts/unreal/s11_views.py" --modes lit --exposure-offsets 1 0 -1   six views, three brightnesses each
+py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting"
+```
+
+The glowing faces are mesh actors, so `verify_house.py` needs `--allow "Lighting"` as well as `"Staging"`.
+`test_lighting.py` checks that no house object's name starts with either prefix.
+
+## Units and conventions
+
+| Quantity | Unit | Rule |
+| --- | --- | --- |
+| Sun | lux, **outside the atmosphere** | Unreal's sky atmosphere dims an "Atmosphere Sun Light" toward the ground (DirectionalLightComponent.cpp). 128,000 lux is the solar constant's daylight; about 90,000 lux arrives direct at 38° elevation on a clear day |
+| Sky | the sky light's real-time capture of the template's sky atmosphere and clouds, intensity 1 | sky and sun stay in proportion by themselves. The lower half is the sky's own plain ground (`lower_hemisphere_is_black` false), a stand-in for ground bounce until S15 |
+| Fixtures | lumens, on a rect light the size of the fixture's face | Unreal gives a rect light in lumens the intensity lumens / π (RectLightComponent.cpp). Colour temperature in kelvin; the tint keeps the lumens |
+| Fixture faces | cd/m² (nits) | lumens / (π × face area), times the temperature's colour. At Unreal's default lens attenuation, 1 cd/m² is 1.0 at EV100 0. The face casts no shadow and is left out of Lumen, so its light is not counted twice |
+| Exposure | EV100, set by hand | manual metering, physical camera exposure off; Unreal's bias is −EV100 (PostProcessEyeAdaptation.cpp). **Lower EV = brighter picture.** EV 11, the owner's choice, is like ISO 100, f/8, 1/30 s |
+| Directions | compass bearings, clockwise from true north | `site.plan_y_bearing_deg` is the bearing of the house's +Y (front to rear). Unreal's Y is the house's Y negated |
+| Time | local time with its offset, `-04:00` | Puerto Rico keeps AST (UTC−4) all year |
+
+## The site (D029)
+
+- **Place:** Urbanización Hacienda Isabel, Santa Isabel, 18.034° N, 66.368° W. The owner supplied the neighbourhood, not the lot.
+- **Orientation (assumed):** the subdivision's streets run east–west, turned about 6° clockwise, and the houses face them.
+- **Assumption used:** a house on the north side of its street. The front faces 186° (south), the rear 6°, the living and dining side windows 276° (west). For a house across the street, set `plan_y_bearing_deg` to 186.
+
+## The fixtures in the reference area
+
+The E-sheets give positions only; there is no fixture schedule (RFI-007). Each light sits under the centre of its
+E-1 housing in the Blender model (group 12, a 30 × 30 × 6 cm box below the 8 ft ceiling).
+
+| E-1 | Room | Where | Assumed fixture | Lumens | Colour | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| E1-032 | Living | by the front door | 12-inch LED flush mount | 1,100 | 3000 K | position per E-1; fixture assumed (RFI-007) |
+| E1-028 | Living | over the sofa area | same | 1,100 | 3000 K | same |
+| E1-029 | Living | toward the stair | same | 1,100 | 3000 K | same |
+| E1-025 | Dining | over the dining table | same | 1,100 | 3000 K | same |
+| E1-026 | Family room | family room | same | 1,100 | 3000 K | same |
+| E1-027 | Kitchen | over the aisle | same | 1,600 | 3000 K | same; brighter for cooking |
+
+No IES profiles are used: no product is chosen, and a download would need TOOLING_SECURITY.md and the owner's approval.
+A flat face that lights its half-space evenly (Lambertian) is a fair model of a flush-mount diffuser.
+
+## Looks
+
+A look is a time, an exposure and whether the fixtures are on (`looks` in the JSON). The sun carries the placed look's
+name as a tag, so `--check` knows what to compare with.
+
+| Look | Time | Sun | EV100 | Fixtures |
+| --- | --- | --- | --- | --- |
+| `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 | off |
+| `day-lights-on` | the same | the same | 11 | on |
+
+## What this Mac can reach
+
+| Works well | Limits (M4, 16 GB, software Lumen; D008) |
+| --- | --- |
+| Real sunlight patches and soft bounce light | No Path Tracer on Mac, so there is no ground-truth render to compare with |
+| Sharp sun shadows and soft fixture shadows (virtual shadow maps) | Soft, blurry reflections on glossy stone and tile; weak reflections in glass |
+| Warm fixture pools against daylight | Windows read almost white at an interior exposure, as with a real camera |
+| Good stills and a clip rendered offline at higher quality (step 6) | Some blotchiness in dim corners and shimmer in motion; no site, neighbours or planting outside yet (S15) |

@@ -2,7 +2,7 @@
 Unreal Editor (Output Log, Cmd box):
 
     py "<repo>/scripts/unreal/s11_views.py" [--spots s11] [--modes lit normal] [--size 1920 1080] [--warmup 5]
-                                            [--first-warmup 10]
+                                            [--first-warmup 10] [--exposure-offsets 1 0 -1]
 
 For the S11 step 3 floor check, use --floor-test alone. This captures kitchen-wide in Lit and Base Color at the
 current r.Nanite value, then with r.Nanite temporarily zero if it was enabled. The report includes both actors'
@@ -16,6 +16,13 @@ IMPORT-002 asks for. After each move it waits --warmup seconds so Lumen, auto ex
 the first spot waits --first-warmup seconds, for the level's streaming and shaders (if the first lit picture still
 shows grey materials, run it again). Pictures go to work/s11-views-<UTC>/<id>-<mode>.png and a report to
 work/s11-views-<spots>-<UTC>.json; work/ is not in Git, so copy what is kept into evidence/.
+
+With --exposure-offsets (S11 step 5), each spot is taken once per offset, in EV stops added to the level's exposure
+through the console variable r.ExposureOffset (SceneView.cpp: added to the post-process exposure bias), so one run
+gives a brightness bracket: +1 is one stop brighter (EV100 one lower), -1 one stop darker. The pictures are named
+<id>-lit-exp<offset>.png, and the variable's own value is put back afterwards. It takes Lit pictures only (the buffer
+views ignore exposure) and needs a manual exposure in the level (lighting_place.py), because auto exposure would still
+be adapting between offsets.
 
 Nothing in the levels is changed or saved. Needs the editor's default single viewport with Realtime on (the default;
 the script does not switch it: EditorSetViewportRealtime raises an ensure when there is no override to clear). The
@@ -48,6 +55,8 @@ MODE_SWITCH_S = 1.5  # same spot, another mode: only the view mode changes
 SAVE_STABLE_S = 0.5  # the picture's size must stay the same this long: it is written on a worker thread
 SAVE_TIMEOUT_S = 20.0
 STALE_MARGIN_S = 60.0  # past its longest possible length, a run counts as stranded (see clear_stale_runs)
+EXPOSURE_CVAR = "r.ExposureOffset"
+EXPOSURE_RANGE = 5.0  # stops either way
 PERFORMANCE_SETTINGS = "/Script/UnrealEd.EditorPerformanceSettings"
 THROTTLE = "bThrottleCPUWhenNotForeground"  # C++ name: the class is not exposed to Python by name (as in lookdev_fps)
 editor_sub = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -146,6 +155,33 @@ def set_nanite(world, value):
         raise RuntimeError(f"could not set r.Nanite to {value}")
 
 
+def exposure_value():
+    return unreal.SystemLibrary.get_console_variable_float_value(EXPOSURE_CVAR)
+
+
+def offset_tag(value):
+    """File-name tag of an exposure offset: exp+1, exp0, exp-0.5."""
+    value = round(value, 2) + 0.0  # + 0.0 turns -0.0 into 0.0
+    return "exp0" if value == 0 else f"exp{value:+g}"
+
+
+def manual_exposure_volume():
+    """Label of an unbound post-process volume with manual exposure in the open world, or None."""
+    for actor in unreal.get_editor_subsystem(unreal.EditorActorSubsystem).get_all_level_actors():
+        if isinstance(actor, unreal.PostProcessVolume) and actor.get_editor_property("unbound"):
+            settings = actor.get_editor_property("settings")
+            if (settings.get_editor_property("override_auto_exposure_method")
+                    and settings.get_editor_property("auto_exposure_method") == unreal.AutoExposureMethod.AEM_MANUAL):
+                return actor.get_actor_label()
+    return None
+
+
+def set_exposure(world, value):
+    unreal.SystemLibrary.execute_console_command(world, f"{EXPOSURE_CVAR} {value}")
+    if abs(exposure_value() - value) > 1e-4:
+        raise RuntimeError(f"could not set {EXPOSURE_CVAR} to {value}")
+
+
 def local_fallback(component, value):
     """Refresh this component's renderer without a property edit transaction or an asset rebuild."""
     if component.disallow_nanite != value:
@@ -160,10 +196,17 @@ def local_fallback(component, value):
 
 
 class Run:
-    def __init__(self, common, label, spots, modes, size, warmup, first_warmup, out, floor_test=False, local_test=False):
+    def __init__(self, common, label, spots, modes, size, warmup, first_warmup, out, floor_test=False, local_test=False,
+                 exposure_offsets=None):
         self.common, self.label, self.size, self.warmup, self.first_warmup, self.out = (
             common, label, size, warmup, first_warmup, out)
         self.local_test = local_test
+        self.exposure = bool(exposure_offsets)
+        self.original_exposure = exposure_value() if self.exposure else None
+        if self.exposure and abs(self.original_exposure) > 1e-6:
+            unreal.log_warning(f"s11_views: {EXPOSURE_CVAR} is {self.original_exposure} before the run (an earlier run or a "
+                               "typed command left it); the offsets are applied on their own and that value is put back")
+        self.changed_exposure = False
         self.components = {}
         self.original_nanite = nanite_value() if floor_test or local_test else None
         self.changed_nanite = False
@@ -172,6 +215,8 @@ class Run:
             if self.original_nanite != 1:
                 raise RuntimeError("the local comparison needs r.Nanite 1")
             states = ["baseline", "tile-fallback", "slab-fallback", "both-fallback", "restored"]
+        if self.exposure:
+            states = [float(v) for v in exposure_offsets]
         self.shots = [(spot, mode, state) for spot in spots for state in states for mode in modes]
         # the longest a run can take: every shot waits its warm-up and then times out
         self.deadline = (time.monotonic() + first_warmup + len(self.shots) * (max(warmup, MODE_SWITCH_S) + SAVE_TIMEOUT_S)
@@ -186,6 +231,8 @@ class Run:
                        "warmup_s": warmup, "first_warmup_s": first_warmup,
                        "engine_version": unreal.SystemLibrary.get_engine_version(),
                        "level": common.package_name(common.editor_world()), "folder": out.relative_to(common.REPO).as_posix()}
+        if self.exposure:
+            self.report.update(exposure_offsets=states, exposure_offset_before=self.original_exposure)
         if floor_test or local_test:
             self.report.update(floor_actors=floor_state(self.components), nanite_before=self.original_nanite,
                                nanite_comparison=floor_test and len(states) == 2)
@@ -223,18 +270,27 @@ class Run:
             if moved:
                 editor_sub.set_level_viewport_camera_info(*transform(spot))
             toggled = self.index > 0 and self.shots[self.index - 1][2] != state
-            if self.local_test:
+            if self.exposure:
+                if self.index == 0 or toggled:  # the first offset may differ from the variable's own value
+                    self.changed_exposure = True  # restore even if readback fails
+                    set_exposure(self.common.editor_world(), state)
+            elif self.local_test:
                 local_fallback(self.components["Ground floor finish"], state in ("tile-fallback", "both-fallback"))
                 local_fallback(self.components["Ground slab | footprint A-1"], state in ("slab-fallback", "both-fallback"))
             elif toggled:
                 self.changed_nanite = True  # restore even if readback fails
                 set_nanite(self.common.editor_world(), state)
             set_mode(mode)
-            self.wait = self.first_warmup if self.index == 0 else (self.warmup if moved or toggled else MODE_SWITCH_S)
+            slow = moved or (toggled and not self.exposure)  # a manual exposure change shows at once
+            self.wait = self.first_warmup if self.index == 0 else (self.warmup if slow else MODE_SWITCH_S)
             self.phase, self.clock = "settle", 0.0
         elif self.phase == "settle" and self.clock >= self.wait:
             suffix = ""
-            if self.local_test:
+            if self.exposure:
+                if abs(exposure_value() - state) > 1e-4:
+                    raise RuntimeError(f"{EXPOSURE_CVAR} changed before the {mode} capture, expected {state}")
+                suffix = f"-{offset_tag(state)}"
+            elif self.local_test:
                 if nanite_value() != self.original_nanite:
                     raise RuntimeError("global Nanite changed during the local test")
                 suffix = f"-{state}"
@@ -259,6 +315,8 @@ class Run:
             if self.local_test:
                 self.saved[-1].update(condition=self.shots[self.index][2], component_disallow_nanite={
                     label: component.disallow_nanite for label, component in self.components.items()})
+            elif self.exposure:
+                self.saved[-1][EXPOSURE_CVAR] = self.shots[self.index][2]
             elif self.original_nanite is not None:
                 self.saved[-1]["r.Nanite"] = self.shots[self.index][2]
             self.index += 1
@@ -286,6 +344,8 @@ class Run:
             steps.append(("clean maps", self.common.refuse_unsaved_levels))
         if self.changed_nanite:
             steps.insert(0, ("r.Nanite", lambda: set_nanite(self.common.editor_world(), self.original_nanite)))
+        if self.changed_exposure:
+            steps.insert(0, (EXPOSURE_CVAR, lambda: set_exposure(self.common.editor_world(), self.original_exposure)))
         for name, action in steps:
             try:
                 action()
@@ -303,6 +363,8 @@ class Run:
                 status += "; could not restore " + "; ".join(failures)
             if self.original_nanite is not None:
                 self.report["nanite_after"] = nanite_value()
+            if self.exposure:
+                self.report["exposure_offset_after"] = exposure_value()
             self.report.update({"finished_at_utc": self.common.now_utc(), "status": status, "pictures": self.saved,
                                 "throttle_in_background_before": self.before["throttle_in_background"],
                                 "expected": len(self.shots)})
@@ -364,6 +426,8 @@ def main():
     parser.add_argument("--warmup", type=float, default=5.0)
     parser.add_argument("--first-warmup", type=float, default=10.0)
     parser.add_argument("--views", default="unreal/lookdev/views.json")
+    parser.add_argument("--exposure-offsets", nargs="+", type=float, metavar="STOPS",
+                        help="take each spot once per offset (EV stops, +1 = one stop brighter), e.g. 1 0 -1")
     args = parser.parse_args(sys.argv[1:])
     clear_stale_runs()
     if _running:
@@ -374,6 +438,13 @@ def main():
         raise RuntimeError("--size must be between 64 and 7680 pixels each way")
     if not (0 <= args.warmup <= 120 and 0 <= args.first_warmup <= 300):
         raise RuntimeError("--warmup must be 0-120 s and --first-warmup 0-300 s")
+    offsets = [round(v, 2) for v in args.exposure_offsets or []]
+    if offsets and (args.floor_test or args.floor_local_test):
+        raise RuntimeError("--exposure-offsets cannot be combined with a floor test")
+    if offsets and args.modes != ["lit"]:
+        raise RuntimeError("--exposure-offsets takes Lit pictures only: add --modes lit")
+    if any(abs(v) > EXPOSURE_RANGE for v in offsets) or len(set(offsets)) != len(offsets):
+        raise RuntimeError(f"--exposure-offsets must be different values (to 0.01) within +/-{EXPOSURE_RANGE:g} stops")
     check_view_modes()
     spots = read_spots(common, args.views, args.spots)
     if args.floor_test or args.floor_local_test:
@@ -385,18 +456,21 @@ def main():
     if args.floor_local_test:
         args.spots, args.modes = "floor-local-test", ["lit"]
     open_house(common)
+    if offsets and manual_exposure_volume() is None:
+        raise RuntimeError("--exposure-offsets needs a manual exposure in the level (run lighting_place.py first); "
+                           "with auto exposure the pictures would still be adapting")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out = common.REPO / "work" / f"s11-views-{stamp}"
     out.mkdir(parents=True, exist_ok=False)
     try:
         run = Run(common, args.spots, spots, args.modes, args.size, args.warmup, args.first_warmup,
-                  out, args.floor_test, args.floor_local_test)
+                  out, args.floor_test, args.floor_local_test, offsets)
         _running.append(run)
     except Exception:
         out.rmdir()  # still empty: the run never started
         raise
     shots = len(_running[-1].shots)
-    seconds = args.first_warmup + (len(spots) - 1) * args.warmup + (shots - len(spots)) * MODE_SWITCH_S + shots * 2
+    seconds = args.first_warmup + (len(spots) - 1) * args.warmup + (shots - len(spots)) * MODE_SWITCH_S + shots * 2  # an estimate
     unreal.log(f"s11_views: taking {shots} pictures into {out.relative_to(common.REPO).as_posix()}, about {int(seconds)} s; "
                "Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its "
                "viewport alone until the report line appears")

@@ -683,6 +683,71 @@
       "sha256": "9180731e562bdf3d58e572572cb9a9ae0988e89286c35d946809a7f07bac360a"
     },
     {
+      "path": "evidence/unreal/2026-11-09-s11-light/1-place-day-ev8.5.json",
+      "bytes": 47296,
+      "sha256": "433e209891ad206adb701afc672f081701ab16d246b818005338c687d61aeb8c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/2-views-bracket-ev7.5-9.5.json",
+      "bytes": 4191,
+      "sha256": "1db3de876dfe1f715cdd530ae3746e1c5ca0ce6d3efb01510719d209986b708b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/3-views-bracket-ev10-12.json",
+      "bytes": 4247,
+      "sha256": "bf7470e61c21fbb308714b087fcfa330e11d9a1af5db82d4a5ff748ecb5b6302"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/3b-views-bracket-ev10-12-repeat.json",
+      "bytes": 4247,
+      "sha256": "8f13db1de910318417a898410d3b1d8a1e853780d41e8f8948462b003da0875d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/4-place-day-lights-on-ev11.json",
+      "bytes": 47299,
+      "sha256": "7366f74080abac6903736a912e86b065e7659bc9827de6c9fc2834eee24b7594"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/5-views-lights-on-ev11.json",
+      "bytes": 1459,
+      "sha256": "d1756f6b4d47d2ddd1a78914b24e3176f2b81d157e61b5e1456673280b7e4fcf"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/6-place-day-ev11.json",
+      "bytes": 47304,
+      "sha256": "64d3e2a02c06f18d91a82bc2455ab74c31066c63ee36ee257ceb432021a28e8d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/7-views-day-ev11.json",
+      "bytes": 1459,
+      "sha256": "6cf625a5c2e73ba95266237d6e2f768e2fd5aae019ae5f2adec66894f7f27105"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/8-house-verify-summary.json",
+      "bytes": 3467,
+      "sha256": "795ecdf63798e6c82a461c7c1842da32c3f610de460a28fc31b5a60c589e7901"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/before-after-day-lights-on.jpg",
+      "bytes": 392336,
+      "sha256": "c0b6bc5f89edc8cb2509fc9940533712cb9b7f496d5483cf20a2de9bb4be4dbf"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/bracket-ev10-11-12.jpg",
+      "bytes": 374884,
+      "sha256": "93138287f22b9d6a86491e2f5d2632899b54f498ff3f024717dcba3135baac0c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/bracket-ev7.5-8.5-9.5.jpg",
+      "bytes": 284004,
+      "sha256": "4132c957572efabc2f88dfe7d78fc77d95af51db1d65d25a7a9f57319485ad71"
+    },
+    {
+      "path": "evidence/unreal/2026-11-09-s11-light/editor-log-summary.txt",
+      "bytes": 4923,
+      "sha256": "d3f095a9df2699a72eaacabc0eff7e770ce10f7da772d6e30ad588a662f37d90"
+    },
+    {
       "path": "evidence/unreal/2026-11-09-s11-staging/editor-log-summary.txt",
       "bytes": 2831,
       "sha256": "05a115d157ee74ed68e59a064d2e9d0e0dcc337767d7385614816711ed3e6a66"
@@ -1304,8 +1369,13 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 9854,
-      "sha256": "31a9ded857b8301fa98e42d93f3c8d309bc0c8f871f776ee7b22013ae3c51b27"
+      "bytes": 10715,
+      "sha256": "ef13564a192ea039eb8d669338f219ee769be66b31e7c2dd41f4650cdf9f44be"
+    },
+    {
+      "path": "unreal/lighting/lighting.json",
+      "bytes": 5815,
+      "sha256": "15590a1e3ec45f1e773d14e1dd8b673a7388fa19713ae7cbb425ba161936c638"
     },
     {
       "path": "unreal/lookdev/materials.json",

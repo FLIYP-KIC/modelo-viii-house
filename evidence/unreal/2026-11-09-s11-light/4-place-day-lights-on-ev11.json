@@ -1,0 +1,2573 @@
+{
+ "run_at_utc": "2026-11-10T03:51:16+00:00",
+ "mode": "place",
+ "lighting_file": "unreal/lighting/lighting.json",
+ "sublevel": "/Game/House/Maps/L_House_Lighting",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "plan": {
+  "look": "day-lights-on",
+  "time_local": "2026-02-15T15:30:00-04:00",
+  "sun_azimuth_deg": 237.091,
+  "sun_elevation_deg": 38.063,
+  "sun_rotation": {
+   "pitch": -38.0625,
+   "yaw": -38.9089
+  },
+  "ev100": 11.0,
+  "exposure_bias": -11.0,
+  "fixtures_on": true,
+  "fixtures": [
+   {
+    "id": "E1-032",
+    "room": "Living room (2)",
+    "housing": "E1-032 | ceiling light fixture | Living room (2)",
+    "type": "flush_led_12in",
+    "lumens": 1100.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     101.29999999999998,
+     -683.3000000000001,
+     237.74
+    ],
+    "light_location_cm": [
+     101.29999999999998,
+     -683.3000000000001,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 4163.387,
+    "on": true
+   },
+   {
+    "id": "E1-028",
+    "room": "Living room (2)",
+    "housing": "E1-028 | ceiling light fixture | Living room (2)",
+    "type": "flush_led_12in",
+    "lumens": 1100.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     177.3,
+     -985.2000499999999,
+     237.74
+    ],
+    "light_location_cm": [
+     177.3,
+     -985.2000499999999,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 4163.387,
+    "on": true
+   },
+   {
+    "id": "E1-029",
+    "room": "Living room (2)",
+    "housing": "E1-029 | ceiling light fixture | Living room (2)",
+    "type": "flush_led_12in",
+    "lumens": 1100.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     401.20000000000005,
+     -818.00005,
+     237.74
+    ],
+    "light_location_cm": [
+     401.20000000000005,
+     -818.00005,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 4163.387,
+    "on": true
+   },
+   {
+    "id": "E1-025",
+    "room": "Dining room (3)",
+    "housing": "E1-025 | ceiling light fixture | Dining room (3)",
+    "type": "flush_led_12in",
+    "lumens": 1100.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     177.3,
+     -1316.80005,
+     237.74
+    ],
+    "light_location_cm": [
+     177.3,
+     -1316.80005,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 4163.387,
+    "on": true
+   },
+   {
+    "id": "E1-026",
+    "room": "Family room (4)",
+    "housing": "E1-026 | ceiling light fixture | Family room (4)",
+    "type": "flush_led_12in",
+    "lumens": 1100.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     554.4000000000001,
+     -1316.80005,
+     237.74
+    ],
+    "light_location_cm": [
+     554.4000000000001,
+     -1316.80005,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 4163.387,
+    "on": true
+   },
+   {
+    "id": "E1-027",
+    "room": "Kitchen (5)",
+    "housing": "E1-027 | ceiling light fixture | Kitchen (5)",
+    "type": "flush_led_12in",
+    "lumens": 1600.0,
+    "temperature_k": 3000.0,
+    "face_m": [
+     0.29,
+     0.29
+    ],
+    "housing_m": [
+     0.3,
+     0.3
+    ],
+    "face_location_cm": [
+     589.0,
+     -991.89995,
+     237.74
+    ],
+    "light_location_cm": [
+     589.0,
+     -991.89995,
+     237.64000000000001
+    ],
+    "face_rgb": [
+     1.769649,
+     0.844723,
+     0.270703
+    ],
+    "face_luminance_nits": 6055.836,
+    "on": true
+   }
+  ]
+ },
+ "removed": 15,
+ "sublevel_created": false,
+ "placed": 15,
+ "face_instances": [
+  "MI_LightFace_Flush12_1100lm",
+  "MI_LightFace_Flush12_1600lm"
+ ],
+ "checks_before_save": [
+  {
+   "name": "actors: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "exposure",
+    "face E1-025",
+    "face E1-026",
+    "face E1-027",
+    "face E1-028",
+    "face E1-029",
+    "face E1-032",
+    "light E1-025",
+    "light E1-026",
+    "light E1-027",
+    "light E1-028",
+    "light E1-029",
+    "light E1-032",
+    "sky light",
+    "sun"
+   ],
+   "actual": [
+    "exposure",
+    "face E1-025",
+    "face E1-026",
+    "face E1-027",
+    "face E1-028",
+    "face E1-029",
+    "face E1-032",
+    "light E1-025",
+    "light E1-026",
+    "light E1-027",
+    "light E1-028",
+    "light E1-029",
+    "light E1-032",
+    "sky light",
+    "sun"
+   ]
+  },
+  {
+   "name": "sun: direction",
+   "status": "passed",
+   "expected": [
+    0.6127,
+    -0.4945,
+    -0.6165
+   ],
+   "actual": [
+    0.6127,
+    -0.4945,
+    -0.6165
+   ]
+  },
+  {
+   "name": "sun: look tag",
+   "status": "passed",
+   "expected": "lighting_look=day-lights-on",
+   "actual": [
+    "lighting_look=day-lights-on"
+   ]
+  },
+  {
+   "name": "sun: movable",
+   "status": "passed",
+   "expected": "MOVABLE",
+   "actual": "<ComponentMobility.MOVABLE: 2>"
+  },
+  {
+   "name": "sun: intensity",
+   "status": "passed",
+   "expected": "128000.0",
+   "actual": "128000.0"
+  },
+  {
+   "name": "sun: light_source_angle",
+   "status": "passed",
+   "expected": "0.5357",
+   "actual": "0.5357000231742859"
+  },
+  {
+   "name": "sun: atmosphere_sun_light",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sun: atmosphere_sun_light_index",
+   "status": "passed",
+   "expected": "0",
+   "actual": "0"
+  },
+  {
+   "name": "sun: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sky light: movable",
+   "status": "passed",
+   "expected": "MOVABLE",
+   "actual": "<ComponentMobility.MOVABLE: 2>"
+  },
+  {
+   "name": "sky light: source_type",
+   "status": "passed",
+   "expected": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>",
+   "actual": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>"
+  },
+  {
+   "name": "sky light: real_time_capture",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sky light: intensity",
+   "status": "passed",
+   "expected": "1.0",
+   "actual": "1.0"
+  },
+  {
+   "name": "sky light: lower_hemisphere_is_black",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "sky light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: unbound",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "exposure: priority",
+   "status": "passed",
+   "expected": "100.0",
+   "actual": "100.0"
+  },
+  {
+   "name": "exposure: override_auto_exposure_method",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_method",
+   "status": "passed",
+   "expected": "<AutoExposureMethod.AEM_MANUAL: 2>",
+   "actual": "<AutoExposureMethod.AEM_MANUAL: 2>"
+  },
+  {
+   "name": "exposure: override_auto_exposure_bias",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_bias",
+   "status": "passed",
+   "expected": "-11.0",
+   "actual": "-11.0"
+  },
+  {
+   "name": "exposure: override_auto_exposure_apply_physical_camera_exposure",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_apply_physical_camera_exposure",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "exposure: no other volume overrides it",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "E1-032 light: location",
+   "status": "passed",
+   "expected": [
+    101.3,
+    -683.3,
+    237.64
+   ],
+   "actual": [
+    101.3,
+    -683.3,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-032 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-032 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-032 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-032 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-032 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-032 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-032 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-032 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-032 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 face: location",
+   "status": "passed",
+   "expected": [
+    101.3,
+    -683.3,
+    237.74
+   ],
+   "actual": [
+    101.3,
+    -683.3,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-032 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-032 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-032 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-032 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-032 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-032 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-028 light: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -985.2,
+    237.64
+   ],
+   "actual": [
+    177.3,
+    -985.2,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-028 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-028 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-028 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-028 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-028 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-028 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-028 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-028 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-028 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 face: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -985.2,
+    237.74
+   ],
+   "actual": [
+    177.3,
+    -985.2,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-028 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-028 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-028 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-028 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-028 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-028 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-029 light: location",
+   "status": "passed",
+   "expected": [
+    401.2,
+    -818.0,
+    237.64
+   ],
+   "actual": [
+    401.2,
+    -818.0,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-029 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-029 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-029 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-029 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-029 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-029 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-029 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-029 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-029 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 face: location",
+   "status": "passed",
+   "expected": [
+    401.2,
+    -818.0,
+    237.74
+   ],
+   "actual": [
+    401.2,
+    -818.0,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-029 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-029 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-029 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-029 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-029 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-029 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-025 light: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -1316.8,
+    237.64
+   ],
+   "actual": [
+    177.3,
+    -1316.8001,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-025 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-025 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-025 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-025 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-025 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-025 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-025 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-025 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-025 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 face: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -1316.8,
+    237.74
+   ],
+   "actual": [
+    177.3,
+    -1316.8001,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-025 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-025 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-025 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-025 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-025 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-025 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-026 light: location",
+   "status": "passed",
+   "expected": [
+    554.4,
+    -1316.8,
+    237.64
+   ],
+   "actual": [
+    554.4,
+    -1316.8001,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-026 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-026 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-026 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-026 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-026 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-026 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-026 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-026 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-026 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 face: location",
+   "status": "passed",
+   "expected": [
+    554.4,
+    -1316.8,
+    237.74
+   ],
+   "actual": [
+    554.4,
+    -1316.8001,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-026 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-026 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-026 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-026 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-026 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-026 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-027 light: location",
+   "status": "passed",
+   "expected": [
+    589.0,
+    -991.9,
+    237.64
+   ],
+   "actual": [
+    589.0,
+    -991.8999,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-027 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-027 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-027 light: intensity",
+   "status": "passed",
+   "expected": "1600.0",
+   "actual": "1600.0"
+  },
+  {
+   "name": "E1-027 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-027 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-027 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-027 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-027 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-027 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 face: location",
+   "status": "passed",
+   "expected": [
+    589.0,
+    -991.9,
+    237.74
+   ],
+   "actual": [
+    589.0,
+    -991.8999,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-027 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-027 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-027 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-027 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1600lm.MI_LightFace_Flush12_1600lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1600lm.MI_LightFace_Flush12_1600lm"
+  },
+  {
+   "name": "E1-027 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-027 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "template DirectionalLight: affects_world off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  },
+  {
+   "name": "template SkyLight: affects_world off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  },
+  {
+   "name": "template ExponentialHeightFog: visible off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  }
+ ],
+ "checks": [
+  {
+   "name": "actors: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "exposure",
+    "face E1-025",
+    "face E1-026",
+    "face E1-027",
+    "face E1-028",
+    "face E1-029",
+    "face E1-032",
+    "light E1-025",
+    "light E1-026",
+    "light E1-027",
+    "light E1-028",
+    "light E1-029",
+    "light E1-032",
+    "sky light",
+    "sun"
+   ],
+   "actual": [
+    "exposure",
+    "face E1-025",
+    "face E1-026",
+    "face E1-027",
+    "face E1-028",
+    "face E1-029",
+    "face E1-032",
+    "light E1-025",
+    "light E1-026",
+    "light E1-027",
+    "light E1-028",
+    "light E1-029",
+    "light E1-032",
+    "sky light",
+    "sun"
+   ]
+  },
+  {
+   "name": "sun: direction",
+   "status": "passed",
+   "expected": [
+    0.6127,
+    -0.4945,
+    -0.6165
+   ],
+   "actual": [
+    0.6127,
+    -0.4945,
+    -0.6165
+   ]
+  },
+  {
+   "name": "sun: look tag",
+   "status": "passed",
+   "expected": "lighting_look=day-lights-on",
+   "actual": [
+    "lighting_look=day-lights-on"
+   ]
+  },
+  {
+   "name": "sun: movable",
+   "status": "passed",
+   "expected": "MOVABLE",
+   "actual": "<ComponentMobility.MOVABLE: 2>"
+  },
+  {
+   "name": "sun: intensity",
+   "status": "passed",
+   "expected": "128000.0",
+   "actual": "128000.0"
+  },
+  {
+   "name": "sun: light_source_angle",
+   "status": "passed",
+   "expected": "0.5357",
+   "actual": "0.5357000231742859"
+  },
+  {
+   "name": "sun: atmosphere_sun_light",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sun: atmosphere_sun_light_index",
+   "status": "passed",
+   "expected": "0",
+   "actual": "0"
+  },
+  {
+   "name": "sun: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sky light: movable",
+   "status": "passed",
+   "expected": "MOVABLE",
+   "actual": "<ComponentMobility.MOVABLE: 2>"
+  },
+  {
+   "name": "sky light: source_type",
+   "status": "passed",
+   "expected": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>",
+   "actual": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>"
+  },
+  {
+   "name": "sky light: real_time_capture",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "sky light: intensity",
+   "status": "passed",
+   "expected": "1.0",
+   "actual": "1.0"
+  },
+  {
+   "name": "sky light: lower_hemisphere_is_black",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "sky light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: unbound",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "exposure: priority",
+   "status": "passed",
+   "expected": "100.0",
+   "actual": "100.0"
+  },
+  {
+   "name": "exposure: override_auto_exposure_method",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_method",
+   "status": "passed",
+   "expected": "<AutoExposureMethod.AEM_MANUAL: 2>",
+   "actual": "<AutoExposureMethod.AEM_MANUAL: 2>"
+  },
+  {
+   "name": "exposure: override_auto_exposure_bias",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_bias",
+   "status": "passed",
+   "expected": "-11.0",
+   "actual": "-11.0"
+  },
+  {
+   "name": "exposure: override_auto_exposure_apply_physical_camera_exposure",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "exposure: auto_exposure_apply_physical_camera_exposure",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "exposure: no other volume overrides it",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "E1-032 light: location",
+   "status": "passed",
+   "expected": [
+    101.3,
+    -683.3,
+    237.64
+   ],
+   "actual": [
+    101.3,
+    -683.3,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-032 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-032 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-032 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-032 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-032 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-032 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-032 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-032 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-032 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 face: location",
+   "status": "passed",
+   "expected": [
+    101.3,
+    -683.3,
+    237.74
+   ],
+   "actual": [
+    101.3,
+    -683.3,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-032 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-032 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-032 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-032 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-032 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-032 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-032 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-028 light: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -985.2,
+    237.64
+   ],
+   "actual": [
+    177.3,
+    -985.2,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-028 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-028 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-028 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-028 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-028 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-028 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-028 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-028 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-028 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 face: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -985.2,
+    237.74
+   ],
+   "actual": [
+    177.3,
+    -985.2,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-028 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-028 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-028 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-028 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-028 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-028 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-028 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-029 light: location",
+   "status": "passed",
+   "expected": [
+    401.2,
+    -818.0,
+    237.64
+   ],
+   "actual": [
+    401.2,
+    -818.0,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-029 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-029 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-029 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-029 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-029 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-029 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-029 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-029 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-029 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 face: location",
+   "status": "passed",
+   "expected": [
+    401.2,
+    -818.0,
+    237.74
+   ],
+   "actual": [
+    401.2,
+    -818.0,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-029 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-029 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-029 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-029 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-029 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-029 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-029 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-025 light: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -1316.8,
+    237.64
+   ],
+   "actual": [
+    177.3,
+    -1316.8001,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-025 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-025 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-025 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-025 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-025 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-025 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-025 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-025 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-025 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 face: location",
+   "status": "passed",
+   "expected": [
+    177.3,
+    -1316.8,
+    237.74
+   ],
+   "actual": [
+    177.3,
+    -1316.8001,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-025 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-025 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-025 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-025 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-025 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-025 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-025 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-026 light: location",
+   "status": "passed",
+   "expected": [
+    554.4,
+    -1316.8,
+    237.64
+   ],
+   "actual": [
+    554.4,
+    -1316.8001,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-026 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-026 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-026 light: intensity",
+   "status": "passed",
+   "expected": "1100.0",
+   "actual": "1100.0"
+  },
+  {
+   "name": "E1-026 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-026 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-026 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-026 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-026 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-026 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 face: location",
+   "status": "passed",
+   "expected": [
+    554.4,
+    -1316.8,
+    237.74
+   ],
+   "actual": [
+    554.4,
+    -1316.8001,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-026 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-026 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-026 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-026 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1100lm.MI_LightFace_Flush12_1100lm"
+  },
+  {
+   "name": "E1-026 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-026 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-026 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-027 light: location",
+   "status": "passed",
+   "expected": [
+    589.0,
+    -991.9,
+    237.64
+   ],
+   "actual": [
+    589.0,
+    -991.8999,
+    237.64
+   ]
+  },
+  {
+   "name": "E1-027 light: points down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-027 light: intensity_units",
+   "status": "passed",
+   "expected": "<LightUnits.LUMENS: 2>",
+   "actual": "<LightUnits.LUMENS: 2>"
+  },
+  {
+   "name": "E1-027 light: intensity",
+   "status": "passed",
+   "expected": "1600.0",
+   "actual": "1600.0"
+  },
+  {
+   "name": "E1-027 light: use_temperature",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 light: temperature",
+   "status": "passed",
+   "expected": "3000.0",
+   "actual": "3000.0"
+  },
+  {
+   "name": "E1-027 light: source_width",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-027 light: source_height",
+   "status": "passed",
+   "expected": "28.999999999999996",
+   "actual": "29.0"
+  },
+  {
+   "name": "E1-027 light: barn_door_length",
+   "status": "passed",
+   "expected": "0.0",
+   "actual": "0.0"
+  },
+  {
+   "name": "E1-027 light: attenuation_radius",
+   "status": "passed",
+   "expected": "1500.0",
+   "actual": "1500.0"
+  },
+  {
+   "name": "E1-027 light: cast_shadows",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 light: affects_world",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 face: location",
+   "status": "passed",
+   "expected": [
+    589.0,
+    -991.9,
+    237.74
+   ],
+   "actual": [
+    589.0,
+    -991.8999,
+    237.74
+   ]
+  },
+  {
+   "name": "E1-027 face: size",
+   "status": "passed",
+   "expected": [
+    0.29,
+    0.29,
+    1.0
+   ],
+   "actual": [
+    0.29,
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "name": "E1-027 face: mesh",
+   "status": "passed",
+   "expected": "/Engine/BasicShapes/Plane.Plane",
+   "actual": "/Engine/BasicShapes/Plane.Plane"
+  },
+  {
+   "name": "E1-027 face: faces down",
+   "status": "passed",
+   "expected": [
+    0,
+    0,
+    -1
+   ],
+   "actual": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "E1-027 face: material",
+   "status": "passed",
+   "expected": "/Game/House/Lighting/MI_LightFace_Flush12_1600lm.MI_LightFace_Flush12_1600lm",
+   "actual": "/Game/House/Lighting/MI_LightFace_Flush12_1600lm.MI_LightFace_Flush12_1600lm"
+  },
+  {
+   "name": "E1-027 face: visible",
+   "status": "passed",
+   "expected": "True",
+   "actual": "True"
+  },
+  {
+   "name": "E1-027 face: cast_shadow",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "E1-027 face: affect_dynamic_indirect_lighting",
+   "status": "passed",
+   "expected": "False",
+   "actual": "False"
+  },
+  {
+   "name": "template DirectionalLight: affects_world off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  },
+  {
+   "name": "template SkyLight: affects_world off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  },
+  {
+   "name": "template ExponentialHeightFog: visible off",
+   "status": "passed",
+   "expected": false,
+   "actual": false
+  },
+  {
+   "name": "levels saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "no lighting actors outside the sub-level",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  }
+ ],
+ "status": "passed"
+}

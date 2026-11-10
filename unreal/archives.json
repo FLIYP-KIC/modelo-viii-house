@@ -169,7 +169,8 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 step 3: the approved finishes (plaster, oak contrast, kitchen satin steel, backsplash setting-out, Marble 021 worktop); lookdev apply/check passed, verify 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-10T04:18:56+00:00"
   },
   {
    "name": "ModelVIII-20261109T151825Z.zip",
@@ -199,6 +200,21 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 step 4 staging (D028): 14 staging models imported under /Game/House/Staging, 18 pieces in L_House_Staging; two staging fabric instances; verify 19/19 with --allow Staging",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261110T041833Z.zip",
+   "created_utc": "2026-11-10T04:18:33+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 382750625,
+   "sha256": "d31e34bedc540b117428341c2c674c27d01211a35f625b8bfe7b0ab1bdb4fa59",
+   "files": 1480,
+   "tree_sha256": "cf7cac660dee620da5fb52f2e2855524d9dd65ad207e3df0d5f95fb4c4ed1691",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 step 5: light and exposure (D029, D030): L_House_Lighting with sun, sky light, EV 11 exposure and six E-1 ceiling lights; /Game/House/Lighting face material; template sun, sky light and fog switched off in L_House",
    "milestone": false
   }
  ]

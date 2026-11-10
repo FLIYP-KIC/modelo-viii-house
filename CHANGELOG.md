@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-09 — S11 step 5: light and exposure (D029, D030)
+
+- The living, dining and kitchen are lit with the real sun for the owner's neighbourhood, Urbanización Hacienda Isabel in Santa Isabel, on 15 Feb at 3:30 pm. The house is assumed to face south (D029). A real-time sky light and a manual exposure of EV 11, chosen by the owner from two brackets, complete the daylight. The six E-1 ceiling lights are assumed LED flush mounts at 3000 K (RFI-007), off in the everyday look. The template's sun, sky light and haze are switched off.
+- New: `unreal/lighting/lighting.json`, `scripts/lighting_math.py`, `scripts/unreal/lighting_place.py` (place, `--check`, `--remove`; 149 read-back checks), a CI test (sun position against an independent method), `docs/LIGHTING.md`, and a brightness bracket in `s11_views.py` (`--exposure-offsets`).
+- In Unreal: sub-level `L_House_Lighting`, 12 pictures ([before and after](evidence/unreal/2026-11-09-s11-light/before-after-day-lights-on.jpg)), house check 19/19 with `--allow "Staging" "Lighting"`; the owner walked through it and approved the look. Backup `ModelVIII-20261110T041833Z.zip` (383 MB, verified); claim released.
+
 ## 2026-11-09 — S11 step 4: the staging (D028)
 
 - The owner approved the staging mix: nine Poly Haven CC0 models (armchair, side table, coffee table, two plants, vase, succulent, bowl, cutting board) and simple pieces built by script where no suitable free model exists (sofa, oak dining table with four chairs, two counter stools, jute rug).

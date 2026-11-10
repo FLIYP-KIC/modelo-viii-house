@@ -1,0 +1,58 @@
+{
+ "started_at_utc": "2026-11-10T03:53:01+00:00",
+ "spots_set": "s11",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261110T035301Z",
+ "finished_at_utc": "2026-11-10T03:53:42+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "kitchen, wide from the family room",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/kitchen-wide-lit.png",
+   "bytes": 2510937
+  },
+  {
+   "spot": "kitchen, island and worktop close",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/kitchen-island-lit.png",
+   "bytes": 2734138
+  },
+  {
+   "spot": "kitchen, sink wall from the aisle",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/kitchen-sink-wall-lit.png",
+   "bytes": 2778203
+  },
+  {
+   "spot": "kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/kitchen-from-living-lit.png",
+   "bytes": 2397413
+  },
+  {
+   "spot": "living room, toward the dining and family rooms",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/living-to-dining-lit.png",
+   "bytes": 2301810
+  },
+  {
+   "spot": "dining room, wall base and floor",
+   "mode": "lit",
+   "file": "work/s11-views-20261110T035301Z/dining-wall-base-lit.png",
+   "bytes": 2347738
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 6
+}

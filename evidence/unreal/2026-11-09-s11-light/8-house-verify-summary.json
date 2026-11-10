@@ -1,0 +1,179 @@
+{
+ "checked_at_utc": "2026-11-10T04:00:35+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "tolerance_cm": 0.5,
+ "level_actor_count": 701,
+ "mesh_actor_count": 668,
+ "checks": [
+  {
+   "name": "persistent_level_open",
+   "status": "passed",
+   "actual": "/Game/House/Maps/L_House",
+   "expected": "/Game/House/Maps/L_House"
+  },
+  {
+   "name": "every_group_sub_level_loaded",
+   "status": "passed",
+   "actual": [],
+   "expected": []
+  },
+  {
+   "name": "every_mesh_matched_once",
+   "status": "passed",
+   "actual": {},
+   "expected": "644 meshes"
+  },
+  {
+   "name": "bounds_match_blender_with_y_negated",
+   "status": "passed",
+   "actual": {
+    "max_drift_cm": 0.0001,
+    "compared": 644
+   },
+   "expected": "<= 0.5 cm"
+  },
+  {
+   "name": "actors_in_their_group_sub_level",
+   "status": "passed",
+   "actual": {},
+   "expected": "each group's actors in its own sub-level"
+  },
+  {
+   "name": "mesh_assets_named_after_meshes",
+   "status": "passed",
+   "actual": {},
+   "expected": "asset name = mesh name, in the group's folder"
+  },
+  {
+   "name": "no_orphan_mesh_assets",
+   "status": "passed",
+   "actual": {},
+   "expected": "every mesh asset in a group's folder belongs to its record (import_house.py --delete-orphans removes the rest)"
+  },
+  {
+   "name": "no_mesh_actors_outside_records",
+   "status": "passed",
+   "actual": [],
+   "expected": "every mesh actor belongs to a record"
+  },
+  {
+   "name": "house_levels_saved",
+   "status": "passed",
+   "actual": [],
+   "expected": "no unsaved changes in the house's levels"
+  },
+  {
+   "name": "scale_reference_100cm",
+   "status": "passed",
+   "actual": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "expected": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "name": "slab:Ground slab | footprint A-1",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 0.0
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 0.0
+   }
+  },
+  {
+   "name": "slab:Upper floor slab | 6 in",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 259.08
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 259.08
+   }
+  },
+  {
+   "name": "slab:Roof slab | 5 in nominal",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 515.62
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 515.62
+   }
+  },
+  {
+   "name": "toilet_facing:GF powder toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     -0.0,
+     -33.53
+    ]
+   },
+   "expected": [
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "toilet_facing:UF shared toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     -0.0,
+     32.82
+    ]
+   },
+   "expected": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "toilet_facing:Primary toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     37.08,
+     0.0
+    ]
+   },
+   "expected": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "window_modules:D",
+   "status": "passed",
+   "actual": 13,
+   "expected": 13
+  },
+  {
+   "name": "window_modules:E",
+   "status": "passed",
+   "actual": 2,
+   "expected": 2
+  },
+  {
+   "name": "window_modules:F",
+   "status": "passed",
+   "actual": 3,
+   "expected": 3
+  }
+ ],
+ "note": "Summary of work/unreal-house-verify.json (8-verify), run with --allow \"Staging\" \"Lighting\"; the per-object list is left out"
+}

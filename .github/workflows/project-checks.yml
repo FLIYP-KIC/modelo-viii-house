@@ -35,6 +35,8 @@ jobs:
         run: python3 scripts/test_room_detail.py -v
       - name: Test the S11 staging pieces and layout
         run: python3 scripts/test_staging.py -v
+      - name: Test the S11 lighting data and sun maths
+        run: python3 scripts/test_lighting.py -v
       - name: Verify PR handoff updates
         if: github.event_name == 'pull_request'
         env:

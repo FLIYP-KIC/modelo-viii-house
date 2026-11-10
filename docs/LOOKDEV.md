@@ -19,6 +19,9 @@ the products are named (FIN-001, RFI-008, RFI-009).
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
 | Materials on the house | an override on each imported actor's material slot | `scripts/unreal/lookdev_assign.py` |
 
+Light and exposure are not part of this system: since S11 step 5 they have their own data, script and rulebook,
+[LIGHTING.md](LIGHTING.md). Judge materials in `L_House` under that light (EV 11, D030).
+
 **The JSON files are the source of truth.** Change a value in `materials.json`, then run `lookdev_build.py`: it
 clears every instance and sets it again from the file. A value changed by hand in the editor is lost at the next
 build. Experiment by hand, then copy the value you like into the file.

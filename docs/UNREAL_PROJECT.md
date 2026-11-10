@@ -1,6 +1,6 @@
 # Unreal project
 
-Updated 2026-11-04 (plan S02; content layout and materials updated in S10). This page is the reference for the Unreal side: where the project lives, its fixed settings, its folder layout, and how to rebuild it from Git and an archive. Decisions behind it: D008 (Mac rendering), D013 (storage and location), D015 (MCP), D018 (export format).
+Updated 2026-11-09 (plan S02; content layout and materials updated in S10; staging and lighting in S11). This page is the reference for the Unreal side: where the project lives, its fixed settings, its folder layout, and how to rebuild it from Git and an archive. Decisions behind it: D008 (Mac rendering), D013 (storage and location), D015 (MCP), D018 (export format).
 
 ## Location and contents
 
@@ -31,7 +31,7 @@ Updated 2026-11-04 (plan S02; content layout and materials updated in S10). This
 | Static lighting | off (`r.AllowStaticLighting=False`) | DefaultEngine.ini | Lumen only |
 | Substrate materials | on (`r.Substrate=True`) | DefaultEngine.ini | template value. S10's masters use the classic material inputs, which UE 5.8 converts to Substrate when it compiles (LOOKDEV.md) |
 | Anti-aliasing | TSR (`r.AntiAliasingMethod` 4, engine default) | engine | the plan asks to test TAA against it; that is a lighting-stage test (S09) |
-| Auto exposure | **still on** in `L_House` (engine default) | engine | turning it off project-wide would render every level without a post-process volume white. `L_LookDev` has its own volume with manual exposure (S10); the house's exposure is set in S11 for the reference room and in S14 for the whole house |
+| Auto exposure | manual in `L_House` since S11 step 5 (EV100 11, D030), from the unbound volume in `L_House_Lighting`; the engine default elsewhere | `lighting_place.py` (S11) | turning it off project-wide would render every level without a post-process volume white. `L_LookDev` has its own volume with manual exposure (S10). The whole house's exposure, per area if needed, is S14's |
 | World units | centimetres | engine | Blender metres × 100, Y negated on import (PIPE-001, S07b) |
 | Nanite | per mesh: off for translucent materials and for slots named glass or water, on for every other mesh | `apply_mesh_rules.py` (S08; both ways since S10, D023) | not a project switch |
 | Startup and default maps | `/Game/ThirdPerson/Lvl_ThirdPerson` | DefaultEngine.ini | switch to the house level once it exists (S08) |
@@ -50,6 +50,11 @@ Updated 2026-11-04 (plan S02; content layout and materials updated in S10). This
   - `/Game/House/Maps/L_LookDev`: the review level.
 
   All of them are made by scripts from `unreal/lookdev/`; see LOOKDEV.md.
+- **Staging (S11, D025, D028):** `/Game/House/Maps/L_House_Staging`, assets under `/Game/House/Staging`; see LOOKDEV.md.
+- **Lighting (S11 step 5, D030):** `/Game/House/Maps/L_House_Lighting` holds the sun, sky light, exposure volume and the
+  reference area's fixture lights and glowing faces; `/Game/House/Lighting` holds `M_Light_Diffuser` and its
+  `MI_LightFace_*` instances. The template's sun, sky light and height fog in `L_House` are switched off, not deleted.
+  All made by `scripts/unreal/lighting_place.py` from `unreal/lighting/lighting.json`; see LIGHTING.md.
 - **Older maps:** `/Game/House/Maps` also holds `L_PIPE001_PowderRoom_v31`, S03's powder room from v3.1, with assets in `/Game/House/Architecture/PowderRoom`. It also holds the first v2 import, `L_PIPE001_PowderRoom`, with assets in `/Game/House/PowderRoom`. That one is superseded, with unstable names and the default reimport strategy, and can be deleted once S08's levels exist.
 - **Pipelines:** `/Game/House/Pipelines/House_SceneLevel_PreserveEditorChanges` is the level pipeline with the "Preserve Editor Changed Properties" reimport strategy. `import_fbx_scene.py` creates it on first use and uses it for every house import.
 - **Test material:** `/Game/House/Materials/MI_S03_PresentationTest` is the orange override used to prove that overrides survive a reimport. The house does not use it (S09's test overrides were removed, and S10's instances replace it); it can be deleted with the old powder-room levels.
