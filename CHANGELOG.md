@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-11 — S11 step 6: the stills and the clip (D031)
+
+- The owner approved three 1080p renders of the lit living, dining and kitchen in the `day` look: a wide still, a close still of the wooden bowl on the marble, and a 12 s camera clip ([evidence](evidence/unreal/2026-11-10-s11-renders/)). Rendered with Movie Render Queue, switched on for the editor session only; the MP4 is made with macOS AVFoundation, which decodes every frame back.
+- New: `unreal/cinematics/s11_renders.json`, `scripts/render_shots.py`, `scripts/unreal/render_s11.py` (place, `--check`, `--render draft|final`, `--remove`), `scripts/encode_clip.swift`, and a CI test (`test_render_s11.py`) that keeps every camera place at least 0.2 m from the house and the furniture. Two tool rows in TOOLING_SECURITY.md.
+- Fixed before the first save: Unreal's Python compares structs such as camera binding IDs by identity, so a correct camera cut failed its check; structs are now compared by their exported text.
+- Frame rate with the new lights: 28.5–36.6 fps (S10: 30.8–36.3). House check 19/19 with `--allow "Staging" "Lighting" "Render"`. Backup `ModelVIII-20261111T170451Z.zip` (383 MB, verified); claim released.
+- The owner wants the house improved before more video: furnishing the empty family room is next (STAGE-001), and golden-hour and twilight looks are noted (LOOK-002). [Session](docs/sessions/2026-11-10-claude-s11-renders.md).
+
 ## 2026-11-09 — S11 step 5: light and exposure (D029, D030)
 
 - The living, dining and kitchen are lit with the real sun for the owner's neighbourhood, Urbanización Hacienda Isabel in Santa Isabel, on 15 Feb at 3:30 pm. The house is assumed to face south (D029). A real-time sky light and a manual exposure of EV 11, chosen by the owner from two brackets, complete the daylight. The six E-1 ceiling lights are assumed LED flush mounts at 3000 K (RFI-007), off in the everyday look. The template's sun, sky light and haze are switched off.

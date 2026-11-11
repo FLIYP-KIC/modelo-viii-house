@@ -1,0 +1,43 @@
+{
+  "bytes" : 23015950,
+  "codec" : "H.264 High, BT.709",
+  "decoded_frames" : 288,
+  "duration_s" : 12,
+  "encode_seconds" : 6,
+  "expected" : {
+    "duration_s" : 12,
+    "frames" : 288,
+    "size_px" : [
+      1920,
+      1080
+    ]
+  },
+  "file" : "<repo>\/work\/s11-renders\/20261111T163646Z-final\/clip.mp4",
+  "fps" : 24,
+  "frames_in" : 288,
+  "sheet" : "work\/s11-renders\/20261111T163646Z-final\/clip-sheet.jpg",
+  "sheet_frames" : [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192,
+    216,
+    240,
+    264
+  ],
+  "size_px" : [
+    1920,
+    1080
+  ],
+  "source_px" : [
+    1920,
+    1080
+  ],
+  "status" : "passed",
+  "timestamps_increasing" : true
+}

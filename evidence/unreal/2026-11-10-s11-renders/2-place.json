@@ -1,0 +1,1311 @@
+{
+ "run_at_utc": "2026-11-11T02:02:39+00:00",
+ "mode": "place",
+ "data_file": "unreal/cinematics/s11_renders.json",
+ "sublevel": "/Game/House/Maps/L_House_Cinematics",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "removed": 0,
+ "sublevel_created": true,
+ "placed": [
+  "clip",
+  "close",
+  "wide"
+ ],
+ "sequences": [
+  "/Game/House/Cinematics/S11/LS_S11_Wide.LS_S11_Wide",
+  "/Game/House/Cinematics/S11/LS_S11_Close.LS_S11_Close",
+  "/Game/House/Cinematics/S11/LS_S11_Clip.LS_S11_Clip"
+ ],
+ "checks_before_save": [
+  {
+   "name": "cameras: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "clip",
+    "close",
+    "wide"
+   ],
+   "actual": [
+    "Render clip",
+    "Render close",
+    "Render wide"
+   ]
+  },
+  {
+   "name": "no render actors outside the sub-level",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "no other assets in the content folder",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "lighting: the approved look is placed",
+   "status": "passed",
+   "expected": "day",
+   "actual": "day"
+  },
+  {
+   "name": "wide camera: location",
+   "status": "passed",
+   "expected": [
+    715.0,
+    -1480.0,
+    145.0
+   ],
+   "actual": [
+    715.0,
+    -1480.0,
+    145.0
+   ]
+  },
+  {
+   "name": "wide camera: rotation",
+   "status": "passed",
+   "expected": [
+    -3.0,
+    131.0,
+    0.0
+   ],
+   "actual": [
+    -3.0,
+    131.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "wide camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "wide camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "wide camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "wide camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "wide camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "wide camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "wide camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "wide sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Wide",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Wide.LS_S11_Wide' (0x65d6c42ab40) Class 'LevelSequence'>"
+  },
+  {
+   "name": "wide sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render wide",
+   "actual": [
+    "Render wide",
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "wide sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "wide sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "close camera: location",
+   "status": "passed",
+   "expected": [
+    540.0,
+    -1230.0,
+    120.0
+   ],
+   "actual": [
+    540.0,
+    -1230.0,
+    120.0
+   ]
+  },
+  {
+   "name": "close camera: rotation",
+   "status": "passed",
+   "expected": [
+    -11.6486,
+    76.0831,
+    0.0
+   ],
+   "actual": [
+    -11.6486,
+    76.0831,
+    -0.0
+   ]
+  },
+  {
+   "name": "close camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "close camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "close camera: current_focal_length",
+   "status": "passed",
+   "expected": "50.0",
+   "actual": "50.0"
+  },
+  {
+   "name": "close camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "close camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "close camera: horizontal field of view",
+   "status": "passed",
+   "expected": 39.598,
+   "actual": 39.598
+  },
+  {
+   "name": "close camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.MANUAL: 1>",
+   "actual": "<CameraFocusMethod.MANUAL: 1>"
+  },
+  {
+   "name": "close camera: focus distance cm",
+   "status": "passed",
+   "expected": "118.86547017532047",
+   "actual": "118.86547088623047"
+  },
+  {
+   "name": "close sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Close",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Close.LS_S11_Close' (0x65d6c42b900) Class 'LevelSequence'>"
+  },
+  {
+   "name": "close sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render close",
+   "actual": [
+    "Render close",
+    1
+   ]
+  },
+  {
+   "name": "close sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "close sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "close sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "clip camera: location",
+   "status": "passed",
+   "expected": [
+    290.0,
+    -800.0,
+    150.0
+   ],
+   "actual": [
+    290.0,
+    -800.0,
+    150.0
+   ]
+  },
+  {
+   "name": "clip camera: rotation",
+   "status": "passed",
+   "expected": [
+    -5.0,
+    -102.0,
+    0.0
+   ],
+   "actual": [
+    -5.0,
+    -102.0,
+    0.0
+   ]
+  },
+  {
+   "name": "clip camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "clip camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "clip camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "clip camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "clip camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "clip camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "clip camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "clip sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Clip",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Clip.LS_S11_Clip' (0x65d6c42a780) Class 'LevelSequence'>"
+  },
+  {
+   "name": "clip sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    0,
+    288
+   ]
+  },
+  {
+   "name": "clip sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render clip",
+   "actual": [
+    "Render clip",
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "clip sequence: transform tracks",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "clip sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     290
+    ],
+    [
+     287,
+     290
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     290.0
+    ],
+    [
+     287,
+     290.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -800
+    ],
+    [
+     287,
+     -1030
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -800.0
+    ],
+    [
+     287,
+     -1030.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     150
+    ],
+    [
+     287,
+     150
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     150.0
+    ],
+    [
+     287,
+     150.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  }
+ ],
+ "checks": [
+  {
+   "name": "cameras: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "clip",
+    "close",
+    "wide"
+   ],
+   "actual": [
+    "Render clip",
+    "Render close",
+    "Render wide"
+   ]
+  },
+  {
+   "name": "no render actors outside the sub-level",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "no other assets in the content folder",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "lighting: the approved look is placed",
+   "status": "passed",
+   "expected": "day",
+   "actual": "day"
+  },
+  {
+   "name": "wide camera: location",
+   "status": "passed",
+   "expected": [
+    715.0,
+    -1480.0,
+    145.0
+   ],
+   "actual": [
+    715.0,
+    -1480.0,
+    145.0
+   ]
+  },
+  {
+   "name": "wide camera: rotation",
+   "status": "passed",
+   "expected": [
+    -3.0,
+    131.0,
+    0.0
+   ],
+   "actual": [
+    -3.0,
+    131.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "wide camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "wide camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "wide camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "wide camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "wide camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "wide camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "wide camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "wide sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Wide",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Wide.LS_S11_Wide' (0x65d6c42ab40) Class 'LevelSequence'>"
+  },
+  {
+   "name": "wide sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render wide",
+   "actual": [
+    "Render wide",
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "wide sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "wide sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "close camera: location",
+   "status": "passed",
+   "expected": [
+    540.0,
+    -1230.0,
+    120.0
+   ],
+   "actual": [
+    540.0,
+    -1230.0,
+    120.0
+   ]
+  },
+  {
+   "name": "close camera: rotation",
+   "status": "passed",
+   "expected": [
+    -11.6486,
+    76.0831,
+    0.0
+   ],
+   "actual": [
+    -11.6486,
+    76.0831,
+    -0.0
+   ]
+  },
+  {
+   "name": "close camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "close camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "close camera: current_focal_length",
+   "status": "passed",
+   "expected": "50.0",
+   "actual": "50.0"
+  },
+  {
+   "name": "close camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "close camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "close camera: horizontal field of view",
+   "status": "passed",
+   "expected": 39.598,
+   "actual": 39.598
+  },
+  {
+   "name": "close camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.MANUAL: 1>",
+   "actual": "<CameraFocusMethod.MANUAL: 1>"
+  },
+  {
+   "name": "close camera: focus distance cm",
+   "status": "passed",
+   "expected": "118.86547017532047",
+   "actual": "118.86547088623047"
+  },
+  {
+   "name": "close sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Close",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Close.LS_S11_Close' (0x65d6c42b900) Class 'LevelSequence'>"
+  },
+  {
+   "name": "close sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render close",
+   "actual": [
+    "Render close",
+    1
+   ]
+  },
+  {
+   "name": "close sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "close sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "close sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "clip camera: location",
+   "status": "passed",
+   "expected": [
+    290.0,
+    -800.0,
+    150.0
+   ],
+   "actual": [
+    290.0,
+    -800.0,
+    150.0
+   ]
+  },
+  {
+   "name": "clip camera: rotation",
+   "status": "passed",
+   "expected": [
+    -5.0,
+    -102.0,
+    0.0
+   ],
+   "actual": [
+    -5.0,
+    -102.0,
+    0.0
+   ]
+  },
+  {
+   "name": "clip camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "clip camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "clip camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "clip camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "clip camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "clip camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "clip camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "clip sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Clip",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Clip.LS_S11_Clip' (0x65d6c42a780) Class 'LevelSequence'>"
+  },
+  {
+   "name": "clip sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    0,
+    288
+   ]
+  },
+  {
+   "name": "clip sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render clip",
+   "actual": [
+    "Render clip",
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "clip sequence: transform tracks",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "clip sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     290
+    ],
+    [
+     287,
+     290
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     290.0
+    ],
+    [
+     287,
+     290.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -800
+    ],
+    [
+     287,
+     -1030
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -800.0
+    ],
+    [
+     287,
+     -1030.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     150
+    ],
+    [
+     287,
+     150
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     150.0
+    ],
+    [
+     287,
+     150.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "levels saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "sequences saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  }
+ ],
+ "status": "passed"
+}

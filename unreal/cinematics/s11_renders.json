@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "purpose": "Plan S11 step 6: the stills and the camera clip of the lit living, dining and kitchen (LOOK-001), rendered with Unreal's Movie Render Queue. scripts/unreal/render_s11.py places the cameras and level sequences in their own sub-level of L_House and renders them; the maths and checks are in scripts/render_shots.py, tested offline by scripts/test_render_s11.py. Unreal centimetres; rotations are [pitch, yaw, roll] in degrees (yaw 0 = +X, east; yaw -90 = toward the rear).",
+ "status": "proposed",
+ "notes": [
+  "Owner approved the plan on 2026-11-10: a wide still, a close still and a 12 s clip at 1080p in the approved day look (EV100 11, ceiling lights off).",
+  "Movie Render Queue ships with UE 5.8.4 but is off in the project; Unreal is started with -EnablePlugins=MovieRenderPipeline for the session, so the project file does not change.",
+  "Unreal cannot write video on a Mac (its MP4 writer is a stub there; ProRes and DNx are Windows-only), so frames are PNG and scripts/encode_clip.swift makes the MP4 with macOS AVFoundation and decodes it back in full.",
+  "Framing is tuned after a draft render; the exact values below are what was rendered."
+ ],
+ "plugin": "MovieRenderPipeline",
+ "map": "/Game/House/Maps/L_House",
+ "sublevel": "/Game/House/Maps/L_House_Cinematics",
+ "label_prefix": "Render ",
+ "outliner_folder": "Render",
+ "content": "/Game/House/Cinematics/S11",
+ "lighting": {"file": "unreal/lighting/lighting.json", "look": "day", "sun_label": "Lighting sun"},
+ "frame_rate": 24,
+ "resolution_px": [1920, 1080],
+ "filmback_mm": [36.0, 20.25],
+ "filmback_why": "A full-frame 16:9 sensor (36 mm wide), so the focal lengths mean what they do on a real camera: 20 mm is a real-estate wide, 50 mm a natural close view.",
+ "output_folder": "work/s11-renders",
+ "shots": [
+  {
+   "id": "wide",
+   "kind": "still",
+   "sequence": "LS_S11_Wide",
+   "what": "From the family room's back corner, by the right (east) and rear walls: across the island to the kitchen, the living room and the dining room, with the sun patches by the left (west) windows.",
+   "location_cm": [715, -1480, 145],
+   "rotation_deg": [-3, 131, 0],
+   "focal_length_mm": 20,
+   "aperture_f": 8,
+   "focus": "none"
+  },
+  {
+   "id": "close",
+   "kind": "still",
+   "sequence": "LS_S11_Close",
+   "what": "From the island's seating side, about 1.2 m from the wooden bowl: the marble worktop and the bowl, the sink wall softly behind.",
+   "location_cm": [540, -1230, 120],
+   "look_at_cm": [568, -1117, 96],
+   "look_at_piece": "Wooden bowl",
+   "focal_length_mm": 50,
+   "aperture_f": 8,
+   "focus": "look_at"
+  },
+  {
+   "id": "clip",
+   "kind": "move",
+   "sequence": "LS_S11_Clip",
+   "what": "A slow walk along the living room's walkway, from beside the powder room (WC) wall to beside the armchair: it starts on the dining room and the rear glass, then turns to the kitchen island.",
+   "seconds": 12,
+   "start": {"location_cm": [290, -800, 150], "rotation_deg": [-5, -102, 0]},
+   "end": {"location_cm": [290, -1030, 150], "rotation_deg": [-6, -17, 0]},
+   "ease": "smoothstep",
+   "ease_why": "Two keys with flat tangents: the camera starts and stops gently and is fastest half-way (1.5 x its average speed).",
+   "focal_length_mm": 24,
+   "aperture_f": 8,
+   "focus": "none"
+  }
+ ],
+ "presets": {
+  "draft": {
+   "why": "One pass per frame with Unreal's TSR, to check framing, light and timing quickly.",
+   "still": {"spatial_samples": 1, "temporal_samples": 1, "anti_aliasing": "tsr", "warm_up_renders": 32, "warm_up_ticks": 16,
+             "cinematic_quality": false, "fully_load_textures": true, "lod_zero": false},
+   "move": {"spatial_samples": 1, "temporal_samples": 1, "anti_aliasing": "tsr", "warm_up_renders": 32, "warm_up_ticks": 16,
+            "cinematic_quality": false, "fully_load_textures": true, "lod_zero": false}
+  },
+  "final": {
+   "why": "Many jittered passes averaged per frame instead of TSR: stills 64 in place, the clip 16 spread across the shutter (smooth edges and a natural motion blur). Cinematic scalability, textures fully loaded, LOD 0.",
+   "still": {"spatial_samples": 64, "temporal_samples": 1, "anti_aliasing": "none", "warm_up_renders": 120, "warm_up_ticks": 32,
+             "cinematic_quality": true, "fully_load_textures": true, "lod_zero": true},
+   "move": {"spatial_samples": 1, "temporal_samples": 16, "anti_aliasing": "none", "warm_up_renders": 64, "warm_up_ticks": 32,
+            "cinematic_quality": true, "fully_load_textures": true, "lod_zero": true}
+  }
+ },
+ "limits": {
+  "min_clearance_m": 0.2,
+  "min_eye_height_m": 1.0,
+  "max_eye_height_m": 1.7,
+  "max_speed_m_s": 0.35,
+  "max_turn_deg_s": 12.0,
+  "why": "Keep every camera clear of walls, fittings and furniture, at standing or seated eye height, and moving slower than a third of walking pace so Lumen and the eye can follow."
+ }
+}

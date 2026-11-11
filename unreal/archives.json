@@ -185,7 +185,8 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 F-30 fix (D027): group 09 reimported with the sink base open under its bowls; mesh rules 0 changes, lookdev apply/check passed (646/647), verify 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-11T17:05:12+00:00"
   },
   {
    "name": "ModelVIII-20261109T230249Z.zip",
@@ -215,6 +216,21 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 step 5: light and exposure (D029, D030): L_House_Lighting with sun, sky light, EV 11 exposure and six E-1 ceiling lights; /Game/House/Lighting face material; template sun, sky light and fog switched off in L_House",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261111T170451Z.zip",
+   "created_utc": "2026-11-11T17:04:51+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 382763735,
+   "sha256": "d4830b3d0102d5f347feb85838c0aae5ff311d40e9b70f6a8d1ec6f21918dcd0",
+   "files": 1484,
+   "tree_sha256": "7e615930e3a80a23deea75dfcc5a5bdcdda01a83a96878a95df71679a8451fe0",
+   "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
+   "git_tree_had_changes": false,
+   "note": "S11 step 6: render cameras and level sequences (sub-level L_House_Cinematics, /Game/House/Cinematics/S11), L_House adds the sub-level",
    "milestone": false
   }
  ]

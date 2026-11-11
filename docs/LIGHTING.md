@@ -32,6 +32,48 @@ py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting"
 The glowing faces are mesh actors, so `verify_house.py` needs `--allow "Lighting"` as well as `"Staging"`.
 `test_lighting.py` checks that no house object's name starts with either prefix.
 
+## Stills and clip (S11 step 6)
+
+The shots, render presets and limits are in `unreal/cinematics/s11_renders.json`; `scripts/render_shots.py` holds the
+maths and `scripts/test_render_s11.py` (CI) keeps every camera place, each frame of the clip included, at least 0.2 m
+from the house's exported objects and the staged pieces, and the clip slower than 0.35 m/s and 12 degrees/s.
+
+Movie Render Queue ships with UE 5.8.4 but is not in `ModelVIII.uproject`. Start Unreal with it for the session:
+
+```bash
+open -n -a "/Users/Shared/Epic Games/UE_5.8/Engine/Binaries/Mac/UnrealEditor.app" --args "<repo>/unreal/ModelVIII/ModelVIII.uproject" -EnablePlugins=MovieRenderPipeline
+```
+
+```text
+py "<repo>/scripts/unreal/render_s11.py"                   place the three cameras and level sequences (Render ...)
+py "<repo>/scripts/unreal/render_s11.py" --check           compare Unreal with the data; changes nothing
+py "<repo>/scripts/unreal/render_s11.py" --render draft    one pass per frame, to check framing and timing
+py "<repo>/scripts/unreal/render_s11.py" --render final    stills 64 passes, the clip 16 passes per frame
+py "<repo>/scripts/unreal/render_s11.py" --render final --shots clip   only some shots
+py "<repo>/scripts/unreal/render_s11.py" --remove          take the cameras and sequences away
+py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting" "Render"
+```
+
+Frames go to `work/s11-renders/<UTC>-<preset>/<shot>/` as 8-bit PNG, and a report to `work/render-s11-render-*.json`.
+Unreal cannot write video on a Mac (its MP4 writer is a stub there and ProRes/DNx are Windows-only), so the MP4 is made
+from the frames with macOS AVFoundation, which also decodes every frame back and draws a contact sheet:
+
+```bash
+swift scripts/encode_clip.swift --frames <frames>/clip --name clip --fps 24 --out <folder>/clip.mp4 --bitrate 20000000 --sheet <folder>/clip-sheet.jpg --sheet-every 24 --sheet-columns 4
+```
+
+`--size 640x360 --bitrate 1500000` makes the small proxy kept in Git. The cine cameras carry an editor-only camera mesh,
+so `verify_house.py` needs `--allow "Render"` too.
+
+Learned in step 6 (2026-11-10/11):
+
+- Placing saves only when every value reads back; after a failed place the editor still holds its unsaved changes, and
+  the next run refuses. Open `L_House` again (the `load_level` line discards them without a dialog), then place again.
+- The draft (one pass) took under a minute for the 290 frames; the final 15 minutes, 2.9 s per clip frame.
+- `lookdev_fps.py` measures only in a separate Play window (Play → New Editor Window) with Unreal in front: in the small
+  editor viewport, or with Unreal in the background (the editor then throttles itself to 3 fps), it still reports
+  `passed`, so check the report's `viewport_px` and that no frame is exactly 125 ms.
+
 ## Units and conventions
 
 | Quantity | Unit | Rule |
@@ -76,6 +118,14 @@ name as a tag, so `--check` knows what to compare with.
 | --- | --- | --- | --- | --- |
 | `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 | off |
 | `day-lights-on` | the same | the same | 11 | on |
+
+**Listing-photo practice** (web research for the owner, 2026-11-11, practitioner and vendor sources; LOOK-002):
+interiors are usually photographed in bright, soft daylight (mid-morning to mid-afternoon or an overcast day) with
+every light on and several exposures blended so the windows keep their view; the front in the golden hour before
+sunset; the "hero" shot at twilight, about 15–30 minutes after sunset, with every light inside and out on. At the site
+on 15 February the sun sets at about 6:24 pm (18° up at 5 pm, 5° at 6 pm). `day` and `day-lights-on` match the interior
+practice; golden-hour and twilight looks would need more interior light (lamps, pendants as `staging`) and the site
+(S15) to read well.
 
 ## What this Mac can reach
 

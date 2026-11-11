@@ -1,0 +1,93 @@
+S11 step 6, Movie Render Queue stills and clip: editor log lines (UE 5.8.4, ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log), times UTC.
+Paths shortened: <repo> = the worktree .claude/worktrees/modelo-viii-s08-export-22a6ad; <project> = the main checkout's unreal/ModelVIII.
+Unreal started 2026-11-10 15:53 UTC with -EnablePlugins=MovieRenderPipeline and ran until 2026-11-11 17:04 UTC.
+
+LogPluginManager: Mounting Engine plugin MovieRenderPipeline
+LogPluginManager: Mounting Engine plugin SequencerScripting
+[2026.11.10-15.53.45:428][  0]Cmd: MAP LOAD FILE="<project>/Content/ThirdPerson/Lvl_ThirdPerson.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.10-15.53.46:052][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 3.766ms to complete.
+[2026.11.10-15.53.46:090][  0]LogUnrealEdMisc: Total Editor Startup Time, took 32.956
+[2026.11.10-18.23.06:441][209]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.10-18.23.06:488][209]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.10-18.23.08:099][209]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.277ms to complete.
+[2026.11.10-18.34.37:842][448]Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --setup
+[2026.11.10-18.34.38:556][448]LogPython: lookdev_fps: Play window size now 1920 x 1080
+[2026.11.10-18.34.38:556][448]LogPython: lookdev_fps: Play windows open at 1920 x 1080 for this editor session. Choosing Play > New Editor Window (PIE) from the menu next to the Play button starts Play at once; stop it, after which the Play button keeps that choice.
+[2026.11.10-22.31.30:652][275]Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+[2026.11.10-22.31.30:754][275]LogPython: lookdev_fps: ready; click Play (New Editor Window) now; about 33 s
+[2026.11.10-22.36.42:727][441]LogPython: lookdev_fps (house): no Play session started within 2 minutes; ; report <repo>/work/lookdev-fps-house-20261110T223642Z.json
+[2026.11.10-22.57.48:820][377]Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+[2026.11.10-22.57.48:855][377]LogPython: lookdev_fps: ready; click Play (New Editor Window) now; about 33 s
+[2026.11.10-22.57.59:425][607]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.10-22.58.00:813][607]PIE: Play in editor total start time 1.412 seconds.
+[2026.11.10-22.59.16:538][130]LogPython: lookdev_fps (house): passed; front, street view: 39.4 fps; front, raised three-quarter: 8.0 fps; ground floor, living toward kitchen: 8.0 fps; upper floor, hall: 8.0 fps; report <repo>/work/lookdev-fps-house-20261110T225916Z.json
+[2026.11.10-23.57.30:833][810]Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+[2026.11.10-23.57.30:955][810]LogPython: lookdev_fps: ready; click Play (New Editor Window) now; about 33 s
+[2026.11.10-23.57.51:555][390]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.10-23.57.52:203][390]PIE: Play in editor total start time 0.67 seconds.
+[2026.11.10-23.58.34:790][900]LogPython: lookdev_fps (house): passed; front, street view: 13.4 fps; front, raised three-quarter: 59.1 fps; ground floor, living toward kitchen: 45.3 fps; upper floor, hall: 65.8 fps; report <repo>/work/lookdev-fps-house-20261110T235834Z.json
+[2026.11.10-23.58.59:313][452]Cmd: py "<repo>/scripts/unreal/lookdev_fps.py" --spots house
+[2026.11.10-23.58.59:330][452]LogPython: lookdev_fps: ready; click Play (New Editor Window) now; about 33 s
+[2026.11.10-23.59.02:437][691]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.10-23.59.02:636][691]PIE: Play in editor total start time 0.199 seconds.
+[2026.11.10-23.59.35:288][716]LogPython: lookdev_fps (house): passed; front, street view: 29.4 fps; front, raised three-quarter: 33.1 fps; ground floor, living toward kitchen: 28.5 fps; upper floor, hall: 36.6 fps; report <repo>/work/lookdev-fps-house-20261110T235935Z.json
+[2026.11.11-01.10.19:123][159]Cmd: py "<repo>/scripts/unreal/render_s11.py"
+[2026.11.11-01.10.20:371][159]LogPython: Error: render_s11: placing failed (these values did not stick: ['wide sequence: camera cut uses the camera', 'close sequence: camera cut uses the camera', 'clip sequence: camera cut uses the camera']); nothing was saved: close L_House and choose Don't Save (for the sequences too), open it again, then run render_s11.py --check (or place again) to see where it stands
+[2026.11.11-01.10.20:373][159]LogPython: Error: RuntimeError: these values did not stick: ['wide sequence: camera cut uses the camera', 'close sequence: camera cut uses the camera', 'clip sequence: camera cut uses the camera']
+[2026.11.11-01.54.21:037][489]Cmd: py "<repo>/scripts/unreal/render_s11.py"
+[2026.11.11-01.54.21:083][489]LogPython: Error: RuntimeError: unsaved changes in ['/Game/House/Maps/L_House', '/Game/House/Maps/L_House_Cinematics']: save or discard them, then run this again
+[2026.11.11-02.02.14:509][317]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.11-02.02.14:540][317]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.11-02.02.15:655][317]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.152ms to complete.
+[2026.11.11-02.02.39:220][629]Cmd: py "<repo>/scripts/unreal/render_s11.py"
+[2026.11.11-02.02.39:883][629]LogPython: render_s11 (place): passed; 68/68 checks; report <repo>/work/render-s11-place-20261111T020239Z.json
+[2026.11.11-02.07.55:272][984]Cmd: py "<repo>/scripts/unreal/render_s11.py" --render draft
+[2026.11.11-02.07.55:682][984]LogPython: render_s11: rendering wide, close, clip (290 frames, preset draft) into work/s11-renders/20261111T020755Z-draft; a render window opens. Keep part of Unreal visible, do not minimize it, and leave it alone until the report line appears
+[2026.11.11-02.07.55:710][985]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-02.07.56:372][985]PIE: Play in editor total start time 0.673 seconds.
+[2026.11.11-02.07.56:876][986]LogMovieRenderPipeline: [142986] Initializing Camera Cut [1/1] in [no shot] Render wide.
+[2026.11.11-02.08.12:149][  4]LogMovieRenderPipeline: [143004] Finished processing Camera Cut [1/1].
+[2026.11.11-02.08.14:022][ 33]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-02.08.14:231][ 33]PIE: Play in editor total start time 0.214 seconds.
+[2026.11.11-02.08.14:302][ 34]LogMovieRenderPipeline: [143034] Initializing Camera Cut [1/1] in [no shot] Render close.
+[2026.11.11-02.08.17:028][ 52]LogMovieRenderPipeline: [143052] Finished processing Camera Cut [1/1].
+[2026.11.11-02.08.17:992][ 81]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-02.08.18:081][ 81]PIE: Play in editor total start time 0.089 seconds.
+[2026.11.11-02.08.18:125][ 82]LogMovieRenderPipeline: [143082] Initializing Camera Cut [1/1] in [no shot] Render clip.
+[2026.11.11-02.08.51:587][387]LogMovieRenderPipeline: [143387] Finished processing Camera Cut [1/1].
+[2026.11.11-02.08.52:439][413]LogPython: render_s11 (render draft): passed; wide 1/1 in 17.5 s, close 1/1 in 3.7 s, clip 288/288 in 34.3 s; 0.9 min in all; frames in work/s11-renders/20261111T020755Z-draft; report <repo>/work/render-s11-render-draft-20261111T020852Z.json
+[2026.11.11-16.36.45:697][351]Cmd: py "<repo>/scripts/unreal/render_s11.py" --render final
+[2026.11.11-16.36.46:701][351]LogPython: render_s11: rendering wide, close, clip (290 frames, preset final) into work/s11-renders/20261111T163646Z-final; a render window opens. Keep part of Unreal visible, do not minimize it, and leave it alone until the report line appears
+[2026.11.11-16.36.46:731][352]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-16.36.47:353][352]PIE: Play in editor total start time 0.637 seconds.
+[2026.11.11-16.36.47:535][353]LogMovieRenderPipeline: [304353] Initializing Camera Cut [1/1] in [no shot] Render wide.
+[2026.11.11-16.37.07:624][387]LogMovieRenderPipeline: [304387] Finished processing Camera Cut [1/1].
+[2026.11.11-16.37.19:504][391]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-16.37.19:665][391]PIE: Play in editor total start time 0.165 seconds.
+[2026.11.11-16.37.19:725][392]LogMovieRenderPipeline: [304392] Initializing Camera Cut [1/1] in [no shot] Render close.
+[2026.11.11-16.37.37:663][426]LogMovieRenderPipeline: [304426] Finished processing Camera Cut [1/1].
+[2026.11.11-16.37.48:198][452]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.11-16.37.48:283][452]PIE: Play in editor total start time 0.085 seconds.
+[2026.11.11-16.37.48:334][453]LogMovieRenderPipeline: [304453] Initializing Camera Cut [1/1] in [no shot] Render clip.
+[2026.11.11-16.51.47:984][ 95]LogMovieRenderPipeline: [309095] Finished processing Camera Cut [1/1].
+[2026.11.11-16.51.49:932][119]LogPython: render_s11 (render final): passed; wide 1/1 in 32.0 s, close 1/1 in 28.5 s, clip 288/288 in 841.6 s; 15.1 min in all; frames in work/s11-renders/20261111T163646Z-final; report <repo>/work/render-s11-render-final-20261111T165149Z.json
+[2026.11.11-17.03.21:187][653]Cmd: py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting" "Render"
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed persistent_level_open
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed every_group_sub_level_loaded
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed every_mesh_matched_once
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed bounds_match_blender_with_y_negated
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed actors_in_their_group_sub_level
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed mesh_assets_named_after_meshes
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed no_orphan_mesh_assets
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed no_mesh_actors_outside_records
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed house_levels_saved
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed scale_reference_100cm
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed slab:Ground slab | footprint A-1
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed slab:Upper floor slab | 6 in
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed slab:Roof slab | 5 in nominal
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed toilet_facing:GF powder toilet v2
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed toilet_facing:UF shared toilet v2
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed toilet_facing:Primary toilet v2
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed window_modules:D
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed window_modules:E
+[2026.11.11-17.03.21:581][653]LogPython: verify_house: passed window_modules:F

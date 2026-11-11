@@ -843,6 +843,86 @@
       "sha256": "82c574bc6574374e9c6a488c82c85709ee4027af7a8d7cb2822dddf0caf8e32c"
     },
     {
+      "path": "evidence/unreal/2026-11-10-s11-renders/1-fps-house-day-look.json",
+      "bytes": 1465,
+      "sha256": "059a91ab97bed151c0b73485f5ee8937614e14e00f212bb5b1eca4e8b1f215aa"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/2-place.json",
+      "bytes": 22733,
+      "sha256": "49d27c36e451b932fc75b6a6f71a4c0469159e48ce1a7d1371f7723e7622ed66"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/3-render-draft.json",
+      "bytes": 17758,
+      "sha256": "6c23274bc2887ea59e907cb5521a151b3ab8f14eb69eb52c2558cb85eb0e80da"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/4-render-final.json",
+      "bytes": 17763,
+      "sha256": "567313f14c9ec1d8eab0e5fbd276df4fb3578843b15abf2d0ee0ed78227a0923"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/5-clip-encode-1080p.json",
+      "bytes": 689,
+      "sha256": "e96cde8938786e158ca4167598d098fb4d1d790fa99ae26342e617a3a29fe7d8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/6-clip-encode-proxy.json",
+      "bytes": 525,
+      "sha256": "fc0d8045382bf248057cb1bf80d85a01dd05622bc39842063ab90157cb0e0460"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/7-house-verify-summary.json",
+      "bytes": 3726,
+      "sha256": "b261c17c85d91aefe8233053163f863c66e56487d0d68ec3f0fee657f0f10074"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/clip-draft-every-second.jpg",
+      "bytes": 333846,
+      "sha256": "fbfa03a5f48404220f84eea5be1d1b5fc332572700a5b52eea42f0e0adc63990"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/clip-final-every-second.jpg",
+      "bytes": 333922,
+      "sha256": "7b8715cbda9673ce0940e9fc1aa94a3860474be2d5f1eb5390162e1634f171d3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/clip-final-proxy-640x360.mp4",
+      "bytes": 1345511,
+      "sha256": "ba61afe83efd2b5beb6b9f8a46c81b8ef06c739a78b60367acb484477bbc0685"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/clip-path-now-and-proposed.png",
+      "bytes": 69919,
+      "sha256": "ac7bf976c34700d69f6c5d5abd6074bbc5a2d88cb6d2015de41db88c7f58c689"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/close-final-1280.jpg",
+      "bytes": 130826,
+      "sha256": "31d8704f9a9d67bc8468acf3526fa9545bf45e8f229ceff2e234089e213f583e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/editor-log-summary.txt",
+      "bytes": 10972,
+      "sha256": "b081b4c2302c7b51ec7c19335ff59585ba4f736cb50138a571edee33fa6c0fe2"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/family-room-options.png",
+      "bytes": 74881,
+      "sha256": "d953b5eab76f3b58be33dcae09587d654feefd302f67326960531c72230fa099"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/wide-draft-1280.jpg",
+      "bytes": 159234,
+      "sha256": "5cdd0d5ad645f3334ef2401d130dcb11c571721c5dedfe35640bbb46389528d9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-10-s11-renders/wide-final-1280.jpg",
+      "bytes": 140082,
+      "sha256": "89d6d5b55e3c85a7873ea3bbb4d08b705f5bcbb1185216956cd2a2c498a71234"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1369,8 +1449,13 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 10715,
-      "sha256": "ef13564a192ea039eb8d669338f219ee769be66b31e7c2dd41f4650cdf9f44be"
+      "bytes": 11492,
+      "sha256": "50ddab07e8428b513c0d9219cabbf305e83d5b931dd32f2e1650ae940eddb0f8"
+    },
+    {
+      "path": "unreal/cinematics/s11_renders.json",
+      "bytes": 4874,
+      "sha256": "00894bfc4bc8fee95ecd4e696de1939db70c8866b90291f10fdebb065cdf2191"
     },
     {
       "path": "unreal/lighting/lighting.json",

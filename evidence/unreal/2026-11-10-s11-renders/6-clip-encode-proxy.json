@@ -1,0 +1,31 @@
+{
+  "bytes" : 1345511,
+  "codec" : "H.264 High, BT.709",
+  "decoded_frames" : 288,
+  "duration_s" : 12,
+  "encode_seconds" : 5,
+  "expected" : {
+    "duration_s" : 12,
+    "frames" : 288,
+    "size_px" : [
+      640,
+      360
+    ]
+  },
+  "file" : "<repo>\/work\/s11-renders\/20261111T163646Z-final\/clip-proxy-640x360.mp4",
+  "fps" : 24,
+  "frames_in" : 288,
+  "sheet_frames" : [
+
+  ],
+  "size_px" : [
+    640,
+    360
+  ],
+  "source_px" : [
+    1920,
+    1080
+  ],
+  "status" : "passed",
+  "timestamps_increasing" : true
+}
