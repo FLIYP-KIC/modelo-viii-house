@@ -11,10 +11,12 @@ From unreal/staging/staging.json, in this order:
    these very files (the source's SHA-256 is kept in the mesh's metadata tag); and that the look-dev instances the
    built pieces need exist.
 2. Imports each missing model into <content>/<model> through a copy of Interchange's glTF assets pipeline with
-   "Combine Static Meshes: All" and no import offset (made on first use), so a model of several parts becomes one
-   mesh with its parts in place, and checks that mesh's bounds against the model's own: glTF (X, Y, Z) arrives as
-   Unreal (X, Z, Y) x 100 (GLTFCore ConversionUtilities.h), the house's frame with Y negated (staging_pieces.py). A
-   failed import or check deletes that model's folder again and stops the run before anything is placed.
+   "Combine Static Meshes: All", every mesh forced to a static mesh, no animations and no import offset (made on first
+   use, its settings checked on every run), so a model of several parts becomes one mesh with its parts in place
+   (a file that animates a part, as the TV console's does, would otherwise bring that part in as a skeletal mesh),
+   and checks that mesh's bounds against the model's own: glTF (X, Y, Z) arrives as Unreal (X, Z, Y) x 100 (GLTFCore
+   ConversionUtilities.h), the house's frame with Y negated (staging_pieces.py). A failed import or check deletes that
+   model's folder again and stops the run before anything is placed.
 3. Makes or reuses the staging sub-level (always loaded) and places one static mesh actor per piece, labelled
    "<label_prefix><name>" in the outliner folder "Staging", turned to its facing (staging_pieces.yaw_unreal); a built
    piece's slots get look-dev instances by slot name. Only when every piece is placed are the actors of the previous
@@ -91,11 +93,20 @@ def checked_source(data, model, spec):
     return source, extent, len(rows)
 
 
-def meshes_in(folder):
+def meshes_in(folder, kind="StaticMesh"):
     if not assets_lib.does_directory_exist(folder):
         return []
     return [assets_lib.load_asset(p) for p in assets_lib.list_assets(folder, recursive=True, include_folder=False)
-            if str(assets_lib.find_asset_data(p).asset_class_path.asset_name) == "StaticMesh"]
+            if str(assets_lib.find_asset_data(p).asset_class_path.asset_name) == kind]
+
+
+def enum_value(enum, words):
+    """The member of an Unreal enum whose name ends with these words ("static mesh" finds IFMT_STATIC_MESH)."""
+    want = key(words)
+    found = [getattr(enum, name) for name in dir(enum) if name.isupper() and key(name).endswith(want)]
+    if len(found) != 1:
+        raise RuntimeError(f"{enum.__name__} has {len(found)} members ending in '{words}'; nothing was changed")
+    return found[0]
 
 
 def plan_model(data, model, spec):
@@ -127,7 +138,13 @@ def staging_pipelines(data):
             raise RuntimeError(f"could not copy {data['pipeline_source']} to {path}")
         made = True
     mesh = pipeline.get_editor_property("mesh_pipeline")
+    common_meshes = pipeline.get_editor_property("common_meshes_properties")
+    animation = pipeline.get_editor_property("animation_pipeline")
     wanted = {"combine_static_meshes_behavior": (mesh, unreal.InterchangeCombineStaticMeshesBehavior.ALL),
+              # A file that animates a part (the TV console's door paths) would make that part a rigid skeletal mesh,
+              # apart from the combined static mesh (S11 family room, first run): every mesh static, no animations.
+              "force_all_mesh_as_type": (common_meshes, enum_value(unreal.InterchangeForceMeshType, "static mesh")),
+              "import_animations": (animation, False),
               # No import offset: the bounds check and staging_pieces' yaw assume the plain glTF conversion.
               "import_offset_rotation": (pipeline, unreal.Rotator(roll=0.0, pitch=0.0, yaw=0.0)),
               "import_offset_translation": (pipeline, unreal.Vector(0.0, 0.0, 0.0)),
@@ -167,9 +184,10 @@ def import_model(item, pipelines):
                                       common.import_params(pipelines=pipelines))
         if not (bool(result[0]) if isinstance(result, tuple) else bool(result)):
             raise RuntimeError(f"{item['model']}: Interchange did not import {item['source']}; see the Output Log")
-        meshes = meshes_in(folder)
-        if len(meshes) != 1:
-            raise RuntimeError(f"{item['model']}: {len(meshes)} static meshes in {folder}, expected one combined mesh")
+        meshes, skeletal = meshes_in(folder), meshes_in(folder, "SkeletalMesh")
+        if len(meshes) != 1 or skeletal:
+            raise RuntimeError(f"{item['model']}: {len(meshes)} static and {len(skeletal)} skeletal meshes in {folder}, "
+                               "expected one combined static mesh")
         checked = bounds_report(meshes[0], item["extent"])
         assets_lib.set_metadata_tag(meshes[0], SOURCE_TAG, item["sha256"])
         common.save_content(folder)

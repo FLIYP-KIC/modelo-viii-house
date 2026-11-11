@@ -67,6 +67,21 @@ shelf at 1.76 m. The bottles are 0.33 m tall, so they stand on the top shelf.
   record's box spans the whole family room, so every piece there would have "met" it. Also new: pieces on shelves, the
   turned-part extents and the shelves against the downloads.
 
+**In Unreal** (UE 5.8.4, opened 2026-11-11 15:52 from the .uproject: the owner's Project Browser tile still points to the
+project's pre-S02 place, so Claude closed the empty browser and launched the project by its path, as UNREAL_PROJECT.md
+says):
+
+| When (AST) | Line | Result |
+| --- | --- | --- |
+| 16:24 | open `L_House` | 0 map errors |
+| 16:25 | `lookdev_build.py` | passed: 6 masters, 24 instances (`MI_Staging_Screen` new, values read back), 18 textures |
+| 16:26 | `staging_place.py` | **failed safely, nothing placed or saved**: the TV console came in as two meshes. Its file animates the body and two door "paths", so Interchange made the body a rigid skeletal mesh and only the doors became the combined static mesh, whose bounds then failed the check; the script deleted the model's folder again |
+
+**The fix.** The staging import pipeline now forces every mesh to a static mesh and skips animations
+(`force_all_mesh_as_type`, `import_animations`; the pipeline's settings are checked on every run), and an import that
+leaves any skeletal mesh is refused. Of the five models only the TV console carries animations; its body rests at the
+origin and its doors closed, as measured. A reviewer pass on the fix found no CRITICAL or HIGH issue and traced the cause in Interchange's source (an animated transform turns a static mesh into a rigid skeletal one only when no mesh type is forced). The failed run left no folder, and `L_House` and `L_House_Staging` were not modified.
+
 ## Evidence
 
 - [Plan of layout B](../../evidence/unreal/2026-11-11-s11-family-room/family-room-b-plan.png) and
