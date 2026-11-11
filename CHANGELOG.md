@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-11 — S11 family room, layout B (STAGE-001), ready for Unreal
+
+- The owner chose layout B for the empty family room, a lounge facing the TV outlet in the drawings plus a bar shelf, and approved the furniture list ([plan and models](evidence/unreal/2026-11-11-s11-family-room/)).
+- Five Poly Haven CC0 models downloaded into their own quarantine folder and registered: a 2.44 m TV console, a coffee table, a bar shelf, wine bottles and a vase (34 files, every MD5 matched, scan clean). A 65" TV is built by script (`staging_pieces.tv`) with a glossy screen instance, `MI_Staging_Screen`.
+- `staging.json`: download batches per model, shelf heights for the bar shelf, and 11 new pieces (29 in all). The fit test now checks the tile base as strips along the walls, pieces on shelves, and turned parts in a model.
+- `views.json`: three family-room inspection spots; `kitchen-wide` moved 0.6 m forward, out of the bar shelf. [Session](docs/sessions/2026-11-11-claude-s11-family-room.md).
+
 ## 2026-11-11 — S11 step 6: the stills and the clip (D031)
 
 - The owner approved three 1080p renders of the lit living, dining and kitchen in the `day` look: a wide still, a close still of the wooden bowl on the marble, and a 12 s camera clip ([evidence](evidence/unreal/2026-11-10-s11-renders/)). Rendered with Movie Render Queue, switched on for the editor session only; the MP4 is made with macOS AVFoundation, which decodes every frame back.

@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import staging_pieces as sp  # noqa: E402
 
 PREVIEW_COLOURS = {sp.FABRIC: (0.6, 0.57, 0.52, 1.0), sp.OAK: (0.52, 0.37, 0.21, 1.0), sp.METAL: (0.05, 0.05, 0.05, 1.0),
-                   sp.JUTE: (0.4, 0.3, 0.18, 1.0)}
+                   sp.JUTE: (0.4, 0.3, 0.18, 1.0), sp.SCREEN: (0.02, 0.02, 0.02, 1.0)}
 
 
 def material(name):

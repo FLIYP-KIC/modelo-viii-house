@@ -123,6 +123,31 @@
    "materials": [
     "Staging jute"
    ]
+  },
+  {
+   "piece": "tv",
+   "file": "exports/staging/s11/tv.glb",
+   "bytes": 19780,
+   "sha256": "218a0bc273db47e675a88405b2b1ee83a1a46862b3717a2cd9f8f4e212e017b3",
+   "bounds_m": [
+    [
+     -0.725,
+     -0.12,
+     0.0
+    ],
+    [
+     0.725,
+     0.12,
+     0.9
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 288,
+   "faces": 294,
+   "materials": [
+    "Staging metal",
+    "Staging screen"
+   ]
   }
  ],
  "status": "built"

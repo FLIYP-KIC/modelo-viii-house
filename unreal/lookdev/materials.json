@@ -202,7 +202,10 @@
    "texture_set": "hessian_380", "target_colour": [0.4, 0.3, 0.18],
    "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": true},
    "scalars": {"Roughness": 0.9, "ARMRoughnessMean": 0.589, "RoughnessContrast": 1.0, "NormalStrength": 1.0, "AOStrength": 0.8},
-   "why": "S11 staging (D028), no Blender material: the built rug's natural flat-woven jute, placed by staging_place.py"}
+   "why": "S11 staging (D028), no Blender material: the built rug's natural flat-woven jute, placed by staging_place.py"},
+  {"name": "MI_Staging_Screen", "parent": "M_Arch_Metal", "status": "staging",
+   "base_colour": [0.02, 0.02, 0.02], "scalars": {"Metallic": 0.0, "Roughness": 0.06},
+   "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

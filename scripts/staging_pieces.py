@@ -1,5 +1,5 @@
-"""S11 staging (D028): the pieces built by script where no suitable CC0 model exists, and the placement maths shared by
-the Blender build, the Unreal placement and the offline tests. Pure Python.
+"""S11 staging (D028; the family room, STAGE-001): the pieces built by script where no suitable CC0 model exists, and the
+placement maths shared by the Blender build, the Unreal placement and the offline tests. Pure Python.
 
 - scripts/staging_build.py (run in Blender by scripts/run_staging_build.py) turns PIECES into meshes and exports one
   .glb per piece to exports/staging/s11/.
@@ -32,7 +32,8 @@ class Part:
     bevel: float = 0.0
 
 
-FABRIC, OAK, METAL, JUTE = "Staging fabric", "Staging oak", "Staging metal", "Staging jute"
+FABRIC, OAK, METAL, JUTE, SCREEN = \
+    "Staging fabric", "Staging oak", "Staging metal", "Staging jute", "Staging screen"
 
 
 def legs(material, xs, ys, z, size, bevel=0.002):
@@ -92,8 +93,26 @@ def rug():
     return (Part("rug", JUTE, (-1.00, -1.10, 0.0), (1.00, 1.10, 0.008), 0.002),)
 
 
+def tv():
+    """A 65-inch flat TV on a pedestal stand (no free modern TV model exists): a 1.45 x 0.03 x 0.82 m panel (a 16:9
+    picture 1.44 x 0.81 m with slim bezels) whose lower edge is 8 cm above the stand's base plate; glossy black
+    screen, black metal stand."""
+    return (Part("stand base", METAL, (-0.20, -0.12, 0.0), (0.20, 0.12, 0.015), 0.003),
+            Part("stand neck", METAL, (-0.04, 0.015, 0.015), (0.04, 0.045, 0.30), 0.002),
+            Part("panel", SCREEN, (-0.725, -0.015, 0.08), (0.725, 0.015, 0.90), 0.003))
+
+
 PIECES = {"sofa": sofa(), "dining_table": dining_table(), "dining_chair": dining_chair(),
-          "counter_stool": counter_stool(), "rug": rug()}
+          "counter_stool": counter_stool(), "rug": rug(), "tv": tv()}
+
+
+def download_batch(data, spec):
+    """{folder, evidence} of the Poly Haven download a model's files came from (staging.json "polyhaven")."""
+    batch = data.get("polyhaven", {}).get(spec.get("batch"))
+    if not isinstance(batch, dict) or not {"folder", "evidence"} <= set(batch):
+        raise RuntimeError(f"{spec.get('file')}: its download batch {spec.get('batch')!r} is not in staging.json's "
+                           "\"polyhaven\" list; nothing was changed")
+    return batch
 
 
 def extent(parts):

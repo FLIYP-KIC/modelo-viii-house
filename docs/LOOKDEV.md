@@ -137,6 +137,7 @@ Staging instances (`staging`, no Blender material; put on the built staging piec
 | --- | --- | --- |
 | `MI_Staging_Linen` | the built sofa's light woven upholstery | Poly Haven Cotton Jersey, 0.60/0.57/0.52, roughness 0.85 |
 | `MI_Staging_Jute` | the built rug's flat-woven jute | Poly Haven Hessian 380, 0.40/0.30/0.18, roughness 0.9 |
+| `MI_Staging_Screen` | the built TV's screen, switched off (family room, STAGE-001) | near-black 0.02, Metallic 0, roughness 0.06 |
 
 The reasons for each value are in `materials.json` (`why`).
 

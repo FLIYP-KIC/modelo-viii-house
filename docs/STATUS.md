@@ -320,7 +320,7 @@ The living, dining and kitchen are being brought to the first owner look approva
 
 ## Next milestone
 
-S11 continues (S00–S10 are done). Steps 1–6 are done; the owner wants the house improved before more video (D031). Next is furnishing the empty family room next to the kitchen (STAGE-001, three layouts drawn; the owner chooses), then step 7, the checklist and the owner's look decision (LOOK-001). Listing-style golden-hour and twilight looks are noted (LOOK-002). Rooms are dressed only through [LOOKDEV.md](LOOKDEV.md) and `materials.json`, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
+S11 continues (S00–S10 are done). Steps 1–6 are done; the owner wants the house improved before more video (D031). The empty family room next to the kitchen is being furnished (STAGE-001): the owner chose layout B, a lounge facing the TV outlet and a bar shelf, and approved its list on 2026-11-11; five CC0 models are downloaded and registered, a TV is built, and the 11 pieces are ready for Unreal ([session](sessions/2026-11-11-claude-s11-family-room.md)). Then step 7, the checklist and the owner's look decision (LOOK-001). Listing-style golden-hour and twilight looks are noted (LOOK-002). Rooms are dressed only through [LOOKDEV.md](LOOKDEV.md) and `materials.json`, never by editing imported geometry. Resolve drawing conflicts before claiming a fully coordinated model. [Handoff](HANDOFF.md) · [backlog](BACKLOG.md).
 
 ## Repository publication
 

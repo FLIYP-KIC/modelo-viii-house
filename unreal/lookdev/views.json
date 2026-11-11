@@ -5,7 +5,7 @@
   "level": "/Game/House/Maps/L_LookDev",
   "label_prefix": "LookDev ",
   "floor": {"centre": [0, 0, 0], "size_m": 6, "material": "MI_LookDev_FloorTile"},
-  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270, 380], "y": 350, "label_size_cm": 6},
+  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270, 380, 490], "y": 350, "label_size_cm": 6},
   "reference_cube": {"centre": [50, -50, 50], "material": "MI_LookDev_Grey18"},
   "grey_card": {"centre": [-200, -150, 120], "scale": [0.3, 0.02, 0.4], "material": "MI_LookDev_Grey18"},
   "chrome_ball": {"centre": [-100, -150, 120], "diameter_cm": 30, "material": "MI_LookDev_ChromeBall"},
@@ -24,12 +24,17 @@
    {"name": "upper floor, hall", "location": [383, -800, 419], "rotation": [-5, -90, 0]}
   ],
   "s11": [
-   {"id": "kitchen-wide", "name": "kitchen, wide from the family room", "location": [560, -1480, 160], "rotation": [-12, 90, 0]},
+   {"id": "kitchen-wide", "name": "kitchen, wide from the family room (moved 0.6 m forward on 2026-11-11: the bar shelf stands at its first place)", "location": [560, -1420, 160], "rotation": [-12, 90, 0]},
    {"id": "kitchen-island", "name": "kitchen, island and worktop close", "location": [510, -1220, 150], "rotation": [-25, 90, 0]},
    {"id": "kitchen-sink-wall", "name": "kitchen, sink wall from the aisle", "location": [640, -1100, 155], "rotation": [-10, 112, 0]},
    {"id": "kitchen-from-living", "name": "kitchen, from the living room", "location": [130, -1080, 155], "rotation": [-8, 0, 0]},
    {"id": "living-to-dining", "name": "living room, toward the dining and family rooms", "location": [150, -690, 160], "rotation": [-5, -75, 0]},
    {"id": "dining-wall-base", "name": "dining room, wall base and floor", "location": [240, -1460, 90], "rotation": [-20, 180, 0]}
+  ],
+  "family": [
+   {"id": "family-sofa-to-tv", "name": "family room, from behind the sofa to the TV wall and the bar shelf", "location": [370, -1310, 145], "rotation": [-10, -15, 0]},
+   {"id": "family-tv-corner", "name": "family room, from the TV wall's kitchen end to the sofa and the bar shelf", "location": [685, -1195, 155], "rotation": [-12, -130, 0]},
+   {"id": "family-from-kitchen", "name": "family room, from the kitchen aisle by the refrigerator", "location": [635, -1040, 160], "rotation": [-10, -95, 0]}
   ]
  }
 }

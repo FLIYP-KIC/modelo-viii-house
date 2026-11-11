@@ -199,13 +199,14 @@ class LookDevData(unittest.TestCase):
                     self.assertEqual(len(spot["rotation"]), 3)
                     self.assertTrue(-90 <= spot["rotation"][0] <= 90)
         self.assertIn("s11", VIEWS["spots"], "views.json needs the S11 inspection spots (scripts/unreal/s11_views.py)")
-        s11_ids = [spot.get("id", "") for spot in VIEWS["spots"]["s11"]]
-        self.assertEqual(len(s11_ids), len(set(s11_ids)), "S11 spot ids name the pictures, so they must be unique")
-        for spot in VIEWS["spots"]["s11"]:
-            with self.subTest(s11_spot=spot.get("id")):
-                self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
-                x, y, z = spot["location"]
-                self.assertTrue(0 < x < 767 and -1598 < y < 0 and 0 < z < 259.08, "S11 spots are inside the ground floor")
+        for group in ("s11", "family"):  # the ground-floor groups that s11_views.py takes pictures of
+            ids = [spot.get("id", "") for spot in VIEWS["spots"][group]]
+            self.assertEqual(len(ids), len(set(ids)), f"{group} spot ids name the pictures, so they must be unique")
+            for spot in VIEWS["spots"][group]:
+                with self.subTest(group=group, spot_id=spot.get("id")):
+                    self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
+                    x, y, z = spot["location"]
+                    self.assertTrue(0 < x < 767 and -1598 < y < 0 and 0 < z < 259.08, "spots are inside the ground floor")
         floor = VIEWS["lookdev"]["floor"]
         self.assertEqual(self.rows[floor["material"]]["scalars"]["UVToMetres"], floor["size_m"],
                          "the look-dev floor's UVToMetres must equal its size, or its tiles will not be to scale")

@@ -6,9 +6,10 @@
 
 From unreal/staging/staging.json, in this order:
 1. Checks, before anything changes: every file of every model against its record (a Poly Haven model's .gltf, .bin and
-   textures against the download record, a built piece's .glb against its build record, SHA-256), so nothing else
-   enters the project; that each model is either not imported yet or was imported from these very files (the source's
-   SHA-256 is kept in the mesh's metadata tag); and that the look-dev instances the built pieces need exist.
+   textures against the record of the download batch it names, a built piece's .glb against its build record,
+   SHA-256), so nothing else enters the project; that each model is either not imported yet or was imported from
+   these very files (the source's SHA-256 is kept in the mesh's metadata tag); and that the look-dev instances the
+   built pieces need exist.
 2. Imports each missing model into <content>/<model> through a copy of Interchange's glTF assets pipeline with
    "Combine Static Meshes: All" and no import offset (made on first use), so a model of several parts becomes one
    mesh with its parts in place, and checks that mesh's bounds against the model's own: glTF (X, Y, Z) arrives as
@@ -70,11 +71,12 @@ def sha256(path):
 def checked_source(data, model, spec):
     """(file to import, its local extent in house metres, files checked) after checking every file against its record."""
     if spec["source"] == "polyhaven":
-        folder = Path(data["polyhaven"]["folder"]).expanduser()
-        record = json.loads(common.repo_path(data["polyhaven"]["evidence"], ".json", "evidence").read_text(encoding="utf-8"))
+        batch = pieces_lib.download_batch(data, spec)
+        folder = Path(batch["folder"]).expanduser()
+        record = json.loads(common.repo_path(batch["evidence"], ".json", "evidence").read_text(encoding="utf-8"))
         rows = [r for r in record["files"] if r["file"].startswith(f"{model}/")]
         if not rows or not all(r["md5_match"] for r in rows) or spec["file"] not in {r["file"] for r in rows}:
-            raise RuntimeError(f"{model}: its files are not all checked downloads in {data['polyhaven']['evidence']}")
+            raise RuntimeError(f"{model}: its files are not all checked downloads in {batch['evidence']}")
         source, extent = folder / spec["file"], tuple(map(tuple, spec["local_extent_m"]))
     else:
         record = json.loads(common.repo_path(data["built"]["record"], ".json", "exports").read_text(encoding="utf-8"))
