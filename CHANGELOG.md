@@ -1,11 +1,12 @@
 # Changelog
 
-## 2026-11-11 — S11 family room, layout B (STAGE-001), ready for Unreal
+## 2026-11-11 — S11 family room, layout B (STAGE-001, D032)
 
 - The owner chose layout B for the empty family room, a lounge facing the TV outlet in the drawings plus a bar shelf, and approved the furniture list ([plan and models](evidence/unreal/2026-11-11-s11-family-room/)).
 - Five Poly Haven CC0 models downloaded into their own quarantine folder and registered: a 2.44 m TV console, a coffee table, a bar shelf, wine bottles and a vase (34 files, every MD5 matched, scan clean). A 65" TV is built by script (`staging_pieces.tv`) with a glossy screen instance, `MI_Staging_Screen`.
 - `staging.json`: download batches per model, shelf heights for the bar shelf, and 11 new pieces (29 in all). The fit test now checks the tile base as strips along the walls, pieces on shelves, and turned parts in a model.
-- `views.json`: three family-room inspection spots; `kitchen-wide` moved 0.6 m forward, out of the bar shelf. [Session](docs/sessions/2026-11-11-claude-s11-family-room.md).
+- `views.json`: three family-room inspection spots; `kitchen-wide` moved 0.6 m forward, out of the bar shelf.
+- In Unreal: the first placement failed safely (the TV console's file animates its doors, so its body came in as a skeletal mesh); the staging import now forces static meshes and skips animations. Then: 29 pieces placed, every new model within 0.05 cm of its file's size, three pictures, house check 19/19. The owner approved the room ([pictures](evidence/unreal/2026-11-11-s11-family-room/)). Backup `ModelVIII-20261111T223117Z.zip` (510 MB, verified); claim released. [Session](docs/sessions/2026-11-11-claude-s11-family-room.md).
 
 ## 2026-11-11 — S11 step 6: the stills and the clip (D031)
 

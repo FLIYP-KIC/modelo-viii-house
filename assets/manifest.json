@@ -928,6 +928,36 @@
       "sha256": "89d6d5b55e3c85a7873ea3bbb4d08b705f5bcbb1185216956cd2a2c498a71234"
     },
     {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/1-lookdev-build.json",
+      "bytes": 21300,
+      "sha256": "c4a009111cb22068775228b1aa294ffa75b7bc94d3c3a78ad9d7e98e4c0839f7"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/2-staging-place.json",
+      "bytes": 15613,
+      "sha256": "b853336c741293ddbebba02d22afb08e08a1844896e3a3783d9b7ad2df825407"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/3-family-views.json",
+      "bytes": 1055,
+      "sha256": "572d02b8e788b75073a845105e3e34a2e1bff47bf1a9764fba68ed80b994ce45"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/4-house-verify-summary.json",
+      "bytes": 3659,
+      "sha256": "dfe0e693a616d4315776806237b0067e3d16132adf8bf305f64624c78e334bce"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/editor-log-summary.txt",
+      "bytes": 7028,
+      "sha256": "2e6939ccdc6e6899eb0a3a3fba84bd4c6a3a58b58d231fa40d379a7c2dfa1a31"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/family-from-kitchen-1280.jpg",
+      "bytes": 95635,
+      "sha256": "1c6e6873fbe0b24e1a038ab54fa4cf8d45652e5fb2b9ce4d685c83a3c9b01eab"
+    },
+    {
       "path": "evidence/unreal/2026-11-11-s11-family-room/family-room-b-models.jpg",
       "bytes": 73480,
       "sha256": "8017afd2f64a52a75c95d90a7971ce0caf64c00669587e5890e73fdaf70549a2"
@@ -936,6 +966,16 @@
       "path": "evidence/unreal/2026-11-11-s11-family-room/family-room-b-plan.png",
       "bytes": 66579,
       "sha256": "7d23813f69bcecc24c00dd0cadb2d2f49291f5a98c854accd42685480f02e8cc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/family-sofa-to-tv-1280.jpg",
+      "bytes": 101511,
+      "sha256": "8222490fe8e60050a0c6f080eb8773f94629ce27564fcc5c1ad1d88fa67bb2a8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-family-room/family-tv-corner-1280.jpg",
+      "bytes": 108819,
+      "sha256": "fedf5bc1cad88626d2ce43f191345f88b4472f2aac9a5e110b9c0e1a1a88ccfe"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
@@ -1469,8 +1509,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 11492,
-      "sha256": "50ddab07e8428b513c0d9219cabbf305e83d5b931dd32f2e1650ae940eddb0f8"
+      "bytes": 12266,
+      "sha256": "ea93bb1885247915f28550961f7f227cbb32ba69f102f68c8307b943c996ac78"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",

@@ -1,4 +1,4 @@
-# Claude: S11 family room, layout B (STAGE-001)
+# Claude: S11 family room, layout B (STAGE-001, D032)
 
 ## Identity
 
@@ -8,7 +8,7 @@ started at `4f2d1cf`, the end of step 6 ([renders session](2026-11-10-claude-s11
 owner asked for furniture in the empty room next to the kitchen ("a bar section there? or some tables"); this is
 backlog STAGE-001, staged by the D028 route.
 
-In progress: ready for Unreal. The owner places and checks it, then approves or asks for changes.
+Done: the owner approved the room in Unreal on 2026-11-11 ("Approve the room"; D032).
 
 ## Changes
 
@@ -76,30 +76,52 @@ says):
 | 16:24 | open `L_House` | 0 map errors |
 | 16:25 | `lookdev_build.py` | passed: 6 masters, 24 instances (`MI_Staging_Screen` new, values read back), 18 textures |
 | 16:26 | `staging_place.py` | **failed safely, nothing placed or saved**: the TV console came in as two meshes. Its file animates the body and two door "paths", so Interchange made the body a rigid skeletal mesh and only the doors became the combined static mesh, whose bounds then failed the check; the script deleted the model's folder again |
+| 17:17 | `staging_place.py`, after the fix (`793828f`) | **passed**: 6 models imported (the five downloads and the TV), each within 0.05 cm of its file's extent; 29 pieces placed, 18 old actors removed; `MI_Staging_Screen` saved after its first use on Nanite meshes |
+| 17:18 | `s11_views.py --spots family --modes lit` | passed: 3 pictures at 1920 × 1080 |
+| 17:29 | `verify_house.py --allow "Staging" "Lighting" "Render"` | **19/19**; 715 level actors and 682 mesh actors (step 6: 704 and 671), the 11 new pieces; the house's 644 meshes unchanged |
+
+One harmless log note: Interchange renamed four of the wine bottles' texture copies (made from the same image files with
+different settings) to keep their names unique.
 
 **The fix.** The staging import pipeline now forces every mesh to a static mesh and skips animations
 (`force_all_mesh_as_type`, `import_animations`; the pipeline's settings are checked on every run), and an import that
 leaves any skeletal mesh is refused. Of the five models only the TV console carries animations; its body rests at the
 origin and its doors closed, as measured. A reviewer pass on the fix found no CRITICAL or HIGH issue and traced the cause in Interchange's source (an animated transform turns a static mesh into a rigid skeletal one only when no mesh type is forced). The failed run left no folder, and `L_House` and `L_House_Staging` were not modified.
 
+**The owner's approval.** The three pictures were sent; the owner walked the room in Play and approved it ("Approve the
+room").
+
+**After the approval:** the owner quit Unreal; backup `ModelVIII-20261111T223117Z.zip` (510 MB, 1,548 files, up from
+383 MB with the five models' textures) was made from the main checkout, verified, and its record copied into this
+branch's `unreal/archives.json`; the prune moved `ModelVIII-20261109T230249Z.zip` to the Trash. The claim (staging
+content, the staging sub-level, the staging import pipeline) is released.
+
 ## Evidence
 
 - [Plan of layout B](../../evidence/unreal/2026-11-11-s11-family-room/family-room-b-plan.png) and
   [the five models](../../evidence/unreal/2026-11-11-s11-family-room/family-room-b-models.jpg) as approved.
+- The furnished room in Unreal (1280 × 720 copies of the 1920 × 1080 pictures):
+  [from the kitchen](../../evidence/unreal/2026-11-11-s11-family-room/family-from-kitchen-1280.jpg),
+  [from the TV corner](../../evidence/unreal/2026-11-11-s11-family-room/family-tv-corner-1280.jpg),
+  [from behind the sofa](../../evidence/unreal/2026-11-11-s11-family-room/family-sofa-to-tv-1280.jpg).
+- Reports in run order: `1-lookdev-build.json`, `2-staging-place.json`, `3-family-views.json`,
+  `4-house-verify-summary.json` (per-object rows left out); `editor-log-summary.txt`. Paths shortened to `<repo>`,
+  `<project>` and `~`.
 - Download record: `evidence/lookdev/2026-11-11-s11-family-room-downloads.json`.
 
 ## Validation
 
 - `ruff check scripts`, every `scripts/test_*.py` and `python3 scripts/check_project.py` pass (see the commit).
 - Code review before the owner runs the scripts: no CRITICAL or HIGH. Fixed: a plain message when a model names an unknown download batch, the `family` spots now tested like the `s11` ones, and a model whose download folder is missing is reported as skipped instead of passing silently. Noted: the bottles on the open top shelf stand about 0.2 m above the shelf's uprights.
-- Not yet run in Unreal: `lookdev_build.py`, `staging_place.py`, the pictures and the house check.
+- In Unreal: the five lines in the table; the second placement passed with every new mesh within 0.05 cm of its model; house check 19/19.
+- Not tested: `staging_place.py --remove` with the new pieces; the room in the `day-lights-on` look.
 
 ## Open questions
 
-- The owner's look at the room in Unreal (approve, or change pieces).
 - Whether to re-render the step 6 wide still with the furnished room in its foreground.
 - The wine bottles' transmission glass under software Lumen may look darker or flatter than in a path tracer.
 
 ## Next action
 
-The owner pastes the Unreal lines (look-dev build, placement, pictures, house check), then walks the room in Play.
+The owner's choice: S11 step 7 (the checklist and the look decision, LOOK-001), re-rendering the wide still with the
+furnished room, LOOK-002, or the next house improvement.
