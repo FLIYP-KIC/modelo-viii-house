@@ -3,17 +3,20 @@
     py "<repo>/scripts/unreal/lookdev_build.py" [--materials unreal/lookdev/materials.json] [--reimport-textures]
 
 From unreal/lookdev/materials.json it:
-1. imports the approved texture files (ASSET_SOURCES.md; the S10 Poly Haven sets) from the quarantine folder named
-   there, after checking each file's SHA-256 against evidence/lookdev/2026-11-03-s10-texture-downloads.json, so only
-   the registered downloads can enter the project. A texture already imported is reused unless --reimport-textures.
+1. imports the approved texture files (ASSET_SOURCES.md: the S10 Poly Haven sets, S11's ambientCG stone) from the
+   quarantine folder named there, after checking each file's SHA-256 against its download record (a set's "evidence",
+   by default evidence/lookdev/2026-11-03-s10-texture-downloads.json), so only the registered downloads can enter the
+   project. A set may name its own "source_folder", "evidence" and "unreal_folder", and may leave out a map (the
+   stone has no ARM). A texture already imported is reused unless --reimport-textures.
    Colour maps stay sRGB; normal maps are set to "Normalmap" compression (DirectX, as downloaded); ARM maps (R = AO,
    G = roughness, B = metallic) are linear "Masks"; the .hdr becomes a cube texture (Interchange's default for .hdr);
 2. rebuilds the five master materials (lookdev_graph.py) and the look-dev sky material, and stops on any error found
    while translating a graph. The Metal shaders then compile in the background: their errors, if any, appear later in
    the Output Log, so "passed" here does not yet prove the shaders compiled;
 3. creates or updates one material instance per row of the file, clearing its values and setting them again, so the
-   file stays the single source of every value, then reads every value back. A texture set fills BaseColorTex/NormalTex/ARMTex and TextureScale_m
-   (its covers_m); target_colour sets BaseTint = target / the texture's linear mean; base_colour sets BaseColor.
+   file stays the single source of every value, then reads every value back. A texture set fills BaseColorTex/NormalTex/ARMTex, TextureScale_m
+   (its covers_m) and TextureMean (its linear_mean); target_colour sets BaseTint = target / the texture's linear mean;
+   base_colour sets BaseColor.
 
 It never touches the house's levels or the imported materials. Writes work/lookdev-build-<UTC>.json.
 """
@@ -54,10 +57,11 @@ def sha256(path):
     return digest.hexdigest()
 
 
-def approved_files(common):
-    """{file name: sha256} for the downloads whose MD5 matched Poly Haven's (the S10 evidence record)."""
-    record = json.loads((common.REPO / EVIDENCE).read_text(encoding="utf-8"))
-    return {Path(row["file"]).name: row["sha256"] for row in record["files"] if row["md5_match"]}
+def approved_files(common, evidence):
+    """{file name: sha256} for the checked downloads in one download record: a matching MD5 from Poly Haven (S10), or
+    "checked" where the source publishes no checksum (ambientCG, S11: the archive size matched its API)."""
+    record = json.loads((common.REPO / evidence).read_text(encoding="utf-8"))
+    return {Path(row["file"]).name: row["sha256"] for row in record["files"] if row.get("md5_match") or row.get("checked")}
 
 
 def import_texture(source, folder, name, force):
@@ -79,17 +83,21 @@ def import_texture(source, folder, name, force):
 
 def import_textures(common, data, force):
     """Returns ({set: {role: texture}}, report rows)."""
-    folder = Path(data["texture_source_folder"]).expanduser()
-    approved = approved_files(common)
-    found, rows = {}, []
+    records, found, rows = {}, {}, []
     for set_name, texture_set in data["textures"].items():
+        folder = Path(texture_set.get("source_folder", data["texture_source_folder"])).expanduser()
+        evidence = texture_set.get("evidence", EVIDENCE)
+        if evidence not in records:
+            records[evidence] = approved_files(common, evidence)
+        approved = records[evidence]
+        destination = f"{texture_set.get('unreal_folder', data['folders']['textures'])}/{set_name}"
         for role, file_name in texture_set["files"].items():
             source = folder / set_name / file_name
             if file_name not in approved:
-                raise RuntimeError(f"{file_name} is not in {EVIDENCE}: register and check it before use (TOOLING_SECURITY.md)")
+                raise RuntimeError(f"{file_name} is not in {evidence}: register and check it before use (TOOLING_SECURITY.md)")
             if not source.is_file() or sha256(source) != approved[file_name]:
-                raise RuntimeError(f"{source} is missing or differs from the checked download ({EVIDENCE})")
-            texture, imported = import_texture(source, f"{data['folders']['textures']}/{set_name}", f"T_{set_name}_{role}", force)
+                raise RuntimeError(f"{source} is missing or differs from the checked download ({evidence})")
+            texture, imported = import_texture(source, destination, f"T_{set_name}_{role}", force)
             if role in ROLES:
                 srgb, compression, _ = ROLES[role]
                 for prop, value in (("srgb", srgb), ("compression_settings", compression), ("virtual_texture_streaming", False)):
@@ -144,8 +152,12 @@ def instance_values(row, data, textures):
     texture_set = row.get("texture_set")
     if texture_set:
         spec = data["textures"][texture_set]
-        maps = {f"{role}Tex": textures[texture_set][role] for role in ROLES}
+        maps = {f"{role}Tex": textures[texture_set][role] for role in ROLES if role in textures[texture_set]}
+        lacking = [role for role in ROLES if row.get("switches", {}).get(f"Use{role}Tex") and role not in textures[texture_set]]
+        if lacking:
+            raise RuntimeError(f"{row['name']} switches on {lacking} but its texture set {texture_set} has no such map")
         scalars.setdefault("TextureScale_m", spec["covers_m"])
+        vectors["TextureMean"] = spec["linear_mean"]  # TextureContrast scales the photo around it
         if "target_colour" in row:
             vectors["BaseTint"] = [round(t / m, 4) for t, m in zip(row["target_colour"], spec["linear_mean"])]
     if "base_colour" in row:

@@ -1,0 +1,21 @@
+{
+ "run_at_utc": "2026-11-09T15:11:45+00:00",
+ "mode": "apply",
+ "level": "/Game/House/Maps/L_House",
+ "applied": {},
+ "content_count": 14,
+ "levels_saved_count": 0,
+ "meshes_breaking_a_rule_count": 0,
+ "meshes_count": 644,
+ "meshes_breaking_a_rule": [],
+ "sink_base": {
+  "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_base": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  }
+ }
+}

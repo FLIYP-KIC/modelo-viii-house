@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-04-gf-openings",
-  "exported_at_utc": "2026-11-04T19:48:29+00:00",
+  "exported_at_utc": "2026-11-12T18:44:55+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
+  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
   "drawing_reference": "A-1; A-6 door and window schedules (PDF 7)",
@@ -276,13 +276,13 @@
         [
           1.267968,
           6.041136,
-          2.3876
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "bd8276d395cb0afff8977021bc1699daa1d538d22a1d726f73e14519556f4d63"
+        "sha256": "4974ee92c28a90b7a8ebe2f00eaa36a1a11fe168e10877de9e7cfa13fc429b81"
       }
     },
     {
@@ -681,13 +681,13 @@
         [
           3.4036,
           15.083535,
-          2.3876
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "b689fe8c2cef55628c355c16b14663b7051b1e16ebbeebfb57a14620dfec69ec"
+        "sha256": "026c1c0f350271e9a8e89af2977c9c4b6e9a43ff65322f758ae1092dab28cf32"
       }
     },
     {
@@ -728,12 +728,12 @@
       "mesh": "Door 3 | carport entrance | handle",
       "bounds_m": [
         [
-          4.435856,
+          3.623056,
           6.1341,
           0.9144
         ],
         [
-          4.454144,
+          3.641344,
           6.2103,
           1.12776
         ]
@@ -741,7 +741,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "6af497b7e332eaaf5d403ee69af50a5ef042ce22352b8b02ec8a7ca718b90cc1"
+        "sha256": "894c7a14479b37d491d6695d0a6e156293d3f06047592fd6e207ede5b9001d03"
       }
     },
     {
@@ -843,13 +843,13 @@
         [
           4.5212,
           6.193536,
-          2.3876
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "107d0b575422590c0d59dc732125e84ed45c599d130085feff992bcd26ee4faf"
+        "sha256": "31b947e00fa515b7866c6b04163dd93004a19e4297fd4c4b1b7264dd16940b23"
       }
     },
     {
@@ -1854,8 +1854,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-    "bytes": 314636,
-    "sha256": "7c487f8eb5525172dd93cfd25ce1967c2b8f102312b85bfad44f03d2580bca0e"
+    "bytes": 315740,
+    "sha256": "d16c6334b26a98f4ceec0a40d27ccbf2d3e690423aa1c475ee90074f27f8b354"
   },
   "fbx_contents": {
     "fbx_version": 7400,

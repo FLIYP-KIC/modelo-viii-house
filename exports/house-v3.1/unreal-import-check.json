@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-05T03:25:30+00:00",
+ "checked_at_utc": "2026-11-12T19:12:31+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -22,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "630 meshes"
+   "expected": "644 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 630
+    "compared": 644
    },
    "expected": "<= 0.5 cm"
   },
@@ -179,15 +179,15 @@
    "id": "01",
    "level": "/Game/House/Maps/L_House_01_GF_Shell",
    "content": "/Game/House/Architecture/01_GF_Shell",
-   "record_meshes": 26,
+   "record_meshes": 31,
    "orphan_mesh_assets": [],
-   "matched_once": 26,
+   "matched_once": 31,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "68ea8678a9bfd17968dbe48deeabd7feb3d75118a7aba10dd40f3e1f6c7aff28"
+   "fbx_sha256": "7463b1c7a56643ff9b916263ca2b91dbbcaa8e8d2375c27f775ca422a4279aed"
   },
   {
    "id": "02",
@@ -201,7 +201,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "638192485012ab338b311a8e286f520ddc9d25343f88d275b2694572747f3333"
+   "fbx_sha256": "f131deb1d57c3c486e88406976ea591d4a89e699eb89eb7ff94290429af49fef"
   },
   {
    "id": "03",
@@ -215,7 +215,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7486854457f02769a4cfa1eaabc38777064d592a8f28f8ca48bc81da325c85d2"
+   "fbx_sha256": "476c62da4ee12815c7b63e99090cdb586adf7b53a69b5b48851b698e04a31668"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7c487f8eb5525172dd93cfd25ce1967c2b8f102312b85bfad44f03d2580bca0e"
+   "fbx_sha256": "d16c6334b26a98f4ceec0a40d27ccbf2d3e690423aa1c475ee90074f27f8b354"
   },
   {
    "id": "05",
@@ -243,7 +243,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "6443be01045a4399b7ffeeec4d6bc8adb1b9b65b333e34d3a52de5cd3545cc38"
+   "fbx_sha256": "dbc012a87128e822e49211f589a67ba7c1bad6b7b9007146f09a4f373deea1ad"
   },
   {
    "id": "06",
@@ -254,10 +254,10 @@
    "matched_once": 14,
    "missing": [],
    "duplicated": {},
-   "max_drift_cm": 0.0,
+   "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fbcb61ee0d944bc44209f4f1f7e0278f90e2973e58b67b342750c772c3182c71"
+   "fbx_sha256": "5dce98ff16c45842bbc43aae9874a528d05be2401bbf57b58506c4794c1e7b75"
   },
   {
    "id": "07",
@@ -271,7 +271,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fdf2b630dd8f2b027d3cf59f367620ffdbbadf7d418b6d79fc8dc6f5b8e01aa9"
+   "fbx_sha256": "af956706414eb5ad85c7dcd3d75fd44ae2ba0b7596b40048ab17b6451207d359"
   },
   {
    "id": "08",
@@ -285,21 +285,21 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "0d971b0822349b7d5b513981cd6b87f179f255429c94f74eed3a8a6314e066fb"
+   "fbx_sha256": "4483eed265625a8e5fd3df3c7f3247baa3d5c3cd5480664e541038ddc13b8899"
   },
   {
    "id": "09",
    "level": "/Game/House/Maps/L_House_09_Fixtures",
    "content": "/Game/House/Fixtures/09_Fixtures",
-   "record_meshes": 86,
+   "record_meshes": 95,
    "orphan_mesh_assets": [],
-   "matched_once": 86,
+   "matched_once": 95,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "c231b916993c0cc4aac8b1c68e7859213b2b1c7075fbffe9beb1b0be8327e300"
+   "fbx_sha256": "73a4102e3373b607454e5059a6dbe7dff50eca63ff06940813da3a9a1fd5d879"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "15dfa8704e1007c1cfc499869b0f2e02fb69a49642cdb68101e6ea6a9141b495"
+   "fbx_sha256": "19da17a0a2116554079bb7e78d80f0627a5925bfcd173db9ae264ec759afc8ea"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "687a3a0737962e37fb8d8ab702b89a6bff3fb85766451e2faef38ba823ec36e8"
+   "fbx_sha256": "cedb576a5abe7b21da85cb6ec275799ea625f93defba57b5c279e196ea876fed"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "961bd758efd12505d00ddfad9d14f976bbc68a58fb0c0e305915d7d9bededd77"
+   "fbx_sha256": "51ac00a8aec27d0d1c195fa3f9c09a9e582736325a37ab7d66e594738409fe14"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "2f44a21d8b4da86d610f27cb21925e5d269bed048176249b338e4fccf7279b3f"
+   "fbx_sha256": "cec9a4e984e5400e4eeb3ea555c55daed6216f006df0ffe83f4bb37e26d31e2b"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b32b6974d5a9ab3d776af9d5e08db112ee5ef4b05513af94f38ca3a1502b6be3"
+   "fbx_sha256": "8bda983afb18d58f0542bad7139440899e2c34ea21a28a7380cff6049e502027"
   }
  ],
  "objects": {
@@ -970,6 +970,126 @@
       -100.0,
       -600.0,
       100.0
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | family room and dining divider",
+    "actor_label": "Tile_base___family_room_and_dining_divider",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___family_room_and_dining_divider.Tile_base___family_room_and_dining_divider"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      339.2,
+      -1504.1,
+      0.762
+     ],
+     [
+      751.8,
+      -1163.3,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | kitchen return",
+    "actor_label": "Tile_base___kitchen_return",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___kitchen_return.Tile_base___kitchen_return"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      445.6,
+      -943.4,
+      0.762
+     ],
+     [
+      457.0,
+      -863.6,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living and dining, left side",
+    "actor_label": "Tile_base___living_and_dining__left_side",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living_and_dining__left_side.Tile_base___living_and_dining__left_side"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      15.2,
+      -1504.1,
+      0.762
+     ],
+     [
+      16.4,
+      -604.1,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living, front and powder room",
+    "actor_label": "Tile_base___living__front_and_powder_room",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living__front_and_powder_room.Tile_base___living__front_and_powder_room"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      125.6,
+      -773.4,
+      0.762
+     ],
+     [
+      356.8,
+      -604.1,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | living, wall stub by the kitchen",
+    "actor_label": "Tile_base___living__wall_stub_by_the_kitchen",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___living__wall_stub_by_the_kitchen.Tile_base___living__wall_stub_by_the_kitchen"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      339.2,
+      -956.2,
+      0.762
+     ],
+     [
+      356.8,
+      -862.4,
+      8.382
      ]
     ],
     "drift_cm": 0.0
@@ -1824,7 +1944,8 @@
      "/Game/House/Architecture/02_UF_Shell/Upper_floor_slab___6_in.Upper_floor_slab___6_in"
     ],
     "materials": [
-     "MI_Concrete_Exposed"
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -2090,7 +2211,8 @@
      "/Game/House/Architecture/03_Roof/Roof_slab___5_in_nominal.Roof_slab___5_in_nominal"
     ],
     "materials": [
-     "MI_Concrete_Exposed"
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -2343,7 +2465,7 @@
      [
       126.797,
       -599.846,
-      238.76
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -2703,7 +2825,7 @@
      [
       340.36,
       -1504.086,
-      238.76
+      243.84
      ]
     ],
     "drift_cm": 0.0001
@@ -2744,12 +2866,12 @@
     ],
     "bounds_cm": [
      [
-      443.586,
+      362.306,
       -621.03,
       91.44
      ],
      [
-      445.414,
+      364.134,
       -613.41,
       112.776
      ]
@@ -2847,7 +2969,7 @@
      [
       452.12,
       -615.086,
-      238.76
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -5508,17 +5630,17 @@
     ],
     "bounds_cm": [
      [
-      289.763,
-      -768.604,
+      346.456,
+      -759.257,
       2.743
      ],
      [
-      352.857,
-      -765.556,
+      349.504,
+      -696.163,
       236.017
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | handle",
@@ -5532,13 +5654,13 @@
     ],
     "bounds_cm": [
      [
-      347.066,
-      -770.89,
+      344.17,
+      -701.954,
       91.44
      ],
      [
-      348.894,
-      -763.27,
+      351.79,
+      -700.126,
       112.776
      ]
     ],
@@ -5556,17 +5678,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       -0.0
      ],
      [
-      289.763,
-      -764.946,
+      350.114,
+      -759.257,
       238.76
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | jamb.001",
@@ -5580,17 +5702,17 @@
     ],
     "bounds_cm": [
      [
-      352.857,
-      -769.214,
+      345.846,
+      -696.163,
       -0.0
      ],
      [
-      355.6,
-      -764.946,
+      350.114,
+      -693.42,
       238.76
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | rail",
@@ -5604,17 +5726,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       -0.0
      ],
      [
-      355.6,
-      -764.946,
+      350.114,
+      -693.42,
       2.743
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | rail.001",
@@ -5628,17 +5750,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       236.017
      ],
      [
-      355.6,
-      -764.946,
-      238.76
+      350.114,
+      -693.42,
+      243.84
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Kitchen sink low return | wall",
@@ -5729,7 +5851,7 @@
       -0.0
      ],
      [
-      287.02,
+      355.6,
       -762.0,
       243.84
      ]
@@ -5991,12 +6113,12 @@
     "bounds_cm": [
      [
       340.36,
-      -934.72,
+      -1016.0,
       259.08
      ],
      [
       355.6,
-      -558.8,
+      -477.52,
       502.92
      ]
     ],
@@ -6043,7 +6165,7 @@
       259.08
      ],
      [
-      279.4,
+      259.08,
       -645.16,
       502.92
      ]
@@ -6813,7 +6935,7 @@
      [
       436.892,
       -1194.286,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -6854,12 +6976,12 @@
     ],
     "bounds_cm": [
      [
-      179.426,
+      113.386,
       -1200.252,
       350.52
      ],
      [
-      181.254,
+      115.214,
       -1192.632,
       371.856
      ]
@@ -6957,7 +7079,7 @@
      [
       187.96,
       -1194.308,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0001
@@ -7101,7 +7223,7 @@
      [
       340.388,
       -1194.286,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0001
@@ -7118,13 +7240,13 @@
     ],
     "bounds_cm": [
      [
-      346.456,
-      -556.057,
+      261.823,
+      -651.764,
       261.823
      ],
      [
-      349.504,
-      -480.263,
+      337.617,
+      -648.716,
       495.097
      ]
     ],
@@ -7142,13 +7264,13 @@
     ],
     "bounds_cm": [
      [
-      344.17,
-      -552.094,
+      265.786,
+      -654.05,
       350.52
      ],
      [
-      351.79,
-      -550.266,
+      267.614,
+      -646.43,
       371.856
      ]
     ],
@@ -7166,13 +7288,13 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -480.263,
+      337.617,
+      -652.374,
       259.08
      ],
      [
-      350.114,
-      -477.52,
+      340.36,
+      -648.106,
       497.84
      ]
     ],
@@ -7190,13 +7312,13 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -558.8,
+      259.08,
+      -652.374,
       259.08
      ],
      [
-      350.114,
-      -556.057,
+      261.823,
+      -648.106,
       497.84
      ]
     ],
@@ -7214,13 +7336,13 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -558.8,
+      259.08,
+      -652.374,
       259.08
      ],
      [
-      350.114,
-      -477.52,
+      340.36,
+      -648.106,
       261.823
      ]
     ],
@@ -7238,14 +7360,14 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -558.8,
+      259.08,
+      -652.374,
       495.097
      ],
      [
-      350.114,
-      -477.52,
-      497.84
+      340.36,
+      -648.106,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -7262,17 +7384,17 @@
     ],
     "bounds_cm": [
      [
-      346.456,
-      -1013.257,
+      261.823,
+      -1012.444,
       261.823
      ],
      [
-      349.504,
-      -937.463,
+      337.617,
+      -1009.396,
       495.097
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Bedroom 3 | handle",
@@ -7286,17 +7408,17 @@
     ],
     "bounds_cm": [
      [
-      344.17,
-      -1009.294,
+      265.786,
+      -1014.73,
       350.52
      ],
      [
-      351.79,
-      -1007.466,
+      267.614,
+      -1007.11,
       371.856
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Bedroom 3 | jamb",
@@ -7310,17 +7432,17 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -937.463,
+      337.617,
+      -1013.054,
       259.08
      ],
      [
-      350.114,
-      -934.72,
+      340.36,
+      -1008.786,
       497.84
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Bedroom 3 | jamb.001",
@@ -7334,17 +7456,17 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -1016.0,
+      259.08,
+      -1013.054,
       259.08
      ],
      [
-      350.114,
-      -1013.257,
+      261.823,
+      -1008.786,
       497.84
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Bedroom 3 | rail",
@@ -7358,13 +7480,13 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -1016.0,
+      259.08,
+      -1013.054,
       259.08
      ],
      [
-      350.114,
-      -934.72,
+      340.36,
+      -1008.786,
       261.823
      ]
     ],
@@ -7382,14 +7504,14 @@
     ],
     "bounds_cm": [
      [
-      345.846,
-      -1016.0,
+      259.08,
+      -1013.054,
       495.097
      ],
      [
-      350.114,
-      -934.72,
-      497.84
+      340.36,
+      -1008.786,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -7412,7 +7534,7 @@
      ],
      [
       453.644,
-      -1112.825,
+      -1102.665,
       495.097
      ]
     ],
@@ -7431,16 +7553,16 @@
     "bounds_cm": [
      [
       448.31,
-      -1184.656,
+      -1108.456,
       350.52
      ],
      [
       455.93,
-      -1182.827,
+      -1106.627,
       371.856
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Laundry | jamb",
@@ -7455,16 +7577,16 @@
     "bounds_cm": [
      [
       449.986,
-      -1112.825,
+      -1102.665,
       259.08
      ],
      [
       454.254,
-      -1110.082,
+      -1099.922,
       497.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Interior door | Laundry | jamb.001",
@@ -7508,11 +7630,11 @@
      ],
      [
       454.254,
-      -1110.082,
+      -1099.922,
       261.823
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Interior door | Laundry | rail.001",
@@ -7532,11 +7654,11 @@
      ],
      [
       454.254,
-      -1110.082,
-      497.84
+      -1099.922,
+      502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Interior door | Master WC | door leaf",
@@ -7677,7 +7799,7 @@
      [
       294.6,
       -292.546,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -7719,12 +7841,12 @@
     "bounds_cm": [
      [
       306.07,
-      -455.574,
+      -389.534,
       350.52
      ],
      [
       313.69,
-      -453.746,
+      -387.706,
       371.856
      ]
     ],
@@ -7821,7 +7943,7 @@
      [
       312.014,
       -381.0,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -7838,12 +7960,12 @@
     ],
     "bounds_cm": [
      [
-      358.343,
+      368.503,
       -471.424,
       261.823
      ],
      [
-      434.137,
+      444.297,
       -468.376,
       495.097
      ]
@@ -7862,12 +7984,12 @@
     ],
     "bounds_cm": [
      [
-      428.346,
+      372.466,
       -473.71,
       350.52
      ],
      [
-      430.174,
+      374.294,
       -466.09,
       371.856
      ]
@@ -7886,12 +8008,12 @@
     ],
     "bounds_cm": [
      [
-      355.6,
+      365.76,
       -472.034,
       259.08
      ],
      [
-      358.343,
+      368.503,
       -467.766,
       497.84
      ]
@@ -7910,12 +8032,12 @@
     ],
     "bounds_cm": [
      [
-      434.137,
+      444.297,
       -472.034,
       259.08
      ],
      [
-      436.88,
+      447.04,
       -467.766,
       497.84
      ]
@@ -7934,12 +8056,12 @@
     ],
     "bounds_cm": [
      [
-      355.6,
+      365.76,
       -472.034,
       259.08
      ],
      [
-      436.88,
+      447.04,
       -467.766,
       261.823
      ]
@@ -7958,14 +8080,14 @@
     ],
     "bounds_cm": [
      [
-      355.6,
+      365.76,
       -472.034,
       495.097
      ],
      [
-      436.88,
+      447.04,
       -467.766,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -7983,16 +8105,16 @@
     "bounds_cm": [
      [
       459.943,
-      -471.424,
+      -478.924,
       261.823
      ],
      [
       535.737,
-      -468.376,
+      -475.876,
       495.097
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Master wardrobe | handle",
@@ -8007,16 +8129,16 @@
     "bounds_cm": [
      [
       529.946,
-      -473.71,
+      -481.21,
       350.52
      ],
      [
       531.774,
-      -466.09,
+      -473.59,
       371.856
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Interior door | Master wardrobe | jamb",
@@ -8031,12 +8153,12 @@
     "bounds_cm": [
      [
       457.2,
-      -472.034,
+      -479.534,
       259.08
      ],
      [
       459.943,
-      -467.766,
+      -475.266,
       497.84
      ]
     ],
@@ -8055,12 +8177,12 @@
     "bounds_cm": [
      [
       535.737,
-      -472.034,
+      -479.534,
       259.08
      ],
      [
       538.48,
-      -467.766,
+      -475.266,
       497.84
      ]
     ],
@@ -8079,12 +8201,12 @@
     "bounds_cm": [
      [
       457.2,
-      -472.034,
+      -479.534,
       259.08
      ],
      [
       538.48,
-      -467.766,
+      -475.266,
       261.823
      ]
     ],
@@ -8103,13 +8225,13 @@
     "bounds_cm": [
      [
       457.2,
-      -472.034,
+      -479.534,
       495.097
      ],
      [
       538.48,
-      -467.766,
-      497.84
+      -475.266,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -8253,7 +8375,7 @@
      [
       454.254,
       -876.198,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0001
@@ -8271,7 +8393,7 @@
     "bounds_cm": [
      [
       447.04,
-      -1110.082,
+      -1099.922,
       259.08
      ],
      [
@@ -8467,7 +8589,7 @@
       259.08
      ],
      [
-      355.6,
+      365.76,
       -462.28,
       502.92
      ]
@@ -8486,7 +8608,7 @@
     ],
     "bounds_cm": [
      [
-      436.88,
+      447.04,
       -477.52,
       259.08
      ],
@@ -9604,7 +9726,55 @@
       24.536
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen backsplash tile | right wall",
+    "actor_label": "Kitchen_backsplash_tile___right_wall",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash_tile___right_wall.Kitchen_backsplash_tile___right_wall"
+    ],
+    "materials": [
+     "MI_Tile_KitchenBacksplash"
+    ],
+    "bounds_cm": [
+     [
+      750.6,
+      -990.6,
+      101.56
+     ],
+     [
+      751.8,
+      -880.0,
+      152.4
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen backsplash tile | sink wall",
+    "actor_label": "Kitchen_backsplash_tile___sink_wall",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_backsplash_tile___sink_wall.Kitchen_backsplash_tile___sink_wall"
+    ],
+    "materials": [
+     "MI_Tile_KitchenBacksplash"
+    ],
+    "bounds_cm": [
+     [
+      457.0,
+      -880.0,
+      101.56
+     ],
+     [
+      751.8,
+      -878.8,
+      152.4
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen backsplash | right wall",
@@ -9625,7 +9795,7 @@
      [
       751.8,
       -880.0,
-      152.4
+      101.56
      ]
     ],
     "drift_cm": 0.0
@@ -9649,7 +9819,7 @@
      [
       751.8,
       -878.8,
-      152.4
+      101.56
      ]
     ],
     "drift_cm": 0.0
@@ -9758,7 +9928,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner.Kitchen_cooktop_v2___burner"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9782,7 +9952,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_001.Kitchen_cooktop_v2___burner_001"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9806,7 +9976,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_002.Kitchen_cooktop_v2___burner_002"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9830,7 +10000,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_003.Kitchen_cooktop_v2___burner_003"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9858,13 +10028,13 @@
     ],
     "bounds_cm": [
      [
-      431.597,
-      -1143.0,
+      434.137,
+      -1104.9,
       -0.0
      ],
      [
-      589.077,
-      -1041.4,
+      586.537,
+      -1043.94,
       86.868
      ]
     ],
@@ -9882,17 +10052,41 @@
     ],
     "bounds_cm": [
      [
-      429.903,
-      -1144.693,
+      431.597,
+      -1143.0,
       86.868
      ],
      [
-      590.77,
-      -1039.707,
+      589.077,
+      -1041.4,
       91.44
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen island | handles",
+    "actor_label": "Kitchen_island___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_island___handles.Kitchen_island___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      466.787,
+      -1043.94,
+      37.85
+     ],
+     [
+      553.887,
+      -1040.74,
+      83.718
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen right base",
@@ -9943,6 +10137,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen right base | handles",
+    "actor_label": "Kitchen_right_base___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_right_base___handles.Kitchen_right_base___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.038,
+      -972.819,
+      81.718
+     ],
+     [
+      688.238,
+      -960.019,
+      82.718
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen sink base",
     "actor_label": "Kitchen_sink_base",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -9964,7 +10182,7 @@
       86.868
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Kitchen sink base stone top",
@@ -9975,7 +10193,7 @@
     ],
     "materials": [
      "MI_Worktop_Stone",
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9992,6 +10210,30 @@
     "drift_cm": 0.0001
    },
    {
+    "name": "Kitchen sink base | handles",
+    "actor_label": "Kitchen_sink_base___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_base___handles.Kitchen_sink_base___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      486.3,
+      -945.438,
+      30.35
+     ],
+     [
+      685.05,
+      -942.238,
+      83.718
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen sink v2 | bowl 1",
     "actor_label": "Kitchen_sink_v2___bowl_1",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -9999,7 +10241,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_1.Kitchen_sink_v2___bowl_1"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10023,7 +10265,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_2.Kitchen_sink_v2___bowl_2"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10088,6 +10330,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen tall cabinet | appliance housing | handles",
+    "actor_label": "Kitchen_tall_cabinet___appliance_housing___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_tall_cabinet___appliance_housing___handles.Kitchen_tall_cabinet___appliance_housing___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.0,
+      -1054.15,
+      39.05
+     ],
+     [
+      688.2,
+      -1003.25,
+      166.75
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen wall cabinet | over refrigerator",
     "actor_label": "Kitchen_wall_cabinet___over_refrigerator",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -10107,6 +10373,30 @@
       751.8,
       -1066.8,
       228.6
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen wall cabinet | over refrigerator | handles",
+    "actor_label": "Kitchen_wall_cabinet___over_refrigerator___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinet___over_refrigerator___handles.Kitchen_wall_cabinet___over_refrigerator___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      685.0,
+      -1121.45,
+      186.05
+     ],
+     [
+      688.2,
+      -1108.65,
+      187.05
      ]
     ],
     "drift_cm": 0.0
@@ -10136,6 +10426,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Kitchen wall cabinets | right wall | handles",
+    "actor_label": "Kitchen_wall_cabinets___right_wall___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___right_wall___handles.Kitchen_wall_cabinets___right_wall___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      718.1,
+      -976.675,
+      155.55
+     ],
+     [
+      721.3,
+      -923.225,
+      156.55
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Kitchen wall cabinets | sink wall",
     "actor_label": "Kitchen_wall_cabinets___sink_wall",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -10155,6 +10469,30 @@
       751.8,
       -878.8,
       228.6
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Kitchen wall cabinets | sink wall | handles",
+    "actor_label": "Kitchen_wall_cabinets___sink_wall___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Kitchen_wall_cabinets___sink_wall___handles.Kitchen_wall_cabinets___sink_wall___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      487.65,
+      -912.5,
+      155.55
+     ],
+     [
+      692.35,
+      -909.3,
+      194.65
      ]
     ],
     "drift_cm": 0.0
@@ -11232,12 +11570,12 @@
       274.32
      ],
      [
-      271.069,
+      250.749,
       -626.127,
       276.454
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Wardrobe shelf.007",
@@ -11256,12 +11594,12 @@
       441.96
      ],
      [
-      271.069,
+      250.749,
       -626.127,
       444.094
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Wardrobe shelf.008",
@@ -11280,12 +11618,12 @@
       472.44
      ],
      [
-      271.069,
+      250.749,
       -626.127,
       474.574
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Wardrobe shelf.009",
@@ -14572,16 +14910,16 @@
     "bounds_cm": [
      [
       355.6,
-      -934.72,
+      -1004.9,
       375.23
      ],
      [
       356.8,
-      -927.72,
+      -997.9,
       386.73
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "E1-096 | switch | Bathroom (15)",
@@ -15523,6 +15861,6 @@
    }
   ]
  },
- "level_actor_count": 654,
- "mesh_actor_count": 630
+ "level_actor_count": 715,
+ "mesh_actor_count": 682
 }

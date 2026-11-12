@@ -5,19 +5,57 @@ the house's materials are organised, what each setting means, which values are p
 a room without breaking the update loop. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering),
 D013 (storage), D014 (free/CC0 only), D021 (level layout), D023 (this system).
 
-**Everything here is `proposed`** until the owner approves a look (S11, LOOK-001). Tile sizes stay proposed until
-the products are named (FIN-001, RFI-008, RFI-009).
+**The S11 reference area's look is approved** (LOOK-001, D034, 2026-11-11). The 10 instances judged there are
+`approved`; the other 8 stay `proposed` until a room that shows them is approved. Approval is of the look, not of a
+product: tile sizes and products stay open until they are named (FIN-001, RFI-008, RFI-009).
+
+## The approved look (S11, LOOK-001, D034)
+
+The living, dining, kitchen and family room are the template for S12–S16. Start every room from these values, and
+add a room variant only where a room really differs (How to dress a room, below).
+
+| Part | Approved treatment | Data |
+| --- | --- | --- |
+| Walls and ceilings | white matte paint over smooth plaster | `MI_Plaster_WarmWhite` |
+| Floor | 60 × 60 cm light limestone-look ceramic tile, 3 mm joints; a 3" tile base along the walls (F-29) | `MI_FloorTile_Ceramic` |
+| Worktops | honed white marble look (product open, RFI-009), also the 4" backsplash band | `MI_Worktop_Stone` |
+| Backsplash | glazed 30 × 7.5 cm linear tile, set out from the band and the sink | `MI_Tile_KitchenBacksplash` |
+| Joinery | satin pale oak doors, drawers and panels | `MI_Wood_PaleOak` |
+| Frames and glass | dark bronze aluminium, clear glass | `MI_Aluminium_DarkBronze`, `MI_Glass_Clear` |
+| Metals | polished chrome faucet; satin stainless sinks and burners; brushed stainless handles | `MI_Metal_Chrome`, `MI_Metal_Chrome_Kitchen`, `MI_Metal_CabinetHardware` |
+| Light | sun and sky, fixed exposure EV100 11, the E-1 ceiling lights (off in the `day` look) | [LIGHTING.md](LIGHTING.md), D030 |
+| Furniture | `staging` pieces in their own sub-level, checked CC0 models or built pieces | Staging (below), D025, D028, D032 |
+| Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
+
+Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
+`MI_Metal_ApplianceDark`, `MI_Metal_BrushedChrome`, `MI_Porcelain_White`, `MI_Water_Still`.
+
+**Noted at the approval, for later rooms and sessions** (checklist results in the
+[step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
+
+| Note | Where it goes |
+| --- | --- |
+| The ceiling plaster's bump reads grainy, like stipple, up close | try a finer or weaker bump when the next room is dressed |
+| Worktop and table edges are square, with no rounding | DETAIL-001 (geometry, in Blender) |
+| The refrigerator and the cooktop are plain placeholder shapes | S16 appliances (D017) |
+| Reflections in the rear glass doors are coarse and stepped up close; contact shadows under small furniture are faint | software Lumen's limits (D008); S14 tunes the walkthrough |
+| The outside is a flat placeholder ground to the horizon | S15, the site |
+
+Each later room's look approval runs the same checklist ([phase 3](build-plan/phase-3-realism.md)) on fresh pictures.
 
 ## The pieces
 
 | Piece | Where | Made by |
 | --- | --- | --- |
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
-| House instances (15, one per Blender material) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| House instances (17, one per Blender material), room variants (1) and staging instances (2) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
-| Textures | `/Game/House/Textures/PolyHaven/<asset>` | imported by `lookdev_build.py` from the checked downloads |
+| Textures | `/Game/House/Textures/PolyHaven/<asset>`, `/Game/House/Textures/ambientCG/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
 | Materials on the house | an override on each imported actor's material slot | `scripts/unreal/lookdev_assign.py` |
+
+Light and exposure are not part of this system: since S11 step 5 they have their own data, script and rulebook,
+[LIGHTING.md](LIGHTING.md). Judge materials in `L_House` under that light (EV 11, D030).
 
 **The JSON files are the source of truth.** Change a value in `materials.json`, then run `lookdev_build.py`: it
 clears every instance and sets it again from the file. A value changed by hand in the editor is lost at the next
@@ -27,7 +65,7 @@ build. Experiment by hand, then copy the value you like into the file.
 
 - Master materials: `M_Arch_<Family>`. Instances: `MI_<Surface>_<Variant>`, for example `MI_Plaster_WarmWhite`.
   Look-dev helpers: `MI_LookDev_<Name>`, `M_LookDev_<Name>`.
-- Textures: `T_<poly haven id>_<BaseColor | Normal | ARM | HDRI>`.
+- Textures: `T_<source's asset id>_<BaseColor | Normal | ARM | HDRI>`, for example `T_oak_veneer_01_ARM`, `T_Marble021_Normal`.
 - A room-specific variant is a child instance of the house instance: `MI_FloorTile_Ceramic_PrimaryBath`. Give it only
   the values that differ; it inherits the rest.
 - Actors placed by look-dev scripts carry a label prefix (`LookDev `), so a re-run can find and replace them.
@@ -58,7 +96,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | Setting | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | `UVToMetres` | 1 | 0.01–100 | metres per UV unit. House meshes have 1 UV unit = 1 m (S07a world box projection), so leave it at 1 there. On an engine shape scaled by S, use S |
-| `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs |
+| `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs. The normal map's directions still follow the mesh's own UVs, so keep `NormalStrength` low with it and check vertical faces |
 | `TextureScale_m` | 2 | 0.1–10 | real size of one texture repeat. A texture set fills in its own size (`covers_m`) |
 | `GrainRotate90` (wood) | 0 | 0 or 1 | 1 turns the grain from V (vertical on doors) to U |
 
@@ -68,6 +106,8 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | --- | --- | --- | --- |
 | `BaseColor` | 0.5 grey | 0.02–0.9 for non-metals | charcoal 0.04, concrete 0.25–0.35, white paint 0.75–0.85, fresh snow 0.9 |
 | `BaseTint` | white | — | multiplies a photo texture. The build sets it to the target colour divided by the texture's average |
+| `TextureContrast` | 1 | 0–2 | the photo's colour figure (grain, veining) around its average: 1 as photographed, 0.5 half as strong. The average stays put, so `BaseTint` still lands it on the target |
+| `TextureMean` | 0.5 grey | — | the photo's linear average; the build sets it from the texture set's `linear_mean`. Leave it |
 | `Roughness` | 0.6 | 0.02–1 | polished stone or chrome 0.02–0.1, glazed tile 0.2–0.4, satin paint or lacquer 0.4–0.6, matte paint 0.85–0.95 |
 | `RoughnessContrast` / `ARMRoughnessMean` | 1 / 0.5 | 0–3 / 0–1 | with an ARM texture, roughness = `Roughness` + (texture − mean) × contrast |
 | `AOStrength` | 1 | 0–1 | how much of the texture's baked occlusion shows; Lumen adds its own, so 0.5 is often enough |
@@ -83,7 +123,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `TileGrid` (switch) | off | — | draws a tile grid over the colour (Opaque only) |
 | `TileSizeU_cm`, `TileSizeV_cm` | 60, 60 | 1–300 | tile size. U is horizontal on walls and X on floors |
 | `GroutWidth_mm` | 3 | 0–15 | joint width |
-| `TileOffsetU_cm`, `TileOffsetV_cm` | 0 | ±300 | setting-out: moves the joints, for example to start a full tile at a doorway |
+| `TileOffsetU_cm`, `TileOffsetV_cm` | 0 | ±300 | setting-out: moves the joints, for example to start a full tile at a doorway. In UV mode (`WorldAligned` 0) on box-projected walls, U is the world x or y and V the height z, in metres, but Unreal's import turns V into 1 − V: a vertical joint falls at x (or y) cm when `TileOffsetU_cm` = x minus a whole number of tiles, and a horizontal joint at height z cm when `TileOffsetV_cm` = 100 − z minus a whole number of tiles. S11's backsplash shows both |
 | `TileTintVariation` | 0.03 | 0–0.2 | per-tile brightness spread, as in a real batch |
 | `GroutColor`, `GroutRoughness` | warm grey, 0.9 | — | |
 
@@ -98,25 +138,41 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 
 `scripts/test_lookdev_data.py` checks every instance against these ranges in CI.
 
-## The instances (all `proposed`)
+## The instances (`approved` or `proposed`: D034, above)
 
 | Instance | Blender material | Look | Main values |
 | --- | --- | --- | --- |
-| `MI_Plaster_WarmWhite` | Warm white plaster | white matte paint over smooth plaster (A-6) | Poly Haven Painted Plaster Wall, colour 0.78/0.76/0.72, roughness 0.9 |
+| `MI_Plaster_WarmWhite` | Warm white plaster | white matte paint over smooth plaster (A-6) | flat colour 0.78/0.76/0.72 (S11 step 3: the photo's stains read as black specks), with Poly Haven Painted Plaster Wall's bumps and roughness; roughness 0.9 |
 | `MI_Concrete_Exposed` | Concrete | exposed concrete (A-3) | Concrete Wall 008, 0.30/0.29/0.27, roughness 0.8 |
 | `MI_FacadeTile_Proposed` | Facade tile – provisional finish | 30 × 60 cm tile, long side horizontal (owner's proposed default, RFI-008) | warm grey 0.42/0.39/0.35, roughness 0.45 |
 | `MI_Roof_Waterproofing` | Roof waterproofing | light elastomeric coating | 0.62 grey, roughness 0.85 |
 | `MI_Ground_Illustrative` | Neutral display ground | illustrative ground (D012); not used until S15 | 0.22, roughness 0.95 |
 | `MI_FloorTile_Ceramic` | Light limestone floor | 60 × 60 cm ceramic tile (owner's proposed default, RFI-009) | 0.60/0.56/0.50, roughness 0.35, 3 mm joints |
-| `MI_Worktop_Stone` | Pale stone worktop | honed pale stone (RFI-009) | 0.70, roughness 0.22 |
-| `MI_Wood_PaleOak` | Interior pale oak | satin pale oak | Oak Veneer 01, 0.52/0.37/0.21, roughness 0.5 |
+| `MI_Worktop_Stone` | Pale stone worktop | honed white marble (the owner's pick in S11 step 3; product RFI-009); also the backsplash's 4" band and the vanity and laundry tops | ambientCG Marble 021, toned to 0.80/0.79/0.77, roughness 0.22, normal 0.3, mapped from world position (`WorldAligned` 1) |
+| `MI_Tile_KitchenBacksplash` | Kitchen backsplash tile | glazed linear tile above the band (A-5; RFI-009). Added in S11 step 2 (D026); set out in step 3: a full course on the band, a joint on the sink's centre line | 0.72/0.70/0.66, roughness 0.12, 30 × 7.5 cm, 2 mm joints, offsets U 2.52 / V −1.56 cm, tint spread 0.03 |
+| `MI_Wood_PaleOak` | Interior pale oak | satin pale oak | Oak Veneer 01, 0.52/0.37/0.21, roughness 0.5; S11 step 3: figure halved (`TextureContrast` 0.5), normal 0.45 |
 | `MI_Aluminium_DarkBronze` | Dark bronze aluminum | bronze-painted aluminium frames (A-6) | Metallic 0, 0.045/0.032/0.022, roughness 0.4 |
 | `MI_Metal_Chrome` | Fixture \| Chrome | polished chrome | Metallic 1, 0.55, roughness 0.05 |
 | `MI_Metal_ApplianceDark` | Appliance dark metal | dark painted appliance metal (staging, D017) | Metallic 0, 0.05, roughness 0.4 |
 | `MI_Metal_BrushedChrome` | Tour \| Brushed chrome | brushed chrome | Metallic 1, roughness 0.25 |
+| `MI_Metal_CabinetHardware` | Cabinet hardware | the kitchen's bar handles and pulls. Added in S11 step 2 (D026): brushed stainless as a stand-in for step 3 | Metallic 1, 0.56/0.57/0.58, roughness 0.3 |
 | `MI_Porcelain_White` | White porcelain | glazed vitreous china | 0.80, roughness 0.06 |
 | `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
 | `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
+
+Room variants (child instances with no Blender material; `object_overrides` in `materials.json` says where they go):
+
+| Variant | Parent | Where | Look |
+| --- | --- | --- | --- |
+| `MI_Metal_Chrome_Kitchen` | `MI_Metal_Chrome` | the chrome slots of the kitchen's two sink bowls, the stone top's sink lining and the four cooktop burners (S11 step 3) | satin stainless steel, 0.56/0.57/0.58, roughness 0.35; the faucet stays polished chrome |
+
+Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
+
+| Instance | Look | Main values |
+| --- | --- | --- |
+| `MI_Staging_Linen` | the built sofa's light woven upholstery | Poly Haven Cotton Jersey, 0.60/0.57/0.52, roughness 0.85 |
+| `MI_Staging_Jute` | the built rug's flat-woven jute | Poly Haven Hessian 380, 0.40/0.30/0.18, roughness 0.9 |
+| `MI_Staging_Screen` | the built TV's screen, switched off (family room, STAGE-001) | near-black 0.02, Metallic 0, roughness 0.06 |
 
 The reasons for each value are in `materials.json` (`why`).
 
@@ -124,16 +180,26 @@ The reasons for each value are in `materials.json` (`why`).
 
 - **Only registered, checked files.** Every texture needs a row in [ASSET_SOURCES.md](ASSET_SOURCES.md) and a pass
   through [TOOLING_SECURITY.md](TOOLING_SECURITY.md) before use, and the owner's approval for the download.
-  `lookdev_build.py` refuses any file whose SHA-256 is not in the download record
-  (`evidence/lookdev/2026-11-03-s10-texture-downloads.json`).
+  `lookdev_build.py` refuses any file whose SHA-256 is not in its set's download record
+  (`evidence/lookdev/2026-11-03-s10-texture-downloads.json` for the S10 Poly Haven sets,
+  `…/2026-11-09-s11-texture-downloads.json` for the ambientCG stone). A source that publishes no checksums (ambientCG)
+  is checked by its stated download size instead, and the SHA-256s are recorded on arrival (trust on first use: they
+  prove the files have not changed since, not where they came from).
+- **Archives:** take only the image maps out of a downloaded zip. Never open a `.blend` from one (it can carry Python).
 - **Size:** 2K by default on this 16 GB Mac. Go to 4K only for a surface seen close up in a shot, and record it.
 - **Maps:** colour (sRGB), normal (DirectX, as Poly Haven's `nor_dx`; never flip green), ARM (linear; R = ambient
   occlusion, G = roughness, B = metallic).
 - **Not in Git** (D013): the downloads stay in `~/Tools/quarantine/<date>-<source>/`; the imported copies travel in
   the Unreal archives.
-- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (Poly Haven's stated real size),
-  its `linear_mean` and its `arm_roughness_mean`. Measure those two on a 256 px copy (linear = sRGB decoded); the S10
-  session record shows how.
+- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (the source's stated real size, or
+  a judged one, said so in `why`), its `linear_mean` and, with an ARM map, its `arm_roughness_mean`. Measure those on a
+  256 px copy (linear = sRGB decoded); the S10 session record shows how. A set from another source or download names
+  its own `source_folder`, `evidence` and `unreal_folder`. A set may leave out a map; an instance must not switch on a
+  map its set lacks (`test_lookdev_data.py` checks).
+
+## Ground-floor tile rendering
+
+On the imported group 01 ground-floor finish component, the look-dev pass sets `disallow_nanite`. The tile uses its fallback mesh while the slab and the rest of the house keep their existing settings. Two fixed-camera comparisons reproduced a mottled concrete-like band with the original tile setting. Switching only the tile to fallback cleared both views. `lookdev_assign.py --apply` sets the component flag, `--check` verifies it, and `--remove` clears it along with the look-dev materials. Reapply and check after a group 01 reimport. [S11 measurements and pictures](sessions/2026-11-06-codex-s11-floor.md)
 
 ## How to dress a room
 
@@ -141,15 +207,35 @@ The reasons for each value are in `materials.json` (`why`).
    the chrome ball.
 2. If only that room differs, make a child instance (`MI_<Surface>_<Variant>_<Room>`) in `materials.json`'s `instances`
    list, with `parent` set to the house instance and **no** `blender` name (a `blender` name means "the house instance
-   for that material"). Then point
-   that room's actors at it. Extend `lookdev_assign.py` with a per-object override list rather than hand-assigning,
-   so a re-run keeps it.
+   for that material"). Then list the objects in `object_overrides` (the variant, the group, the Blender material
+   whose slots it takes, the object names from the group's export record) rather than hand-assigning, so a re-run of
+   `lookdev_assign.py` keeps it. `test_lookdev_data.py` checks every name against the export records, and
+   `lookdev_assign.py` stops before any change if an override matches no slot.
 3. Never move, scale or edit an imported actor or mesh. Geometry changes go to Blender through
    [UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md).
 4. After every reimport, run `lookdev_assign.py --apply`, then `--check`. A Blender rename brings a new actor
    without its override.
 5. Run `verify_house.py`: materials must not move geometry.
-6. Label what you show: finishes `proposed` until approved, furniture `staging`.
+6. Label what you show: finishes `proposed` until the owner approves them (then `approved`, D034), furniture
+   `staging`.
+
+## Staging (S11, D025, D028)
+
+Furniture and decor are `staging`, not architecture: they live only in Unreal, in the sub-level
+`/Game/House/Maps/L_House_Staging`, with their assets under `/Game/House/Staging`, and never in the Blender master.
+
+- **The list and the places** are in [unreal/staging/staging.json](../unreal/staging/staging.json): each piece's model,
+  room, position in house metres (floor tile top z 0.00762) and the direction its front faces in plan.
+- **Models** come from two routes (D028): checked Poly Haven CC0 downloads (ASSET_SOURCES.md), and plain pieces built
+  by `scripts/staging_pieces.py` + `scripts/staging_build.py` (run `python3 scripts/run_staging_build.py`) into
+  `exports/staging/s11/*.glb` where no suitable CC0 model exists. Every staging model's front is local -Y in house
+  terms, +Y in Unreal.
+- **Placing:** `py "<repo>/scripts/unreal/staging_place.py"` with L_House open. It checks every file against its
+  record, imports each model as one combined mesh (checking its size), and replaces the actors it placed before;
+  `--remove` takes them away. Afterwards `verify_house.py` needs `--allow "Staging"`.
+- **Checks:** `scripts/test_staging.py` keeps every piece on the floor or its support and clear of the house's walls,
+  cabinets, fixtures, devices and door swings, and of each other (the rug lies under furniture).
+- Collision and Nanite follow Interchange's defaults; they are not tuned for the walkthrough yet.
 
 ## Checking scale and response (`L_LookDev`)
 
@@ -157,7 +243,8 @@ The reasons for each value are in `materials.json` (`why`).
   every 60 cm from the centre, so the 1 m cube, standing from x 0 to 100 cm, has one edge on a joint and spans 1⅔
   tiles. A top view must show that.
 - The sample wall holds one 1 m engine cube per house instance. Engine cubes have UVs 0–1 per face, the same
-  1 UV unit = 1 m as the house.
+  1 UV unit = 1 m as the house. S11 step 2 added a fourth row (`views.json`), room for 20; `L_LookDev` shows the two
+  new instances once `lookdev_level.py` runs again.
 - The sky is the approved HDRI: a sky light uses it, and a large unlit sphere shows it. The exposure is manual, so
   compare materials under the same light. Change it in `views.json` (`exposure.bias`).
 
@@ -191,5 +278,6 @@ To measure, run `py "<repo>/scripts/unreal/lookdev_fps.py" --setup` once per edi
 ## Open questions carried forward
 
 - The imported normals' warnings (IMPORT-002) need a look in the Normals view with real materials.
-- Tile setting-out (where the first full tile starts) is S11's call, room by room.
+- Tile setting-out (where the first full tile starts): the kitchen backsplash is set out (S11 step 3); the floors and the
+  other rooms follow room by room.
 - The concrete in the carport may need its own polished instance (A-6) in S13.

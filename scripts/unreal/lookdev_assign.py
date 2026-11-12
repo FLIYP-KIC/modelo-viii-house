@@ -8,7 +8,10 @@ Run inside the Unreal Editor with L_House open (Output Log, Cmd box):
 The instance for a slot comes from its Blender material: the mesh's material slot name (Interchange names slots after
 the Blender materials), else the name of the mesh asset's own material there, compared without case or punctuation
 with the "blender" names in unreal/lookdev/materials.json. Each match must be one of the materials the group's export
-record lists for that object, so a wrong match cannot pass silently.
+record lists for that object, so a wrong match cannot pass silently. The file's object_overrides then put a room
+variant (a child instance with no "blender" name, LOOKDEV.md) on the slots of one Blender material on named objects,
+for example satin steel on the kitchen's sink bowls; an override that matches no slot stops --apply and --check
+before any change, while --remove still takes off every room variant it finds.
 
 Why actor overrides: S09 proved that a material set on an imported actor survives import_house.py --reimport (each
 group's sub-level opened on its own, D021). The imported materials (44 per-group copies of 14 Blender materials) are
@@ -17,7 +20,8 @@ left untouched for comparison. A reimport that adds or renames an object brings 
 
 Before applying it looks for overrides it did not set (another material than the import's or an instance's) and
 stops, listing them, unless --force is given: those would otherwise be replaced, and --remove would not restore them.
-Only the record's objects are touched; the 1 m scale cube (SCALE_REF_1m_cube, the engine's grid material) is left as
+The same apply/check/remove cycle manages the group 01 ground floor finish's component-level Nanite fallback
+(S11 floor comparison). Only the record's objects are touched; the 1 m scale cube (SCALE_REF_1m_cube, the engine's grid material) is left as
 the only expected slot without an instance. Applying and removing save only the sub-levels they changed, without a
 revision-control checkout (IMPORT-001), plus any look-dev instance left unsaved because Unreal switched on its
 Nanite usage flag when it was first used on a Nanite mesh. Writes work/lookdev-assign-<mode>-<UTC>.json.
@@ -33,6 +37,7 @@ import sys
 
 import unreal
 
+FLOOR_SUBLEVEL = "/Game/House/Maps/L_House_01_GF_Shell"
 EXPECTED_WITHOUT_INSTANCE = {"SCALE_REF_1m_cube"}
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 
@@ -62,6 +67,34 @@ def instance_table(data):
     return table
 
 
+def override_table(data, group_ids, need_assets):
+    """{(group id, object name, key(blender material)): room variant asset path} from object_overrides, for the
+    selected groups. Each override must name a room variant (an instance row without a "blender" name) whose parent
+    is the house instance of the overridden Blender material. need_assets: the variants must exist (not for --remove,
+    which must still clear them when the file and the project disagree)."""
+    folder = data["folders"]["instances"]
+    variants = {r["name"]: r for r in data["instances"] if not r.get("blender")}
+    house = {key(r["blender"]): r["name"] for r in data["instances"] if r.get("blender")}
+    table = {}
+    for row in data.get("object_overrides", []):
+        if row["instance"] not in variants:
+            raise RuntimeError(f"object_overrides: {row['instance']} is not a room variant in materials.json")
+        if variants[row["instance"]]["parent"] != house.get(key(row["blender"])):
+            raise RuntimeError(f"object_overrides: {row['instance']} is not a child of the house instance for "
+                               f"'{row['blender']}'; it would land on the wrong material's slots")
+        if row["group"] not in group_ids:
+            continue
+        path = f"{folder}/{row['instance']}.{row['instance']}"
+        if need_assets and not unreal.EditorAssetLibrary.does_asset_exist(path):
+            raise RuntimeError(f"{path} does not exist; run lookdev_build.py first")
+        for name in row["objects"]:
+            slot = (row["group"], name, key(row["blender"]))
+            if slot in table:
+                raise RuntimeError(f"object_overrides: {row['group']} {name} ({row['blender']}) is listed twice")
+            table[slot] = path
+    return table
+
+
 def slot_material_key(component, index):
     """The slot's Blender material, as a key: from the slot name, else from the mesh's own material there."""
     names = component.get_material_slot_names()
@@ -71,12 +104,13 @@ def slot_material_key(component, index):
     return key(own.get_name()) if own else ""
 
 
-def plan(groups, table):
-    """Rows of (group id, object name, actor, component, slot index, wanted instance path or None, reason)."""
+def plan(groups, table, overrides):
+    """Rows of (group id, object name, actor, component, slot index, wanted instance path or None, reason), the
+    problems found, and the override keys that matched a slot."""
     by_key = {}
     for actor in actors_sub.get_all_level_actors():
         by_key.setdefault(key(actor.get_actor_label()), []).append(actor)
-    rows, problems = [], []
+    rows, problems, used = [], [], set()
     for group in groups:
         for obj in (o for o in group["record"]["objects"] if o["type"] == "MESH"):
             found = by_key.get(key(obj["name"]), [])
@@ -89,11 +123,16 @@ def plan(groups, table):
                     continue
                 for index in range(component.get_num_materials()):
                     slot = slot_material_key(component, index)
-                    wanted = table.get(slot) if slot in allowed else None
+                    override = (group["id"], obj["name"], slot)
+                    wanted = None
+                    if slot in allowed:
+                        wanted = overrides.get(override) or table.get(slot)
+                        if override in overrides:
+                            used.add(override)
                     reason = None if wanted else ("expected: scale reference" if obj["name"] in EXPECTED_WITHOUT_INSTANCE
                                                   else f"slot '{slot}' not in the record's {sorted(allowed)} or without an instance")
                     rows.append((group["id"], obj["name"], found[0], component, index, wanted, reason))
-    return rows, problems
+    return rows, problems, used
 
 
 def current(component, index):
@@ -101,10 +140,10 @@ def current(component, index):
     return material.get_path_name() if material else None
 
 
-def foreign_overrides(rows, table):
+def foreign_overrides(rows, ours):
     """Slots whose material is neither the mesh's own (imported) material nor one of these instances: an override
     someone set by hand or another script. --apply would replace it and --remove would not bring it back."""
-    ours, found = set(table.values()), []
+    found = []
     for group_id, name, _, component, index, _, _ in rows:
         own = component.static_mesh.get_material(index)
         now = current(component, index)
@@ -113,8 +152,33 @@ def foreign_overrides(rows, table):
     return found
 
 
-def run(mode, rows, table):
-    ours = set(table.values())
+def floor_component(rows, common):
+    """Resolve the one S11 presentation override before changing any materials or level packages."""
+    targets = {(actor, component) for group, name, actor, component, *_ in rows
+               if group == "01" and name == "Ground floor finish"}
+    if len(targets) != 1:
+        raise RuntimeError(f"expected one group 01 floor finish component, found {len(targets)}")
+    actor, component = targets.pop()
+    if (common.package_name(actor) != FLOOR_SUBLEVEL
+            or component.static_mesh.get_path_name() !=
+            "/Game/House/Architecture/01_GF_Shell/Ground_floor_finish.Ground_floor_finish"):
+        raise RuntimeError("unexpected floor finish asset or sub-level")
+    return actor, component
+
+
+def floor_override(mode, actor, component):
+    before = bool(component.disallow_nanite)
+    wanted = mode != "remove"
+    if mode != "check" and before != wanted:
+        actor.modify()
+        component.modify()
+        component.set_editor_property("disallow_nanite", wanted)
+    actual = bool(component.disallow_nanite)
+    return {"actor": actor.get_path_name(), "before": before, "actual": actual, "expected": wanted,
+            "changed": before != actual, "passed": actual == wanted}
+
+
+def run(mode, rows, ours):
     changed, mismatched = [], []
     for group_id, name, actor, component, index, wanted, _ in rows:
         now = current(component, index)
@@ -153,15 +217,33 @@ def main():
         common.refuse_unsaved_levels()
     data = json.loads(common.repo_path(args.materials, ".json", "unreal").read_text(encoding="utf-8"))
     table = instance_table(data)
-    rows, problems = plan(groups, table)
+    overrides = override_table(data, {g["id"] for g in groups}, need_assets=selected != "remove")
+    # Every room variant in the file counts as ours, used or not, so one left on a slot after its override was
+    # dropped is still taken off by --remove and replaced by --apply instead of blocking it as someone else's.
+    instances = data["folders"]["instances"]
+    ours = set(table.values()) | {f"{instances}/{r['name']}.{r['name']}" for r in data["instances"] if not r.get("blender")}
+    rows, problems, used = plan(groups, table, overrides)
     if problems:
         raise RuntimeError(f"actors not matched once: {problems[:10]} ({len(problems)} in all); run verify_house.py")
-    foreign = foreign_overrides(rows, table)
+    unused = sorted(set(overrides) - used)
+    if unused and selected != "remove":  # --remove clears every variant it finds, matched or not
+        raise RuntimeError(f"object_overrides that match no slot (renamed object or material?): {unused[:10]}; "
+                           "nothing was changed. Fix unreal/lookdev/materials.json")
+    foreign = foreign_overrides(rows, ours)
     if foreign and selected == "apply" and not args.force:
         raise RuntimeError(f"{len(foreign)} slots already carry another override, for example {foreign[:3]}; "
                            "nothing was changed. Rerun with --force to replace them")
-    changed, mismatched = run(selected, rows, table)
-    if changed:
+    # Find the floor component before anything changes, but change it only after the materials went through, so a
+    # failure in run() cannot leave the flag flipped in an unsaved sub-level.
+    floor_target = floor_component(rows, common) if any(g["level"] == FLOOR_SUBLEVEL for g in groups) else None
+    changed, mismatched = run(selected, rows, ours)
+    try:
+        floor = floor_override(selected, *floor_target) if floor_target else None
+    except Exception:  # keep the material changes consistent on disk, then stop
+        if changed:
+            common.save_packages(unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages())
+        raise
+    if changed or (floor and floor["changed"]):
         common.save_packages(unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages())
     # The first use of an instance on a Nanite mesh switches on its Nanite usage flag, which marks the instance as
     # unsaved (S10: 13 of the 15). Save those material packages too, and only those.
@@ -172,15 +254,21 @@ def main():
     without = [{"group": g, "object": n, "slot": i, "reason": r} for g, n, _, _, i, w, r in rows if not w]
     unexpected = [row for row in without if row["object"] not in EXPECTED_WITHOUT_INSTANCE]
     report = {"run_at_utc": common.now_utc(), "mode": selected, "groups_file": args.groups, "materials_file": args.materials,
-              "slots": len(rows), "slots_with_an_instance": len(rows) - len(without),
+              "ground_floor_fallback": floor, "slots": len(rows), "slots_with_an_instance": len(rows) - len(without),
               "per_instance": dict(Counter(w.rsplit(".", 1)[-1] for *_, w, _ in rows if w)),
               "per_group": dict(Counter(g for g, *_ in rows)),
               "without_instance": without, "other_overrides_found": foreign, "changed": len(changed),
               "material_packages_saved" if selected != "check" else "material_packages_unsaved": sorted(p.get_name() for p in dirty_materials), "changed_slots": changed[:50], "mismatched": mismatched}
-    report["status"] = "failed" if unexpected or (selected == "check" and mismatched) else "passed"
+    floor_failed = floor is not None and not floor["passed"]
+    report["status"] = "failed" if unexpected or floor_failed or (selected == "check" and mismatched) else "passed"
+    floor_result = floor["actual"] if floor else "NOT CHECKED (no group in the ground-floor sub-level)"
+    if floor is None:
+        report["ground_floor_fallback"] = {"checked": False, "reason": f"no group in {FLOOR_SUBLEVEL}"}
+        unreal.log_warning("lookdev_assign: the ground floor's Nanite fallback was not checked: no group in "
+                           f"{args.groups} uses {FLOOR_SUBLEVEL}")
     output = common.write_report("lookdev-assign", selected, report)
     unreal.log(f"lookdev_assign ({selected}): {report['status']}; {report['slots_with_an_instance']}/{len(rows)} slots have an "
-               f"instance, {len(changed)} changed, {len(mismatched)} mismatched; report {output}")
+               f"instance, {len(changed)} changed, {len(mismatched)} mismatched; floor fallback {floor_result}; report {output}")
 
 
 main()

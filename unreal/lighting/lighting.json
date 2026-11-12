@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "purpose": "Plan S11 step 5: the light and exposure of the living/kitchen reference area (LOOK-001), placed by scripts/unreal/lighting_place.py into its own sub-level of L_House. Maths in scripts/lighting_math.py; checked offline by scripts/test_lighting.py. Unreal centimetres, house metres where marked _m.",
+ "status": "approved",
+ "notes": [
+  "Approved by the owner with the S11 reference area's look on 2026-11-11 (LOOK-001, D034); the light itself since D030. The site, the house's orientation and the fixture products stay assumptions (D029, RFI-007).",
+  "Sun position from the site, the date and the time (NOAA equations); the house's orientation on its lot is an assumption (site.plan_y_bearing_why).",
+  "Physically based units: the sun in lux, the fixtures in lumens, exposure in EV100 like a camera. Fixture type, output and colour are assumptions: the E-sheets give positions only (RFI-007).",
+  "The template's sun, sky light and height fog in L_House are switched off, not deleted (template_actors); --remove switches them back on."
+ ],
+ "sublevel": "/Game/House/Maps/L_House_Lighting",
+ "label_prefix": "Lighting ",
+ "outliner_folder": "Lighting",
+ "content": "/Game/House/Lighting",
+ "export_record": "exports/house-v3.1/12-lighting/export-record.json",
+ "site": {
+  "name": "Urbanización Hacienda Isabel, Santa Isabel, Puerto Rico",
+  "latitude_deg": 18.034,
+  "longitude_deg": -66.368,
+  "status": "owner supplied, 2026-11-09: the neighbourhood (a map pin), not the lot; rounded to 0.001 degree (about 100 m), which moves the sun by under 0.01 degree",
+  "plan_y_bearing_deg": 6.0,
+  "plan_y_bearing_why": "Assumed. The subdivision's streets run east-west, turned about 6 degrees clockwise (satellite view, 2026-11-09, +/- 2 degrees), and its houses face the streets, so a house faces about 186 (south) or 6 (north). This assumes a house on the north side of its street: front to the south, rear (+Y) toward 6 degrees, the living and dining side windows toward 276 (west). A house across the street would have 186 here. The lot is not known (SITE-001)."
+ },
+ "sun": {
+  "illuminance_lux": 128000,
+  "illuminance_why": "Sunlight outside the atmosphere (solar constant about 1361 W/m2 at about 94 lm/W). Unreal's sky atmosphere dims it toward the ground (about 90,000 lux direct at 38 degrees elevation on a clear day).",
+  "source_angle_deg": 0.5357,
+  "atmosphere_sun_light_index": 0,
+  "location_cm": [383, -800, 1200]
+ },
+ "sky_light": {
+  "intensity": 1.0,
+  "real_time_capture": true,
+  "lower_hemisphere_is_black": false,
+  "why": "Captures the template's sky atmosphere and clouds as they are lit by the sun, so sky and sun stay in proportion. The lower half is the sky's own plain ground, a stand-in for ground bounce until the site exists (S15).",
+  "location_cm": [383, -800, 1100]
+ },
+ "exposure": {
+  "method": "manual",
+  "apply_physical_camera_exposure": false,
+  "why": "One fixed exposure, set by hand like a camera, so the brightness does not drift between views. Unreal's bias is -EV100 (lighting_math.exposure_bias). Lower EV = brighter picture.",
+  "location_cm": [383, -800, 150]
+ },
+ "template_actors": [
+  {"class": "DirectionalLight", "switch": "affects_world", "why": "replaced by the sun placed here"},
+  {"class": "SkyLight", "switch": "affects_world", "why": "replaced by the sky light placed here (a scene uses one sky light)"},
+  {"class": "ExponentialHeightFog", "switch": "visible", "why": "at real brightness the fog's in-scattering would put a blue-grey haze inside the rooms; outdoor haze returns with the site (S15)"}
+ ],
+ "diffuser": {
+  "material": "M_Light_Diffuser",
+  "instance_prefix": "MI_LightFace_",
+  "mesh": "/Engine/BasicShapes/Plane.Plane",
+  "mesh_size_cm": 100,
+  "why": "Lights are invisible to the camera, so each fixture's face is an unlit glowing square at the light's real luminance, hidden when the fixture is off. It casts no shadow and is left out of Lumen, so its light is not counted twice."
+ },
+ "fixture_types": {
+  "flush_led_12in": {
+   "description": "12-inch LED flush-mount ceiling light (assumed)",
+   "status": "assumed: the E-sheets have no fixture schedule (RFI-007); 3000 K is RFI-007's stated default",
+   "asset_key": "Flush12",
+   "temperature_k": 3000,
+   "face_m": [0.29, 0.29],
+   "face_below_housing_cm": 0.1,
+   "light_below_face_cm": 0.1,
+   "attenuation_radius_cm": 1500,
+   "barn_door_length_cm": 0,
+   "cast_shadows": true
+  }
+ },
+ "fixtures": [
+  {"id": "E1-032", "room": "Living room (2)", "where": "by the front door", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-028", "room": "Living room (2)", "where": "over the sofa area", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-029", "room": "Living room (2)", "where": "toward the stair", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-025", "room": "Dining room (3)", "where": "over the dining table", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-026", "room": "Family room (4)", "where": "family room", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-027", "room": "Kitchen (5)", "where": "kitchen, over the aisle", "type": "flush_led_12in", "lumens": 1600}
+ ],
+ "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12).",
+ "looks": {
+  "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": false,
+          "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},
+  "day-lights-on": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": true,
+                    "why": "the same afternoon with the six ceiling lights on, as in many real-estate photos"}
+ },
+ "default_look": "day"
+}

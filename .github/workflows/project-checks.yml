@@ -29,6 +29,16 @@ jobs:
         run: python3 scripts/test_run_house_export.py -v
       - name: Test the look-dev material data
         run: python3 scripts/test_lookdev_data.py -v
+      - name: Test the look-dev graph clearing
+        run: python3 scripts/test_lookdev_graph.py -v
+      - name: Test the S11 reference-room geometry
+        run: python3 scripts/test_room_detail.py -v
+      - name: Test the S11 staging pieces and layout
+        run: python3 scripts/test_staging.py -v
+      - name: Test the S11 lighting data and sun maths
+        run: python3 scripts/test_lighting.py -v
+      - name: Test the S11 render shots, camera clearance and frame checks
+        run: python3 scripts/test_render_s11.py -v
       - name: Verify PR handoff updates
         if: github.event_name == 'pull_request'
         env:

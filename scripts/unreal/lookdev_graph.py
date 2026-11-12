@@ -1,9 +1,9 @@
 """Material-graph building for the house's look-dev master materials (plan S10). Not run on its own: lookdev_build.py
 loads it by path.
 
-Each master is rebuilt from scratch on every run (its expressions are deleted, then recreated), so the graph always
-matches this file and unreal/lookdev/materials.json. Instances keep their own values: lookdev_build.py sets them after
-the masters compile.
+Each master is rebuilt from scratch on every run (all its expressions are deleted, see clear(), then recreated), so
+the graph always matches this file and unreal/lookdev/materials.json. Instances keep their own values:
+lookdev_build.py sets them after the masters compile.
 
 The project has Substrate on (r.Substrate=True, UNREAL_PROJECT.md). These masters use the classic inputs (Base Color,
 Roughness, Normal...): UE 5.8 converts them to a Substrate slab when it compiles the shader ("hidden material asset
@@ -180,9 +180,12 @@ def build_opaque(material, flags, params, textures):
     rotate = g.scalar("GrainRotate90", params["grain"]["scalars"]["GrainRotate90"]) if flags["grain"] else None
     uv_m, texture_uv = mapping(g, sc, rotate)
 
-    # Base colour: the photo texture times its tint, or a flat colour; then tiles; then the macro variation.
+    # Base colour: the photo texture, its figure scaled around its average (TextureContrast), times its tint; or a flat
+    # colour; then tiles; then the macro variation. The average stays put, so BaseTint = target / average still holds.
     photo = g.texture("BaseColorTex", *textures["BaseColor"], texture_uv)
-    colour = g.switch("UseBaseColorTex", switches["UseBaseColorTex"], g.mul((photo, "RGB"), vec["BaseTint"]), vec["BaseColor"])
+    mean = vec["TextureMean"]
+    figure = g.max(g.add(mean, g.mul(g.sub((photo, "RGB"), mean), sc["TextureContrast"])), 0.0)
+    colour = g.switch("UseBaseColorTex", switches["UseBaseColorTex"], g.mul(figure, vec["BaseTint"]), vec["BaseColor"])
     joint = None
     if flags["tile_grid"]:
         grid = params["tile_grid"]
@@ -251,10 +254,39 @@ def build_sky(material, cube):
     g.out(g.mul((sample, "RGB"), brightness), unreal.MaterialProperty.MP_EMISSIVE_COLOR)
 
 
+def build_diffuser(material):
+    """M_Light_Diffuser (S11 step 5, lighting_place.py): a light fixture's glowing face, unlit, one-sided. Emissive is
+    Colour (a colour of luminance 1, lighting_math.temperature_rgb) times Luminance_nits; at Unreal's default lens
+    attenuation 1 cd/m2 is 1.0 at EV100 0, so the face matches the light's own luminance."""
+    material.set_editor_property("shading_model", unreal.MaterialShadingModel.MSM_UNLIT)
+    material.set_editor_property("two_sided", False)
+    g = Graph(material)
+    colour = g.vector("Colour", {"default": [1.0, 1.0, 1.0]})
+    brightness = g.scalar("Luminance_nits", {"default": 1000.0, "range": [0.0, 100000.0]})
+    g.out(g.mul(colour, brightness), unreal.MaterialProperty.MP_EMISSIVE_COLOR)  # the first output is RGB, as for Tint
+
+
+def clear(material):
+    """Delete every expression in the material. UE 5.8's delete_all_material_expressions removes expressions from the
+    list it is looping over (MaterialEditingLibrary.cpp DeleteAllMaterialExpressions), so one call leaves about half
+    of them behind; call it until none are left. Raises if a call removes nothing."""
+    before = left = mel.get_num_material_expressions(material)
+    passes = 0
+    while left:
+        mel.delete_all_material_expressions(material)
+        passes += 1
+        now = mel.get_num_material_expressions(material)
+        if now >= left:
+            raise RuntimeError(f"{material.get_name()}: {now} expressions left; "
+                               "delete_all_material_expressions removed none")
+        left = now
+    unreal.log(f"lookdev_graph: {material.get_name()}: cleared {before} expressions in {passes} passes")
+
+
 def rebuild(material, build, *args):
     """Clear the material's graph, build it again, compile, and return the errors found while translating the graph
     (an empty list when clean). Metal shader compile errors arrive later, asynchronously, in the Output Log."""
-    mel.delete_all_material_expressions(material)
+    clear(material)
     build(material, *args)
     mel.layout_material_expressions(material)
     return list(mel.recompile_material(material))

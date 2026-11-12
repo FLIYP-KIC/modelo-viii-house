@@ -1,0 +1,8 @@
+S11 step 1, run 5 (2026-11-05 22:13 UTC): SHA-256 of the editor preference files before and after the run.
+Paths: <main checkout>/unreal/ModelVIII/Saved/Config/MacEditor/EditorPerProjectUserSettings.ini and ~/Library/Application Support/Epic/UnrealEngine/5.8/Saved/Config/MacEditor/EditorSettings.ini
+Before (taken just before the owner ran the line):
+fc07d1ab4c48f49fc8da77a3eabe023eecb9edeb9b1c1d6582f7f4507f380f9f  ~/Documents/Blender/Model VIII Santa Isabel/unreal/ModelVIII/Saved/Config/MacEditor/EditorPerProjectUserSettings.ini
+e3be658cd3d9e25ed4adbd6361018fa46d78222f60dc71d77968fc7957817fdc  ~/Library/Application Support/Epic/UnrealEngine/5.8/Saved/Config/MacEditor/EditorSettings.ini
+After (taken after the run's report line):
+fc07d1ab4c48f49fc8da77a3eabe023eecb9edeb9b1c1d6582f7f4507f380f9f  ~/Documents/Blender/Model VIII Santa Isabel/unreal/ModelVIII/Saved/Config/MacEditor/EditorPerProjectUserSettings.ini
+e3be658cd3d9e25ed4adbd6361018fa46d78222f60dc71d77968fc7957817fdc  ~/Library/Application Support/Epic/UnrealEngine/5.8/Saved/Config/MacEditor/EditorSettings.ini

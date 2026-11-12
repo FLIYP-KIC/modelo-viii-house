@@ -1,0 +1,54 @@
+S11 fix F-31 (D033): editor log lines (UE 5.8.4, ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log), times UTC.
+Paths shortened: <repo> = the worktree .claude/worktrees/modelo-viii-s08-export-22a6ad; <project> = the main checkout's unreal/ModelVIII; ~ = the home folder.
+Unreal started 2026-11-12 00:19 UTC (2026-11-11 20:19 AST) from the .uproject (no extra switches); the owner pasted each py line.
+
+[2026.11.12-00.20.16:152][  0]LogPython: Python enabled via CVar 'Engine.Python.IsEnabledByDefault'
+[2026.11.12-00.20.16:152][  0]LogPython: Using Python 3.11.8
+[2026.11.12-00.20.16:617][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.11.12-00.20.18:165][  0]Cmd: MAP LOAD FILE="<project>/Content/ThirdPerson/Lvl_ThirdPerson.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-00.20.18:894][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.582ms to complete.
+[2026.11.12-00.20.18:928][  0]LogUnrealEdMisc: Total Editor Startup Time, took 19.582
+[2026.11.12-00.20.22:331][  0]LogPython: registering <class 'ControlRigWorkflows.workflow_deformation_rig_preset.provider'>
+[2026.11.12-00.20.38:416][150]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.12-00.20.38:442][150]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-00.20.39:452][150]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.268ms to complete.
+[2026.11.12-00.21.11:496][397]Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 01 06
+[2026.11.12-00.21.12:061][397]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House_01_GF_Shell.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-00.21.12:344][397]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.158ms to complete.
+[2026.11.12-00.21.13:259][397]LogPython: import_house: group 01: done
+[2026.11.12-00.21.13:264][397]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House_06_GF_Partitions.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-00.21.13:326][397]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.028ms to complete.
+[2026.11.12-00.21.13:917][397]LogPython: import_house: group 06: done
+[2026.11.12-00.21.13:917][397]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-00.21.14:056][397]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.119ms to complete.
+[2026.11.12-00.21.14:057][397]LogPython: import_house: report <repo>/work/unreal-house-reimport-20261112T002114Z.json
+[2026.11.12-00.21.14:057][397]LogPython: import_house: reimport done: 2 groups
+[2026.11.12-00.22.18:068][914]Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json
+[2026.11.12-00.22.18:325][914]LogPython: apply_mesh_rules (apply): 644 meshes in 14 folders, 0 rule changes, 0 breaking a rule; report <repo>/work/unreal-mesh-rules-apply-01_GF_Shell-and-13-more-20261112T002218Z.json
+[2026.11.12-00.22.44:010][415]Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --apply
+[2026.11.12-00.22.44:096][415]LogPython: lookdev_assign (apply): passed; 646/647 slots have an instance, 0 changed, 0 mismatched; floor fallback True; report <repo>/work/lookdev-assign-apply-20261112T002244Z.json
+[2026.11.12-00.23.23:633][935]Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --check
+[2026.11.12-00.23.23:709][935]LogPython: lookdev_assign (check): passed; 646/647 slots have an instance, 0 changed, 0 mismatched; floor fallback True; report <repo>/work/lookdev-assign-check-20261112T002323Z.json
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed persistent_level_open 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed every_group_sub_level_loaded 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed every_mesh_matched_once 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed bounds_match_blender_with_y_negated 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed actors_in_their_group_sub_level 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed mesh_assets_named_after_meshes 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed no_orphan_mesh_assets 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed no_mesh_actors_outside_records 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed house_levels_saved 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed scale_reference_100cm 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed slab:Ground slab | footprint A-1 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed slab:Upper floor slab | 6 in 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed slab:Roof slab | 5 in nominal 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed toilet_facing:GF powder toilet v2 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed toilet_facing:UF shared toilet v2 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed toilet_facing:Primary toilet v2 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed window_modules:D 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed window_modules:E 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: passed window_modules:F 
+[2026.11.12-00.23.49:208][248]LogPython: verify_house: 19/19 passed; report <repo>/work/f31-verify-after.json
+[2026.11.12-00.28.47:867][422]Cmd: py "<repo>/scripts/unreal/s11_views.py" --spots powder --modes lit
+[2026.11.12-00.28.47:898][422]LogPython: s11_views: taking 2 pictures into work/s11-views-20261112T002847Z, about 19 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.12-00.29.05:193][220]LogPython: s11_views: passed; 2/2 pictures in work/s11-views-20261112T002847Z; report <repo>/work/s11-views-powder-20261112T002905Z.json

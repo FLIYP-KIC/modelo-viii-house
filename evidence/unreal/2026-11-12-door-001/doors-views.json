@@ -1,0 +1,90 @@
+{
+ "started_at_utc": "2026-11-12T19:13:08+00:00",
+ "spots_set": "doors",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261112T191308Z",
+ "exposure_offsets": [
+  2.0
+ ],
+ "exposure_offset_before": 0.0,
+ "exposure_offset_after": 0.0,
+ "finished_at_utc": "2026-11-12T19:14:06+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "bedroom 3's door in its rear wall, from the hall's rear end (F-32)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/bedroom3-door-from-hall-lit-exp+2.png",
+   "bytes": 1866014,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "bedroom 3, toward its door and the closed hall wall (F-32, F-33)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/bedroom3-from-inside-lit-exp+2.png",
+   "bytes": 1441324,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "bedroom 3's walk-in closet door in the closet's rear wall (F-33)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/closet-door-from-bedroom3-lit-exp+2.png",
+   "bytes": 1576719,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the hall toward the master bedroom's door, the hall wall closed (F-33, F-34)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/hall-to-master-bedroom-lit-exp+2.png",
+   "bytes": 1569903,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the master bath's and the master bedroom's doors from the bedroom (F-34, F-36)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/master-bedroom-doors-lit-exp+2.png",
+   "bytes": 1818897,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the laundry's door, facing it from the hall's rear end (F-37)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/laundry-door-lit-exp+2.png",
+   "bytes": 1671565,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "bedroom 2's walk-in closet door from the bedroom (F-38)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/bedroom2-closet-door-lit-exp+2.png",
+   "bytes": 1797831,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "door 3 from the hall inside it (F-35)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/carport-door-from-hall-lit-exp+2.png",
+   "bytes": 1869671,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the master bedroom's door and its walk-in closet's door, set 3\" further back (F-34, F-40)",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T191308Z/master-closet-door-lit-exp+2.png",
+   "bytes": 1849130,
+   "r.ExposureOffset": 2.0
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 9
+}

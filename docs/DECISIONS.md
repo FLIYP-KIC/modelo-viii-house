@@ -241,3 +241,126 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - No handrail is modelled.
 - **Route:** the update runbook, as for D022: the build scripts, both rebuild stages, the audits and the export, then a reimport of the changed Unreal groups with the look-dev materials reapplied.
 - **Why:** these are drawing corrections, so the model follows the drawings. The guard's look stays open until RFI-016 is answered.
+
+## D025 — a few staging pieces in the S11 reference room (owner approved, 2026-11-05)
+
+- **Trigger:** before S11 started, the owner asked whether to furnish the house before the realism tests.
+- **Answer:** the owner chose the middle path: a few `staging` pieces in the living, dining and kitchen during S11. Furnishing the whole house stays in S16.
+- **Scope:** about 8–10 free CC0 models: a sofa, coffee table, rug, an armchair or side table, plants, a dining table with chairs, a few worktop items, and island stools if the island has a seating side. Each passes TOOLING_SECURITY.md and gets an ASSET_SOURCES.md row and the owner's approval before download. They live only in Unreal, in a staging sub-level under `/Game/House/Staging`, never in the Blender master. S16 keeps or replaces them.
+- **Order:** a new S11 task between the materials and the light, so the exposure is set with the furniture in place. The piece list and style go to the owner first.
+- **Unchanged:** the appliances stay Blender placeholders until S16 (PR-09), and S16 still owns the whole-house staging and its approval.
+- **Why:** empty rooms read as unreal, and furniture changes the bounce light and exposure. Without it the look approval would be judged on pictures that undersell the finished room.
+
+## D026 — the S11 step 2 Blender detail list (owner approved, 2026-11-06)
+
+- **Trigger:** S11 step 1 compared the living, dining and kitchen with A-5 and A-6 and found three drawing errors (F-27…F-29) and kitchen joinery the model lacked. The owner approved the list of six changes on 2026-11-06 ("Approve the list").
+- **Answer, in the Blender build (`scripts/room_detail.py`, called by `build_v3.py`):**
+  1. F-27: the island's top keeps the drawn 5'-2" × 3'-4" outline; the cabinet under it is 5'-0" × 2'-0", 1" in from the aisle edge and both ends, leaving a 1'-3" seating overhang on the family-room side. `provisional`: A-5 shows it in its linework without a written dimension.
+  2. F-28: the slabs' downward faces (the ceilings, house-wide, carport included) take `Warm white plaster`; no geometry moves. The stair-well edges of the upper slab stay `Concrete` (S12).
+  3. F-29: a 3" base in the floor tile, 12 mm proud of the plaster, along the walls of the living, dining and family rooms and the kitchen return. The other rooms A-6 lists follow in S12.
+  4. Base cabinets (sink run, right base, tall cabinet, island): doors and drawers with 3 mm reveals, vertical bar handles and horizontal pulls, a 4" toe kick set back 3", laid out from A-5 elevations 1–3. The tall cabinet's microwave and oven zone (N.I.C.) is one plain panel until S16 (PR-09).
+  5. Wall cabinets: doors with handles, the two lift-up doors over the sink with long pulls, and the doors of the right-wall cabinets and the cabinet over the refrigerator. The door between the last drawn pair and the corner is not drawn (elevation 1 is cut at the right base) and follows the pairs.
+  6. Backsplash: a 4" stone band on the worktop, then 1'-8" of linear tile up to the wall cabinets, flush, so the receptacles on it stay where the engineer sheets put them.
+- **Two new Blender materials,** `Kitchen backsplash tile` and `Cabinet hardware`, each with its own `proposed` instance (`MI_Tile_KitchenBacksplash`, `MI_Metal_CabinetHardware`), so S11 step 3 can set their looks in `materials.json` without another Blender change. Their first values are stand-ins: a glazed 30 × 7.5 cm stack-bonded tile and brushed stainless steel; neither product is specified (RFI-009).
+- **Unchanged:** every cabinet keeps its v3 bounds, so the K checks still measure the drawn outlines (K-01…K-04 now measure the island's top). The fridge, microwave and oven stay staging (PR-09). Nothing is edited in Unreal: the change arrives by a reimport of groups 01, 02, 03 and 09 (UPDATE_RUNBOOK.md).
+- **Why:** the reference room is judged in close views; flat boxes, a concrete ceiling and a full-depth island would undersell it and misstate the drawings.
+
+## D027 — the sink base is open under the bowls (F-30, owner approved, 2026-11-09)
+
+- **Trigger:** S11 step 3's pictures (finding F-30): the sink base rebuilt in D026 is a solid body up to 0.8687 m, while the two sink bowls go down to 0.7772 m, so the body's top shows as an oak floor about 5 cm down in both bowls. The owner approved the fix on 2026-11-09 ("Yes, fix it").
+- **Answer, in the Blender build (`scripts/room_detail.py`, called by `build_v3.py`'s D026 joinery step):** the sink base's body is cut away under the bowls: from 1 cm below the bowls' bottom up to the body's top, over the bowls' combined footprint plus 1 cm, as a real sink cabinet is open there. The bowls' bounds are read from the model at build time.
+- **Unchanged:** the cabinet's bounds, fronts, handles and toe kick, the stone top and the bowls; nothing is visible from outside the closed cabinet. The change arrives by a reimport of group 09 (UPDATE_RUNBOOK.md).
+- **Why:** the reference room's sink is seen close up; a 5 cm bowl with a wooden floor misstates the fixture.
+
+## D028 — the S11 staging list and route (owner approved, 2026-11-09; amends D025)
+
+- **Trigger:** S11 step 4 (plan task 3, D025). Free CC0 furniture is scarce: Poly Haven's sofas, dining sets and stools are classic or antique and would fight the pale oak, white marble and white walls, and it has no rugs; ambientCG and Sketchfab offered nothing suitable. The owner approved "the mix" on 2026-11-09.
+- **Answer:** a warm modern style (pale oak, white, black metal, light woven fabric, plants in terracotta) from two routes, every piece labelled `staging`:
+  1. **Nine Poly Haven CC0 models** (2K glTF): `modern_arm_chair_01`, `side_table_01`, `coffee_table_round_01`, `potted_plant_01`, `potted_plant_02`, `ceramic_vase_01`, `potted_plant_04`, `wooden_bowl_01`, `wooden_cutting_board`.
+  2. **Simple pieces built by script** where no suitable CC0 model exists: a 3-seat sofa, an oak dining table with four chairs, two counter stools at the island's seating side, and a rug. They are made in Blender by their own script into their own export, never in the house master, and use two Poly Haven CC0 fabric textures (`cotton_jersey` for the sofa, `hessian_380` for the jute rug) plus the house's oak and dark-metal instances.
+- **Unchanged from D025:** each download passes TOOLING_SECURITY.md and gets an ASSET_SOURCES.md row; everything lives in Unreal in a staging sub-level under `/Game/House/Staging`; S16 keeps or replaces it.
+- **Why:** the reference room's look approval needs furniture that belongs in this house; mismatched antiques would undersell it as much as empty rooms.
+
+## D029 — the site's location for the sun, and the assumed orientation (owner supplied, 2026-11-09; partly answers SITE-001)
+
+- **Trigger:** S11 step 5's lighting plan used Santa Isabel town's coordinates as an illustrative site. The owner approved the plan and gave the exact neighbourhood as a map link: "For the location this is the exact neighborhood."
+- **Answer:** the sun is worked out for **Urbanización Hacienda Isabel, Santa Isabel, Puerto Rico, 18.034° N, 66.368° W** (`unreal/lighting/lighting.json` → `site`). That is the map pin rounded to 0.001° (about 100 m); the rounding moves the sun by under 0.01°.
+- **Orientation, assumed:** in the satellite view (2026-11-09) the subdivision's streets run east–west, turned about 6° clockwise (±2°), and its houses face the streets. The lighting assumes a house on the north side of its street: the front faces 186° (south), the rear 6°, and the living and dining side windows 276° (west). A house across the street faces the other way, which is a one-value change (`plan_y_bearing_deg` 186). This stays an assumption until the owner names the lot.
+- **Unchanged:** the illustrative ground, neighbours and planting (D012, D017; S15). SITE-001 stays open for the lot, its orientation, boundaries and terrain. The side windows are drawn only as corner-lot options (RFI-005). On an interior lot a neighbour would shade them, which the scene does not model yet.
+- **Why:** at 18° N the sun's height and direction follow from the place, the date and the time. The real neighbourhood makes the daylight honest, apart from the lot's unknown orientation.
+
+## D030 — the S11 reference area's light and exposure (owner approved, 2026-11-09; plan S11 task 4)
+
+- **Trigger:** S11 step 5. The owner approved the lighting plan with the site changed to the neighbourhood (D029), chose the exposure from two brackets ("EV 11 (natural)"), walked through the lit area in Play, and approved it ("Approve the look").
+- **Answer, `proposed` until the look decision (LOOK-001):**
+  1. **Sun:** an atmosphere-sun directional light at 128,000 lux outside the atmosphere. It is set for 15 February 2026 at 3:30 pm AST: azimuth 237°, 38° up, from the south-west, through the side and front windows.
+  2. **Sky:** a real-time-capture sky light (intensity 1) of the template's sky atmosphere and clouds, with its lower half from the sky's own ground. The template's sun, sky light and height fog are switched off, not deleted.
+  3. **Exposure:** manual, **EV100 11**, from one unbound post-process volume. The first estimate, EV 8.5, was about 2.5 stops too bright for these white, well-glazed rooms.
+  4. **Fixtures:** the six E-1 ceiling outlets of the living, dining, family room and kitchen. They are assumed 12-inch LED flush mounts: 1,100 lm each (the kitchen 1,600 lm), 3000 K, rect lights with glowing faces (RFI-007). The everyday look `day` has them off; `day-lights-on` has them on.
+- **Route:** `unreal/lighting/lighting.json` → `scripts/unreal/lighting_place.py` → sub-level `L_House_Lighting` ([LIGHTING.md](LIGHTING.md)). Nothing in the house's imported groups changes (house check 19/19).
+- **Why:** physically based units and a fixed exposure give a believable daylight interior that stays consistent across views. The deliverables of step 6 render from it.
+
+## D031 — the S11 stills and clip, and what comes before more video (owner approved, 2026-11-11; plan S11 task 5)
+
+- **Trigger:** S11 step 6. The owner approved the render plan on 2026-11-10 ("Approve the plan"), reviewed a draft, chose "Lets keep the current clip for now. I want to make the house better before we take the time to do video walk throughs of the home", asked for the final render ("Yes, final render") and approved it ("Approve").
+- **Answer:**
+  1. **Route:** Movie Render Queue, switched on per editor session with `-EnablePlugins=MovieRenderPipeline` (the .uproject is unchanged); cine cameras and level sequences in their own always-loaded sub-level `L_House_Cinematics` and `/Game/House/Cinematics/S11`, placed and checked by `scripts/unreal/render_s11.py` from `unreal/cinematics/s11_renders.json`; 8-bit PNG frames; the MP4 made with macOS AVFoundation (`scripts/encode_clip.swift`), which decodes every frame back. Unreal cannot write MP4 on a Mac, and FFmpeg is not installed (TOOLING_SECURITY.md).
+  2. **The approved deliverables,** from the `day` look (D030), 1920 × 1080: a wide still (20 mm, from the family room's back corner), a close still of the wooden bowl on the marble (50 mm f/8, focused at 1.19 m) and a 12 s clip at 24 fps (24 mm, 2.30 m with an 85° turn, eased). Stills average 64 passes, the clip 16 per frame.
+  3. **Order of work:** improve the house (furniture first, starting with the empty family room) before more walkthrough video. The clip's path is kept for now; a better 14 s path is recorded in the [session](sessions/2026-11-10-claude-s11-renders.md).
+- **Unchanged:** the house's imported groups (house check 19/19 with `--allow "Staging" "Lighting" "Render"`). The look stays `proposed` until step 7 closes LOOK-001; the final marketing film is still TOUR-002 (S19).
+- **Why:** the stills and clip record the reference area at the quality this Mac can reach today, and the owner's reference pictures show that furniture, lighting, finishes and the outside view, not more render time, are what is missing.
+
+## D032 — the S11 family room: a lounge and a bar shelf (owner approved, 2026-11-11; STAGE-001, by the D028 route)
+
+- **Trigger:** after step 6 the owner asked for furniture in the empty room next to the kitchen ("Can we add like a bar section there? or some tables that would fit nice?"). Three layouts were drawn to scale; the owner chose B ("B: lounge + bar"), approved its furniture list ("Approve the list"), and approved the room in Unreal ("Approve the room").
+- **Answer:**
+  1. **Layout B** ([plan](../evidence/unreal/2026-11-11-s11-family-room/family-room-b-plan.png)): a lounge facing the TV/data outlet that E-1 draws on the right wall: a 2.44 m TV console with a 65" TV on it, the living room's 2.10 m sofa with its back to the dining room, a coffee table and a jute rug; a bar shelf (oak drawers, black metal frame, counter 1.13 m) on the rear wall between the windows, with wine bottles on its top shelf, a bowl and a cutting board; a succulent and a vase. Walkways 1.02 m from the island, 1.24 m from the dining chairs and 1.12 m to the bar.
+  2. **Sources:** five Poly Haven CC0 models (TV console, coffee table, bar shelf, wine bottles, vase; ASSET_SOURCES.md); the TV built by script (`staging_pieces.tv`, screen `MI_Staging_Screen`), since no free modern TV exists; the sofa, rug, succulent, bowl and cutting board reuse models already in Unreal. No floor plant: there is no corner for one without narrowing a walkway.
+  3. **Route:** as D028: `unreal/staging/staging.json` → `scripts/unreal/staging_place.py` → sub-level `L_House_Staging`; every piece `staging`. The staging import pipeline now forces static meshes and skips animations (the TV console's file animates its doors).
+- **Unchanged:** the house's imported groups (house check 19/19, 644 meshes). The wide still of D031 was rendered before the room was furnished; its camera, in this room's back corner, keeps 0.58 m from the bar shelf. Re-rendering it is the owner's choice. S16 keeps or replaces the staging.
+- **Why:** the owner found the room empty; a lounge facing the drawn TV outlet gives it a clear use, and the bar shelf answers the request for a bar in the oak and black metal already in the house.
+
+## D033 — the half bath's door 7 moves to the right wall (owner approved, 2026-11-11; F-31)
+
+- **Trigger:** at the start of S11 step 7 the owner reported: "the bottom bathroom door/wall doesn't look right. There is an opening where maybe the door should be? or part of the wall is missing." A-1 and A-5 were compared with the model and a three-panel figure sent; the owner chose "Yes, fix it first" (before the step 7 checklist).
+- **Answer (F-31):** door 7 stands in the half bath's right wall, in the 2'-3" opening after 2'-3" of wall, hinged at the rear and opening into the bath; the rear wall, facing the living room, is solid across. The living room's tile base follows the new wall. Made in `scripts/build_v3.py` (`fix_powder_door`) and `scripts/room_detail.py`; both masters rebuilt; groups 01 and 06 exported and reimported in Unreal (house check 19/19); the owner approved the door in Unreal ("Approve the door"). Room-audit checks GF-44…GF-48 now test which wall holds the door and its hinge side.
+- **Unchanged:** the bath's size, fixtures and window; the master WC's copy of door 7 (F-06); every other object. The passage beside the bath (A-1's 3'-2") and its tile base wait for S12 with the other rooms (F-29).
+- **Why:** the drawing is the source for the house's geometry; the door in the wrong wall made the bath open to the hall and closed to nothing, which a buyer would read as an error.
+
+
+## D034 — the S11 reference area's look is approved: LOOK-001 (owner approved, 2026-11-11; plan S11 task 6)
+
+- **Trigger:** S11 step 7. Fresh editor pictures of the living, dining, kitchen and family room (11 views in Lit, 9 also in World Normal; the half bath's door from both sides) and the approved clip went through the phase 3 review checklist. The results, a sheet of every view and close-ups of what still looks unreal were sent to the owner, who answered "Approve the look".
+- **Answer:**
+  1. **The approved look,** the template for the rest of the house (S12–S16): white matte plaster walls and ceilings, a 60 × 60 cm light limestone-look ceramic floor with 3 mm joints and a 3" tile base, honed white marble-look worktops and backsplash band, a glazed 30 × 7.5 cm linear backsplash, satin pale oak joinery, dark bronze aluminium frames, clear glass, a polished chrome faucet with satin stainless sinks and burners, and brushed stainless handles; daylight from the sun and sky at a fixed EV100 11 with the E-1 ceiling lights (D030); staging by the D028 route (D025, D032); renders by D031's route.
+  2. **Status:** the 10 instances judged in the area are `approved` in `materials.json` (`MI_Plaster_WarmWhite`, `MI_FloorTile_Ceramic`, `MI_Worktop_Stone`, `MI_Tile_KitchenBacksplash`, `MI_Wood_PaleOak`, `MI_Aluminium_DarkBronze`, `MI_Glass_Clear`, `MI_Metal_Chrome`, `MI_Metal_Chrome_Kitchen`, `MI_Metal_CabinetHardware`), and so is the light (`lighting.json`). The other 8 stay `proposed` until a room that shows them is approved: concrete, facade tile, roof, ground, appliance metal, brushed chrome, porcelain and water. Furniture stays `staging`.
+  3. **What approval does not mean:** products and tile sizes stay open (FIN-001, RFI-008, RFI-009); the site, the orientation and the fixtures stay assumptions (D029, RFI-007).
+- **Follow-ups the checklist noted, not blocking:** the ceiling plaster reads grainy up close; worktop and table edges are square (no rounding, DETAIL-001); the refrigerator and cooktop are plain placeholders (S16, D017); reflections in the rear glass doors are coarse and stepped up close, and contact shadows under small furniture are faint (software Lumen, S14); the outside is a placeholder ground (S15). House-wide, outside this decision: seven doors do not match A-1, and 15 of the 16 doors have a 5 cm open slit above the frame (F-32…F-39).
+- **Unchanged:** nothing in Unreal or in the imported groups (pictures only; the project matched backup `ModelVIII-20261112T011107Z.zip` afterwards).
+- **Why:** the owner judged the area at the quality this Mac reaches (D008); fixing the look now lets every later room reuse it instead of being judged from scratch.
+
+## D035 — the seven doors move to where A-1 draws them, and every door's frame reaches the ceiling (owner: "Fix the doors now", 2026-11-12; DOOR-001, F-32…F-39)
+
+- **Trigger:** S11 step 7's door check (F-32…F-39) was sent to the owner with the look decision; the owner answered "Fix the doors now".
+- **Answer:**
+  1. **Bedroom 3 (F-32, F-33):** its door and its walk-in closet's door stand in the two rear walls at the hall end, each in a 2'-8" opening x 2.591–3.404 m, hinged by the hall wall: bedroom 3's door opens into the bedroom, the closet's into the closet. The hall wall is solid from the master bedroom's wall to bedroom 3's rear wall; the closet's rear wall stops at x 2.591 m (A-1's 4'-4"); its three shelves stop 8 cm short of the opening, as they stopped short of v2's wall end.
+  2. **Master bedroom (F-34):** its door 4" to the right, x 3.658–4.470 m between a 4" wall each side, hinged by the walk-in closet's wall.
+  3. **Four doors rehung (F-35…F-38):** door 3 from its right jamb, the master bath's and the laundry's from their rear jambs, bedroom 2's closet door from its right jamb. Only the handles move: frames and leaves are symmetric boxes.
+  4. **The gap over the doors (F-39):** A-6's doors schedule gives every door an 8'-0" rough opening, up to the slab; the doors are 7'-10" (door 4: 8'-0"). The 15 frame heads that stopped at the door now reach the slab's underside, so the 2" reads as the frame's head, as A-6 has it, not as wall.
+  5. Made in `scripts/build_v3.py` (`fix_bedroom_3_doors`, `fix_master_bedroom_door`, `fix_door_hands`, `fix_door_heads`); both masters rebuilt; groups 04, 06, 07, 09 and 14 exported. Room-audit checks GF-49…GF-54 and UF-60…UF-89 now test which wall holds each moved door, its opening, its hinge end and every door's head.
+- **Consequence:** E-1's 3-way hall switch E1-095 now stands at its drawn place on the hall wall (y 10.01 m): v2's wall ended 0.7 m short, so the placement had slid it to the wall's end.
+- **Unchanged:** every door's size and leaf; the swing side is not modelled (the leaves are closed); the other nine doors.
+- **Noted, not changed:** A-1 draws a dashed outline in bedroom 3's walk-in closet that keeps the door's swing clear and leaves strips along the closet's left and front walls, where the shelves probably belong; v2's shelves are along the rear wall. Left for S12, when the upstairs rooms are dressed.
+- **Why:** the drawing is the source for the house's geometry; doors in the wrong wall or hung from the wrong side, and a slit of light over every door, would read as errors to a buyer.
+
+## D036 — the master walk-in closet's door moves 3" back and the laundry door's opening widens to 3'-0" (owner: "Fix both now", 2026-11-12; DOOR-001, F-40, F-41)
+
+- **Trigger:** with DOOR-001 reimported in Unreal and waiting for approval, the owner asked: "Are all the doors in the exact locations that are written in the shopdrawings?" Every hinged door's swing arc on A-1 was measured against the model: 10 of 14 sit in their drawn openings to within 2 mm; the master WC door follows A-5's written chain (F-06) and door 1 is RFI-001; two did not match (F-40, F-41). Offered fixing both now or approving and fixing later, the owner answered "Fix both now".
+- **Answer:**
+  1. **Master walk-in closet (F-40):** its door stands in the partition's rear line, 3" behind the master bedroom's door, as A-1 draws it; F-14 had moved only the wall.
+  2. **Laundry (F-41):** the opening is the 3'-0" written on A-1 and on A-5's laundry blow-up plan, hinged at the rear as F-37 left it; the corridor wall ends 4" sooner and the leaf is 2'-9.8" (door 5's 2'-10" less the frame's fit).
+  3. Made in `scripts/build_v3.py` (`fix_master_wardrobe_door`, `fix_laundry_door`); both masters rebuilt; group 07 exported. Room-audit checks UF-90…UF-92.
+- **RFI-011 (open):** its working assumption changes from "ten type-6 doors as drawn on A-1, door 5 not modelled" to "the laundry door as A-1 draws and dimensions it: a 3'-0" opening, which fits door 5". A-1 still tags it 6; the architect's answer decides the door type.
+- **Unchanged:** every other door; the laundry's hinge end; no switch or outlet moved.
+- **Why:** the owner wants the doors exactly where the drawings put them; A-1's written 3'-0" and its drawn lines are the source.
+- **Approved:** after group 07's reimport (house check 19/19) and nine lit pictures, the owner approved all the doors, D035's and these: "Approve the doors" (2026-11-12). Backup `ModelVIII-20261112T191905Z.zip`.

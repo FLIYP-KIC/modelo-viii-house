@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-04T19:48:33+00:00",
+  "exported_at_utc": "2026-11-12T18:44:59+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5f4132f13ed4480e8940af15b0493516f04b0cddeaaf4208da55c32423eee814",
+  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 90
+      "actual": 99
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -91,8 +91,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 90,
-      "expected": 90
+      "actual": 99,
+      "expected": 99
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -116,11 +116,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 86,
+        "compared": 95,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 86,
+        "compared": 95,
         "over_tolerance_m": {}
       }
     },
@@ -464,6 +464,60 @@
       }
     },
     {
+      "name": "Kitchen backsplash tile | right wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Kitchen backsplash tile"
+      ],
+      "mesh": "Kitchen backsplash tile | right wall",
+      "bounds_m": [
+        [
+          7.506,
+          8.8,
+          1.0156
+        ],
+        [
+          7.518,
+          9.906,
+          1.524
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "307d5e0667fee1fd70dcfe205feb45464a8404b93b5f90c883e3d9941fd219a3"
+      }
+    },
+    {
+      "name": "Kitchen backsplash tile | sink wall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Kitchen backsplash tile"
+      ],
+      "mesh": "Kitchen backsplash tile | sink wall",
+      "bounds_m": [
+        [
+          4.57,
+          8.788,
+          1.0156
+        ],
+        [
+          7.518,
+          8.8,
+          1.524
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a72c3ea534ecd9756b4a4aeff7ba6ee129747ff02401f31448da9e171bf48746"
+      }
+    },
+    {
       "name": "Kitchen backsplash | right wall",
       "type": "MESH",
       "parent": null,
@@ -481,13 +535,13 @@
         [
           7.518,
           9.906,
-          1.524
+          1.0156
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "74fe85451f4708c03ffbde94f9b87c70df4905392460e5983866003edc3946a8"
+        "sha256": "164c27e42b2efaf76b39e0a1d677709d34a9ccc6a243d0b5984563af25596bd6"
       }
     },
     {
@@ -508,13 +562,13 @@
         [
           7.518,
           8.8,
-          1.524
+          1.0156
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "04d5f4da935b665a3a487aa1bc31ec81335a356fac811fb60e11bf40179d51d4"
+        "sha256": "b4c06aec7b86da58127a08c8183863af55da2b933026e9b77d6cd28989b983a3"
       }
     },
     {
@@ -744,20 +798,20 @@
       "mesh": "Kitchen island",
       "bounds_m": [
         [
-          4.315968,
-          10.414,
+          4.341368,
+          10.4394,
           0.0
         ],
         [
-          5.890768,
-          11.43,
+          5.865368,
+          11.049,
           0.86868
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "95fae23505571022cf5e83fbe90334e5df91e2fbaf71791c9f98d13846c41803"
+        "vertices": 392,
+        "faces": 378,
+        "sha256": "d78e548ad86c58e6b010ab5159cce5280df4fb67780d410adc9c1f36917b9682"
       }
     },
     {
@@ -771,20 +825,47 @@
       "mesh": "Kitchen island stone top",
       "bounds_m": [
         [
-          4.299035,
-          10.397066,
+          4.315968,
+          10.414,
           0.86868
         ],
         [
-          5.907701,
-          11.446934,
+          5.890768,
+          11.43,
           0.9144
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "054febdff360200b589cbea586e88186526c7e4c847489fd8eb248358955a568"
+        "sha256": "e43a2c664c4bb05bd777618a3ff3818b5b1a4778502bbbbb817e06364ecf361b"
+      }
+    },
+    {
+      "name": "Kitchen island | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen island | handles",
+      "bounds_m": [
+        [
+          4.667868,
+          10.4074,
+          0.3785
+        ],
+        [
+          5.538868,
+          10.4394,
+          0.83718
+        ]
+      ],
+      "geometry": {
+        "vertices": 120,
+        "faces": 90,
+        "sha256": "ddab91420434962f0c933cdae4a269ac27e6542783c91e1d83f48b4ac0a75087"
       }
     },
     {
@@ -809,9 +890,9 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "80195711e73a121ec4c0180ec87ac029e9d2e9cf2b18e85dc11bb54a41ea7e4b"
+        "vertices": 168,
+        "faces": 162,
+        "sha256": "72ddea063bdb15b301b20e87740238a45d819045fe1377a2cb5437fb8c2c724a"
       }
     },
     {
@@ -842,6 +923,33 @@
       }
     },
     {
+      "name": "Kitchen right base | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen right base | handles",
+      "bounds_m": [
+        [
+          6.850384,
+          9.600192,
+          0.81718
+        ],
+        [
+          6.882384,
+          9.728192,
+          0.82718
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "6bc252a40720d638a5c1cd4fd8af5f766d996562134ec8b8cbe139fcb33ac540"
+      }
+    },
+    {
       "name": "Kitchen sink base",
       "type": "MESH",
       "parent": null,
@@ -863,9 +971,9 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "046bceb8b7c6c10996e77bf183f0b99936614559dfe567dd171b537e13dd755a"
+        "vertices": 896,
+        "faces": 864,
+        "sha256": "5872dbc991bc03047f6642e3127f6f744896abb0749a7e373a710e75e4685b1d"
       }
     },
     {
@@ -894,6 +1002,33 @@
         "vertices": 168,
         "faces": 162,
         "sha256": "61133dfb352ffa3d332651f7f35e4111dfcabbcf8fcea8a4e5ef03980ef1f954"
+      }
+    },
+    {
+      "name": "Kitchen sink base | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen sink base | handles",
+      "bounds_m": [
+        [
+          4.863,
+          9.422384,
+          0.3035
+        ],
+        [
+          6.8505,
+          9.454384,
+          0.83718
+        ]
+      ],
+      "geometry": {
+        "vertices": 192,
+        "faces": 144,
+        "sha256": "7c28b76861973385f9e0af10f5d5d977d01150027755591a8ef0e58bf80510fc"
       }
     },
     {
@@ -999,9 +1134,36 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
+        "vertices": 336,
+        "faces": 324,
+        "sha256": "535be78854d47223a8139122bff857e43ad1ecfd3bc9adce483837f414f5f205"
+      }
+    },
+    {
+      "name": "Kitchen tall cabinet | appliance housing | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen tall cabinet | appliance housing | handles",
+      "bounds_m": [
+        [
+          6.85,
+          10.0325,
+          0.3905
+        ],
+        [
+          6.882,
+          10.5415,
+          1.6675
+        ]
+      ],
+      "geometry": {
+        "vertices": 72,
         "faces": 54,
-        "sha256": "a820ac278f64d2fee3affe526a8444702d27c1d5ab714054ae6ce3db07215f64"
+        "sha256": "22c42eb37829e26905d0f26c492c42fa1a098a56b16c7dbbd63fa24d9d2de0fc"
       }
     },
     {
@@ -1026,9 +1188,36 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "b88823d6eb207beb908a300972c73235bbbf8a5de30efd15767d7735aad1b3fd"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "9124d0846668e8d355ba9376db2727fd4569f1543b47d0878f943ea5fce87eeb"
+      }
+    },
+    {
+      "name": "Kitchen wall cabinet | over refrigerator | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen wall cabinet | over refrigerator | handles",
+      "bounds_m": [
+        [
+          6.85,
+          11.0865,
+          1.8605
+        ],
+        [
+          6.882,
+          11.2145,
+          1.8705
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "5e60dc4caa93e6ca93afac76990c32abd3afa8ceb8b5425c4ab89b8cf6e32171"
       }
     },
     {
@@ -1053,9 +1242,36 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "2f0a9481c8a95b16441c89e20c45179e3eece2e2434eb342f07f1bacca4557f2"
+        "vertices": 168,
+        "faces": 162,
+        "sha256": "7d7b8334172c0973e7b960d4422d0b9ff3858d827c510db6b8a2a2e886ede6db"
+      }
+    },
+    {
+      "name": "Kitchen wall cabinets | right wall | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen wall cabinets | right wall | handles",
+      "bounds_m": [
+        [
+          7.181,
+          9.23225,
+          1.5555
+        ],
+        [
+          7.213,
+          9.76675,
+          1.5655
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "0d849387b4568d4642f2aa7c308fd87cd44c569c200961608bb6eb275f3b9098"
       }
     },
     {
@@ -1080,9 +1296,36 @@
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "71ab693bbc3ea74d2961662fc0daa7b4c6765f0c1b19906e35198d620a522f27"
+        "vertices": 504,
+        "faces": 486,
+        "sha256": "bdb1f0e30f48f6f92ee9b21f3ef2354603570c3f8b5c554275514fe9c4ff675f"
+      }
+    },
+    {
+      "name": "Kitchen wall cabinets | sink wall | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Kitchen wall cabinets | sink wall | handles",
+      "bounds_m": [
+        [
+          4.8765,
+          9.093,
+          1.5555
+        ],
+        [
+          6.9235,
+          9.125,
+          1.9465
+        ]
+      ],
+      "geometry": {
+        "vertices": 168,
+        "faces": 126,
+        "sha256": "1748dbdca60b33dd7d88e4ead4dcaf9a116f734e7b3c7c78f30a83234f032ed8"
       }
     },
     {
@@ -2310,7 +2553,7 @@
           2.7432
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           2.764536
         ]
@@ -2318,7 +2561,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "b4b73ca2b98e98ee9bc1bc49ea53f7447352c103ede8f7439959d1d80ca93565"
+        "sha256": "b5cc4c87a5e7b5757436fe504c70cd1de472caa42ce4935e9e0a11891823d5d4"
       }
     },
     {
@@ -2337,7 +2580,7 @@
           4.4196
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           4.440936
         ]
@@ -2345,7 +2588,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "4b05a956f9bc948002e157c89305d52d3e2d761a4d1e3db805bffef727fee1f8"
+        "sha256": "81715c8564bcc7ac4f185b5ee7cab476126211c624101c51161221627ace9bb4"
       }
     },
     {
@@ -2364,7 +2607,7 @@
           4.7244
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           4.745736
         ]
@@ -2372,7 +2615,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "3791f9ec207975eb2ee22576bd899bd024fd2274ec8c4e6933b6f5e8d0d95c58"
+        "sha256": "412a9e1c2f4674c58acc9daf02ca1754680e7820583f019023ce3d3cf96458d8"
       }
     },
     {
@@ -2486,8 +2729,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-    "bytes": 501356,
-    "sha256": "c231b916993c0cc4aac8b1c68e7859213b2b1c7075fbffe9beb1b0be8327e300"
+    "bytes": 617740,
+    "sha256": "73a4102e3373b607454e5059a6dbe7dff50eca63ff06940813da3a9a1fd5d879"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -2514,6 +2757,8 @@
       "GF powder toilet v2 | tank",
       "GF powder toilet v2 | tank lid",
       "GF powder toilet v2 | water surface",
+      "Kitchen backsplash tile | right wall",
+      "Kitchen backsplash tile | sink wall",
       "Kitchen backsplash | right wall",
       "Kitchen backsplash | sink wall",
       "Kitchen bulkhead | right wall",
@@ -2526,17 +2771,24 @@
       "Kitchen cooktop v2 | burner.003",
       "Kitchen island",
       "Kitchen island stone top",
+      "Kitchen island | handles",
       "Kitchen right base",
       "Kitchen right base stone top",
+      "Kitchen right base | handles",
       "Kitchen sink base",
       "Kitchen sink base stone top",
+      "Kitchen sink base | handles",
       "Kitchen sink v2 | bowl 1",
       "Kitchen sink v2 | bowl 2",
       "Kitchen sink v2 | faucet",
       "Kitchen tall cabinet | appliance housing",
+      "Kitchen tall cabinet | appliance housing | handles",
       "Kitchen wall cabinet | over refrigerator",
+      "Kitchen wall cabinet | over refrigerator | handles",
       "Kitchen wall cabinets | right wall",
+      "Kitchen wall cabinets | right wall | handles",
       "Kitchen wall cabinets | sink wall",
+      "Kitchen wall cabinets | sink wall | handles",
       "Laundry circular door",
       "Laundry circular door.001",
       "Laundry utility sink v2 | base",
@@ -2605,6 +2857,8 @@
       "GF powder toilet v2 | tank",
       "GF powder toilet v2 | tank lid",
       "GF powder toilet v2 | water surface",
+      "Kitchen backsplash tile | right wall",
+      "Kitchen backsplash tile | sink wall",
       "Kitchen backsplash | right wall",
       "Kitchen backsplash | sink wall",
       "Kitchen bulkhead | right wall",
@@ -2617,17 +2871,24 @@
       "Kitchen cooktop v2 | burner.003",
       "Kitchen island",
       "Kitchen island stone top",
+      "Kitchen island | handles",
       "Kitchen right base",
       "Kitchen right base stone top",
+      "Kitchen right base | handles",
       "Kitchen sink base",
       "Kitchen sink base stone top",
+      "Kitchen sink base | handles",
       "Kitchen sink v2 | bowl 1",
       "Kitchen sink v2 | bowl 2",
       "Kitchen sink v2 | faucet",
       "Kitchen tall cabinet | appliance housing",
+      "Kitchen tall cabinet | appliance housing | handles",
       "Kitchen wall cabinet | over refrigerator",
+      "Kitchen wall cabinet | over refrigerator | handles",
       "Kitchen wall cabinets | right wall",
+      "Kitchen wall cabinets | right wall | handles",
       "Kitchen wall cabinets | sink wall",
+      "Kitchen wall cabinets | sink wall | handles",
       "Laundry circular door",
       "Laundry circular door.001",
       "Laundry utility sink v2 | base",

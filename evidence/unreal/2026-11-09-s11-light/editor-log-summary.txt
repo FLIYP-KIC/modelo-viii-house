@@ -1,0 +1,33 @@
+S11 step 5, light and exposure: editor log lines (UE 5.8.4, ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log), times UTC.
+Paths shortened: <repo> = the worktree .claude/worktrees/modelo-viii-s08-export-22a6ad.
+
+[2026.11.10-03.15.05:208][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.598ms to complete.
+[2026.11.10-03.21.53:637][ 81]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.10-03.21.54:734][ 81]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.247ms to complete.
+[2026.11.10-03.22.31:105][684]Cmd: py "<repo>/scripts/unreal/lighting_place.py"
+[2026.11.10-03.22.31:805][684]LogPython: lookdev_graph: M_Light_Diffuser: cleared 0 expressions in 0 passes
+[2026.11.10-03.22.36:297][684]LogPython: lighting_place (place): passed; look day, sun azimuth 237.1 elevation 38.1, EV100 8.5, 6 fixtures off; 149/149 checks; report <repo>/work/lighting-place-place-20261110T032236Z.json
+[2026.11.10-03.23.44:174][893]Cmd: py "<repo>/scripts/unreal/s11_views.py --modes lit --exposure-offsets 1 0 -1 --first-warmup 20"
+[2026.11.10-03.34.19:617][203]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit --exposure-offsets 1 0 -1 --first-warmup 20
+[2026.11.10-03.34.19:673][203]LogPython: s11_views: taking 18 pictures into work/s11-views-20261110T033419Z, about 99 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.10-03.35.38:877][567]LogPython: s11_views: passed; 18/18 pictures in work/s11-views-20261110T033419Z; report <repo>/work/s11-views-s11-20261110T033538Z.json
+[2026.11.10-03.39.18:647][374]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit --exposure-offsets -1.5 -2.5 -3.5
+[2026.11.10-03.39.18:698][374]LogPython: s11_views: taking 18 pictures into work/s11-views-20261110T033918Z, about 89 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.10-03.40.27:710][407]LogPython: s11_views: passed; 18/18 pictures in work/s11-views-20261110T033918Z; report <repo>/work/s11-views-s11-20261110T034027Z.json
+[2026.11.10-03.42.49:189][ 26]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit --exposure-offsets -1.5 -2.5 -3.5
+[2026.11.10-03.42.49:290][ 26]LogPython: s11_views: taking 18 pictures into work/s11-views-20261110T034249Z, about 89 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.10-03.43.59:151][  4]LogPython: s11_views: passed; 18/18 pictures in work/s11-views-20261110T034249Z; report <repo>/work/s11-views-s11-20261110T034359Z.json
+[2026.11.10-03.51.16:516][451]Cmd: py "<repo>/scripts/unreal/lighting_place.py" --look day-lights-on
+[2026.11.10-03.51.16:700][451]LogPython: lookdev_graph: M_Light_Diffuser: cleared 3 expressions in 2 passes
+[2026.11.10-03.51.18:261][451]LogPython: lighting_place (place): passed; look day-lights-on, sun azimuth 237.1 elevation 38.1, EV100 11.0, 6 fixtures on; 149/149 checks; report <repo>/work/lighting-place-place-20261110T035118Z.json
+[2026.11.10-03.53.01:881][ 73]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit
+[2026.11.10-03.53.01:949][ 73]LogPython: s11_views: taking 6 pictures into work/s11-views-20261110T035301Z, about 47 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.10-03.53.42:824][560]LogPython: s11_views: passed; 6/6 pictures in work/s11-views-20261110T035301Z; report <repo>/work/s11-views-s11-20261110T035342Z.json
+[2026.11.10-03.56.29:403][185]Cmd: py "<repo>/scripts/unreal/lighting_place.py"
+[2026.11.10-03.56.29:516][185]LogPython: lookdev_graph: M_Light_Diffuser: cleared 3 expressions in 2 passes
+[2026.11.10-03.56.30:723][185]LogPython: lighting_place (place): passed; look day, sun azimuth 237.1 elevation 38.1, EV100 11.0, 6 fixtures off; 149/149 checks; report <repo>/work/lighting-place-place-20261110T035630Z.json
+[2026.11.10-03.57.45:460][723]Cmd: py "<repo>/scripts/unreal/s11_views.py" --modes lit
+[2026.11.10-03.57.45:524][723]LogPython: s11_views: taking 6 pictures into work/s11-views-20261110T035745Z, about 47 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.10-03.58.25:920][422]LogPython: s11_views: passed; 6/6 pictures in work/s11-views-20261110T035745Z; report <repo>/work/s11-views-s11-20261110T035825Z.json
+[2026.11.10-04.00.35:136][963]Cmd: py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting"
+[2026.11.10-04.00.35:533][963]LogPython: verify_house: 19/19 passed; report <repo>/work/unreal-house-verify.json

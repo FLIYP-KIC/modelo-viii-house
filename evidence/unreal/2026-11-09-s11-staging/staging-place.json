@@ -1,0 +1,499 @@
+{
+ "run_at_utc": "2026-11-09T22:57:53+00:00",
+ "mode": "place",
+ "staging_file": "unreal/staging/staging.json",
+ "sublevel": "/Game/House/Maps/L_House_Staging",
+ "removed": 0,
+ "sublevel_created": true,
+ "models": {
+  "modern_arm_chair_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/modern_arm_chair_01/modern_arm_chair_01_2k.gltf",
+   "files_checked": 8,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "bounds_cm": [
+    [
+     -40.68087387084961,
+     -57.54517364501953,
+     0.03815953806042671
+    ],
+    [
+     41.35356903076172,
+     41.11099624633789,
+     102.3233642578125
+    ]
+   ],
+   "bounds_drift_cm": 0.046
+  },
+  "side_table_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/side_table_01/side_table_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/side_table_01/side_table_01_2k/StaticMeshes/side_table_01_2k.side_table_01_2k",
+   "bounds_cm": [
+    [
+     -27.500003814697266,
+     -22.5,
+     -0.23564721643924713
+    ],
+    [
+     27.500003814697266,
+     22.5,
+     54.83058166503906
+    ]
+   ],
+   "bounds_drift_cm": 0.036
+  },
+  "coffee_table_round_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/coffee_table_round_01/coffee_table_round_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/coffee_table_round_01/coffee_table_round_01_2k/StaticMeshes/coffee_table_round_01_2k.coffee_table_round_01_2k",
+   "bounds_cm": [
+    [
+     -65.06505584716797,
+     -65.06507873535156,
+     -0.13774335384368896
+    ],
+    [
+     65.0650405883789,
+     65.06507873535156,
+     48.963199615478516
+    ]
+   ],
+   "bounds_drift_cm": 0.038
+  },
+  "potted_plant_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_01/potted_plant_01_2k.gltf",
+   "files_checked": 8,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/potted_plant_01/potted_plant_01_2k/StaticMeshes/potted_plant_01_2k.potted_plant_01_2k",
+   "bounds_cm": [
+    [
+     -33.8367919921875,
+     -36.36787796020508,
+     -1.3706624507904053
+    ],
+    [
+     24.901918411254883,
+     26.988601684570312,
+     133.64573669433594
+    ]
+   ],
+   "bounds_drift_cm": 0.046
+  },
+  "potted_plant_02": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_02/potted_plant_02_2k.gltf",
+   "files_checked": 8,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/potted_plant_02/potted_plant_02_2k/StaticMeshes/potted_plant_02_2k.potted_plant_02_2k",
+   "bounds_cm": [
+    [
+     -39.6660041809082,
+     -42.03125762939453,
+     0.005296462681144476
+    ],
+    [
+     30.44969940185547,
+     23.7073974609375,
+     84.1231689453125
+    ]
+   ],
+   "bounds_drift_cm": 0.05
+  },
+  "ceramic_vase_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/ceramic_vase_01/ceramic_vase_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "bounds_cm": [
+    [
+     -10.181723594665527,
+     -10.181842803955078,
+     0.1208987906575203
+    ],
+    [
+     10.181723594665527,
+     10.181790351867676,
+     40.147727966308594
+    ]
+   ],
+   "bounds_drift_cm": 0.048
+  },
+  "potted_plant_04": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_04/potted_plant_04_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "bounds_cm": [
+    [
+     -8.394315719604492,
+     -8.394315719604492,
+     0.03753884881734848
+    ],
+    [
+     8.394316673278809,
+     10.080826759338379,
+     26.783306121826172
+    ]
+   ],
+   "bounds_drift_cm": 0.038
+  },
+  "wooden_bowl_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/wooden_bowl_01/wooden_bowl_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "bounds_cm": [
+    [
+     -15.684805870056152,
+     -15.391572952270508,
+     0.05474991723895073
+    ],
+    [
+     15.623357772827148,
+     15.522665023803711,
+     9.424005508422852
+    ]
+   ],
+   "bounds_drift_cm": 0.045
+  },
+  "wooden_cutting_board": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-11-09-s11-polyhaven-staging/wooden_cutting_board/wooden_cutting_board_2k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "bounds_cm": [
+    [
+     -22.42254638671875,
+     -12.329595565795898,
+     0.007586209569126368
+    ],
+    [
+     22.566415786743164,
+     12.335657119750977,
+     4.132890224456787
+    ]
+   ],
+   "bounds_drift_cm": 0.036
+  },
+  "sofa": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/staging/s11/sofa.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "bounds_cm": [
+    [
+     -104.99999237060547,
+     -45.0,
+     0.0
+    ],
+    [
+     104.99999237060547,
+     45.0,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dining_table": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/staging/s11/dining_table.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/dining_table/dining_table/StaticMeshes/dining_table.dining_table",
+   "bounds_cm": [
+    [
+     -80.0,
+     -45.0,
+     0.0
+    ],
+    [
+     80.0,
+     45.0,
+     75.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dining_chair": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/staging/s11/dining_chair.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "bounds_cm": [
+    [
+     -22.5,
+     -20.0,
+     0.0
+    ],
+    [
+     22.5,
+     25.0,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "counter_stool": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/staging/s11/counter_stool.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "bounds_cm": [
+    [
+     -20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     20.0,
+     65.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "rug": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/modelo-viii-s08-export-22a6ad/exports/staging/s11/rug.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "bounds_cm": [
+    [
+     -100.0,
+     -110.0,
+     0.0
+    ],
+    [
+     100.0,
+     110.0,
+     0.800000011920929
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  }
+ },
+ "pieces": [
+  {
+   "label": "Staging | Rug",
+   "model": "rug",
+   "location_cm": [
+    185.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_jute": "MI_Staging_Jute"
+   }
+  },
+  {
+   "label": "Staging | Sofa",
+   "model": "sofa",
+   "location_cm": [
+    62.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Coffee table",
+   "model": "coffee_table_round_01",
+   "location_cm": [
+    200.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Succulent",
+   "model": "potted_plant_04",
+   "location_cm": [
+    220.0,
+    -872.0,
+    49.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Side table",
+   "model": "side_table_01",
+   "location_cm": [
+    45.0,
+    -1020.5,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Armchair",
+   "model": "modern_arm_chair_01",
+   "location_cm": [
+    240.0,
+    -1055.0,
+    0.76
+   ],
+   "yaw": 13.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Leafy plant",
+   "model": "potted_plant_02",
+   "location_cm": [
+    58.0,
+    -1095.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Dining table",
+   "model": "dining_table",
+   "location_cm": [
+    178.0,
+    -1315.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 1",
+   "model": "dining_chair",
+   "location_cm": [
+    105.0,
+    -1275.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 2",
+   "model": "dining_chair",
+   "location_cm": [
+    105.0,
+    -1355.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 3",
+   "model": "dining_chair",
+   "location_cm": [
+    251.0,
+    -1275.0,
+    0.76
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 4",
+   "model": "dining_chair",
+   "location_cm": [
+    251.0,
+    -1355.0,
+    0.76
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Vase",
+   "model": "ceramic_vase_01",
+   "location_cm": [
+    178.0,
+    -1315.0,
+    75.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Tall plant",
+   "model": "potted_plant_01",
+   "location_cm": [
+    55.0,
+    -1462.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Counter stool 1",
+   "model": "counter_stool",
+   "location_cm": [
+    480.0,
+    -1143.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Counter stool 2",
+   "model": "counter_stool",
+   "location_cm": [
+    542.0,
+    -1143.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Wooden bowl",
+   "model": "wooden_bowl_01",
+   "location_cm": [
+    568.0,
+    -1117.0,
+    91.44
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Cutting board",
+   "model": "wooden_cutting_board",
+   "location_cm": [
+    662.0,
+    -908.0,
+    91.44
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  }
+ ],
+ "placed": 18,
+ "status": "passed"
+}

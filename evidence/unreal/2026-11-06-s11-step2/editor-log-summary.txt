@@ -1,0 +1,25 @@
+Editor log: ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log, S11 editor session (opened 2026-11-05 15:14 local, closed 2026-11-06 17:53 local; UE 5.8.4). The one editor session covers S11 steps 1 and 2; log times are UTC.
+Unable to Check Out lines: 0
+LogPython Error lines: 0 (0 tracebacks)
+Shader compile errors: 0
+'Invalid material ... used on Nanite static mesh' lines: 0
+Warnings worth noting:
+  160 nearly-zero normals/bi-normals/tangents lines (79 meshes) during the reimport of groups 01, 02, 03 and 09 (2026-11-06 17:16 UTC). They include the step 2 pieces (cabinet handles, backsplash band and tile, the five tile-base pieces, the island and its top), the kitchen cabinets, Ground_floor_finish and Upper_floor_finish, plus fixtures that S09 also reported. Unlike the stair session, the new pieces did raise them. IMPORT-002 covers the normals inspection (S11)
+  audio-device, editor-layout, analytics/HTTP-shutdown and MCP-plugin notices: unrelated to the house
+Commands run (in order; py lines typed by the owner; <repo> = the Claude worktree):
+Step 1 (2026-11-05):
+Cmd: py "<repo>/scripts/unreal/s11_views.py"    19:37 UTC, opened L_House; 0/12 pictures (first picture not written within 20 s)
+Cmd: MAP LOAD .../House/Maps/L_House.umap
+Cmd: py "<repo>/scripts/unreal/s11_views.py"    19:47 and 21:50 UTC, 0/12 pictures each (same cause)
+Cmd: py "<repo>/scripts/unreal/s11_views.py"    22:13 UTC, after the background-throttle fix: passed, 12/12
+Step 2 (2026-11-06):
+Cmd: py "<repo>/scripts/unreal/lookdev_build.py"    17:06:18 and 17:06:34 UTC (the line pasted twice): passed, but the graphs kept growing (Opaque 185 then 216 expressions)
+Cmd: py "<repo>/scripts/unreal/lookdev_build.py"    17:13:06 UTC, with lookdev_graph.clear(): passed; Opaque 124, Wood 85, Metal 72, Ceramic 71, Glass 4 expressions
+Cmd: py "<repo>/scripts/unreal/import_house.py" --reimport --only 01 02 03 09    17:16 UTC, 4 groups done
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json    17:17 UTC: 644 meshes, 14 rule changes, 0 breaking a rule
+Cmd: py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json    18:54 UTC, repeated by accident: 0 rule changes
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --apply    18:54 UTC: passed, 646/647 slots, 16 changed
+Cmd: py "<repo>/scripts/unreal/lookdev_assign.py" --check    19:45 UTC: passed, 646/647 slots, 0 changed
+Cmd: py "<repo>/scripts/unreal/verify_house.py" --output work/s11-step2-verify.json    19:46 UTC: 19/19 passed
+Cmd: py "<repo>/scripts/unreal/s11_views.py"    19:46 UTC (run 1) and 21:45 UTC (run 2): passed, 12/12 each
+Cmd: QUIT_EDITOR    21:53 UTC

@@ -1,0 +1,38 @@
+S11 step 7 (LOOK-001): editor log lines (UE 5.8.4, ~/Library/Logs/Unreal Engine/ModelVIIIEditor/ModelVIII.log), times UTC.
+Paths shortened: <repo> = the worktree .claude/worktrees/modelo-viii-s08-export-22a6ad; <project> = the main checkout's unreal/ModelVIII; ~ = the home folder.
+Unreal started 2026-11-12 02:56 UTC (2026-11-11 22:56 AST) from the .uproject by path (no extra switches); the owner pasted each py line.
+Pictures only: no package was saved (0 LogSavePackage lines), and afterwards archive_unreal.status() found the project unchanged since ModelVIII-20261112T011107Z.zip.
+
+[2026.11.12-02.57.10:819][  0]Cmd: MAP LOAD FILE="<project>/Content/ThirdPerson/Lvl_ThirdPerson.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-02.57.11:288][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.846ms to complete.
+[2026.11.12-02.57.11:311][  0]LogUnrealEdMisc: Total Editor Startup Time, took 16.930
+[2026.11.12-02.59.33:572][847]Cmd: py unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level("/Game/House/Maps/L_House")
+[2026.11.12-02.59.33:597][847]Cmd: MAP LOAD FILE="<project>/Content/House/Maps/L_House.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.11.12-02.59.34:612][847]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.164ms to complete.
+[2026.11.12-03.05.04:770][ 16]Cmd: py "<repo>/scripts/unreal/s11_views.py" --spots s11 --modes lit normal
+[2026.11.12-03.05.05:235][ 16]LogPython: s11_views: taking 12 pictures into work/s11-views-20261112T030505Z, about 68 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.12-03.06.00:465][590]LogPython: s11_views: passed; 12/12 pictures in work/s11-views-20261112T030505Z; report <repo>/work/s11-views-s11-20261112T030600Z.json
+[2026.11.12-03.10.16:694][155]Cmd: py "<repo>/scripts/unreal/s11_views.py" --spots family --modes lit normal
+[2026.11.12-03.10.16:757][155]LogPython: s11_views: taking 6 pictures into work/s11-views-20261112T031016Z, about 36 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.12-03.10.46:508][521]LogPython: s11_views: passed; 6/6 pictures in work/s11-views-20261112T031016Z; report <repo>/work/s11-views-family-20261112T031046Z.json
+[2026.11.12-03.11.35:400][792]Cmd: py "<repo>/scripts/unreal/s11_views.py" --spots powder --modes lit
+[2026.11.12-03.11.35:449][792]LogPython: s11_views: taking 2 pictures into work/s11-views-20261112T031135Z, about 19 s; Unreal may go behind other windows, but keep part of its window visible and do not minimize it; leave its viewport alone until the report line appears
+[2026.11.12-03.11.52:173][610]LogPython: s11_views: passed; 2/2 pictures in work/s11-views-20261112T031135Z; report <repo>/work/s11-views-powder-20261112T031152Z.json
+[2026.11.12-03.22.10:078][689]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.11.12-03.22.10:391][690]LogExit: Preparing to exit.
+
+Known warning, logged once per material when L_House loads (as since S11 step 4 for the plants): 14 glTF materials with a translucent blend mode on Nanite staging meshes, 'Only opaque or masked blend modes are currently supported'. The leaves and bottles render in the pictures.
+  potted_plant_01_2k: potted_plant_01_leaves
+  potted_plant_02_2k: potted_plant_02_leaves
+  wine_bottles_01_2k: wine_bottles_01_clearwater
+  wine_bottles_01_2k: wine_bottles_01_ftero_vinea_01
+  wine_bottles_01_2k: wine_bottles_01_ftero_vinea_02
+  wine_bottles_01_2k: wine_bottles_01_glass_clear
+  wine_bottles_01_2k: wine_bottles_01_glass_green
+  wine_bottles_01_2k: wine_bottles_01_glass_orange
+  wine_bottles_01_2k: wine_bottles_01_glass_yellow
+  wine_bottles_01_2k: wine_bottles_01_intertwine
+  wine_bottles_01_2k: wine_bottles_01_seal_cork
+  wine_bottles_01_2k: wine_bottles_01_wine_clear
+  wine_bottles_01_2k: wine_bottles_01_wine_light_red
+  wine_bottles_01_2k: wine_bottles_01_wine_red

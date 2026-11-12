@@ -1,7 +1,10 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-26 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
-stair review of 2026-11-04), the owner's design answers (D022: the carport's glass garage door), places the engineer-sheet elements of
+Applies the drawing corrections F-01...F-06 and F-14...F-41 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: the S11 door check; F-40, F-41: the
+doors measured against A-1's swings), the owner's design
+answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places
+the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
@@ -21,6 +24,7 @@ from mathutils import Matrix, Vector
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import place_elements  # noqa: E402  (module beside this script, found once ROOT is known)
+import room_detail  # noqa: E402  (pure geometry of the S11 reference room, tested by test_room_detail.py)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -114,12 +118,12 @@ def box_mesh(name, inverse, low, high):
     return boxes_mesh(name, inverse, [(low, high)])
 
 
-def set_box(fix, name, low, high):
-    """Replace an object's mesh with a box, keeping its name, materials and modifiers."""
+def set_boxes(fix, name, boxes, action):
+    """Replace an object's mesh with boxes (world corners), keeping its name, materials and modifiers."""
     o = obj(name)
     before = snapshot(o)
     old = o.data
-    mesh = box_mesh(old.name + " v3", o.matrix_world.inverted(), low, high)
+    mesh = boxes_mesh(old.name + " v3", o.matrix_world.inverted(), boxes)
     for material in old.materials:
         mesh.materials.append(material)
     o.data = mesh
@@ -127,7 +131,12 @@ def set_box(fix, name, low, high):
         data_name = old.name
         bpy.data.meshes.remove(old)
         mesh.name = data_name
-    log(fix, o, "rebuilt as a box", before)
+    log(fix, o, action, before)
+
+
+def set_box(fix, name, low, high):
+    """Replace an object's mesh with a box, keeping its name, materials and modifiers."""
+    set_boxes(fix, name, [(low, high)], "rebuilt as a box")
 
 
 def add_boxes(fix, name, boxes, material, collection):
@@ -139,7 +148,7 @@ def add_boxes(fix, name, boxes, material, collection):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     log(fix, o, "added", None)
     return o
@@ -152,7 +161,7 @@ def add_box(fix, name, low, high, material, collection, bevel_like=None):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     if bevel_like:
         template = next(m for m in obj(bevel_like).modifiers if m.type == "BEVEL")
@@ -182,7 +191,7 @@ def add_prism(fix, name, profile, y_range, material, collection):
     mesh.materials.append(bpy.data.materials[material])
     o = bpy.data.objects.new(name, mesh)
     require_name(o, name)
-    o.location = middle
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
     bpy.data.collections[collection].objects.link(o)
     log(fix, o, "added", None)
     return o
@@ -269,6 +278,204 @@ def fix_master_wc():
             target.x = 2.260 + 2.946 - target.x  # handle on the free end
         duplicate("F-06", o.name, o.name.replace("Door 7 | powder room", "Interior door | Master WC"), target,
                   wall.users_collection[0].name)
+
+
+# --- F-31 half bath: door 7 belongs in the right wall's 2'-3" opening, after 2'-3" of wall, hinged at the rear and opening
+# into the bath; the 4" rear wall is solid across (A-1, A-5). v2 set the door in the rear wall, facing the living room.
+# Runs after F-06, which copies door 7 to the master WC from its v2 place.
+def fix_powder_door():
+    parts = named("Door 7 | powder room")
+    frame_low, frame_high = world_bounds(obj("Door 7 | powder room | rail"))
+    right_low, right_high = world_bounds(obj("Powder room right | wall"))
+    rear_low = world_bounds(obj("Powder room rear | wall"))[0]
+    if centre(obj("Door 7 | powder room | handle")).x < (frame_low.x + frame_high.x) / 2:
+        raise RuntimeError("door 7's handle is no longer at its high-x end; the hinge end below would be wrong")
+    hinge = Vector((frame_low.x, (frame_low.y + frame_high.y) / 2, 0))  # the frame's hinge end, on its centre line
+    target = Vector(((right_low.x + right_high.x) / 2, rear_low.y, 0))  # the rear wall's bath face, mid right wall
+    turn = Matrix.Translation(target) @ Matrix.Rotation(-math.pi / 2, 4, "Z") @ Matrix.Translation(-hinge)
+    for o in parts:
+        before = snapshot(o)
+        o.matrix_world = turn @ o.matrix_world
+        log("F-31", o, f"turned 90 degrees into the right wall's opening y {right_high.y:.3f}-{rear_low.y:.3f} m, "
+            "hinged at the rear", before)
+    frame = obj("Door 7 | powder room | rail")
+    low, high = world_bounds(frame)
+    fits = abs(low.y - right_high.y) < 1e-3 and abs(high.y - rear_low.y) < 1e-3 and right_low.x < low.x < high.x < right_high.x
+    if not fits:
+        raise RuntimeError(f"door 7's frame landed at {snapshot(frame)}, not in the opening")
+    set_face("F-31", "Powder room rear | wall", "x", "max", right_high.x)
+
+
+# --- S11 door check (2026-11-11, DOOR-001). F-32...F-38 put seven doors where A-1 draws them; all came from v2. A-1
+# draws every door open, its arc centred on the hinge; a model door is closed, hinged at the frame end away from its
+# handle. Frames, jambs, leaves and handles are plain boxes, so a door hung from its other jamb only needs its handle
+# moved. These run before the engineer elements: E-1 draws the hall's 3-way switch E1-095 on the hall wall F-32 closes.
+DOOR_FIT = 1e-3       # metres: a moved frame must land this close to its opening
+DOOR_END = 0.01       # metres: tells a frame's two ends apart, 0.6 m or more apart
+DOOR_2_8 = 32 * 0.0254
+
+
+def door_frame(door):
+    """A door's frame (its sill rail's bounds), the index of its long axis, and the coordinate of its hinge end."""
+    low, high = world_bounds(obj(door + " | rail"))
+    i = 0 if high.x - low.x > high.y - low.y else 1
+    handle = centre(obj(door + " | handle"))[i]
+    return low, high, i, (low[i] if handle > (low[i] + high[i]) / 2 else high[i])
+
+
+def turn_door(fix, door, target, note):
+    """Turn a door hinged at the low-y end of a frame along y by 90 degrees anticlockwise (seen from above) about that
+    hinge end, so it lands on `target` (plan x, y) and the frame runs from there toward -x."""
+    low, high, i, hinge = door_frame(door)
+    if i != 1 or abs(hinge - low.y) > DOOR_END:
+        raise RuntimeError(f"{door}: expected a frame along y, hinged at its low-y end")
+    pivot = Vector(((low.x + high.x) / 2, low.y, 0))
+    turn = Matrix.Translation(Vector((*target, 0))) @ Matrix.Rotation(math.pi / 2, 4, "Z") @ Matrix.Translation(-pivot)
+    for o in named(door):
+        before = snapshot(o)
+        o.matrix_world = turn @ o.matrix_world
+        log(fix, o, note, before)
+
+
+def rehang(fix, door, hinge_at):
+    """Hang a door from its other jamb: its handle moves to the mirror place across the frame's middle. The jambs and the
+    leaf are boxes centred in the frame, so nothing else changes. `hinge_at` is the frame end A-1 hinges it at."""
+    low, high, i, hinge = door_frame(door)
+    middle = (low[i] + high[i]) / 2
+    leaf = next(o for o in named(door) if o.name.endswith(("| door leaf", "| glass")))
+    if abs(centre(leaf)[i] - middle) > DOOR_FIT:
+        raise RuntimeError(f"{door}: its leaf is not centred in its frame")
+    other = high[i] if abs(hinge - low[i]) < DOOR_END else low[i]
+    if abs(other - hinge_at) > DOOR_END:
+        raise RuntimeError(f"{door}: hinged at {hinge:.4f} m; its other end, {other:.4f} m, is not {hinge_at:.4f} m")
+    handle = obj(door + " | handle")
+    delta = [0.0, 0.0, 0.0]
+    delta[i] = 2 * (middle - centre(handle)[i])
+    translate(fix, [handle], delta)
+    if abs(door_frame(door)[3] - hinge_at) > DOOR_END:
+        raise RuntimeError(f"{door}: still not hinged at {hinge_at:.4f} m")
+
+
+def fix_bedroom_3_doors():
+    """F-32, F-33: bedroom 3's door and its walk-in closet's door stand in the two rear walls at the hall end, in the
+    2'-8" openings x 2.591-3.404 m, hinged by the hall wall; v2 set both in the hall wall (the drawn open leaf, which lies
+    along it, taken for a door in it). A-1 draws the hall wall solid from the master bedroom's wall to bedroom 3's rear
+    wall. The closet's rear wall stops where its opening starts (chain 3'-8" + 4'-4" + 2'-8" + 6"), and the closet's
+    shelves stop as far short of that end as they stopped short of v2's."""
+    hall = "Bedroom 3 hall wall | wall"
+    hall_low, hall_high = world_bounds(obj(hall))
+    rear_low, rear_high = world_bounds(obj("Bedroom 3 rear wall | wall"))
+    back_low, back_high = world_bounds(obj("Bedroom 3 wardrobe back | wall"))
+    master_high = world_bounds(obj("Master bedroom north partition | wall"))[1]
+    shelves = [obj(f"Wardrobe shelf.{n:03d}") for n in (6, 7, 8)]
+    if any(not (back_high.x - 0.1 < world_bounds(o)[1].x < back_high.x and world_bounds(o)[1].y < back_low.y) for o in shelves):
+        raise RuntimeError("the walk-in closet's shelves are no longer along its rear wall, short of its end")
+    for fix, door, (wall_low, wall_high), where in (
+            ("F-32", "Interior door | Bedroom 3", (rear_low, rear_high), "bedroom 3's rear wall"),
+            ("F-33", "Interior door | Bedroom 3 wardrobe", (back_low, back_high), "the walk-in closet's rear wall")):
+        turn_door(fix, door, (hall_low.x, (wall_low.y + wall_high.y) / 2),
+                  f"turned 90 degrees into {where}'s opening x {rear_high.x:.3f}-{hall_low.x:.3f} m, hinged by the hall wall")
+        low, high, _, hinge = door_frame(door)
+        fits = (abs(low.x - rear_high.x) < DOOR_FIT and abs(high.x - hall_low.x) < DOOR_FIT and abs(hinge - high.x) < DOOR_FIT
+                and abs(high.x - low.x - DOOR_2_8) < DOOR_FIT and wall_low.y < low.y < high.y < wall_high.y)
+        if not fits:
+            raise RuntimeError(f"{door}'s frame landed at {snapshot(obj(door + ' | rail'))}, not in its opening")
+    set_face("F-33", "Bedroom 3 wardrobe back | wall", "x", "max", rear_high.x)
+    for o in shelves:
+        set_face("F-33", o.name, "x", "max", world_bounds(o)[1].x - (back_high.x - rear_high.x))
+    set_face("F-32", hall, "y", "max", rear_high.y)
+    set_face("F-33", hall, "y", "min", master_high.y)
+
+
+def fix_master_bedroom_door():
+    """F-34: the master bedroom's door 4" to the right, into A-1's opening x 3.658-4.470 m (the chain at the hall's front
+    end: 6" + 4" + 2'-8" + 4"), hinged by the walk-in closet's 4" wall and swinging into the hall; the walls each side
+    follow it."""
+    door = "Interior door | Master bedroom"
+    closet_low = world_bounds(obj("Master closet left partition | wall"))[0]
+    hall_high = world_bounds(obj("Bedroom 3 hall wall | wall"))[1]
+    translate("F-34", named(door), (closet_low.x - door_frame(door)[1].x, 0, 0))
+    low, high, _, _ = door_frame(door)
+    if abs(low.x - (hall_high.x + 4 * 0.0254)) > DOOR_FIT:
+        raise RuntimeError(f"{door}'s frame starts at x {low.x:.4f} m, not 4\" past the hall wall")
+    set_face("F-34", "Master bedroom north partition | wall", "x", "max", low.x)
+    set_face("F-34", "Master bedroom north partition | wall.001", "x", "min", high.x)
+    rehang("F-34", door, high.x)
+
+
+def fix_door_hands():
+    """F-35...F-38: four doors hung from the wrong jamb. A-1 hinges door 3 by the storage closet's 4" wall, the master
+    bath's and the laundry's doors at the rear, their leaves opening along the rear walls, and bedroom 2's walk-in
+    closet door at its right end."""
+    for fix, door, hinge_at in (("F-35", "Door 3 | carport entrance", 4.521), ("F-36", "Interior door | Master bath", 4.623),
+                                ("F-37", "Interior door | Laundry", 11.914), ("F-38", "Interior door | Bedroom 2 closet", 1.880)):
+        rehang(fix, door, hinge_at)
+
+
+# --- F-40, F-41: found after F-32...F-38, by measuring every door's drawn swing on A-1 against the model (2026-11-12,
+# D036). Each swing is centred 1 1/2" inside its opening (the jamb); two doors were off by more than that.
+DOOR_3_0 = 36 * 0.0254
+
+
+def fix_master_wardrobe_door():
+    """F-40: the master walk-in closet's door stands in the partition's rear line, as A-1 draws it. F-14 moved the
+    partition's right part 3" back to A-1's line and left this door on the front one; A-1 steps the partition back at
+    the closet's 4" wall, so the door goes with the wall on its right."""
+    door = "Interior door | Master wardrobe"
+    wall_low, wall_high = world_bounds(obj("Master bedroom north partition | wall.002"))
+    low, high, _, _ = door_frame(door)
+    shift = (wall_low.y + wall_high.y - low.y - high.y) / 2
+    if abs(shift - 0.075) > DOOR_FIT:  # F-14's 3" step, which fix_master_partition makes first
+        raise RuntimeError(f"{door}: expected to move 0.075 m back with the partition, not {shift:.4f} m")
+    translate("F-40", named(door), (0, shift, 0))
+    low, high, _, hinge = door_frame(door)
+    if not (abs(high.x - wall_low.x) < DOOR_FIT and abs(hinge - low.x) < DOOR_FIT
+            and wall_low.y < low.y < high.y < wall_high.y):
+        raise RuntimeError(f"{door}'s frame landed at {snapshot(obj(door + ' | rail'))}, not in the partition's rear line")
+
+
+def fix_laundry_door():
+    """F-41: A-1 writes the laundry door's opening 3'-0" from the rear wall and draws a 2'-9" swing in it; v2 has the
+    type-6 2'-8". The hinge end stays at the rear (F-37); the latch jamb, the handle and the corridor wall's end move 4"
+    toward the front, and the sill, the head and the leaf grow to meet them. A 3'-0" rough opening fits A-6's door 5,
+    2'-10" (RFI-011)."""
+    door, wall = "Interior door | Laundry", "Laundry and bath corridor wall | wall"
+    low, high, i, hinge = door_frame(door)
+    if i != 1 or abs(hinge - high.y) > DOOR_FIT or abs(high.y - low.y - DOOR_2_8) > DOOR_FIT:
+        raise RuntimeError(f"{door}: expected a 2'-8\" frame along y, hinged at its rear end")
+    if abs(world_bounds(obj(wall))[1].y - low.y) > DOOR_FIT:
+        raise RuntimeError(f"{wall} no longer ends at the laundry door")
+    start = high.y - DOOR_3_0
+    delta = start - low.y
+    for part in ("rail", "rail.001", "door leaf"):
+        name = f"{door} | {part}"
+        set_face("F-41", name, "y", "min", world_bounds(obj(name))[0].y + delta)
+    latch = min((obj(door + " | jamb"), obj(door + " | jamb.001")), key=lambda o: centre(o).y)
+    translate("F-41", [latch, obj(door + " | handle")], (0, delta, 0))
+    set_face("F-41", wall, "y", "max", start)
+    low, high, _, hinge = door_frame(door)
+    leaf = centre(obj(door + " | door leaf")).y
+    if abs(high.y - low.y - DOOR_3_0) > DOOR_FIT or abs(hinge - high.y) > DOOR_FIT or abs(leaf - (low.y + high.y) / 2) > DOOR_FIT:
+        raise RuntimeError(f"{door}'s frame is {snapshot(obj(door + ' | rail'))}, not a 3'-0\" opening hinged at the rear")
+
+
+# --- F-39: every door's rough opening is 8'-0" high, up to the slab (A-6 doors schedule); the doors are 7'-10" (door 4:
+# 8'-0"), and the 2" over them is the frame's head. v2's heads stop at the doors, which left a 5 cm slit through the
+# wall above 15 of the 16: each head now reaches the slab's underside. Runs late: it only fills.
+def fix_door_heads():
+    ceilings = sorted(world_bounds(obj(name))[0].z for name in SLABS)
+    heads = [o for o in scene.objects if o.name.startswith(("Door ", "Interior door | ")) and o.name.endswith(" | rail.001")]
+    raised = 0
+    for head in heads:
+        top = world_bounds(head)[1].z
+        ceiling = next((z for z in ceilings if z > top - DOOR_FIT), None)
+        if ceiling is None or ceiling - top > 0.06:
+            raise RuntimeError(f"{head.name}: no slab within 6 cm above its top at {top:.4f} m")
+        if ceiling - top > DOOR_FIT:
+            set_face("F-39", head.name, "z", "max", ceiling)
+            raised += 1
+    if (len(heads), raised) != (16, 15):
+        raise RuntimeError(f"expected 16 door heads with 15 short of the slab, found {len(heads)} and {raised}")
 
 
 # --- F-14 master bedroom / walk-in closet partition 3" back (A-1 vectors y 4.698-4.850 m)
@@ -425,6 +632,144 @@ def fix_stair_guard():
               "08 Stairs and guardrails")
 
 
+# --- S11 step 2 (owner approval 2026-11-06, D026): F-27 island, F-28 ceilings, F-29 tile base, and the kitchen joinery
+# and backsplash, from room_detail.py. Runs after the engineer elements, as the garage door does: the fronts, tile base
+# and backsplash would otherwise move the wall items that rays place. Two new Blender materials give the backsplash
+# tile and the cabinet hardware their own Unreal instances (materials.json); their colours here are stand-ins.
+NEW_MATERIALS = {  # name: (colour, roughness, metallic)
+    "Kitchen backsplash tile": ((0.72, 0.70, 0.66), 0.15, 0.0),
+    "Cabinet hardware": ((0.56, 0.57, 0.58), 0.30, 1.0),
+}
+SLABS = ("Upper floor slab | 6 in", "Roof slab | 5 in nominal")
+
+
+def new_material(name, colour, roughness, metallic):
+    if bpy.data.materials.get(name) is not None:
+        raise RuntimeError(f"material {name} is already used in the source file")
+    material = bpy.data.materials.new(name)
+    material.diffuse_color = (*colour, 1.0)
+    shader = next(n for n in material.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+    shader.inputs["Base Color"].default_value = (*colour, 1.0)
+    shader.inputs["Roughness"].default_value = roughness
+    shader.inputs["Metallic"].default_value = metallic
+
+
+def add_prisms(fix, name, footprints, z_range, material, collection):
+    """A new object of upright prisms, one per x-y footprint (world metres, in order around it), with its origin at the
+    centre of their bounds."""
+    points = [p for footprint in footprints for p in footprint]
+    middle = Vector(((min(p[0] for p in points) + max(p[0] for p in points)) / 2,
+                     (min(p[1] for p in points) + max(p[1] for p in points)) / 2, sum(z_range) / 2))
+    bm = bmesh.new()
+    for footprint in footprints:
+        rings = [[bm.verts.new(Vector((x, y, z)) - middle) for x, y in footprint] for z in z_range]
+        bm.faces.new(rings[0][::-1])
+        bm.faces.new(rings[1])
+        for i in range(len(footprint)):
+            j = (i + 1) % len(footprint)
+            bm.faces.new((rings[0][i], rings[0][j], rings[1][j], rings[1][i]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name)
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
+
+
+def fix_island():
+    """F-27: the top takes the drawn 5'-2" x 3'-4" outline (the v2 cabinet's bounds); the cabinet shrinks inside it."""
+    low, high = world_bounds(obj("Kitchen island"))
+    (top_low, top_high), cabinet, spec = room_detail.island(tuple(low), tuple(high))
+    stone_low, stone_high = world_bounds(obj("Kitchen island stone top"))
+    set_box("F-27", "Kitchen island stone top", (*top_low, stone_low.z), (*top_high, stone_high.z))
+    set_box("F-27", "Kitchen island", *cabinet)
+    return spec
+
+
+def fix_ceilings():
+    """F-28: the slabs' downward faces, the ceilings, take the plaster finish (A-6); nothing moves."""
+    plaster = bpy.data.materials["Warm white plaster"]
+    for name in SLABS:
+        o = obj(name)
+        if o.data.users > 1 or any(slot.link != "DATA" for slot in o.material_slots):
+            raise RuntimeError(f"{name}: shared mesh or object-linked material slots")
+        before = snapshot(o)
+        materials = o.data.materials
+        slot = next((i for i, m in enumerate(materials) if m is None), None)  # v2 left an empty slot on the upper slab
+        if slot is not None and any(face.material_index == slot for face in o.data.polygons):
+            raise RuntimeError(f"{name}: faces already use the empty slot {slot}")
+        if slot is None:
+            materials.append(plaster)
+            slot = len(materials) - 1
+        else:
+            materials[slot] = plaster
+        turn = o.matrix_world.to_3x3()
+        down = [face for face in o.data.polygons if (turn @ face.normal).normalized().z < -0.99]
+        if not down:
+            raise RuntimeError(f"{name}: no downward faces")
+        for face in down:
+            face.material_index = slot
+        if any(materials[face.material_index] is None for face in o.data.polygons):
+            raise RuntimeError(f"{name}: a face is left on an empty slot")
+        log("F-28", o, f"{len(down)} downward faces to Warm white plaster (slot {slot}); geometry unchanged", before)
+
+
+def fix_tile_base():
+    """F-29: the 3" tile base in the floor tile, on the floor finish, in the S11 rooms."""
+    floor = obj("Ground floor finish")
+    top = world_bounds(floor)[1].z
+    for name, (points, closed) in room_detail.TILE_BASE.items():
+        add_prisms("F-29", name, room_detail.band_footprints(points, closed, room_detail.TILE_BASE_PROUD),
+                   (top, top + room_detail.TILE_BASE_HEIGHT), "Light limestone floor", floor.users_collection[0].name)
+
+
+def fix_joinery(cabinets):
+    """D026: each cabinet rebuilt as body, fronts and toe kick within its own bounds, with its handles as a new object."""
+    for spec in cabinets:
+        o = obj(spec.name)
+        low, high = world_bounds(o)
+        bounds = snapshot(o)
+        bowls = room_detail.SINK_BOWLS.get(spec.name)  # D027: a sink base is open under its bowls
+        cutout = room_detail.sink_cutout([tuple(tuple(v) for v in world_bounds(obj(n))) for n in bowls]) if bowls else None
+        carcass, handles = room_detail.cabinet_boxes(spec, tuple(low), tuple(high), cutout)
+        bevel = next((m for m in o.modifiers if m.type == "BEVEL"), None)
+        if bevel is None:
+            raise RuntimeError(f"{spec.name}: no bevel modifier")
+        old_width, bevel.width = bevel.width, room_detail.EASE
+        set_boxes("D026", spec.name, carcass, f"rebuilt with {len(spec.fronts)} fronts" + (" and a toe kick" if spec.kick else "")
+                  + (" and open under its bowls (D027)" if bowls else "")
+                  + f"; bevel {old_width * 1000:.1f} to {room_detail.EASE * 1000:.0f} mm")
+        if snapshot(o) != bounds:
+            raise RuntimeError(f"{spec.name}: bounds changed from {bounds} to {snapshot(o)}")
+        if handles:
+            add_boxes("D026", spec.name + " | handles", handles, "Cabinet hardware", o.users_collection[0].name)
+
+
+def fix_backsplash():
+    """D026: each backsplash panel becomes the 4" stone band, with the linear tile above it as a new object."""
+    for side in ("sink wall", "right wall"):
+        name = f"Kitchen backsplash | {side}"
+        o = obj(name)
+        band, tile = room_detail.backsplash_parts(*(tuple(v) for v in world_bounds(o)))
+        set_box("D026", name, *band)
+        add_box("D026", f"Kitchen backsplash tile | {side}", *tile, "Kitchen backsplash tile", o.users_collection[0].name)
+
+
+def fix_reference_room():
+    for name, values in NEW_MATERIALS.items():
+        new_material(name, *values)
+    island = fix_island()
+    fix_ceilings()
+    fix_tile_base()
+    fix_joinery(room_detail.CABINETS + (island,))
+    fix_backsplash()
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -518,14 +863,15 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b and S09 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-26, the owner's carport garage door (D022), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-41, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_closet_side_wall, fix_piers, fix_grade, fix_bedroom_doors,
-                 fix_master_wc, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
+                 fix_master_wc, fix_powder_door, fix_master_partition, fix_bedroom_3_doors, fix_master_bedroom_door,
+                 fix_door_hands, fix_master_wardrobe_door, fix_laundry_door, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard):  # door and guard last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

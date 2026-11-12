@@ -66,7 +66,7 @@ A **session** is one agent work period that ends in a reviewable pull request wi
 | S08 | Full-house export, import and verification | [2 Import](phase-2-import.md) | S03, S07b | — | L | done (14 groups, 626 meshes in `L_House` and 14 sub-levels, D021; verify 18/18 at 0.0001 cm; IMPORT-001 fixed; porch-steps reimport and powder-room regression passed) |
 | S09 | Full-house update loop proof and runbook | 2 | S08 | — | M | done (docs/UPDATE_RUNBOOK.md; the glass garage door, D022, as the real change; a move, reshape, delete and rename as the test; overrides survive with per-sub-level reimports, D021; final check 19/19) |
 | S10 | Look-dev foundation (render settings, master materials, texture sourcing) | [3 Realism](phase-3-realism.md) | S08, S01 | — | L | done (D023, docs/LOOKDEV.md: 5 masters and 15 `proposed` instances from `unreal/lookdev/materials.json` on 628/629 slots; 4 Poly Haven CC0 sets; `L_LookDev`; 60 cm tile checked; verify 19/19; house 30.8–36.3 fps at 1920 × 956) |
-| S11 | Living/kitchen reference room (LOOK-001) | 3 | S10 | **Look approval** | L | proposed |
+| S11 | Living/kitchen reference room (LOOK-001) | 3 | S10 | **Look approval** | L | done 2026-11-11: the owner approved the look (D034) after steps 1–7 (D026–D034; the family room D032, fix F-31 D033); the door check left DOOR-001 open ([step 7](../sessions/2026-11-11-claude-s11-step7.md)); branch `agent/claude-s11-living-kitchen-2026-11-05`, PR #20 |
 | S12 | Interior rollout (bathrooms, bedrooms, stairs, laundry) | 3 | S11 | — | L | proposed |
 | S13 | Exterior envelope (facade, roof, glazing, carport) | 3 | S11 | — | L | proposed |
 | S14 | Lighting design (sun/sky, E-sheet fixtures, exposure) | 3 | S12, S13 | Lighting review | M | proposed |
@@ -169,6 +169,7 @@ Record every change in the log below, and in docs/DECISIONS.md when it changes s
 | 2026-11-02 | S07b done: D018 confirmed (FBX per collection). Conditions for S08: the "Preserve Editor Changed Properties" reimport strategy, reimport through the SceneImport asset, evaluated meshes under object names, collision | Unreal test on 92 meshes: the default strategy ignored Blender moves; USD merged everything into one actor, so no Unreal-side edit could be made, and its reimport added assets | Claude Code |
 | 2026-11-02 | S02 done: project at `unreal/ModelVIII`, First Person pack, settings recorded (docs/UNREAL_PROJECT.md), iCloud archive routine with a tested restore. Auto exposure off and the TAA/TSR comparison move to S09 | Turning auto exposure off before any level has a post-process volume renders every level white | Claude Code |
 | 2026-11-02 | S03 done: the reimport loop works on the v3.1 powder room (a fresh import, because the v2 import used unstable names and the default reimport strategy). Collision rules are set on meshes. Door 7 is narrower than the template characters, so the walkthrough pawn size goes to S12 (TOUR-001) | The S03 plan predates S07b's reimport-strategy finding | Claude Code |
+| 2026-11-05 | S11 scope: a few `staging` pieces in the living, dining and kitchen, placed before the light (D025); S16 keeps or replaces them and still owns the whole-house staging | Owner choice: judge the look on a lightly furnished room, not an empty one | Claude Code |
 
 ## Related documents
 

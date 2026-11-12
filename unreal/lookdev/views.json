@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "purpose": "Plan S10: the look-dev level's layout and the fixed camera spots used for frame-rate measurements (scripts/unreal/lookdev_level.py, lookdev_fps.py). Unreal centimetres; rotations in degrees (pitch, yaw, roll). The house occupies x 0 to 767, y 0 to -1598 (Blender Y negated), ground floor at z 0, upper floor at 259.08.",
+ "purpose": "Plan S10: the look-dev level's layout and the fixed camera spots used for frame-rate measurements (scripts/unreal/lookdev_level.py, lookdev_fps.py), and plan S11's inspection spots in the living, dining and kitchen (scripts/unreal/s11_views.py; \"id\" names the pictures). Unreal centimetres; rotations in degrees (pitch, yaw, roll). The house occupies x 0 to 767, y 0 to -1598 (Blender Y negated), ground floor at z 0, upper floor at 259.08.",
  "lookdev": {
   "level": "/Game/House/Maps/L_LookDev",
   "label_prefix": "LookDev ",
   "floor": {"centre": [0, 0, 0], "size_m": 6, "material": "MI_LookDev_FloorTile"},
-  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270], "y": 350, "label_size_cm": 6},
+  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270, 380, 490], "y": 350, "label_size_cm": 6},
   "reference_cube": {"centre": [50, -50, 50], "material": "MI_LookDev_Grey18"},
   "grey_card": {"centre": [-200, -150, 120], "scale": [0.3, 0.02, 0.4], "material": "MI_LookDev_Grey18"},
   "chrome_ball": {"centre": [-100, -150, 120], "diameter_cm": 30, "material": "MI_LookDev_ChromeBall"},
@@ -22,6 +22,34 @@
    {"name": "front, raised three-quarter", "location": [1300, 1100, 700], "rotation": [-22, -130, 0]},
    {"name": "ground floor, living toward kitchen", "location": [180, -1480, 160], "rotation": [-5, 90, 0]},
    {"name": "upper floor, hall", "location": [383, -800, 419], "rotation": [-5, -90, 0]}
+  ],
+  "s11": [
+   {"id": "kitchen-wide", "name": "kitchen, wide from the family room (moved 0.6 m forward on 2026-11-11: the bar shelf stands at its first place)", "location": [560, -1420, 160], "rotation": [-12, 90, 0]},
+   {"id": "kitchen-island", "name": "kitchen, island and worktop close", "location": [510, -1220, 150], "rotation": [-25, 90, 0]},
+   {"id": "kitchen-sink-wall", "name": "kitchen, sink wall from the aisle", "location": [640, -1100, 155], "rotation": [-10, 112, 0]},
+   {"id": "kitchen-from-living", "name": "kitchen, from the living room", "location": [130, -1080, 155], "rotation": [-8, 0, 0]},
+   {"id": "living-to-dining", "name": "living room, toward the dining and family rooms", "location": [150, -690, 160], "rotation": [-5, -75, 0]},
+   {"id": "dining-wall-base", "name": "dining room, wall base and floor", "location": [240, -1460, 90], "rotation": [-20, 180, 0]}
+  ],
+  "family": [
+   {"id": "family-sofa-to-tv", "name": "family room, from behind the sofa to the TV wall and the bar shelf", "location": [370, -1310, 145], "rotation": [-10, -15, 0]},
+   {"id": "family-tv-corner", "name": "family room, from the TV wall's kitchen end to the sofa and the bar shelf", "location": [685, -1195, 155], "rotation": [-12, -130, 0]},
+   {"id": "family-from-kitchen", "name": "family room, from the kitchen aisle by the refrigerator", "location": [635, -1040, 160], "rotation": [-10, -95, 0]}
+  ],
+  "powder": [
+   {"id": "powder-door-from-hall", "name": "half bath door 7 in its right wall, from the hall inside the carport door (F-31)", "location": [430, -645, 155], "rotation": [-8, -135, 0]},
+   {"id": "powder-wall-from-living", "name": "half bath rear wall, closed, from the living room (F-31)", "location": [290, -1010, 155], "rotation": [-6, 85, 0]}
+  ],
+  "doors": [
+   {"id": "bedroom3-door-from-hall", "name": "bedroom 3's door in its rear wall, from the hall's rear end (F-32)", "location": [300, -1170, 414], "rotation": [-8, 90, 0]},
+   {"id": "bedroom3-from-inside", "name": "bedroom 3, toward its door and the closed hall wall (F-32, F-33)", "location": [100, -730, 414], "rotation": [-6, -54, 0]},
+   {"id": "closet-door-from-bedroom3", "name": "bedroom 3's walk-in closet door in the closet's rear wall (F-33)", "location": [220, -960, 414], "rotation": [-8, 76, 0]},
+   {"id": "hall-to-master-bedroom", "name": "the hall toward the master bedroom's door, the hall wall closed (F-33, F-34)", "location": [400, -800, 414], "rotation": [-5, 90, 0]},
+   {"id": "master-bedroom-doors", "name": "the master bath's and the master bedroom's doors from the bedroom (F-34, F-36)", "location": [500, -250, 414], "rotation": [-8, -138, 0]},
+   {"id": "laundry-door", "name": "the laundry's door, facing it from the hall's rear end (F-37)", "location": [290, -1150, 414], "rotation": [-8, 0, 0]},
+   {"id": "bedroom2-closet-door", "name": "bedroom 2's walk-in closet door from the bedroom (F-38)", "location": [180, -1450, 414], "rotation": [-8, 99, 0]},
+   {"id": "carport-door-from-hall", "name": "door 3 from the hall inside it (F-35)", "location": [400, -790, 155], "rotation": [-6, 89, 0]},
+   {"id": "master-closet-door", "name": "the master bedroom's door and its walk-in closet's door, set 3\" further back (F-34, F-40)", "location": [420, -240, 414], "rotation": [-6, -80, 0]}
   ]
  }
 }

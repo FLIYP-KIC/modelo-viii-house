@@ -61,8 +61,15 @@
       "blender": "Pale stone worktop",
       "unreal_family": "M_Arch_Opaque",
       "unreal_instance": "MI_Worktop_Stone",
-      "used_on": "kitchen counters, island, backsplash",
+      "used_on": "kitchen counters, island, the backsplash's 4\" band",
       "drawing_finish": "A-5 shows a backsplash; product not specified (RFI-009)"
+    },
+    {
+      "blender": "Kitchen backsplash tile",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Tile_KitchenBacksplash",
+      "used_on": "kitchen backsplash above its 4\" band (S11, D026)",
+      "drawing_finish": "A-5 elevations 1, 2: linear tile; product not specified (RFI-009)"
     },
     {
       "blender": "Interior pale oak",
@@ -94,6 +101,12 @@
       "unreal_family": "M_Arch_Metal",
       "unreal_instance": "MI_Metal_BrushedChrome",
       "used_on": "one v2 tour object in collection 01 (Tour | Shower control)"
+    },
+    {
+      "blender": "Cabinet hardware",
+      "unreal_family": "M_Arch_Metal",
+      "unreal_instance": "MI_Metal_CabinetHardware",
+      "used_on": "kitchen bar handles and pulls (S11, D026)"
     },
     {
       "blender": "White porcelain",

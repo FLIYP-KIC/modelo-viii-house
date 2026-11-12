@@ -1,0 +1,318 @@
+{
+ "what": "Every door of the exported house measured against its swing arc on A-1 (assets/plans/plan-vectors.json, PDF page 2)",
+ "method": "The arc's centre is the drawn hinge, its radius the drawn leaf (centre from the arc's two end points, a quarter circle). A-1 centres each swing 1 1/2\" (3.8 cm) inside its opening, the jamb, so a door in its drawn place reads 3.8 cm inside and an opening 3\" wider than its drawn leaf. Across: half the wall (4\" walls, about 5 cm) or the frame's face (6\" walls, about 2 cm), toward the swing",
+ "doors": [
+  {
+   "door": "Door 1 | main entrance",
+   "floor": "GF",
+   "frame_m": [
+    [
+     0.152,
+     5.998
+    ],
+    [
+     1.268,
+     6.041
+    ]
+   ],
+   "opening_in": 43.9,
+   "hinge_m": 0.152,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 2.6,
+   "drawn_leaf_in": 36.0,
+   "opening_minus_leaf_in": 7.9
+  },
+  {
+   "door": "Door 2 | rear four-panel glazing",
+   "floor": "GF",
+   "frame_m": [
+    [
+     0.152,
+     15.041
+    ],
+    [
+     3.404,
+     15.084
+    ]
+   ],
+   "opening_in": 128.0,
+   "swing": "sliding: no swing arc on A-1"
+  },
+  {
+   "door": "Door 3 | carport entrance",
+   "floor": "GF",
+   "frame_m": [
+    [
+     3.556,
+     6.151
+    ],
+    [
+     4.521,
+     6.194
+    ]
+   ],
+   "opening_in": 38.0,
+   "hinge_m": 4.521,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 2.4,
+   "drawn_leaf_in": 35.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Door 4 | storage sliding",
+   "floor": "GF",
+   "frame_m": [
+    [
+     4.621,
+     6.456
+    ],
+    [
+     5.535,
+     6.499
+    ]
+   ],
+   "opening_in": 36.0,
+   "swing": "sliding: no swing arc on A-1"
+  },
+  {
+   "door": "Door 7 | powder room",
+   "floor": "GF",
+   "frame_m": [
+    [
+     3.458,
+     6.934
+    ],
+    [
+     3.501,
+     7.62
+    ]
+   ],
+   "opening_in": 27.0,
+   "hinge_m": 7.62,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": -5.1,
+   "drawn_leaf_in": 24.0,
+   "opening_minus_leaf_in": 3.0
+  },
+  {
+   "door": "Interior door | Bedroom 1",
+   "floor": "UF",
+   "frame_m": [
+    [
+     3.556,
+     11.943
+    ],
+    [
+     4.369,
+     11.986
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 3.556,
+   "drawn_hinge_inside_opening_cm": 3.7,
+   "drawn_hinge_across_cm": 4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Bedroom 2",
+   "floor": "UF",
+   "frame_m": [
+    [
+     2.591,
+     11.943
+    ],
+    [
+     3.404,
+     11.986
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 3.404,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Bedroom 2 closet",
+   "floor": "UF",
+   "frame_m": [
+    [
+     1.067,
+     11.943
+    ],
+    [
+     1.88,
+     11.986
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 1.88,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": -4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Bedroom 3",
+   "floor": "UF",
+   "frame_m": [
+    [
+     2.591,
+     10.088
+    ],
+    [
+     3.404,
+     10.131
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 3.404,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": -4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Bedroom 3 wardrobe",
+   "floor": "UF",
+   "frame_m": [
+    [
+     2.591,
+     6.481
+    ],
+    [
+     3.404,
+     6.524
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 3.404,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": -4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Laundry",
+   "floor": "UF",
+   "frame_m": [
+    [
+     4.5,
+     10.999
+    ],
+    [
+     4.543,
+     11.914
+    ]
+   ],
+   "opening_in": 36.0,
+   "hinge_m": 11.914,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 5.2,
+   "drawn_leaf_in": 33.0,
+   "opening_minus_leaf_in": 3.0
+  },
+  {
+   "door": "Interior door | Master WC",
+   "floor": "UF",
+   "frame_m": [
+    [
+     2.26,
+     2.925
+    ],
+    [
+     2.946,
+     2.968
+    ]
+   ],
+   "opening_in": 27.0,
+   "hinge_m": 2.946,
+   "drawn_hinge_inside_opening_cm": -6.4,
+   "drawn_hinge_across_cm": -5.0,
+   "drawn_leaf_in": 24.0,
+   "opening_minus_leaf_in": 3.0
+  },
+  {
+   "door": "Interior door | Master bath",
+   "floor": "UF",
+   "frame_m": [
+    [
+     3.077,
+     3.81
+    ],
+    [
+     3.12,
+     4.623
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 4.623,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": -4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Master bedroom",
+   "floor": "UF",
+   "frame_m": [
+    [
+     3.658,
+     4.678
+    ],
+    [
+     4.47,
+     4.72
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 4.47,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 2.2,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Master wardrobe",
+   "floor": "UF",
+   "frame_m": [
+    [
+     4.572,
+     4.753
+    ],
+    [
+     5.385,
+     4.795
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 4.572,
+   "drawn_hinge_inside_opening_cm": 3.8,
+   "drawn_hinge_across_cm": 2.5,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  },
+  {
+   "door": "Interior door | Shared bath",
+   "floor": "UF",
+   "frame_m": [
+    [
+     4.5,
+     8.762
+    ],
+    [
+     4.543,
+     9.575
+    ]
+   ],
+   "opening_in": 32.0,
+   "hinge_m": 8.762,
+   "drawn_hinge_inside_opening_cm": 4.0,
+   "drawn_hinge_across_cm": 4.8,
+   "drawn_leaf_in": 29.1,
+   "opening_minus_leaf_in": 2.9
+  }
+ ]
+}

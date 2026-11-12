@@ -1,0 +1,397 @@
+{
+ "what": "S11 step 7 door check: every door of the exported v3.1 house against A-1 (PDF page 2)",
+ "method": "Each door's frame (its 'rail' box) from the export records, drawn over A-1 rendered with scripts/render_pdf_region.swift (18 PDF points = 1 ft; ground plan x origin 555.2, upper 1290.92, front at y 541.24 points). The hinge is the end away from the handle. On A-1 each door is drawn open: the swing arc's centre is the hinge, its far end the closed leaf's tip; the arcs were read from assets/plans/plan-vectors.json and checked by eye on the crops.",
+ "summary": {
+  "doors": 16,
+  "match": 9,
+  "wrong_wall": 2,
+  "hinged_at_wrong_end": 5
+ },
+ "also": "15 of the 16 door frames top at 2.388 m (7'-10\", door 1's unit size in A-6, RFI-001; upstairs 4.978 m) under the slab at 2.438 m (A-6's 8'-0\" rough openings; upstairs 5.029 m), and nothing fills the 5 cm: an open slit through the wall above each door (F-39). Door 4's frame reaches the slab.",
+ "doors": [
+  {
+   "door": "Door 1 | main entrance",
+   "floor": "GF",
+   "model_frame_m": [
+    [
+     0.152,
+     5.998,
+     0.0
+    ],
+    [
+     1.268,
+     6.041,
+     0.027
+    ]
+   ],
+   "model_handle_m": [
+    1.192,
+    6.02
+   ],
+   "model_hinge_end": "x 0.152",
+   "drawing_A1": "same wall, hinge at x 0.152 (left)",
+   "verdict": "matches",
+   "finding": null
+  },
+  {
+   "door": "Door 2 | rear four-panel glazing",
+   "floor": "GF",
+   "model_frame_m": [
+    [
+     0.152,
+     15.041,
+     0.0
+    ],
+    [
+     3.404,
+     15.084,
+     0.027
+    ]
+   ],
+   "model_handle_m": [
+    0.889,
+    15.062
+   ],
+   "model_hinge_end": "sliding",
+   "drawing_A1": "sliding glazing, 10'-8\"",
+   "verdict": "matches (sliding: no hinge)",
+   "finding": null
+  },
+  {
+   "door": "Door 3 | carport entrance",
+   "floor": "GF",
+   "model_frame_m": [
+    [
+     3.556,
+     6.151,
+     0.0
+    ],
+    [
+     4.521,
+     6.194,
+     0.027
+    ]
+   ],
+   "model_handle_m": [
+    4.445,
+    6.172
+   ],
+   "model_hinge_end": "x 3.556",
+   "drawing_A1": "hinge at x 4.521 (right, by the closet's 4\" wall), opens toward the rear",
+   "verdict": "hinged at the wrong end",
+   "finding": "F-35"
+  },
+  {
+   "door": "Door 4 | storage sliding",
+   "floor": "GF",
+   "model_frame_m": [
+    [
+     4.621,
+     6.456,
+     0.0
+    ],
+    [
+     5.535,
+     6.499,
+     0.027
+    ]
+   ],
+   "model_handle_m": [
+    5.459,
+    6.477
+   ],
+   "model_hinge_end": "sliding",
+   "drawing_A1": "sliding closet door, 3'-0\"",
+   "verdict": "matches (sliding: no hinge)",
+   "finding": null
+  },
+  {
+   "door": "Door 7 | powder room",
+   "floor": "GF",
+   "model_frame_m": [
+    [
+     3.458,
+     6.934,
+     0.0
+    ],
+    [
+     3.501,
+     7.62,
+     0.027
+    ]
+   ],
+   "model_handle_m": [
+    3.48,
+    7.01
+   ],
+   "model_hinge_end": "y 7.620",
+   "drawing_A1": "right wall's 2'-3\" opening, hinge at the rear (y 7.620)",
+   "verdict": "matches (fixed in F-31)",
+   "finding": null
+  },
+  {
+   "door": "Interior door | Bedroom 1",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     3.556,
+     11.943,
+     2.591
+    ],
+    [
+     4.369,
+     11.986,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    4.293,
+    11.964
+   ],
+   "model_hinge_end": "x 3.556",
+   "drawing_A1": "hall end, hinge at x 3.556 (the partition)",
+   "verdict": "matches",
+   "finding": null
+  },
+  {
+   "door": "Interior door | Bedroom 2",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     2.591,
+     11.943,
+     2.591
+    ],
+    [
+     3.404,
+     11.986,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    2.667,
+    11.964
+   ],
+   "model_hinge_end": "x 3.404",
+   "drawing_A1": "hall end, hinge at x 3.404 (the partition)",
+   "verdict": "matches",
+   "finding": null
+  },
+  {
+   "door": "Interior door | Bedroom 2 closet",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     1.067,
+     11.943,
+     2.591
+    ],
+    [
+     1.88,
+     11.986,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    1.803,
+    11.964
+   ],
+   "model_hinge_end": "x 1.067",
+   "drawing_A1": "hinge at x 1.880 (right), opens into the walk-in closet (13)",
+   "verdict": "hinged at the wrong end",
+   "finding": "F-38"
+  },
+  {
+   "door": "Interior door | Bedroom 3",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     3.458,
+     9.347,
+     2.591
+    ],
+    [
+     3.501,
+     10.16,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    3.48,
+    10.084
+   ],
+   "model_hinge_end": "y 9.347",
+   "drawing_A1": "in bedroom 3's rear wall at the hall end: opening x 2.591-3.404 at y 10.058-10.160, hinge at x 3.404, leaf opening into the bedroom along the hall wall; the hall wall is solid from y 10.16 forward",
+   "verdict": "WRONG WALL",
+   "finding": "F-32"
+  },
+  {
+   "door": "Interior door | Bedroom 3 wardrobe",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     3.458,
+     4.775,
+     2.591
+    ],
+    [
+     3.501,
+     5.588,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    3.48,
+    5.512
+   ],
+   "model_hinge_end": "y 4.775",
+   "drawing_A1": "in the walk-in closet's (13) rear wall, from bedroom 3: opening x 2.591-3.404 at y 6.452-6.553 (chain 3'-8\" + 4'-4\" + 2'-8\" + 6\"), hinge at x 3.404, opening into the closet; the hall wall is solid",
+   "verdict": "WRONG WALL",
+   "finding": "F-33"
+  },
+  {
+   "door": "Interior door | Laundry",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     4.5,
+     11.101,
+     2.591
+    ],
+    [
+     4.543,
+     11.914,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    4.521,
+    11.837
+   ],
+   "model_hinge_end": "y 11.101",
+   "drawing_A1": "hinge at y 11.914 (rear), leaf opening into the laundry along its rear wall",
+   "verdict": "hinged at the wrong end",
+   "finding": "F-37"
+  },
+  {
+   "door": "Interior door | Master WC",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     2.26,
+     2.925,
+     2.591
+    ],
+    [
+     2.946,
+     2.968,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    2.336,
+    2.947
+   ],
+   "model_hinge_end": "x 2.946",
+   "drawing_A1": "WC wall, 2'-3\" opening, hinge at x 2.946",
+   "verdict": "matches",
+   "finding": null
+  },
+  {
+   "door": "Interior door | Master bath",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     3.077,
+     3.81,
+     2.591
+    ],
+    [
+     3.12,
+     4.623,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    3.099,
+    4.547
+   ],
+   "model_hinge_end": "y 3.810",
+   "drawing_A1": "right wall, hinge at y 4.623 (rear), leaf opening into the bath along its rear wall",
+   "verdict": "hinged at the wrong end",
+   "finding": "F-36"
+  },
+  {
+   "door": "Interior door | Master bedroom",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     3.556,
+     4.678,
+     2.591
+    ],
+    [
+     4.369,
+     4.72,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    4.293,
+    4.699
+   ],
+   "model_hinge_end": "x 3.556",
+   "drawing_A1": "hall's front end: chain 6\" + 4\" + 2'-8\" + 4\", so opening x 3.658-4.470, hinge at x 4.470 (right), swinging into the hall",
+   "verdict": "4\" off its opening and hinged at the wrong end",
+   "finding": "F-34"
+  },
+  {
+   "door": "Interior door | Master wardrobe",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     4.572,
+     4.678,
+     2.591
+    ],
+    [
+     5.385,
+     4.72,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    5.309,
+    4.699
+   ],
+   "model_hinge_end": "x 4.572",
+   "drawing_A1": "hinge at x 4.572 (left), opens into the master's walk-in closet",
+   "verdict": "matches",
+   "finding": null
+  },
+  {
+   "door": "Interior door | Shared bath",
+   "floor": "UF",
+   "model_frame_m": [
+    [
+     4.5,
+     8.762,
+     2.591
+    ],
+    [
+     4.543,
+     9.575,
+     2.618
+    ]
+   ],
+   "model_handle_m": [
+    4.521,
+    9.499
+   ],
+   "model_hinge_end": "y 8.762",
+   "drawing_A1": "hinge at y 8.762 (front)",
+   "verdict": "matches",
+   "finding": null
+  }
+ ]
+}

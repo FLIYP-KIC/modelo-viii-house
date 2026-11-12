@@ -165,6 +165,6 @@ After model edits, inspect affected plans/elevations and render before/after vie
 
 After Unreal edits, record exact versions and import/export settings; validate units, axes, geometry, missing materials, opening-preserving collision and an actual edit/reimport cycle. Record hardware/settings and measured performance for interactive claims. Repository CI does not install or run Unreal.
 
-For video, use FFmpeg to decode the entire result and inspect a frame/contact sheet from every shot. Record dimensions, duration, codec, frame rate and audio. The historical v2 report is in evidence/v2/video-validation-v2.json; its successful decode applies to the file hash registered at bootstrap, not arbitrary future videos.
+For video, use FFmpeg to decode the entire result and inspect a frame/contact sheet from every shot. Where FFmpeg is not installed (this Mac, S11), `scripts/encode_clip.swift` writes the MP4 with macOS AVFoundation and decodes every frame back with AVAssetReader; it fails unless the frame count, size and duration match, and draws the contact sheet from the decoded frames (it reads no audio: the S11 clip has none). Record dimensions, duration, codec, frame rate and audio. The historical v2 report is in evidence/v2/video-validation-v2.json; its successful decode applies to the file hash registered at bootstrap, not arbitrary future videos.
 
 Use `passed`, `failed`, `not run` or `blocked` for every reported check, with an explanation. A screenshot alone is not a dimensional check; a successful script alone is not a visual approval.

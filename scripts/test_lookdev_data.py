@@ -6,7 +6,7 @@
 They cover what can be known without Unreal: every Blender material of the material map, and every material the
 house's export records name for its meshes, has an instance; every value an instance sets exists on its
 master and lies in the documented range; colours are physically plausible; every texture is registered in
-docs/ASSET_SOURCES.md and was a checked download; the look-dev level has room for every instance. Unreal-side
+docs/ASSET_SOURCES.md and was a checked download (its set's record); the look-dev level has room for every instance. Unreal-side
 results (compiles, assignment, frame rates) are in the session's reports, not here.
 """
 
@@ -20,7 +20,8 @@ MATERIALS = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encodi
 VIEWS = json.loads((ROOT / "unreal/lookdev/views.json").read_text(encoding="utf-8"))
 MAP = json.loads((ROOT / "exports/material-map.json").read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
-DOWNLOADS = json.loads((ROOT / "evidence/lookdev/2026-11-03-s10-texture-downloads.json").read_text(encoding="utf-8"))
+DOWNLOADS_PATH = "evidence/lookdev/2026-11-03-s10-texture-downloads.json"  # lookdev_build.EVIDENCE, the default record
+DOWNLOADS = json.loads((ROOT / DOWNLOADS_PATH).read_text(encoding="utf-8"))
 ASSET_SOURCES = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
 FAMILY_EXCEPTIONS = {"M_Arch_Water": "M_Arch_Glass"}  # materials.json notes: water is a glass instance
 NON_METAL_ALBEDO = (0.02, 0.9)
@@ -86,6 +87,32 @@ class LookDevData(unittest.TestCase):
                     self.assertIn(key(material), table, f"{group['id']} {obj['name']}: {material}")
         self.assertGreaterEqual(len(seen), 14)
 
+    def test_object_overrides_name_real_slots_and_room_variants(self):
+        # lookdev_assign.py stops when an override matches no slot; this catches it before Unreal. A room variant is a
+        # child of the house instance for the overridden Blender material (LOOKDEV.md, How to dress a room).
+        house = {key(r["blender"]): r["name"] for r in MATERIALS["instances"] if r.get("blender")}
+        records = {}
+        for group in GROUPS["groups"]:
+            spec = json.loads((ROOT / group["spec"]).read_text(encoding="utf-8"))
+            record = json.loads((ROOT / spec["output_record"]).read_text(encoding="utf-8"))
+            records[group["id"]] = {o["name"]: o.get("materials", []) for o in record["objects"] if o["type"] == "MESH"}
+        seen = set()
+        for row in MATERIALS.get("object_overrides", []):
+            with self.subTest(instance=row["instance"]):
+                variant = self.rows.get(row["instance"])
+                self.assertIsNotNone(variant, "the override's instance must be in materials.json")
+                self.assertNotIn("blender", variant, "a room variant has no 'blender' name")
+                self.assertEqual(variant["parent"], house.get(key(row["blender"])),
+                                 "a room variant is a child of the house instance for that Blender material")
+                self.assertIn(row["group"], records)
+                for name in row["objects"]:
+                    self.assertIn(name, records[row["group"]], f"{row['group']} {name} is not in the export record")
+                    self.assertIn(key(row["blender"]), {key(m) for m in records[row["group"]][name] if m},
+                                  f"{name} has no {row['blender']} slot")
+                    slot = (row["group"], name, key(row["blender"]))
+                    self.assertNotIn(slot, seen, f"{name} is overridden twice")
+                    seen.add(slot)
+
     def test_glass_instances_and_glass_slot_names_agree(self):
         # apply_mesh_rules.py turns Nanite off by slot name (Interchange names slots after the Blender materials),
         # while lookdev_assign.py puts the glass master's instances on those slots. Both must pick the same slots,
@@ -134,7 +161,7 @@ class LookDevData(unittest.TestCase):
                 self.assertTrue(all(0.25 <= t <= 4.0 for t in tint), f"{name}: tint {tint} is extreme")
 
     def test_textures_are_registered_and_checked(self):
-        checked = {Path(r["file"]).name for r in DOWNLOADS["files"] if r["md5_match"]}
+        # The same rule as lookdev_build.approved_files: a matching MD5 (Poly Haven) or "checked" (ambientCG, no checksum).
         self.assertTrue(DOWNLOADS["all_md5_match"])
         used = {r["texture_set"] for r in self.rows.values() if r.get("texture_set")}
         used.add(MATERIALS["default_texture_set"])
@@ -142,9 +169,25 @@ class LookDevData(unittest.TestCase):
         for set_name in used:
             with self.subTest(texture_set=set_name):
                 self.assertIn(set_name, MATERIALS["textures"])
-                self.assertIn(f"/Game/House/Textures/PolyHaven/{set_name}", ASSET_SOURCES)
-                for file_name in MATERIALS["textures"][set_name]["files"].values():
+                texture_set = MATERIALS["textures"][set_name]
+                record = json.loads((ROOT / texture_set.get("evidence", DOWNLOADS_PATH)).read_text(encoding="utf-8"))
+                checked = {Path(r["file"]).name: r["sha256"] for r in record["files"] if r.get("md5_match") or r.get("checked")}
+                folder = texture_set.get("unreal_folder", MATERIALS["folders"]["textures"])
+                self.assertIn(f"{folder}/{set_name}", ASSET_SOURCES)
+                for file_name in texture_set["files"].values():
                     self.assertIn(file_name, checked)
+                    self.assertRegex(checked[file_name], r"^[0-9a-f]{64}$")
+
+    def test_switched_on_maps_exist_in_the_texture_set(self):
+        # lookdev_build.py refuses a row that switches on a map its set lacks (the S11 stone has no ARM map).
+        for name, row in self.rows.items():
+            if not row.get("texture_set"):
+                continue
+            files = MATERIALS["textures"][row["texture_set"]]["files"]
+            for role in ("BaseColor", "Normal", "ARM"):
+                if row.get("switches", {}).get(f"Use{role}Tex"):
+                    with self.subTest(instance=name, role=role):
+                        self.assertIn(role, files)
 
     def test_lookdev_level_has_room_and_spots_are_valid(self):
         wall = VIEWS["lookdev"]["sample_wall"]
@@ -155,6 +198,23 @@ class LookDevData(unittest.TestCase):
                     self.assertEqual(len(spot["location"]), 3)
                     self.assertEqual(len(spot["rotation"]), 3)
                     self.assertTrue(-90 <= spot["rotation"][0] <= 90)
+        self.assertIn("s11", VIEWS["spots"], "views.json needs the S11 inspection spots (scripts/unreal/s11_views.py)")
+        for group in ("s11", "family", "powder"):  # the ground-floor groups that s11_views.py takes pictures of
+            ids = [spot.get("id", "") for spot in VIEWS["spots"][group]]
+            self.assertEqual(len(ids), len(set(ids)), f"{group} spot ids name the pictures, so they must be unique")
+            for spot in VIEWS["spots"][group]:
+                with self.subTest(group=group, spot_id=spot.get("id")):
+                    self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
+                    x, y, z = spot["location"]
+                    self.assertTrue(0 < x < 767 and -1598 < y < 0 and 0 < z < 259.08, "spots are inside the ground floor")
+        ids = [spot.get("id", "") for spot in VIEWS["spots"]["doors"]]  # DOOR-001's pictures, on both floors
+        self.assertEqual(len(ids), len(set(ids)), "doors spot ids name the pictures, so they must be unique")
+        for spot in VIEWS["spots"]["doors"]:
+            with self.subTest(group="doors", spot_id=spot.get("id")):
+                self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
+                x, y, z = spot["location"]
+                self.assertTrue(0 < x < 767 and -1598 < y < 0, "spots are inside the house's plan")
+                self.assertTrue(0 < z < 243.84 or 259.08 < z < 502.92, "spots are between a floor and its ceiling")
         floor = VIEWS["lookdev"]["floor"]
         self.assertEqual(self.rows[floor["material"]]["scalars"]["UVToMetres"], floor["size_m"],
                          "the look-dev floor's UVToMetres must equal its size, or its tiles will not be to scale")

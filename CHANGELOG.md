@@ -1,5 +1,126 @@
 # Changelog
 
+## 2026-11-12 — DOOR-001: the master walk-in closet's door and the laundry opening (D036, F-40, F-41)
+
+- In Unreal, DOOR-001's first changes are reimported (groups 04, 06, 07, 09 and 14; nothing added or removed): mesh rules 644 meshes, materials 646/647, house check 19/19, and the owner saw eight lit `doors` pictures.
+- The owner asked whether every door is exactly where the drawings put it. Each hinged door's swing arc was measured from A-1's vectors: A-1 centres every swing 1 1/2" inside its opening, and 10 of 14 doors sit so to within 2 mm (the master WC follows A-5's written chain, F-06; door 1 is RFI-001). Two did not: the master walk-in closet's door stood 3" in front of the partition line it belongs to (F-40), and the laundry opening was the type-6 2'-8" where A-1 and A-5 write 3'-0" (F-41, probably A-6's door 5; RFI-011 updated). The owner chose "Fix both now".
+- `build_v3.py`: `fix_master_wardrobe_door` moves the closet door 3" back; `fix_laundry_door` widens the opening to 3'-0" from the rear hinge, the corridor wall ending 4" sooner. Trial build: only those 12 changes. Room audits 225 ok of 227 with UF-90…UF-92 (the same two open items); master audit 25/25; every door re-measured ([door-arc-check.json](evidence/unreal/2026-11-12-door-001/door-arc-check.json)). Exported: group 07 to reimport. A ninth `doors` picture spot faces the master bedroom's two doors.
+- In Unreal: group 07 reimported (117 meshes, none added or removed), mesh rules 644, materials 646/647, house check 19/19, nine lit `doors` pictures ([sheet](evidence/unreal/2026-11-12-door-001/doors-unreal-lit-final.jpg)). The owner approved the doors ("Approve the doors"). Backup `ModelVIII-20261112T191905Z.zip` (510 MB, 1,548 files), verified; the prune moved `ModelVIII-20261111T170451Z.zip` to the Trash. DOOR-001 is done; claim released.
+
+## 2026-11-12 — DOOR-001: the seven doors where A-1 draws them, and every door frame up to the ceiling (D035)
+
+- The owner chose to fix the step 7 door check's findings ("Fix the doors now"). In the build scripts (`build_v3.py`): bedroom 3's door and its walk-in closet's door turned into the two rear walls at the hall end, hinged by the hall wall, which is now solid; the closet's rear wall shortened to its drawn 4'-4" and its shelves cut back 20 cm; the master bedroom's door moved 4" right into its drawn opening; door 3, the master bath's, the laundry's and bedroom 2's closet doors hung from their other jambs (F-32…F-38). The 15 frame heads that stopped 5 cm under the slab now reach it, closing the slit over each door (F-39).
+- Both masters rebuilt: the trial build differed from the committed record only by those changes and E-1's hall switch E1-095, which now stands at its drawn place on the closed hall wall. Room audits 222 ok of 224, with 36 new checks for each moved door's wall, opening and hinge end and every door's head (the same two open items, ST-02 and PR-09); master audit 25/25. Every door redrawn over A-1 now matches ([the seven doors](evidence/unreal/2026-11-12-door-001/doors-after-7.png)).
+- Exported: groups 04, 06, 07, 09 and 14 to reimport in Unreal. `views.json` has eight `doors` picture spots for the owner's check. Reimported the same day (next entry).
+
+## 2026-11-11 — S11 step 7: the look is approved (LOOK-001, D034); the door check (F-32…F-39)
+
+- Fresh editor pictures of the living, dining, kitchen and family room and the half bath's door (20 in all: 11 Lit, 9 World Normal) went through the phase 3 review checklist with the approved clip. Scale, materials, light, geometry, accuracy, honesty and motion pass in the area, with notes: a grainy ceiling plaster up close, square worktop and table edges, placeholder fridge and cooktop, coarse reflections in the rear glass up close, faint contact shadows under small furniture, and the placeholder outside ([every view](evidence/unreal/2026-11-11-s11-step7/step7-all-views.jpg), [close-ups](evidence/unreal/2026-11-11-s11-step7/step7-notes-closeups.jpg)). The clip measured steady: at most a 0.6 % brightness step between frames, no flicker.
+- The owner approved the look ("Approve the look"). LOOKDEV.md records the approved treatment as the template for S12–S16; 10 instances and the light (`materials.json`, `lighting.json`) are now `approved`, 8 instances stay `proposed`. Nothing changed in Unreal (pictures only; the project still matches the last backup).
+- The door check against A-1: 9 of 16 doors match. Bedroom 3's door and its walk-in closet's door stand in the wrong wall (as F-31 did), the master bedroom's door is 4" off its opening, five doors are hinged at the wrong end, and 15 door frames leave a 5 cm open slit under the slab ([the seven doors](evidence/unreal/2026-11-11-s11-step7/door-check-7.png); F-32…F-39, DOOR-001). Not fixed yet.
+
+## 2026-11-11 — S11 fix F-31: the half bath's door 7 in its right wall (D033)
+
+- The owner spotted that the ground-floor half bath "doesn't look right": an empty opening in the wall facing the hall. Against A-1 and A-5, door 7 stood in the wrong wall, the rear wall facing the living room, while its real opening in the right wall was empty. The fault came from v2 ([drawing, model and fix](evidence/unreal/2026-11-11-s11-powder-door/f31-drawing-model-fix.png)).
+- Fixed in the build scripts (`fix_powder_door` in `build_v3.py`; the living room's tile base in `room_detail.py`): door 7 turned into the right wall's opening, hinged at the rear and opening into the bath; the rear wall closed. Both masters rebuilt; room audits 186 ok of 188 with five new checks (GF-44…GF-48) on which wall holds the door and its hinge side; master audit 25/25; groups 01 and 06 exported ([plan before and after](evidence/unreal/2026-11-11-s11-powder-door/f31-plan-preview-before-after.png)).
+- In Unreal: groups 01 and 06 reimported, mesh rules and materials reapplied (646/647), house check 19/19 with door 7 measured in its opening, two pictures; the owner approved the door ([from the hall](evidence/unreal/2026-11-11-s11-powder-door/powder-door-from-hall-1280.jpg)). Backup `ModelVIII-20261112T011107Z.zip` (510 MB, verified); the prune moved `ModelVIII-20261110T041833Z.zip` to the Trash; claim released. [Session](docs/sessions/2026-11-11-claude-s11-powder-door.md).
+
+## 2026-11-11 — S11 family room, layout B (STAGE-001, D032)
+
+- The owner chose layout B for the empty family room, a lounge facing the TV outlet in the drawings plus a bar shelf, and approved the furniture list ([plan and models](evidence/unreal/2026-11-11-s11-family-room/)).
+- Five Poly Haven CC0 models downloaded into their own quarantine folder and registered: a 2.44 m TV console, a coffee table, a bar shelf, wine bottles and a vase (34 files, every MD5 matched, scan clean). A 65" TV is built by script (`staging_pieces.tv`) with a glossy screen instance, `MI_Staging_Screen`.
+- `staging.json`: download batches per model, shelf heights for the bar shelf, and 11 new pieces (29 in all). The fit test now checks the tile base as strips along the walls, pieces on shelves, and turned parts in a model.
+- `views.json`: three family-room inspection spots; `kitchen-wide` moved 0.6 m forward, out of the bar shelf.
+- In Unreal: the first placement failed safely (the TV console's file animates its doors, so its body came in as a skeletal mesh); the staging import now forces static meshes and skips animations. Then: 29 pieces placed, every new model within 0.05 cm of its file's size, three pictures, house check 19/19. The owner approved the room ([pictures](evidence/unreal/2026-11-11-s11-family-room/)). Backup `ModelVIII-20261111T223117Z.zip` (510 MB, verified); claim released. [Session](docs/sessions/2026-11-11-claude-s11-family-room.md).
+
+## 2026-11-11 — S11 step 6: the stills and the clip (D031)
+
+- The owner approved three 1080p renders of the lit living, dining and kitchen in the `day` look: a wide still, a close still of the wooden bowl on the marble, and a 12 s camera clip ([evidence](evidence/unreal/2026-11-10-s11-renders/)). Rendered with Movie Render Queue, switched on for the editor session only; the MP4 is made with macOS AVFoundation, which decodes every frame back.
+- New: `unreal/cinematics/s11_renders.json`, `scripts/render_shots.py`, `scripts/unreal/render_s11.py` (place, `--check`, `--render draft|final`, `--remove`), `scripts/encode_clip.swift`, and a CI test (`test_render_s11.py`) that keeps every camera place at least 0.2 m from the house and the furniture. Two tool rows in TOOLING_SECURITY.md.
+- Fixed before the first save: Unreal's Python compares structs such as camera binding IDs by identity, so a correct camera cut failed its check; structs are now compared by their exported text.
+- Frame rate with the new lights: 28.5–36.6 fps (S10: 30.8–36.3). House check 19/19 with `--allow "Staging" "Lighting" "Render"`. Backup `ModelVIII-20261111T170451Z.zip` (383 MB, verified); claim released.
+- The owner wants the house improved before more video: furnishing the empty family room is next (STAGE-001), and golden-hour and twilight looks are noted (LOOK-002). [Session](docs/sessions/2026-11-10-claude-s11-renders.md).
+
+## 2026-11-09 — S11 step 5: light and exposure (D029, D030)
+
+- The living, dining and kitchen are lit with the real sun for the owner's neighbourhood, Urbanización Hacienda Isabel in Santa Isabel, on 15 Feb at 3:30 pm. The house is assumed to face south (D029). A real-time sky light and a manual exposure of EV 11, chosen by the owner from two brackets, complete the daylight. The six E-1 ceiling lights are assumed LED flush mounts at 3000 K (RFI-007), off in the everyday look. The template's sun, sky light and haze are switched off.
+- New: `unreal/lighting/lighting.json`, `scripts/lighting_math.py`, `scripts/unreal/lighting_place.py` (place, `--check`, `--remove`; 149 read-back checks), a CI test (sun position against an independent method), `docs/LIGHTING.md`, and a brightness bracket in `s11_views.py` (`--exposure-offsets`).
+- In Unreal: sub-level `L_House_Lighting`, 12 pictures ([before and after](evidence/unreal/2026-11-09-s11-light/before-after-day-lights-on.jpg)), house check 19/19 with `--allow "Staging" "Lighting"`; the owner walked through it and approved the look. Backup `ModelVIII-20261110T041833Z.zip` (383 MB, verified); claim released.
+
+## 2026-11-09 — S11 step 4: the staging (D028)
+
+- The owner approved the staging mix: nine Poly Haven CC0 models (armchair, side table, coffee table, two plants, vase, succulent, bowl, cutting board) and simple pieces built by script where no suitable free model exists (sofa, oak dining table with four chairs, two counter stools, jute rug).
+- Downloaded and checked (all MD5s matched, scan clean), registered, built (`exports/staging/s11/`) and laid out (`unreal/staging/staging.json`), with a new Unreal script to place them in their own sub-level and a CI test that keeps every piece clear of the house. [Session](docs/sessions/2026-11-09-claude-s11-staging.md).
+- In Unreal: 18 pieces placed in `L_House_Staging`, six views ([pictures](evidence/unreal/2026-11-09-s11-staging/six-views-with-staging.jpg)), house check 19/19 with `--allow "Staging"`. Backup `ModelVIII-20261109T230249Z.zip`. Claims released.
+
+## 2026-11-09 — F-30 fixed: the sink base is open under its bowls (D027)
+
+- The rebuilt sink base's body went up through both sink bowls, so the bowls showed an oak floor about 5 cm down. With the owner's approval its body is now cut away under the bowls; nothing changes outside the closed cabinet.
+- Both masters rebuilt (audits unchanged, master audit 25/25); only `Kitchen sink base` changed in the export. Group 09 reimported: mesh rules, look-dev apply and check, six views and house check (19/19) passed. [Sink before and after](evidence/unreal/2026-11-09-s11-step3/f30-sink-before-after.jpg). Backup `ModelVIII-20261109T151825Z.zip`. Claims released.
+
+## 2026-11-09 — S11 step 3: the approved finishes, in Unreal
+
+- The owner approved the finishes list. Changed in `unreal/lookdev/materials.json` and the scripts, not yet run in Unreal:
+  - plaster as a flat paint colour (the photo's stains showed as black specks);
+  - oak with half the grain contrast, through a new `TextureContrast` setting;
+  - satin steel for the sink bowls and burners, through the first room variant and a new `object_overrides` list (faucet stays chrome);
+  - backsplash set out with a full course on the stone band and a joint on the sink's centre line.
+- Worktop: the owner chose ambientCG Marble 021, a free CC0 white marble. It was downloaded, checked, scanned and registered (ASSET_SOURCES.md, TOOLING_SECURITY.md), toned to a real white-stone brightness, and set on the worktop material. `lookdev_build.py` now takes textures from a second source. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+- In Unreal: build, apply (7 kitchen slots), check (646/647), six views and house check (19/19) passed; [before and after](evidence/unreal/2026-11-09-s11-step3/six-views-before-after.jpg). Backup `ModelVIII-20261109T142459Z.zip`.
+- New finding F-30: the sink cabinet's body fills the bottom of both sink bowls; the fix waits for the owner.
+
+## 2026-11-08 — S11 step 3 started: review of Codex's scripts
+
+- Claude's code review of Codex's changes to `lookdev_assign.py` and `s11_views.py`: no serious faults; three medium ones fixed.
+  - `lookdev_assign.py` changes the ground-floor Nanite flag only after the material pass succeeds, and says so when a run does not check it.
+  - `s11_views.py` ends a stranded picture run (and puts its settings back) instead of blocking every later run until Unreal restarts.
+- Claude holds the Unreal content claim for step 3. [Session](docs/sessions/2026-11-08-claude-s11-finishes.md).
+
+## 2026-11-06 — Codex pause and return to Claude
+
+Recorded the owner-requested pause after the S11 floor correction, with the branch, live Unreal project, verified backup, open tests and next finish task in the [handoff](docs/sessions/2026-11-06-codex-pause-claude-handoff.md). The saved project matches the existing milestone backup. All binary claims are released.
+
+## 2026-11-06 — S11 kitchen floor comparison
+
+Fixed the concrete-looking bands across the ground-floor kitchen tile. Two camera angles isolated the tile component. After reopening, six views showed the saved result and the material and house audits passed. The verified milestone backup is `ModelVIII-20261106T224117Z.zip`. [Pictures and session](docs/sessions/2026-11-06-codex-s11-floor.md).
+
+## 2026-11-06 — S11 paused after step 2: hand-over
+
+- The owner stopped Claude's session after step 2 and is giving the project to ChatGPT for a while.
+- **Backup:** the milestone `ModelVIII-20261106T220956Z.zip` (D020, before a hand-over). Its content is the same as `…215346Z.zip`.
+- **Claims:** released (WORK_IN_PROGRESS.md).
+- **Records:** the S11 session record has a "Hand-over" section. HANDOFF.md says to continue from the S11 branch (PR #20), not main, and why.
+
+## 2026-11-06 — S11 step 2: the reference room's Blender detail (D026)
+
+- **Owner approval:** the six-item list from step 1 (D026).
+- **Build:** new `scripts/room_detail.py` (pure geometry, tested in CI by the new `scripts/test_room_detail.py`), called by `build_v3.py`'s new `fix_reference_room` after the engineer elements:
+  - F-27: the island's top keeps the drawn 5'-2" × 3'-4" outline; the cabinet under it is 5'-0" × 2'-0", leaving a 1'-3" seating overhang (provisional);
+  - F-28: the slabs' downward faces take `Warm white plaster`; no geometry moves;
+  - F-29: a 3" tile base in the living, dining and family rooms and at the kitchen return;
+  - the kitchen cabinets get doors and drawers with 3 mm reveals, 4" toe kicks set back 3", and bar handles and pulls (`<cabinet> | handles`), each cabinet within its old bounds;
+  - the backsplash becomes a 4" stone band with 1'-8" of linear tile above it.
+- **New materials:** `Kitchen backsplash tile` and `Cabinet hardware`, with `proposed` instances `MI_Tile_KitchenBacksplash` and `MI_Metal_CabinetHardware` (materials.json, material-map.json); the look-dev sample wall gains a row.
+- **Build fix:** objects the build adds now get their world matrix at once. Before, `build-v3-record.json` logged local bounds for the 18 objects added since S06a, and the review scenes clipped them with stale positions; the two v3 review previews (`assets/previews/house-*-v3.png`) were regenerated.
+- **Checks:** room audits 181 ok / 1 wrong / 1 missing of 183 on v3 and v3.1 (K-01…K-04 now measure the island's top; new K-16…K-21, FN-01, FN-02; nothing lost), master audit 25/25, export 14 groups and 644 meshes. Groups to reimport: 01, 02, 03, 09.
+- **Look-dev fix:** `lookdev_graph.clear()`. UE 5.8's `delete_all_material_expressions` removes only about half the nodes per call, so each rerun of `lookdev_build.py` left about half of the old graph behind as orphan nodes (M_Arch_Opaque had 124 nodes after S10, then 185 and 216 after today's two runs). The two runs before the fix logged 793 "Failed to compile Material" warnings. The rerun with the fix brought the counts back to S10's (124, 85, 72, 71, 4) and logged none. New `scripts/test_lookdev_graph.py`, in CI.
+- **In Unreal** (seven `py` lines, run by the owner; evidence in `evidence/unreal/2026-11-06-s11-step2/`):
+  - groups 01, 02, 03 and 09 reimported: 14 meshes and 2 imported materials added, nothing removed;
+  - mesh rules set on the 14 new meshes, 0 breaks;
+  - look-dev on 646 of 647 slots (16 changed), check passed;
+  - verify 19/19 with 644 meshes, largest drift 0.0001 cm;
+  - 12 pictures, taken twice.
+- **Floor flaw found:** parts of the tile floor render as the slab's concrete, and which parts changes with the camera and between runs. In Blender and in the FBX the tile sits 7.6 mm above the slab, and verify's bounds check passed; the cause is not established. Step 1's pictures had it too. Step 1 had put it down to a ceiling reflection; the record now says that was wrong. Step 3 starts with a read-only test to find the cause.
+- **Backup:** `ModelVIII-20261106T215346Z.zip` (S11 steps 1 and 2); `--prune` moved one older backup to the Trash.
+
+## 2026-11-05 — plan S11 started: the living/kitchen reference room (LOOK-001), step 1
+
+- **Plan:** the owner chose to put a few `staging` pieces in the living, dining and kitchen during S11, before the light, and to leave the whole-house furnishing in S16 (D025; phase-3-realism.md and the plan log updated).
+- **Inspection pictures:** new `scripts/unreal/s11_views.py` (read-only) takes HighResShot pictures from six new `s11` spots in `unreal/lookdev/views.json`, in Lit and World Normal, and puts the viewport and the editor's background preference back afterwards. `scripts/test_lookdev_data.py` checks the spots' ids and positions.
+- **IMPORT-002:** no visible shading fault in the area's Normals view (`evidence/unreal/2026-11-05-s11/`); tangent bases are not shown directly.
+- **Findings (ACCURACY_FINDINGS.md, S11 review):** F-27 the island cabinet fills the whole 3'-4" top, where A-5 draws about 2'-0" with a seating overhang (provisional reading); F-28 the ceilings are bare concrete, where A-6 specifies plaster with white matte paint; F-29 no 3" tile base. Fixes are proposed for step 2 (the Blender half of plan task 1), pending the owner's approval.
+- **Unreal:** nothing changed or saved, so no backup was needed.
+
 ## 2026-11-04 — stair corrections from the owner's walkthrough (D024)
 
 - **Findings:** the owner saw something standing on the stair landing and an opening at the top of the second flight. Checked against A-1 and A-7, both were v2 errors, and a third was found: no guard between the flights (ACCURACY_FINDINGS.md, stair review).

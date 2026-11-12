@@ -1,0 +1,878 @@
+{
+ "run_at_utc": "2026-11-11T02:07:55+00:00",
+ "mode": "render",
+ "data_file": "unreal/cinematics/s11_renders.json",
+ "sublevel": "/Game/House/Maps/L_House_Cinematics",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "checks": [
+  {
+   "name": "cameras: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "clip",
+    "close",
+    "wide"
+   ],
+   "actual": [
+    "Render clip",
+    "Render close",
+    "Render wide"
+   ]
+  },
+  {
+   "name": "no render actors outside the sub-level",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "no other assets in the content folder",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "lighting: the approved look is placed",
+   "status": "passed",
+   "expected": "day",
+   "actual": "day"
+  },
+  {
+   "name": "wide camera: location",
+   "status": "passed",
+   "expected": [
+    715.0,
+    -1480.0,
+    145.0
+   ],
+   "actual": [
+    715.0,
+    -1480.0,
+    145.0
+   ]
+  },
+  {
+   "name": "wide camera: rotation",
+   "status": "passed",
+   "expected": [
+    -3.0,
+    131.0,
+    0.0
+   ],
+   "actual": [
+    -3.0,
+    131.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "wide camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "wide camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "wide camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "wide camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "wide camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "wide camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "wide camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "wide sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Wide",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Wide.LS_S11_Wide' (0x65d6c42ab40) Class 'LevelSequence'>"
+  },
+  {
+   "name": "wide sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render wide",
+   "actual": [
+    "Render wide",
+    1
+   ]
+  },
+  {
+   "name": "wide sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "wide sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=FF693BE318450B48A184409025AA8439,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "wide sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "close camera: location",
+   "status": "passed",
+   "expected": [
+    540.0,
+    -1230.0,
+    120.0
+   ],
+   "actual": [
+    540.0,
+    -1230.0,
+    120.0
+   ]
+  },
+  {
+   "name": "close camera: rotation",
+   "status": "passed",
+   "expected": [
+    -11.6486,
+    76.0831,
+    0.0
+   ],
+   "actual": [
+    -11.6486,
+    76.0831,
+    -0.0
+   ]
+  },
+  {
+   "name": "close camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "close camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "close camera: current_focal_length",
+   "status": "passed",
+   "expected": "50.0",
+   "actual": "50.0"
+  },
+  {
+   "name": "close camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "close camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "close camera: horizontal field of view",
+   "status": "passed",
+   "expected": 39.598,
+   "actual": 39.598
+  },
+  {
+   "name": "close camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.MANUAL: 1>",
+   "actual": "<CameraFocusMethod.MANUAL: 1>"
+  },
+  {
+   "name": "close camera: focus distance cm",
+   "status": "passed",
+   "expected": "118.86547017532047",
+   "actual": "118.86547088623047"
+  },
+  {
+   "name": "close sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Close",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Close.LS_S11_Close' (0x65d6c42b900) Class 'LevelSequence'>"
+  },
+  {
+   "name": "close sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "close sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render close",
+   "actual": [
+    "Render close",
+    1
+   ]
+  },
+  {
+   "name": "close sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    1
+   ],
+   "actual": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "close sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=A29BB9A3D94831784BBEC0B22FF1B895,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "close sequence: transform tracks",
+   "status": "passed",
+   "expected": 0,
+   "actual": 0
+  },
+  {
+   "name": "clip camera: location",
+   "status": "passed",
+   "expected": [
+    290.0,
+    -800.0,
+    150.0
+   ],
+   "actual": [
+    290.0,
+    -800.0,
+    150.0
+   ]
+  },
+  {
+   "name": "clip camera: rotation",
+   "status": "passed",
+   "expected": [
+    -5.0,
+    -102.0,
+    0.0
+   ],
+   "actual": [
+    -5.0,
+    -102.0,
+    0.0
+   ]
+  },
+  {
+   "name": "clip camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "clip camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "clip camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "clip camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "clip camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "clip camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "clip camera: focus method",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "clip sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S11/LS_S11_Clip",
+   "actual": "<Object '/Game/House/Cinematics/S11/LS_S11_Clip.LS_S11_Clip' (0x65d6c42a780) Class 'LevelSequence'>"
+  },
+  {
+   "name": "clip sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    24,
+    1
+   ],
+   "actual": [
+    24,
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    0,
+    288
+   ]
+  },
+  {
+   "name": "clip sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Render clip",
+   "actual": [
+    "Render clip",
+    1
+   ]
+  },
+  {
+   "name": "clip sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=637A91840B4878EAD40D2F9BB7884DF9,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "clip sequence: transform tracks",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "clip sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    288
+   ],
+   "actual": [
+    [
+     0,
+     288
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     290
+    ],
+    [
+     287,
+     290
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     290.0
+    ],
+    [
+     287,
+     290.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -800
+    ],
+    [
+     287,
+     -1030
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -800.0
+    ],
+    [
+     287,
+     -1030.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     150
+    ],
+    [
+     287,
+     150
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     150.0
+    ],
+    [
+     287,
+     150.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Location.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     287,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.X eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -5.0
+    ],
+    [
+     287,
+     -6.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Y eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "clip sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -102.0
+    ],
+    [
+     287,
+     -17.0
+    ]
+   ]
+  },
+  {
+   "name": "clip sequence: Rotation.Z eased (cubic, flat tangents)",
+   "status": "passed",
+   "expected": true,
+   "actual": true
+  },
+  {
+   "name": "levels saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "sequences saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  }
+ ],
+ "preset": "draft",
+ "shots": [
+  "wide",
+  "close",
+  "clip"
+ ],
+ "folder": "work/s11-renders/20261111T020755Z-draft",
+ "started_at_utc": "2026-11-11T02:07:55+00:00",
+ "exposure_offset": 0.0,
+ "jobs": {
+  "wide": {
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 1,
+    "anti_aliasing": "tsr",
+    "warm_up_renders": 32,
+    "warm_up_ticks": 16,
+    "cinematic_quality": false,
+    "fully_load_textures": true,
+    "lod_zero": false
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"<repo>/work/s11-renders/20261111T020755Z-draft/wide\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "1",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_TSR: 4>",
+     "render_warm_up_count": "32",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "16",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "False",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "False",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "False",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s11-renders/20261111T020755Z-draft/wide",
+   "frames": 1,
+   "result": {
+    "expected": 1,
+    "found": 1,
+    "missing": [],
+    "missing_count": 0,
+    "extra": [],
+    "wrong": [],
+    "wrong_count": 0,
+    "bytes": 3208013,
+    "ok": true,
+    "seconds": 17.5,
+    "seconds_per_frame": 17.5,
+    "job_succeeded": true
+   }
+  },
+  "close": {
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 1,
+    "anti_aliasing": "tsr",
+    "warm_up_renders": 32,
+    "warm_up_ticks": 16,
+    "cinematic_quality": false,
+    "fully_load_textures": true,
+    "lod_zero": false
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"<repo>/work/s11-renders/20261111T020755Z-draft/close\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "1",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_TSR: 4>",
+     "render_warm_up_count": "32",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "16",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "False",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "False",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "False",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s11-renders/20261111T020755Z-draft/close",
+   "frames": 1,
+   "result": {
+    "expected": 1,
+    "found": 1,
+    "missing": [],
+    "missing_count": 0,
+    "extra": [],
+    "wrong": [],
+    "wrong_count": 0,
+    "bytes": 2460045,
+    "ok": true,
+    "seconds": 3.7,
+    "seconds_per_frame": 3.7,
+    "job_succeeded": true
+   }
+  },
+  "clip": {
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 1,
+    "anti_aliasing": "tsr",
+    "warm_up_renders": 32,
+    "warm_up_ticks": 16,
+    "cinematic_quality": false,
+    "fully_load_textures": true,
+    "lod_zero": false
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"<repo>/work/s11-renders/20261111T020755Z-draft/clip\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "1",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_TSR: 4>",
+     "render_warm_up_count": "32",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "16",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "False",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "False",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "False",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s11-renders/20261111T020755Z-draft/clip",
+   "frames": 288,
+   "result": {
+    "expected": 288,
+    "found": 288,
+    "missing": [],
+    "missing_count": 0,
+    "extra": [],
+    "wrong": [],
+    "wrong_count": 0,
+    "bytes": 658245930,
+    "ok": true,
+    "seconds": 34.3,
+    "seconds_per_frame": 0.12,
+    "job_succeeded": true
+   }
+  }
+ },
+ "finished_at_utc": "2026-11-11T02:08:52+00:00",
+ "seconds": 56.9,
+ "executor_success": true,
+ "errors": [],
+ "note": null,
+ "status": "passed",
+ "throttle_in_background_before": true
+}
