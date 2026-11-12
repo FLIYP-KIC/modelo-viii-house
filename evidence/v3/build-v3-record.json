@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-12T00:13:12+00:00",
+  "built_at_utc": "2026-11-12T14:33:09+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-31, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-39, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -21,7 +21,7 @@
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 328,
+      "copies": 332,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
@@ -1159,6 +1159,905 @@
           7.5184,
           4.8502,
           5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | jamb",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          9.3472,
+          2.5908
+        ],
+        [
+          3.5011,
+          9.3746,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.3762,
+          10.0879,
+          2.5908
+        ],
+        [
+          3.4036,
+          10.1305,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | jamb.001",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          10.1326,
+          2.5908
+        ],
+        [
+          3.5011,
+          10.16,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          10.0879,
+          2.5908
+        ],
+        [
+          2.6182,
+          10.1305,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | rail",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          9.3472,
+          2.5908
+        ],
+        [
+          3.5011,
+          10.16,
+          2.6182
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          10.0879,
+          2.5908
+        ],
+        [
+          3.4036,
+          10.1305,
+          2.6182
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | rail.001",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          9.3472,
+          4.951
+        ],
+        [
+          3.5011,
+          10.16,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          10.0879,
+          4.951
+        ],
+        [
+          3.4036,
+          10.1305,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | door leaf",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4646,
+          9.3746,
+          2.6182
+        ],
+        [
+          3.495,
+          10.1326,
+          4.951
+        ]
+      ],
+      "after": [
+        [
+          2.6182,
+          10.094,
+          2.6182
+        ],
+        [
+          3.3762,
+          10.1244,
+          4.951
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Interior door | Bedroom 3 | handle",
+      "action": "turned 90 degrees into bedroom 3's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4417,
+          10.0747,
+          3.5052
+        ],
+        [
+          3.5179,
+          10.0929,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          2.6579,
+          10.0711,
+          3.5052
+        ],
+        [
+          2.6761,
+          10.1473,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | jamb",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          4.7752,
+          2.5908
+        ],
+        [
+          3.5011,
+          4.8026,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.3762,
+          6.4811,
+          2.5908
+        ],
+        [
+          3.4036,
+          6.5237,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | jamb.001",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          5.5606,
+          2.5908
+        ],
+        [
+          3.5011,
+          5.588,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          6.4811,
+          2.5908
+        ],
+        [
+          2.6182,
+          6.5237,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | rail",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          4.7752,
+          2.5908
+        ],
+        [
+          3.5011,
+          5.588,
+          2.6182
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          6.4811,
+          2.5908
+        ],
+        [
+          3.4036,
+          6.5237,
+          2.6182
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | rail.001",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4585,
+          4.7752,
+          4.951
+        ],
+        [
+          3.5011,
+          5.588,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          6.4811,
+          4.951
+        ],
+        [
+          3.4036,
+          6.5237,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | door leaf",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4646,
+          4.8026,
+          2.6182
+        ],
+        [
+          3.495,
+          5.5606,
+          4.951
+        ]
+      ],
+      "after": [
+        [
+          2.6182,
+          6.4872,
+          2.6182
+        ],
+        [
+          3.3762,
+          6.5176,
+          4.951
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Interior door | Bedroom 3 wardrobe | handle",
+      "action": "turned 90 degrees into the walk-in closet's rear wall's opening x 2.591-3.404 m, hinged by the hall wall",
+      "before": [
+        [
+          3.4417,
+          5.5027,
+          3.5052
+        ],
+        [
+          3.5179,
+          5.5209,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          2.6579,
+          6.4643,
+          3.5052
+        ],
+        [
+          2.6761,
+          6.5405,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Bedroom 3 wardrobe back | wall",
+      "action": "x max 2.7940 -> 2.5908 m",
+      "before": [
+        [
+          1.27,
+          6.4516,
+          2.5908
+        ],
+        [
+          2.794,
+          6.5532,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          1.27,
+          6.4516,
+          2.5908
+        ],
+        [
+          2.5908,
+          6.5532,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Wardrobe shelf.006",
+      "action": "x max 2.7107 -> 2.5075 m",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          2.7432
+        ],
+        [
+          2.7107,
+          6.4306,
+          2.7645
+        ]
+      ],
+      "after": [
+        [
+          1.5084,
+          6.2613,
+          2.7432
+        ],
+        [
+          2.5075,
+          6.4306,
+          2.7645
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Wardrobe shelf.007",
+      "action": "x max 2.7107 -> 2.5075 m",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          4.4196
+        ],
+        [
+          2.7107,
+          6.4306,
+          4.4409
+        ]
+      ],
+      "after": [
+        [
+          1.5084,
+          6.2613,
+          4.4196
+        ],
+        [
+          2.5075,
+          6.4306,
+          4.4409
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Wardrobe shelf.008",
+      "action": "x max 2.7107 -> 2.5075 m",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          4.7244
+        ],
+        [
+          2.7107,
+          6.4306,
+          4.7457
+        ]
+      ],
+      "after": [
+        [
+          1.5084,
+          6.2613,
+          4.7244
+        ],
+        [
+          2.5075,
+          6.4306,
+          4.7457
+        ]
+      ]
+    },
+    {
+      "fix": "F-32",
+      "object": "Bedroom 3 hall wall | wall",
+      "action": "y max 9.3472 -> 10.1600 m",
+      "before": [
+        [
+          3.4036,
+          5.588,
+          2.5908
+        ],
+        [
+          3.556,
+          9.3472,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          3.4036,
+          5.588,
+          2.5908
+        ],
+        [
+          3.556,
+          10.16,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-33",
+      "object": "Bedroom 3 hall wall | wall",
+      "action": "y min 5.5880 -> 4.7752 m",
+      "before": [
+        [
+          3.4036,
+          5.588,
+          2.5908
+        ],
+        [
+          3.556,
+          10.16,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          3.4036,
+          4.7752,
+          2.5908
+        ],
+        [
+          3.556,
+          10.16,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | jamb",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          3.556,
+          4.6777,
+          2.5908
+        ],
+        [
+          3.5834,
+          4.7203,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.6576,
+          4.6777,
+          2.5908
+        ],
+        [
+          3.685,
+          4.7203,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | jamb.001",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          4.3414,
+          4.6777,
+          2.5908
+        ],
+        [
+          4.3688,
+          4.7203,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          4.443,
+          4.6777,
+          2.5908
+        ],
+        [
+          4.4704,
+          4.7203,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | rail",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          3.556,
+          4.6777,
+          2.5908
+        ],
+        [
+          4.3688,
+          4.7203,
+          2.6182
+        ]
+      ],
+      "after": [
+        [
+          3.6576,
+          4.6777,
+          2.5908
+        ],
+        [
+          4.4704,
+          4.7203,
+          2.6182
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | rail.001",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          3.556,
+          4.6777,
+          4.951
+        ],
+        [
+          4.3688,
+          4.7203,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.6576,
+          4.6777,
+          4.951
+        ],
+        [
+          4.4704,
+          4.7203,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | door leaf",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          3.5834,
+          4.6838,
+          2.6182
+        ],
+        [
+          4.3414,
+          4.7142,
+          4.951
+        ]
+      ],
+      "after": [
+        [
+          3.685,
+          4.6838,
+          2.6182
+        ],
+        [
+          4.443,
+          4.7142,
+          4.951
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | handle",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          4.2835,
+          4.6609,
+          3.5052
+        ],
+        [
+          4.3017,
+          4.7371,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          4.3851,
+          4.6609,
+          3.5052
+        ],
+        [
+          4.4033,
+          4.7371,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Master bedroom north partition | wall",
+      "action": "x max 3.5560 -> 3.6576 m",
+      "before": [
+        [
+          1.4224,
+          4.6228,
+          2.5908
+        ],
+        [
+          3.556,
+          4.7752,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          1.4224,
+          4.6228,
+          2.5908
+        ],
+        [
+          3.6576,
+          4.7752,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Master bedroom north partition | wall.001",
+      "action": "x min 4.3688 -> 4.4704 m",
+      "before": [
+        [
+          4.3688,
+          4.6228,
+          2.5908
+        ],
+        [
+          4.572,
+          4.7752,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          4.4704,
+          4.6228,
+          2.5908
+        ],
+        [
+          4.572,
+          4.7752,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-34",
+      "object": "Interior door | Master bedroom | handle",
+      "action": "moved by -0.6604, +0.0000, +0.0000 m",
+      "before": [
+        [
+          4.3851,
+          4.6609,
+          3.5052
+        ],
+        [
+          4.4033,
+          4.7371,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          3.7247,
+          4.6609,
+          3.5052
+        ],
+        [
+          3.7429,
+          4.7371,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-35",
+      "object": "Door 3 | carport entrance | handle",
+      "action": "moved by -0.8128, +0.0000, +0.0000 m",
+      "before": [
+        [
+          4.4359,
+          6.1341,
+          0.9144
+        ],
+        [
+          4.4541,
+          6.2103,
+          1.1278
+        ]
+      ],
+      "after": [
+        [
+          3.6231,
+          6.1341,
+          0.9144
+        ],
+        [
+          3.6413,
+          6.2103,
+          1.1278
+        ]
+      ]
+    },
+    {
+      "fix": "F-36",
+      "object": "Interior door | Master bath | handle",
+      "action": "moved by +0.0000, -0.6604, +0.0000 m",
+      "before": [
+        [
+          3.0607,
+          4.5375,
+          3.5052
+        ],
+        [
+          3.1369,
+          4.5557,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          3.0607,
+          3.8771,
+          3.5052
+        ],
+        [
+          3.1369,
+          3.8953,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-37",
+      "object": "Interior door | Laundry | handle",
+      "action": "moved by +0.0000, -0.6604, +0.0000 m",
+      "before": [
+        [
+          4.4831,
+          11.8283,
+          3.5052
+        ],
+        [
+          4.5593,
+          11.8466,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          4.4831,
+          11.1679,
+          3.5052
+        ],
+        [
+          4.5593,
+          11.1862,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-38",
+      "object": "Interior door | Bedroom 2 closet | handle",
+      "action": "moved by -0.6604, +0.0000, +0.0000 m",
+      "before": [
+        [
+          1.7943,
+          11.9263,
+          3.5052
+        ],
+        [
+          1.8125,
+          12.0025,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          1.1339,
+          11.9263,
+          3.5052
+        ],
+        [
+          1.1521,
+          12.0025,
+          3.7186
         ]
       ]
     },
@@ -4290,12 +5189,12 @@
       "after": [
         [
           3.556,
-          9.2772,
+          9.979,
           3.7523
         ],
         [
           3.568,
-          9.3472,
+          10.049,
           3.8673
         ]
       ]
@@ -5399,6 +6298,441 @@
       ]
     },
     {
+      "fix": "F-39",
+      "object": "Door 2 | rear four-panel glazing | rail.001",
+      "action": "z max 2.3876 -> 2.4384 m",
+      "before": [
+        [
+          0.1524,
+          15.0409,
+          2.3602
+        ],
+        [
+          3.4036,
+          15.0835,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          0.1524,
+          15.0409,
+          2.3602
+        ],
+        [
+          3.4036,
+          15.0835,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Door 1 | main entrance | rail.001",
+      "action": "z max 2.3876 -> 2.4384 m",
+      "before": [
+        [
+          0.1524,
+          5.9985,
+          2.3602
+        ],
+        [
+          1.268,
+          6.0411,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          0.1524,
+          5.9985,
+          2.3602
+        ],
+        [
+          1.268,
+          6.0411,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Door 3 | carport entrance | rail.001",
+      "action": "z max 2.3876 -> 2.4384 m",
+      "before": [
+        [
+          3.556,
+          6.1509,
+          2.3602
+        ],
+        [
+          4.5212,
+          6.1935,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          3.556,
+          6.1509,
+          2.3602
+        ],
+        [
+          4.5212,
+          6.1935,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Door 7 | powder room | rail.001",
+      "action": "z max 2.3876 -> 2.4384 m",
+      "before": [
+        [
+          3.4585,
+          6.9342,
+          2.3602
+        ],
+        [
+          3.5011,
+          7.62,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          3.4585,
+          6.9342,
+          2.3602
+        ],
+        [
+          3.5011,
+          7.62,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Bedroom 1 | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          3.5561,
+          11.9429,
+          4.951
+        ],
+        [
+          4.3689,
+          11.9855,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.5561,
+          11.9429,
+          4.951
+        ],
+        [
+          4.3689,
+          11.9855,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Bedroom 2 closet | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          1.0668,
+          11.9431,
+          4.951
+        ],
+        [
+          1.8796,
+          11.9858,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          1.0668,
+          11.9431,
+          4.951
+        ],
+        [
+          1.8796,
+          11.9858,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Bedroom 3 | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          2.5908,
+          10.0879,
+          4.951
+        ],
+        [
+          3.4036,
+          10.1305,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          10.0879,
+          4.951
+        ],
+        [
+          3.4036,
+          10.1305,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Bedroom 3 wardrobe | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          2.5908,
+          6.4811,
+          4.951
+        ],
+        [
+          3.4036,
+          6.5237,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5908,
+          6.4811,
+          4.951
+        ],
+        [
+          3.4036,
+          6.5237,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Master bedroom | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          3.6576,
+          4.6777,
+          4.951
+        ],
+        [
+          4.4704,
+          4.7203,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.6576,
+          4.6777,
+          4.951
+        ],
+        [
+          4.4704,
+          4.7203,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Master wardrobe | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          4.572,
+          4.6777,
+          4.951
+        ],
+        [
+          5.3848,
+          4.7203,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          4.572,
+          4.6777,
+          4.951
+        ],
+        [
+          5.3848,
+          4.7203,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Laundry | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          4.4999,
+          11.1008,
+          4.951
+        ],
+        [
+          4.5425,
+          11.9136,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          4.4999,
+          11.1008,
+          4.951
+        ],
+        [
+          4.5425,
+          11.9136,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Shared bath | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          4.4999,
+          8.762,
+          4.951
+        ],
+        [
+          4.5425,
+          9.5748,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          4.4999,
+          8.762,
+          4.951
+        ],
+        [
+          4.5425,
+          9.5748,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Master bath | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          3.0775,
+          3.81,
+          4.951
+        ],
+        [
+          3.1201,
+          4.6228,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.0775,
+          3.81,
+          4.951
+        ],
+        [
+          3.1201,
+          4.6228,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Bedroom 2 | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          2.5911,
+          11.9429,
+          4.951
+        ],
+        [
+          3.4039,
+          11.9855,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5911,
+          11.9429,
+          4.951
+        ],
+        [
+          3.4039,
+          11.9855,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-39",
+      "object": "Interior door | Master WC | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          2.2602,
+          2.9255,
+          4.951
+        ],
+        [
+          2.946,
+          2.9681,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.2602,
+          2.9255,
+          4.951
+        ],
+        [
+          2.946,
+          2.9681,
+          5.0292
+        ]
+      ]
+    },
+    {
       "fix": "F-27",
       "object": "Kitchen island stone top",
       "action": "rebuilt as a box",
@@ -6029,5 +7363,5 @@
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "38857e64cc75ca48bf9bc6d8eed337d5d511b659ffbd1f01cb0d6a6f94ed3832"
+  "output_sha256": "5fac4447afeecdfbcf4f91527d8538526e455b20d32c743f5d61c31fecf98bb9"
 }

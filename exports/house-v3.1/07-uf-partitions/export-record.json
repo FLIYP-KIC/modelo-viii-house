@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-07-uf-partitions",
-  "exported_at_utc": "2026-11-12T00:13:37+00:00",
+  "exported_at_utc": "2026-11-12T14:33:34+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18",
+  "input_sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/07-uf-partitions/export-spec.json",
   "drawing_reference": "A-2 upper floor plan",
@@ -297,19 +297,19 @@
       "bounds_m": [
         [
           3.4036,
-          5.588,
+          4.7752,
           2.5908
         ],
         [
           3.556,
-          9.3472,
+          10.16,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "58654fb11fdb11b7b4b657550f169ba6a1c7ede488b4bca0a9f3a634099516ae"
+        "sha256": "774ae10bd4930b16f4194e7541544f612f04fb172d3c2db3ac8bd529ea17a5b4"
       }
     },
     {
@@ -355,7 +355,7 @@
           2.5908
         ],
         [
-          2.794,
+          2.5908,
           6.5532,
           5.0292
         ]
@@ -363,7 +363,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "90a59a65cc4f85c47ddbc8af4c15eeb8af770b5eff7878b875616d6e0897f624"
+        "sha256": "258ffa313b1370d7756ea971b99f63575748c44e7188a1a175cfb53a246197ee"
       }
     },
     {
@@ -1221,13 +1221,13 @@
         [
           4.368917,
           11.985537,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "44dcb3d3199a65600e0af07581ef1827d4703d12ddfa8d8ca6f55558a08fc522"
+        "sha256": "d43b74c4a58c42e71a255fe126aa76ec531b9c77ac99119651b04f46dcfe09c2"
       }
     },
     {
@@ -1268,12 +1268,12 @@
       "mesh": "Interior door | Bedroom 2 closet | handle",
       "bounds_m": [
         [
-          1.794256,
+          1.133856,
           11.926315,
           3.5052
         ],
         [
-          1.812544,
+          1.152144,
           12.002516,
           3.71856
         ]
@@ -1281,7 +1281,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d3afdb73382014a9bf751f26ef7d706ff27e72cb30cb3ce70141e95c79eadcda"
+        "sha256": "b51f34cc9031284fb9488a49959c080f2ce2e306376dd76c0a0b459f48f9a7e5"
       }
     },
     {
@@ -1383,13 +1383,13 @@
         [
           1.8796,
           11.985751,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9c8151539f8f1abc41fe48a4b8a717d9c93f070a6a0a8b26523ba70f3f9a5900"
+        "sha256": "8d86bd6ecfe174517c300a40603ea1ec9c37a63a9b1e08db4b84ea120ecbc76a"
       }
     },
     {
@@ -1545,13 +1545,13 @@
         [
           3.403883,
           11.985537,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "93c6be07e7f00c0640678d6278513b91af7a076464625383476f35a239cacee5"
+        "sha256": "8a7648ec963fad2c8359d7aaf136030586a5aa855a450ccf7dc37622c3acb97c"
       }
     },
     {
@@ -1565,20 +1565,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | door leaf",
       "bounds_m": [
         [
-          3.46456,
-          4.802632,
+          2.618232,
+          6.48716,
           2.618232
         ],
         [
-          3.49504,
-          5.560568,
+          3.376168,
+          6.51764,
           4.950968
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7577b42bcf7081a4872655b9f3421596d4bddaaaac3586ea1d57f8bbfdedd50a"
+        "sha256": "223e37e2c8b21aebd68d07157f993d63461e3bf683a18be27384df91ac792528"
       }
     },
     {
@@ -1592,20 +1592,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | handle",
       "bounds_m": [
         [
-          3.4417,
-          5.502656,
+          2.657856,
+          6.4643,
           3.5052
         ],
         [
-          3.5179,
-          5.520944,
+          2.676144,
+          6.5405,
           3.71856
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1b5c10de05647128ac223d03cb996f4f84954c1fb70df8faede2c3d0d895c6ef"
+        "sha256": "f9d3f52b67c01a5a40cd0f5ecc786cc20f80a39b2afd473af242938d398e65a8"
       }
     },
     {
@@ -1619,20 +1619,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | jamb",
       "bounds_m": [
         [
-          3.458464,
-          4.7752,
+          3.376168,
+          6.481064,
           2.5908
         ],
         [
-          3.501136,
-          4.802632,
+          3.4036,
+          6.523736,
           4.9784
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "de0d88984a8fee6d319c36d9dd84b5dfd5a8b51ba58413bcc692984d874e2c42"
+        "sha256": "a81ebbf2c9e7c081c94cf6020c0201c1d5ab07db66661307d8c7df87ab81e3dc"
       }
     },
     {
@@ -1646,20 +1646,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | jamb.001",
       "bounds_m": [
         [
-          3.458464,
-          5.560568,
+          2.5908,
+          6.481064,
           2.5908
         ],
         [
-          3.501136,
-          5.588,
+          2.618232,
+          6.523736,
           4.9784
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7b6da27f73ffec9cce89a092bfdd9fcfd2c18d5070086b16efe915b27b4a6c6c"
+        "sha256": "9f7b2ad3c94c101a575cdd093bd7d684204745e4dca9f82d6674d39895cb793c"
       }
     },
     {
@@ -1673,20 +1673,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | rail",
       "bounds_m": [
         [
-          3.458464,
-          4.7752,
+          2.5908,
+          6.481064,
           2.5908
         ],
         [
-          3.501136,
-          5.588,
+          3.4036,
+          6.523736,
           2.618232
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e5748e45ffe23db2723252b4fc2ef3c671bacfdcdad5493d794f7f21fe0c38ba"
+        "sha256": "616f8a56f34775a7772f5d6ed5e3bd0e1086f29ec05df5235241fbd29160c708"
       }
     },
     {
@@ -1700,20 +1700,20 @@
       "mesh": "Interior door | Bedroom 3 wardrobe | rail.001",
       "bounds_m": [
         [
-          3.458464,
-          4.7752,
+          2.5908,
+          6.481064,
           4.950968
         ],
         [
-          3.501136,
-          5.588,
-          4.9784
+          3.4036,
+          6.523736,
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "98051dacb2d0645630def759cdc2baf530097a43ef61ef31d501b4cb654dd3b9"
+        "sha256": "217a6bc055604699c27243596ff66f3cc5e828aca5f7aaeecb08cb87cd10e66e"
       }
     },
     {
@@ -1727,20 +1727,20 @@
       "mesh": "Interior door | Bedroom 3 | door leaf",
       "bounds_m": [
         [
-          3.46456,
-          9.374632,
+          2.618232,
+          10.09396,
           2.618232
         ],
         [
-          3.49504,
-          10.132568,
+          3.376168,
+          10.124439,
           4.950968
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "2f6da887289ba6ced42972bd49ba916d50821af9fb68e8e7f852a2715d82b7b7"
+        "sha256": "f03fb9a1e2c261d6579a50ff12ec0b94cc9ff81df4f9a561c170a5fc45a9a8b2"
       }
     },
     {
@@ -1754,20 +1754,20 @@
       "mesh": "Interior door | Bedroom 3 | handle",
       "bounds_m": [
         [
-          3.4417,
-          10.074656,
+          2.657856,
+          10.071099,
           3.5052
         ],
         [
-          3.5179,
-          10.092944,
+          2.676144,
+          10.1473,
           3.71856
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c34cd982947267b0b644d9d7415635c7bebb1d9cf161b1eced2eac6ae7c7b46e"
+        "sha256": "1ee4a804d683b177f8fffc2fcd467be859a5b8647429d028e4453fb2fbc53556"
       }
     },
     {
@@ -1781,20 +1781,20 @@
       "mesh": "Interior door | Bedroom 3 | jamb",
       "bounds_m": [
         [
-          3.458464,
-          9.3472,
+          3.376168,
+          10.087864,
           2.5908
         ],
         [
-          3.501136,
-          9.374632,
+          3.4036,
+          10.130535,
           4.9784
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "b7a77892b4a74f495aef7507bb4db30ebfb65142cce1b2089f48e3e8645bcafe"
+        "sha256": "229b2a4bc7df66af13efb352182db9943bba93b473e827a25012593c1384e123"
       }
     },
     {
@@ -1808,20 +1808,20 @@
       "mesh": "Interior door | Bedroom 3 | jamb.001",
       "bounds_m": [
         [
-          3.458464,
-          10.132568,
+          2.5908,
+          10.087864,
           2.5908
         ],
         [
-          3.501136,
-          10.16,
+          2.618232,
+          10.130535,
           4.9784
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4e704953cd1417ab9cd324dfbfe22a1fb1339866272ae68733200d4a8c6c643f"
+        "sha256": "31f94a2dcf67662faee1662dc8f31ab1b21cf02dd960636d04799099bf8d6df7"
       }
     },
     {
@@ -1835,20 +1835,20 @@
       "mesh": "Interior door | Bedroom 3 | rail",
       "bounds_m": [
         [
-          3.458464,
-          9.3472,
+          2.5908,
+          10.087863,
           2.5908
         ],
         [
-          3.501136,
-          10.16,
+          3.4036,
+          10.130536,
           2.618232
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "af09fbd00c9047495dee6e39814847565fad6881d3115dda376029c928ab2b84"
+        "sha256": "70b213e50362d3cfea69834c90640443a3ed5913a3cc3304fbebbc2f6935e638"
       }
     },
     {
@@ -1862,20 +1862,20 @@
       "mesh": "Interior door | Bedroom 3 | rail.001",
       "bounds_m": [
         [
-          3.458464,
-          9.3472,
+          2.5908,
+          10.087863,
           4.950968
         ],
         [
-          3.501136,
-          10.16,
-          4.9784
+          3.4036,
+          10.130536,
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e485beb302659aadfb43577ae130eb27244af992df2bd9b273bc96728698de87"
+        "sha256": "6a4a15f307ca46ddeba621a84c5652783807cd39025cfcc0e14aa90df34060e1"
       }
     },
     {
@@ -1917,19 +1917,19 @@
       "bounds_m": [
         [
           4.4831,
-          11.828272,
+          11.167873,
           3.5052
         ],
         [
           4.5593,
-          11.84656,
+          11.186161,
           3.71856
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4aa964346eb4382cf67045d2b5b049784b1a03abb7017c212066f95d44b16737"
+        "sha256": "488163e5e2a3b1c6a250fcc2bd646018a9ed9e0f621533fc8f38474d3fb0c5b0"
       }
     },
     {
@@ -2031,13 +2031,13 @@
         [
           4.542536,
           11.913616,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "505d257a5606932acc4de7c23c1d79204ab6fab2b3292405e16feb57e8bd3372"
+        "sha256": "c5c4d60fb36bfcd309bb1aebe9592bf09f6ac1b63a31e5df80bc36048c65aee8"
       }
     },
     {
@@ -2193,13 +2193,13 @@
         [
           2.946,
           2.968136,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c4641e85e5a243b3697f56c3993b961922e8e699b9b19056681c2138e1b7923d"
+        "sha256": "77b802c47fd7cac0015e6a0a7becae2bf42b933f3e0a3945931c0cd59f3e9c59"
       }
     },
     {
@@ -2241,19 +2241,19 @@
       "bounds_m": [
         [
           3.0607,
-          4.537456,
+          3.877057,
           3.5052
         ],
         [
           3.1369,
-          4.555744,
+          3.895345,
           3.71856
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "913bc970b9f897a3489283fe69fc283f9b137acc5782603f4f7c0eb935df5daa"
+        "sha256": "2fe96f2e93e61011a711f0af6b578bcededd2b09ca6102b6dfb0eb8965f58355"
       }
     },
     {
@@ -2355,13 +2355,13 @@
         [
           3.120136,
           4.6228,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "404109a1a2bd63ccd71d63dc9e5df562159b385a85f337b34f17027b4f668a32"
+        "sha256": "ed93055945b2ff17ff4a6733369b2855d4538a0018ef7621254c8e3118fe64f7"
       }
     },
     {
@@ -2375,12 +2375,12 @@
       "mesh": "Interior door | Master bedroom | door leaf",
       "bounds_m": [
         [
-          3.583432,
+          3.685032,
           4.68376,
           2.618232
         ],
         [
-          4.341368,
+          4.442968,
           4.71424,
           4.950968
         ]
@@ -2388,7 +2388,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d8010e5623412e9285946dd0fc238626467b95b45385b30606145c61f8cfdae9"
+        "sha256": "5e3c0e567993006cbfd18efabcf65b15b06633d9d63c9fe35f3b1f94ec85cf4c"
       }
     },
     {
@@ -2402,12 +2402,12 @@
       "mesh": "Interior door | Master bedroom | handle",
       "bounds_m": [
         [
-          4.283456,
+          3.724656,
           4.6609,
           3.5052
         ],
         [
-          4.301744,
+          3.742944,
           4.7371,
           3.71856
         ]
@@ -2415,7 +2415,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1f69ea009cae6c3868cdade3ebe2d032354005498452339d6315af8e9451b1f8"
+        "sha256": "429ce173e566ece1c1a52c11fd1fbac1718b751e0172ded548b36896d715a1b3"
       }
     },
     {
@@ -2429,12 +2429,12 @@
       "mesh": "Interior door | Master bedroom | jamb",
       "bounds_m": [
         [
-          3.556,
+          3.6576,
           4.677664,
           2.5908
         ],
         [
-          3.583432,
+          3.685032,
           4.720336,
           4.9784
         ]
@@ -2442,7 +2442,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d3aa7ea983fc828a4be5a313dd7605e42d376ea246b783d342a7135d79075157"
+        "sha256": "a846c45be0d38d471e0e4dbca3854de05c22cb7975b82d1611a00b697cb64615"
       }
     },
     {
@@ -2456,12 +2456,12 @@
       "mesh": "Interior door | Master bedroom | jamb.001",
       "bounds_m": [
         [
-          4.341368,
+          4.442968,
           4.677664,
           2.5908
         ],
         [
-          4.3688,
+          4.4704,
           4.720336,
           4.9784
         ]
@@ -2469,7 +2469,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e2f7094d9714c0b432afe45cd674b546d6c92fcbc0a694c28a8764857d99020c"
+        "sha256": "b454e7c17831b385d29e099f89819defa8a79e8f894ea051946ccc0725562a98"
       }
     },
     {
@@ -2483,12 +2483,12 @@
       "mesh": "Interior door | Master bedroom | rail",
       "bounds_m": [
         [
-          3.556,
+          3.6576,
           4.677664,
           2.5908
         ],
         [
-          4.3688,
+          4.4704,
           4.720336,
           2.618232
         ]
@@ -2496,7 +2496,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1e25401ddfae6d19601ff7f3bf73a2ed2d8fd896df351afc9959169325a70ad7"
+        "sha256": "6c4d071b6ce90e06f4964cdbbce92cc43307fc688cf6bcfc26956481aacf2d95"
       }
     },
     {
@@ -2510,20 +2510,20 @@
       "mesh": "Interior door | Master bedroom | rail.001",
       "bounds_m": [
         [
-          3.556,
+          3.6576,
           4.677664,
           4.950968
         ],
         [
-          4.3688,
+          4.4704,
           4.720336,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "fb181422c67ee0fa6d63ea042388525ea881ca9930dd63e105c3865519bac113"
+        "sha256": "41ae29f20ef6b6622837d6fdfdcd8889de9c17155b17929409c20f51f8427426"
       }
     },
     {
@@ -2679,13 +2679,13 @@
         [
           5.3848,
           4.720336,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0c2dae34fa572817f30e37fc5762ee7a60c1fa104609bbf0eee2b21adaabdd6c"
+        "sha256": "a42cfea907b7165b4bb3deff2d9b621b465ca13c4f8f36e224b34cc34a7003e4"
       }
     },
     {
@@ -2841,13 +2841,13 @@
         [
           4.542536,
           9.574783,
-          4.9784
+          5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c170a45b29f8827480d7f3445d8abf30228a4caf4ad4289556032f52ca9c8dbf"
+        "sha256": "4809056e5c25f170d999d22030438d23b6cfd2ea2f533588744542b03fbdc3ea"
       }
     },
     {
@@ -3082,7 +3082,7 @@
           2.5908
         ],
         [
-          3.556,
+          3.6576,
           4.7752,
           5.0292
         ]
@@ -3090,7 +3090,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "0b6d731c9c4d87ab09c7a4cb0584dedaf81e4fe5183e33eeb855a52095cb936b"
+        "sha256": "a2960bfe05eb43da8fb1a42b2239f23d03a2941508b20ca38225775ad994582d"
       }
     },
     {
@@ -3104,7 +3104,7 @@
       "mesh": "Master bedroom north partition | wall.001",
       "bounds_m": [
         [
-          4.3688,
+          4.4704,
           4.6228,
           2.5908
         ],
@@ -3117,7 +3117,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "3fbde5744375f96744772cb3267f44c5507f8b62dce7f314d9abf5baec539ecf"
+        "sha256": "51def9871fe05a0f02d121da77e4651a74edd3e0e02b446c89238b2eb23374b7"
       }
     },
     {
@@ -3285,8 +3285,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
-    "bytes": 512636,
-    "sha256": "b7da3e81d9e66c58607ce33c00d7cfb835f19c58a8432b760b22beab54def036"
+    "bytes": 517788,
+    "sha256": "b1a890245d4d05e5b1c26c017919791debbe42ad6fe82282282a68c0537b1c19"
   },
   "fbx_contents": {
     "fbx_version": 7400,

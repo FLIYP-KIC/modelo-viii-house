@@ -29,8 +29,10 @@ GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding
 ASSET_SOURCES = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
 EPS = 1e-4
 # Hinged doors that open into the staged rooms: their leaves sweep these plan boxes (front door 1 opens in from the
-# porch; powder-room door 7, in the half bath's right wall, opens into the bath, hinged at its rear wall: F-31).
-DOOR_SWINGS = {"Door 1 | main entrance": (0.18, 6.04, 1.24, 7.00), "Door 7 | powder room": (2.80, 6.93, 3.56, 7.62)}
+# porch; powder-room door 7, in the half bath's right wall, opens into the bath, hinged at its rear wall: F-31; carport
+# door 3 opens in toward the rear, hinged by the storage closet's wall: F-35).
+DOOR_SWINGS = {"Door 1 | main entrance": (0.18, 6.04, 1.24, 7.00), "Door 7 | powder room": (2.80, 6.93, 3.56, 7.62),
+               "Door 3 | carport entrance": (3.56, 6.19, 4.52, 7.14)}
 UNDERLAY = {"rug"}
 
 

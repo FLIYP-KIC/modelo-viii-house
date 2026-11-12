@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-12T00:13:38+00:00",
+  "exported_at_utc": "2026-11-12T14:33:35+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18",
+  "input_sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -2553,7 +2553,7 @@
           2.7432
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           2.764536
         ]
@@ -2561,7 +2561,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "b4b73ca2b98e98ee9bc1bc49ea53f7447352c103ede8f7439959d1d80ca93565"
+        "sha256": "b5cc4c87a5e7b5757436fe504c70cd1de472caa42ce4935e9e0a11891823d5d4"
       }
     },
     {
@@ -2580,7 +2580,7 @@
           4.4196
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           4.440936
         ]
@@ -2588,7 +2588,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "4b05a956f9bc948002e157c89305d52d3e2d761a4d1e3db805bffef727fee1f8"
+        "sha256": "81715c8564bcc7ac4f185b5ee7cab476126211c624101c51161221627ace9bb4"
       }
     },
     {
@@ -2607,7 +2607,7 @@
           4.7244
         ],
         [
-          2.710688,
+          2.507488,
           6.430603,
           4.745736
         ]
@@ -2615,7 +2615,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "3791f9ec207975eb2ee22576bd899bd024fd2274ec8c4e6933b6f5e8d0d95c58"
+        "sha256": "412a9e1c2f4674c58acc9daf02ca1754680e7820583f019023ce3d3cf96458d8"
       }
     },
     {
@@ -2729,8 +2729,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-    "bytes": 617500,
-    "sha256": "b7448e61f988d7087b0efcacdc3ea997abbf110f1295d0c17aec292cf120531e"
+    "bytes": 617740,
+    "sha256": "dcfeac6452571289e70312402963fbabaa94ad4c8cee53d8745c547a5cc85f46"
   },
   "fbx_contents": {
     "fbx_version": 7400,

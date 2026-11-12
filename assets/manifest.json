@@ -149,13 +149,13 @@
     },
     {
       "path": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-      "bytes": 974303,
-      "sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18"
+      "bytes": 977920,
+      "sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd"
     },
     {
       "path": "assets/models/Modelo-VIII-reviewed-v3.blend",
-      "bytes": 840269,
-      "sha256": "38857e64cc75ca48bf9bc6d8eed337d5d511b659ffbd1f01cb0d6a6f94ed3832"
+      "bytes": 853250,
+      "sha256": "5fac4447afeecdfbcf4f91527d8538526e455b20d32c743f5d61c31fecf98bb9"
     },
     {
       "path": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -179,8 +179,8 @@
     },
     {
       "path": "assets/previews/house-ground-floor-v3.png",
-      "bytes": 1370325,
-      "sha256": "d0d668e9726ec92327ec73c6b398bc044ee5911a518e850ac742f351907df775"
+      "bytes": 1370304,
+      "sha256": "82abeacc1b7922ad4e3cd2090a076b6f42406c7a363a8bb763c2c1859830dbc9"
     },
     {
       "path": "assets/previews/house-tour-poster-v2.png",
@@ -194,8 +194,8 @@
     },
     {
       "path": "assets/previews/house-upper-floor-v3.png",
-      "bytes": 1390366,
-      "sha256": "41bac4392827745605e2b751e324e631694ccb270a3134a441974facfca43df8"
+      "bytes": 1389134,
+      "sha256": "f2afd7b7b641b7d75590239abe88ad4e6649f9400526996f4a510b664f1c5e20"
     },
     {
       "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
@@ -1178,6 +1178,21 @@
       "sha256": "6a416fc228951fa997a950f6cdaea4845bc4bc83f4729c8aa973f70b107b0ef2"
     },
     {
+      "path": "evidence/unreal/2026-11-12-door-001/door-check-after.json",
+      "bytes": 7274,
+      "sha256": "0e98b49a386eb8f695197291f2af6bda6fa89341415c6e13a63cad471503f6ae"
+    },
+    {
+      "path": "evidence/unreal/2026-11-12-door-001/doors-after-7.png",
+      "bytes": 468847,
+      "sha256": "bfa583a727dc6499b4f493a00c56efc63a7c9f91328b627f88c1aea5fd3bfcf4"
+    },
+    {
+      "path": "evidence/unreal/2026-11-12-door-001/upper-plan-before-after.png",
+      "bytes": 415542,
+      "sha256": "ee7c2b01a7b2cd29e04b91b3ed9ad83f0ee93bb32eefd8a1ef80a471f0f12e68"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1229,8 +1244,8 @@
     },
     {
       "path": "evidence/v3/build-v3-record.json",
-      "bytes": 105801,
-      "sha256": "b13b77ce833bed60553beb7bd1d70a392acd57f2d5ae4cf045f4ffc895cb83a6"
+      "bytes": 128894,
+      "sha256": "7110a33cbdab3399832bf9be5b4ec27ce50f769656508575a98c5ac6b7925347"
     },
     {
       "path": "evidence/v3/element-positions.json",
@@ -1240,7 +1255,7 @@
     {
       "path": "evidence/v3/export-prep-record.json",
       "bytes": 1727,
-      "sha256": "692ad96ee6193b373db0cb320c71c5562b6dd7b64c19cbea7e23a5021bfd48a5"
+      "sha256": "04e9df1934bdc43809919d8c5861ae2a256a62dc1d2b3aa91d87f6622a9e8776"
     },
     {
       "path": "evidence/v3/format-test-record.json",
@@ -1250,7 +1265,7 @@
     {
       "path": "evidence/v3/master-audit.json",
       "bytes": 4778,
-      "sha256": "5877afece278b934063cd94565eb37ccbe4b108919e53b85fbc6eec2d912c6a9"
+      "sha256": "88a097c6ab62223e0f7734b8d0da3b2f3961b18e5f394d0019923ab9794c6da3"
     },
     {
       "path": "evidence/v3/room-audit-v2.json",
@@ -1259,18 +1274,18 @@
     },
     {
       "path": "evidence/v3/room-audit-v3.1.json",
-      "bytes": 70293,
-      "sha256": "843c44e52d4ca8a7ddc0bcdd24b2ea866d17163e9770ff1f7a0ca8b8346e3096"
+      "bytes": 87314,
+      "sha256": "5bbb75ce9d3acd6090a043260145495f6a6464b54723e7927224a6a9e5074017"
     },
     {
       "path": "evidence/v3/room-audit-v3.json",
-      "bytes": 70291,
-      "sha256": "df21de6a1ff834e28b09cde9ddd6b0691bdd5f3f58c32a7f56fed2ba636f736a"
+      "bytes": 87312,
+      "sha256": "00efde460e1f3814e441f39d250f1af96f8a76cf56bf0a89b876710bdee6f3d3"
     },
     {
       "path": "evidence/v3/room-expectations.json",
-      "bytes": 63454,
-      "sha256": "8c821f05f1388a241d09e8666ded6543df73e509274e5c8e324d7ee8eca7b576"
+      "bytes": 80800,
+      "sha256": "ae070a0ad220da9f960a4def687c3e487c16d7b5fc3a408fcd6958ea8531a7d1"
     },
     {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
@@ -1310,12 +1325,12 @@
     {
       "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
       "bytes": 110876,
-      "sha256": "2d419d9595f3ac9a3013aa8cc6dac80ebf3bc33d667e76a1b84189ce8c4ba866"
+      "sha256": "c6d9757a7c900357203ac776e69da5c93910fa3392554095f146d74253404796"
     },
     {
       "path": "exports/house-v3.1/01-gf-shell/export-record.json",
       "bytes": 23858,
-      "sha256": "1e9faf7705f71d3d19818d1dfc0c3c3d1a34fd1df53a99d1e728f97841a2beb0"
+      "sha256": "1bb570875d31ad7a506601bd88b8d2f7ce698f61f8c6985192b853302ea3b9d2"
     },
     {
       "path": "exports/house-v3.1/01-gf-shell/export-spec.json",
@@ -1325,12 +1340,12 @@
     {
       "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
       "bytes": 120700,
-      "sha256": "c1b65ccf7440bbc67bd0179d91ece49d0c51b81f77089a33347071fea5307370"
+      "sha256": "d3e9c305c40a4ce66746a3333de366e6dba4d91c1483460e5c1d07d663c53afe"
     },
     {
       "path": "exports/house-v3.1/02-uf-shell/export-record.json",
       "bytes": 26381,
-      "sha256": "6c6dd6978bd4bf71aceb5a14df404d9547740d496ca950940d46b04831106496"
+      "sha256": "f5e468470c7206be566cdbf13c00c513ad20ec5f71920a377518e42dc1d1a7c6"
     },
     {
       "path": "exports/house-v3.1/02-uf-shell/export-spec.json",
@@ -1340,12 +1355,12 @@
     {
       "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
       "bytes": 61708,
-      "sha256": "7b04cc4dc3f15b5d7c62de22e63fb4c59348ec6b8e5896a45bc7b7fce9b51595"
+      "sha256": "314c2c229da4b2740f3d03aafc8acf678ac608c3c960c196634eeb52984d730e"
     },
     {
       "path": "exports/house-v3.1/03-roof/export-record.json",
       "bytes": 12971,
-      "sha256": "1ed15fa4083096ab9a87b4986de54f5e2fc7fbd1347ac2d18953fa7088e0c53f"
+      "sha256": "87fd003895c1c4871649a9fea008d128cb04038f8a5e43bf040e303f8220e68e"
     },
     {
       "path": "exports/house-v3.1/03-roof/export-spec.json",
@@ -1354,13 +1369,13 @@
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-      "bytes": 314636,
-      "sha256": "47905bc229d8890c59acdedda13bdb28867d63fe79e61c61eae4c8774cd91d53"
+      "bytes": 315740,
+      "sha256": "f650ffcd0024c034bb5ee0a13272bd8014a6eff4c553391b4388775794c26102"
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/export-record.json",
       "bytes": 48044,
-      "sha256": "5c204639f4553312f428729cc161e8f68898c877ff8f75871da4480ba59d7149"
+      "sha256": "06f80b13fbd179e4e69e0a1c0a7eb0b723eef6abe7022613923ddfa1c237b53e"
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/export-spec.json",
@@ -1370,12 +1385,12 @@
     {
       "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
       "bytes": 349516,
-      "sha256": "bd8571835d8657e3e821a36272fa1218eb72a28c581430810bfb033081042648"
+      "sha256": "ec2502b6763d579e75f8fef75601d2a48e340bea8bcb41622f37bb5c0e6c7698"
     },
     {
       "path": "exports/house-v3.1/05-uf-openings/export-record.json",
       "bytes": 53468,
-      "sha256": "6e81d2a818c31798b3d09fa9269f96be3af8a8e230107aea45743935e00204a4"
+      "sha256": "248ccf6c92e66212622ce3f2f94516d402ee1424b1c4bd3c523c49f4caa9159b"
     },
     {
       "path": "exports/house-v3.1/05-uf-openings/export-spec.json",
@@ -1384,13 +1399,13 @@
     },
     {
       "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
-      "bytes": 67292,
-      "sha256": "6ccd79a58b414ccc87cba94e86bc3412a554607c583312fcb85c613bed91a6d7"
+      "bytes": 67580,
+      "sha256": "0c97ce43df5e043180eb3230159c54858b3763d1ea7aba9caa918545e4e6a58b"
     },
     {
       "path": "exports/house-v3.1/06-gf-partitions/export-record.json",
       "bytes": 12795,
-      "sha256": "b068b55d6d04e919eed6fb5b771e252331eacde0a0d9fbaa863feb18ef4ae3b1"
+      "sha256": "63b49996365f955afe2b4d48b562b39311d044896329dba4b84d958871eaf685"
     },
     {
       "path": "exports/house-v3.1/06-gf-partitions/export-spec.json",
@@ -1399,13 +1414,13 @@
     },
     {
       "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
-      "bytes": 512636,
-      "sha256": "b7da3e81d9e66c58607ce33c00d7cfb835f19c58a8432b760b22beab54def036"
+      "bytes": 517788,
+      "sha256": "b1a890245d4d05e5b1c26c017919791debbe42ad6fe82282282a68c0537b1c19"
     },
     {
       "path": "exports/house-v3.1/07-uf-partitions/export-record.json",
-      "bytes": 84099,
-      "sha256": "d4fca19ab654bbc8424a63402fe8056a126e6b88b68cbebd6e39d98c8edf46e2"
+      "bytes": 84122,
+      "sha256": "38f17cccdabd9f203b1a0263d4736973145b1936363f287c24c5da011b815afe"
     },
     {
       "path": "exports/house-v3.1/07-uf-partitions/export-spec.json",
@@ -1415,12 +1430,12 @@
     {
       "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
       "bytes": 135372,
-      "sha256": "dc5db376123868593e7f3631f9e70b5562db0b02ef97edaf83e1ed867eb91e2e"
+      "sha256": "c04bd45672dd50ed30b8fff881eb8dfe6621eac1c7fac929ff2a38c30a64eaaf"
     },
     {
       "path": "exports/house-v3.1/08-stairs/export-record.json",
       "bytes": 21725,
-      "sha256": "1dce1e77a307931e583e0200255de982420dbdeff632046d960d90cc75647fdf"
+      "sha256": "a12c21d1608899b27e9fc773ae730d58a86162a28954549b5b062266bc44612c"
     },
     {
       "path": "exports/house-v3.1/08-stairs/export-spec.json",
@@ -1429,13 +1444,13 @@
     },
     {
       "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-      "bytes": 617500,
-      "sha256": "b7448e61f988d7087b0efcacdc3ea997abbf110f1295d0c17aec292cf120531e"
+      "bytes": 617740,
+      "sha256": "dcfeac6452571289e70312402963fbabaa94ad4c8cee53d8745c547a5cc85f46"
     },
     {
       "path": "exports/house-v3.1/09-fixtures/export-record.json",
       "bytes": 67271,
-      "sha256": "05a778a4263db5cf7a7b0aabcfb07edad439be42af8b6c4532ec033d444d6d18"
+      "sha256": "090dbf73e82362c31b71af21c1c58d39f3a13e09d5b278ab7d55c68dcb2ed903"
     },
     {
       "path": "exports/house-v3.1/09-fixtures/export-spec.json",
@@ -1445,12 +1460,12 @@
     {
       "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
       "bytes": 21996,
-      "sha256": "90ddc2c6775ba200916720a98eb7cb86adb3e05b756f07197eb08d74aec9bb08"
+      "sha256": "7c0a45b990b05a313e75503b4ef3c5922d99ec5161beec23c62dfff2f325de29"
     },
     {
       "path": "exports/house-v3.1/10-porch-steps/export-record.json",
       "bytes": 4827,
-      "sha256": "ec465be0432c359537488becafb6cab28b975852f90bca5d10a49afa71b96932"
+      "sha256": "c65deb42bf4b1273e90d464cf40ee4bddad676c172525fa3d309e2875c869ede"
     },
     {
       "path": "exports/house-v3.1/10-porch-steps/export-spec.json",
@@ -1460,12 +1475,12 @@
     {
       "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
       "bytes": 123660,
-      "sha256": "166c1e8553bb4087bccef61c0dbf6f621a3718472c2308b525457c556e8568b3"
+      "sha256": "c015ff91d44dc0989fb0bce5928976f454a749c7f3ddd5b2b344d6cbc7b49135"
     },
     {
       "path": "exports/house-v3.1/12-lighting/export-record.json",
       "bytes": 24790,
-      "sha256": "f906ad1ab440e706a43297548ed742834e9f819fc95c7a7026d2e378477225cf"
+      "sha256": "3809796d4e86f03778fe317bf55d0c55d5a27f3dbb6e28065d411ae725348b8e"
     },
     {
       "path": "exports/house-v3.1/12-lighting/export-spec.json",
@@ -1475,12 +1490,12 @@
     {
       "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
       "bytes": 151164,
-      "sha256": "321b7c29abcd377f0a4e6e1ba593604f19297054df9a789b0c9708b270fdd280"
+      "sha256": "e794cbf812f64eee8a300b8a322812bf1836dec8dd133c61171f5e3da25071e6"
     },
     {
       "path": "exports/house-v3.1/13-plumbing/export-record.json",
       "bytes": 29258,
-      "sha256": "e0731ee7f986a534a056a01b0778ffec5dde0e75cbeae250b06a3eec9cd71a9b"
+      "sha256": "7fd1c37b12601b657e08cfc22c1e96aafb1b803e6d0c1caee62edd5df134eb16"
     },
     {
       "path": "exports/house-v3.1/13-plumbing/export-spec.json",
@@ -1489,13 +1504,13 @@
     },
     {
       "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
-      "bytes": 362652,
-      "sha256": "b55f3f820885acf6433dcb589b1a188162a8ce2e99264f475439f7759f54a64c"
+      "bytes": 362588,
+      "sha256": "d5a98363ff7aa7002414407f26a68f1795da6b16c5dcd9bb58ef5831312ae5ff"
     },
     {
       "path": "exports/house-v3.1/14-electrical/export-record.json",
-      "bytes": 68992,
-      "sha256": "851dde21299dcb36fdadadcb309220baeb5c67a6c761371e5e2455c013423c93"
+      "bytes": 68989,
+      "sha256": "882a3913939c9a3003925e490b27b724a5fd642b38e204f8f3b0405bf1cb16f7"
     },
     {
       "path": "exports/house-v3.1/14-electrical/export-spec.json",
@@ -1505,12 +1520,12 @@
     {
       "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
       "bytes": 58076,
-      "sha256": "167ee38331c6aa4e9ada8c29a640c6347bd08992c003de751b6b135d82b78e4d"
+      "sha256": "2ab458473228deb295e30466dd3426afff034278c02282defedacce836a33972"
     },
     {
       "path": "exports/house-v3.1/15-mechanical/export-record.json",
       "bytes": 12304,
-      "sha256": "0e006ba997fbba6a54d2d332c6254ddf69dfc1a16f95aed04589a7fc13652f68"
+      "sha256": "04b495fa8d35ec45fba57aa5875aa34ad71d7cbdd18fc7e567f988f628d8e981"
     },
     {
       "path": "exports/house-v3.1/15-mechanical/export-spec.json",
@@ -1519,8 +1534,8 @@
     },
     {
       "path": "exports/house-v3.1/export-summary.json",
-      "bytes": 9107,
-      "sha256": "ef82fe77e11a613823f2ad11d29bfc6cb7165d10853ee9fcf4d43f5d2db03ee2"
+      "bytes": 10831,
+      "sha256": "dc781062364fb50fd4b40470399e1c86848ec88eaa1d1c60f7d6a42f17c5ebec"
     },
     {
       "path": "exports/house-v3.1/groups.json",
@@ -1729,8 +1744,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 3642,
-      "sha256": "50386a1cf3288b8dd5f28f27496c3285f17fe71ce46947d2c1fde4a28381b773"
+      "bytes": 4985,
+      "sha256": "f12493a10f7287a1ec036e886ea409f681abc8010d572fb5330f9d97ea3adadc"
     },
     {
       "path": "unreal/staging/staging.json",

@@ -338,3 +338,17 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Follow-ups the checklist noted, not blocking:** the ceiling plaster reads grainy up close; worktop and table edges are square (no rounding, DETAIL-001); the refrigerator and cooktop are plain placeholders (S16, D017); reflections in the rear glass doors are coarse and stepped up close, and contact shadows under small furniture are faint (software Lumen, S14); the outside is a placeholder ground (S15). House-wide, outside this decision: seven doors do not match A-1, and 15 of the 16 doors have a 5 cm open slit above the frame (F-32…F-39).
 - **Unchanged:** nothing in Unreal or in the imported groups (pictures only; the project matched backup `ModelVIII-20261112T011107Z.zip` afterwards).
 - **Why:** the owner judged the area at the quality this Mac reaches (D008); fixing the look now lets every later room reuse it instead of being judged from scratch.
+
+## D035 — the seven doors move to where A-1 draws them, and every door's frame reaches the ceiling (owner: "Fix the doors now", 2026-11-12; DOOR-001, F-32…F-39)
+
+- **Trigger:** S11 step 7's door check (F-32…F-39) was sent to the owner with the look decision; the owner answered "Fix the doors now".
+- **Answer:**
+  1. **Bedroom 3 (F-32, F-33):** its door and its walk-in closet's door stand in the two rear walls at the hall end, each in a 2'-8" opening x 2.591–3.404 m, hinged by the hall wall: bedroom 3's door opens into the bedroom, the closet's into the closet. The hall wall is solid from the master bedroom's wall to bedroom 3's rear wall; the closet's rear wall stops at x 2.591 m (A-1's 4'-4"); its three shelves stop 8 cm short of the opening, as they stopped short of v2's wall end.
+  2. **Master bedroom (F-34):** its door 4" to the right, x 3.658–4.470 m between a 4" wall each side, hinged by the walk-in closet's wall.
+  3. **Four doors rehung (F-35…F-38):** door 3 from its right jamb, the master bath's and the laundry's from their rear jambs, bedroom 2's closet door from its right jamb. Only the handles move: frames and leaves are symmetric boxes.
+  4. **The gap over the doors (F-39):** A-6's doors schedule gives every door an 8'-0" rough opening, up to the slab; the doors are 7'-10" (door 4: 8'-0"). The 15 frame heads that stopped at the door now reach the slab's underside, so the 2" reads as the frame's head, as A-6 has it, not as wall.
+  5. Made in `scripts/build_v3.py` (`fix_bedroom_3_doors`, `fix_master_bedroom_door`, `fix_door_hands`, `fix_door_heads`); both masters rebuilt; groups 04, 06, 07, 09 and 14 exported. Room-audit checks GF-49…GF-54 and UF-60…UF-89 now test which wall holds each moved door, its opening, its hinge end and every door's head.
+- **Consequence:** E-1's 3-way hall switch E1-095 now stands at its drawn place on the hall wall (y 10.01 m): v2's wall ended 0.7 m short, so the placement had slid it to the wall's end.
+- **Unchanged:** every door's size and leaf; the swing side is not modelled (the leaves are closed); the other nine doors.
+- **Noted, not changed:** A-1 draws a dashed outline in bedroom 3's walk-in closet that keeps the door's swing clear and leaves strips along the closet's left and front walls, where the shelves probably belong; v2's shelves are along the rear wall. Left for S12, when the upstairs rooms are dressed.
+- **Why:** the drawing is the source for the house's geometry; doors in the wrong wall or hung from the wrong side, and a slit of light over every door, would read as errors to a buyer.

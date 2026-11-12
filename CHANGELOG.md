@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-12 — DOOR-001: the seven doors where A-1 draws them, and every door frame up to the ceiling (D035)
+
+- The owner chose to fix the step 7 door check's findings ("Fix the doors now"). In the build scripts (`build_v3.py`): bedroom 3's door and its walk-in closet's door turned into the two rear walls at the hall end, hinged by the hall wall, which is now solid; the closet's rear wall shortened to its drawn 4'-4" and its shelves cut back 20 cm; the master bedroom's door moved 4" right into its drawn opening; door 3, the master bath's, the laundry's and bedroom 2's closet doors hung from their other jambs (F-32…F-38). The 15 frame heads that stopped 5 cm under the slab now reach it, closing the slit over each door (F-39).
+- Both masters rebuilt: the trial build differed from the committed record only by those changes and E-1's hall switch E1-095, which now stands at its drawn place on the closed hall wall. Room audits 222 ok of 224, with 36 new checks for each moved door's wall, opening and hinge end and every door's head (the same two open items, ST-02 and PR-09); master audit 25/25. Every door redrawn over A-1 now matches ([the seven doors](evidence/unreal/2026-11-12-door-001/doors-after-7.png)).
+- Exported: groups 04, 06, 07, 09 and 14 to reimport in Unreal. `views.json` has eight `doors` picture spots for the owner's check. Not yet in Unreal.
+
 ## 2026-11-11 — S11 step 7: the look is approved (LOOK-001, D034); the door check (F-32…F-39)
 
 - Fresh editor pictures of the living, dining, kitchen and family room and the half bath's door (20 in all: 11 Lit, 9 World Normal) went through the phase 3 review checklist with the approved clip. Scale, materials, light, geometry, accuracy, honesty and motion pass in the area, with notes: a grainy ceiling plaster up close, square worktop and table edges, placeholder fridge and cooktop, coarse reflections in the rear glass up close, faint contact shadows under small furniture, and the placeholder outside ([every view](evidence/unreal/2026-11-11-s11-step7/step7-all-views.jpg), [close-ups](evidence/unreal/2026-11-11-s11-step7/step7-notes-closeups.jpg)). The clip measured steady: at most a 0.6 % brightness step between frames, no flicker.

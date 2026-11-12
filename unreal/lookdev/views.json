@@ -39,6 +39,16 @@
   "powder": [
    {"id": "powder-door-from-hall", "name": "half bath door 7 in its right wall, from the hall inside the carport door (F-31)", "location": [430, -645, 155], "rotation": [-8, -135, 0]},
    {"id": "powder-wall-from-living", "name": "half bath rear wall, closed, from the living room (F-31)", "location": [290, -1010, 155], "rotation": [-6, 85, 0]}
+  ],
+  "doors": [
+   {"id": "bedroom3-door-from-hall", "name": "bedroom 3's door in its rear wall, from the hall's rear end (F-32)", "location": [300, -1170, 414], "rotation": [-8, 90, 0]},
+   {"id": "bedroom3-from-inside", "name": "bedroom 3, toward its door and the closed hall wall (F-32, F-33)", "location": [100, -730, 414], "rotation": [-6, -54, 0]},
+   {"id": "closet-door-from-bedroom3", "name": "bedroom 3's walk-in closet door in the closet's rear wall (F-33)", "location": [220, -960, 414], "rotation": [-8, 76, 0]},
+   {"id": "hall-to-master-bedroom", "name": "the hall toward the master bedroom's door, the hall wall closed (F-33, F-34)", "location": [400, -800, 414], "rotation": [-5, 90, 0]},
+   {"id": "master-bedroom-doors", "name": "the master bath's and the master bedroom's doors from the bedroom (F-34, F-36)", "location": [500, -250, 414], "rotation": [-8, -138, 0]},
+   {"id": "laundry-door", "name": "the laundry's door, facing it from the hall's rear end (F-37)", "location": [290, -1150, 414], "rotation": [-8, 0, 0]},
+   {"id": "bedroom2-closet-door", "name": "bedroom 2's walk-in closet door from the bedroom (F-38)", "location": [180, -1450, 414], "rotation": [-8, 99, 0]},
+   {"id": "carport-door-from-hall", "name": "door 3 from the hall inside it (F-35)", "location": [400, -790, 155], "rotation": [-6, 89, 0]}
   ]
  }
 }

@@ -207,6 +207,14 @@ class LookDevData(unittest.TestCase):
                     self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
                     x, y, z = spot["location"]
                     self.assertTrue(0 < x < 767 and -1598 < y < 0 and 0 < z < 259.08, "spots are inside the ground floor")
+        ids = [spot.get("id", "") for spot in VIEWS["spots"]["doors"]]  # DOOR-001's pictures, on both floors
+        self.assertEqual(len(ids), len(set(ids)), "doors spot ids name the pictures, so they must be unique")
+        for spot in VIEWS["spots"]["doors"]:
+            with self.subTest(group="doors", spot_id=spot.get("id")):
+                self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
+                x, y, z = spot["location"]
+                self.assertTrue(0 < x < 767 and -1598 < y < 0, "spots are inside the house's plan")
+                self.assertTrue(0 < z < 243.84 or 259.08 < z < 502.92, "spots are between a floor and its ceiling")
         floor = VIEWS["lookdev"]["floor"]
         self.assertEqual(self.rows[floor["material"]]["scalars"]["UVToMetres"], floor["size_m"],
                          "the look-dev floor's UVToMetres must equal its size, or its tiles will not be to scale")

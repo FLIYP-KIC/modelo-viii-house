@@ -1,8 +1,9 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-31 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
-stair review of 2026-11-04; F-27...F-31: the S11 reference area), the owner's design answers (D022: the carport's glass
-garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places the engineer-sheet elements of
+Applies the drawing corrections F-01...F-06 and F-14...F-39 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: the S11 door check), the owner's design
+answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places
+the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
 The input file is never saved. Every changed or new object gets a `fix_ref` property, and the
@@ -302,6 +303,131 @@ def fix_powder_door():
     if not fits:
         raise RuntimeError(f"door 7's frame landed at {snapshot(frame)}, not in the opening")
     set_face("F-31", "Powder room rear | wall", "x", "max", right_high.x)
+
+
+# --- S11 door check (2026-11-11, DOOR-001). F-32...F-38 put seven doors where A-1 draws them; all came from v2. A-1
+# draws every door open, its arc centred on the hinge; a model door is closed, hinged at the frame end away from its
+# handle. Frames, jambs, leaves and handles are plain boxes, so a door hung from its other jamb only needs its handle
+# moved. These run before the engineer elements: E-1 draws the hall's 3-way switch E1-095 on the hall wall F-32 closes.
+DOOR_FIT = 1e-3       # metres: a moved frame must land this close to its opening
+DOOR_END = 0.01       # metres: tells a frame's two ends apart, 0.6 m or more apart
+DOOR_2_8 = 32 * 0.0254
+
+
+def door_frame(door):
+    """A door's frame (its sill rail's bounds), the index of its long axis, and the coordinate of its hinge end."""
+    low, high = world_bounds(obj(door + " | rail"))
+    i = 0 if high.x - low.x > high.y - low.y else 1
+    handle = centre(obj(door + " | handle"))[i]
+    return low, high, i, (low[i] if handle > (low[i] + high[i]) / 2 else high[i])
+
+
+def turn_door(fix, door, target, note):
+    """Turn a door hinged at the low-y end of a frame along y by 90 degrees anticlockwise (seen from above) about that
+    hinge end, so it lands on `target` (plan x, y) and the frame runs from there toward -x."""
+    low, high, i, hinge = door_frame(door)
+    if i != 1 or abs(hinge - low.y) > DOOR_END:
+        raise RuntimeError(f"{door}: expected a frame along y, hinged at its low-y end")
+    pivot = Vector(((low.x + high.x) / 2, low.y, 0))
+    turn = Matrix.Translation(Vector((*target, 0))) @ Matrix.Rotation(math.pi / 2, 4, "Z") @ Matrix.Translation(-pivot)
+    for o in named(door):
+        before = snapshot(o)
+        o.matrix_world = turn @ o.matrix_world
+        log(fix, o, note, before)
+
+
+def rehang(fix, door, hinge_at):
+    """Hang a door from its other jamb: its handle moves to the mirror place across the frame's middle. The jambs and the
+    leaf are boxes centred in the frame, so nothing else changes. `hinge_at` is the frame end A-1 hinges it at."""
+    low, high, i, hinge = door_frame(door)
+    middle = (low[i] + high[i]) / 2
+    leaf = next(o for o in named(door) if o.name.endswith(("| door leaf", "| glass")))
+    if abs(centre(leaf)[i] - middle) > DOOR_FIT:
+        raise RuntimeError(f"{door}: its leaf is not centred in its frame")
+    other = high[i] if abs(hinge - low[i]) < DOOR_END else low[i]
+    if abs(other - hinge_at) > DOOR_END:
+        raise RuntimeError(f"{door}: hinged at {hinge:.4f} m; its other end, {other:.4f} m, is not {hinge_at:.4f} m")
+    handle = obj(door + " | handle")
+    delta = [0.0, 0.0, 0.0]
+    delta[i] = 2 * (middle - centre(handle)[i])
+    translate(fix, [handle], delta)
+    if abs(door_frame(door)[3] - hinge_at) > DOOR_END:
+        raise RuntimeError(f"{door}: still not hinged at {hinge_at:.4f} m")
+
+
+def fix_bedroom_3_doors():
+    """F-32, F-33: bedroom 3's door and its walk-in closet's door stand in the two rear walls at the hall end, in the
+    2'-8" openings x 2.591-3.404 m, hinged by the hall wall; v2 set both in the hall wall (the drawn open leaf, which lies
+    along it, taken for a door in it). A-1 draws the hall wall solid from the master bedroom's wall to bedroom 3's rear
+    wall. The closet's rear wall stops where its opening starts (chain 3'-8" + 4'-4" + 2'-8" + 6"), and the closet's
+    shelves stop as far short of that end as they stopped short of v2's."""
+    hall = "Bedroom 3 hall wall | wall"
+    hall_low, hall_high = world_bounds(obj(hall))
+    rear_low, rear_high = world_bounds(obj("Bedroom 3 rear wall | wall"))
+    back_low, back_high = world_bounds(obj("Bedroom 3 wardrobe back | wall"))
+    master_high = world_bounds(obj("Master bedroom north partition | wall"))[1]
+    shelves = [obj(f"Wardrobe shelf.{n:03d}") for n in (6, 7, 8)]
+    if any(not (back_high.x - 0.1 < world_bounds(o)[1].x < back_high.x and world_bounds(o)[1].y < back_low.y) for o in shelves):
+        raise RuntimeError("the walk-in closet's shelves are no longer along its rear wall, short of its end")
+    for fix, door, (wall_low, wall_high), where in (
+            ("F-32", "Interior door | Bedroom 3", (rear_low, rear_high), "bedroom 3's rear wall"),
+            ("F-33", "Interior door | Bedroom 3 wardrobe", (back_low, back_high), "the walk-in closet's rear wall")):
+        turn_door(fix, door, (hall_low.x, (wall_low.y + wall_high.y) / 2),
+                  f"turned 90 degrees into {where}'s opening x {rear_high.x:.3f}-{hall_low.x:.3f} m, hinged by the hall wall")
+        low, high, _, hinge = door_frame(door)
+        fits = (abs(low.x - rear_high.x) < DOOR_FIT and abs(high.x - hall_low.x) < DOOR_FIT and abs(hinge - high.x) < DOOR_FIT
+                and abs(high.x - low.x - DOOR_2_8) < DOOR_FIT and wall_low.y < low.y < high.y < wall_high.y)
+        if not fits:
+            raise RuntimeError(f"{door}'s frame landed at {snapshot(obj(door + ' | rail'))}, not in its opening")
+    set_face("F-33", "Bedroom 3 wardrobe back | wall", "x", "max", rear_high.x)
+    for o in shelves:
+        set_face("F-33", o.name, "x", "max", world_bounds(o)[1].x - (back_high.x - rear_high.x))
+    set_face("F-32", hall, "y", "max", rear_high.y)
+    set_face("F-33", hall, "y", "min", master_high.y)
+
+
+def fix_master_bedroom_door():
+    """F-34: the master bedroom's door 4" to the right, into A-1's opening x 3.658-4.470 m (the chain at the hall's front
+    end: 6" + 4" + 2'-8" + 4"), hinged by the walk-in closet's 4" wall and swinging into the hall; the walls each side
+    follow it."""
+    door = "Interior door | Master bedroom"
+    closet_low = world_bounds(obj("Master closet left partition | wall"))[0]
+    hall_high = world_bounds(obj("Bedroom 3 hall wall | wall"))[1]
+    translate("F-34", named(door), (closet_low.x - door_frame(door)[1].x, 0, 0))
+    low, high, _, _ = door_frame(door)
+    if abs(low.x - (hall_high.x + 4 * 0.0254)) > DOOR_FIT:
+        raise RuntimeError(f"{door}'s frame starts at x {low.x:.4f} m, not 4\" past the hall wall")
+    set_face("F-34", "Master bedroom north partition | wall", "x", "max", low.x)
+    set_face("F-34", "Master bedroom north partition | wall.001", "x", "min", high.x)
+    rehang("F-34", door, high.x)
+
+
+def fix_door_hands():
+    """F-35...F-38: four doors hung from the wrong jamb. A-1 hinges door 3 by the storage closet's 4" wall, the master
+    bath's and the laundry's doors at the rear, their leaves opening along the rear walls, and bedroom 2's walk-in
+    closet door at its right end."""
+    for fix, door, hinge_at in (("F-35", "Door 3 | carport entrance", 4.521), ("F-36", "Interior door | Master bath", 4.623),
+                                ("F-37", "Interior door | Laundry", 11.914), ("F-38", "Interior door | Bedroom 2 closet", 1.880)):
+        rehang(fix, door, hinge_at)
+
+
+# --- F-39: every door's rough opening is 8'-0" high, up to the slab (A-6 doors schedule); the doors are 7'-10" (door 4:
+# 8'-0"), and the 2" over them is the frame's head. v2's heads stop at the doors, which left a 5 cm slit through the
+# wall above 15 of the 16: each head now reaches the slab's underside. Runs late: it only fills.
+def fix_door_heads():
+    ceilings = sorted(world_bounds(obj(name))[0].z for name in SLABS)
+    heads = [o for o in scene.objects if o.name.startswith(("Door ", "Interior door | ")) and o.name.endswith(" | rail.001")]
+    raised = 0
+    for head in heads:
+        top = world_bounds(head)[1].z
+        ceiling = next((z for z in ceilings if z > top - DOOR_FIT), None)
+        if ceiling is None or ceiling - top > 0.06:
+            raise RuntimeError(f"{head.name}: no slab within 6 cm above its top at {top:.4f} m")
+        if ceiling - top > DOOR_FIT:
+            set_face("F-39", head.name, "z", "max", ceiling)
+            raised += 1
+    if (len(heads), raised) != (16, 15):
+        raise RuntimeError(f"expected 16 door heads with 15 short of the slab, found {len(heads)} and {raised}")
 
 
 # --- F-14 master bedroom / walk-in closet partition 3" back (A-1 vectors y 4.698-4.850 m)
@@ -689,15 +815,15 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-31, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-39, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_closet_side_wall, fix_piers, fix_grade, fix_bedroom_doors,
-                 fix_master_wc, fix_powder_door, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf,
-                 fix_window_g,
+                 fix_master_wc, fix_powder_door, fix_master_partition, fix_bedroom_3_doors, fix_master_bedroom_door,
+                 fix_door_hands, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard, fix_reference_room):  # these last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

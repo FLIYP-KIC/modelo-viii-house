@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-15-mechanical",
-  "exported_at_utc": "2026-11-12T00:13:41+00:00",
+  "exported_at_utc": "2026-11-12T14:33:39+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18",
+  "input_sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/15-mechanical/export-spec.json",
   "drawing_reference": "M-1 mechanical plan (generic units, D017)",
@@ -451,7 +451,7 @@
   "fbx": {
     "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
     "bytes": 58076,
-    "sha256": "167ee38331c6aa4e9ada8c29a640c6347bd08992c003de751b6b135d82b78e4d"
+    "sha256": "2ab458473228deb295e30466dd3426afff034278c02282defedacce836a33972"
   },
   "fbx_contents": {
     "fbx_version": 7400,
