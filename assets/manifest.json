@@ -1323,6 +1323,26 @@
       "sha256": "730e7f88a5e2801cd340b288becce8f3c85c02433d3d1b41e73569de9c3422d7"
     },
     {
+      "path": "evidence/v3/s12-survey/A5-master-bath-plan.png",
+      "bytes": 103057,
+      "sha256": "701c80a57cccef1b6779b9099d69c22914055a5b670d6e206e75572c7fe9700e"
+    },
+    {
+      "path": "evidence/v3/s12-survey/s12-survey-findings.jpg",
+      "bytes": 644763,
+      "sha256": "ca0bfa422d8c1da15e308091ea1d3336072ffc8dbe53597b6f53f59b84c2414f"
+    },
+    {
+      "path": "evidence/v3/s12-survey-audit.json",
+      "bytes": 17104,
+      "sha256": "c0aab48fdad63d489e4f21dfc889cac0a24dc154f4f782bb8edd61e9efabb863"
+    },
+    {
+      "path": "evidence/v3/s12-survey-checks.json",
+      "bytes": 19496,
+      "sha256": "4cf5c0d675cb9c393572d3c60c69201fd21a6ac92de57749d8d08a7902b3de42"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

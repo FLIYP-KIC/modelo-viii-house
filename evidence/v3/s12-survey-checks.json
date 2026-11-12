@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "status": "proposed (S12 step 1, 2026-11-12): checks for the interior survey's findings, not yet part of room-expectations.json. Step 2 moves the accepted ones there once the owner approves the fixes; until then they are expected to fail on v3.1",
+  "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
+  "model_scene": "Modelo VIII - Architectural Model",
+  "tolerance_m": 0.01,
+  "conventions": "As evidence/v3/room-expectations.json: model metres, +X left to right on A-1, +Y front (carport) to rear, +Z up; faces are object bounds. Keyword checks name the objects step 2 is expected to add (lower case). Measurements scaled from vectors say 'scaled' and carry a wider tolerance. A-5 blow-ups are 3/8\" = 1'-0\" (27 PDF points per foot); A-1 is 1/4\" = 1'-0\" (18 points per foot, D002). Keyword checks test presence only (room_audit.py marks them ok on one match, whatever the expected count): each names one room's object, so a fix in one room does not pass another's; sizes and positions of the new pieces get measured checks in step 2.",
+  "not_checked": [
+    "Materials: the storage closet's polished-concrete floor (A-6 row 8), the plaster on the upper slab's stair-well edges (D026 point 2) and on the stair treads' undersides, and the shower floors' mosaic (A-6) are material choices; room_audit.py has no material rule, so they are checked by eye in step 2 and step 4",
+    "The master bath's undrawn 4\" wall ('Master WC privacy wall', two pieces): room_audit.py has no rule for an object that must be absent; B-21 checks door 7 against the partition, which removing it allows",
+    "Layout of the closet shelves along A-1's dashed outlines (walk-in closets of bedrooms 2 and 3 and of the master bedroom, closet 19, linen closet 20): step 2 writes these checks with the shelves' names"
+  ],
+  "checks": [
+    {
+      "id": "B-17",
+      "area": "Master bathroom (16)",
+      "what": "the shower glass is a 2'-6\" fixed panel, not a full-width screen",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "2'-6\"",
+      "measure": {
+        "type": "extent",
+        "axis": "x",
+        "object": "Master shower screen"
+      },
+      "note": "S12 survey finding F-42. A-1 vectors: a 0.6-weight panel x 1.422-2.184 m at y 1.205-1.219 m, the rest of the shower's edge a hairline; A-5's blow-up plan draws the same 2'-6\" panel from the exterior wall (scaled 2.53 ft). The model's screen spans the shower's whole 5'-2\", closing it"
+    },
+    {
+      "id": "B-18",
+      "area": "Master bathroom (16)",
+      "what": "the panel stands against the exterior wall: its far end 2'-6\" from the wall's inner face",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "2'-6\"",
+      "measure": {
+        "type": "distance",
+        "axis": "x",
+        "from": [
+          "UF bathroom left return | wall",
+          "max"
+        ],
+        "to": [
+          "Master shower screen",
+          "max"
+        ]
+      },
+      "note": "F-42; leaves the shower's open entry by the partition"
+    },
+    {
+      "id": "B-19",
+      "area": "Bathroom (15)",
+      "what": "the shower glass is a 2'-6\" fixed panel, not a full-length screen",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "2'-6\"",
+      "measure": {
+        "type": "extent",
+        "axis": "y",
+        "object": "Shared shower screen"
+      },
+      "note": "F-42. A-1 vectors: a 0.6-weight panel y 9.526-10.288 m at x 6.756-6.769 m, the rest a hairline; A-5's laundry and bathroom blow-up plan and elevation 8 draw the same 2'-6\" panel (scaled 2.45 and 2.47 ft) with the shower's other half open. The model's screen runs the shower's whole length, closing it"
+    },
+    {
+      "id": "B-20",
+      "area": "Bathroom (15)",
+      "what": "the panel runs from the rear (laundry) wall: its front end 2'-6\" from the wall",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "2'-6\"",
+      "measure": {
+        "type": "distance",
+        "axis": "y",
+        "from": [
+          "Shared shower screen",
+          "min"
+        ],
+        "to": [
+          "Laundry bathroom partition | wall",
+          "min"
+        ]
+      },
+      "note": "F-42; leaves the open entry at the front, by the door"
+    },
+    {
+      "id": "B-21",
+      "area": "Master bathroom (16)",
+      "what": "door 7's opening reaches the partition, as both sheets draw it (no 4\" wall between)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "0'-0\"",
+      "measure": {
+        "type": "distance",
+        "axis": "x",
+        "from": [
+          "Interior door | Master WC | jamb.001",
+          "max"
+        ],
+        "to": [
+          "Master bathroom partition | wall",
+          "min"
+        ]
+      },
+      "note": "S12 survey finding F-43. A-5's drawing (vectors) and A-1's both put the WC wall 3'-2 1/2\" from the exterior wall's inner face and the opening against the single 4\" partition, 5'-4\" clear (A-1's string). A-5's written chains in this room start 4\" inside the exterior wall (their 6\" spans 186.4-199.8 pt; the wall is drawn 177.3-190.9 pt), so they total 4\" short; v1 and S06a closed them with a 4\" 'privacy wall' and jamb return that neither sheet draws. Door 7's opening is A-6's 2'-3\" rough opening; A-1 and A-5 draw 2'-1 1/2\" (RFI-017)"
+    },
+    {
+      "id": "B-22",
+      "area": "Half bath (6)",
+      "what": "a wall-hung vanity under the vessel basin (presence; elevation 12: 2'-3 1/2\" wide, two drawers, top 2'-6\")",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "powder vanity"
+        ]
+      },
+      "note": "S12 survey finding F-44. Elevation 12 (vectors): a box 2.28 ft wide from the right wall, its bottom 0.90 ft and top 2.50 ft above the floor, with two drawers and a 1'-4\" bowl on top. The model has only v2's bare wall-hung basin with an exposed trap; the plan's oval symbol shows the basin alone"
+    },
+    {
+      "id": "B-23",
+      "area": "Laundry (14)",
+      "what": "utility sink width along the wall (scaled)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "1'-7\"",
+      "tolerance_m": 0.02,
+      "measure": {
+        "type": "extent",
+        "axis": "x",
+        "object": "Laundry utility sink v2 | base"
+      },
+      "note": "S12 survey finding F-45. A-5 laundry plan (vectors): an outline 1.61 x 1.80 ft (1'-7 1/4\" x 1'-9 5/8\"), its centre 1'-3\" from the corridor wall (B-08 ok); elevation 11 draws a free-standing tub on legs. The model's v2 sink is an oak cabinet 2'-10 3/4\" x 2'-1 1/4\""
+    },
+    {
+      "id": "B-24",
+      "area": "Laundry (14)",
+      "what": "utility sink depth from the wall (scaled)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": "1'-10\"",
+      "tolerance_m": 0.02,
+      "measure": {
+        "type": "extent",
+        "axis": "y",
+        "object": "Laundry utility sink v2 | base"
+      },
+      "note": "F-45"
+    },
+    {
+      "id": "B-25",
+      "area": "Bathroom (15)",
+      "what": "ceramic wall tile in the shared shower to 8'-0\" (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "shared shower wall tile"
+        ]
+      },
+      "note": "A-6 finish schedule, walls: 'ceramic tiles in shower 8'-0\" high'. A-5 elevations 5 and 9 also draw the tile on the wall behind the WC (and the bidet), floor to ceiling, in about 1'-4\" courses (scaled; no size written, RFI-009). Extent: RFI-017"
+    },
+    {
+      "id": "B-26",
+      "area": "Bathroom (15)",
+      "what": "a shower head on an arm in the shared shower, 2'-0\" below the ceiling (elevations 8, 9, 10; presence)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "shared shower head"
+        ]
+      },
+      "note": "Not modelled. Generic, correctly placed (FIN-001: no product chosen)"
+    },
+    {
+      "id": "B-27",
+      "area": "Bathroom (15)",
+      "what": "the vanity is wall-hung with two rows of drawers (elevation 9)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "shared vanity v2 | drawer"
+        ]
+      },
+      "note": "Elevation 9: four drawer fronts, the box about 9\" off the floor (scaled). The model's cabinet is a plain oak box to the floor"
+    },
+    {
+      "id": "B-28",
+      "area": "Master bathroom (16)",
+      "what": "the double vanity is wall-hung, two drawers under each basin (elevation 5)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "primary vanity v2 | drawer"
+        ]
+      },
+      "note": "Elevation 5: two units of a shallow and a deep drawer, about 11\" off the floor (scaled), windows E above and no mirror. The model's cabinet is a plain oak box to the floor"
+    },
+    {
+      "id": "B-29",
+      "area": "Master bathroom (16)",
+      "what": "ceramic wall tile in the master shower to 8'-0\" (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "master shower wall tile"
+        ]
+      },
+      "note": "As B-25. A-5 elevation 5 also tiles the wall behind the bidet and WC, floor to ceiling (RFI-017)"
+    },
+    {
+      "id": "B-30",
+      "area": "Master bathroom (16)",
+      "what": "a shower head on an arm in the master shower, 2'-0\" below the ceiling (elevation 5; presence)",
+      "sheet": "A-5",
+      "pdf_page": 6,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "master shower head"
+        ]
+      },
+      "note": "Not modelled; the shower has only the v2 tour's 'Tour | Shower control'. Generic (FIN-001)"
+    },
+    {
+      "id": "GF-55",
+      "area": "Ground-floor hall (door 3)",
+      "what": "the storage closet's left wall reaches the ceiling slab in front of the stair (tests the object's top; under the stair the wall may only reach the stair's underside, so step 2's split names the front piece here)",
+      "sheet": "A-7",
+      "pdf_page": 8,
+      "expected": "8'-0\"",
+      "measure": {
+        "type": "level",
+        "object": "Under-stair closet left | wall",
+        "side": "max"
+      },
+      "note": "S12 survey finding F-46. A-1 draws the closet's 4\" left wall from the carport wall to the stair, and A-7 section A runs it up to the stair's underside. v2's wall stops at 2.073 m along its whole length, so between y 6.248 and 6.553 m (in front of the stair) a 1'-0\" x 1'-2\" opening (z 2.073-2.438 m) joins the passage inside door 3 to the open alcove at door 4 in the carport, and a 2 cm slit stays under tread 14. Step 2 may split the wall (full height in front of the stair, to the stair's underside below it); this check then names the front piece"
+    },
+    {
+      "id": "GF-56",
+      "area": "Storage closet (8)",
+      "what": "the closet's floor is its own piece, for polished concrete (presence; 'no base' is the absence of a tile base there)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "storage closet floor"
+        ]
+      },
+      "note": "S12 survey finding F-47. A-6 finish schedule row 8 (A-6 says 'Storage', A-1 tags it 'Closet'): polished concrete, base none, like the carport. The model's one 'Ground floor finish' tile slab runs through the closet (and the carport, S13)"
+    },
+    {
+      "id": "UF-93",
+      "area": "Master walk-in closet",
+      "what": "the shelves are fixed to the rear wall (no gap)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "0'-0\"",
+      "measure": {
+        "type": "distance",
+        "axis": "y",
+        "from": [
+          "Wardrobe shelf.009",
+          "max"
+        ],
+        "to": [
+          "Master closet rear partition | wall.001",
+          "min"
+        ]
+      },
+      "note": "S12 survey finding F-48. A-6 closet details 3-6: a metal (wire) shelf with a 3/8\" hanger rod at 6'-0\", fixed to the wall with brackets. v2's three oak shelves at 6\", 6'-0\" and 7'-0\" float 11.3 cm in front of this closet's rear wall (and 2-31 cm off the walls in every closet). A-1's dashed outline puts this closet's shelving along its rear and right walls, 1'-6\" deep"
+    },
+    {
+      "id": "UF-94",
+      "area": "Closet (19), bedroom 1",
+      "what": "the shelves are fixed to the closet's back wall (no gap)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "0'-0\"",
+      "measure": {
+        "type": "distance",
+        "axis": "y",
+        "from": [
+          "Laundry rear | wall",
+          "max"
+        ],
+        "to": [
+          "Wardrobe shelf",
+          "min"
+        ]
+      },
+      "note": "F-48: 30.8 cm off the back wall, behind the glass doors. A-1's dashed rod/shelf line is 1'-6\" from the back wall"
+    },
+    {
+      "id": "UF-95",
+      "area": "Closets (13, 19)",
+      "what": "hanger rods under the 6'-0\" shelves (presence; A-6 closet details 3, 4, 6; one rod per closet is checked in step 2)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "hanger rod"
+        ]
+      },
+      "note": "F-48"
+    },
+    {
+      "id": "UF-96",
+      "area": "Linen closet (20)",
+      "what": "shelves in the linen closet (presence; A-1 dashed line 1'-6\" from the back)",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "linen closet shelf"
+        ]
+      },
+      "note": "F-48: the linen closet behind door 9 is empty in the model; A-1's dashed line at x 2.463 m marks 1'-6\" shelving. Shelf count and heights are not drawn (provisional)"
+    },
+    {
+      "id": "UF-97",
+      "area": "Walk-in closet (13), bedroom 2",
+      "what": "the shelves are fixed to the closet's front wall (no gap)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "0'-0\"",
+      "measure": {
+        "type": "distance",
+        "axis": "y",
+        "from": [
+          "Bedroom 3 rear wall | wall",
+          "max"
+        ],
+        "to": [
+          "Wardrobe shelf.003",
+          "min"
+        ]
+      },
+      "note": "F-48: 8.1 cm off the wall. Bedroom 3's closet shelves sit 2.1 cm off its rear wall, but on the wrong wall (A-1's outline has them on the left and front walls, D035); step 2 checks that closet's layout"
+    },
+    {
+      "id": "FN-03",
+      "area": "Half bath (6)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | half bath"
+        ]
+      },
+      "note": "F-29 continued (S12): A-6 lists a 3\" ceramic tile base in every room but the carport and storage"
+    },
+    {
+      "id": "FN-04",
+      "area": "Ground-floor hall (door 3)",
+      "what": "tile base along the passage beside the half bath (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | ground-floor hall"
+        ]
+      },
+      "note": "F-29 continued; the passage D033 left for S12"
+    },
+    {
+      "id": "FN-05",
+      "area": "Stair (17)",
+      "what": "stepped tile base along the stair walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | stair"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-06",
+      "area": "Hall (18)",
+      "what": "tile base along the upstairs hall (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | upstairs hall"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-07",
+      "area": "Bedroom 1 (9)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | bedroom 1"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-08",
+      "area": "Bedroom 2 (10)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | bedroom 2"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-09",
+      "area": "Bedroom 3 (11)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | bedroom 3"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-10",
+      "area": "Master bedroom (12)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | master bedroom"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-11",
+      "area": "Walk-in closets (13)",
+      "what": "tile base in the three walk-in closets (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | walk-in closet"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-12",
+      "area": "Closet (19), linen closet (20)",
+      "what": "tile base in the closets (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | closet"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-13",
+      "area": "Laundry (14)",
+      "what": "tile base along the walls (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | laundry"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-14",
+      "area": "Bathroom (15)",
+      "what": "tile base where the walls are not tiled (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | shared bath"
+        ]
+      },
+      "note": "F-29 continued"
+    },
+    {
+      "id": "FN-15",
+      "area": "Master bathroom (16) and WC",
+      "what": "tile base where the walls are not tiled (presence)",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": ">= 1",
+      "measure": {
+        "type": "keywords",
+        "keywords": [
+          "tile base | master bath"
+        ]
+      },
+      "note": "F-29 continued"
+    }
+  ]
+}
