@@ -112,9 +112,9 @@ CABINETS = (
 # clockwise), and whether the line closes on itself. Each line stops at a door jamb, a cabinet or the refrigerator.
 TILE_BASE = {
     "Tile base | living and dining, left side": (((0.152, 15.041), (0.152, 6.041)), False),  # rear door 2 to front door 1
-    "Tile base | living, front and powder room": (   # door 1's jamb, around the entrance wall's end, the powder room to door 7
-        ((1.268, 6.041), (1.268, 6.096), (1.420, 6.096), (1.420, 6.248), (1.878, 6.248), (1.878, 7.722), (2.870, 7.722)),
-        False),
+    "Tile base | living, front and powder room": (   # door 1's jamb, around the entrance wall's end and the powder room
+        ((1.268, 6.041), (1.268, 6.096), (1.420, 6.096), (1.420, 6.248), (1.878, 6.248), (1.878, 7.722), (3.556, 7.722),
+         (3.556, 7.620)), False),                       # to door 7's opening in its right wall (F-31)
     "Tile base | living, wall stub by the kitchen": (((3.404, 8.636), (3.404, 9.550), (3.556, 9.550), (3.556, 8.636)), True),
     "Tile base | kitchen return": (((4.468, 8.636), (4.468, 9.422), (4.570, 9.422)), False),  # stops at the sink base
     "Tile base | family room and dining divider": (   # the refrigerator's end, the right and rear walls, around the stub to door 2

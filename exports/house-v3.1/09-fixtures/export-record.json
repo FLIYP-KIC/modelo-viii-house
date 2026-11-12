@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-09T14:49:30+00:00",
+  "exported_at_utc": "2026-11-12T00:13:38+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2f663b12dd7f1898e5e3d1f383fbd4146e78111949127f0202fc04a243f12253",
+  "input_sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -2730,7 +2730,7 @@
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
     "bytes": 617500,
-    "sha256": "acd6f933deed4459cefb3715e6437b0656311e3caa6342bcdeeec6b19d172545"
+    "sha256": "b7448e61f988d7087b0efcacdc3ea997abbf110f1295d0c17aec292cf120531e"
   },
   "fbx_contents": {
     "fbx_version": 7400,

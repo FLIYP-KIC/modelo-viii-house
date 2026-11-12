@@ -1,7 +1,7 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-29 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
-stair review of 2026-11-04; F-27...F-29: the S11 reference room), the owner's design answers (D022: the carport's glass
+Applies the drawing corrections F-01...F-06 and F-14...F-31 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+stair review of 2026-11-04; F-27...F-31: the S11 reference area), the owner's design answers (D022: the carport's glass
 garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
@@ -276,6 +276,32 @@ def fix_master_wc():
             target.x = 2.260 + 2.946 - target.x  # handle on the free end
         duplicate("F-06", o.name, o.name.replace("Door 7 | powder room", "Interior door | Master WC"), target,
                   wall.users_collection[0].name)
+
+
+# --- F-31 half bath: door 7 belongs in the right wall's 2'-3" opening, after 2'-3" of wall, hinged at the rear and opening
+# into the bath; the 4" rear wall is solid across (A-1, A-5). v2 set the door in the rear wall, facing the living room.
+# Runs after F-06, which copies door 7 to the master WC from its v2 place.
+def fix_powder_door():
+    parts = named("Door 7 | powder room")
+    frame_low, frame_high = world_bounds(obj("Door 7 | powder room | rail"))
+    right_low, right_high = world_bounds(obj("Powder room right | wall"))
+    rear_low = world_bounds(obj("Powder room rear | wall"))[0]
+    if centre(obj("Door 7 | powder room | handle")).x < (frame_low.x + frame_high.x) / 2:
+        raise RuntimeError("door 7's handle is no longer at its high-x end; the hinge end below would be wrong")
+    hinge = Vector((frame_low.x, (frame_low.y + frame_high.y) / 2, 0))  # the frame's hinge end, on its centre line
+    target = Vector(((right_low.x + right_high.x) / 2, rear_low.y, 0))  # the rear wall's bath face, mid right wall
+    turn = Matrix.Translation(target) @ Matrix.Rotation(-math.pi / 2, 4, "Z") @ Matrix.Translation(-hinge)
+    for o in parts:
+        before = snapshot(o)
+        o.matrix_world = turn @ o.matrix_world
+        log("F-31", o, f"turned 90 degrees into the right wall's opening y {right_high.y:.3f}-{rear_low.y:.3f} m, "
+            "hinged at the rear", before)
+    frame = obj("Door 7 | powder room | rail")
+    low, high = world_bounds(frame)
+    fits = abs(low.y - right_high.y) < 1e-3 and abs(high.y - rear_low.y) < 1e-3 and right_low.x < low.x < high.x < right_high.x
+    if not fits:
+        raise RuntimeError(f"door 7's frame landed at {snapshot(frame)}, not in the opening")
+    set_face("F-31", "Powder room rear | wall", "x", "max", right_high.x)
 
 
 # --- F-14 master bedroom / walk-in closet partition 3" back (A-1 vectors y 4.698-4.850 m)
@@ -663,12 +689,13 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-29, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-31, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
     for step in (fix_kitchen_return, fix_storage_closet, fix_closet_side_wall, fix_piers, fix_grade, fix_bedroom_doors,
-                 fix_master_wc, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
+                 fix_master_wc, fix_powder_door, fix_master_partition, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf,
+                 fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
                  fix_garage_door, fix_stair_guard, fix_reference_room):  # these last: element placement casts rays
         step()

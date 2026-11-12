@@ -199,7 +199,7 @@ class LookDevData(unittest.TestCase):
                     self.assertEqual(len(spot["rotation"]), 3)
                     self.assertTrue(-90 <= spot["rotation"][0] <= 90)
         self.assertIn("s11", VIEWS["spots"], "views.json needs the S11 inspection spots (scripts/unreal/s11_views.py)")
-        for group in ("s11", "family"):  # the ground-floor groups that s11_views.py takes pictures of
+        for group in ("s11", "family", "powder"):  # the ground-floor groups that s11_views.py takes pictures of
             ids = [spot.get("id", "") for spot in VIEWS["spots"][group]]
             self.assertEqual(len(ids), len(set(ids)), f"{group} spot ids name the pictures, so they must be unique")
             for spot in VIEWS["spots"][group]:

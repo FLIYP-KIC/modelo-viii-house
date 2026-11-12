@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-11 — S11 fix F-31: the half bath's door 7 in its right wall (D033)
+
+- The owner spotted that the ground-floor half bath "doesn't look right": an empty opening in the wall facing the hall. Against A-1 and A-5, door 7 stood in the wrong wall, the rear wall facing the living room, while its real opening in the right wall was empty. The fault came from v2 ([drawing, model and fix](evidence/unreal/2026-11-11-s11-powder-door/f31-drawing-model-fix.png)).
+- Fixed in the build scripts (`fix_powder_door` in `build_v3.py`; the living room's tile base in `room_detail.py`): door 7 turned into the right wall's opening, hinged at the rear and opening into the bath; the rear wall closed. Both masters rebuilt; room audits 186 ok of 188 with five new checks (GF-44…GF-48) on which wall holds the door and its hinge side; master audit 25/25; groups 01 and 06 to reimport ([plan before and after](evidence/unreal/2026-11-11-s11-powder-door/f31-plan-preview-before-after.png)). [Session](docs/sessions/2026-11-11-claude-s11-powder-door.md).
+
 ## 2026-11-11 — S11 family room, layout B (STAGE-001, D032)
 
 - The owner chose layout B for the empty family room, a lounge facing the TV outlet in the drawings plus a bar shelf, and approved the furniture list ([plan and models](evidence/unreal/2026-11-11-s11-family-room/)).

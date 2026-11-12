@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-06-gf-partitions",
-  "exported_at_utc": "2026-11-09T14:49:28+00:00",
+  "exported_at_utc": "2026-11-12T00:13:36+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2f663b12dd7f1898e5e3d1f383fbd4146e78111949127f0202fc04a243f12253",
+  "input_sha256": "a1e7e04c0fb844211e192f40b80106201c61c78572d460616144f671a3e48c18",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/06-gf-partitions/export-spec.json",
   "drawing_reference": "A-1 ground floor plan (PDF 2)",
@@ -134,20 +134,20 @@
       "mesh": "Door 7 | powder room | door leaf",
       "bounds_m": [
         [
-          2.897632,
-          7.65556,
+          3.46456,
+          6.961633,
           0.027432
         ],
         [
-          3.528568,
-          7.68604,
+          3.49504,
+          7.592568,
           2.360168
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "da2b0fe4fd386eaef3afa8f08b23efe8fb7bc6158b69cd2528debd57f53811be"
+        "sha256": "032f53d6b731394df48fece4075a5a03560c0c7919d09abeb693f2e731eb0806"
       }
     },
     {
@@ -161,20 +161,20 @@
       "mesh": "Door 7 | powder room | handle",
       "bounds_m": [
         [
-          3.470656,
-          7.6327,
+          3.4417,
+          7.001257,
           0.9144
         ],
         [
-          3.488944,
-          7.7089,
+          3.5179,
+          7.019545,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "88572dbb7594e8177f3602e5fcfc79bf1e29a5525aefea1ed4e71ce954c143aa"
+        "sha256": "446bd6964fc705877f45f4a58680e22c3b5abaa6f197888b79aed7d42f21193d"
       }
     },
     {
@@ -188,20 +188,20 @@
       "mesh": "Door 7 | powder room | jamb",
       "bounds_m": [
         [
-          2.8702,
-          7.649464,
+          3.458464,
+          7.592568,
           0.0
         ],
         [
-          2.897632,
-          7.692136,
+          3.501136,
+          7.620001,
           2.3876
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f4326f032eedc9c82d40958ac39ba04de971d96fd894df920bdd6aeedb6f547d"
+        "sha256": "50b0418be8399313975ea93fcf80857b894103303ee073355208f068fc79e82a"
       }
     },
     {
@@ -215,20 +215,20 @@
       "mesh": "Door 7 | powder room | jamb.001",
       "bounds_m": [
         [
-          3.528568,
-          7.649464,
+          3.458464,
+          6.9342,
           0.0
         ],
         [
-          3.556,
-          7.692136,
+          3.501136,
+          6.961633,
           2.3876
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1a90ca554d1c66475b69eb49c16f8b862ef64984dd432443d62063731c758eea"
+        "sha256": "9553c55a9b3c4898f082cd7cef0e2a9ebf96185bea53858fd307a7cbd8215fbf"
       }
     },
     {
@@ -242,20 +242,20 @@
       "mesh": "Door 7 | powder room | rail",
       "bounds_m": [
         [
-          2.8702,
-          7.649464,
+          3.458464,
+          6.934201,
           0.0
         ],
         [
-          3.556,
-          7.692136,
+          3.501136,
+          7.62,
           0.027432
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d33ddbbd87e9f919a6666339897d03fa38b386078905d01c87c1d55faa0c5215"
+        "sha256": "99eb8d4f41137dc641e47e9ea7ad8c40fa71d062c701f5a9e6c36fe320aa1671"
       }
     },
     {
@@ -269,20 +269,20 @@
       "mesh": "Door 7 | powder room | rail.001",
       "bounds_m": [
         [
-          2.8702,
-          7.649464,
+          3.458464,
+          6.934201,
           2.360168
         ],
         [
-          3.556,
-          7.692136,
+          3.501136,
+          7.62,
           2.3876
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "04ef750ec8472a189515f4b49a80d4b60712b3329f48b84e06cbae49165c40d3"
+        "sha256": "41cf46cd1405ab148593d9e05cda1e89dbddd605d9072b7ab30b304c5911b434"
       }
     },
     {
@@ -382,7 +382,7 @@
           0.0
         ],
         [
-          2.8702,
+          3.556,
           7.7216,
           2.4384
         ]
@@ -390,7 +390,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "2f78ea0a7a7fc59f8a32b8301d43f543cc7bc0b34956ec52706175467f001760"
+        "sha256": "3c470872aaa8860293125248ae64443303eb76de8f6cd8171f8e0113d4ff9c60"
       }
     },
     {
@@ -504,8 +504,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
-    "bytes": 66844,
-    "sha256": "104e41513f866a7385473d83d524e7d74c9372939e46e6ff3720f59c2f4f0f80"
+    "bytes": 67292,
+    "sha256": "6ccd79a58b414ccc87cba94e86bc3412a554607c583312fcb85c613bed91a6d7"
   },
   "fbx_contents": {
     "fbx_version": 7400,

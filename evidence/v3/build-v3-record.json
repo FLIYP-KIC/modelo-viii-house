@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-09T14:48:49+00:00",
+  "built_at_utc": "2026-11-12T00:13:12+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-29, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-31, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -927,6 +927,209 @@
           2.3453,
           2.9849,
           3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | jamb",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          2.8702,
+          7.6495,
+          0.0
+        ],
+        [
+          2.8976,
+          7.6921,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          3.4585,
+          7.5926,
+          0.0
+        ],
+        [
+          3.5011,
+          7.62,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | jamb.001",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          3.5286,
+          7.6495,
+          0.0
+        ],
+        [
+          3.556,
+          7.6921,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          3.4585,
+          6.9342,
+          0.0
+        ],
+        [
+          3.5011,
+          6.9616,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | rail",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          2.8702,
+          7.6495,
+          0.0
+        ],
+        [
+          3.556,
+          7.6921,
+          0.0274
+        ]
+      ],
+      "after": [
+        [
+          3.4585,
+          6.9342,
+          0.0
+        ],
+        [
+          3.5011,
+          7.62,
+          0.0274
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | rail.001",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          2.8702,
+          7.6495,
+          2.3602
+        ],
+        [
+          3.556,
+          7.6921,
+          2.3876
+        ]
+      ],
+      "after": [
+        [
+          3.4585,
+          6.9342,
+          2.3602
+        ],
+        [
+          3.5011,
+          7.62,
+          2.3876
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | door leaf",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          2.8976,
+          7.6556,
+          0.0274
+        ],
+        [
+          3.5286,
+          7.686,
+          2.3602
+        ]
+      ],
+      "after": [
+        [
+          3.4646,
+          6.9616,
+          0.0274
+        ],
+        [
+          3.495,
+          7.5926,
+          2.3602
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Door 7 | powder room | handle",
+      "action": "turned 90 degrees into the right wall's opening y 6.934-7.620 m, hinged at the rear",
+      "before": [
+        [
+          3.4707,
+          7.6327,
+          0.9144
+        ],
+        [
+          3.4889,
+          7.7089,
+          1.1278
+        ]
+      ],
+      "after": [
+        [
+          3.4417,
+          7.0013,
+          0.9144
+        ],
+        [
+          3.5179,
+          7.0195,
+          1.1278
+        ]
+      ]
+    },
+    {
+      "fix": "F-31",
+      "object": "Powder room rear | wall",
+      "action": "x max 2.8702 -> 3.5560 m",
+      "before": [
+        [
+          2.03,
+          7.62,
+          0.0
+        ],
+        [
+          2.8702,
+          7.7216,
+          2.4384
+        ]
+      ],
+      "after": [
+        [
+          2.03,
+          7.62,
+          0.0
+        ],
+        [
+          3.556,
+          7.7216,
+          2.4384
         ]
       ]
     },
@@ -5341,7 +5544,7 @@
           0.0076
         ],
         [
-          2.87,
+          3.568,
           7.734,
           0.0838
         ]
@@ -5826,5 +6029,5 @@
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "28a67c715fc82124d66a492d16bd784c819d2e0752183a8ef7c2ab5dfbc53b2d"
+  "output_sha256": "38857e64cc75ca48bf9bc6d8eed337d5d511b659ffbd1f01cb0d6a6f94ed3832"
 }

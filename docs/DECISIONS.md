@@ -319,3 +319,11 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   3. **Route:** as D028: `unreal/staging/staging.json` → `scripts/unreal/staging_place.py` → sub-level `L_House_Staging`; every piece `staging`. The staging import pipeline now forces static meshes and skips animations (the TV console's file animates its doors).
 - **Unchanged:** the house's imported groups (house check 19/19, 644 meshes). The wide still of D031 was rendered before the room was furnished; its camera, in this room's back corner, keeps 0.58 m from the bar shelf. Re-rendering it is the owner's choice. S16 keeps or replaces the staging.
 - **Why:** the owner found the room empty; a lounge facing the drawn TV outlet gives it a clear use, and the bar shelf answers the request for a bar in the oak and black metal already in the house.
+
+## D033 — the half bath's door 7 moves to the right wall (owner approved, 2026-11-11; F-31)
+
+- **Trigger:** at the start of S11 step 7 the owner reported: "the bottom bathroom door/wall doesn't look right. There is an opening where maybe the door should be? or part of the wall is missing." A-1 and A-5 were compared with the model and a three-panel figure sent; the owner chose "Yes, fix it first" (before the step 7 checklist).
+- **Answer (F-31):** door 7 stands in the half bath's right wall, in the 2'-3" opening after 2'-3" of wall, hinged at the rear and opening into the bath; the rear wall, facing the living room, is solid across. The living room's tile base follows the new wall. Made in `scripts/build_v3.py` (`fix_powder_door`) and `scripts/room_detail.py`; both masters rebuilt; groups 01 and 06 exported for reimport in Unreal. Room-audit checks GF-44…GF-48 now test which wall holds the door and its hinge side.
+- **Unchanged:** the bath's size, fixtures and window; the master WC's copy of door 7 (F-06); every other object. The passage beside the bath (A-1's 3'-2") and its tile base wait for S12 with the other rooms (F-29).
+- **Why:** the drawing is the source for the house's geometry; the door in the wrong wall made the bath open to the hall and closed to nothing, which a buyer would read as an error.
+

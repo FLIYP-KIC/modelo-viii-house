@@ -35,6 +35,10 @@
    {"id": "family-sofa-to-tv", "name": "family room, from behind the sofa to the TV wall and the bar shelf", "location": [370, -1310, 145], "rotation": [-10, -15, 0]},
    {"id": "family-tv-corner", "name": "family room, from the TV wall's kitchen end to the sofa and the bar shelf", "location": [685, -1195, 155], "rotation": [-12, -130, 0]},
    {"id": "family-from-kitchen", "name": "family room, from the kitchen aisle by the refrigerator", "location": [635, -1040, 160], "rotation": [-10, -95, 0]}
+  ],
+  "powder": [
+   {"id": "powder-door-from-hall", "name": "half bath door 7 in its right wall, from the hall inside the carport door (F-31)", "location": [430, -645, 155], "rotation": [-8, -135, 0]},
+   {"id": "powder-wall-from-living", "name": "half bath rear wall, closed, from the living room (F-31)", "location": [290, -1010, 155], "rotation": [-6, 85, 0]}
   ]
  }
 }
