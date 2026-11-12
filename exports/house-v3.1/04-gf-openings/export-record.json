@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-04-gf-openings",
-  "exported_at_utc": "2026-11-12T14:33:32+00:00",
+  "exported_at_utc": "2026-11-12T18:44:55+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd",
+  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
   "drawing_reference": "A-1; A-6 door and window schedules (PDF 7)",
@@ -1855,7 +1855,7 @@
   "fbx": {
     "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
     "bytes": 315740,
-    "sha256": "f650ffcd0024c034bb5ee0a13272bd8014a6eff4c553391b4388775794c26102"
+    "sha256": "d16c6334b26a98f4ceec0a40d27ccbf2d3e690423aa1c475ee90074f27f8b354"
   },
   "fbx_contents": {
     "fbx_version": 7400,

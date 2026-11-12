@@ -1,10 +1,16 @@
 # Changelog
 
+## 2026-11-12 — DOOR-001: the master walk-in closet's door and the laundry opening (D036, F-40, F-41)
+
+- In Unreal, DOOR-001's first changes are reimported (groups 04, 06, 07, 09 and 14; nothing added or removed): mesh rules 644 meshes, materials 646/647, house check 19/19, and the owner saw eight lit `doors` pictures.
+- The owner asked whether every door is exactly where the drawings put it. Each hinged door's swing arc was measured from A-1's vectors: A-1 centres every swing 1 1/2" inside its opening, and 10 of 14 doors sit so to within 2 mm (the master WC follows A-5's written chain, F-06; door 1 is RFI-001). Two did not: the master walk-in closet's door stood 3" in front of the partition line it belongs to (F-40), and the laundry opening was the type-6 2'-8" where A-1 and A-5 write 3'-0" (F-41, probably A-6's door 5; RFI-011 updated). The owner chose "Fix both now".
+- `build_v3.py`: `fix_master_wardrobe_door` moves the closet door 3" back; `fix_laundry_door` widens the opening to 3'-0" from the rear hinge, the corridor wall ending 4" sooner. Trial build: only those 12 changes. Room audits 225 ok of 227 with UF-90…UF-92 (the same two open items); master audit 25/25; every door re-measured ([door-arc-check.json](evidence/unreal/2026-11-12-door-001/door-arc-check.json)). Exported: group 07 to reimport. A ninth `doors` picture spot faces the master bedroom's two doors.
+
 ## 2026-11-12 — DOOR-001: the seven doors where A-1 draws them, and every door frame up to the ceiling (D035)
 
 - The owner chose to fix the step 7 door check's findings ("Fix the doors now"). In the build scripts (`build_v3.py`): bedroom 3's door and its walk-in closet's door turned into the two rear walls at the hall end, hinged by the hall wall, which is now solid; the closet's rear wall shortened to its drawn 4'-4" and its shelves cut back 20 cm; the master bedroom's door moved 4" right into its drawn opening; door 3, the master bath's, the laundry's and bedroom 2's closet doors hung from their other jambs (F-32…F-38). The 15 frame heads that stopped 5 cm under the slab now reach it, closing the slit over each door (F-39).
 - Both masters rebuilt: the trial build differed from the committed record only by those changes and E-1's hall switch E1-095, which now stands at its drawn place on the closed hall wall. Room audits 222 ok of 224, with 36 new checks for each moved door's wall, opening and hinge end and every door's head (the same two open items, ST-02 and PR-09); master audit 25/25. Every door redrawn over A-1 now matches ([the seven doors](evidence/unreal/2026-11-12-door-001/doors-after-7.png)).
-- Exported: groups 04, 06, 07, 09 and 14 to reimport in Unreal. `views.json` has eight `doors` picture spots for the owner's check. Not yet in Unreal.
+- Exported: groups 04, 06, 07, 09 and 14 to reimport in Unreal. `views.json` has eight `doors` picture spots for the owner's check. Reimported the same day (next entry).
 
 ## 2026-11-11 — S11 step 7: the look is approved (LOOK-001, D034); the door check (F-32…F-39)
 

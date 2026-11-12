@@ -332,3 +332,22 @@ Unreal.
 | F-37 | UF-77 | Laundry (14), door | wrong (hand) | Hinged at the rear (y 11.914 m), its leaf opening into the laundry along its rear wall | Hinged at the front (y 11.101 m) | Fixed (`fix_door_hands`): the handle moved to the front end |
 | F-38 | UF-78 | Bedroom 2's walk-in closet (13), door | wrong (hand) | Hinged at x 1.880 m, opening into the closet | Hinged at x 1.067 m | Fixed (`fix_door_hands`): the handle moved to the left end |
 | F-39 | GF-50…GF-54, UF-79…UF-89 | 15 of the 16 doors (all but door 4) | gap | A-6 schedules 8'-0" rough openings, up to the slab; door 1's unit is 7'-10" (RFI-001). The 2" over a door is the frame's head and trim | The frames top at 2.388 m (upstairs 4.978 m) under the slab at 2.438 m (5.029 m) and nothing fills the 5 cm: an open slit through the wall above each door, across its opening. Door 4's frame reaches the slab | Fixed (`fix_door_heads`): the 15 frame heads reach the slab's underside (2.438 m; upstairs 5.029 m) |
+
+## DOOR-001 (2026-11-12): every door measured against its drawn swing
+
+The owner asked whether every door is in the exact place the drawings give. The door check above compared frames with
+A-1 by eye; this time each hinged door's swing arc was measured from A-1's vectors (`assets/plans/plan-vectors.json`):
+its centre is the drawn hinge, its radius the drawn leaf. A-1 centres every swing 1 1/2" inside its opening, at the
+jamb, so a door in its drawn place reads 3.8 cm inside, with an opening 3" wider than the drawn leaf. After F-32…F-39,
+10 of the 14 hinged doors read so to within 2 mm, on their walls' lines. The master WC door reads 10 cm off: A-1's
+small plan and A-5's written chain disagree there, and the model follows A-5 (F-06). Door 1's hinge reads so, but its
+opening is A-1's written 3'-8" with a 3'-0" leaf drawn in it (RFI-001). The two sliding doors (2 and 4) have no swing;
+their widths are A-1's 10'-8" and 3'-0". The other two are F-40 (the master walk-in closet's swing 3" behind its
+frame's line) and F-41 (the laundry opening 1" narrower than its drawn leaf, not 3" wider). The owner chose to fix both before approving DOOR-001 ("Fix both now", D036).
+Record: [door-arc-check.json](../evidence/unreal/2026-11-12-door-001/door-arc-check.json); crops:
+[master closet door](../evidence/drawing-crops/master-closet-door.png), [laundry door](../evidence/drawing-crops/laundry-door.png) and [on A-5](../evidence/drawing-crops/A5-laundry-door.png).
+
+| # | Checks | Area | Severity | Drawing says | v3.1 model had | Fixed in v3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-40 | UF-90 | Master walk-in closet, door | wrong | A-1 steps the master bedroom's north partition 3" back at the closet's 4" wall: the closet's door stands in the rear line, with the partition to its right (y 4.698–4.850 m, F-14). Its swing is centred 3" behind the master bedroom door's. No dimension string gives the step | F-14 moved the partition's right part back and left the door on the front line (frame y 4.678–4.720 m), 3" in front of the wall it stands in | Fixed (`fix_master_wardrobe_door`): the door's six parts 3" back, frame y 4.753–4.795 m on the partition's centre line |
+| F-41 | UF-91, UF-92 | Laundry (14), door | wrong (size) | A-1 writes the opening 3'-0" from the rear wall and draws a 2'-9" swing in it; A-5's laundry blow-up plan writes the same 3'-0". A-1 tags the door 6 (A-6: 2'-6" doors in 2'-8" openings), but a 3'-0" rough opening fits A-6's door 5, 2'-10", which A-1 tags nowhere (RFI-011) | The type-6 2'-8" opening (y 11.101–11.914 m); the corridor wall ran 4" into the drawn opening | Fixed (`fix_laundry_door`): hinge end unchanged (y 11.914 m, F-37); the opening starts at y 10.999 m, the corridor wall ends there; the leaf is 2'-9.8" (door 5's 2'-10" less the frame's fit) |

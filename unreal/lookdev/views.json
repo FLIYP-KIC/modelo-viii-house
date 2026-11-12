@@ -48,7 +48,8 @@
    {"id": "master-bedroom-doors", "name": "the master bath's and the master bedroom's doors from the bedroom (F-34, F-36)", "location": [500, -250, 414], "rotation": [-8, -138, 0]},
    {"id": "laundry-door", "name": "the laundry's door, facing it from the hall's rear end (F-37)", "location": [290, -1150, 414], "rotation": [-8, 0, 0]},
    {"id": "bedroom2-closet-door", "name": "bedroom 2's walk-in closet door from the bedroom (F-38)", "location": [180, -1450, 414], "rotation": [-8, 99, 0]},
-   {"id": "carport-door-from-hall", "name": "door 3 from the hall inside it (F-35)", "location": [400, -790, 155], "rotation": [-6, 89, 0]}
+   {"id": "carport-door-from-hall", "name": "door 3 from the hall inside it (F-35)", "location": [400, -790, 155], "rotation": [-6, 89, 0]},
+   {"id": "master-closet-door", "name": "the master bedroom's door and its walk-in closet's door, set 3\" further back (F-34, F-40)", "location": [420, -240, 414], "rotation": [-6, -80, 0]}
   ]
  }
 }

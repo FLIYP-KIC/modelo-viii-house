@@ -1,6 +1,6 @@
 {
  "what": "DOOR-001 (2026-11-12): every door of the re-exported v3.1 house against A-1 after the fix, by the same method as the S11 step 7 door check (evidence/unreal/2026-11-11-s11-step7/door-check.json)",
- "result": "all 16 doors in their drawn openings and, the two sliding doors aside, hinged at the drawn end; every frame head at the slab (room audit GF-50...GF-54, UF-79...UF-89)",
+ "result": "all 16 doors in their drawn openings and, the two sliding doors aside, hinged at the drawn end; every frame head at the slab (room audit GF-50...GF-54, UF-79...UF-89). Measured against the drawn swings afterwards (door-arc-check.json): two more, fixed as F-40 (the master walk-in closet door 3\" back) and F-41 (the laundry opening 3'-0\"), D036",
  "doors": [
   {
    "door": "Door 1 | main entrance",
@@ -248,7 +248,7 @@
    "model_frame_m": [
     [
      4.5,
-     11.101,
+     10.999,
      2.591
     ],
     [
@@ -259,12 +259,13 @@
    ],
    "model_handle_m": [
     4.521,
-    11.177
+    11.075
    ],
    "model_hinge_end": "y 11.914",
    "drawing_A1": "hinge at y 11.914 (rear), leaf opening into the laundry along its rear wall",
    "step7_verdict": "hinged at the wrong end",
-   "finding": "F-37"
+   "finding": "F-37",
+   "finding_after_arc_check": "F-41: opening widened to A-1's written 3'-0\""
   },
   {
    "door": "Interior door | Master WC",
@@ -344,23 +345,24 @@
    "model_frame_m": [
     [
      4.572,
-     4.678,
+     4.753,
      2.591
     ],
     [
      5.385,
-     4.72,
+     4.795,
      2.618
     ]
    ],
    "model_handle_m": [
     5.309,
-    4.699
+    4.774
    ],
    "model_hinge_end": "x 4.572",
    "drawing_A1": "hinge at x 4.572 (left), opens into the master's walk-in closet",
    "step7_verdict": "matches",
-   "finding": null
+   "finding": null,
+   "finding_after_arc_check": "F-40: moved 3\" back into the partition's rear line"
   },
   {
    "door": "Interior door | Shared bath",

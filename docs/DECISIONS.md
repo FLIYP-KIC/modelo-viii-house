@@ -352,3 +352,14 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Unchanged:** every door's size and leaf; the swing side is not modelled (the leaves are closed); the other nine doors.
 - **Noted, not changed:** A-1 draws a dashed outline in bedroom 3's walk-in closet that keeps the door's swing clear and leaves strips along the closet's left and front walls, where the shelves probably belong; v2's shelves are along the rear wall. Left for S12, when the upstairs rooms are dressed.
 - **Why:** the drawing is the source for the house's geometry; doors in the wrong wall or hung from the wrong side, and a slit of light over every door, would read as errors to a buyer.
+
+## D036 — the master walk-in closet's door moves 3" back and the laundry door's opening widens to 3'-0" (owner: "Fix both now", 2026-11-12; DOOR-001, F-40, F-41)
+
+- **Trigger:** with DOOR-001 reimported in Unreal and waiting for approval, the owner asked: "Are all the doors in the exact locations that are written in the shopdrawings?" Every hinged door's swing arc on A-1 was measured against the model: 10 of 14 sit in their drawn openings to within 2 mm; the master WC door follows A-5's written chain (F-06) and door 1 is RFI-001; two did not match (F-40, F-41). Offered fixing both now or approving and fixing later, the owner answered "Fix both now".
+- **Answer:**
+  1. **Master walk-in closet (F-40):** its door stands in the partition's rear line, 3" behind the master bedroom's door, as A-1 draws it; F-14 had moved only the wall.
+  2. **Laundry (F-41):** the opening is the 3'-0" written on A-1 and on A-5's laundry blow-up plan, hinged at the rear as F-37 left it; the corridor wall ends 4" sooner and the leaf is 2'-9.8" (door 5's 2'-10" less the frame's fit).
+  3. Made in `scripts/build_v3.py` (`fix_master_wardrobe_door`, `fix_laundry_door`); both masters rebuilt; group 07 exported. Room-audit checks UF-90…UF-92.
+- **RFI-011 (open):** its working assumption changes from "ten type-6 doors as drawn on A-1, door 5 not modelled" to "the laundry door as A-1 draws and dimensions it: a 3'-0" opening, which fits door 5". A-1 still tags it 6; the architect's answer decides the door type.
+- **Unchanged:** every other door; the laundry's hinge end; no switch or outlet moved.
+- **Why:** the owner wants the doors exactly where the drawings put them; A-1's written 3'-0" and its drawn lines are the source.

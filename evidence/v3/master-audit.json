@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-12T14:33:29+00:00",
+  "checked_at_utc": "2026-11-12T18:44:52+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "5239b44fcd648605befbb7b518d231830b297cec5963120ce79748310bb0aefd",
+  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
   "scope": "Read-only regression checks; not a complete source drawing review or construction certification",
   "scenes": [
     "Marketing Walkthrough",

@@ -2801,6 +2801,62 @@
    "note": "F-39"
   },
   {
+   "id": "UF-90",
+   "area": "Master walk-in closet",
+   "what": "the closet's door in the partition's rear line, as A-1 draws it: the leaf on that wall's centre line",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "0'-0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Master bedroom north partition | wall.002",
+     "center"
+    ],
+    "to": [
+     "Interior door | Master wardrobe | door leaf",
+     "center"
+    ]
+   },
+   "note": "Found after the DOOR-001 fix (2026-11-12), measuring every door's drawn swing on A-1 against the model: F-40. F-14 moved the partition's right part 3\" back to A-1's line but left this door on the front line. A-1 steps the partition back at the closet's 4\" wall, so the door's swing (centred on its hinge) sits 3\" behind the master bedroom door's. No dimension string gives the step; the drawn lines do"
+  },
+  {
+   "id": "UF-91",
+   "area": "Laundry (14)",
+   "what": "the laundry door's 3'-0\" opening (A-1 and A-5 write 3'-0\" from the rear wall)",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "3'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Interior door | Laundry | rail"
+   },
+   "note": "Found after the DOOR-001 fix (2026-11-12), measuring every door's drawn swing on A-1 against the model: F-41. A-1 and A-5's laundry blow-up plan write the opening 3'-0\", and A-1 draws a 2'-9\" swing in it; v2 had the type-6 2'-8\". A 3'-0\" rough opening fits A-6's door 5 (2'-10\" hollow-core), which A-1 does not tag anywhere (RFI-011)"
+  },
+  {
+   "id": "UF-92",
+   "area": "Laundry (14)",
+   "what": "the laundry door's frame starts where the corridor wall ends",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "0'-0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Laundry and bath corridor wall | wall",
+     "max"
+    ],
+    "to": [
+     "Interior door | Laundry | rail",
+     "min"
+    ]
+   },
+   "note": "F-41"
+  },
+  {
    "id": "K-01",
    "area": "Kitchen (5)",
    "what": "island length (the top)",
