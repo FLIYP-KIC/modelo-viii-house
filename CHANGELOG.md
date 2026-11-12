@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-11 — S11 step 7: the look is approved (LOOK-001, D034); the door check (F-32…F-39)
+
+- Fresh editor pictures of the living, dining, kitchen and family room and the half bath's door (20 in all: 11 Lit, 9 World Normal) went through the phase 3 review checklist with the approved clip. Scale, materials, light, geometry, accuracy, honesty and motion pass in the area, with notes: a grainy ceiling plaster up close, square worktop and table edges, placeholder fridge and cooktop, coarse reflections in the rear glass up close, faint contact shadows under small furniture, and the placeholder outside ([every view](evidence/unreal/2026-11-11-s11-step7/step7-all-views.jpg), [close-ups](evidence/unreal/2026-11-11-s11-step7/step7-notes-closeups.jpg)). The clip measured steady: at most a 0.6 % brightness step between frames, no flicker.
+- The owner approved the look ("Approve the look"). LOOKDEV.md records the approved treatment as the template for S12–S16; 10 instances and the light (`materials.json`, `lighting.json`) are now `approved`, 8 instances stay `proposed`. Nothing changed in Unreal (pictures only; the project still matches the last backup).
+- The door check against A-1: 9 of 16 doors match. Bedroom 3's door and its walk-in closet's door stand in the wrong wall (as F-31 did), the master bedroom's door is 4" off its opening, five doors are hinged at the wrong end, and 15 door frames leave a 5 cm open slit under the slab ([the seven doors](evidence/unreal/2026-11-11-s11-step7/door-check-7.png); F-32…F-39, DOOR-001). Not fixed yet.
+
 ## 2026-11-11 — S11 fix F-31: the half bath's door 7 in its right wall (D033)
 
 - The owner spotted that the ground-floor half bath "doesn't look right": an empty opening in the wall facing the hall. Against A-1 and A-5, door 7 stood in the wrong wall, the rear wall facing the living room, while its real opening in the right wall was empty. The fault came from v2 ([drawing, model and fix](evidence/unreal/2026-11-11-s11-powder-door/f31-drawing-model-fix.png)).

@@ -1033,6 +1033,151 @@
       "sha256": "843a7d9ed2ac0d41c248d7f51a6b3b77d6e58b48b99118a6a26ca5dad1d50287"
     },
     {
+      "path": "evidence/unreal/2026-11-11-s11-step7/1-s11-views.json",
+      "bytes": 2666,
+      "sha256": "ec5f92011454196e8975203e9f40b34ae5edbb2b77cb37e2c852c5afdca51720"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/2-family-views.json",
+      "bytes": 1682,
+      "sha256": "dcea254bfe1c818e5cfcab1f878718a392d8061566818eb7d517c4089a46f0db"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/3-powder-views.json",
+      "bytes": 872,
+      "sha256": "c81d3a61c031716e4263917e96e66dfae1c17513a1de2f660356a930bb929143"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/clip-motion.json",
+      "bytes": 1280,
+      "sha256": "6e7a86a5c15392bc501daa0cde29681521475dc468a6cc1e8a92d2717347f7b5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/dining-wall-base-lit-1280.jpg",
+      "bytes": 82994,
+      "sha256": "dff59100800249c6a67efac39761ea573688eb68a9e61b20e1c0bb8731b05a2c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/dining-wall-base-normal-1280.jpg",
+      "bytes": 68637,
+      "sha256": "9b24e77e84d0449b67027098b1e0ce1f0ec5ba3c5dd18b717b446e1a71485ccf"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/door-check-7.png",
+      "bytes": 220028,
+      "sha256": "19f859de1dc401a471448cf693d21a4b02beb7a63665b3c01a427d9022076959"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/door-check.json",
+      "bytes": 7748,
+      "sha256": "b0e5478e78c6e9dc8f6cd2057fa35cf6c191f86bd2f69456a626b417ebffd52b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/editor-log-summary.txt",
+      "bytes": 4073,
+      "sha256": "d2af72c32d5bc6156734297964f2f5f2a54d3dee852ea7c8eb41ee10ca3396b3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-from-kitchen-lit-1280.jpg",
+      "bytes": 89326,
+      "sha256": "fc54866308d6ca95f69c87fac13b2cedd014003af43e9219ef0ef006768b45ce"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-from-kitchen-normal-1280.jpg",
+      "bytes": 79251,
+      "sha256": "e8ee058111f26a5ad46eac83e32c0314ff79591ad7eee2f78b21ec901ecf59cb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-sofa-to-tv-lit-1280.jpg",
+      "bytes": 95006,
+      "sha256": "d3b36cb365a6b71a1ef7ac3f75681b76949e688b89113190755950f257858800"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-sofa-to-tv-normal-1280.jpg",
+      "bytes": 84136,
+      "sha256": "faf502a4ec9e2f9f9a6a1f6f185b20f06548e8076434f2d12f23f6ee8197358c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-tv-corner-lit-1280.jpg",
+      "bytes": 102223,
+      "sha256": "dda74495b1794de6e5b47ee46fa996c20e94ff22d75d45c8f9aaef4cc290f2a5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/family-tv-corner-normal-1280.jpg",
+      "bytes": 85286,
+      "sha256": "ab20d88b234770d62a871168585b246df520216e4cda8bfc25d345a48667109c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-from-living-lit-1280.jpg",
+      "bytes": 82150,
+      "sha256": "6040c6116cc8be584a6335c5a5c29d2d30f32978bc43df3ba8ad1af23750011e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-from-living-normal-1280.jpg",
+      "bytes": 86565,
+      "sha256": "9bbfba02fc37f3c470d10ce703e5f607e7153997082ac376c9433f371770dc34"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-island-lit-1280.jpg",
+      "bytes": 94935,
+      "sha256": "ab98c7aed6fadf5fb49fc3f321aa58d6898bd41a7c5cf8236661722ed7b455c6"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-island-normal-1280.jpg",
+      "bytes": 86719,
+      "sha256": "00488d25545665a8fc068dfc200a9bba87538eddbd67a431783c90f0fcbf0cff"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-sink-wall-lit-1280.jpg",
+      "bytes": 95198,
+      "sha256": "650ca587a63fab717067c8a5d23d2b20585e65c2bea7d32304d3023b0e638e49"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-sink-wall-normal-1280.jpg",
+      "bytes": 78788,
+      "sha256": "51f518fc65b7a072195e4af8cef91d8920079b551f7790d3e37abf3ee7f6b9ac"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-wide-lit-1280.jpg",
+      "bytes": 96454,
+      "sha256": "5be400f5ecfcfdd43f67d0a37d44accd8ee4a322adb2498371b29ff5e5b12d0d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/kitchen-wide-normal-1280.jpg",
+      "bytes": 98824,
+      "sha256": "10c68933d290990000f2940f2e7423d062f30fefa45863ee3e8ddc700169d03c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/living-to-dining-lit-1280.jpg",
+      "bytes": 57610,
+      "sha256": "e2b27b996f55aef280b8438c4a0da65ebd3a18a993d7afa2a4ee7ea2bc6f28e4"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/living-to-dining-normal-1280.jpg",
+      "bytes": 69963,
+      "sha256": "966adf5edc7b5ef19a67fc74d5d9932779da877b62d9e35d788a7fb143725c9e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/powder-door-from-hall-lit-1280.jpg",
+      "bytes": 68241,
+      "sha256": "e3ab692f7be35c3708a5bb1ed0678571b697275651b959e49ab2a666d6309eb1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/powder-wall-from-living-lit-1280.jpg",
+      "bytes": 41272,
+      "sha256": "4cca83e8a72ffe0f53059f2500784e52be96712e701e2ccf0246f67ea209c4f7"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/step7-all-views.jpg",
+      "bytes": 233640,
+      "sha256": "0822524c8c2022b89c7a73efe825aa8584a9cd048abd71ed4a4d6fcd8654cf91"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-step7/step7-notes-closeups.jpg",
+      "bytes": 89844,
+      "sha256": "6a416fc228951fa997a950f6cdaea4845bc4bc83f4729c8aa973f70b107b0ef2"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1574,13 +1719,13 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 5815,
-      "sha256": "15590a1e3ec45f1e773d14e1dd8b673a7388fa19713ae7cbb425ba161936c638"
+      "bytes": 6031,
+      "sha256": "8045b030a6bbe366554376d6b50f554a19079f4f99522b54e9c71fd43085d974"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 20159,
-      "sha256": "4f7a35afaa0ec737035490f4fda9934ae2c13a62e36f0d2e2a16c712bc1cc41e"
+      "bytes": 20364,
+      "sha256": "8462df3d46b923bac8fc41d3971ea198a7125ac29d90444ed7d18d9ae8dcecb8"
     },
     {
       "path": "unreal/lookdev/views.json",

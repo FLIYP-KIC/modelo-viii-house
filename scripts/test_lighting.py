@@ -171,7 +171,7 @@ class DataTests(unittest.TestCase):
     def test_places(self):
         self.assertTrue(DATA["sublevel"].startswith("/Game/House/Maps/L_House_"))
         self.assertTrue(DATA["content"].startswith("/Game/House/"))
-        self.assertEqual(DATA["status"], "proposed")
+        self.assertEqual(DATA["status"], "approved")  # with the S11 look, LOOK-001 (D034)
         self.assertTrue(DATA["label_prefix"].strip())
 
     def test_no_house_actor_shares_the_label_prefix(self):

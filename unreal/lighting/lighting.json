@@ -1,8 +1,9 @@
 {
  "schema_version": 1,
  "purpose": "Plan S11 step 5: the light and exposure of the living/kitchen reference area (LOOK-001), placed by scripts/unreal/lighting_place.py into its own sub-level of L_House. Maths in scripts/lighting_math.py; checked offline by scripts/test_lighting.py. Unreal centimetres, house metres where marked _m.",
- "status": "proposed",
+ "status": "approved",
  "notes": [
+  "Approved by the owner with the S11 reference area's look on 2026-11-11 (LOOK-001, D034); the light itself since D030. The site, the house's orientation and the fixture products stay assumptions (D029, RFI-007).",
   "Sun position from the site, the date and the time (NOAA equations); the house's orientation on its lot is an assumption (site.plan_y_bearing_why).",
   "Physically based units: the sun in lux, the fixtures in lumens, exposure in EV100 like a camera. Fixture type, output and colour are assumptions: the E-sheets give positions only (RFI-007).",
   "The template's sun, sky light and height fog in L_House are switched off, not deleted (template_actors); --remove switches them back on."

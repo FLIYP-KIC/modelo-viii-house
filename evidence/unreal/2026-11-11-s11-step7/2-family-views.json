@@ -1,0 +1,59 @@
+{
+ "started_at_utc": "2026-11-12T03:10:16+00:00",
+ "spots_set": "family",
+ "modes": [
+  "lit",
+  "normal"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261112T031016Z",
+ "finished_at_utc": "2026-11-12T03:10:46+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "family room, from behind the sofa to the TV wall and the bar shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T031016Z/family-sofa-to-tv-lit.png",
+   "bytes": 2731081
+  },
+  {
+   "spot": "family room, from behind the sofa to the TV wall and the bar shelf",
+   "mode": "normal",
+   "file": "work/s11-views-20261112T031016Z/family-sofa-to-tv-normal.png",
+   "bytes": 2087725
+  },
+  {
+   "spot": "family room, from the TV wall's kitchen end to the sofa and the bar shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T031016Z/family-tv-corner-lit.png",
+   "bytes": 2847272
+  },
+  {
+   "spot": "family room, from the TV wall's kitchen end to the sofa and the bar shelf",
+   "mode": "normal",
+   "file": "work/s11-views-20261112T031016Z/family-tv-corner-normal.png",
+   "bytes": 2293327
+  },
+  {
+   "spot": "family room, from the kitchen aisle by the refrigerator",
+   "mode": "lit",
+   "file": "work/s11-views-20261112T031016Z/family-from-kitchen-lit.png",
+   "bytes": 2762187
+  },
+  {
+   "spot": "family room, from the kitchen aisle by the refrigerator",
+   "mode": "normal",
+   "file": "work/s11-views-20261112T031016Z/family-from-kitchen-normal.png",
+   "bytes": 1612003
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 6
+}

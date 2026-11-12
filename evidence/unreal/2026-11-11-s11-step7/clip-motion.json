@@ -1,0 +1,24 @@
+{
+ "what": "S11 step 7 checklist, motion items, measured on the approved final clip (D031): mean luminance (Rec. 709) of each 1920 x 1080 PNG frame, read at 240 x 135",
+ "frames_folder": "work/s11-renders/20261111T163646Z-final/clip (the owner's Mac; not in Git)",
+ "result": {
+  "frames": 288,
+  "mean_luminance_min": 0.6901,
+  "mean_luminance_max": 0.7677,
+  "largest_step_between_frames": 0.0057,
+  "at_frame": 163,
+  "median_step": 0.00015,
+  "largest_spike_vs_neighbours": 0.0015,
+  "spike_at_frame": 164,
+  "median_pixel_change_max": 0.0028,
+  "first_second_mean": 0.7291,
+  "last_second_mean": 0.6907
+ },
+ "reading": {
+  "exposure_pumping": "none: the exposure is manual (EV100 11, D030); the whole clip's mean brightness moves between 0.690 and 0.768 as the camera turns, at most 0.0057 from one frame to the next",
+  "flicker": "none found: no frame differs from the average of its two neighbours by more than 0.0015",
+  "noise": "the median per-pixel change between consecutive frames stays at or below 0.0028",
+  "ghosting": "not measurable this way; none seen in the every-second contact sheet the owner approved",
+  "camera_collisions": "scripts/test_render_s11.py (CI) keeps every clip frame's camera at least 0.2 m from all exported objects and staged pieces"
+ }
+}

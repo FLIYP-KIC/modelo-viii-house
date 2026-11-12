@@ -5,8 +5,43 @@ the house's materials are organised, what each setting means, which values are p
 a room without breaking the update loop. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering),
 D013 (storage), D014 (free/CC0 only), D021 (level layout), D023 (this system).
 
-**Everything here is `proposed`** until the owner approves a look (S11, LOOK-001). Tile sizes stay proposed until
-the products are named (FIN-001, RFI-008, RFI-009).
+**The S11 reference area's look is approved** (LOOK-001, D034, 2026-11-11). The 10 instances judged there are
+`approved`; the other 8 stay `proposed` until a room that shows them is approved. Approval is of the look, not of a
+product: tile sizes and products stay open until they are named (FIN-001, RFI-008, RFI-009).
+
+## The approved look (S11, LOOK-001, D034)
+
+The living, dining, kitchen and family room are the template for S12–S16. Start every room from these values, and
+add a room variant only where a room really differs (How to dress a room, below).
+
+| Part | Approved treatment | Data |
+| --- | --- | --- |
+| Walls and ceilings | white matte paint over smooth plaster | `MI_Plaster_WarmWhite` |
+| Floor | 60 × 60 cm light limestone-look ceramic tile, 3 mm joints; a 3" tile base along the walls (F-29) | `MI_FloorTile_Ceramic` |
+| Worktops | honed white marble look (product open, RFI-009), also the 4" backsplash band | `MI_Worktop_Stone` |
+| Backsplash | glazed 30 × 7.5 cm linear tile, set out from the band and the sink | `MI_Tile_KitchenBacksplash` |
+| Joinery | satin pale oak doors, drawers and panels | `MI_Wood_PaleOak` |
+| Frames and glass | dark bronze aluminium, clear glass | `MI_Aluminium_DarkBronze`, `MI_Glass_Clear` |
+| Metals | polished chrome faucet; satin stainless sinks and burners; brushed stainless handles | `MI_Metal_Chrome`, `MI_Metal_Chrome_Kitchen`, `MI_Metal_CabinetHardware` |
+| Light | sun and sky, fixed exposure EV100 11, the E-1 ceiling lights (off in the `day` look) | [LIGHTING.md](LIGHTING.md), D030 |
+| Furniture | `staging` pieces in their own sub-level, checked CC0 models or built pieces | Staging (below), D025, D028, D032 |
+| Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
+
+Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
+`MI_Metal_ApplianceDark`, `MI_Metal_BrushedChrome`, `MI_Porcelain_White`, `MI_Water_Still`.
+
+**Noted at the approval, for later rooms and sessions** (checklist results in the
+[step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
+
+| Note | Where it goes |
+| --- | --- |
+| The ceiling plaster's bump reads grainy, like stipple, up close | try a finer or weaker bump when the next room is dressed |
+| Worktop and table edges are square, with no rounding | DETAIL-001 (geometry, in Blender) |
+| The refrigerator and the cooktop are plain placeholder shapes | S16 appliances (D017) |
+| Reflections in the rear glass doors are coarse and stepped up close; contact shadows under small furniture are faint | software Lumen's limits (D008); S14 tunes the walkthrough |
+| The outside is a flat placeholder ground to the horizon | S15, the site |
+
+Each later room's look approval runs the same checklist ([phase 3](build-plan/phase-3-realism.md)) on fresh pictures.
 
 ## The pieces
 
@@ -103,7 +138,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 
 `scripts/test_lookdev_data.py` checks every instance against these ranges in CI.
 
-## The instances (all `proposed`)
+## The instances (`approved` or `proposed`: D034, above)
 
 | Instance | Blender material | Look | Main values |
 | --- | --- | --- | --- |
@@ -181,7 +216,8 @@ On the imported group 01 ground-floor finish component, the look-dev pass sets `
 4. After every reimport, run `lookdev_assign.py --apply`, then `--check`. A Blender rename brings a new actor
    without its override.
 5. Run `verify_house.py`: materials must not move geometry.
-6. Label what you show: finishes `proposed` until approved, furniture `staging`.
+6. Label what you show: finishes `proposed` until the owner approves them (then `approved`, D034), furniture
+   `staging`.
 
 ## Staging (S11, D025, D028)
 

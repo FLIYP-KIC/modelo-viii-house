@@ -2,8 +2,9 @@
 
 Written in plan session S11, step 5 (2026-11-09), for the living/kitchen reference area (LOOK-001). S14 extends it to
 the whole house. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering), D017 (generic site),
-D029 (the neighbourhood and the assumed orientation). The owner approved this lit look for the reference area on 2026-11-09 (D030). Like the materials, it stays `proposed` (the data's
-`status`) until the overall look decision closes LOOK-001 in S11 step 7.
+D029 (the neighbourhood and the assumed orientation). The owner approved this lit look for the reference area on 2026-11-09 (D030), and with the whole look on 2026-11-11
+(LOOK-001, D034): the data's `status` is `approved`. The site, the house's orientation and the fixture products stay
+assumptions (D029, RFI-007).
 
 ## The pieces
 
