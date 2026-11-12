@@ -363,3 +363,4 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **RFI-011 (open):** its working assumption changes from "ten type-6 doors as drawn on A-1, door 5 not modelled" to "the laundry door as A-1 draws and dimensions it: a 3'-0" opening, which fits door 5". A-1 still tags it 6; the architect's answer decides the door type.
 - **Unchanged:** every other door; the laundry's hinge end; no switch or outlet moved.
 - **Why:** the owner wants the doors exactly where the drawings put them; A-1's written 3'-0" and its drawn lines are the source.
+- **Approved:** after group 07's reimport (house check 19/19) and nine lit pictures, the owner approved all the doors, D035's and these: "Approve the doors" (2026-11-12). Backup `ModelVIII-20261112T191905Z.zip`.

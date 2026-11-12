@@ -319,8 +319,8 @@ widths, not which wall holds a door or which way it is hung. Record and crops:
 [the seven doors](../evidence/unreal/2026-11-11-s11-step7/door-check-7.png). The owner chose to fix them on 2026-11-12
 ("Fix the doors now", D035, DOOR-001): fixed in `build_v3.py` and checked by GF-49…GF-54 and UF-60…UF-89. Before the fix
 32 of those 36 checks were `wrong`; GF-53 (door 4's head) was right, and UF-63, UF-69 and UF-72 passed on the old model
-only because they measure along the new walls (UF-60…UF-62, UF-65 and UF-71 catch those doors). Not yet reimported in
-Unreal.
+only because they measure along the new walls (UF-60…UF-62, UF-65 and UF-71 catch those doors). Reimported in Unreal
+(groups 04, 06, 07, 09 and 14; house check 19/19) and approved by the owner on 2026-11-12, with F-40 and F-41 below.
 
 | # | Checks | Area | Severity | Drawing says | v3.1 model had | Fixed in v3 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -343,7 +343,8 @@ jamb, so a door in its drawn place reads 3.8 cm inside, with an opening 3" wider
 small plan and A-5's written chain disagree there, and the model follows A-5 (F-06). Door 1's hinge reads so, but its
 opening is A-1's written 3'-8" with a 3'-0" leaf drawn in it (RFI-001). The two sliding doors (2 and 4) have no swing;
 their widths are A-1's 10'-8" and 3'-0". The other two are F-40 (the master walk-in closet's swing 3" behind its
-frame's line) and F-41 (the laundry opening 1" narrower than its drawn leaf, not 3" wider). The owner chose to fix both before approving DOOR-001 ("Fix both now", D036).
+frame's line) and F-41 (the laundry opening 1" narrower than its drawn leaf, not 3" wider). The owner chose to fix both before approving DOOR-001 ("Fix both now", D036); group 07 was reimported (house check
+19/19) and the owner approved all the doors in Unreal the same day ([pictures](../evidence/unreal/2026-11-12-door-001/doors-unreal-lit-final.jpg)).
 Record: [door-arc-check.json](../evidence/unreal/2026-11-12-door-001/door-arc-check.json); crops:
 [master closet door](../evidence/drawing-crops/master-closet-door.png), [laundry door](../evidence/drawing-crops/laundry-door.png) and [on A-5](../evidence/drawing-crops/A5-laundry-door.png).
 

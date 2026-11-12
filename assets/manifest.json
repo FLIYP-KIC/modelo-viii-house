@@ -1208,9 +1208,19 @@
       "sha256": "bfa583a727dc6499b4f493a00c56efc63a7c9f91328b627f88c1aea5fd3bfcf4"
     },
     {
+      "path": "evidence/unreal/2026-11-12-door-001/doors-unreal-lit-final.jpg",
+      "bytes": 220630,
+      "sha256": "fe55410cef367fd259e8a41a41f214a015d33bb5541711a3ad4c6e177073ddc7"
+    },
+    {
       "path": "evidence/unreal/2026-11-12-door-001/doors-unreal-lit.jpg",
       "bytes": 270483,
       "sha256": "dc8688303261aadf21473d329d24a3fb6592ee34c87bb71f29a443da4699bd59"
+    },
+    {
+      "path": "evidence/unreal/2026-11-12-door-001/doors-views.json",
+      "bytes": 2685,
+      "sha256": "9b10bcd1d8a62ddac17b041e287ac88b359f440c1b6b273b022b54276b1523b7"
     },
     {
       "path": "evidence/unreal/2026-11-12-door-001/upper-plan-before-after.png",
@@ -1569,8 +1579,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 352033,
-      "sha256": "24fc1e3fc1ee582376627ee4e59f45d3c181cffbfae1805822165a0fb3da94f5"
+      "bytes": 352049,
+      "sha256": "c3d0c2d8bb9266f3e2fb7a62164517acd91724471c3053a981f80cfd3595a96e"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -1749,8 +1759,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 13019,
-      "sha256": "564b646275cea28012e5c4736906320eae073bd66a26be6c52e035c2ca964bf3"
+      "bytes": 13801,
+      "sha256": "856006ea9b3ba9db4af30a5221750277239b3b8ebe752753c66c4660aeff2033"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
