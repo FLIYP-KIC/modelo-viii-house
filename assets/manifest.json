@@ -978,6 +978,41 @@
       "sha256": "fedf5bc1cad88626d2ce43f191345f88b4472f2aac9a5e110b9c0e1a1a88ccfe"
     },
     {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/1-reimport-01-06.json",
+      "bytes": 1905,
+      "sha256": "68cddbb6804dc41863782ecdd53741668292146357ff100191e299305bae52a8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/2-mesh-rules.json",
+      "bytes": 881,
+      "sha256": "66585f417d1c794865f561a2022d8176f8d348f97dab645c1c42112fbf63aa40"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/3-lookdev-apply.json",
+      "bytes": 1436,
+      "sha256": "ef91bc2c9a75a0284b01d66dc24d821e10da99b0cbe2489a16e585b818c0b509"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/4-lookdev-check.json",
+      "bytes": 1438,
+      "sha256": "4be425bde5fd556e31ddbdaa5d1c358ea4132a74a7a1754d987e931eb2d03d46"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/5-house-verify-summary.json",
+      "bytes": 13415,
+      "sha256": "fa84db69597bdf14e8409dd22fdbe0ec22c0d2801684ea947c921b522b8ffd61"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/6-powder-views.json",
+      "bytes": 872,
+      "sha256": "131efdb7f52be611b6efcdb4c73eaa167af11d59edda44e6d72bf154560a462c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/editor-log-summary.txt",
+      "bytes": 6036,
+      "sha256": "8f1c0eb2210e8a16d07ba99718b08a7742bc6f3e4a4da223f736d742bead4540"
+    },
+    {
       "path": "evidence/unreal/2026-11-11-s11-powder-door/f31-drawing-model-fix.png",
       "bytes": 95891,
       "sha256": "d14ee50f6897294407533da0c36647dee9296bb5316e1245803d4e86a132892d"
@@ -986,6 +1021,16 @@
       "path": "evidence/unreal/2026-11-11-s11-powder-door/f31-plan-preview-before-after.png",
       "bytes": 198795,
       "sha256": "fb3dde2ac086ab9f8144eedeb4d0a2b3facc4c0c2f33b8b6d5c13531ca42d8cb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/powder-door-from-hall-1280.jpg",
+      "bytes": 58565,
+      "sha256": "1feb8d5244305d6aebcd952f3a0b8390f5c30549b4c3661cf1fe0cb439397a64"
+    },
+    {
+      "path": "evidence/unreal/2026-11-11-s11-powder-door/powder-wall-from-living-1280.jpg",
+      "bytes": 32805,
+      "sha256": "843a7d9ed2ac0d41c248d7f51a6b3b77d6e58b48b99118a6a26ca5dad1d50287"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
@@ -1339,8 +1384,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 351960,
-      "sha256": "74e74029ba6cdcecd85e94c7b8ce8a330e1190342b4717efeb73d45b11535ed1"
+      "bytes": 352033,
+      "sha256": "24fc1e3fc1ee582376627ee4e59f45d3c181cffbfae1805822165a0fb3da94f5"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -1519,8 +1564,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 12266,
-      "sha256": "ea93bb1885247915f28550961f7f227cbb32ba69f102f68c8307b943c996ac78"
+      "bytes": 13019,
+      "sha256": "564b646275cea28012e5c4736906320eae073bd66a26be6c52e035c2ca964bf3"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",

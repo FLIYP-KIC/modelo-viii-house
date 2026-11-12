@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-06T19:46:06+00:00",
+ "checked_at_utc": "2026-11-12T00:23:49+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -187,7 +187,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "e717db431198840d5d3e660c33958829caa489602ba8cd4c447d1a5874bfe53e"
+   "fbx_sha256": "2d419d9595f3ac9a3013aa8cc6dac80ebf3bc33d667e76a1b84189ce8c4ba866"
   },
   {
    "id": "02",
@@ -201,7 +201,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "783a20a448c0322d0f70be22e47c42814781455747335bf9103193a8e7b88fc6"
+   "fbx_sha256": "c1b65ccf7440bbc67bd0179d91ece49d0c51b81f77089a33347071fea5307370"
   },
   {
    "id": "03",
@@ -215,7 +215,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "be7061ca64d4cb2066222a59fb2cece417d2621ce54d7216fa019afe86d9b546"
+   "fbx_sha256": "7b04cc4dc3f15b5d7c62de22e63fb4c59348ec6b8e5896a45bc7b7fce9b51595"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "2dfbf0f6c321e7b766263809918b102cee01ad0e8bce3a0833f838de8691ac58"
+   "fbx_sha256": "47905bc229d8890c59acdedda13bdb28867d63fe79e61c61eae4c8774cd91d53"
   },
   {
    "id": "05",
@@ -243,7 +243,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "4e7b02aa6827e1ceff39e0c6c88839ca7cd5fa47657f30064f490e85cfd7a9bb"
+   "fbx_sha256": "bd8571835d8657e3e821a36272fa1218eb72a28c581430810bfb033081042648"
   },
   {
    "id": "06",
@@ -254,10 +254,10 @@
    "matched_once": 14,
    "missing": [],
    "duplicated": {},
-   "max_drift_cm": 0.0,
+   "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fcb64d31ab5cf82421ce145ef92a82e69eea53af9c98a94a162d8e7b91bf9329"
+   "fbx_sha256": "6ccd79a58b414ccc87cba94e86bc3412a554607c583312fcb85c613bed91a6d7"
   },
   {
    "id": "07",
@@ -271,7 +271,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "ac9f0900cea3b213e6754137e7e44c4fda9a859046374706ae2294fa939b7d5c"
+   "fbx_sha256": "b7da3e81d9e66c58607ce33c00d7cfb835f19c58a8432b760b22beab54def036"
   },
   {
    "id": "08",
@@ -285,7 +285,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "5b7c5985b011310b906aabd6177af1bdc80629423d5f64db63d928767d58d8bd"
+   "fbx_sha256": "dc5db376123868593e7f3631f9e70b5562db0b02ef97edaf83e1ed867eb91e2e"
   },
   {
    "id": "09",
@@ -299,7 +299,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "1cc9c29a33f5b42f949680fb70cd9243d623551b2318ff9efbb42d7589b0dfd7"
+   "fbx_sha256": "b7448e61f988d7087b0efcacdc3ea997abbf110f1295d0c17aec292cf120531e"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "58ac0a6da644f642575b66872206ef42e59e28bd71908a58e4f3e12f06b1743e"
+   "fbx_sha256": "90ddc2c6775ba200916720a98eb7cb86adb3e05b756f07197eb08d74aec9bb08"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "4a554a27426479d9cb2b74106ca7ad4af3ac68e40d361a0a977e4edd3fd2225f"
+   "fbx_sha256": "166c1e8553bb4087bccef61c0dbf6f621a3718472c2308b525457c556e8568b3"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "caed640507d91710c6a2e7dc86e6ff259b36ede7bf2e37edafc946d8834e6321"
+   "fbx_sha256": "321b7c29abcd377f0a4e6e1ba593604f19297054df9a789b0c9708b270fdd280"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "075b47c8ddd70f6e897352d4be2eac936ffc79ddd18e315096dcee8463586626"
+   "fbx_sha256": "b55f3f820885acf6433dcb589b1a188162a8ce2e99264f475439f7759f54a64c"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "ae5fc3638b74403f6c8517b65b66e070a8d7eb71e485fb8afa0af7a1b5032e53"
+   "fbx_sha256": "167ee38331c6aa4e9ada8c29a640c6347bd08992c003de751b6b135d82b78e4d"
   }
  ],
  "objects": {
@@ -1063,7 +1063,7 @@
       0.762
      ],
      [
-      287.0,
+      356.8,
       -604.1,
       8.382
      ]
@@ -5630,17 +5630,17 @@
     ],
     "bounds_cm": [
      [
-      289.763,
-      -768.604,
+      346.456,
+      -759.257,
       2.743
      ],
      [
-      352.857,
-      -765.556,
+      349.504,
+      -696.163,
       236.017
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | handle",
@@ -5654,13 +5654,13 @@
     ],
     "bounds_cm": [
      [
-      347.066,
-      -770.89,
+      344.17,
+      -701.954,
       91.44
      ],
      [
-      348.894,
-      -763.27,
+      351.79,
+      -700.126,
       112.776
      ]
     ],
@@ -5678,17 +5678,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       -0.0
      ],
      [
-      289.763,
-      -764.946,
+      350.114,
+      -759.257,
       238.76
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | jamb.001",
@@ -5702,17 +5702,17 @@
     ],
     "bounds_cm": [
      [
-      352.857,
-      -769.214,
+      345.846,
+      -696.163,
       -0.0
      ],
      [
-      355.6,
-      -764.946,
+      350.114,
+      -693.42,
       238.76
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | rail",
@@ -5726,17 +5726,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       -0.0
      ],
      [
-      355.6,
-      -764.946,
+      350.114,
+      -693.42,
       2.743
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 7 | powder room | rail.001",
@@ -5750,17 +5750,17 @@
     ],
     "bounds_cm": [
      [
-      287.02,
-      -769.214,
+      345.846,
+      -762.0,
       236.017
      ],
      [
-      355.6,
-      -764.946,
+      350.114,
+      -693.42,
       238.76
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Kitchen sink low return | wall",
@@ -5851,7 +5851,7 @@
       -0.0
      ],
      [
-      287.02,
+      355.6,
       -762.0,
       243.84
      ]
@@ -9928,7 +9928,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner.Kitchen_cooktop_v2___burner"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9952,7 +9952,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_001.Kitchen_cooktop_v2___burner_001"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -9976,7 +9976,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_002.Kitchen_cooktop_v2___burner_002"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10000,7 +10000,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_cooktop_v2___burner_003.Kitchen_cooktop_v2___burner_003"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10193,7 +10193,7 @@
     ],
     "materials": [
      "MI_Worktop_Stone",
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10241,7 +10241,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_1.Kitchen_sink_v2___bowl_1"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -10265,7 +10265,7 @@
      "/Game/House/Fixtures/09_Fixtures/Kitchen_sink_v2___bowl_2.Kitchen_sink_v2___bowl_2"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Kitchen"
     ],
     "bounds_cm": [
      [
@@ -15861,6 +15861,6 @@
    }
   ]
  },
- "level_actor_count": 668,
- "mesh_actor_count": 644
+ "level_actor_count": 715,
+ "mesh_actor_count": 682
 }

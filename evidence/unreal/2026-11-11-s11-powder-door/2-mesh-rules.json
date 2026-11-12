@@ -1,0 +1,25 @@
+{
+ "run_at_utc": "2026-11-12T00:22:18+00:00",
+ "mode": "apply",
+ "content": [
+  "/Game/House/Architecture/01_GF_Shell",
+  "/Game/House/Architecture/02_UF_Shell",
+  "/Game/House/Architecture/03_Roof",
+  "/Game/House/Architecture/04_GF_Openings",
+  "/Game/House/Architecture/05_UF_Openings",
+  "/Game/House/Architecture/06_GF_Partitions",
+  "/Game/House/Architecture/07_UF_Partitions",
+  "/Game/House/Architecture/08_Stairs",
+  "/Game/House/Fixtures/09_Fixtures",
+  "/Game/House/Architecture/10_Porch_Steps",
+  "/Game/House/Fixtures/12_Lighting_Fixtures",
+  "/Game/House/Fixtures/13_Plumbing",
+  "/Game/House/Fixtures/14_Electrical_Devices",
+  "/Game/House/Fixtures/15_Mechanical"
+ ],
+ "level": "/Game/House/Maps/L_House",
+ "applied": {},
+ "levels_saved": [],
+ "meshes": "644 meshes checked (per-mesh rows left out; the full report stayed in work/)",
+ "meshes_breaking_a_rule": []
+}

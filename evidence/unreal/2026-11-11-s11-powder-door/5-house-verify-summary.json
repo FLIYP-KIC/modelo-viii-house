@@ -1,0 +1,574 @@
+{
+ "checked_at_utc": "2026-11-12T00:23:49+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "tolerance_cm": 0.5,
+ "test_records": {},
+ "checks": [
+  {
+   "name": "persistent_level_open",
+   "status": "passed",
+   "actual": "/Game/House/Maps/L_House",
+   "expected": "/Game/House/Maps/L_House"
+  },
+  {
+   "name": "every_group_sub_level_loaded",
+   "status": "passed",
+   "actual": [],
+   "expected": []
+  },
+  {
+   "name": "every_mesh_matched_once",
+   "status": "passed",
+   "actual": {},
+   "expected": "644 meshes"
+  },
+  {
+   "name": "bounds_match_blender_with_y_negated",
+   "status": "passed",
+   "actual": {
+    "max_drift_cm": 0.0001,
+    "compared": 644
+   },
+   "expected": "<= 0.5 cm"
+  },
+  {
+   "name": "actors_in_their_group_sub_level",
+   "status": "passed",
+   "actual": {},
+   "expected": "each group's actors in its own sub-level"
+  },
+  {
+   "name": "mesh_assets_named_after_meshes",
+   "status": "passed",
+   "actual": {},
+   "expected": "asset name = mesh name, in the group's folder"
+  },
+  {
+   "name": "no_orphan_mesh_assets",
+   "status": "passed",
+   "actual": {},
+   "expected": "every mesh asset in a group's folder belongs to its record (import_house.py --delete-orphans removes the rest)"
+  },
+  {
+   "name": "no_mesh_actors_outside_records",
+   "status": "passed",
+   "actual": [],
+   "expected": "every mesh actor belongs to a record"
+  },
+  {
+   "name": "house_levels_saved",
+   "status": "passed",
+   "actual": [],
+   "expected": "no unsaved changes in the house's levels"
+  },
+  {
+   "name": "scale_reference_100cm",
+   "status": "passed",
+   "actual": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "expected": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "name": "slab:Ground slab | footprint A-1",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 0.0
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 0.0
+   }
+  },
+  {
+   "name": "slab:Upper floor slab | 6 in",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 259.08
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 259.08
+   }
+  },
+  {
+   "name": "slab:Roof slab | 5 in nominal",
+   "status": "passed",
+   "actual": {
+    "width_cm": 767.08,
+    "top_cm": 515.62
+   },
+   "expected": {
+    "width_cm": 767.08,
+    "top_cm": 515.62
+   }
+  },
+  {
+   "name": "toilet_facing:GF powder toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     -0.0,
+     -33.53
+    ]
+   },
+   "expected": [
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "toilet_facing:UF shared toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     -0.0,
+     32.82
+    ]
+   },
+   "expected": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "toilet_facing:Primary toilet v2",
+   "status": "passed",
+   "actual": {
+    "bowl_minus_tank_xy_cm": [
+     37.08,
+     0.0
+    ]
+   },
+   "expected": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "window_modules:D",
+   "status": "passed",
+   "actual": 13,
+   "expected": 13
+  },
+  {
+   "name": "window_modules:E",
+   "status": "passed",
+   "actual": 2,
+   "expected": 2
+  },
+  {
+   "name": "window_modules:F",
+   "status": "passed",
+   "actual": 3,
+   "expected": 3
+  }
+ ],
+ "groups": [
+  {
+   "id": "01",
+   "level": "/Game/House/Maps/L_House_01_GF_Shell",
+   "content": "/Game/House/Architecture/01_GF_Shell",
+   "record_meshes": 31,
+   "orphan_mesh_assets": [],
+   "matched_once": 31,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "2d419d9595f3ac9a3013aa8cc6dac80ebf3bc33d667e76a1b84189ce8c4ba866"
+  },
+  {
+   "id": "02",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "content": "/Game/House/Architecture/02_UF_Shell",
+   "record_meshes": 35,
+   "orphan_mesh_assets": [],
+   "matched_once": 35,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "c1b65ccf7440bbc67bd0179d91ece49d0c51b81f77089a33347071fea5307370"
+  },
+  {
+   "id": "03",
+   "level": "/Game/House/Maps/L_House_03_Roof",
+   "content": "/Game/House/Architecture/03_Roof",
+   "record_meshes": 15,
+   "orphan_mesh_assets": [],
+   "matched_once": 15,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "7b04cc4dc3f15b5d7c62de22e63fb4c59348ec6b8e5896a45bc7b7fce9b51595"
+  },
+  {
+   "id": "04",
+   "level": "/Game/House/Maps/L_House_04_GF_Openings",
+   "content": "/Game/House/Architecture/04_GF_Openings",
+   "record_meshes": 64,
+   "orphan_mesh_assets": [],
+   "matched_once": 64,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "47905bc229d8890c59acdedda13bdb28867d63fe79e61c61eae4c8774cd91d53"
+  },
+  {
+   "id": "05",
+   "level": "/Game/House/Maps/L_House_05_UF_Openings",
+   "content": "/Game/House/Architecture/05_UF_Openings",
+   "record_meshes": 73,
+   "orphan_mesh_assets": [],
+   "matched_once": 73,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "bd8571835d8657e3e821a36272fa1218eb72a28c581430810bfb033081042648"
+  },
+  {
+   "id": "06",
+   "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+   "content": "/Game/House/Architecture/06_GF_Partitions",
+   "record_meshes": 14,
+   "orphan_mesh_assets": [],
+   "matched_once": 14,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "6ccd79a58b414ccc87cba94e86bc3412a554607c583312fcb85c613bed91a6d7"
+  },
+  {
+   "id": "07",
+   "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+   "content": "/Game/House/Architecture/07_UF_Partitions",
+   "record_meshes": 117,
+   "orphan_mesh_assets": [],
+   "matched_once": 117,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "b7da3e81d9e66c58607ce33c00d7cfb835f19c58a8432b760b22beab54def036"
+  },
+  {
+   "id": "08",
+   "level": "/Game/House/Maps/L_House_08_Stairs",
+   "content": "/Game/House/Architecture/08_Stairs",
+   "record_meshes": 28,
+   "orphan_mesh_assets": [],
+   "matched_once": 28,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "dc5db376123868593e7f3631f9e70b5562db0b02ef97edaf83e1ed867eb91e2e"
+  },
+  {
+   "id": "09",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "content": "/Game/House/Fixtures/09_Fixtures",
+   "record_meshes": 95,
+   "orphan_mesh_assets": [],
+   "matched_once": 95,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "b7448e61f988d7087b0efcacdc3ea997abbf110f1295d0c17aec292cf120531e"
+  },
+  {
+   "id": "10",
+   "level": "/Game/House/Maps/L_House_10_Porch_Steps",
+   "content": "/Game/House/Architecture/10_Porch_Steps",
+   "record_meshes": 2,
+   "orphan_mesh_assets": [],
+   "matched_once": 2,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "90ddc2c6775ba200916720a98eb7cb86adb3e05b756f07197eb08d74aec9bb08"
+  },
+  {
+   "id": "12",
+   "level": "/Game/House/Maps/L_House_12_Lighting_Fixtures",
+   "content": "/Game/House/Fixtures/12_Lighting_Fixtures",
+   "record_meshes": 29,
+   "orphan_mesh_assets": [],
+   "matched_once": 29,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "166c1e8553bb4087bccef61c0dbf6f621a3718472c2308b525457c556e8568b3"
+  },
+  {
+   "id": "13",
+   "level": "/Game/House/Maps/L_House_13_Plumbing",
+   "content": "/Game/House/Fixtures/13_Plumbing",
+   "record_meshes": 36,
+   "orphan_mesh_assets": [],
+   "matched_once": 36,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "321b7c29abcd377f0a4e6e1ba593604f19297054df9a789b0c9708b270fdd280"
+  },
+  {
+   "id": "14",
+   "level": "/Game/House/Maps/L_House_14_Electrical_Devices",
+   "content": "/Game/House/Fixtures/14_Electrical_Devices",
+   "record_meshes": 93,
+   "orphan_mesh_assets": [],
+   "matched_once": 93,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "b55f3f820885acf6433dcb589b1a188162a8ce2e99264f475439f7759f54a64c"
+  },
+  {
+   "id": "15",
+   "level": "/Game/House/Maps/L_House_15_Mechanical",
+   "content": "/Game/House/Fixtures/15_Mechanical",
+   "record_meshes": 12,
+   "orphan_mesh_assets": [],
+   "matched_once": 12,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "167ee38331c6aa4e9ada8c29a640c6347bd08992c003de751b6b135d82b78e4d"
+  }
+ ],
+ "objects": {
+  "06": [
+   {
+    "name": "Door 7 | powder room | door leaf",
+    "actor_label": "Door_7___powder_room___door_leaf",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___door_leaf.Door_7___powder_room___door_leaf"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      346.456,
+      -759.257,
+      2.743
+     ],
+     [
+      349.504,
+      -696.163,
+      236.017
+     ]
+    ],
+    "drift_cm": 0.0001
+   },
+   {
+    "name": "Door 7 | powder room | handle",
+    "actor_label": "Door_7___powder_room___handle",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___handle.Door_7___powder_room___handle"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      344.17,
+      -701.954,
+      91.44
+     ],
+     [
+      351.79,
+      -700.126,
+      112.776
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Door 7 | powder room | jamb",
+    "actor_label": "Door_7___powder_room___jamb",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___jamb.Door_7___powder_room___jamb"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      345.846,
+      -762.0,
+      -0.0
+     ],
+     [
+      350.114,
+      -759.257,
+      238.76
+     ]
+    ],
+    "drift_cm": 0.0001
+   },
+   {
+    "name": "Door 7 | powder room | jamb.001",
+    "actor_label": "Door_7___powder_room___jamb_001",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___jamb_001.Door_7___powder_room___jamb_001"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      345.846,
+      -696.163,
+      -0.0
+     ],
+     [
+      350.114,
+      -693.42,
+      238.76
+     ]
+    ],
+    "drift_cm": 0.0001
+   },
+   {
+    "name": "Door 7 | powder room | rail",
+    "actor_label": "Door_7___powder_room___rail",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___rail.Door_7___powder_room___rail"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      345.846,
+      -762.0,
+      -0.0
+     ],
+     [
+      350.114,
+      -693.42,
+      2.743
+     ]
+    ],
+    "drift_cm": 0.0001
+   },
+   {
+    "name": "Door 7 | powder room | rail.001",
+    "actor_label": "Door_7___powder_room___rail_001",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Door_7___powder_room___rail_001.Door_7___powder_room___rail_001"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      345.846,
+      -762.0,
+      236.017
+     ],
+     [
+      350.114,
+      -693.42,
+      238.76
+     ]
+    ],
+    "drift_cm": 0.0001
+   },
+   {
+    "name": "Powder room rear | wall",
+    "actor_label": "Powder_room_rear___wall",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Powder_room_rear___wall.Powder_room_rear___wall"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      202.997,
+      -772.16,
+      -0.0
+     ],
+     [
+      355.6,
+      -762.0,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Powder room right | wall",
+    "actor_label": "Powder_room_right___wall",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Powder_room_right___wall.Powder_room_right___wall"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      340.36,
+      -693.42,
+      0.0
+     ],
+     [
+      355.6,
+      -624.84,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   }
+  ]
+ },
+ "level_actor_count": 715,
+ "mesh_actor_count": 682,
+ "note": "Per-object rows kept only for door 7 and the half bath's rear and right walls (F-31); the full report is exports/house-v3.1/unreal-import-check.json"
+}

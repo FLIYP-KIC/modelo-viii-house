@@ -6,6 +6,5 @@ Before editing a binary, check this file and remote issues/PRs. Add a row or an 
 
 | Asset | Worker / agent | Task and branch | Started (timezone) | Next check-in | Coordination link |
 | --- | --- | --- | --- | --- | --- |
-| The masters `assets/models/Modelo-VIII-reviewed-v3.blend` and `v3.1.blend`, the house exports (`exports/house-v3.1/`), Unreal `unreal/ModelVIII` content (groups 01 and 06's sub-levels and meshes) | Claude (Opus 5.5) | S11 fix F-31, the half bath's door 7 (owner approved 2026-11-11); `agent/claude-s11-living-kitchen-2026-11-05`, worktree `.claude/worktrees/modelo-viii-s08-export-22a6ad` | 2026-11-11 20:12 AST | 2026-11-12 20:00 AST | [PR #20](https://github.com/FLIYP-KIC/modelo-viii-house/pull/20), [session](sessions/2026-11-11-claude-s11-powder-door.md) |
 
 These records do not enforce locks. Agents in separate clones can race. Serialize edits to the same .blend/.uasset/.umap and preserve independent alternatives when a collision occurs. Release claims in the finishing session record. Shared-scene collections inside a Blender file can affect multiple scenes; consider that ownership before editing.
