@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "proposed (S12 step 1, 2026-11-12): checks for the interior survey's findings, not yet part of room-expectations.json. Step 2 moves the accepted ones there once the owner approves the fixes; until then they are expected to fail on v3.1",
+  "status": "proposed in S12 step 1 (2026-11-12) and run on the unchanged v3.1 (s12-survey-audit.json); merged into room-expectations.json in S12 step 2 (D037) with GF-55, UF-93, UF-94 and UF-97 measuring the new pieces. Kept as the step 1 record",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "model_scene": "Modelo VIII - Architectural Model",
   "tolerance_m": 0.01,

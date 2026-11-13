@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-01-gf-shell",
-  "exported_at_utc": "2026-11-12T18:44:53+00:00",
+  "exported_at_utc": "2026-11-13T00:23:49+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
+  "input_sha256": "65ae0329f64f006b7e5e6143a143d83a8a689d103ee3abf39c8059ece353d3ba",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/01-gf-shell/export-spec.json",
   "drawing_reference": "A-1 ground floor plan (PDF 2); A-3/A-4 elevations and sections",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 31
+      "actual": 35
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -96,8 +96,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 31,
-      "expected": 31
+      "actual": 35,
+      "expected": 35
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -121,11 +121,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 31,
+        "compared": 35,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 31,
+        "compared": 35,
         "over_tolerance_m": {}
       }
     },
@@ -272,6 +272,33 @@
         "vertices": 8,
         "faces": 6,
         "sha256": "d017f7d06dbe08608a939ae23ee316189a9648c4480a00011b4b5ff839f66208"
+      }
+    },
+    {
+      "name": "Carport floor | polished concrete",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Polished concrete floor"
+      ],
+      "mesh": "Carport floor | polished concrete",
+      "bounds_m": [
+        [
+          1.27,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          6.4772,
+          0.00762
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "f3fb9d949dd9807a78fe2fc7ea7f9742d5ead8a18b4d1acb7c7748385e349287"
       }
     },
     {
@@ -556,19 +583,19 @@
       "bounds_m": [
         [
           0.0,
-          0.0,
+          5.9436,
           0.0
         ],
         [
           7.6708,
-          15.977616,
+          15.9776,
           0.00762
         ]
       ],
       "geometry": {
-        "vertices": 12,
-        "faces": 8,
-        "sha256": "e09c91e01a2d498997b90066bc1b65a9489cbca6ac76a0442696fcdc984695ea"
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "fda8525f908d50033ee82eb9185914601fd2c69e83224d918cd327f9402e51eb"
       }
     },
     {
@@ -813,6 +840,33 @@
       }
     },
     {
+      "name": "Storage closet floor | polished concrete",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Polished concrete floor"
+      ],
+      "mesh": "Storage closet floor | polished concrete",
+      "bounds_m": [
+        [
+          4.6208,
+          6.4772,
+          0.0
+        ],
+        [
+          6.7808,
+          7.5448,
+          0.00762
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "55e064f96e75e8fefd8043825488e6f7ccf5c7ab40db8a2dd36d7c8b13822e79"
+      }
+    },
+    {
       "name": "Tile base | family room and dining divider",
       "type": "MESH",
       "parent": null,
@@ -837,6 +891,60 @@
         "vertices": 40,
         "faces": 30,
         "sha256": "db6a2e563f1cb536d98fccd493dd3f2b1c925000bac1853b7d0cab71ff6b9ae7"
+      }
+    },
+    {
+      "name": "Tile base | ground-floor hall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | ground-floor hall",
+      "bounds_m": [
+        [
+          3.556,
+          6.2484,
+          0.00762
+        ],
+        [
+          4.5192,
+          7.6464,
+          0.08382
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "61c9cb9eae87368287686e7523994f629b5c59a378f1c1c1ad84bf1176243fcd"
+      }
+    },
+    {
+      "name": "Tile base | half bath",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | half bath",
+      "bounds_m": [
+        [
+          2.03,
+          6.2484,
+          0.00762
+        ],
+        [
+          3.4036,
+          7.62,
+          0.08382
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "3e17b431fddcc9bd9d4b290d51ae8ce25a94e76c341a8286dbe55add8513e356"
       }
     },
     {
@@ -977,8 +1085,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
-    "bytes": 110876,
-    "sha256": "7463b1c7a56643ff9b916263ca2b91dbbcaa8e8d2375c27f775ca422a4279aed"
+    "bytes": 126428,
+    "sha256": "9937a8917d68a32cc36ee6d3d29970dcb47dc6f4bff140266131f45e44a6e9a1"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -997,6 +1105,7 @@
       "Carport back wall | wall.001",
       "Carport back wall | wall.002",
       "Carport back wall | wall.003",
+      "Carport floor | polished concrete",
       "Carport left front column",
       "Carport left front pier | wall",
       "Carport right front column",
@@ -1017,7 +1126,10 @@
       "Rear wall | wall",
       "Rear wall | wall.001",
       "SCALE_REF_1m_cube",
+      "Storage closet floor | polished concrete",
       "Tile base | family room and dining divider",
+      "Tile base | ground-floor hall",
+      "Tile base | half bath",
       "Tile base | kitchen return",
       "Tile base | living and dining, left side",
       "Tile base | living, front and powder room",
@@ -1030,6 +1142,7 @@
       "Carport back wall | wall.001",
       "Carport back wall | wall.002",
       "Carport back wall | wall.003",
+      "Carport floor | polished concrete",
       "Carport left front column",
       "Carport left front pier | wall",
       "Carport right front column",
@@ -1050,7 +1163,10 @@
       "Rear wall | wall",
       "Rear wall | wall.001",
       "SCALE_REF_1m_cube",
+      "Storage closet floor | polished concrete",
       "Tile base | family room and dining divider",
+      "Tile base | ground-floor hall",
+      "Tile base | half bath",
       "Tile base | kitchen return",
       "Tile base | living and dining, left side",
       "Tile base | living, front and powder room",

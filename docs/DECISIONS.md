@@ -364,3 +364,23 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Unchanged:** every other door; the laundry's hinge end; no switch or outlet moved.
 - **Why:** the owner wants the doors exactly where the drawings put them; A-1's written 3'-0" and its drawn lines are the source.
 - **Approved:** after group 07's reimport (house check 19/19) and nine lit pictures, the owner approved all the doors, D035's and these: "Approve the doors" (2026-11-12). Backup `ModelVIII-20261112T191905Z.zip`.
+
+## D037 — the S12 step 2 interior detail list (owner: "Approve the list", 2026-11-12; F-29 continued, F-42…F-48)
+
+- **Trigger:** S12 step 1's read-only survey ([session](sessions/2026-11-12-claude-s12-survey.md)) proposed one Blender rebuild with eleven rows, five of them with a choice and a recommendation. The owner answered "Approve the list", which takes the recommended option in each.
+- **Answer, in the Blender build (`scripts/interior_detail.py`, called by `build_v3.py`'s `fix_interiors`):**
+  1. **Tile base (F-29 continued):** a 3" base in the floor tile, 12 mm proud, in the half bath, the passage inside door 3, the upstairs hall, the four bedrooms, the three walk-in closets, closet 19, the linen closet, the laundry and both bathrooms where not tiled; a stepped base on the stair and its landing. None in the storage closet (A-6).
+  2. **Showers (F-42):** each glass is a 2'-6" fixed panel where A-1 and A-5 draw it, the entry open.
+  3. **Wall tile:** a 10 mm tile skin, a new Blender material `Bathroom wall tile`, on the showers' walls to the ceiling (A-6: to 8'-0") and, as A-5 elevations 5 and 9 draw (the owner's choice, recommended), on the wall behind the WC and the bidet; cut around windows E and F.
+  4. **Shower fittings:** a generic head on an arm 2'-0" below the ceiling, a valve plate and a linear drain in each shower (A-5; no product, FIN-001).
+  5. **Vanities:** the shared and master vanities wall-hung with drawer fronts and pulls (A-5 elevations 5, 9); the half bath gets the 2'-3 1/2" wall-hung vanity of elevation 12, its basin raised onto it (F-44).
+  6. **Laundry (F-45):** the sink as A-5 draws it, a 1'-7 1/4" × 1'-9 5/8" tub on four legs, rim 2'-10"; its stone rim goes; brackets under the wire shelf.
+  7. **Closets (F-48):** v2's twelve floating oak shelves go; a wire shelf at 6'-0" with a hanger rod (A-6 details 3–6) along A-1's dashed outlines, fixed to the walls, in the three walk-in closets and closet 19; four linen shelves (heights provisional). No low shoe shelf (not drawn; recommended).
+  8. **Passage (F-46):** the storage closet's left wall reaches the ceiling in front of the stair and tread 14 under it.
+  9. **Floors (F-47):** the storage closet's and the carport's floors become their own pieces in a new Blender material `Polished concrete floor` (A-6); the carport's is split now, ready for S13 (recommended). The tile floor keeps its name.
+  10. **Master WC (F-43):** the undrawn 4" wall and S06a's jamb return go; door 7 moves 4" to the partition after a 3'-1" WC wall (5'-4" less A-6's 2'-3" opening); the switch E1-102 moves with the wall it stood on to the partition. RFI-017 stays open for the architect.
+  11. **Stair:** plaster on the second flight's undersides and on the upper slab's four stair-well edges; the steps stay square, as A-7 draws them (no nosing; recommended); RFI-002 and RFI-016 stay open.
+- **New material, white wire shelving:** `Wire shelving` for the closets' shelves and rods and the laundry's shelf and brackets. Each new Blender material has its own `proposed` Unreal instance (`MI_Tile_BathWall`, `MI_Concrete_Polished`, `MI_Metal_WireShelving`); step 3 sets their looks.
+- **Checks:** the survey's proposed checks move into `room-expectations.json`, with B-03 and UF-56 changed to what elevation 12 and the drawn WC wall now measure.
+- **Unchanged:** every other object; the doors' sizes and the other fifteen doors; the toilets' facings; the rooms' sizes. Groups 01, 02, 06, 07, 08 and 09 are reimported by the update runbook.
+- **Why:** the owner approved the survey's list; the drawings are the source for the house's geometry and finishes.

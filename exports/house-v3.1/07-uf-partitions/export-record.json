@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-07-uf-partitions",
-  "exported_at_utc": "2026-11-12T18:44:57+00:00",
+  "exported_at_utc": "2026-11-13T00:23:53+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
+  "input_sha256": "65ae0329f64f006b7e5e6143a143d83a8a689d103ee3abf39c8059ece353d3ba",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/07-uf-partitions/export-spec.json",
   "drawing_reference": "A-2 upper floor plan",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 117
+      "actual": 114
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 117,
-      "expected": 117
+      "actual": 114,
+      "expected": 114
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 117,
+        "compared": 114,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 117,
+        "compared": 114,
         "over_tolerance_m": {}
       }
     },
@@ -2051,12 +2051,12 @@
       "mesh": "Interior door | Master WC | door leaf",
       "bounds_m": [
         [
-          2.287632,
+          2.389632,
           2.93156,
           2.618232
         ],
         [
-          2.918568,
+          3.020568,
           2.96204,
           4.950968
         ]
@@ -2064,7 +2064,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e0e673f0a6bbc42e5708a90f526f8b4347223c7e3ab712c477589fcff7cc4a77"
+        "sha256": "de6d83f428161de63788c4d8d9d6acb2d3c5a84380a0c37a1c635af193f3fb36"
       }
     },
     {
@@ -2078,12 +2078,12 @@
       "mesh": "Interior door | Master WC | handle",
       "bounds_m": [
         [
-          2.327056,
+          2.429056,
           2.9087,
           3.5052
         ],
         [
-          2.345344,
+          2.447344,
           2.9849,
           3.71856
         ]
@@ -2091,7 +2091,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1fc81eaae186290f85891177ef1034f7e13de6e89e8d651a3295b345c48b3d27"
+        "sha256": "94a47d437e0c91a5b15fdc264197dd143940e44f23fefe3ca2f969665ca0323a"
       }
     },
     {
@@ -2105,12 +2105,12 @@
       "mesh": "Interior door | Master WC | jamb",
       "bounds_m": [
         [
-          2.2602,
+          2.3622,
           2.925464,
           2.5908
         ],
         [
-          2.287632,
+          2.389632,
           2.968136,
           4.9784
         ]
@@ -2118,7 +2118,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f731f7b4ccbca15e3b0c70462f3f4b381895bfaf9f1fa48aa8c0d9be353b164e"
+        "sha256": "07eb0a9e85ecfae1b2654f6e819a8e403fc555921bd7c7f8957c4c279463e57c"
       }
     },
     {
@@ -2132,12 +2132,12 @@
       "mesh": "Interior door | Master WC | jamb.001",
       "bounds_m": [
         [
-          2.918568,
+          3.020568,
           2.925464,
           2.5908
         ],
         [
-          2.946,
+          3.048,
           2.968136,
           4.9784
         ]
@@ -2145,7 +2145,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "98a71b18d10f3821a0ac1d854dbe7a3c0c6d27a2b545656df3653ac658e6f4bd"
+        "sha256": "225b773113e4c6b218ae362ea9cf8c12b3a66fff5c0b56f74d36bc67b3bfcf90"
       }
     },
     {
@@ -2159,12 +2159,12 @@
       "mesh": "Interior door | Master WC | rail",
       "bounds_m": [
         [
-          2.2602,
+          2.3622,
           2.925464,
           2.5908
         ],
         [
-          2.946,
+          3.048,
           2.968136,
           2.618232
         ]
@@ -2172,7 +2172,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c8a6c1ddb2c9495225ac8e26732500785188970670fad78cc43673464c669a66"
+        "sha256": "1feb4155af107fbed9356a246d4d3303ae5f8fb670fa8700c902d2bf2454d635"
       }
     },
     {
@@ -2186,12 +2186,12 @@
       "mesh": "Interior door | Master WC | rail.001",
       "bounds_m": [
         [
-          2.2602,
+          2.3622,
           2.925464,
           4.950968
         ],
         [
-          2.946,
+          3.048,
           2.968136,
           5.0292
         ]
@@ -2199,7 +2199,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "77b802c47fd7cac0015e6a0a7becae2bf42b933f3e0a3945931c0cd59f3e9c59"
+        "sha256": "55dbc6e5ad41fc24785e350ad2671faa3dea1ef0c3952b9f09c4e77b14d31abf"
       }
     },
     {
@@ -2932,87 +2932,6 @@
       }
     },
     {
-      "name": "Master WC privacy wall | wall",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Warm white plaster"
-      ],
-      "mesh": "Master WC privacy wall | wall",
-      "bounds_m": [
-        [
-          2.9464,
-          2.9972,
-          2.5908
-        ],
-        [
-          3.048,
-          3.81,
-          5.0292
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "62bba0a67224fe0556e6101e95de371d544be5f95fe05ce0771e9857940e1f06"
-      }
-    },
-    {
-      "name": "Master WC privacy wall | wall.001",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Warm white plaster"
-      ],
-      "mesh": "Master WC privacy wall | wall.001",
-      "bounds_m": [
-        [
-          2.9464,
-          1.2192,
-          2.5908
-        ],
-        [
-          3.048,
-          2.3114,
-          5.0292
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "e6c0236cff2d30eebfcdd1d283628a9f7a9217fe5be2050647ec9ebd99354d78"
-      }
-    },
-    {
-      "name": "Master bathroom WC wall | jamb return",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Warm white plaster"
-      ],
-      "mesh": "Master bathroom WC wall | jamb return",
-      "bounds_m": [
-        [
-          2.946,
-          2.8956,
-          2.5908
-        ],
-        [
-          3.048,
-          2.9972,
-          5.0292
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "1f722400283f210bfcbf27229219b10761b02066fd816bb9ef60dfd1c01160dc"
-      }
-    },
-    {
       "name": "Master bathroom WC wall | wall",
       "type": "MESH",
       "parent": null,
@@ -3028,7 +2947,7 @@
           2.5908
         ],
         [
-          2.26,
+          2.3622,
           2.9972,
           5.0292
         ]
@@ -3036,7 +2955,7 @@
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "4f8aa95bee91716f2dd9f2b100eba1404134dadd4931dff92efb816c536e1767"
+        "sha256": "58a8791f4dbace2883fc6198395824caafc2fc798e8b9503a3613a94d18daf5b"
       }
     },
     {
@@ -3285,8 +3204,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
-    "bytes": 518812,
-    "sha256": "af956706414eb5ad85c7dcd3d75fd44ae2ba0b7596b40048ab17b6451207d359"
+    "bytes": 509900,
+    "sha256": "10ef225abd106cf9ecbd1f43c556e4ed147a3c321092e46521476cf1fc6f0f91"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -3404,9 +3323,6 @@
       "Laundry and bath corridor wall | wall",
       "Laundry bathroom partition | wall",
       "Laundry rear | wall",
-      "Master WC privacy wall | wall",
-      "Master WC privacy wall | wall.001",
-      "Master bathroom WC wall | jamb return",
       "Master bathroom WC wall | wall",
       "Master bathroom partition | wall",
       "Master bedroom north partition | wall",
@@ -3523,9 +3439,6 @@
       "Laundry and bath corridor wall | wall",
       "Laundry bathroom partition | wall",
       "Laundry rear | wall",
-      "Master WC privacy wall | wall",
-      "Master WC privacy wall | wall.001",
-      "Master bathroom WC wall | jamb return",
       "Master bathroom WC wall | wall",
       "Master bathroom partition | wall",
       "Master bedroom north partition | wall",

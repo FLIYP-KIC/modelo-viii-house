@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-02-uf-shell",
-  "exported_at_utc": "2026-11-12T18:44:53+00:00",
+  "exported_at_utc": "2026-11-13T00:23:49+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
+  "input_sha256": "65ae0329f64f006b7e5e6143a143d83a8a689d103ee3abf39c8059ece353d3ba",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
   "drawing_reference": "A-2 upper floor plan; A-3/A-4",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 35
+      "actual": 45
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 35,
-      "expected": 35
+      "actual": 45,
+      "expected": 45
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 35,
+        "compared": 45,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 35,
+        "compared": 45,
         "over_tolerance_m": {}
       }
     },
@@ -148,6 +148,276 @@
         "vertices": 8,
         "faces": 6,
         "sha256": "6942b73214ea8eaa56419cee5499c3fd2c549d65f0ac2b8163f1d25425e4f97b"
+      }
+    },
+    {
+      "name": "Tile base | bedroom 1",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | bedroom 1",
+      "bounds_m": [
+        [
+          3.556,
+          12.0152,
+          2.59842
+        ],
+        [
+          7.5184,
+          15.6728,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "362f60ffc817d9ec3260146261d4f38eef2fec521b74078e2240724ee6f93561"
+      }
+    },
+    {
+      "name": "Tile base | bedroom 2",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | bedroom 2",
+      "bounds_m": [
+        [
+          0.1524,
+          12.0152,
+          2.59842
+        ],
+        [
+          3.4036,
+          15.6728,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "6aef567cd4aa243fb8f927520d1a051506d7854fc6a34e2a9b7bd87a968fde77"
+      }
+    },
+    {
+      "name": "Tile base | bedroom 3",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | bedroom 3",
+      "bounds_m": [
+        [
+          0.1524,
+          6.096,
+          2.59842
+        ],
+        [
+          3.4036,
+          10.0584,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "c49df0926842fd4193b0b57d3ffc67d8f30e86257269b1ae7d7f1035496a50cf"
+      }
+    },
+    {
+      "name": "Tile base | closets",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | closets",
+      "bounds_m": [
+        [
+          1.9812,
+          10.16,
+          2.59842
+        ],
+        [
+          7.5184,
+          12.5527,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "3867b8483aa59b8310ea17a5b068253d6a3e032ab7cb7c45602c683a4f52e10c"
+      }
+    },
+    {
+      "name": "Tile base | laundry",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | laundry",
+      "bounds_m": [
+        [
+          4.572,
+          10.3876,
+          2.59842
+        ],
+        [
+          7.5184,
+          11.9136,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "86c75be2df482fb3078ef478a51821d653aea3ce2ace32b48ad5fb4824e3cec4"
+      }
+    },
+    {
+      "name": "Tile base | master bath",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | master bath",
+      "bounds_m": [
+        [
+          1.4224,
+          1.2192,
+          2.59842
+        ],
+        [
+          3.048,
+          4.6228,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "2941b273a677097ccdd354a321c3b6679fa4d0a3fc27a82f4d2b0b034b1a9ee2"
+      }
+    },
+    {
+      "name": "Tile base | master bedroom",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | master bedroom",
+      "bounds_m": [
+        [
+          3.1496,
+          0.762,
+          2.59842
+        ],
+        [
+          7.5184,
+          4.6978,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "91be4d6c5dfc24191758a76c408c01f1bc309d7e556aec3c4fda3c21f1617303"
+      }
+    },
+    {
+      "name": "Tile base | shared bath",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | shared bath",
+      "bounds_m": [
+        [
+          4.572,
+          8.762,
+          2.59842
+        ],
+        [
+          6.7032,
+          10.286,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "13c53aefd07c560d857282126c404b93cd49372f9e88273b8cd823be4a6d67ca"
+      }
+    },
+    {
+      "name": "Tile base | upstairs hall",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | upstairs hall",
+      "bounds_m": [
+        [
+          3.4036,
+          4.7752,
+          2.59842
+        ],
+        [
+          4.4704,
+          11.9136,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 64,
+        "faces": 48,
+        "sha256": "400d5c35631ca14fc521623f4cd45bb7fb2ac450cb411603d8c699628f0bd432"
+      }
+    },
+    {
+      "name": "Tile base | walk-in closets",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Light limestone floor"
+      ],
+      "mesh": "Tile base | walk-in closets",
+      "bounds_m": [
+        [
+          0.1524,
+          4.7752,
+          2.59842
+        ],
+        [
+          7.5184,
+          11.9136,
+          2.67462
+        ]
+      ],
+      "geometry": {
+        "vertices": 96,
+        "faces": 72,
+        "sha256": "6f8e7981c27ae98193acda6627b98d132e9301d567b1a7513b8e0fba2ad6d082"
       }
     },
     {
@@ -1073,8 +1343,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
-    "bytes": 120700,
-    "sha256": "f131deb1d57c3c486e88406976ea591d4a89e699eb89eb7ff94290429af49fef"
+    "bytes": 160668,
+    "sha256": "b5baa68951eb659a1658689e334538d4c7c845cc1ee7945d24964e47c4daff39"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -1089,6 +1359,16 @@
     },
     "model_names": [
       "Porch canopy | A-2 low roof",
+      "Tile base | bedroom 1",
+      "Tile base | bedroom 2",
+      "Tile base | bedroom 3",
+      "Tile base | closets",
+      "Tile base | laundry",
+      "Tile base | master bath",
+      "Tile base | master bedroom",
+      "Tile base | shared bath",
+      "Tile base | upstairs hall",
+      "Tile base | walk-in closets",
       "UF bathroom front | wall",
       "UF bathroom left return | sill wall",
       "UF bathroom left return | sill wall.001",
@@ -1126,6 +1406,16 @@
     ],
     "geometry_names": [
       "Porch canopy | A-2 low roof",
+      "Tile base | bedroom 1",
+      "Tile base | bedroom 2",
+      "Tile base | bedroom 3",
+      "Tile base | closets",
+      "Tile base | laundry",
+      "Tile base | master bath",
+      "Tile base | master bedroom",
+      "Tile base | shared bath",
+      "Tile base | upstairs hall",
+      "Tile base | walk-in closets",
       "UF bathroom front | wall",
       "UF bathroom left return | sill wall",
       "UF bathroom left return | sill wall.001",
