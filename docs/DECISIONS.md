@@ -384,3 +384,10 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Checks:** the survey's proposed checks move into `room-expectations.json`, with B-03 and UF-56 changed to what elevation 12 and the drawn WC wall now measure.
 - **Unchanged:** every other object; the doors' sizes and the other fifteen doors; the toilets' facings; the rooms' sizes. Groups 01, 02, 06, 07, 08 and 09 are reimported by the update runbook.
 - **Why:** the owner approved the survey's list; the drawings are the source for the house's geometry and finishes.
+
+## D038 — the front facade's frame stops at the master bath (owner: "Yes, fix it first", 2026-11-13; F-49)
+
+- **Trigger:** S12 step 2's code review found that v2's `White frame lower fascia` and `White frame left return` (roof group 03) run through the master bath, behind its front wall, which projects 1'-0" beyond the bedroom's (A-1, UF-31): a 1'-1" ledge, 10" deep, across the shower's floor along its front wall and a 4" × 10" column in its corner (F-49). Asked whether to fix it before the Unreal update, the owner answered "Yes, fix it first".
+- **Answer, in the Blender build (`fix_bath_facade_frame`, `interior_detail.py`):** of the fascia's five boxes, the three on the bedroom's facade stay; the ledge in the bath (x 1.4224–3.1496 m) and a zero-width box at x 1.27 m go; the left return is removed. Room-audit check UF-99. Group 03 joins the reimport.
+- **Unchanged:** the frame on the bedroom's facade, the upper fascia (above the roof slab), anything visible from outside. The frame's facade design stays S13's.
+- **Why:** the shower must be usable as drawn; the pieces were v2 modelling errors hidden behind the bath's front wall.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-13T00:23:40+00:00",
+  "built_at_utc": "2026-11-13T15:20:40+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
@@ -11,12 +11,12 @@
     "UF porch bay front | wall"
   ],
   "names": {
-    "renamed": 377,
+    "renamed": 376,
     "other_meshes_renamed_to_free_a_name": 0,
     "mismatches_after": []
   },
   "uvs_and_normals": {
-    "box_projected": 655,
+    "box_projected": 654,
     "fixture_uvs_kept": 8,
     "meshes_without_uvs_after": [],
     "faces_flipped_outward": {},
@@ -25,7 +25,7 @@
       "Kitchen sink v2 | bowl 2"
     ],
     "non_manifold_walls": [],
-    "architecture_uvs_replaced_or_added": 396
+    "architecture_uvs_replaced_or_added": 395
   },
   "walls_under_10_cm": [
     {
@@ -50,6 +50,6 @@
     "Laundry utility sink v2 | tap",
     "Kitchen sink v2 | faucet"
   ],
-  "input_sha256": "1b0f348e6d2d149185f9a00d3ea1b27cbe4c3a40083b39cfad269f780730c633",
-  "output_sha256": "65ae0329f64f006b7e5e6143a143d83a8a689d103ee3abf39c8059ece353d3ba"
+  "input_sha256": "e8661464e45cc53c3f596ab43c308128d46cd6315a4f9b2903b823adda8c5b50",
+  "output_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b"
 }

@@ -1,9 +1,10 @@
 # Changelog
 
-## 2026-11-12 — S12 step 2: the interior rebuild in Blender (D037)
+## 2026-11-12 — S12 step 2: the interior rebuild in Blender (D037, D038)
 
+- F-49 (D038, the owner: "Yes, fix it first"): the code review found v2's front-facade frame running through the master shower, a 1'-1" ledge and a column; both pieces are removed from the bath, the frame on the bedroom's facade is kept (check UF-99, group 03 added to the reimport).
 - The owner approved the survey's list ("Approve the list", the recommended choices). New `scripts/interior_detail.py` (21 offline tests) and `fix_interiors` in `build_v3.py`: the 3" tile base in every room A-6 lists (stepped on the stair); the showers' glass as 2'-6" panels; wall tile to the ceiling in the showers and behind the WCs; shower heads, valves and linear drains; wall-hung vanities with drawers, and a vanity in the half bath; the laundry's tub on legs; wire closet shelves with hanger rods on A-1's outlines and linen shelves; the hole by door 3 closed; the carport's and the storage closet's floors as polished concrete; the master WC's extra wall removed and door 7 at the partition; plaster on the stair's undersides and stair-well edges.
-- Both masters rebuilt: 87 new build changes, the earlier 346 identical; room audits 266 ok of 268 with 41 new checks (the same two open items); master audit 25/25; export 667 meshes, groups 01, 02, 06, 07, 08, 09, 13 and 14 to reimport. Three new materials with `proposed` Unreal instances (`MI_Tile_BathWall`, `MI_Concrete_Polished`, `MI_Metal_WireShelving`). Unreal not yet updated ([session](docs/sessions/2026-11-12-claude-s12-step2.md)).
+- Both masters rebuilt: 89 new build changes, the earlier 346 identical; room audits 267 ok of 269 with 41 new checks (the same two open items); master audit 25/25; export 666 meshes, groups 01, 02, 03, 06, 07, 08, 09, 13 and 14 to reimport. Three new materials with `proposed` Unreal instances (`MI_Tile_BathWall`, `MI_Concrete_Polished`, `MI_Metal_WireShelving`). Unreal not yet updated ([session](docs/sessions/2026-11-12-claude-s12-step2.md)).
 
 ## 2026-11-12 — S12 step 1: the interior survey (F-42…F-48, RFI-017, RFI-018)
 

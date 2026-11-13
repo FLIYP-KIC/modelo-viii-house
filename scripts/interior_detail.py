@@ -399,5 +399,17 @@ def area(rects):
 MASTER_WC_REMOVED = ("Master WC privacy wall | wall", "Master WC privacy wall | wall.001", "Master bathroom WC wall | jamb return")
 MASTER_PARTITION = 3.0480
 
+# --- F-49 (D038): v2's front-facade frame ran through the master bath. Its lower fascia is five boxes: keep the three on
+# the bedroom's facade, drop the 1'-1" ledge across the shower's floor (x 1.4224-3.1496 m) and a zero-width box at
+# x 1.27 m; its left return, a 4" x 10" column in the shower's corner, goes. Both are hidden from outside, behind the
+# bath's front wall, which projects 1'-0" (A-1, UF-31). The frame's facade design stays S13's.
+FRAME_FASCIA = "White frame lower fascia"
+FRAME_FASCIA_BOUNDS = ((1.2700, 0.5029, 2.5908), (7.5184, 0.7620, 2.9261))
+FRAME_FASCIA_KEEP = (((3.1496, 0.5029, 2.5908), (4.9784, 0.6096, 2.9261)),   # in front of window A's sill wall
+                     ((3.1496, 0.6096, 2.9210), (4.9784, 0.7620, 2.9261)),   # its cap on that sill wall
+                     ((4.9784, 0.5029, 2.5908), (7.5184, 0.6096, 2.9261)))   # in front of the bedroom's front wall
+FRAME_RETURN = "White frame left return"
+BATH_PARTITION_OUTER = 3.1496
+
 # The upper slab's stair opening (v3 mesh): its four edge faces take the plaster (D026, A-6).
 STAIR_WELL = ((4.4704, 6.5268), (7.5184, 8.6096))

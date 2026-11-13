@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-03-roof",
-  "exported_at_utc": "2026-11-13T00:23:50+00:00",
+  "exported_at_utc": "2026-11-13T15:20:45+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "65ae0329f64f006b7e5e6143a143d83a8a689d103ee3abf39c8059ece353d3ba",
+  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/03-roof/export-spec.json",
   "drawing_reference": "A-2 roof plan; A-3/A-4",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 15
+      "actual": 14
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 15,
-      "expected": 15
+      "actual": 14,
+      "expected": 14
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 15,
+        "compared": 14,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 15,
+        "compared": 14,
         "over_tolerance_m": {}
       }
     },
@@ -449,33 +449,6 @@
       }
     },
     {
-      "name": "White frame left return",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Warm white plaster"
-      ],
-      "mesh": "White frame left return",
-      "bounds_m": [
-        [
-          1.4224,
-          0.50292,
-          2.92608
-        ],
-        [
-          1.524,
-          0.762,
-          5.0292
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "735a53f6a48f50a32dcd95a6b3f86f492790d893094d1fe1cd892e94097edb83"
-      }
-    },
-    {
       "name": "White frame lower fascia",
       "type": "MESH",
       "parent": null,
@@ -486,20 +459,20 @@
       "mesh": "White frame lower fascia",
       "bounds_m": [
         [
-          1.27,
-          0.50292,
+          3.1496,
+          0.5029,
           2.5908
         ],
         [
           7.5184,
           0.762,
-          2.92608
+          2.9261
         ]
       ],
       "geometry": {
-        "vertices": 40,
-        "faces": 30,
-        "sha256": "393bde6da6b8923586bb6ef4ee5707146a8a12fc801d906b9c9094dbdba7202b"
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "e85101dfaa1d19b632c63d9b4d278bc389db76a26f676e01ad0384f5dd2f9a75"
       }
     },
     {
@@ -532,8 +505,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
-    "bytes": 61692,
-    "sha256": "a02bb315ee3d15d87f0253833e4bb62dd845f980a2ce6685f2b185d50d2c4912"
+    "bytes": 58460,
+    "sha256": "b94e1963d6271813fba5d11a590aa728e78b9e54a10f198d527aae9af80e1597"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -559,7 +532,6 @@
       "Roof parapet.005",
       "Roof slab | 5 in nominal",
       "Tall front facade | top 19 ft 6 in",
-      "White frame left return",
       "White frame lower fascia",
       "White frame upper fascia"
     ],
@@ -576,7 +548,6 @@
       "Roof parapet.005",
       "Roof slab | 5 in nominal",
       "Tall front facade | top 19 ft 6 in",
-      "White frame left return",
       "White frame lower fascia",
       "White frame upper fascia"
     ],

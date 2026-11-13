@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-13T00:23:40+00:00",
+  "checked_at_utc": "2026-11-13T15:20:41+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "input_sha256": "1b0f348e6d2d149185f9a00d3ea1b27cbe4c3a40083b39cfad269f780730c633",
+  "input_sha256": "e8661464e45cc53c3f596ab43c308128d46cd6315a4f9b2903b823adda8c5b50",
   "spec": "evidence/v3/room-expectations.json",
   "tolerance_m": 0.01,
   "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",
@@ -3734,10 +3734,24 @@
       "actual_ft_in": "14'-6.25\"",
       "delta_cm": 0.8,
       "status": "ok"
+    },
+    {
+      "id": "UF-99",
+      "area": "Master bathroom (16)",
+      "what": "the front facade's frame starts at the bath partition's outer face, clear of the shower",
+      "sheet": "A-1",
+      "pdf_page": 2,
+      "expected": "0'-0\"",
+      "note": "F-49 (D038): A-1 projects the bath's front wall 1'-0\" beyond the bedroom's (UF-31), so the frame on the bedroom's facade stops at the bath. v2's fascia ran on to x 1.27 m, a 1'-1\" ledge across the shower's floor; its left return, a column in the shower's corner, is removed (the build record's 'removed' row)",
+      "expected_m": 0.0,
+      "actual_m": 0.0,
+      "actual_ft_in": "0'-0\"",
+      "delta_cm": 0.0,
+      "status": "ok"
     }
   ],
   "summary": {
-    "ok": 266,
+    "ok": 267,
     "missing": 1,
     "wrong": 1
   },

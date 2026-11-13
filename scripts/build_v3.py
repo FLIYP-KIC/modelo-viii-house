@@ -1,8 +1,8 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-48 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+Applies the drawing corrections F-01...F-06 and F-14...F-49 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
 stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: the S11 door check; F-40, F-41: the
-doors measured against A-1's swings; F-42...F-48: the S12 interior survey, interior_detail.py), the owner's design
+doors measured against A-1's swings; F-42...F-49: the S12 interior survey and step 2, interior_detail.py), the owner's design
 answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py; D037:
 the S12 interior detail), places
 the engineer-sheet elements of
@@ -985,11 +985,19 @@ def fix_stair_finishes():
         raise RuntimeError(f"expected the stair well's 4 slab edges, painted {edges}")
 
 
+def fix_bath_facade_frame():
+    """F-49 (D038): the front facade's frame no longer runs through the master shower."""
+    if snapshot(obj(idt.FRAME_FASCIA)) != [[round(v, 4) for v in corner] for corner in idt.FRAME_FASCIA_BOUNDS]:
+        raise RuntimeError(f"{idt.FRAME_FASCIA} is {snapshot(obj(idt.FRAME_FASCIA))}, not v2's")
+    set_boxes("F-49", idt.FRAME_FASCIA, list(idt.FRAME_FASCIA_KEEP), "its ledge in the master bath and a zero-width box removed")
+    remove("F-49", idt.FRAME_RETURN)
+
+
 def fix_interiors():
     for name, values in S12_MATERIALS.items():
         new_material(name, *values)
     for step in (fix_interior_floors, fix_closet_wall, fix_master_wc_wall, fix_showers, fix_vanities, fix_laundry,
-                 fix_closets, fix_interior_bases, fix_stair_finishes):
+                 fix_closets, fix_interior_bases, fix_stair_finishes, fix_bath_facade_frame):
         step()
 
 
@@ -1086,7 +1094,7 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-48, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-49, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:

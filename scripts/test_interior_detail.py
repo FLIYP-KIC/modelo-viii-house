@@ -193,6 +193,15 @@ class Closets(unittest.TestCase):
         no_overlaps(self, shelves, "linen")
 
 
+class FacadeFrame(unittest.TestCase):
+    def test_kept_frame_stays_out_of_the_bath(self):
+        boxes = list(idt.FRAME_FASCIA_KEEP)
+        no_overlaps(self, boxes, "fascia")
+        self.assertTrue(all(b[0][0] >= idt.BATH_PARTITION_OUTER - MM for b in boxes))
+        low, high = idt.FRAME_FASCIA_BOUNDS
+        self.assertTrue(all(inside(b, low, high) for b in boxes))
+
+
 class Floors(unittest.TestCase):
     def test_subtract_keeps_the_area_and_leaves_no_overlap(self):
         rest = idt.subtract(list(idt.GF_FINISH), list(idt.CARPORT_FLOOR + idt.CLOSET_FLOOR))

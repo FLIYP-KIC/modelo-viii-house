@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-13T00:23:23+00:00",
+  "built_at_utc": "2026-11-13T15:20:20+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-48, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-49, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -21,7 +21,7 @@
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 343,
+      "copies": 342,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
@@ -9604,8 +9604,55 @@
           2.5908
         ]
       ]
+    },
+    {
+      "fix": "F-49",
+      "object": "White frame lower fascia",
+      "action": "its ledge in the master bath and a zero-width box removed",
+      "before": [
+        [
+          1.27,
+          0.5029,
+          2.5908
+        ],
+        [
+          7.5184,
+          0.762,
+          2.9261
+        ]
+      ],
+      "after": [
+        [
+          3.1496,
+          0.5029,
+          2.5908
+        ],
+        [
+          7.5184,
+          0.762,
+          2.9261
+        ]
+      ]
+    },
+    {
+      "fix": "F-49",
+      "object": "White frame left return",
+      "action": "removed",
+      "before": [
+        [
+          1.4224,
+          0.5029,
+          2.9261
+        ],
+        [
+          1.524,
+          0.762,
+          5.0292
+        ]
+      ],
+      "after": null
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "1b0f348e6d2d149185f9a00d3ea1b27cbe4c3a40083b39cfad269f780730c633"
+  "output_sha256": "e8661464e45cc53c3f596ab43c308128d46cd6315a4f9b2903b823adda8c5b50"
 }

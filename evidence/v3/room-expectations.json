@@ -4389,6 +4389,27 @@
     "side": "max"
    },
    "note": "F-48: A-6 closet elevation detail 4, 6'-0\" to the shelf from the finished floor"
+  },
+  {
+   "id": "UF-99",
+   "area": "Master bathroom (16)",
+   "what": "the front facade's frame starts at the bath partition's outer face, clear of the shower",
+   "sheet": "A-1",
+   "pdf_page": 2,
+   "expected": "0'-0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "x",
+    "from": [
+     "Master bathroom partition | wall",
+     "max"
+    ],
+    "to": [
+     "White frame lower fascia",
+     "min"
+    ]
+   },
+   "note": "F-49 (D038): A-1 projects the bath's front wall 1'-0\" beyond the bedroom's (UF-31), so the frame on the bedroom's facade stops at the bath. v2's fascia ran on to x 1.27 m, a 1'-1\" ledge across the shower's floor; its left return, a column in the shower's corner, is removed (the build record's 'removed' row)"
   }
  ]
 }
