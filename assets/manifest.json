@@ -1228,6 +1228,56 @@
       "sha256": "ee7c2b01a7b2cd29e04b91b3ed9ad83f0ee93bb32eefd8a1ef80a471f0f12e68"
     },
     {
+      "path": "evidence/unreal/2026-11-13-s12-step2/7-verify-after.json",
+      "bytes": 363493,
+      "sha256": "70a54994ef9085edf28582797fe4cf631d987843853b93c5acf3c583423daac6"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/lookdev-assign-apply-20261113T183522Z.json",
+      "bytes": 3672,
+      "sha256": "e43f0199304387d8083667c92356c99afc598a5601bbc6d776fe70a1275de778"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/lookdev-assign-check-20261113T183604Z.json",
+      "bytes": 1525,
+      "sha256": "28c3442f6db53469840f09cb20f74ad468583711313db4da8c873525fe84e251"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/lookdev-build-materials-20261113T183417Z.json",
+      "bytes": 23420,
+      "sha256": "762b2cc2d37cf894c274aabeb788dfbada3a20f4add2825a51dec49622ba1ae8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/s11-views-s12-20261113T184220Z.json",
+      "bytes": 5051,
+      "sha256": "478dac1d8e303bb12cd52e3d1ab89954c14751f75197c25b1c421834a4c04e7a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/s12-unreal-lit.jpg",
+      "bytes": 147989,
+      "sha256": "6994549aebd2f3f83010948e9a6aea696753402adab30368d085d7acd59ecddc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/unreal-house-delete-orphans-20261113T183307Z.json",
+      "bytes": 2144,
+      "sha256": "b32fe39574e612dd6d6f8f91b81b4501be99a90b6c46115e1acd17091e8850e7"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/unreal-house-reimport-20261113T182920Z.json",
+      "bytes": 1082,
+      "sha256": "72eeb1671aa0907c8aa3aa79354d867d37468a4f4abd27c46dc7d13819606f49"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/unreal-house-reimport-20261113T183012Z.json",
+      "bytes": 9128,
+      "sha256": "4be945e580aba554697c413140f1562474c5d7d3e68f42261232a8d7bd399f97"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-step2/unreal-mesh-rules-apply-01_GF_Shell-and-13-more-20261113T183156Z.json",
+      "bytes": 195785,
+      "sha256": "d148ea376e19c98184ef7db8a4f5c02c14739ed258c3e69faa1f8d15ff20cc15"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1619,8 +1669,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 352049,
-      "sha256": "c3d0c2d8bb9266f3e2fb7a62164517acd91724471c3053a981f80cfd3595a96e"
+      "bytes": 363493,
+      "sha256": "70a54994ef9085edf28582797fe4cf631d987843853b93c5acf3c583423daac6"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -1799,8 +1849,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 13801,
-      "sha256": "856006ea9b3ba9db4af30a5221750277239b3b8ebe752753c66c4660aeff2033"
+      "bytes": 14540,
+      "sha256": "e4c384bac22951cf45da5ed0ba14efb0778d3f7768b7ce8577098be37f6c938f"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -1819,8 +1869,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 5176,
-      "sha256": "05ffdede60b374b846bf1277cb65ff222b6e5959528b9949fe9e2d1a0b90a389"
+      "bytes": 6760,
+      "sha256": "d7ee7f11c1dc5eeba287eaf00ff2d017c427a8dedfd4cb847350d99af218d3b5"
     },
     {
       "path": "unreal/staging/staging.json",
