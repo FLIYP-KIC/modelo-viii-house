@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-13 — S12 step 3: the interior looks, data written (D039)
+
+- The owner decided ten looks one at a time: stacked bathroom wall tile set out from the shower floors, a 5 × 5 cm mosaic on the shower floors, one piece per stair tread and riser, a silvered mirror in the shared bath, a smoother plaster on the ceilings only, plain white shelves, clear-glass closet doors (RFI-018 open), the closet concrete, porcelain and water judged on the stills, and the 18 E-1 lights of the S12 rooms. Written to `materials.json` and `lighting.json`; tests and code review passed; not yet run in Unreal ([session](docs/sessions/2026-11-13-claude-s12-looks.md)).
+
 ## 2026-11-13 — S12 step 2 in Unreal, approved
 
 - No-change test from the new worktree passed; groups 01, 02, 03, 06, 07, 08, 09, 13 and 14 reimported; mesh rules on 684 meshes; 18 orphan meshes deleted; look-dev rebuilt with the three new instances and applied (676/677 slots); house check 19/19 with 666 meshes; twenty lit pictures from ten new `s12` spots. The owner approved the changes. Backup `ModelVIII-20261113T190940Z.zip` (verified); the prune moved `ModelVIII-20261111T223117Z.zip` to the Trash; claims released.

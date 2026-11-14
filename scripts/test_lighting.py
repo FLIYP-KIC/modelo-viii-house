@@ -22,7 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "unreal/lighting/lighting.json").read_text(encoding="utf-8"))
 RECORD = json.loads((ROOT / DATA["export_record"]).read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
-AREA_ROOMS = {"Living room (2)", "Dining room (3)", "Family room (4)", "Kitchen (5)"}
+# The fixtures outside (porch, carport, front wall) wait for S13; every other E-1 fixture is lit (S11 step 5, S12 step 3).
+OUTSIDE_ROOMS = {"Exterior", "Porch (1)", "Carport (7)"}
 TEMPLATE_SWITCHES = {"DirectionalLight": "affects_world", "SkyLight": "affects_world", "ExponentialHeightFog": "visible"}
 ASSET_NAME = re.compile(r"^[A-Za-z0-9_]+$")
 
@@ -204,14 +205,16 @@ class DataTests(unittest.TestCase):
             self.assertTrue(1800 <= kind["temperature_k"] <= 6500, name)
             self.assertTrue(all(0.05 <= m <= 1.2 for m in kind["face_m"]), name)
             self.assertTrue(0 < kind["face_below_housing_cm"] <= 1 and 0 < kind["light_below_face_cm"] <= 1, name)
-            self.assertGreaterEqual(kind["attenuation_radius_cm"], 1000, f"{name}: reaches across the open-plan area")
+            self.assertGreaterEqual(kind["attenuation_radius_cm"], 500, f"{name}: reaches across its room")
+            self.assertTrue(kind["cast_shadows"], f"{name}: without shadows a light passes through walls")
             self.assertIn("RFI-007", kind["status"], f"{name}: an assumption, not a scheduled fixture")
 
 
 class FixtureTests(unittest.TestCase):
-    def test_every_area_ceiling_light_is_lit_once(self):
+    def test_every_interior_fixture_is_lit_once(self):
         drawn = {o["name"].split(" | ")[0] for o in RECORD["objects"]
-                 if o["name"].split(" | ")[1] == "ceiling light fixture" and o["name"].split(" | ")[2] in AREA_ROOMS}
+                 if o["name"].split(" | ")[1] in ("ceiling light fixture", "wall light fixture (sconce)")
+                 and o["name"].split(" | ")[2] not in OUTSIDE_ROOMS}
         ids = [f["id"] for f in DATA["fixtures"]]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(set(ids), drawn)
@@ -221,6 +224,8 @@ class FixtureTests(unittest.TestCase):
             name, _ = lm.housing_bounds(RECORD, fixture["id"])
             self.assertEqual(name.split(" | ")[2], fixture["room"], fixture["id"])
             self.assertIn(fixture["type"], DATA["fixture_types"])
+            is_sconce = name.split(" | ")[1] == "wall light fixture (sconce)"
+            self.assertEqual(fixture["type"] == "wall_sconce_led", is_sconce, f"{fixture['id']}: type follows the E-1 symbol")
             self.assertTrue(200 <= fixture["lumens"] <= 5000, fixture["id"])
             self.assertTrue(ASSET_NAME.match(lm.diffuser_instance_name(DATA, fixture)), fixture["id"])
 

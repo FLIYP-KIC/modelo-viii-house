@@ -5,7 +5,7 @@
   "level": "/Game/House/Maps/L_LookDev",
   "label_prefix": "LookDev ",
   "floor": {"centre": [0, 0, 0], "size_m": 6, "material": "MI_LookDev_FloorTile"},
-  "sample_wall": {"columns_x": [-220, -110, 0, 110, 220], "rows_z": [50, 160, 270, 380, 490], "y": 350, "label_size_cm": 6},
+  "sample_wall": {"columns_x": [-275, -165, -55, 55, 165, 275], "rows_z": [50, 160, 270, 380, 490], "y": 350, "label_size_cm": 6},
   "reference_cube": {"centre": [50, -50, 50], "material": "MI_LookDev_Grey18"},
   "grey_card": {"centre": [-200, -150, 120], "scale": [0.3, 0.02, 0.4], "material": "MI_LookDev_Grey18"},
   "chrome_ball": {"centre": [-100, -150, 120], "diameter_cm": 30, "material": "MI_LookDev_ChromeBall"},
