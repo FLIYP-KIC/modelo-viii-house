@@ -1,7 +1,7 @@
 # Session: S12 steps 3 and 4, the interior looks and the room stills
 
-Done in Unreal and approved by the owner on 2026-11-16 (D039): "Approve, concrete later". The backup follows when the
-owner quits Unreal (Next action).
+Done: run in Unreal and approved by the owner on 2026-11-16 (D039), "Approve, concrete later"; backed up (`ModelVIII-20261116T204744Z.zip`);
+the claim is released. S12 is done.
 
 ## Identity
 
@@ -72,6 +72,14 @@ close-ups](../../evidence/unreal/2026-11-13-s12-looks/s12-step4-closeups.jpg) an
   `MI_Metal_BrushedChrome`, `MI_Metal_WireShelving` and the four room variants; `MI_Concrete_Polished` stays `proposed`,
   with the reason in its `why`. `status` is not written to Unreal, so nothing needs rebuilding.
 - `unreal/lighting/lighting.json`: a note that the 18 S12 fixtures are approved.
+
+## Backup
+
+The owner quit Unreal; `archive_unreal.py` in the main checkout made `ModelVIII-20261116T204744Z.zip` (510 MB, 1,582 files), which
+verifies; its entry was copied into this branch's `unreal/archives.json` and the main checkout's file put back; `--prune`
+from this branch moved `ModelVIII-20261112T011107Z.zip` to the Trash. The project matches the new archive. Its record's
+`git_head` (3b3304e) is the main checkout's, which holds the Unreal content; the data and scripts Unreal ran came from this
+branch (dc3ccc3). The claim on the Unreal content is released (WORK_IN_PROGRESS.md).
 
 ## Changes
 
@@ -151,8 +159,6 @@ Step 4 (2026-11-14 to 16):
 
 ## Next action
 
-The owner quits Unreal. Then, from the main checkout, `archive_unreal.py` backs up the Unreal content; the new entry is
-copied into this branch's `unreal/archives.json`, and `--verify` and `--prune` run from here; the claim in
-WORK_IN_PROGRESS.md is released and the backup recorded. S12 is then done: every interior is dressed, the storage
-closet's concrete left `proposed` for S13 with its reason. Next plan session: S13, the exterior envelope. PR #22
-(stacked on PR #21) is retargeted to `main` once PR #21 merges; merge only when the owner asks.
+S12 is done: every interior is dressed, the storage closet's concrete left `proposed` for S13 with its reason. Next plan
+session: S13, the exterior envelope (the owner's choice when to start). PR #22 (stacked on PR #21) is retargeted to
+`main` once PR #21 merges; merge only when the owner asks.
