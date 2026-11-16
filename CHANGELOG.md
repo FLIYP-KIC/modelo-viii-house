@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-16 — S12 step 4: the room stills, a floor fix and the owner's approval (D039)
+
+- In Unreal: the step 3 looks and the 18 room lights built, applied (676/677 slots) and placed (509/509 checks). The first stills showed the shower floors in the 60 cm floor tile, without their drains. Two ideas were tried and undone (restated switches; variants built straight from their masters). With `r.Nanite 0` the mosaic and drains appeared: Nanite drew the group 02 upper floor finish (16 m × 8 mm) over the 2 cm shower floors. `lookdev_assign.py` now keeps a component-level Nanite fallback on both thin floor sheets, groups 01 and 02 (`FLOOR_FALLBACKS`; check: floor fallback 2/2).
+- 72 stills of 18 spots (`day` at 0 and -1, `day-lights-on` at -1 and -2); the review checklist passed with notes; house check 19/19. The owner approved: "Approve, concrete later". `approved`: the bath wall tile, porcelain, still water, brushed chrome, white shelving, the four S12 room variants and the 18 lights; the storage closet's `MI_Concrete_Polished` stays `proposed` for S13 (it reads as a formed concrete wall). The shared bath's mirror stays dark at a grazing angle (D008, accepted).
+- Docs: LOOKDEV.md (the approval, the variants, the notes, both floor sheets), LIGHTING.md (the 18 fixtures), UPDATE_RUNBOOK.md and HANDOFF.md (the second fallback). Evidence in `evidence/unreal/2026-11-13-s12-looks/`. The backup follows when Unreal is closed ([session](docs/sessions/2026-11-13-claude-s12-looks.md)).
+
 ## 2026-11-13 — S12 step 3: the interior looks, data written (D039)
 
 - The owner decided ten looks one at a time: stacked bathroom wall tile set out from the shower floors, a 5 × 5 cm mosaic on the shower floors, one piece per stair tread and riser, a silvered mirror in the shared bath, a smoother plaster on the ceilings only, plain white shelves, clear-glass closet doors (RFI-018 open), the closet concrete, porcelain and water judged on the stills, and the 18 E-1 lights of the S12 rooms. Written to `materials.json` and `lighting.json`; tests and code review passed; not yet run in Unreal ([session](docs/sessions/2026-11-13-claude-s12-looks.md)).

@@ -1228,6 +1228,96 @@
       "sha256": "ee7c2b01a7b2cd29e04b91b3ed9ad83f0ee93bb32eefd8a1ef80a471f0f12e68"
     },
     {
+      "path": "evidence/unreal/2026-11-13-s12-looks/1-lookdev-build-materials.json",
+      "bytes": 25164,
+      "sha256": "37a4697a9885e9e3e92697fb7a167b33ac22d334f0f9d30e915046b4cd4a62cc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/2-lookdev-assign-apply.json",
+      "bytes": 1941,
+      "sha256": "7e09d49a65688b02132efa66216810d0644ec3f02569b6e065a7f086f7e0f968"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/3-lookdev-assign-check.json",
+      "bytes": 1943,
+      "sha256": "ed6a09a722bf0397fb40553a14c3e971f74176252757c0ce5b6a6fa05d77b60a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/4-lighting-place-lights-on.json",
+      "bytes": 164256,
+      "sha256": "55d2fe4f98e8b85bd15297ad55b87f95f15e41171edc0b385bbc64e48a9937fa"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/5-views-s12-lights-on.json",
+      "bytes": 9143,
+      "sha256": "2102968d0af694f2ddb40aa8fd19a2c88836c1a269cad03b4b18b0919a27aca8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/6-lighting-place-day.json",
+      "bytes": 164423,
+      "sha256": "e31d64db90cd6bece71b9c2f2614ee97bf92475b1c781a3a6cb6a8b05ea94cc9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/7-views-s12-day.json",
+      "bytes": 9106,
+      "sha256": "29dc23ad51dec69f018677686dbda632bf9d6e249ca92d37a4cbfde7317a16c1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/8-verify-house.json",
+      "bytes": 363707,
+      "sha256": "35dca85eb4597fa0f1a72664cdaa6647371a5ebd10bb8a56dc8b6562717dde4e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/diag-1-probe-shower.json",
+      "bytes": 23411,
+      "sha256": "a4be2e65051e4be2705f5682c46a7ce7b49b4d56d2d11a66e8956ce7a4b2c3ce"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/diag-2-views-nanite-on-broken.json",
+      "bytes": 1765,
+      "sha256": "e774d6f95afe659e163eccd87bea0fc3eae28ca6db953b072df6afadd82213e0"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/diag-3-views-nanite-off.json",
+      "bytes": 1765,
+      "sha256": "d3ebcce2ef9b833666b7c4a4fa2185ed9d6da058115664f151d1b111b2942c47"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/diag-4-views-fixed.json",
+      "bytes": 1765,
+      "sha256": "9d76bac96aaf736f4bd2aeb781843821014f7171fd2bbc47661417df894203f0"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-looks-day-exp-1.jpg",
+      "bytes": 211892,
+      "sha256": "add89cf7ebfd9ae36659fae3a83577b834b5dfb64e813df420a1faf258eafd98"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-looks-day-exp0.jpg",
+      "bytes": 195482,
+      "sha256": "e4907c1e521962ae6ec9d30df761ce31beaa7aefd8c4590bdb7a83bf3e46dca8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-looks-lights-on-exp-1.jpg",
+      "bytes": 211687,
+      "sha256": "57c341d50dfe136aadc671594bbccfcbe7294df1fce1c144dd9720f17506b480"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-looks-lights-on-exp-2.jpg",
+      "bytes": 207670,
+      "sha256": "5c1999f09d7626cf31bba0ac5c2da66a6b667730383ca99f73c526b2c2130d47"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-step4-closeups.jpg",
+      "bytes": 122955,
+      "sha256": "b2c47d7e5250aefa0abf4794fd199812983ef56de16a3568374ea98a251132e3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-13-s12-looks/s12-step4-shower-floor-fix.jpg",
+      "bytes": 117274,
+      "sha256": "e8ac91a903299c7d7f0325c34ec95de2027abb7bf1d72d4dd6db55daa73e28d6"
+    },
+    {
       "path": "evidence/unreal/2026-11-13-s12-step2/7-verify-after.json",
       "bytes": 363493,
       "sha256": "70a54994ef9085edf28582797fe4cf631d987843853b93c5acf3c583423daac6"
@@ -1859,18 +1949,18 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 9343,
-      "sha256": "303d1aec3dadfceff679924db433471bb75d4b61fc479ba52b3703b78900b95a"
+      "bytes": 9558,
+      "sha256": "f2224377b74d49d4e0141d5a348bfb97c265d89d92f88620f40b6d1a3183391c"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 26839,
-      "sha256": "3e8bc4f22bd45a89d4360ae0f7e77034482d15c8fdb28124422bb7073e1672e5"
+      "bytes": 27605,
+      "sha256": "898f91300d7ae2228d34478672e70dcdbf4e2db1dbf7b8f323d49d35ab8fe131"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 6766,
-      "sha256": "419dea54977b304398a00d68a675284d2f308c90f4201a52ca28b9773c7ec651"
+      "bytes": 8809,
+      "sha256": "68f16cfe95954b7dadfe6ce732adebf271a36221265687ff7cfd7fcfbd6de500"
     },
     {
       "path": "unreal/staging/staging.json",

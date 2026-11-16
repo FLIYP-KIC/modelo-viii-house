@@ -61,7 +61,20 @@
    {"id": "master-wic", "name": "the master walk-in closet's wire shelving and rod (F-48)", "location": [485, -500, 420], "rotation": [-2, -30, 0]},
    {"id": "stair", "name": "the stepped tile base on the stair (F-29)", "location": [390, -830, 170], "rotation": [-28, 7, 0]},
    {"id": "bedroom3-wic", "name": "bedroom 3's walk-in closet shelving on its left and front walls (F-48)", "location": [310, -625, 420], "rotation": [-6, 136, 0]},
-   {"id": "upstairs-hall", "name": "the upstairs hall's tile base (F-29)", "location": [400, -1140, 410], "rotation": [-11, 90, 0]}
+   {"id": "upstairs-hall", "name": "the upstairs hall's tile base (F-29)", "location": [400, -1140, 410], "rotation": [-11, 90, 0]},
+   {"id": "bedroom1", "name": "S12 step 4: bedroom 1 from its rear-right corner, toward its door and the glass closet doors (door 8)", "location": [720, -1550, 420], "rotation": [-12, 131, 0]},
+   {"id": "bedroom2", "name": "S12 step 4: bedroom 2 from its rear corner, toward its door and the walk-in closet's door", "location": [320, -1550, 420], "rotation": [-12, 128, 0]},
+   {"id": "bedroom3", "name": "S12 step 4: bedroom 3 from inside its door, toward the window wall and the wardrobe", "location": [310, -980, 420], "rotation": [-12, 131, 0]},
+   {"id": "master-bedroom", "name": "S12 step 4: the master bedroom from its front corner, toward the hall door and the walk-in closet's door", "location": [720, -100, 420], "rotation": [-12, -133, 0]},
+   {"id": "bedroom2-wic", "name": "S12 step 4: bedroom 2's walk-in closet, its shelving and rod", "location": [160, -1170, 420], "rotation": [-15, 133, 0]},
+   {"id": "storage-closet", "name": "S12 step 4: the storage closet under the stair, its polished concrete floor (F-47)", "location": [475, -740, 110], "rotation": [-25, 25, 0]},
+   {"id": "master-shower-floor", "name": "S12 step 4: down into the master shower through its open entry, the 5 x 5 cm mosaic floor and drain", "location": [260, -170, 410], "rotation": [-55, 115, 0]},
+   {"id": "shared-shower-floor", "name": "S12 step 4: down into the shared shower through its open entry, the 5 x 5 cm mosaic floor and drain", "location": [630, -900, 410], "rotation": [-55, -25, 0]}
+  ],
+  "s12-check": [
+   {"id": "master-shower-floor", "name": "S12 step 4 diagnosis: the master shower's floor, to see whether the mosaic variant renders", "location": [260, -170, 410], "rotation": [-55, 115, 0]},
+   {"id": "shared-shower-floor", "name": "S12 step 4 diagnosis: the shared shower's floor", "location": [630, -900, 410], "rotation": [-55, -25, 0]},
+   {"id": "shared-bath-mirror", "name": "S12 step 4 diagnosis: the shared bath's mirror, nearly face-on from the doorway side", "location": [475, -915, 420], "rotation": [-5, -80, 0]}
   ]
  }
 }

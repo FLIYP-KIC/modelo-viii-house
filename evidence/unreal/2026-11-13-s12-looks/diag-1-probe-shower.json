@@ -1,0 +1,1005 @@
+{
+ "run_at_utc": "2026-11-16T16:24:48+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "missing_labels": [],
+ "actors": [
+  {
+   "label": "Tour___Shower_control",
+   "path": "/Game/House/Maps/L_House_01_GF_Shell.L_House_01_GF_Shell:PersistentLevel.Tour___Shower_control_0",
+   "level": "/Game/House/Maps/L_House_01_GF_Shell",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     207.26399943232536,
+     -43.89120172709227,
+     359.6639923751354
+    ],
+    [
+     219.45599988102913,
+     -40.23360181599856,
+     371.8559928238392
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Architecture/01_GF_Shell/Tour___Shower_control.Tour___Shower_control",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_BrushedChrome.MI_Metal_BrushedChrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      213.36,
+      -42.062,
+      365.76
+     ],
+     "world_scale": [
+      12.192,
+      3.658,
+      12.192
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.5,
+       -0.5,
+       -0.5
+      ],
+      [
+       0.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_glass_base___wall",
+   "path": "/Game/House/Maps/L_House_07_UF_Partitions.L_House_07_UF_Partitions:PersistentLevel.Master_shower_glass_base___wall",
+   "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     142.2399938106537,
+     -121.91999722272158,
+     259.08000972121954
+    ],
+    [
+     304.7999918460846,
+     -116.83999728411436,
+     263.65200970321894
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Architecture/07_UF_Partitions/Master_shower_glass_base___wall.Master_shower_glass_base___wall",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Plaster_WarmWhite.MI_Plaster_WarmWhite"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      223.52,
+      -119.38,
+      261.366
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.8127999901771545,
+       -0.02539999969303608,
+       -0.022859999909996986
+      ],
+      [
+       0.8127999901771545,
+       0.02539999969303608,
+       0.022859999909996986
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Upper_floor_finish",
+   "path": "/Game/House/Maps/L_House_02_UF_Shell.L_House_02_UF_Shell:PersistentLevel.Upper_floor_finish",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     0.0,
+     -1597.7616310119631,
+     259.0800046920777
+    ],
+    [
+     767.080020904541,
+     15.240000188350677,
+     259.8419904708863
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Architecture/02_UF_Shell/Upper_floor_finish.Upper_floor_finish",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       0.0,
+       -15.977616310119629,
+       2.5908000469207764
+      ],
+      [
+       7.67080020904541,
+       0.15240000188350677,
+       2.5984199047088623
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 83
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_floor",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_floor",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     143.08665990829468,
+     -121.91999852657318,
+     259.99439153820276
+    ],
+    [
+     303.9533257484436,
+     -45.719996094703674,
+     262.127991579473
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_floor.Master_shower_floor",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_FloorTile_Ceramic_ShowerMosaic.MI_FloorTile_Ceramic_ShowerMosaic"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      223.52,
+      -83.82,
+      261.061
+     ],
+     "world_scale": [
+      100.0,
+      112.5,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.8043333292007446,
+       -0.3386666774749756,
+       -0.01066800020635128
+      ],
+      [
+       0.8043333292007446,
+       0.3386666774749756,
+       0.01066800020635128
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_floor",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_floor",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     670.3229367733002,
+     -1028.5983994070414,
+     259.99439153820276
+    ],
+    [
+     758.376270532608,
+     -876.1983916696188,
+     262.127991579473
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_floor.Shared_shower_floor",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_FloorTile_Ceramic_ShowerMosaic.MI_FloorTile_Ceramic_ShowerMosaic"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      714.35,
+      -952.398,
+      261.061
+     ],
+     "world_scale": [
+      100.0,
+      103.448,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.4402666687965393,
+       -0.7365999817848206,
+       -0.01066800020635128
+      ],
+      [
+       0.4402666687965393,
+       0.7365999817848206,
+       0.01066800020635128
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_screen",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_screen",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     142.23999977111816,
+     -122.77001142501831,
+     259.0800258088123
+    ],
+    [
+     218.44000816345215,
+     -121.07001543045044,
+     441.9600427308964
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_screen.Master_shower_screen",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Glass_Clear.MI_Glass_Clear"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      224.502,
+      -121.92,
+      350.52
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      90.909
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": false,
+     "mesh_bounding_box_cm": [
+      [
+       -0.8226213455200195,
+       -0.008500099182128906,
+       -1.0058395862579346
+      ],
+      [
+       -0.06062126159667969,
+       0.008499860763549805,
+       1.005840539932251
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_screen",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_screen",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     674.7900485992432,
+     -1028.6000251770022,
+     259.0800258088123
+    ],
+    [
+     676.490068435669,
+     -952.4000167846682,
+     441.9600427308964
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_screen.Shared_shower_screen",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Glass_Clear.MI_Glass_Clear"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      675.64,
+      -952.094,
+      350.52
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      90.909
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": false,
+     "mesh_bounding_box_cm": [
+      [
+       -0.008499622344970703,
+       -0.7650642395019531,
+       -1.0058395862579346
+      ],
+      [
+       0.00850057601928711,
+       -0.0030641555786132812,
+       1.005840539932251
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 24
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_drain",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_drain",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     143.23999881744385,
+     -116.84000492095947,
+     262.1299982070923
+    ],
+    [
+     149.2400050163269,
+     -46.720001101493835,
+     262.280011177063
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_drain.Master_shower_drain",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      146.24,
+      -81.78,
+      262.205
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.029999971389770508,
+       -0.350600004196167,
+       -0.0007500648498535156
+      ],
+      [
+       0.03000009059906006,
+       0.3506000339984894,
+       0.0007500648498535156
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 32
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_head",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_head",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     143.23999881744385,
+     -93.81999969482422,
+     441.9600009918213
+    ],
+    [
+     173.23999404907227,
+     -73.82000088691711,
+     445.4599857330322
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_head.Master_shower_head",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      158.24,
+      -83.82,
+      443.71
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.1499999761581421,
+       -0.10000002384185791,
+       -0.017499923706054688
+      ],
+      [
+       0.1499999761581421,
+       0.09999996423721313,
+       0.017499923706054688
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 48
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_valve",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_valve",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     143.23999881744385,
+     -93.32000017166138,
+     373.76201152801514
+    ],
+    [
+     146.4400053024292,
+     -75.81999897956848,
+     389.7619962692261
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_valve.Master_shower_valve",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      144.84,
+      -84.57,
+      381.762
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.016000032424926758,
+       -0.08749997615814209,
+       -0.07999992370605469
+      ],
+      [
+       0.016000032424926758,
+       0.08750003576278687,
+       0.07999992370605469
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 64
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_drain",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_drain",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     676.4900207519531,
+     -1027.6000022888184,
+     262.1299982070923
+    ],
+    [
+     750.8399963378906,
+     -1021.5999603271484,
+     262.280011177063
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_drain.Shared_shower_drain",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      713.665,
+      -1024.6,
+      262.205
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.3717498779296875,
+       -0.029999732971191406,
+       -0.0007500648498535156
+      ],
+      [
+       0.3717498779296875,
+       0.030000686645507812,
+       0.0007500648498535156
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 32
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_head",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_head",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     703.7399768829346,
+     -1027.6000022888186,
+     441.9600009918213
+    ],
+    [
+     723.7400054931641,
+     -997.5999832153323,
+     445.4599857330322
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_head.Shared_shower_head",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      713.74,
+      -1012.6,
+      443.71
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.09999990463256836,
+       -0.15000057220458984,
+       -0.017499923706054688
+      ],
+      [
+       0.10000038146972656,
+       0.14999961853027344,
+       0.017499923706054688
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 48
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_valve",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_valve",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     705.7400226593018,
+     -1027.6000022888184,
+     373.76201152801514
+    ],
+    [
+     723.2399940490723,
+     -1024.4000434875488,
+     389.7619962692261
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_valve.Shared_shower_valve",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      714.49,
+      -1026.0,
+      381.762
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.08750009536743164,
+       -0.015999794006347656,
+       -0.07999992370605469
+      ],
+      [
+       0.08749961853027344,
+       0.015999794006347656,
+       0.07999992370605469
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 64
+    }
+   ]
+  },
+  {
+   "label": "Master_shower_wall_tile",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Master_shower_wall_tile",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     142.23999977111816,
+     -289.56000804901123,
+     259.84199047088623
+    ],
+    [
+     304.800009727478,
+     -45.719993114471436,
+     502.9200077056885
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Master_shower_wall_tile.Master_shower_wall_tile",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Tile_BathWall.MI_Tile_BathWall"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      223.52,
+      -167.64,
+      381.381
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.8127999305725098,
+       -1.2192000150680542,
+       -1.2153899669647217
+      ],
+      [
+       0.8128001689910889,
+       1.2192001342773438,
+       1.2153902053833008
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 144
+    }
+   ]
+  },
+  {
+   "label": "Shared_shower_wall_tile",
+   "path": "/Game/House/Maps/L_House_09_Fixtures.L_House_09_Fixtures:PersistentLevel.Shared_shower_wall_tile",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "hidden_in_editor": false,
+   "temporarily_hidden": false,
+   "hidden_flag": false,
+   "bounds_cm": [
+    [
+     589.2799854278564,
+     -1028.600025177002,
+     259.84199047088623
+    ],
+    [
+     751.8400192260742,
+     -876.200008392334,
+     502.9200077056885
+    ]
+   ],
+   "components": [
+    {
+     "name": "StaticMeshComponent0",
+     "visible": true,
+     "hidden_in_game": false,
+     "mesh": "/Game/House/Fixtures/09_Fixtures/Shared_shower_wall_tile.Shared_shower_wall_tile",
+     "materials": [
+      "/Game/House/Materials/Instances/MI_Tile_BathWall.MI_Tile_BathWall"
+     ],
+     "disallow_nanite": false,
+     "min_draw_distance": 0.0,
+     "ld_max_draw_distance": 0.0,
+     "cached_max_draw_distance": 0.0,
+     "world_location": [
+      670.56,
+      -952.4,
+      381.381
+     ],
+     "world_scale": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mobility": "<ComponentMobility.STATIC: 0>",
+     "mesh_nanite_enabled": true,
+     "mesh_bounding_box_cm": [
+      [
+       -0.8127999305725098,
+       -0.7620000839233398,
+       -1.2153899669647217
+      ],
+      [
+       0.812800407409668,
+       0.7620000839233398,
+       1.2153902053833008
+      ]
+     ],
+     "mesh_lods": 1,
+     "mesh_vertices_lod0": 144
+    }
+   ]
+  }
+ ],
+ "covering_the_shower_floor_centre": [
+  {
+   "label": "Render clip",
+   "level": "/Game/House/Maps/L_House_Cinematics",
+   "bounds_cm": [
+    [
+     -720.0,
+     -1810.0,
+     -860.0
+    ],
+    [
+     1300.0,
+     210.0,
+     1160.0
+    ]
+   ]
+  },
+  {
+   "label": "Upper_floor_finish",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "bounds_cm": [
+    [
+     0.0,
+     -1597.7616310119631,
+     259.0800046920777
+    ],
+    [
+     767.080020904541,
+     15.240000188350677,
+     259.8419904708863
+    ]
+   ]
+  },
+  {
+   "label": "Upper_floor_slab___6_in",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "bounds_cm": [
+    [
+     0.0,
+     -1597.7616310119631,
+     243.8400030136109
+    ],
+    [
+     767.080020904541,
+     15.240000188350677,
+     259.0800046920777
+    ]
+   ]
+  },
+  {
+   "label": "Master_shower_floor",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "bounds_cm": [
+    [
+     143.08665990829468,
+     -121.91999852657318,
+     259.99439153820276
+    ],
+    [
+     303.9533257484436,
+     -45.719996094703674,
+     262.127991579473
+    ]
+   ]
+  },
+  {
+   "label": "Master_shower_wall_tile",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "bounds_cm": [
+    [
+     142.23999977111816,
+     -289.56000804901123,
+     259.84199047088623
+    ],
+    [
+     304.800009727478,
+     -45.719993114471436,
+     502.9200077056885
+    ]
+   ]
+  }
+ ],
+ "errors": []
+}
