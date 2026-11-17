@@ -55,6 +55,15 @@ No geometry, no Unreal content and no material changed. Records only:
 - **Checks:** `python3 scripts/run_room_audit.py --model assets/models/Modelo-VIII-reviewed-v3.1.blend --spec
   evidence/v3/s13-survey-checks.json --output evidence/v3/s13-survey-audit.json`.
 
+## Evidence
+
+- [evidence/v3/s13-survey/](../../evidence/v3/s13-survey/): the v3.1 master's front, rear, left and right
+  orthographic elevations, its roof plan and two overviews (`v3.1-*.jpg`); crops of A-3's front elevation, A-3's
+  right corner option's front end and A-6's window details 1 and 2; `exterior-faces.json` (outward area by side and
+  material, the source of F-52's 17.4 m²).
+- [s13-survey-checks.json](../../evidence/v3/s13-survey-checks.json) (the ten proposed checks) and
+  [s13-survey-audit.json](../../evidence/v3/s13-survey-audit.json) (their run on v3.1).
+
 ## Element by element
 
 "Geometry" goes to Blender (step 2, one rebuild); "looks" stay in Unreal (step 3).
@@ -85,14 +94,14 @@ No geometry, no Unreal content and no material changed. Records only:
    door's glass, and the five exterior lights (E1-024, -034…-037).
 3. **Step 4, the stills:** four sides and a front three-quarter view, the review checklist, the owner's approval.
 
-## Checks and results
+## Validation
 
 - Proposed checks on v3.1: 1 ok (EX-03, a control), 5 wrong (EX-01, EX-02, EX-05, EX-06, EX-10), 4 missing (EX-04,
   EX-07, EX-08, EX-09). Expected before step 2.
 - `python3 scripts/update_manifest.py` (13 new evidence files registered, nothing else changed), then `python3 scripts/check_project.py`: PASS. The nine CI test scripts (`test_handoff_policy.py` … `test_render_s11.py`): all OK (`test_archive_unreal.py` skips one test, as before).
 - Not run: the Blender master audit and room audit on the house (no model change), anything in Unreal.
 
-## Limits and uncertainty
+## Open questions
 
 - A-6's window details are not to scale: the sightlines (3 5/8"–3 13/16", 5 5/16") are written on them, the depths
   are scaled. The pull bar's length is scaled (3'-9" on A-3, about 4'-6" on A-6).
@@ -100,6 +109,8 @@ No geometry, no Unreal content and no material changed. Records only:
 - The front frame's left member and the blank panel beside window A were read from A-3's picture only; step 2
   measures them from the vectors before building.
 - RFI-003's three front conflicts are unchanged; the model keeps its current geometry there.
+- For the owner: approve, change or reject the step 2 list, and choose whether to build the roof's falls (F-56).
+- For the architect: RFI-019 (window D's operation, window C's width), with RFI-003 and RFI-008 still open.
 
 ## Next action
 
