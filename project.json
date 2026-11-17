@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Exterior envelope (S13): the step 2 Unreal reimport of groups 01-05 and 13, then the exterior looks and lights (step 3) and the exterior stills (step 4)"
+  "next_milestone": "Exterior envelope (S13): the exterior looks and lights (step 3, owner decisions), then the exterior stills (step 4)"
 }

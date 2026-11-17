@@ -281,7 +281,8 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "DOOR-001 (F-32...F-41, D035, D036): groups 04, 06, 07, 09 and 14 reimported, house check 19/19; the owner approved the doors on 2026-11-12",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-17T18:21:00+00:00"
   },
   {
    "name": "ModelVIII-20261113T190940Z.zip",
@@ -311,6 +312,21 @@
    "git_head": "3b3304e4f195987884d1dfdd9eb5771a40c17e49",
    "git_tree_had_changes": false,
    "note": "S12 steps 3-4: the interior looks, the 18 room lights and the upper-floor Nanite fallback, approved (D039)",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261117T182036Z.zip",
+   "created_utc": "2026-11-17T18:20:36+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 511089908,
+   "sha256": "46fe380bcd3b7866491f7d21ac946160884603a6d0a664db49df515b4a66f479",
+   "files": 1623,
+   "tree_sha256": "7386a7c438b1aad3a74fdf0f0433fc36970f606d5bd8880ef890b7aaf917ccb3",
+   "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
+   "git_tree_had_changes": false,
+   "note": "S13 step 2: the exterior rebuild (F-50...F-59) reimported, groups 01-05 and 13, approved (D040)",
    "milestone": false
   }
  ]
