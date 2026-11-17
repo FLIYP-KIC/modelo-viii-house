@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-12T19:12:31+00:00",
+ "checked_at_utc": "2026-11-13T18:37:43+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -22,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "644 meshes"
+   "expected": "666 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 644
+    "compared": 666
    },
    "expected": "<= 0.5 cm"
   },
@@ -179,20 +179,6 @@
    "id": "01",
    "level": "/Game/House/Maps/L_House_01_GF_Shell",
    "content": "/Game/House/Architecture/01_GF_Shell",
-   "record_meshes": 31,
-   "orphan_mesh_assets": [],
-   "matched_once": 31,
-   "missing": [],
-   "duplicated": {},
-   "max_drift_cm": 0.0001,
-   "in_wrong_level": [],
-   "wrong_mesh_asset": {},
-   "fbx_sha256": "7463b1c7a56643ff9b916263ca2b91dbbcaa8e8d2375c27f775ca422a4279aed"
-  },
-  {
-   "id": "02",
-   "level": "/Game/House/Maps/L_House_02_UF_Shell",
-   "content": "/Game/House/Architecture/02_UF_Shell",
    "record_meshes": 35,
    "orphan_mesh_assets": [],
    "matched_once": 35,
@@ -201,21 +187,35 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "f131deb1d57c3c486e88406976ea591d4a89e699eb89eb7ff94290429af49fef"
+   "fbx_sha256": "879047c7c6c17f73e07d76eae33d337787e8bf12374b4b201aa75eda8ef12a8b"
+  },
+  {
+   "id": "02",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "content": "/Game/House/Architecture/02_UF_Shell",
+   "record_meshes": 45,
+   "orphan_mesh_assets": [],
+   "matched_once": 45,
+   "missing": [],
+   "duplicated": {},
+   "max_drift_cm": 0.0001,
+   "in_wrong_level": [],
+   "wrong_mesh_asset": {},
+   "fbx_sha256": "076bde4a1d345bba7ae200d6db1b9e7d56a884ae79fa15ccb57cf861aa83e9fd"
   },
   {
    "id": "03",
    "level": "/Game/House/Maps/L_House_03_Roof",
    "content": "/Game/House/Architecture/03_Roof",
-   "record_meshes": 15,
+   "record_meshes": 14,
    "orphan_mesh_assets": [],
-   "matched_once": 15,
+   "matched_once": 14,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "476c62da4ee12815c7b63e99090cdb586adf7b53a69b5b48851b698e04a31668"
+   "fbx_sha256": "b94e1963d6271813fba5d11a590aa728e78b9e54a10f198d527aae9af80e1597"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "d16c6334b26a98f4ceec0a40d27ccbf2d3e690423aa1c475ee90074f27f8b354"
+   "fbx_sha256": "7f1fb1748d119df88dc1e0f9893979bd24c30fa51057087a448f5f1cfef6d4a6"
   },
   {
    "id": "05",
@@ -243,63 +243,63 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "dbc012a87128e822e49211f589a67ba7c1bad6b7b9007146f09a4f373deea1ad"
+   "fbx_sha256": "c7fd406b73f81a2c559bac72813fc7167f0e76f9bb14fa530c2127ab476ce6e0"
   },
   {
    "id": "06",
    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
    "content": "/Game/House/Architecture/06_GF_Partitions",
-   "record_meshes": 14,
+   "record_meshes": 15,
    "orphan_mesh_assets": [],
-   "matched_once": 14,
+   "matched_once": 15,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "5dce98ff16c45842bbc43aae9874a528d05be2401bbf57b58506c4794c1e7b75"
+   "fbx_sha256": "a9b0125ac5883d270967d1e361c8d2621fdd9d600df2720478629a55511df586"
   },
   {
    "id": "07",
    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
    "content": "/Game/House/Architecture/07_UF_Partitions",
-   "record_meshes": 117,
+   "record_meshes": 114,
    "orphan_mesh_assets": [],
-   "matched_once": 117,
+   "matched_once": 114,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "af956706414eb5ad85c7dcd3d75fd44ae2ba0b7596b40048ab17b6451207d359"
+   "fbx_sha256": "457aba31aa7a9581c19ed92d238127510c8d8864f92d430abdf4de5bf7047f08"
   },
   {
    "id": "08",
    "level": "/Game/House/Maps/L_House_08_Stairs",
    "content": "/Game/House/Architecture/08_Stairs",
-   "record_meshes": 28,
+   "record_meshes": 30,
    "orphan_mesh_assets": [],
-   "matched_once": 28,
+   "matched_once": 30,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "4483eed265625a8e5fd3df3c7f3247baa3d5c3cd5480664e541038ddc13b8899"
+   "fbx_sha256": "b9c5d4685a586a4d2962c2120bd8c2b016bae08775ae3a87b2cc41ea745c6445"
   },
   {
    "id": "09",
    "level": "/Game/House/Maps/L_House_09_Fixtures",
    "content": "/Game/House/Fixtures/09_Fixtures",
-   "record_meshes": 95,
+   "record_meshes": 104,
    "orphan_mesh_assets": [],
-   "matched_once": 95,
+   "matched_once": 104,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "73a4102e3373b607454e5059a6dbe7dff50eca63ff06940813da3a9a1fd5d879"
+   "fbx_sha256": "7225d97d2a77f5cbe6464e873cb33f62d94733170558815defad4f0e9e07dd25"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "19da17a0a2116554079bb7e78d80f0627a5925bfcd173db9ae264ec759afc8ea"
+   "fbx_sha256": "463836ea385c7d0fb7d502587669233520810137abdd86bd60e5af2bb3065100"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "cedb576a5abe7b21da85cb6ec275799ea625f93defba57b5c279e196ea876fed"
+   "fbx_sha256": "ccd14cd54c858cc5d38b7847059002cfd47e99e8dcf8fd73fbf368ff98345d6a"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "51ac00a8aec27d0d1c195fa3f9c09a9e582736325a37ab7d66e594738409fe14"
+   "fbx_sha256": "0f2624ec3269fa6888b05ab2026bf8f3abf0b0ba9039981f2dba0b7c6a00d560"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "cec9a4e984e5400e4eeb3ea555c55daed6216f006df0ffe83f4bb37e26d31e2b"
+   "fbx_sha256": "fdb076f64c7d7f92eacdaec06e1eac6dd641bde15c752adc2b9a1797a407bed0"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "8bda983afb18d58f0542bad7139440899e2c34ea21a28a7380cff6049e502027"
+   "fbx_sha256": "eee858b71f3cb3d9d3244a5ea7c0e92a463fe68a13aa945d4103084db6013329"
   }
  ],
  "objects": {
@@ -490,6 +490,30 @@
       751.84,
       -640.1,
       243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Carport floor | polished concrete",
+    "actor_label": "Carport_floor___polished_concrete",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Carport_floor___polished_concrete.Carport_floor___polished_concrete"
+    ],
+    "materials": [
+     "MI_Concrete_Polished"
+    ],
+    "bounds_cm": [
+     [
+      127.0,
+      -647.72,
+      -0.0
+     ],
+     [
+      767.08,
+      0.0,
+      0.762
      ]
     ],
     "drift_cm": 0.0
@@ -747,12 +771,12 @@
     "bounds_cm": [
      [
       0.0,
-      -1597.762,
+      -1597.76,
       0.0
      ],
      [
       767.08,
-      0.0,
+      -594.36,
       0.762
      ]
     ],
@@ -975,6 +999,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Storage closet floor | polished concrete",
+    "actor_label": "Storage_closet_floor___polished_concrete",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Storage_closet_floor___polished_concrete.Storage_closet_floor___polished_concrete"
+    ],
+    "materials": [
+     "MI_Concrete_Polished"
+    ],
+    "bounds_cm": [
+     [
+      462.08,
+      -754.48,
+      -0.0
+     ],
+     [
+      678.08,
+      -647.72,
+      0.762
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Tile base | family room and dining divider",
     "actor_label": "Tile_base___family_room_and_dining_divider",
     "level": "/Game/House/Maps/L_House_01_GF_Shell",
@@ -993,6 +1041,54 @@
      [
       751.8,
       -1163.3,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | ground-floor hall",
+    "actor_label": "Tile_base___ground-floor_hall",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___ground-floor_hall.Tile_base___ground-floor_hall"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      355.6,
+      -764.64,
+      0.762
+     ],
+     [
+      451.92,
+      -624.84,
+      8.382
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | half bath",
+    "actor_label": "Tile_base___half_bath",
+    "level": "/Game/House/Maps/L_House_01_GF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/01_GF_Shell/Tile_base___half_bath.Tile_base___half_bath"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      203.0,
+      -762.0,
+      0.762
+     ],
+     [
+      340.36,
+      -624.84,
       8.382
      ]
     ],
@@ -1140,6 +1236,246 @@
       127.0,
       -426.7,
       292.1
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | bedroom 1",
+    "actor_label": "Tile_base___bedroom_1",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___bedroom_1.Tile_base___bedroom_1"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      355.6,
+      -1567.28,
+      259.842
+     ],
+     [
+      751.84,
+      -1201.52,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | bedroom 2",
+    "actor_label": "Tile_base___bedroom_2",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___bedroom_2.Tile_base___bedroom_2"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -1567.28,
+      259.842
+     ],
+     [
+      340.36,
+      -1201.52,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | bedroom 3",
+    "actor_label": "Tile_base___bedroom_3",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___bedroom_3.Tile_base___bedroom_3"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -1005.84,
+      259.842
+     ],
+     [
+      340.36,
+      -609.6,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | closets",
+    "actor_label": "Tile_base___closets",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___closets.Tile_base___closets"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      198.12,
+      -1255.27,
+      259.842
+     ],
+     [
+      751.84,
+      -1016.0,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | laundry",
+    "actor_label": "Tile_base___laundry",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___laundry.Tile_base___laundry"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      457.2,
+      -1191.36,
+      259.842
+     ],
+     [
+      751.84,
+      -1038.76,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | master bath",
+    "actor_label": "Tile_base___master_bath",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___master_bath.Tile_base___master_bath"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      142.24,
+      -462.28,
+      259.842
+     ],
+     [
+      304.8,
+      -121.92,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | master bedroom",
+    "actor_label": "Tile_base___master_bedroom",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___master_bedroom.Tile_base___master_bedroom"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      314.96,
+      -469.78,
+      259.842
+     ],
+     [
+      751.84,
+      -76.2,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | shared bath",
+    "actor_label": "Tile_base___shared_bath",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___shared_bath.Tile_base___shared_bath"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      457.2,
+      -1028.6,
+      259.842
+     ],
+     [
+      670.32,
+      -876.2,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | upstairs hall",
+    "actor_label": "Tile_base___upstairs_hall",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___upstairs_hall.Tile_base___upstairs_hall"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      340.36,
+      -1191.36,
+      259.842
+     ],
+     [
+      447.04,
+      -477.52,
+      267.462
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | walk-in closets",
+    "actor_label": "Tile_base___walk-in_closets",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Tile_base___walk-in_closets.Tile_base___walk-in_closets"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -1191.36,
+      259.842
+     ],
+     [
+      751.84,
+      -477.52,
+      267.462
      ]
     ],
     "drift_cm": 0.0
@@ -2253,30 +2589,6 @@
     "drift_cm": 0.0
    },
    {
-    "name": "White frame left return",
-    "actor_label": "White_frame_left_return",
-    "level": "/Game/House/Maps/L_House_03_Roof",
-    "static_meshes": [
-     "/Game/House/Architecture/03_Roof/White_frame_left_return.White_frame_left_return"
-    ],
-    "materials": [
-     "MI_Plaster_WarmWhite"
-    ],
-    "bounds_cm": [
-     [
-      142.24,
-      -76.2,
-      292.608
-     ],
-     [
-      152.4,
-      -50.292,
-      502.92
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
     "name": "White frame lower fascia",
     "actor_label": "White_frame_lower_fascia",
     "level": "/Game/House/Maps/L_House_03_Roof",
@@ -2288,14 +2600,14 @@
     ],
     "bounds_cm": [
      [
-      127.0,
+      314.96,
       -76.2,
       259.08
      ],
      [
       751.84,
-      -50.292,
-      292.608
+      -50.29,
+      292.61
      ]
     ],
     "drift_cm": 0.0
@@ -5907,6 +6219,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Under-stair closet left | wall above",
+    "actor_label": "Under-stair_closet_left___wall_above",
+    "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+    "static_meshes": [
+     "/Game/House/Architecture/06_GF_Partitions/Under-stair_closet_left___wall_above.Under-stair_closet_left___wall_above"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      451.92,
+      -754.48,
+      207.26
+     ],
+     [
+      462.08,
+      -609.6,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Under-stair closet rear | wall",
     "actor_label": "Under-stair_closet_rear___wall",
     "level": "/Game/House/Maps/L_House_06_GF_Partitions",
@@ -7672,12 +8008,12 @@
     ],
     "bounds_cm": [
      [
-      228.763,
+      238.963,
       -296.204,
       261.823
      ],
      [
-      291.857,
+      302.057,
       -293.156,
       495.097
      ]
@@ -7696,12 +8032,12 @@
     ],
     "bounds_cm": [
      [
-      232.706,
+      242.906,
       -298.49,
       350.52
      ],
      [
-      234.534,
+      244.734,
       -290.87,
       371.856
      ]
@@ -7720,12 +8056,12 @@
     ],
     "bounds_cm": [
      [
-      226.02,
+      236.22,
       -296.814,
       259.08
      ],
      [
-      228.763,
+      238.963,
       -292.546,
       497.84
      ]
@@ -7744,12 +8080,12 @@
     ],
     "bounds_cm": [
      [
-      291.857,
+      302.057,
       -296.814,
       259.08
      ],
      [
-      294.6,
+      304.8,
       -292.546,
       497.84
      ]
@@ -7768,12 +8104,12 @@
     ],
     "bounds_cm": [
      [
-      226.02,
+      236.22,
       -296.814,
       259.08
      ],
      [
-      294.6,
+      304.8,
       -292.546,
       261.823
      ]
@@ -7792,12 +8128,12 @@
     ],
     "bounds_cm": [
      [
-      226.02,
+      236.22,
       -296.814,
       495.097
      ],
      [
-      294.6,
+      304.8,
       -292.546,
       502.92
      ]
@@ -8453,78 +8789,6 @@
     "drift_cm": 0.0001
    },
    {
-    "name": "Master WC privacy wall | wall",
-    "actor_label": "Master_WC_privacy_wall___wall",
-    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
-    "static_meshes": [
-     "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall.Master_WC_privacy_wall___wall"
-    ],
-    "materials": [
-     "MI_Plaster_WarmWhite"
-    ],
-    "bounds_cm": [
-     [
-      294.64,
-      -381.0,
-      259.08
-     ],
-     [
-      304.8,
-      -299.72,
-      502.92
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Master WC privacy wall | wall.001",
-    "actor_label": "Master_WC_privacy_wall___wall_001",
-    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
-    "static_meshes": [
-     "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall_001.Master_WC_privacy_wall___wall_001"
-    ],
-    "materials": [
-     "MI_Plaster_WarmWhite"
-    ],
-    "bounds_cm": [
-     [
-      294.64,
-      -231.14,
-      259.08
-     ],
-     [
-      304.8,
-      -121.92,
-      502.92
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Master bathroom WC wall | jamb return",
-    "actor_label": "Master_bathroom_WC_wall___jamb_return",
-    "level": "/Game/House/Maps/L_House_07_UF_Partitions",
-    "static_meshes": [
-     "/Game/House/Architecture/07_UF_Partitions/Master_bathroom_WC_wall___jamb_return.Master_bathroom_WC_wall___jamb_return"
-    ],
-    "materials": [
-     "MI_Plaster_WarmWhite"
-    ],
-    "bounds_cm": [
-     [
-      294.6,
-      -299.72,
-      259.08
-     ],
-     [
-      304.8,
-      -289.56,
-      502.92
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
     "name": "Master bathroom WC wall | wall",
     "actor_label": "Master_bathroom_WC_wall___wall",
     "level": "/Game/House/Maps/L_House_07_UF_Partitions",
@@ -8541,7 +8805,7 @@
       259.08
      ],
      [
-      226.0,
+      236.22,
       -289.56,
       502.92
      ]
@@ -9254,7 +9518,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_10.Stair_upper_flight_tread_10"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9278,7 +9543,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_11.Stair_upper_flight_tread_11"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9302,7 +9568,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_12.Stair_upper_flight_tread_12"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9326,7 +9593,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_13.Stair_upper_flight_tread_13"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9350,7 +9618,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_14.Stair_upper_flight_tread_14"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9374,7 +9643,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_15.Stair_upper_flight_tread_15"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9398,7 +9668,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_8.Stair_upper_flight_tread_8"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9422,7 +9693,8 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_9.Stair_upper_flight_tread_9"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -9437,9 +9709,249 @@
      ]
     ],
     "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | stair",
+    "actor_label": "Tile_base___stair",
+    "level": "/Game/House/Maps/L_House_08_Stairs",
+    "static_meshes": [
+     "/Game/House/Architecture/08_Stairs/Tile_base___stair.Tile_base___stair"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      447.04,
+      -863.6,
+      17.272
+     ],
+     [
+      750.64,
+      -655.32,
+      249.428
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Tile base | stair landing",
+    "actor_label": "Tile_base___stair_landing",
+    "level": "/Game/House/Maps/L_House_08_Stairs",
+    "static_meshes": [
+     "/Game/House/Architecture/08_Stairs/Tile_base___stair_landing.Tile_base___stair_landing"
+    ],
+    "materials": [
+     "MI_FloorTile_Ceramic"
+    ],
+    "bounds_cm": [
+     [
+      642.62,
+      -863.6,
+      120.904
+     ],
+     [
+      751.84,
+      -655.32,
+      128.524
+     ]
+    ],
+    "drift_cm": 0.0
    }
   ],
   "09": [
+   {
+    "name": "Closet hanger rod | bedroom 1 closet",
+    "actor_label": "Closet_hanger_rod___bedroom_1_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_hanger_rod___bedroom_1_closet.Closet_hanger_rod___bedroom_1_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      447.04,
+      -1227.92,
+      438.722
+     ],
+     [
+      751.84,
+      -1225.92,
+      440.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet hanger rod | bedroom 2 walk-in closet",
+    "actor_label": "Closet_hanger_rod___bedroom_2_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_hanger_rod___bedroom_2_walk-in_closet.Closet_hanger_rod___bedroom_2_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      39.64,
+      -1191.36,
+      438.722
+     ],
+     [
+      187.96,
+      -1040.4,
+      440.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet hanger rod | bedroom 3 walk-in closet",
+    "actor_label": "Closet_hanger_rod___bedroom_3_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_hanger_rod___bedroom_3_walk-in_closet.Closet_hanger_rod___bedroom_3_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      166.64,
+      -645.16,
+      438.722
+     ],
+     [
+      340.36,
+      -501.92,
+      440.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet hanger rod | master walk-in closet",
+    "actor_label": "Closet_hanger_rod___master_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_hanger_rod___master_walk-in_closet.Closet_hanger_rod___master_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      457.2,
+      -613.04,
+      438.722
+     ],
+     [
+      727.44,
+      -485.02,
+      440.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet shelf | bedroom 1 closet",
+    "actor_label": "Closet_shelf___bedroom_1_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_shelf___bedroom_1_closet.Closet_shelf___bedroom_1_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      447.04,
+      -1232.0,
+      440.722
+     ],
+     [
+      751.84,
+      -1201.52,
+      442.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet shelf | bedroom 2 walk-in closet",
+    "actor_label": "Closet_shelf___bedroom_2_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_shelf___bedroom_2_walk-in_closet.Closet_shelf___bedroom_2_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -1191.36,
+      440.722
+     ],
+     [
+      187.96,
+      -1016.0,
+      442.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet shelf | bedroom 3 walk-in closet",
+    "actor_label": "Closet_shelf___bedroom_3_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_shelf___bedroom_3_walk-in_closet.Closet_shelf___bedroom_3_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      142.24,
+      -645.16,
+      440.722
+     ],
+     [
+      340.36,
+      -477.52,
+      442.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Closet shelf | master walk-in closet",
+    "actor_label": "Closet_shelf___master_walk-in_closet",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Closet_shelf___master_walk-in_closet.Closet_shelf___master_walk-in_closet"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      457.2,
+      -637.44,
+      440.722
+     ],
+     [
+      751.84,
+      -485.02,
+      442.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
    {
     "name": "Dryer",
     "actor_label": "Dryer",
@@ -9502,12 +10014,12 @@
      [
       279.197,
       -676.148,
-      60.35
+      76.2
      ],
      [
       330.403,
       -624.332,
-      76.2
+      92.05
      ]
     ],
     "drift_cm": 0.0
@@ -9526,36 +10038,12 @@
      [
       303.733,
       -644.143,
-      76.2
+      92.05
      ],
      [
       305.867,
       -625.959,
-      97.644
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "GF powder lavatory v2 | waste trap",
-    "actor_label": "GF_powder_lavatory_v2___waste_trap",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/GF_powder_lavatory_v2___waste_trap.GF_powder_lavatory_v2___waste_trap"
-    ],
-    "materials": [
-     "MI_Metal_Chrome"
-    ],
-    "bounds_cm": [
-     [
-      303.428,
-      -651.545,
-      42.892
-     ],
-     [
-      306.172,
-      -627.888,
-      65.532
+      113.494
      ]
     ],
     "drift_cm": 0.0
@@ -9724,6 +10212,78 @@
       246.278,
       -660.502,
       24.536
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF powder vanity",
+    "actor_label": "GF_powder_vanity",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/GF_powder_vanity.GF_powder_vanity"
+    ],
+    "materials": [
+     "MI_Wood_PaleOak"
+    ],
+    "bounds_cm": [
+     [
+      270.51,
+      -678.18,
+      28.067
+     ],
+     [
+      340.36,
+      -624.84,
+      74.68
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF powder vanity | handles",
+    "actor_label": "GF_powder_vanity___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/GF_powder_vanity___handles.GF_powder_vanity___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      299.035,
+      -681.38,
+      48.554
+     ],
+     [
+      311.835,
+      -678.18,
+      70.53
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF powder vanity | top",
+    "actor_label": "GF_powder_vanity___top",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/GF_powder_vanity___top.GF_powder_vanity___top"
+    ],
+    "materials": [
+     "MI_Worktop_Stone"
+    ],
+    "bounds_cm": [
+     [
+      270.51,
+      -678.18,
+      74.68
+     ],
+     [
+      340.36,
+      -624.84,
+      76.2
      ]
     ],
     "drift_cm": 0.0
@@ -10553,42 +11113,18 @@
      "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___base.Laundry_utility_sink_v2___base"
     ],
     "materials": [
-     "MI_Wood_PaleOak"
+     "MI_Metal_Chrome"
     ],
     "bounds_cm": [
      [
-      459.638,
-      -1103.681,
-      259.08
+      471.35,
+      -1093.16,
+      259.842
      ],
      [
-      547.726,
-      -1039.368,
-      333.756
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Laundry utility sink v2 | rim",
-    "actor_label": "Laundry_utility_sink_v2___rim",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___rim.Laundry_utility_sink_v2___rim"
-    ],
-    "materials": [
-     "MI_Worktop_Stone"
-    ],
-    "bounds_cm": [
-     [
-      459.638,
-      -1103.681,
-      333.756
-     ],
-     [
-      547.726,
-      -1039.368,
-      335.28
+      519.25,
+      -1039.26,
+      311.872
      ]
     ],
     "drift_cm": 0.0
@@ -10607,12 +11143,12 @@
      [
       494.233,
       -1064.767,
-      335.28
+      346.202
      ],
      [
       496.367,
       -1044.449,
-      366.477
+      377.399
      ]
     ],
     "drift_cm": 0.0
@@ -10629,14 +11165,14 @@
     ],
     "bounds_cm": [
      [
-      470.306,
-      -1097.585,
-      335.28
+      470.85,
+      -1093.66,
+      311.872
      ],
      [
-      520.294,
-      -1051.255,
-      348.996
+      519.75,
+      -1038.76,
+      346.202
      ]
     ],
     "drift_cm": 0.0
@@ -10649,7 +11185,7 @@
      "/Game/House/Fixtures/09_Fixtures/Laundry_wire_shelf.Laundry_wire_shelf"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_WireShelving"
     ],
     "bounds_cm": [
      [
@@ -10661,6 +11197,78 @@
       751.8,
       -1038.8,
       413.48
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Laundry wire shelf | brackets",
+    "actor_label": "Laundry_wire_shelf___brackets",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Laundry_wire_shelf___brackets.Laundry_wire_shelf___brackets"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      486.6,
+      -1066.8,
+      391.48
+     ],
+     [
+      722.4,
+      -1038.76,
+      411.48
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Linen closet shelves",
+    "actor_label": "Linen_closet_shelves",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Linen_closet_shelves.Linen_closet_shelves"
+    ],
+    "materials": [
+     "MI_Metal_WireShelving"
+    ],
+    "bounds_cm": [
+     [
+      198.12,
+      -1191.36,
+      303.562
+     ],
+     [
+      246.32,
+      -1016.0,
+      442.722
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Master shower drain",
+    "actor_label": "Master_shower_drain",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Master_shower_drain.Master_shower_drain"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      143.24,
+      -116.84,
+      262.13
+     ],
+     [
+      149.24,
+      -46.72,
+      262.28
      ]
     ],
     "drift_cm": 0.0
@@ -10690,6 +11298,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Master shower head",
+    "actor_label": "Master_shower_head",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Master_shower_head.Master_shower_head"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      143.24,
+      -93.82,
+      441.96
+     ],
+     [
+      173.24,
+      -73.82,
+      445.46
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Master shower screen",
     "actor_label": "Master_shower_screen",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -10701,14 +11333,62 @@
     ],
     "bounds_cm": [
      [
-      145.762,
-      -122.767,
+      142.24,
+      -122.77,
       259.08
      ],
      [
-      303.242,
-      -121.073,
+      218.44,
+      -121.07,
       441.96
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Master shower valve",
+    "actor_label": "Master_shower_valve",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Master_shower_valve.Master_shower_valve"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      143.24,
+      -93.32,
+      373.762
+     ],
+     [
+      146.44,
+      -75.82,
+      389.762
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Master shower wall tile",
+    "actor_label": "Master_shower_wall_tile",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Master_shower_wall_tile.Master_shower_wall_tile"
+    ],
+    "materials": [
+     "MI_Tile_BathWall"
+    ],
+    "bounds_cm": [
+     [
+      142.24,
+      -289.56,
+      259.842
+     ],
+     [
+      304.8,
+      -45.72,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -10991,12 +11671,36 @@
      [
       142.24,
       -462.28,
-      259.08
+      287.782
      ],
      [
       198.08,
       -299.72,
-      333.756
+      333.76
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Primary vanity v2 | handles",
+    "actor_label": "Primary_vanity_v2___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Primary_vanity_v2___handles.Primary_vanity_v2___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      198.08,
+      -428.04,
+      310.219
+     ],
+     [
+      201.28,
+      -333.96,
+      325.064
      ]
     ],
     "drift_cm": 0.0
@@ -11074,6 +11778,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Shared shower drain",
+    "actor_label": "Shared_shower_drain",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Shared_shower_drain.Shared_shower_drain"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      676.49,
+      -1027.6,
+      262.13
+     ],
+     [
+      750.84,
+      -1021.6,
+      262.28
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Shared shower floor",
     "actor_label": "Shared_shower_floor",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -11098,6 +11826,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Shared shower head",
+    "actor_label": "Shared_shower_head",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Shared_shower_head.Shared_shower_head"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      703.74,
+      -1027.6,
+      441.96
+     ],
+     [
+      723.74,
+      -997.6,
+      445.46
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Shared shower screen",
     "actor_label": "Shared_shower_screen",
     "level": "/Game/House/Maps/L_House_09_Fixtures",
@@ -11109,14 +11861,62 @@
     ],
     "bounds_cm": [
      [
-      674.793,
-      -1025.754,
+      674.79,
+      -1028.6,
       259.08
      ],
      [
-      676.487,
-      -878.434,
+      676.49,
+      -952.4,
       441.96
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Shared shower valve",
+    "actor_label": "Shared_shower_valve",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Shared_shower_valve.Shared_shower_valve"
+    ],
+    "materials": [
+     "MI_Metal_Chrome"
+    ],
+    "bounds_cm": [
+     [
+      705.74,
+      -1027.6,
+      373.762
+     ],
+     [
+      723.24,
+      -1024.4,
+      389.762
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Shared shower wall tile",
+    "actor_label": "Shared_shower_wall_tile",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/Shared_shower_wall_tile.Shared_shower_wall_tile"
+    ],
+    "materials": [
+     "MI_Tile_BathWall"
+    ],
+    "bounds_cm": [
+     [
+      589.28,
+      -1028.6,
+      259.842
+     ],
+     [
+      751.84,
+      -876.2,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -11350,13 +12150,37 @@
     "bounds_cm": [
      [
       457.2,
-      -1028.609,
-      259.08
+      -1028.61,
+      282.702
      ],
      [
       579.12,
-      -967.649,
-      333.756
+      -967.65,
+      333.76
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF shared vanity v2 | handles",
+    "actor_label": "UF_shared_vanity_v2___handles",
+    "level": "/Game/House/Maps/L_House_09_Fixtures",
+    "static_meshes": [
+     "/Game/House/Fixtures/09_Fixtures/UF_shared_vanity_v2___handles.UF_shared_vanity_v2___handles"
+    ],
+    "materials": [
+     "MI_Metal_CabinetHardware"
+    ],
+    "bounds_cm": [
+     [
+      481.28,
+      -967.65,
+      309.208
+     ],
+     [
+      555.04,
+      -964.45,
+      324.559
      ]
     ],
     "drift_cm": 0.0
@@ -11405,294 +12229,6 @@
       579.12,
       -967.649,
       335.28
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf",
-    "actor_label": "Wardrobe_shelf",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf.Wardrobe_shelf"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      462.415,
-      -1249.274,
-      274.32
-     ],
-     [
-      745.202,
-      -1232.34,
-      276.454
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.001",
-    "actor_label": "Wardrobe_shelf_001",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_001.Wardrobe_shelf_001"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      462.415,
-      -1249.274,
-      441.96
-     ],
-     [
-      745.202,
-      -1232.34,
-      444.094
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.002",
-    "actor_label": "Wardrobe_shelf_002",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_002.Wardrobe_shelf_002"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      462.415,
-      -1249.274,
-      472.44
-     ],
-     [
-      745.202,
-      -1232.34,
-      474.574
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.003",
-    "actor_label": "Wardrobe_shelf_003",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_003.Wardrobe_shelf_003"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      18.762,
-      -1046.074,
-      274.32
-     ],
-     [
-      183.015,
-      -1024.06,
-      276.454
-     ]
-    ],
-    "drift_cm": 0.0001
-   },
-   {
-    "name": "Wardrobe shelf.004",
-    "actor_label": "Wardrobe_shelf_004",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_004.Wardrobe_shelf_004"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      18.762,
-      -1046.074,
-      441.96
-     ],
-     [
-      183.015,
-      -1024.06,
-      444.094
-     ]
-    ],
-    "drift_cm": 0.0001
-   },
-   {
-    "name": "Wardrobe shelf.005",
-    "actor_label": "Wardrobe_shelf_005",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_005.Wardrobe_shelf_005"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      18.762,
-      -1046.074,
-      472.44
-     ],
-     [
-      183.015,
-      -1024.06,
-      474.574
-     ]
-    ],
-    "drift_cm": 0.0001
-   },
-   {
-    "name": "Wardrobe shelf.006",
-    "actor_label": "Wardrobe_shelf_006",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_006.Wardrobe_shelf_006"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      150.842,
-      -643.06,
-      274.32
-     ],
-     [
-      250.749,
-      -626.127,
-      276.454
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.007",
-    "actor_label": "Wardrobe_shelf_007",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_007.Wardrobe_shelf_007"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      150.842,
-      -643.06,
-      441.96
-     ],
-     [
-      250.749,
-      -626.127,
-      444.094
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.008",
-    "actor_label": "Wardrobe_shelf_008",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_008.Wardrobe_shelf_008"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      150.842,
-      -643.06,
-      472.44
-     ],
-     [
-      250.749,
-      -626.127,
-      474.574
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.009",
-    "actor_label": "Wardrobe_shelf_009",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_009.Wardrobe_shelf_009"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      464.109,
-      -626.127,
-      274.32
-     ],
-     [
-      745.202,
-      -609.194,
-      276.454
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.010",
-    "actor_label": "Wardrobe_shelf_010",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_010.Wardrobe_shelf_010"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      464.109,
-      -626.127,
-      441.96
-     ],
-     [
-      745.202,
-      -609.194,
-      444.094
-     ]
-    ],
-    "drift_cm": 0.0
-   },
-   {
-    "name": "Wardrobe shelf.011",
-    "actor_label": "Wardrobe_shelf_011",
-    "level": "/Game/House/Maps/L_House_09_Fixtures",
-    "static_meshes": [
-     "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_011.Wardrobe_shelf_011"
-    ],
-    "materials": [
-     "MI_Wood_PaleOak"
-    ],
-    "bounds_cm": [
-     [
-      464.109,
-      -626.127,
-      472.44
-     ],
-     [
-      745.202,
-      -609.194,
-      474.574
      ]
     ],
     "drift_cm": 0.0
@@ -13180,16 +13716,16 @@
     "bounds_cm": [
      [
       737.0,
-      -1028.598,
+      -1027.598,
       283.08
      ],
      [
       749.0,
-      -1027.798,
+      -1026.798,
       295.08
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "P1-014 | cleanout flush with wall, 2 in | Walk-in closet (13), bedroom 3",
@@ -15077,12 +15613,12 @@
     ],
     "bounds_cm": [
      [
-      293.44,
+      303.6,
       -369.9,
       375.23
      ],
      [
-      294.64,
+      304.8,
       -362.9,
       386.73
      ]
@@ -15861,6 +16397,6 @@
    }
   ]
  },
- "level_actor_count": 715,
- "mesh_actor_count": 682
+ "level_actor_count": 737,
+ "mesh_actor_count": 704
 }

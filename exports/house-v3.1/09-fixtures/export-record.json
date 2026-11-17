@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-12T18:44:59+00:00",
+  "exported_at_utc": "2026-11-13T15:20:50+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "2e81783c90728d245cacdf5c5a52ca56b26dec9843ff96358545103737edf018",
+  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 99
+      "actual": 108
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -68,7 +68,6 @@
       "passed": true,
       "actual": [
         "GF powder lavatory v2 | faucet",
-        "GF powder lavatory v2 | waste trap",
         "Kitchen sink v2 | faucet",
         "Laundry utility sink v2 | tap",
         "Primary bidet v2 | tap",
@@ -91,8 +90,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 99,
-      "expected": 99
+      "actual": 108,
+      "expected": 108
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -116,11 +115,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 95,
+        "compared": 104,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 95,
+        "compared": 104,
         "over_tolerance_m": {}
       }
     },
@@ -132,6 +131,222 @@
   ],
   "skipped_hidden": [],
   "objects": [
+    {
+      "name": "Closet hanger rod | bedroom 1 closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet hanger rod | bedroom 1 closet",
+      "bounds_m": [
+        [
+          4.4704,
+          12.2592,
+          4.38722
+        ],
+        [
+          7.5184,
+          12.2792,
+          4.40722
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "0ecd71db1b7d839fe0852d4181c7175da4412729774b80bbaada20c9dd234bba"
+      }
+    },
+    {
+      "name": "Closet hanger rod | bedroom 2 walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet hanger rod | bedroom 2 walk-in closet",
+      "bounds_m": [
+        [
+          0.3964,
+          10.404,
+          4.38722
+        ],
+        [
+          1.8796,
+          11.9136,
+          4.40722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "8645ff36976d8b848a273791e009ab8ef06ee9de8ca78a66464a14554d43a9ad"
+      }
+    },
+    {
+      "name": "Closet hanger rod | bedroom 3 walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet hanger rod | bedroom 3 walk-in closet",
+      "bounds_m": [
+        [
+          1.6664,
+          5.0192,
+          4.38722
+        ],
+        [
+          3.4036,
+          6.4516,
+          4.40722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "fb5d9d0f760b7b4a1de7f42cf9796511b474016db303cb45513157df6a056495"
+      }
+    },
+    {
+      "name": "Closet hanger rod | master walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet hanger rod | master walk-in closet",
+      "bounds_m": [
+        [
+          4.572,
+          4.8502,
+          4.38722
+        ],
+        [
+          7.2744,
+          6.1304,
+          4.40722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "11f08b04330e28be65991d5326626f60f136b3aac82c6770e19f744fa09ef3af"
+      }
+    },
+    {
+      "name": "Closet shelf | bedroom 1 closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet shelf | bedroom 1 closet",
+      "bounds_m": [
+        [
+          4.4704,
+          12.0152,
+          4.40722
+        ],
+        [
+          7.5184,
+          12.32,
+          4.42722
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5e14cca7f7d65ee40321278e55f637ba2a6b8bb0315000fcdb4d5f340b3040fd"
+      }
+    },
+    {
+      "name": "Closet shelf | bedroom 2 walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet shelf | bedroom 2 walk-in closet",
+      "bounds_m": [
+        [
+          0.1524,
+          10.16,
+          4.40722
+        ],
+        [
+          1.8796,
+          11.9136,
+          4.42722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "53cfae4d8ef1cda7efeaad2fabb5cca88ae8e41e4bd19c4c2c129178589ebd1c"
+      }
+    },
+    {
+      "name": "Closet shelf | bedroom 3 walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet shelf | bedroom 3 walk-in closet",
+      "bounds_m": [
+        [
+          1.4224,
+          4.7752,
+          4.40722
+        ],
+        [
+          3.4036,
+          6.4516,
+          4.42722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "122880f188c65037f687c4fa92b678d98ad0231bb17600099f04547f79e9943f"
+      }
+    },
+    {
+      "name": "Closet shelf | master walk-in closet",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Closet shelf | master walk-in closet",
+      "bounds_m": [
+        [
+          4.572,
+          4.8502,
+          4.40722
+        ],
+        [
+          7.5184,
+          6.3744,
+          4.42722
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "058d9369142746825515d54cdfd19b448afab52b3d5dd1ee93c21814e72cd4ee"
+      }
+    },
     {
       "name": "Dryer",
       "type": "MESH",
@@ -199,18 +414,18 @@
         [
           2.791968,
           6.24332,
-          0.603504
+          0.762004
         ],
         [
           3.304032,
           6.76148,
-          0.762
+          0.9205
         ]
       ],
       "geometry": {
         "vertices": 192,
         "faces": 146,
-        "sha256": "228e10b4e2280c4f2d0f9112c137bc0ba750724c5a900c70d5e7355adde88807"
+        "sha256": "681d9f9a2cdf23993ebc92427d615bc6e65f95fcf1d61bbb9440791ce8fdfec7"
       }
     },
     {
@@ -226,45 +441,18 @@
         [
           3.037332,
           6.25959,
-          0.762
+          0.9205
         ],
         [
           3.058668,
           6.441426,
-          0.976438
+          1.134938
         ]
       ],
       "geometry": {
         "vertices": 40,
         "faces": 30,
-        "sha256": "48b41b53ad660604be701b4172b7dd86169d51aa3127a73c01dab0cc2a65ad7b"
-      }
-    },
-    {
-      "name": "GF powder lavatory v2 | waste trap",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": true,
-      "materials": [
-        "Fixture | Chrome"
-      ],
-      "mesh": "GF powder lavatory v2 | waste trap",
-      "bounds_m": [
-        [
-          3.034284,
-          6.27888,
-          0.428915
-        ],
-        [
-          3.061716,
-          6.515445,
-          0.65532
-        ]
-      ],
-      "geometry": {
-        "vertices": 30,
-        "faces": 20,
-        "sha256": "fb113c9a56848aa25c5fb64e380428f9f0ece21a98ca87c1a01ad3666b663f9a"
+        "sha256": "fe88f354a520e1b3d09cf833e903d61074b7011733e43313c3ac6480333302ed"
       }
     },
     {
@@ -461,6 +649,87 @@
         "vertices": 96,
         "faces": 50,
         "sha256": "496fb91deaa1859e22e486a1607bc4358df9687267cc469e1d80fc5e2df1b429"
+      }
+    },
+    {
+      "name": "GF powder vanity",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Interior pale oak"
+      ],
+      "mesh": "GF powder vanity",
+      "bounds_m": [
+        [
+          2.7051,
+          6.2484,
+          0.28067
+        ],
+        [
+          3.4036,
+          6.7818,
+          0.7468
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "69e250244fbae5bd9956aaabb41e5cfc97bc96face08b43a049cbf7b398106a3"
+      }
+    },
+    {
+      "name": "GF powder vanity | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "GF powder vanity | handles",
+      "bounds_m": [
+        [
+          2.99035,
+          6.7818,
+          0.485541
+        ],
+        [
+          3.11835,
+          6.8138,
+          0.7053
+        ]
+      ],
+      "geometry": {
+        "vertices": 48,
+        "faces": 36,
+        "sha256": "0d9ea0aab59bd9b5c9f3871f541f234b8be3a9b446f400cb45c4f342ff6df053"
+      }
+    },
+    {
+      "name": "GF powder vanity | top",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Pale stone worktop"
+      ],
+      "mesh": "GF powder vanity | top",
+      "bounds_m": [
+        [
+          2.7051,
+          6.2484,
+          0.7468
+        ],
+        [
+          3.4036,
+          6.7818,
+          0.762
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "668200e78cad03f6cc8502c0900485cd176ce5c05465bff2130a275a9a51db8c"
       }
     },
     {
@@ -1388,52 +1657,25 @@
       "parent": null,
       "converted_from_curve": false,
       "materials": [
-        "Interior pale oak"
+        "Fixture | Chrome"
       ],
       "mesh": "Laundry utility sink v2 | base",
       "bounds_m": [
         [
-          4.596384,
-          10.39368,
-          2.5908
+          4.7135,
+          10.3926,
+          2.59842
         ],
         [
-          5.477256,
-          11.036808,
-          3.33756
+          5.1925,
+          10.9316,
+          3.11872
         ]
       ],
       "geometry": {
-        "vertices": 96,
-        "faces": 98,
-        "sha256": "bc1f33a2833ba58119b355b09f00451a77567c30b0c999526e36a6ae5cf55d16"
-      }
-    },
-    {
-      "name": "Laundry utility sink v2 | rim",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Pale stone worktop"
-      ],
-      "mesh": "Laundry utility sink v2 | rim",
-      "bounds_m": [
-        [
-          4.596384,
-          10.39368,
-          3.33756
-        ],
-        [
-          5.477256,
-          11.036808,
-          3.3528
-        ]
-      ],
-      "geometry": {
-        "vertices": 96,
-        "faces": 98,
-        "sha256": "fd7635ea58ef0f06f7f6526b637661a0169fecd7a0e29350e67d700b03fa2128"
+        "vertices": 384,
+        "faces": 392,
+        "sha256": "8ec8d2bef208a700636f3bbce280004ef01b31d95b40d19a43ac9d05f557f220"
       }
     },
     {
@@ -1449,18 +1691,18 @@
         [
           4.942332,
           10.444493,
-          3.3528
+          3.46202
         ],
         [
           4.963668,
           10.647667,
-          3.664774
+          3.773994
         ]
       ],
       "geometry": {
         "vertices": 40,
         "faces": 30,
-        "sha256": "7d1f7fb06ca14c4a3f2427bd505446a86f9699b7550ddd3b7e20d5b43f29f544"
+        "sha256": "6ec31855c44f50f041eccf067d16374e6630f25c96ff061fd018c76d775a0d38"
       }
     },
     {
@@ -1474,20 +1716,20 @@
       "mesh": "Laundry utility sink v2 | tub",
       "bounds_m": [
         [
-          4.703064,
-          10.512552,
-          3.3528
+          4.7085,
+          10.3876,
+          3.11872
         ],
         [
-          5.202936,
-          10.975847,
-          3.48996
+          5.1975,
+          10.9366,
+          3.46202
         ]
       ],
       "geometry": {
-        "vertices": 128,
-        "faces": 98,
-        "sha256": "adcf285c73d2a0185b895531abf31ff32752cfe11c3b4ce50430df97f9077c07"
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "d2ed7dae741562392d415f146ee816b104ea95934e51a617eca5d86fe3f1ca60"
       }
     },
     {
@@ -1496,7 +1738,7 @@
       "parent": null,
       "converted_from_curve": false,
       "materials": [
-        "Fixture | Chrome"
+        "Wire shelving"
       ],
       "mesh": "Laundry wire shelf",
       "bounds_m": [
@@ -1515,6 +1757,87 @@
         "vertices": 8,
         "faces": 6,
         "sha256": "447f17d6eba25e9c802e08666138a36a9337937bd766cbe398ed6237f3a8a0e9"
+      }
+    },
+    {
+      "name": "Laundry wire shelf | brackets",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Laundry wire shelf | brackets",
+      "bounds_m": [
+        [
+          4.866,
+          10.3876,
+          3.9148
+        ],
+        [
+          7.224,
+          10.668,
+          4.1148
+        ]
+      ],
+      "geometry": {
+        "vertices": 64,
+        "faces": 48,
+        "sha256": "afd94be8be77b5b35d1c364f355c2695b6bf94c6f1393c7e5b77a87f764fae54"
+      }
+    },
+    {
+      "name": "Linen closet shelves",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Wire shelving"
+      ],
+      "mesh": "Linen closet shelves",
+      "bounds_m": [
+        [
+          1.9812,
+          10.16,
+          3.03562
+        ],
+        [
+          2.4632,
+          11.9136,
+          4.42722
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "cb34c1d8e2ed41948cd847f44de3719a18079605f1022a8193b35fa7905fc1af"
+      }
+    },
+    {
+      "name": "Master shower drain",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Master shower drain",
+      "bounds_m": [
+        [
+          1.4324,
+          0.4672,
+          2.6213
+        ],
+        [
+          1.4924,
+          1.1684,
+          2.6228
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d7575829739a737ba23bc7107da74ea747b86cdf8948a03ef16aa49925252ac9"
       }
     },
     {
@@ -1545,6 +1868,33 @@
       }
     },
     {
+      "name": "Master shower head",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Master shower head",
+      "bounds_m": [
+        [
+          1.4324,
+          0.7382,
+          4.4196
+        ],
+        [
+          1.7324,
+          0.9382,
+          4.4546
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "f6c7813863da985fa533f4aa21384f48e3c2ec8a9369b560ffc8470e91285524"
+      }
+    },
+    {
       "name": "Master shower screen",
       "type": "MESH",
       "parent": null,
@@ -1555,20 +1905,74 @@
       "mesh": "Master shower screen",
       "bounds_m": [
         [
-          1.457621,
-          1.210733,
+          1.4224,
+          1.2107,
           2.5908
         ],
         [
-          3.032421,
-          1.227667,
+          2.1844,
+          1.2277,
           4.4196
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "8cad0cb8bb0e6d44c0d89214a47d0b615c511e78e62f76bc2a36567a4a767231"
+        "sha256": "51c8027c7a0f1d387d9e261f5df5b01ad46b611f97f293826e5cd1770742ab1b"
+      }
+    },
+    {
+      "name": "Master shower valve",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Master shower valve",
+      "bounds_m": [
+        [
+          1.4324,
+          0.7582,
+          3.73762
+        ],
+        [
+          1.4644,
+          0.9332,
+          3.89762
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "8ecb14c6b45fdbc70122ace468f0cf1bcfe6cc80bf6d414a4dfdc1f48e2460f0"
+      }
+    },
+    {
+      "name": "Master shower wall tile",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Bathroom wall tile"
+      ],
+      "mesh": "Master shower wall tile",
+      "bounds_m": [
+        [
+          1.4224,
+          0.4572,
+          2.59842
+        ],
+        [
+          3.048,
+          2.8956,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "feaf9ea05c81fd05e5228ed47534facd0a235598bc1a959a1852fdf2f8840896"
       }
     },
     {
@@ -1895,18 +2299,45 @@
         [
           1.4224,
           2.9972,
-          2.5908
+          2.87782
         ],
         [
           1.9808,
           4.6228,
-          3.33756
+          3.3376
+        ]
+      ],
+      "geometry": {
+        "vertices": 480,
+        "faces": 490,
+        "sha256": "cdf6cf5db6577e67dcd8c4a7ca3b4f7effa39e7ce51f168d9b5ab250e56312a0"
+      }
+    },
+    {
+      "name": "Primary vanity v2 | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Primary vanity v2 | handles",
+      "bounds_m": [
+        [
+          1.9808,
+          3.3396,
+          3.102188
+        ],
+        [
+          2.0128,
+          4.2804,
+          3.250644
         ]
       ],
       "geometry": {
         "vertices": 96,
-        "faces": 98,
-        "sha256": "9c8ef8e9452de9f5182deae406cc272e7cccca7ac92973158a4042ff48e9525a"
+        "faces": 72,
+        "sha256": "6b1d491c1757d9c0f0a24c4daf71447d6a72e86f3bb0ebe015a39b3ec4275ca4"
       }
     },
     {
@@ -1991,6 +2422,33 @@
       }
     },
     {
+      "name": "Shared shower drain",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Shared shower drain",
+      "bounds_m": [
+        [
+          6.7649,
+          10.216,
+          2.6213
+        ],
+        [
+          7.5084,
+          10.276,
+          2.6228
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a01c078fb10525e974b4e85d74b577e9b049e13d56627a586febb26ec83feb89"
+      }
+    },
+    {
       "name": "Shared shower floor",
       "type": "MESH",
       "parent": null,
@@ -2018,6 +2476,33 @@
       }
     },
     {
+      "name": "Shared shower head",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Shared shower head",
+      "bounds_m": [
+        [
+          7.0374,
+          9.976,
+          4.4196
+        ],
+        [
+          7.2374,
+          10.276,
+          4.4546
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "3dfd8128d830821ca8b023e3329d88afeb75ea4231d1f8e5d54836e47034aecc"
+      }
+    },
+    {
       "name": "Shared shower screen",
       "type": "MESH",
       "parent": null,
@@ -2028,20 +2513,74 @@
       "mesh": "Shared shower screen",
       "bounds_m": [
         [
-          6.747933,
-          8.784336,
+          6.7479,
+          9.524,
           2.5908
         ],
         [
-          6.764867,
-          10.257536,
+          6.764901,
+          10.286,
           4.4196
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "874bffc3ec1fd6d6999dba66172d7b2809fbea71965daaf2a8a2a625a707cb21"
+        "sha256": "21618c3eac956676cadc9a27226bbe5d56a4d1ecfe719e218efc7834c7231556"
+      }
+    },
+    {
+      "name": "Shared shower valve",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Shared shower valve",
+      "bounds_m": [
+        [
+          7.0574,
+          10.244,
+          3.73762
+        ],
+        [
+          7.2324,
+          10.276,
+          3.89762
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "48215d8fb96576bc307a640082b59b05ab1b8c0e7388f31791e12daf38096c30"
+      }
+    },
+    {
+      "name": "Shared shower wall tile",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Bathroom wall tile"
+      ],
+      "mesh": "Shared shower wall tile",
+      "bounds_m": [
+        [
+          5.8928,
+          8.762,
+          2.59842
+        ],
+        [
+          7.5184,
+          10.286,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 40,
+        "faces": 30,
+        "sha256": "2d44cbfc6283b9d2e1322293bcf4c8fba2656e03bde07e9c16a47c9548c1e504"
       }
     },
     {
@@ -2306,19 +2845,46 @@
       "bounds_m": [
         [
           4.572,
-          9.676486,
-          2.5908
+          9.6765,
+          2.82702
         ],
         [
           5.7912,
-          10.286086,
-          3.33756
+          10.2861,
+          3.3376
+        ]
+      ],
+      "geometry": {
+        "vertices": 480,
+        "faces": 490,
+        "sha256": "8910654f78411043b37708cd0049c3a5696377ef9aea08d7c62c298e6a290f89"
+      }
+    },
+    {
+      "name": "UF shared vanity v2 | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "UF shared vanity v2 | handles",
+      "bounds_m": [
+        [
+          4.8128,
+          9.6445,
+          3.09208
+        ],
+        [
+          5.5504,
+          9.6765,
+          3.24559
         ]
       ],
       "geometry": {
         "vertices": 96,
-        "faces": 98,
-        "sha256": "ad6e5e7ae9a3bafcd04b8941c510cd540b454f227c742a07dc7ad9f2da2fe4e4"
+        "faces": 72,
+        "sha256": "1cb067cd029b100dcbcdbdf9c0fc8682a8d6784fd49f0f92a6f385db34ce3bdd"
       }
     },
     {
@@ -2376,330 +2942,6 @@
       }
     },
     {
-      "name": "Wardrobe shelf",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf",
-      "bounds_m": [
-        [
-          4.624155,
-          12.323403,
-          2.7432
-        ],
-        [
-          7.452021,
-          12.492736,
-          2.764536
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "cb9ea530c92e2b6c49ee7a6f70c37baeaf943903a1b81e17d5cb27c8b32d4899"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.001",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.001",
-      "bounds_m": [
-        [
-          4.624155,
-          12.323403,
-          4.4196
-        ],
-        [
-          7.452021,
-          12.492736,
-          4.440936
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "94bab8fb89040ba7fe29030465d2f3b07df5d9ae127493177a5475d3cd41346b"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.002",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.002",
-      "bounds_m": [
-        [
-          4.624155,
-          12.323403,
-          4.7244
-        ],
-        [
-          7.452021,
-          12.492736,
-          4.745736
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "d85f7862159d396d906f8ca7ae1cb9de9c668db492d39896dde34624fa82da92"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.003",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.003",
-      "bounds_m": [
-        [
-          0.187621,
-          10.240602,
-          2.7432
-        ],
-        [
-          1.830155,
-          10.460735,
-          2.764536
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "f7088913e4d2f95fc4cf05cd6e50707cc45253be8c186637e618fa72f07be963"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.004",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.004",
-      "bounds_m": [
-        [
-          0.187621,
-          10.240602,
-          4.4196
-        ],
-        [
-          1.830155,
-          10.460735,
-          4.440936
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "374eb88102dd16fadad4cd7fa21b9f988da052e07a322760ffafb447242a89d7"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.005",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.005",
-      "bounds_m": [
-        [
-          0.187621,
-          10.240602,
-          4.7244
-        ],
-        [
-          1.830155,
-          10.460735,
-          4.745736
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "97bc3467c11a33eaba86d5b1165fc9353fd56d6dd449b761d76157db4e1963f8"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.006",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.006",
-      "bounds_m": [
-        [
-          1.508421,
-          6.261269,
-          2.7432
-        ],
-        [
-          2.507488,
-          6.430603,
-          2.764536
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "b5cc4c87a5e7b5757436fe504c70cd1de472caa42ce4935e9e0a11891823d5d4"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.007",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.007",
-      "bounds_m": [
-        [
-          1.508421,
-          6.261269,
-          4.4196
-        ],
-        [
-          2.507488,
-          6.430603,
-          4.440936
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "81715c8564bcc7ac4f185b5ee7cab476126211c624101c51161221627ace9bb4"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.008",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.008",
-      "bounds_m": [
-        [
-          1.508421,
-          6.261269,
-          4.7244
-        ],
-        [
-          2.507488,
-          6.430603,
-          4.745736
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "412a9e1c2f4674c58acc9daf02ca1754680e7820583f019023ce3d3cf96458d8"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.009",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.009",
-      "bounds_m": [
-        [
-          4.641088,
-          6.091936,
-          2.7432
-        ],
-        [
-          7.452021,
-          6.26127,
-          2.764536
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "85299e3fa52d1cdb277f6eef6ece03ed31a9356928e593fafee0f31646b34c4a"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.010",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.010",
-      "bounds_m": [
-        [
-          4.641088,
-          6.091936,
-          4.4196
-        ],
-        [
-          7.452021,
-          6.26127,
-          4.440936
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "0c204c6f626ffbb5e15df6c072aba0fa33c8b245233d36a98bb5ae07528923c4"
-      }
-    },
-    {
-      "name": "Wardrobe shelf.011",
-      "type": "MESH",
-      "parent": null,
-      "converted_from_curve": false,
-      "materials": [
-        "Interior pale oak"
-      ],
-      "mesh": "Wardrobe shelf.011",
-      "bounds_m": [
-        [
-          4.641088,
-          6.091936,
-          4.7244
-        ],
-        [
-          7.452021,
-          6.26127,
-          4.745736
-        ]
-      ],
-      "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "17b60f5a3a45b7b18a0376d6338a2d2ea30d7506de39b4d2c88295f93c2de145"
-      }
-    },
-    {
       "name": "Washing machine",
       "type": "MESH",
       "parent": null,
@@ -2729,8 +2971,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-    "bytes": 617740,
-    "sha256": "73a4102e3373b607454e5059a6dbe7dff50eca63ff06940813da3a9a1fd5d879"
+    "bytes": 682780,
+    "sha256": "7225d97d2a77f5cbe6464e873cb33f62d94733170558815defad4f0e9e07dd25"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -2744,11 +2986,18 @@
       "CoordAxisSign": 1
     },
     "model_names": [
+      "Closet hanger rod | bedroom 1 closet",
+      "Closet hanger rod | bedroom 2 walk-in closet",
+      "Closet hanger rod | bedroom 3 walk-in closet",
+      "Closet hanger rod | master walk-in closet",
+      "Closet shelf | bedroom 1 closet",
+      "Closet shelf | bedroom 2 walk-in closet",
+      "Closet shelf | bedroom 3 walk-in closet",
+      "Closet shelf | master walk-in closet",
       "Dryer",
       "Fridge",
       "GF powder lavatory v2",
       "GF powder lavatory v2 | faucet",
-      "GF powder lavatory v2 | waste trap",
       "GF powder toilet v2",
       "GF powder toilet v2 | bowl",
       "GF powder toilet v2 | connector",
@@ -2757,6 +3006,9 @@
       "GF powder toilet v2 | tank",
       "GF powder toilet v2 | tank lid",
       "GF powder toilet v2 | water surface",
+      "GF powder vanity",
+      "GF powder vanity | handles",
+      "GF powder vanity | top",
       "Kitchen backsplash tile | right wall",
       "Kitchen backsplash tile | sink wall",
       "Kitchen backsplash | right wall",
@@ -2792,12 +3044,17 @@
       "Laundry circular door",
       "Laundry circular door.001",
       "Laundry utility sink v2 | base",
-      "Laundry utility sink v2 | rim",
       "Laundry utility sink v2 | tap",
       "Laundry utility sink v2 | tub",
       "Laundry wire shelf",
+      "Laundry wire shelf | brackets",
+      "Linen closet shelves",
+      "Master shower drain",
       "Master shower floor",
+      "Master shower head",
       "Master shower screen",
+      "Master shower valve",
+      "Master shower wall tile",
       "Primary bidet v2",
       "Primary bidet v2 | ceramic",
       "Primary bidet v2 | tap",
@@ -2812,11 +3069,16 @@
       "Primary vanity v2 | basin 1",
       "Primary vanity v2 | basin 2",
       "Primary vanity v2 | cabinet",
+      "Primary vanity v2 | handles",
       "Primary vanity v2 | tap 1",
       "Primary vanity v2 | tap 2",
       "Primary vanity v2 | worktop",
+      "Shared shower drain",
       "Shared shower floor",
+      "Shared shower head",
       "Shared shower screen",
+      "Shared shower valve",
+      "Shared shower wall tile",
       "UF shared bath mirror",
       "UF shared toilet v2",
       "UF shared toilet v2 | bowl",
@@ -2828,28 +3090,24 @@
       "UF shared toilet v2 | water surface",
       "UF shared vanity v2 | basin",
       "UF shared vanity v2 | cabinet",
+      "UF shared vanity v2 | handles",
       "UF shared vanity v2 | tap",
       "UF shared vanity v2 | top",
-      "Wardrobe shelf",
-      "Wardrobe shelf.001",
-      "Wardrobe shelf.002",
-      "Wardrobe shelf.003",
-      "Wardrobe shelf.004",
-      "Wardrobe shelf.005",
-      "Wardrobe shelf.006",
-      "Wardrobe shelf.007",
-      "Wardrobe shelf.008",
-      "Wardrobe shelf.009",
-      "Wardrobe shelf.010",
-      "Wardrobe shelf.011",
       "Washing machine"
     ],
     "geometry_names": [
+      "Closet hanger rod | bedroom 1 closet",
+      "Closet hanger rod | bedroom 2 walk-in closet",
+      "Closet hanger rod | bedroom 3 walk-in closet",
+      "Closet hanger rod | master walk-in closet",
+      "Closet shelf | bedroom 1 closet",
+      "Closet shelf | bedroom 2 walk-in closet",
+      "Closet shelf | bedroom 3 walk-in closet",
+      "Closet shelf | master walk-in closet",
       "Dryer",
       "Fridge",
       "GF powder lavatory v2",
       "GF powder lavatory v2 | faucet",
-      "GF powder lavatory v2 | waste trap",
       "GF powder toilet v2 | bowl",
       "GF powder toilet v2 | connector",
       "GF powder toilet v2 | flush button",
@@ -2857,6 +3115,9 @@
       "GF powder toilet v2 | tank",
       "GF powder toilet v2 | tank lid",
       "GF powder toilet v2 | water surface",
+      "GF powder vanity",
+      "GF powder vanity | handles",
+      "GF powder vanity | top",
       "Kitchen backsplash tile | right wall",
       "Kitchen backsplash tile | sink wall",
       "Kitchen backsplash | right wall",
@@ -2892,12 +3153,17 @@
       "Laundry circular door",
       "Laundry circular door.001",
       "Laundry utility sink v2 | base",
-      "Laundry utility sink v2 | rim",
       "Laundry utility sink v2 | tap",
       "Laundry utility sink v2 | tub",
       "Laundry wire shelf",
+      "Laundry wire shelf | brackets",
+      "Linen closet shelves",
+      "Master shower drain",
       "Master shower floor",
+      "Master shower head",
       "Master shower screen",
+      "Master shower valve",
+      "Master shower wall tile",
       "Primary bidet v2 | ceramic",
       "Primary bidet v2 | tap",
       "Primary toilet v2 | bowl",
@@ -2910,11 +3176,16 @@
       "Primary vanity v2 | basin 1",
       "Primary vanity v2 | basin 2",
       "Primary vanity v2 | cabinet",
+      "Primary vanity v2 | handles",
       "Primary vanity v2 | tap 1",
       "Primary vanity v2 | tap 2",
       "Primary vanity v2 | worktop",
+      "Shared shower drain",
       "Shared shower floor",
+      "Shared shower head",
       "Shared shower screen",
+      "Shared shower valve",
+      "Shared shower wall tile",
       "UF shared bath mirror",
       "UF shared toilet v2 | bowl",
       "UF shared toilet v2 | connector",
@@ -2925,20 +3196,9 @@
       "UF shared toilet v2 | water surface",
       "UF shared vanity v2 | basin",
       "UF shared vanity v2 | cabinet",
+      "UF shared vanity v2 | handles",
       "UF shared vanity v2 | tap",
       "UF shared vanity v2 | top",
-      "Wardrobe shelf",
-      "Wardrobe shelf.001",
-      "Wardrobe shelf.002",
-      "Wardrobe shelf.003",
-      "Wardrobe shelf.004",
-      "Wardrobe shelf.005",
-      "Wardrobe shelf.006",
-      "Wardrobe shelf.007",
-      "Wardrobe shelf.008",
-      "Wardrobe shelf.009",
-      "Wardrobe shelf.010",
-      "Wardrobe shelf.011",
       "Washing machine"
     ],
     "scale_reference_extent_cm": null

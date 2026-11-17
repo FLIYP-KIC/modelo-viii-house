@@ -50,6 +50,18 @@
    {"id": "bedroom2-closet-door", "name": "bedroom 2's walk-in closet door from the bedroom (F-38)", "location": [180, -1450, 414], "rotation": [-8, 99, 0]},
    {"id": "carport-door-from-hall", "name": "door 3 from the hall inside it (F-35)", "location": [400, -790, 155], "rotation": [-6, 89, 0]},
    {"id": "master-closet-door", "name": "the master bedroom's door and its walk-in closet's door, set 3\" further back (F-34, F-40)", "location": [420, -240, 414], "rotation": [-6, -80, 0]}
+  ],
+  "s12": [
+   {"id": "master-shower", "name": "the master shower's half-width glass, its wall tile, head and drain (F-42, F-49)", "location": [275, -220, 420], "rotation": [-13, 120, 0]},
+   {"id": "master-door7", "name": "door 7 at the partition after the 3'-1\" WC wall, the hung double vanity (F-43)", "location": [190, -440, 410], "rotation": [-13, 55, 0]},
+   {"id": "shared-bath", "name": "the shared bath: the hung vanity with drawers, the shower's glass panel and tile (F-42)", "location": [475, -895, 420], "rotation": [-12, -28, 0]},
+   {"id": "half-bath", "name": "the half bath's new vanity under its basin (F-44)", "location": [235, -745, 150], "rotation": [-35, 55, 0]},
+   {"id": "laundry", "name": "the laundry tub on legs and the wire shelf's brackets (F-45)", "location": [570, -1170, 420], "rotation": [-37, 124, 0]},
+   {"id": "passage", "name": "the passage inside door 3, up at the closed wall over the storage closet (F-46)", "location": [385, -750, 145], "rotation": [31, 59, 0]},
+   {"id": "master-wic", "name": "the master walk-in closet's wire shelving and rod (F-48)", "location": [485, -500, 420], "rotation": [-2, -30, 0]},
+   {"id": "stair", "name": "the stepped tile base on the stair (F-29)", "location": [390, -830, 170], "rotation": [-28, 7, 0]},
+   {"id": "bedroom3-wic", "name": "bedroom 3's walk-in closet shelving on its left and front walls (F-48)", "location": [310, -625, 420], "rotation": [-6, 136, 0]},
+   {"id": "upstairs-hall", "name": "the upstairs hall's tile base (F-29)", "location": [400, -1140, 410], "rotation": [-11, 90, 0]}
   ]
  }
 }

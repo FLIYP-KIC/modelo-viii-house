@@ -126,6 +126,27 @@
       "unreal_family": "M_Arch_Water",
       "unreal_instance": "MI_Water_Still",
       "used_on": "WC water surfaces"
+    },
+    {
+      "blender": "Bathroom wall tile",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Tile_BathWall",
+      "used_on": "the showers' walls and the wall behind the WCs and the bidet (S12, D037)",
+      "drawing_finish": "A-6: ceramic tile in the shower 8'-0\" high; A-5 elevations 5, 8, 9 draw large tiles in about 1'-4\" courses"
+    },
+    {
+      "blender": "Polished concrete floor",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Concrete_Polished",
+      "used_on": "the carport's and the storage closet's floors (S12, D037)",
+      "drawing_finish": "A-6: polished concrete, no base, in the carport and the storage closet"
+    },
+    {
+      "blender": "Wire shelving",
+      "unreal_family": "M_Arch_Opaque",
+      "unreal_instance": "MI_Metal_WireShelving",
+      "used_on": "the closets' shelves and hanger rods, the laundry's shelf and brackets (S12, D037)",
+      "drawing_finish": "A-6 closet details 3-6: metal closet shelves with a 3/8\" hanger rod; A-5: wire shelf"
     }
   ]
 }

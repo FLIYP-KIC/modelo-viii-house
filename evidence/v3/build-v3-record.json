@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-12T18:44:31+00:00",
+  "built_at_utc": "2026-11-13T15:20:20+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-41, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+  "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-49, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
   "status": "built",
   "elements_table": {
     "path": "evidence/v3/element-positions.json",
@@ -15,18 +15,18 @@
     {
       "scene": "Review - Ground floor",
       "cut_height_m": 1.0058,
-      "copies": 158,
+      "copies": 165,
       "preview": "assets/previews/house-ground-floor-v3.png"
     },
     {
       "scene": "Review - Upper floor",
       "cut_height_m": 3.5966,
-      "copies": 332,
+      "copies": 342,
       "preview": "assets/previews/house-upper-floor-v3.png"
     }
   ],
   "orphans_purged": {
-    "objects_meshes_curves_materials": 1510
+    "objects_meshes_curves_materials": 1511
   },
   "changes": [
     {
@@ -7708,8 +7708,1951 @@
           1.524
         ]
       ]
+    },
+    {
+      "fix": "F-47",
+      "object": "Ground floor finish",
+      "action": "rebuilt as 5 boxes without the carport and the storage closet",
+      "before": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          15.9776,
+          0.0076
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          5.9436,
+          0.0
+        ],
+        [
+          7.6708,
+          15.9776,
+          0.0076
+        ]
+      ]
+    },
+    {
+      "fix": "F-47",
+      "object": "Carport floor | polished concrete",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.27,
+          0.0,
+          0.0
+        ],
+        [
+          7.6708,
+          6.4772,
+          0.0076
+        ]
+      ]
+    },
+    {
+      "fix": "F-47",
+      "object": "Storage closet floor | polished concrete",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.6208,
+          6.4772,
+          0.0
+        ],
+        [
+          6.7808,
+          7.5448,
+          0.0076
+        ]
+      ]
+    },
+    {
+      "fix": "F-46",
+      "object": "Under-stair closet left | wall above",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.5192,
+          6.096,
+          2.0726
+        ],
+        [
+          4.6208,
+          7.5448,
+          2.4384
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Master WC privacy wall | wall",
+      "action": "removed",
+      "before": [
+        [
+          2.9464,
+          2.9972,
+          2.5908
+        ],
+        [
+          3.048,
+          3.81,
+          5.0292
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-43",
+      "object": "Master WC privacy wall | wall.001",
+      "action": "removed",
+      "before": [
+        [
+          2.9464,
+          1.2192,
+          2.5908
+        ],
+        [
+          3.048,
+          2.3114,
+          5.0292
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-43",
+      "object": "Master bathroom WC wall | jamb return",
+      "action": "removed",
+      "before": [
+        [
+          2.946,
+          2.8956,
+          2.5908
+        ],
+        [
+          3.048,
+          2.9972,
+          5.0292
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | jamb",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.2602,
+          2.9255,
+          2.5908
+        ],
+        [
+          2.2876,
+          2.9681,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.3622,
+          2.9255,
+          2.5908
+        ],
+        [
+          2.3896,
+          2.9681,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | jamb.001",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.9186,
+          2.9255,
+          2.5908
+        ],
+        [
+          2.946,
+          2.9681,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          3.0206,
+          2.9255,
+          2.5908
+        ],
+        [
+          3.048,
+          2.9681,
+          4.9784
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | rail",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.2602,
+          2.9255,
+          2.5908
+        ],
+        [
+          2.946,
+          2.9681,
+          2.6182
+        ]
+      ],
+      "after": [
+        [
+          2.3622,
+          2.9255,
+          2.5908
+        ],
+        [
+          3.048,
+          2.9681,
+          2.6182
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | rail.001",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.2602,
+          2.9255,
+          4.951
+        ],
+        [
+          2.946,
+          2.9681,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          2.3622,
+          2.9255,
+          4.951
+        ],
+        [
+          3.048,
+          2.9681,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | door leaf",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.2876,
+          2.9316,
+          2.6182
+        ],
+        [
+          2.9186,
+          2.962,
+          4.951
+        ]
+      ],
+      "after": [
+        [
+          2.3896,
+          2.9316,
+          2.6182
+        ],
+        [
+          3.0206,
+          2.962,
+          4.951
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Interior door | Master WC | handle",
+      "action": "moved by +0.1020, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.3271,
+          2.9087,
+          3.5052
+        ],
+        [
+          2.3453,
+          2.9849,
+          3.7186
+        ]
+      ],
+      "after": [
+        [
+          2.4291,
+          2.9087,
+          3.5052
+        ],
+        [
+          2.4473,
+          2.9849,
+          3.7186
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "Master bathroom WC wall | wall",
+      "action": "x max 2.2600 -> 2.3622 m",
+      "before": [
+        [
+          1.4224,
+          2.8956,
+          2.5908
+        ],
+        [
+          2.26,
+          2.9972,
+          5.0292
+        ]
+      ],
+      "after": [
+        [
+          1.4224,
+          2.8956,
+          2.5908
+        ],
+        [
+          2.3622,
+          2.9972,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-43",
+      "object": "E1-102 | switch | Master bathroom (16)",
+      "action": "moved by +0.1016, +0.0000, +0.0000 m",
+      "before": [
+        [
+          2.9344,
+          3.629,
+          3.7523
+        ],
+        [
+          2.9464,
+          3.699,
+          3.8673
+        ]
+      ],
+      "after": [
+        [
+          3.036,
+          3.629,
+          3.7523
+        ],
+        [
+          3.048,
+          3.699,
+          3.8673
+        ]
+      ]
+    },
+    {
+      "fix": "F-42",
+      "object": "Master shower screen",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          1.4576,
+          1.2107,
+          2.5908
+        ],
+        [
+          3.0324,
+          1.2277,
+          4.4196
+        ]
+      ],
+      "after": [
+        [
+          1.4224,
+          1.2107,
+          2.5908
+        ],
+        [
+          2.1844,
+          1.2277,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "fix": "F-42",
+      "object": "Shared shower screen",
+      "action": "rebuilt as a box",
+      "before": [
+        [
+          6.7479,
+          8.7843,
+          2.5908
+        ],
+        [
+          6.7649,
+          10.2575,
+          4.4196
+        ]
+      ],
+      "after": [
+        [
+          6.7479,
+          9.524,
+          2.5908
+        ],
+        [
+          6.7649,
+          10.286,
+          4.4196
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Shared shower wall tile",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          5.8928,
+          8.762,
+          2.5984
+        ],
+        [
+          7.5184,
+          10.286,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Master shower wall tile",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4224,
+          0.4572,
+          2.5984
+        ],
+        [
+          3.048,
+          2.8956,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Master shower head",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4324,
+          0.7382,
+          4.4196
+        ],
+        [
+          1.7324,
+          0.9382,
+          4.4546
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Master shower valve",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4324,
+          0.7582,
+          3.7376
+        ],
+        [
+          1.4644,
+          0.9332,
+          3.8976
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Master shower drain",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4324,
+          0.4672,
+          2.6213
+        ],
+        [
+          1.4924,
+          1.1684,
+          2.6228
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Shared shower head",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          7.0374,
+          9.976,
+          4.4196
+        ],
+        [
+          7.2374,
+          10.276,
+          4.4546
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Shared shower valve",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          7.0574,
+          10.244,
+          3.7376
+        ],
+        [
+          7.2324,
+          10.276,
+          3.8976
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Shared shower drain",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          6.7649,
+          10.216,
+          2.6213
+        ],
+        [
+          7.5084,
+          10.276,
+          2.6228
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "P1-013 | cleanout flush with wall, 2 in | Bathroom (15)",
+      "action": "moved by +0.0000, -0.0100, +0.0000 m",
+      "before": [
+        [
+          7.37,
+          10.278,
+          2.8308
+        ],
+        [
+          7.49,
+          10.286,
+          2.9508
+        ]
+      ],
+      "after": [
+        [
+          7.37,
+          10.268,
+          2.8308
+        ],
+        [
+          7.49,
+          10.276,
+          2.9508
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "UF shared vanity v2 | cabinet",
+      "action": "wall-hung, its bottom at 2.8270 m, with 4 drawer fronts",
+      "before": [
+        [
+          4.572,
+          9.6765,
+          2.5908
+        ],
+        [
+          5.7912,
+          10.2861,
+          3.3376
+        ]
+      ],
+      "after": [
+        [
+          4.572,
+          9.6765,
+          2.827
+        ],
+        [
+          5.7912,
+          10.2861,
+          3.3376
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "UF shared vanity v2 | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.8128,
+          9.6445,
+          3.0921
+        ],
+        [
+          5.5504,
+          9.6765,
+          3.2456
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Primary vanity v2 | cabinet",
+      "action": "wall-hung, its bottom at 2.8778 m, with 4 drawer fronts",
+      "before": [
+        [
+          1.4224,
+          2.9972,
+          2.5908
+        ],
+        [
+          1.9808,
+          4.6228,
+          3.3376
+        ]
+      ],
+      "after": [
+        [
+          1.4224,
+          2.9972,
+          2.8778
+        ],
+        [
+          1.9808,
+          4.6228,
+          3.3376
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Primary vanity v2 | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.9808,
+          3.3396,
+          3.1022
+        ],
+        [
+          2.0128,
+          4.2804,
+          3.2506
+        ]
+      ]
+    },
+    {
+      "fix": "F-44",
+      "object": "GF powder vanity",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          2.7051,
+          6.2484,
+          0.2807
+        ],
+        [
+          3.4036,
+          6.7818,
+          0.7468
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "GF powder vanity | handles",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          2.9904,
+          6.7818,
+          0.4855
+        ],
+        [
+          3.1184,
+          6.8138,
+          0.7053
+        ]
+      ]
+    },
+    {
+      "fix": "F-44",
+      "object": "GF powder vanity | top",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          2.7051,
+          6.2484,
+          0.7468
+        ],
+        [
+          3.4036,
+          6.7818,
+          0.762
+        ]
+      ]
+    },
+    {
+      "fix": "F-44",
+      "object": "GF powder lavatory v2",
+      "action": "moved by +0.0000, +0.0000, +0.1585 m",
+      "before": [
+        [
+          2.792,
+          6.2433,
+          0.6035
+        ],
+        [
+          3.304,
+          6.7615,
+          0.762
+        ]
+      ],
+      "after": [
+        [
+          2.792,
+          6.2433,
+          0.762
+        ],
+        [
+          3.304,
+          6.7615,
+          0.9205
+        ]
+      ]
+    },
+    {
+      "fix": "F-44",
+      "object": "GF powder lavatory v2 | faucet",
+      "action": "moved by +0.0000, +0.0000, +0.1585 m",
+      "before": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          0.0,
+          0.1585
+        ],
+        [
+          0.0,
+          0.0,
+          0.1585
+        ]
+      ]
+    },
+    {
+      "fix": "F-44",
+      "object": "GF powder lavatory v2 | waste trap",
+      "action": "removed",
+      "before": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-45",
+      "object": "Laundry utility sink v2 | tub",
+      "action": "rebuilt as a 1'-7 1/4\" x 1'-9 5/8\" basin with a back ledge, its rim 2'-10\" up",
+      "before": [
+        [
+          4.7031,
+          10.5126,
+          3.3528
+        ],
+        [
+          5.2029,
+          10.9758,
+          3.49
+        ]
+      ],
+      "after": [
+        [
+          4.7085,
+          10.3876,
+          3.1187
+        ],
+        [
+          5.1975,
+          10.9366,
+          3.462
+        ]
+      ]
+    },
+    {
+      "fix": "F-45",
+      "object": "Laundry utility sink v2 | base",
+      "action": "rebuilt as the tub's four legs",
+      "before": [
+        [
+          4.5964,
+          10.3937,
+          2.5908
+        ],
+        [
+          5.4773,
+          11.0368,
+          3.3376
+        ]
+      ],
+      "after": [
+        [
+          4.7135,
+          10.3926,
+          2.5984
+        ],
+        [
+          5.1925,
+          10.9316,
+          3.1187
+        ]
+      ]
+    },
+    {
+      "fix": "F-45",
+      "object": "Laundry utility sink v2 | base",
+      "action": "material Interior pale oak -> Fixture | Chrome; geometry unchanged",
+      "before": [
+        [
+          4.7135,
+          10.3926,
+          2.5984
+        ],
+        [
+          5.1925,
+          10.9316,
+          3.1187
+        ]
+      ],
+      "after": [
+        [
+          4.7135,
+          10.3926,
+          2.5984
+        ],
+        [
+          5.1925,
+          10.9316,
+          3.1187
+        ]
+      ]
+    },
+    {
+      "fix": "F-45",
+      "object": "Laundry utility sink v2 | rim",
+      "action": "removed",
+      "before": [
+        [
+          4.5964,
+          10.3937,
+          3.3376
+        ],
+        [
+          5.4773,
+          11.0368,
+          3.3528
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-45",
+      "object": "Laundry utility sink v2 | tap",
+      "action": "moved by +0.0000, +0.0000, +0.1092 m",
+      "before": [
+        [
+          -0.0762,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0762,
+          0.0,
+          0.0
+        ]
+      ],
+      "after": [
+        [
+          -0.0762,
+          0.0,
+          0.1092
+        ],
+        [
+          -0.0762,
+          0.0,
+          0.1092
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Laundry wire shelf",
+      "action": "material Fixture | Chrome -> Wire shelving; geometry unchanged",
+      "before": [
+        [
+          4.572,
+          10.388,
+          4.1148
+        ],
+        [
+          7.518,
+          10.693,
+          4.1348
+        ]
+      ],
+      "after": [
+        [
+          4.572,
+          10.388,
+          4.1148
+        ],
+        [
+          7.518,
+          10.693,
+          4.1348
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Laundry wire shelf | brackets",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.866,
+          10.3876,
+          3.9148
+        ],
+        [
+          7.224,
+          10.668,
+          4.1148
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf",
+      "action": "removed",
+      "before": [
+        [
+          4.6242,
+          12.3234,
+          2.7432
+        ],
+        [
+          7.452,
+          12.4927,
+          2.7645
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.001",
+      "action": "removed",
+      "before": [
+        [
+          4.6242,
+          12.3234,
+          4.4196
+        ],
+        [
+          7.452,
+          12.4927,
+          4.4409
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.002",
+      "action": "removed",
+      "before": [
+        [
+          4.6242,
+          12.3234,
+          4.7244
+        ],
+        [
+          7.452,
+          12.4927,
+          4.7457
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.003",
+      "action": "removed",
+      "before": [
+        [
+          0.1876,
+          10.2406,
+          2.7432
+        ],
+        [
+          1.8302,
+          10.4607,
+          2.7645
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.004",
+      "action": "removed",
+      "before": [
+        [
+          0.1876,
+          10.2406,
+          4.4196
+        ],
+        [
+          1.8302,
+          10.4607,
+          4.4409
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.005",
+      "action": "removed",
+      "before": [
+        [
+          0.1876,
+          10.2406,
+          4.7244
+        ],
+        [
+          1.8302,
+          10.4607,
+          4.7457
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.006",
+      "action": "removed",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          2.7432
+        ],
+        [
+          2.5075,
+          6.4306,
+          2.7645
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.007",
+      "action": "removed",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          4.4196
+        ],
+        [
+          2.5075,
+          6.4306,
+          4.4409
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.008",
+      "action": "removed",
+      "before": [
+        [
+          1.5084,
+          6.2613,
+          4.7244
+        ],
+        [
+          2.5075,
+          6.4306,
+          4.7457
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.009",
+      "action": "removed",
+      "before": [
+        [
+          4.6411,
+          6.0919,
+          2.7432
+        ],
+        [
+          7.452,
+          6.2613,
+          2.7645
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.010",
+      "action": "removed",
+      "before": [
+        [
+          4.6411,
+          6.0919,
+          4.4196
+        ],
+        [
+          7.452,
+          6.2613,
+          4.4409
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Wardrobe shelf.011",
+      "action": "removed",
+      "before": [
+        [
+          4.6411,
+          6.0919,
+          4.7244
+        ],
+        [
+          7.452,
+          6.2613,
+          4.7457
+        ]
+      ],
+      "after": null
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet shelf | bedroom 1 closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.4704,
+          12.0152,
+          4.4072
+        ],
+        [
+          7.5184,
+          12.32,
+          4.4272
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet hanger rod | bedroom 1 closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.4704,
+          12.2592,
+          4.3872
+        ],
+        [
+          7.5184,
+          12.2792,
+          4.4072
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet shelf | bedroom 2 walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          10.16,
+          4.4072
+        ],
+        [
+          1.8796,
+          11.9136,
+          4.4272
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet hanger rod | bedroom 2 walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.3964,
+          10.404,
+          4.3872
+        ],
+        [
+          1.8796,
+          11.9136,
+          4.4072
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet shelf | bedroom 3 walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4224,
+          4.7752,
+          4.4072
+        ],
+        [
+          3.4036,
+          6.4516,
+          4.4272
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet hanger rod | bedroom 3 walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.6664,
+          5.0192,
+          4.3872
+        ],
+        [
+          3.4036,
+          6.4516,
+          4.4072
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet shelf | master walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          4.8502,
+          4.4072
+        ],
+        [
+          7.5184,
+          6.3744,
+          4.4272
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Closet hanger rod | master walk-in closet",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          4.8502,
+          4.3872
+        ],
+        [
+          7.2744,
+          6.1304,
+          4.4072
+        ]
+      ]
+    },
+    {
+      "fix": "F-48",
+      "object": "Linen closet shelves",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.9812,
+          10.16,
+          3.0356
+        ],
+        [
+          2.4632,
+          11.9136,
+          4.4272
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | half bath",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          2.03,
+          6.2484,
+          0.0076
+        ],
+        [
+          3.4036,
+          7.62,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | ground-floor hall",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          6.2484,
+          0.0076
+        ],
+        [
+          4.5192,
+          7.6464,
+          0.0838
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | upstairs hall",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.4036,
+          4.7752,
+          2.5984
+        ],
+        [
+          4.4704,
+          11.9136,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | bedroom 1",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.556,
+          12.0152,
+          2.5984
+        ],
+        [
+          7.5184,
+          15.6728,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | bedroom 2",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          12.0152,
+          2.5984
+        ],
+        [
+          3.4036,
+          15.6728,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | bedroom 3",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          6.096,
+          2.5984
+        ],
+        [
+          3.4036,
+          10.0584,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | master bedroom",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          3.1496,
+          0.762,
+          2.5984
+        ],
+        [
+          7.5184,
+          4.6978,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | walk-in closets",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          0.1524,
+          4.7752,
+          2.5984
+        ],
+        [
+          7.5184,
+          11.9136,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | closets",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.9812,
+          10.16,
+          2.5984
+        ],
+        [
+          7.5184,
+          12.5527,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | laundry",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          10.3876,
+          2.5984
+        ],
+        [
+          7.5184,
+          11.9136,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | shared bath",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.572,
+          8.762,
+          2.5984
+        ],
+        [
+          6.7032,
+          10.286,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | master bath",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          1.4224,
+          1.2192,
+          2.5984
+        ],
+        [
+          3.048,
+          4.6228,
+          2.6746
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | stair",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          4.4704,
+          6.5532,
+          0.1727
+        ],
+        [
+          7.5064,
+          8.636,
+          2.4943
+        ]
+      ]
+    },
+    {
+      "fix": "F-29",
+      "object": "Tile base | stair landing",
+      "action": "added",
+      "before": null,
+      "after": [
+        [
+          6.4262,
+          6.5532,
+          1.209
+        ],
+        [
+          7.5184,
+          8.636,
+          1.2852
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 8",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          6.1468,
+          6.5532,
+          1.209
+        ],
+        [
+          6.4262,
+          7.5438,
+          1.3818
+        ]
+      ],
+      "after": [
+        [
+          6.1468,
+          6.5532,
+          1.209
+        ],
+        [
+          6.4262,
+          7.5438,
+          1.3818
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 9",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          5.8674,
+          6.5532,
+          1.2294
+        ],
+        [
+          6.1468,
+          7.5438,
+          1.5545
+        ]
+      ],
+      "after": [
+        [
+          5.8674,
+          6.5532,
+          1.2294
+        ],
+        [
+          6.1468,
+          7.5438,
+          1.5545
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 10",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          5.588,
+          6.5532,
+          1.4021
+        ],
+        [
+          5.8674,
+          7.5438,
+          1.7272
+        ]
+      ],
+      "after": [
+        [
+          5.588,
+          6.5532,
+          1.4021
+        ],
+        [
+          5.8674,
+          7.5438,
+          1.7272
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 11",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          5.3086,
+          6.5532,
+          1.5748
+        ],
+        [
+          5.588,
+          7.5438,
+          1.8999
+        ]
+      ],
+      "after": [
+        [
+          5.3086,
+          6.5532,
+          1.5748
+        ],
+        [
+          5.588,
+          7.5438,
+          1.8999
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 12",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          5.0292,
+          6.5532,
+          1.7475
+        ],
+        [
+          5.3086,
+          7.5438,
+          2.0726
+        ]
+      ],
+      "after": [
+        [
+          5.0292,
+          6.5532,
+          1.7475
+        ],
+        [
+          5.3086,
+          7.5438,
+          2.0726
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 13",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          4.7498,
+          6.5532,
+          1.9202
+        ],
+        [
+          5.0292,
+          7.5438,
+          2.2454
+        ]
+      ],
+      "after": [
+        [
+          4.7498,
+          6.5532,
+          1.9202
+        ],
+        [
+          5.0292,
+          7.5438,
+          2.2454
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 14",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          4.4704,
+          6.5532,
+          2.093
+        ],
+        [
+          4.7498,
+          7.5438,
+          2.4181
+        ]
+      ],
+      "after": [
+        [
+          4.4704,
+          6.5532,
+          2.093
+        ],
+        [
+          4.7498,
+          7.5438,
+          2.4181
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Stair upper flight tread 15",
+      "action": "1 downward faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          4.191,
+          6.5532,
+          2.2657
+        ],
+        [
+          4.4704,
+          7.5438,
+          2.5908
+        ]
+      ],
+      "after": [
+        [
+          4.191,
+          6.5532,
+          2.2657
+        ],
+        [
+          4.4704,
+          7.5438,
+          2.5908
+        ]
+      ]
+    },
+    {
+      "fix": "D037",
+      "object": "Upper floor slab | 6 in",
+      "action": "4 stair-well edge faces to Warm white plaster (slot 1); geometry unchanged",
+      "before": [
+        [
+          0.0,
+          -0.1524,
+          2.4384
+        ],
+        [
+          7.6708,
+          15.9776,
+          2.5908
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          -0.1524,
+          2.4384
+        ],
+        [
+          7.6708,
+          15.9776,
+          2.5908
+        ]
+      ]
+    },
+    {
+      "fix": "F-49",
+      "object": "White frame lower fascia",
+      "action": "its ledge in the master bath and a zero-width box removed",
+      "before": [
+        [
+          1.27,
+          0.5029,
+          2.5908
+        ],
+        [
+          7.5184,
+          0.762,
+          2.9261
+        ]
+      ],
+      "after": [
+        [
+          3.1496,
+          0.5029,
+          2.5908
+        ],
+        [
+          7.5184,
+          0.762,
+          2.9261
+        ]
+      ]
+    },
+    {
+      "fix": "F-49",
+      "object": "White frame left return",
+      "action": "removed",
+      "before": [
+        [
+          1.4224,
+          0.5029,
+          2.9261
+        ],
+        [
+          1.524,
+          0.762,
+          5.0292
+        ]
+      ],
+      "after": null
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "0c40ca055e936e88a0071d63a3b0963c61f923364f001f0f3c2417125c0da6ac"
+  "output_sha256": "e8661464e45cc53c3f596ab43c308128d46cd6315a4f9b2903b823adda8c5b50"
 }

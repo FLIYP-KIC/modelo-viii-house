@@ -1,9 +1,10 @@
 """Build the v3 master from the unchanged v2 master (plan session S06a). Run through run_build_v3.py.
 
-Applies the drawing corrections F-01...F-06 and F-14...F-41 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
+Applies the drawing corrections F-01...F-06 and F-14...F-49 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
 stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: the S11 door check; F-40, F-41: the
-doors measured against A-1's swings), the owner's design
-answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py), places
+doors measured against A-1's swings; F-42...F-49: the S12 interior survey and step 2, interior_detail.py), the owner's design
+answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py; D037:
+the S12 interior detail), places
 the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
@@ -25,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import place_elements  # noqa: E402  (module beside this script, found once ROOT is known)
 import room_detail  # noqa: E402  (pure geometry of the S11 reference room, tested by test_room_detail.py)
+import interior_detail as idt  # noqa: E402  (pure geometry of the S12 interiors, tested by test_interior_detail.py)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -770,6 +772,235 @@ def fix_reference_room():
     fix_backsplash()
 
 
+# --- S12 step 2 (owner approval 2026-11-12, D037): F-29 continued and F-42...F-48 in the interiors, from
+# interior_detail.py. Runs last, after the engineer elements, as the S11 detail does; the two wall items on changed
+# walls (E1-102, P1-013) are moved here. Three new Blender materials give the bathroom wall tile, the polished concrete
+# floors and the white wire shelving their own Unreal instances (materials.json); their colours here are stand-ins.
+S12_MATERIALS = {
+    "Bathroom wall tile": ((0.86, 0.85, 0.82), 0.15, 0.0),
+    "Polished concrete floor": ((0.50, 0.49, 0.47), 0.30, 0.0),
+    "Wire shelving": ((0.86, 0.86, 0.84), 0.45, 0.0),
+}
+FIXTURES = "09 Kitchen laundry and bathroom fixtures"
+
+
+def remove(fix, name):
+    """Delete an object (and its mesh if nothing else uses it), recorded as a change with no 'after'."""
+    o = obj(name)
+    before, data = snapshot(o), o.data
+    bpy.data.objects.remove(o)
+    if isinstance(data, bpy.types.Mesh) and data.users == 0:
+        bpy.data.meshes.remove(data)
+    changes.append({"fix": fix, "object": name, "action": "removed", "before": before, "after": None})
+
+
+def set_material(fix, name, material):
+    o = obj(name)
+    before = snapshot(o)
+    if o.data.users > 1 or len(o.data.materials) != 1:
+        raise RuntimeError(f"{name}: expected one material slot on its own mesh")
+    old = o.data.materials[0].name
+    o.data.materials[0] = bpy.data.materials[material]
+    log(fix, o, f"material {old} -> {material}; geometry unchanged", before)
+
+
+def paint_faces(fix, name, material, select, note):
+    """Give the faces `select(world normal, world points)` picks the material, adding its slot if needed."""
+    o = obj(name)
+    if o.data.users > 1 or any(slot.link != "DATA" for slot in o.material_slots):
+        raise RuntimeError(f"{name}: shared mesh or object-linked material slots")
+    before = snapshot(o)
+    materials = o.data.materials
+    slot = next((i for i, m in enumerate(materials) if m is not None and m.name == material), None)
+    if slot is None:
+        materials.append(bpy.data.materials[material])
+        slot = len(materials) - 1
+    turn = o.matrix_world.to_3x3()
+    chosen = [f for f in o.data.polygons
+              if select((turn @ f.normal).normalized(), [o.matrix_world @ o.data.vertices[i].co for i in f.vertices])]
+    for face in chosen:
+        face.material_index = slot
+    log(fix, o, f"{len(chosen)} {note} faces to {material} (slot {slot}); geometry unchanged", before)
+    return len(chosen)
+
+
+def ease_bevel(name):
+    """The rebuilt fixture's bevel narrows to room_detail.EASE, so it cannot eat its 3 mm reveals or thin legs."""
+    bevel = next((m for m in obj(name).modifiers if m.type == "BEVEL"), None)
+    if bevel is not None:
+        bevel.width = room_detail.EASE
+
+
+def fix_interior_floors():
+    """F-47: the carport's and the storage closet's floors become their own polished-concrete pieces; the tile floor
+    keeps the rest of its outline and its name, which Unreal's ground-floor tile rendering setting is tied to."""
+    floor = obj("Ground floor finish")
+    low, high = world_bounds(floor)
+    if snapshot(floor) != [[0.0, 0.0, 0.0], [7.6708, 15.9776, 0.0076]]:
+        raise RuntimeError(f"the ground floor finish is {snapshot(floor)}, not v2's L-shaped slab")
+    finish, carport, closet = idt.GF_FINISH, idt.CARPORT_FLOOR, idt.CLOSET_FLOOR
+    rest = idt.subtract(list(finish), list(carport + closet))
+    if abs(idt.area(rest) + idt.area(carport) + idt.area(closet) - idt.area(finish)) > 1e-6:
+        raise RuntimeError("the floor split does not add up to the old outline")
+    def boxes(rects):
+        return [((a[0], a[1], low.z), (b[0], b[1], high.z)) for a, b in rects]
+    set_boxes("F-47", "Ground floor finish", boxes(rest), f"rebuilt as {len(rest)} boxes without the carport and the storage closet")
+    collection = floor.users_collection[0].name
+    add_boxes("F-47", "Carport floor | polished concrete", boxes(carport), "Polished concrete floor", collection)
+    add_boxes("F-47", "Storage closet floor | polished concrete", boxes(closet), "Polished concrete floor", collection)
+
+
+def fix_closet_wall():
+    """F-46: the storage closet's left wall up to the ceiling in front of the stair and to tread 14 under it."""
+    wall = obj("Under-stair closet left | wall")
+    low, high = world_bounds(wall)
+    if abs(low.x - idt.CLOSET_WALL_X[0]) > 1e-4 or abs(high.x - idt.CLOSET_WALL_X[1]) > 1e-4 or abs(high.z - idt.CLOSET_WALL_TOP) > 1e-4:
+        raise RuntimeError(f"the closet's left wall is {snapshot(wall)}, not v2's")
+    tread = world_bounds(obj("Stair upper flight tread 14"))
+    if not tread[0].x < low.x < high.x < tread[1].x:
+        raise RuntimeError("tread 14 no longer covers the closet's left wall")
+    add_boxes("F-46", "Under-stair closet left | wall above", idt.closet_wall_fill(tread[0].z), "Warm white plaster",
+              wall.users_collection[0].name)
+
+
+def fix_master_wc_wall():
+    """F-43: the master bath's undrawn 4" wall and the jamb return go; door 7 moves to the partition after a 3'-1" WC
+    wall, and the switch E1-102, which stood on that wall, moves to the partition."""
+    for name in idt.MASTER_WC_REMOVED:
+        remove("F-43", name)
+    door = "Interior door | Master WC"
+    low, high, _, hinge = door_frame(door)
+    shift = idt.MASTER_PARTITION - high.x
+    if abs(shift - 0.102) > DOOR_FIT or abs(hinge - high.x) > DOOR_FIT:
+        raise RuntimeError(f"{door}: expected a frame hinged at its partition end, 0.102 m short of it, not {shift:.4f} m")
+    translate("F-43", named(door), (shift, 0, 0))
+    set_face("F-43", "Master bathroom WC wall | wall", "x", "max", low.x + shift)
+    switch = obj("E1-102 | switch | Master bathroom (16)")
+    if switch.get("wall") != "Master WC privacy wall | wall":
+        raise RuntimeError("E1-102 no longer stands on the master WC's extra wall")
+    translate("F-43", [switch], (idt.MASTER_PARTITION - world_bounds(switch)[1].x, 0, 0))
+    switch["wall"] = "Master bathroom partition | wall"
+
+
+def fix_showers():
+    """F-42 panels; A-6 wall tile; A-5 heads, valves and drains. The cleanout P1-013 in the shared shower moves onto
+    the tile's face."""
+    for name, (low, high) in idt.SCREENS.items():
+        set_box("F-42", name, low, high)
+    for name, boxes in idt.WALL_TILE.items():
+        add_boxes("D037", name, list(boxes), "Bathroom wall tile", FIXTURES)
+    for shower in idt.SHOWERS:
+        for name, boxes in idt.shower_fittings(shower).items():
+            add_boxes("D037", name, boxes, "Fixture | Chrome", FIXTURES)
+    cleanout = obj("P1-013 | cleanout flush with wall, 2 in | Bathroom (15)")
+    if abs(world_bounds(cleanout)[1].y - 10.2860) > 1e-4:
+        raise RuntimeError("P1-013 no longer sits on the laundry partition's face")
+    translate("D037", [cleanout], (0, -idt.TILE_SKIN, 0))
+
+
+def fix_vanities():
+    """A-5 elevations 5, 9, 12: wall-hung vanities with drawers; F-44 adds the half bath's, its basin raised onto it."""
+    for vanity in idt.VANITIES:
+        name = vanity.spec.name
+        carcass, handles = room_detail.cabinet_boxes(vanity.spec, vanity.low, vanity.high)
+        if scene.objects.get(name):
+            low, high = world_bounds(obj(name))
+            plan = (low.x, low.y, high.x, high.y, high.z)
+            if any(abs(a - b) > DOOR_FIT for a, b in zip(plan, (*vanity.low[:2], *vanity.high[:2], vanity.high[2]))):
+                raise RuntimeError(f"{name}: its plan bounds or top moved since the survey: {snapshot(obj(name))}")
+            ease_bevel(name)
+            set_boxes("D037", name, carcass, f"wall-hung, its bottom at {vanity.low[2]:.4f} m, with {len(vanity.spec.fronts)} drawer fronts")
+        else:
+            add_boxes("F-44", name, carcass, "Interior pale oak", FIXTURES)
+        add_boxes("D037", name.replace(" | cabinet", "") + " | handles", handles, "Cabinet hardware", FIXTURES)
+    add_box("F-44", "GF powder vanity | top", *idt.POWDER_STONE_TOP, "Pale stone worktop", FIXTURES)
+    basin = [obj("GF powder lavatory v2"), obj("GF powder lavatory v2 | faucet")]
+    if abs(world_bounds(basin[0])[0].z - (idt.POWDER_TOP - idt.POWDER_BASIN_LIFT)) > 1e-3:
+        raise RuntimeError("the half bath's basin is no longer at v2's height")
+    translate("F-44", basin, (0, 0, idt.POWDER_BASIN_LIFT))
+    remove("F-44", idt.POWDER_TRAP)
+
+
+def fix_laundry():
+    """F-45: the tub on legs; the tap on its back ledge; the stone rim goes. The wire shelf gets brackets (D037)."""
+    tub = "Laundry utility sink v2 | tub"
+    if abs(centre(obj(tub)).x - sum(idt.TUB_X) / 2) > 1e-3:
+        raise RuntimeError(f"{tub} is no longer centred where B-08 measures it")
+    basin, legs = idt.laundry_tub()
+    set_boxes("F-45", tub, basin, "rebuilt as a 1'-7 1/4\" x 1'-9 5/8\" basin with a back ledge, its rim 2'-10\" up")
+    ease_bevel("Laundry utility sink v2 | base")
+    set_boxes("F-45", "Laundry utility sink v2 | base", legs, "rebuilt as the tub's four legs")
+    set_material("F-45", "Laundry utility sink v2 | base", "Fixture | Chrome")
+    remove("F-45", "Laundry utility sink v2 | rim")
+    tap = obj("Laundry utility sink v2 | tap")   # a curve: world_bounds would give its origin, so use its bound box
+    if abs(min((tap.matrix_world @ Vector(c)).z for c in tap.bound_box) - idt.OLD_TUB_TOP) > 2e-3:
+        raise RuntimeError("the laundry tap no longer stands on v2's rim")
+    translate("F-45", [tap], (0, 0, idt.TUB_TOP - idt.OLD_TUB_TOP))
+    set_material("D037", "Laundry wire shelf", "Wire shelving")
+    add_boxes("D037", "Laundry wire shelf | brackets", idt.shelf_brackets(), "Wire shelving", FIXTURES)
+
+
+def fix_closets():
+    """F-48: v2's floating oak shelves go; a wire shelf and rod on A-1's outlines in each closet; linen shelves."""
+    for name in idt.OLD_SHELVES:
+        remove("F-48", name)
+    for closet, runs in idt.CLOSETS.items():
+        shelves, rods = idt.closet_parts(runs)
+        add_boxes("F-48", f"Closet shelf | {closet}", shelves, "Wire shelving", FIXTURES)
+        add_boxes("F-48", f"Closet hanger rod | {closet}", rods, "Wire shelving", FIXTURES)
+    add_boxes("F-48", "Linen closet shelves", idt.linen_shelves(), "Wire shelving", FIXTURES)
+
+
+def fix_interior_bases():
+    """F-29 continued: the rooms' tile bases, and the stepped base on the stair."""
+    height = room_detail.TILE_BASE_HEIGHT
+    for name, (top, polylines) in idt.TILE_BASE.items():
+        floor = obj("Ground floor finish" if top < 1 else "Upper floor finish")
+        if abs(world_bounds(floor)[1].z - top) > 1e-4:
+            raise RuntimeError(f"{name}: the floor's top is not at {top} m")
+        add_prisms("F-29", name, idt.tile_base_footprints(polylines), (top, top + height), "Light limestone floor",
+                   floor.users_collection[0].name)
+    stairs = obj("Stair turn landing").users_collection[0].name
+    boxes = []
+    for run in idt.STAIR_RUNS:
+        steps = [(low.x, high.x, high.z) for low, high in (world_bounds(obj(n)) for n in run.treads)]
+        boxes += idt.stepped_base(steps, run.face, run.sign, run.limits)
+    add_boxes("F-29", "Tile base | stair", boxes, "Light limestone floor", stairs)
+    top = world_bounds(obj("Stair turn landing"))[1].z
+    points, closed = idt.STAIR_LANDING
+    add_prisms("F-29", "Tile base | stair landing", room_detail.band_footprints(points, closed, idt.BASE_PROUD),
+               (top, top + height), "Light limestone floor", stairs)
+
+
+def fix_stair_finishes():
+    """D026 and A-6: the second flight's undersides, seen from the passage and the closet, and the upper slab's
+    stair-well edges take the plaster; nothing moves."""
+    for n in range(8, 16):
+        paint_faces("D037", f"Stair upper flight tread {n}", "Warm white plaster", lambda normal, points: normal.z < -0.99, "downward")
+    (x0, y0), (x1, y1) = ((v - 1e-3 for v in idt.STAIR_WELL[0]), (v + 1e-3 for v in idt.STAIR_WELL[1]))
+    edges = paint_faces("D037", "Upper floor slab | 6 in", "Warm white plaster",
+                        lambda normal, points: abs(normal.z) < 0.1 and all(x0 <= p.x <= x1 and y0 <= p.y <= y1 for p in points),
+                        "stair-well edge")
+    if edges != 4:
+        raise RuntimeError(f"expected the stair well's 4 slab edges, painted {edges}")
+
+
+def fix_bath_facade_frame():
+    """F-49 (D038): the front facade's frame no longer runs through the master shower."""
+    if snapshot(obj(idt.FRAME_FASCIA)) != [[round(v, 4) for v in corner] for corner in idt.FRAME_FASCIA_BOUNDS]:
+        raise RuntimeError(f"{idt.FRAME_FASCIA} is {snapshot(obj(idt.FRAME_FASCIA))}, not v2's")
+    set_boxes("F-49", idt.FRAME_FASCIA, list(idt.FRAME_FASCIA_KEEP), "its ledge in the master bath and a zero-width box removed")
+    remove("F-49", idt.FRAME_RETURN)
+
+
+def fix_interiors():
+    for name, values in S12_MATERIALS.items():
+        new_material(name, *values)
+    for step in (fix_interior_floors, fix_closet_wall, fix_master_wc_wall, fix_showers, fix_vanities, fix_laundry,
+                 fix_closets, fix_interior_bases, fix_stair_finishes, fix_bath_facade_frame):
+        step()
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -863,7 +1094,7 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09 and S11 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-41, the owner's carport garage door (D022) and S11 kitchen joinery (D026), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-49, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
@@ -871,7 +1102,7 @@ try:
                  fix_master_wc, fix_powder_door, fix_master_partition, fix_bedroom_3_doors, fix_master_bedroom_door,
                  fix_door_hands, fix_master_wardrobe_door, fix_laundry_door, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room):  # these last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room, fix_interiors):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

@@ -1,0 +1,255 @@
+{
+ "run_at_utc": "2026-11-13T18:29:59+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "01",
+   "level": "/Game/House/Maps/L_House_01_GF_Shell",
+   "content": "/Game/House/Architecture/01_GF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/01_GF_Shell/SceneImport_Modelo-VIII-v3_1-01-gf-shell.SceneImport_Modelo-VIII-v3_1-01-gf-shell",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source": "<repo>/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 31
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 5,
+    "StaticMesh": 35
+   },
+   "assets_added": [
+    "Carport_floor___polished_concrete",
+    "Polished_concrete_floor",
+    "Storage_closet_floor___polished_concrete",
+    "Tile_base___ground-floor_hall",
+    "Tile_base___half_bath"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "02",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "content": "/Game/House/Architecture/02_UF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/02_UF_Shell/SceneImport_Modelo-VIII-v3_1-02-uf-shell.SceneImport_Modelo-VIII-v3_1-02-uf-shell",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source": "<repo>/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 35
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 45
+   },
+   "assets_added": [
+    "Tile_base___bedroom_1",
+    "Tile_base___bedroom_2",
+    "Tile_base___bedroom_3",
+    "Tile_base___closets",
+    "Tile_base___laundry",
+    "Tile_base___master_bath",
+    "Tile_base___master_bedroom",
+    "Tile_base___shared_bath",
+    "Tile_base___upstairs_hall",
+    "Tile_base___walk-in_closets"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "03",
+   "level": "/Game/House/Maps/L_House_03_Roof",
+   "content": "/Game/House/Architecture/03_Roof",
+   "scene_import_asset": "/Game/House/Architecture/03_Roof/SceneImport_Modelo-VIII-v3_1-03-roof.SceneImport_Modelo-VIII-v3_1-03-roof",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source": "<repo>/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 15
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 15
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "06",
+   "level": "/Game/House/Maps/L_House_06_GF_Partitions",
+   "content": "/Game/House/Architecture/06_GF_Partitions",
+   "scene_import_asset": "/Game/House/Architecture/06_GF_Partitions/SceneImport_Modelo-VIII-v3_1-06-gf-partitions.SceneImport_Modelo-VIII-v3_1-06-gf-partitions",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+   "source": "<repo>/exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 14
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 15
+   },
+   "assets_added": [
+    "Under-stair_closet_left___wall_above"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "07",
+   "level": "/Game/House/Maps/L_House_07_UF_Partitions",
+   "content": "/Game/House/Architecture/07_UF_Partitions",
+   "scene_import_asset": "/Game/House/Architecture/07_UF_Partitions/SceneImport_Modelo-VIII-v3_1-07-uf-partitions.SceneImport_Modelo-VIII-v3_1-07-uf-partitions",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+   "source": "<repo>/exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 117
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 117
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "08",
+   "level": "/Game/House/Maps/L_House_08_Stairs",
+   "content": "/Game/House/Architecture/08_Stairs",
+   "scene_import_asset": "/Game/House/Architecture/08_Stairs/SceneImport_Modelo-VIII-v3_1-08-stairs.SceneImport_Modelo-VIII-v3_1-08-stairs",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+   "source": "<repo>/exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 28
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 30
+   },
+   "assets_added": [
+    "Tile_base___stair",
+    "Tile_base___stair_landing"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "09",
+   "level": "/Game/House/Maps/L_House_09_Fixtures",
+   "content": "/Game/House/Fixtures/09_Fixtures",
+   "scene_import_asset": "/Game/House/Fixtures/09_Fixtures/SceneImport_Modelo-VIII-v3_1-09-fixtures.SceneImport_Modelo-VIII-v3_1-09-fixtures",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source": "<repo>/exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 11,
+    "StaticMesh": 95
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 13,
+    "StaticMesh": 118
+   },
+   "assets_added": [
+    "Bathroom_wall_tile",
+    "Closet_hanger_rod___bedroom_1_closet",
+    "Closet_hanger_rod___bedroom_2_walk-in_closet",
+    "Closet_hanger_rod___bedroom_3_walk-in_closet",
+    "Closet_hanger_rod___master_walk-in_closet",
+    "Closet_shelf___bedroom_1_closet",
+    "Closet_shelf___bedroom_2_walk-in_closet",
+    "Closet_shelf___bedroom_3_walk-in_closet",
+    "Closet_shelf___master_walk-in_closet",
+    "GF_powder_vanity",
+    "GF_powder_vanity___handles",
+    "GF_powder_vanity___top",
+    "Laundry_wire_shelf___brackets",
+    "Linen_closet_shelves",
+    "Master_shower_drain",
+    "Master_shower_head",
+    "Master_shower_valve",
+    "Master_shower_wall_tile",
+    "Primary_vanity_v2___handles",
+    "Shared_shower_drain",
+    "Shared_shower_head",
+    "Shared_shower_valve",
+    "Shared_shower_wall_tile",
+    "UF_shared_vanity_v2___handles",
+    "Wire_shelving"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "13",
+   "level": "/Game/House/Maps/L_House_13_Plumbing",
+   "content": "/Game/House/Fixtures/13_Plumbing",
+   "scene_import_asset": "/Game/House/Fixtures/13_Plumbing/SceneImport_Modelo-VIII-v3_1-13-plumbing.SceneImport_Modelo-VIII-v3_1-13-plumbing",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
+   "source": "<repo>/exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 36
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 36
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "14",
+   "level": "/Game/House/Maps/L_House_14_Electrical_Devices",
+   "content": "/Game/House/Fixtures/14_Electrical_Devices",
+   "scene_import_asset": "/Game/House/Fixtures/14_Electrical_Devices/SceneImport_Modelo-VIII-v3_1-14-electrical.SceneImport_Modelo-VIII-v3_1-14-electrical",
+   "stored_source": "<s08-worktree>/exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+   "source": "<repo>/exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 93
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 93
+   },
+   "assets_added": [],
+   "assets_removed": []
+  }
+ ]
+}

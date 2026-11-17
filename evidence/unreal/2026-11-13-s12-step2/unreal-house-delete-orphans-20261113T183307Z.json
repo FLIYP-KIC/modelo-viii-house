@@ -1,0 +1,95 @@
+{
+ "run_at_utc": "2026-11-13T18:33:07+00:00",
+ "orphans": [
+  {
+   "id": "03",
+   "asset": "/Game/House/Architecture/03_Roof/White_frame_left_return",
+   "deleted": true
+  },
+  {
+   "id": "07",
+   "asset": "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall",
+   "deleted": true
+  },
+  {
+   "id": "07",
+   "asset": "/Game/House/Architecture/07_UF_Partitions/Master_WC_privacy_wall___wall_001",
+   "deleted": true
+  },
+  {
+   "id": "07",
+   "asset": "/Game/House/Architecture/07_UF_Partitions/Master_bathroom_WC_wall___jamb_return",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/GF_powder_lavatory_v2___waste_trap",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Laundry_utility_sink_v2___rim",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_001",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_002",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_003",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_004",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_005",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_006",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_007",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_008",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_009",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_010",
+   "deleted": true
+  },
+  {
+   "id": "09",
+   "asset": "/Game/House/Fixtures/09_Fixtures/Wardrobe_shelf_011",
+   "deleted": true
+  }
+ ]
+}

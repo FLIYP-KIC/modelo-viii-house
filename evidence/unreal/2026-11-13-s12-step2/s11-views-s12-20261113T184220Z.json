@@ -1,0 +1,168 @@
+{
+ "started_at_utc": "2026-11-13T18:40:53+00:00",
+ "spots_set": "s12",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261113T184053Z",
+ "exposure_offsets": [
+  1.0,
+  2.0
+ ],
+ "exposure_offset_before": 0.0,
+ "exposure_offset_after": 0.0,
+ "finished_at_utc": "2026-11-13T18:42:20+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "the master shower's half-width glass, its wall tile, head and drain (F-42, F-49)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-shower-lit-exp+1.png",
+   "bytes": 1787560,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the master shower's half-width glass, its wall tile, head and drain (F-42, F-49)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-shower-lit-exp+2.png",
+   "bytes": 1519106,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "door 7 at the partition after the 3'-1\" WC wall, the hung double vanity (F-43)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-door7-lit-exp+1.png",
+   "bytes": 2040464,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "door 7 at the partition after the 3'-1\" WC wall, the hung double vanity (F-43)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-door7-lit-exp+2.png",
+   "bytes": 1748470,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the shared bath: the hung vanity with drawers, the shower's glass panel and tile (F-42)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/shared-bath-lit-exp+1.png",
+   "bytes": 1742299,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the shared bath: the hung vanity with drawers, the shower's glass panel and tile (F-42)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/shared-bath-lit-exp+2.png",
+   "bytes": 1531757,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the half bath's new vanity under its basin (F-44)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/half-bath-lit-exp+1.png",
+   "bytes": 2206312,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the half bath's new vanity under its basin (F-44)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/half-bath-lit-exp+2.png",
+   "bytes": 1934294,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the laundry tub on legs and the wire shelf's brackets (F-45)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/laundry-lit-exp+1.png",
+   "bytes": 2241568,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the laundry tub on legs and the wire shelf's brackets (F-45)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/laundry-lit-exp+2.png",
+   "bytes": 1947983,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the passage inside door 3, up at the closed wall over the storage closet (F-46)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/passage-lit-exp+1.png",
+   "bytes": 2069639,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the passage inside door 3, up at the closed wall over the storage closet (F-46)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/passage-lit-exp+2.png",
+   "bytes": 1842879,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the master walk-in closet's wire shelving and rod (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-wic-lit-exp+1.png",
+   "bytes": 1883074,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the master walk-in closet's wire shelving and rod (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/master-wic-lit-exp+2.png",
+   "bytes": 1607703,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the stepped tile base on the stair (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/stair-lit-exp+1.png",
+   "bytes": 1862267,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the stepped tile base on the stair (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/stair-lit-exp+2.png",
+   "bytes": 1598004,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "bedroom 3's walk-in closet shelving on its left and front walls (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/bedroom3-wic-lit-exp+1.png",
+   "bytes": 1783122,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "bedroom 3's walk-in closet shelving on its left and front walls (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/bedroom3-wic-lit-exp+2.png",
+   "bytes": 1494895,
+   "r.ExposureOffset": 2.0
+  },
+  {
+   "spot": "the upstairs hall's tile base (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/upstairs-hall-lit-exp+1.png",
+   "bytes": 2155192,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "the upstairs hall's tile base (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261113T184053Z/upstairs-hall-lit-exp+2.png",
+   "bytes": 1887413,
+   "r.ExposureOffset": 2.0
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 20
+}

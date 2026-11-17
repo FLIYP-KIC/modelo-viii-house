@@ -28,7 +28,8 @@ add a room variant only where a room really differs (How to dress a room, below)
 | Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
 
 Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
-`MI_Metal_ApplianceDark`, `MI_Metal_BrushedChrome`, `MI_Porcelain_White`, `MI_Water_Still`.
+`MI_Metal_ApplianceDark`, `MI_Metal_BrushedChrome`, `MI_Porcelain_White`, `MI_Water_Still`, and S12's three stand-ins
+`MI_Tile_BathWall`, `MI_Concrete_Polished` and `MI_Metal_WireShelving` (D037).
 
 **Noted at the approval, for later rooms and sessions** (checklist results in the
 [step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
@@ -48,7 +49,7 @@ Each later room's look approval runs the same checklist ([phase 3](build-plan/ph
 | Piece | Where | Made by |
 | --- | --- | --- |
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
-| House instances (17, one per Blender material), room variants (1) and staging instances (2) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| House instances (20, one per Blender material), room variants (1) and staging instances (2) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
 | Textures | `/Game/House/Textures/PolyHaven/<asset>`, `/Game/House/Textures/ambientCG/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
@@ -159,6 +160,9 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `MI_Porcelain_White` | White porcelain | glazed vitreous china | 0.80, roughness 0.06 |
 | `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
 | `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
+| `MI_Tile_BathWall` | Bathroom wall tile | the showers' wall tile and the wall behind the WCs (A-6, A-5; S12, D037); a stand-in for step 3 | 0.80/0.79/0.76, roughness 0.15, 60 × 40 cm, 2 mm joints |
+| `MI_Concrete_Polished` | Polished concrete floor | the carport's and the storage closet's floors (A-6; S12, D037); a stand-in for step 3 and S13 | Concrete Wall 008, 0.42/0.41/0.39, roughness 0.3, normal 0.2 |
+| `MI_Metal_WireShelving` | Wire shelving | the closets' and the laundry's white wire shelving (A-6 details 3-6; S12, D037); solid boards for now | 0.80/0.80/0.78, roughness 0.45 |
 
 Room variants (child instances with no Blender material; `object_overrides` in `materials.json` says where they go):
 
