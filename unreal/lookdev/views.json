@@ -75,6 +75,19 @@
    {"id": "master-shower-floor", "name": "S12 step 4 diagnosis: the master shower's floor, to see whether the mosaic variant renders", "location": [260, -170, 410], "rotation": [-55, 115, 0]},
    {"id": "shared-shower-floor", "name": "S12 step 4 diagnosis: the shared shower's floor", "location": [630, -900, 410], "rotation": [-55, -25, 0]},
    {"id": "shared-bath-mirror", "name": "S12 step 4 diagnosis: the shared bath's mirror, nearly face-on from the doorway side", "location": [475, -915, 420], "rotation": [-5, -80, 0]}
+  ],
+  "s13": [
+   {"id": "front", "name": "S13 step 2: the front from the street, the frame around window A and the garage door", "location": [384, 900, 250], "rotation": [5, -90, 0]},
+   {"id": "front-three-quarter", "name": "S13 step 2: the front and the right side from the right front corner", "location": [1300, 800, 250], "rotation": [3, -129, 0]},
+   {"id": "rear", "name": "S13 step 2: the rear, door 2 and windows D", "location": [384, -2400, 250], "rotation": [5, 90, 0]},
+   {"id": "right", "name": "S13 step 2: the right side, windows C, D, F and G, the concrete panel at its front end", "location": [1600, -800, 250], "rotation": [5, 180, 0]},
+   {"id": "left", "name": "S13 step 2: the left side, windows D and E, the porch and the frame's left member", "location": [-850, -800, 250], "rotation": [5, 0, 0]},
+   {"id": "front-frame", "name": "S13 step 2: close to the frame's top band and left member", "location": [300, 450, 380], "rotation": [2, -90, 0]},
+   {"id": "right-front-corner", "name": "S13 step 2: the concrete panel and the corner of the tiled volume (F-51, F-59)", "location": [1050, 300, 420], "rotation": [-5, -131.5, 0]},
+   {"id": "window-d-left", "name": "S13 step 2: a pair of windows D on the left wall, sashes, sill and drip (F-53, F-54)", "location": [-250, -853, 175], "rotation": [0, 0, 0]},
+   {"id": "door-1-porch", "name": "S13 step 2: door 1 from the porch, its frame and pull bar (F-53, F-55)", "location": [70, -320, 130], "rotation": [0, -90, 0]},
+   {"id": "drain-outlet", "name": "S13 step 2: a leader outlet over its splash block at the rear left (F-57)", "location": [-140, -1480, 60], "rotation": [-23, -32, 0]},
+   {"id": "master-bedroom-front", "name": "S13 step 2: the master bedroom's front wall from inside, where the tiled volume lay on it (F-59)", "location": [620, -350, 400], "rotation": [5, 90, 0]}
   ]
  }
 }

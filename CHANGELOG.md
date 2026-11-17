@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-17 — S13 step 2: the exterior rebuilt in Blender (D040)
+
+- The owner approved the step 2 list ("Approve the list"). Both masters are rebuilt by `build_v3.py` with the new `scripts/exterior_detail.py` (18 offline tests): the frame around the master window is a 2'-6" box on the front plane with its 1'-8" left member (F-50); A-3's exposed concrete is a 1'-0" panel in the right wall (F-51); the slab edges are plaster (F-52); every window and glass door has A-6's frame sizes, sills and drips (F-53), windows D their two sashes (F-54), door 1 a 3'-0" pull bar (F-55); the roof drains have outlets (F-57). Found while building and fixed: two splash blocks floating at the floor's level (F-58) and overlapping surfaces on the facades that would flicker in Unreal (F-59). The roof stays flat (F-56 was not asked for).
+- Room audits 284 ok of 286 (as before, plus EX-01…EX-17), master audit 25/25; the export changed groups 01, 02, 03, 04, 05 and 13 (39 objects added, none removed; 705 meshes). Pictures in `evidence/v3/s13-step2/` ([session](docs/sessions/2026-11-17-claude-s13-step2.md)). Unreal is next.
+
 ## 2026-11-17 — S13 step 1: the exterior survey (read-only)
 
 - S13, the exterior envelope, has started. The four facades, the roof and the carport of v3.1 were compared with A-3 (and its vectors), A-6, A-2, A-1, E-1 and T-1's rendering. Nothing in the model or in Unreal changed.

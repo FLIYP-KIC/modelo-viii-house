@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-02-uf-shell",
-  "exported_at_utc": "2026-11-13T15:20:44+00:00",
+  "exported_at_utc": "2026-11-17T16:58:19+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
   "drawing_reference": "A-2 upper floor plan; A-3/A-4",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 45
+      "actual": 46
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 45,
-      "expected": 45
+      "actual": 46,
+      "expected": 46
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 45,
+        "compared": 46,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 45,
+        "compared": 46,
         "over_tolerance_m": {}
       }
     },
@@ -123,6 +123,34 @@
   ],
   "skipped_hidden": [],
   "objects": [
+    {
+      "name": "Exposed concrete panel | right front",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Concrete",
+        "Warm white plaster"
+      ],
+      "mesh": "Exposed concrete panel | right front",
+      "bounds_m": [
+        [
+          7.5184,
+          0.28956,
+          2.8956
+        ],
+        [
+          7.6708,
+          0.59436,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "75efa182de1f2d5dbbaed48011830dca2346c2c61ba24d8119b0922ed19cb98a"
+      }
+    },
     {
       "name": "Porch canopy | A-2 low roof",
       "type": "MESH",
@@ -1274,14 +1302,14 @@
         ],
         [
           7.6708,
-          3.935984,
+          3.936,
           5.0292
         ]
       ],
       "geometry": {
-        "vertices": 8,
-        "faces": 6,
-        "sha256": "bd43aaed551893832ced71861198a1580abac0939ac5e131428bb266187d6e11"
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "48207607abc7ebd7f126812504170ab560989bf40fc266c9920711ed7ba7914f"
       }
     },
     {
@@ -1296,20 +1324,20 @@
       "mesh": "Upper floor finish",
       "bounds_m": [
         [
-          0.0,
-          -0.1524,
+          0.001,
+          -0.1514,
           2.5908
         ],
         [
-          7.6708,
-          15.977616,
+          7.6698,
+          15.976616,
           2.59842
         ]
       ],
       "geometry": {
         "vertices": 21,
         "faces": 14,
-        "sha256": "5546e80a04be067a9cfad9bd22bbad19cb086f1d60741a489acb6313fb631e2e"
+        "sha256": "b30cd32bf0a014795ef3fcd981b3f36da8def1579ae3234df8304cc764f7d80c"
       }
     },
     {
@@ -1343,8 +1371,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
-    "bytes": 160668,
-    "sha256": "076bde4a1d345bba7ae200d6db1b9e7d56a884ae79fa15ccb57cf861aa83e9fd"
+    "bytes": 164236,
+    "sha256": "57412738d4971161c3528c17dfe7d4b8d6f09c9c1fe962924429b5d54121c379"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -1358,6 +1386,7 @@
       "CoordAxisSign": 1
     },
     "model_names": [
+      "Exposed concrete panel | right front",
       "Porch canopy | A-2 low roof",
       "Tile base | bedroom 1",
       "Tile base | bedroom 2",
@@ -1405,6 +1434,7 @@
       "Upper floor slab | 6 in"
     ],
     "geometry_names": [
+      "Exposed concrete panel | right front",
       "Porch canopy | A-2 low roof",
       "Tile base | bedroom 1",
       "Tile base | bedroom 2",

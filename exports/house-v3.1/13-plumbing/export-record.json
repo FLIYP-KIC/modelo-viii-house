@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-13-plumbing",
-  "exported_at_utc": "2026-11-13T15:20:52+00:00",
+  "exported_at_utc": "2026-11-17T16:58:26+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/13-plumbing/export-spec.json",
   "drawing_reference": "P-1\u2026P-3 plumbing plans (positions per P-x, \u00b15 cm)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 36
+      "actual": 44
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 36,
-      "expected": 36
+      "actual": 44,
+      "expected": 44
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 36,
+        "compared": 44,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 36,
+        "compared": 44,
         "over_tolerance_m": {}
       }
     },
@@ -190,18 +190,18 @@
         [
           -0.4556,
           10.7194,
-          0.00762
+          -0.2032
         ],
         [
           0.0016,
           11.1766,
-          0.05762
+          -0.1532
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "c4adc079df642224f53f79db8205431eef8e432357487945f0871bcce8c93494"
+        "sha256": "c30011ab23d4ba7cea26528940b6f1808da408526b7bdaed684f84f1c4fdf8b3"
       }
     },
     {
@@ -323,20 +323,20 @@
       "mesh": "A2-008 | splash block 18 x 18 in | Exterior",
       "bounds_m": [
         [
-          0.8394,
+          0.81077,
           0.5324,
-          0.00762
+          -0.17374
         ],
         [
-          1.2966,
+          1.26797,
           0.9896,
-          0.05762
+          -0.12374
         ]
       ],
       "geometry": {
         "vertices": 8,
         "faces": 6,
-        "sha256": "a6b3c4b15c3a594a0177677fa9930f8623b104045cecf757aadd5c63a2f29ffa"
+        "sha256": "52c6abfecf777f4e57bdaa9501948b9764c6ab694a38eee0b31cf029735dcd83"
       }
     },
     {
@@ -580,6 +580,222 @@
         "vertices": 8,
         "faces": 6,
         "sha256": "8c766bf397089afdadb7998429f2cdec7ddda15f00c22d51e318da301f30e593"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-001",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-001",
+      "bounds_m": [
+        [
+          -0.1016,
+          15.6339,
+          -0.1024
+        ],
+        [
+          0.0,
+          15.7101,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d10d7a62e0f371a01b1e9a57465e8ea529e674792e3a162bd6dec4ee08a05fe6"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-002",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-002",
+      "bounds_m": [
+        [
+          7.6708,
+          15.6339,
+          -0.1024
+        ],
+        [
+          7.7724,
+          15.7101,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "8b2973ab5acb69b97b4b56c03c3d8528591e821f84e64878c4396f92cdbd8950"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-003",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-003",
+      "bounds_m": [
+        [
+          -0.1016,
+          10.9099,
+          -0.1024
+        ],
+        [
+          0.0,
+          10.9861,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e9cfdafea475da18769bbe99491c4640c255a3a2345647702e01022c5e9b4cac"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-004",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-004",
+      "bounds_m": [
+        [
+          7.6708,
+          10.9099,
+          -0.1024
+        ],
+        [
+          7.7724,
+          10.9861,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "c4ed92d35d94bf60a5696cfe13cd7f8b7a4c2d39130aa8848052ad4afe473389"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-005",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-005",
+      "bounds_m": [
+        [
+          -0.1016,
+          6.2099,
+          -0.1024
+        ],
+        [
+          0.0,
+          6.2861,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f0de42d92b41ae34927c8402058dc8a2eb9c535444c9c860044703ee85852b17"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-006",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-006",
+      "bounds_m": [
+        [
+          7.6708,
+          6.2099,
+          -0.1024
+        ],
+        [
+          7.7724,
+          6.2861,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2be0b56301916046683c72bd774edc472b6222880c5667d48c98702cf408481e"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-007",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-007",
+      "bounds_m": [
+        [
+          7.6708,
+          0.7459,
+          -0.1024
+        ],
+        [
+          7.7724,
+          0.8221,
+          -0.0262
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "d4e73fccd014f338be3225b8cfb61e23f17529831d7ca51fe6a0e9996599ea7f"
+      }
+    },
+    {
+      "name": "Drain outlet | A2-008",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "White porcelain"
+      ],
+      "mesh": "Drain outlet | A2-008",
+      "bounds_m": [
+        [
+          1.16637,
+          0.7229,
+          -0.07294
+        ],
+        [
+          1.26797,
+          0.7991,
+          0.00326
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "6b390bdb5f432818aa99448baaa5f61c58f0f3e0f2b532743e5ffa994c24e875"
       }
     },
     {
@@ -1098,8 +1314,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
-    "bytes": 151164,
-    "sha256": "0f2624ec3269fa6888b05ab2026bf8f3abf0b0ba9039981f2dba0b7c6a00d560"
+    "bytes": 175708,
+    "sha256": "262753ac4831335669dd1748928a45181caf8883a23ea26c3eea02b237fce18c"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -1130,6 +1346,14 @@
       "A2-015 | roof drain | Roof",
       "A2-016 | roof drain | Roof",
       "A2-017 | roof drain | Roof",
+      "Drain outlet | A2-001",
+      "Drain outlet | A2-002",
+      "Drain outlet | A2-003",
+      "Drain outlet | A2-004",
+      "Drain outlet | A2-005",
+      "Drain outlet | A2-006",
+      "Drain outlet | A2-007",
+      "Drain outlet | A2-008",
       "P1-001 | ball valve in box, 3/4 in | Exterior",
       "P1-002 | cleanout flush with floor or grade, 3 in | Exterior",
       "P1-003 | cleanout flush with floor or grade, 3 in | Exterior",
@@ -1168,6 +1392,14 @@
       "A2-015 | roof drain | Roof",
       "A2-016 | roof drain | Roof",
       "A2-017 | roof drain | Roof",
+      "Drain outlet | A2-001",
+      "Drain outlet | A2-002",
+      "Drain outlet | A2-003",
+      "Drain outlet | A2-004",
+      "Drain outlet | A2-005",
+      "Drain outlet | A2-006",
+      "Drain outlet | A2-007",
+      "Drain outlet | A2-008",
       "P1-001 | ball valve in box, 3/4 in | Exterior",
       "P1-002 | cleanout flush with floor or grade, 3 in | Exterior",
       "P1-003 | cleanout flush with floor or grade, 3 in | Exterior",

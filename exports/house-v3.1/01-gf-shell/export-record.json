@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-01-gf-shell",
-  "exported_at_utc": "2026-11-13T15:20:43+00:00",
+  "exported_at_utc": "2026-11-17T16:58:18+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/01-gf-shell/export-spec.json",
   "drawing_reference": "A-1 ground floor plan (PDF 2); A-3/A-4 elevations and sections",
@@ -290,7 +290,7 @@
           0.0
         ],
         [
-          7.6708,
+          7.6698,
           6.4772,
           0.00762
         ]
@@ -298,7 +298,7 @@
       "geometry": {
         "vertices": 24,
         "faces": 18,
-        "sha256": "f3fb9d949dd9807a78fe2fc7ea7f9742d5ead8a18b4d1acb7c7748385e349287"
+        "sha256": "087ca135fec0efe4dad9de118fdaf7f8a38d054afc5eee1e54fba48c7211564c"
       }
     },
     {
@@ -582,20 +582,20 @@
       "mesh": "Ground floor finish",
       "bounds_m": [
         [
-          0.0,
+          0.001,
           5.9436,
           0.0
         ],
         [
-          7.6708,
-          15.9776,
+          7.6698,
+          15.9766,
           0.00762
         ]
       ],
       "geometry": {
         "vertices": 40,
         "faces": 30,
-        "sha256": "fda8525f908d50033ee82eb9185914601fd2c69e83224d918cd327f9402e51eb"
+        "sha256": "a2b7ba150105f51f16e3fbce06d0ccfb9248bb01f61b65e4bae2e56fa2dc51a5"
       }
     },
     {
@@ -604,7 +604,8 @@
       "parent": null,
       "converted_from_curve": false,
       "materials": [
-        "Concrete"
+        "Concrete",
+        "Warm white plaster"
       ],
       "mesh": "Ground slab | footprint A-1",
       "bounds_m": [
@@ -1085,8 +1086,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
-    "bytes": 126428,
-    "sha256": "879047c7c6c17f73e07d76eae33d337787e8bf12374b4b201aa75eda8ef12a8b"
+    "bytes": 126604,
+    "sha256": "f34348f24f2f17329e893a155caf4ad3169cbbef408a4b307edf8561563b25e3"
   },
   "fbx_contents": {
     "fbx_version": 7400,

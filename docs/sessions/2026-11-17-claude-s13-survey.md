@@ -116,3 +116,11 @@ No geometry, no Unreal content and no material changed. Records only:
 
 The owner approves, changes or rejects the step 2 list (and chooses whether to build the roof's falls). Then step 2
 in Blender, in this branch and worktree.
+
+## Correction (2026-11-17, S13 step 2)
+
+Two numbers above were revised while building step 2 ([step 2 session](2026-11-17-claude-s13-step2.md), D040), and
+the text above is kept as written: door 1's pull bar is 3'-0" long, 2'-6"–5'-6" up (A-3's and A-6's vectors agree;
+the scaled 3'-9" and "about 4'-6"" were misread from pictures), and F-51 became a 1'-0" stretch of the existing 6"
+right wall with a concrete face, not a 4" fin, because that wall already runs to the front there.
+
