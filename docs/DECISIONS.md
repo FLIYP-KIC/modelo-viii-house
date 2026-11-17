@@ -418,3 +418,17 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Unchanged:** every opening's size and position, the doors' sizes, the rooms, the levels, the garage door, the toilets' facings. No object is removed or renamed; 39 objects are added. Groups 01, 02, 03, 04, 05 and 13 are reimported by the update runbook.
 - **Why:** the owner approved the survey's list; the drawings are the source for the house's geometry; F-58 and F-59 are model errors with no design choice in them.
 - **Approved in Unreal:** after the reimport of groups 01, 02, 03, 04, 05 and 13 (house check 19/19, 705 meshes, look-dev 717/718 slots, floor fallback 2/2) and eleven exterior pictures, the owner answered "Approve the changes" (2026-11-17). Backup `ModelVIII-20261117T182036Z.zip`.
+
+## D041 — the S13 exterior looks and lights (owner, one decision at a time, 2026-11-17)
+
+- **Trigger:** S13 step 3. Six looks put to the owner one at a time in plain language, with a recommendation; the developer's T-1 rendering (light grey textured walls, a white frame, a garage door of dark tinted glass in a black frame) was the reference.
+- **Answers:**
+  1. **Polished concrete** (the carport and the storage closet, `MI_Concrete_Polished`): "Download a texture" (not the recommended no-download grey). From four ambientCG candidates shown as previews the owner picked **Concrete 034** (smooth trowelled, soft mottling, 110 × 55 cm, CC0). Downloaded, checked and registered under TOOLING_SECURITY.md (`evidence/lookdev/2026-11-17-s13-texture-downloads.json`, ASSET_SOURCES.md); a light warm grey (0.42 linear) with a polished sheen (roughness 0.28).
+  2. **Exposed concrete** (the right front panel, F-51; also the splash blocks, the driveway's indicative extension and the water meter's box): **smoother and lighter** (not the recommended formed look): Concrete 034, matte, 0.45 linear.
+  3. **Facade tile** (RFI-008, still open): **60 × 120 cm light-grey stone-look tile**, long side horizontal, 2 mm joints (recommended), provisional.
+  4. **Roof coating:** **white reflective elastomeric** (recommended).
+  5. **Garage door:** **dark tinted glass in a black frame** (recommended), two room variants on the door alone; the windows keep clear glass and bronze.
+  6. **Exterior lights** (E1-024, E1-034…E1-037): **the same assumed fixtures as inside** (recommended): four 12-inch LED ceiling lights at 1,100 lm and the pier's LED wall light at 450 lm, 3000 K, off in `day`, on in `day-lights-on` (RFI-007).
+- **One script change:** Concrete 034 is a 2:1 photo, so the opaque masters gain `TextureAspect` (V repeat over U repeat, default 1: every other material is unchanged), filled from the texture set's `aspect`.
+- **Status:** the changed and new instances stay `proposed` until the owner approves them on the step 4 stills.
+- **Why:** the owner's choices; the drawings leave these finishes to the developer or unspecified, and T-1 is the developer's own look.

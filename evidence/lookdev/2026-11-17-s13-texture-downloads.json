@@ -1,0 +1,71 @@
+{
+ "session": "S13 step 3 (2026-11-17)",
+ "source": "ambientCG (ambientcg.com), asset Concrete034, 2K-JPG download; details from its public API (api/v2/full_json?id=Concrete034): 110 x 55 cm, released 2020-11-01, creation method PBRApproximated",
+ "licence": "CC0 1.0 (docs.ambientcg.com/license: all ambientCG assets, files and preview renders)",
+ "owner_approval": "2026-11-17, in the S13 step 3 session: the owner chose 'Download a texture' for the polished concrete, then picked Concrete 034 (D) from four ambientCG candidates shown as their 512 px previews (Concrete 048, 047 A, 016, 034; the previews only were fetched first, into ~/Tools/quarantine/2026-11-17-s13-ambientcg-previews/)",
+ "quarantine_folder": "~/Tools/quarantine/2026-11-17-s13-ambientcg/",
+ "archive": {
+  "file": "Concrete034_2K-JPG.zip",
+  "url": "https://ambientcg.com/get?file=Concrete034_2K-JPG.zip",
+  "bytes": 10598720,
+  "expected_bytes": 10598720,
+  "size_match": true,
+  "sha256": "fafd7cd3aee2b703abbb12b7810ef565ab76ac7ea3b1ea9a73b088e423e670b3",
+  "not_extracted": [
+   "Concrete034_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
+   "Concrete034_2K-JPG.usdc",
+   "Concrete034_2K-JPG.mtlx",
+   "Concrete034_2K-JPG.tres",
+   "Concrete034_2K-JPG_Displacement.jpg",
+   "Concrete034_2K-JPG_NormalGL.jpg",
+   "Concrete034_2K-JPG_Roughness.jpg",
+   "Concrete034.png (preview)"
+  ]
+ },
+ "check": "ambientCG publishes no checksums; the archive's size matched the API's stated size, and the two maps are 2048 x 1024 baseline JPEGs (file(1)), matching the stated 110 x 55 cm",
+ "files": [
+  {
+   "asset": "Concrete034",
+   "map": "Color",
+   "file": "Concrete034/Concrete034_2K-JPG_Color.jpg",
+   "from_archive": "Concrete034_2K-JPG.zip",
+   "bytes": 1156573,
+   "sha256": "fa27982687596d7aa080db1e9b88c30f48a3c32eb3e50b27a2ea27c431e4cde9",
+   "checked": true
+  },
+  {
+   "asset": "Concrete034",
+   "map": "NormalDX",
+   "file": "Concrete034/Concrete034_2K-JPG_NormalDX.jpg",
+   "from_archive": "Concrete034_2K-JPG.zip",
+   "bytes": 3329071,
+   "sha256": "9161603c65b2056e2bdf2c28042a801e84e73a60574f086221b6c8f984971f8e",
+   "checked": true
+  }
+ ],
+ "linear_mean": {
+  "value": [
+   0.482,
+   0.482,
+   0.482
+  ],
+  "method": "the colour map's sRGB values converted to linear and averaged over a 512 x 256 resample (Pillow, python3 -I, reading the file by path)"
+ },
+ "scan": {
+  "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-17-s13-ambientcg --output work/s13-ambientcg-scan.json",
+  "summary": {
+   "executables": 0,
+   "scripts": 0,
+   "binaries": 3,
+   "links_outside": 0,
+   "files_with_hidden_unicode": 0,
+   "files_with_instruction_phrases": 0,
+   "files_with_risky_calls": 0,
+   "files_with_encoded_blobs": 0,
+   "files_with_urls": 0
+  },
+  "result": "the 3 'binaries' are the two JPEG maps and the downloaded zip itself; nothing else flagged"
+ },
+ "in_git": false,
+ "note": "The image files are not committed (D013). The imported copies travel in the Unreal archives."
+}

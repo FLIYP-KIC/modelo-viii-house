@@ -136,7 +136,8 @@ class Graph:
 
 def mapping(g, sc, rotate):
     """UV in metres (UVs times UVToMetres, or a world box projection when WorldAligned is 1), and the texture UV
-    (that divided by TextureScale_m, turned 90 degrees when rotate is 1). Returns (uv_m, texture_uv)."""
+    (that divided by TextureScale_m across and TextureScale_m x TextureAspect along, turned 90 degrees when rotate is 1).
+    Returns (uv_m, texture_uv)."""
     uv_m = g.mul(g.node(unreal.MaterialExpressionTextureCoordinate, coordinate_index=0), sc["UVToMetres"])
     world = g.mul(g.unary(unreal.MaterialExpressionTruncateLWC, g.node(unreal.MaterialExpressionWorldPosition)), 0.01)
     x, y, z = (g.mask(world, c) for c in "RGB")
@@ -146,10 +147,12 @@ def mapping(g, sc, rotate):
     nx, ny, nz = (g.mask(normal, c) for c in "RGB")
     box = g.choose(nz, g.max(nx, ny), top, g.choose(ny, nx, front, side))
     uv_m = g.lerp(uv_m, box, sc["WorldAligned"])
-    texture_uv = g.div(uv_m, sc["TextureScale_m"])
-    if rotate is not None:
-        turned = g.append(g.mask(texture_uv, "G"), g.mul(g.mask(texture_uv, "R"), -1.0))
-        texture_uv = g.choose(rotate, 0.5, turned, texture_uv)
+    photo_m = uv_m
+    if rotate is not None:  # turn the metres first, so the photo's own U and V keep their repeats
+        turned = g.append(g.mask(uv_m, "G"), g.mul(g.mask(uv_m, "R"), -1.0))
+        photo_m = g.choose(rotate, 0.5, turned, uv_m)
+    # TextureAspect: the texture's V repeat over its U repeat (1 for a square photo; 0.5 for a 2:1 one, S13)
+    texture_uv = g.div(photo_m, g.append(sc["TextureScale_m"], g.mul(sc["TextureScale_m"], sc["TextureAspect"])))
     return uv_m, texture_uv
 
 

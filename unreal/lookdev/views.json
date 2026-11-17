@@ -87,7 +87,11 @@
    {"id": "window-d-left", "name": "S13 step 2: a pair of windows D on the left wall, sashes, sill and drip (F-53, F-54)", "location": [-250, -853, 175], "rotation": [0, 0, 0]},
    {"id": "door-1-porch", "name": "S13 step 2: door 1 from the porch, its frame and pull bar (F-53, F-55)", "location": [70, -320, 130], "rotation": [0, -90, 0]},
    {"id": "drain-outlet", "name": "S13 step 2: a leader outlet over its splash block at the rear left (F-57)", "location": [-140, -1480, 60], "rotation": [-23, -32, 0]},
-   {"id": "master-bedroom-front", "name": "S13 step 2: the master bedroom's front wall from inside, where the tiled volume lay on it (F-59)", "location": [620, -350, 400], "rotation": [5, 90, 0]}
+   {"id": "master-bedroom-front", "name": "S13 step 2: the master bedroom's front wall from inside, where the tiled volume lay on it (F-59)", "location": [620, -350, 400], "rotation": [5, 90, 0]},
+   {"id": "carport-floor", "name": "S13 step 3: the carport's polished concrete floor from inside the closed garage door", "location": [200, -80, 160], "rotation": [-20, -47, 0]},
+   {"id": "garage-door", "name": "S13 step 3: the garage door close, its tinted glass and black frame", "location": [450, 350, 140], "rotation": [0, -90, 0]},
+   {"id": "roof-above", "name": "S13 step 3: the roof from above the front left corner, its white coating", "location": [-600, 600, 1400], "rotation": [-27, -55, 0]},
+   {"id": "storage-closet", "name": "S13 step 3: the storage closet's polished concrete floor (as S12's spot)", "location": [475, -740, 110], "rotation": [-25, 25, 0]}
   ]
  }
 }

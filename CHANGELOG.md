@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-17 — S13 step 3: the exterior looks and lights decided (D041)
+
+- The owner decided six looks one at a time: a downloaded CC0 texture for the polished concrete (ambientCG Concrete 034, picked from four previews; size, SHA-256s and scan recorded), a smoother and lighter exposed concrete, 60 × 120 cm light-grey stone-look facade tile (RFI-008 provisional), a white reflective roof coating, dark tinted glass in a black frame for the garage door, and the five E-1 outdoor lights as inside.
+- Data: `materials.json` (the texture set, four instances, two garage-door variants), `lighting.json` (five fixtures), `views.json` (four spots); the opaque masters gain `TextureAspect` for a 2:1 photo (default 1, no other material changes). Unreal next ([session](docs/sessions/2026-11-17-claude-s13-looks.md)).
+
 ## 2026-11-17 — S13 step 2: the exterior rebuilt in Blender and Unreal, approved (D040)
 
 - The owner approved the step 2 list ("Approve the list"). Both masters are rebuilt by `build_v3.py` with the new `scripts/exterior_detail.py` (18 offline tests): the frame around the master window is a 2'-6" box on the front plane with its 1'-8" left member (F-50); A-3's exposed concrete is a 1'-0" panel in the right wall (F-51); the slab edges are plaster (F-52); every window and glass door has A-6's frame sizes, sills and drips (F-53), windows D their two sashes (F-54), door 1 a 3'-0" pull bar (F-55); the roof drains have outlets (F-57). Found while building and fixed: two splash blocks floating at the floor's level (F-58) and overlapping surfaces on the facades that would flicker in Unreal (F-59). The roof stays flat (F-56 was not asked for).

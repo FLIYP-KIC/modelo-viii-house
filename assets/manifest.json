@@ -303,6 +303,11 @@
       "sha256": "12a0c65882637b3d491787cdba6902bef3d398a67361b799be4a8afe077afe85"
     },
     {
+      "path": "evidence/lookdev/2026-11-17-s13-texture-downloads.json",
+      "bytes": 2993,
+      "sha256": "3a0a5962db1cbb46deba5ec0737fbc7e1f83b9aa679145fa5d480531f6fea5d7"
+    },
+    {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
       "bytes": 5978,
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"
@@ -2179,18 +2184,18 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 9558,
-      "sha256": "f2224377b74d49d4e0141d5a348bfb97c265d89d92f88620f40b6d1a3183391c"
+      "bytes": 10370,
+      "sha256": "d2f72b0e6c96ef79b9924347d54c33d9a2a23a7ef40f89f873a2f33fd6b9b3c8"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 27605,
-      "sha256": "898f91300d7ae2228d34478672e70dcdbf4e2db1dbf7b8f323d49d35ab8fe131"
+      "bytes": 30425,
+      "sha256": "01a12de3bb90633bbf0ae4eb88ccbe1fb045bb3c2c83fc2bc731b2f7d0ad9c8a"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 10671,
-      "sha256": "5ab2d030ba8cef3f35b7e490d09fc478abc1d3890c8079738799a077fa70eee0"
+      "bytes": 11346,
+      "sha256": "3dc0b47a04082c8c98530f5f873635960322219ebb17408351c15a3ef795c785"
     },
     {
       "path": "unreal/staging/staging.json",
