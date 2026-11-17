@@ -265,7 +265,8 @@
    "git_head": "da326b9afb6f8027ec3bafb8f68a0dfe45614aa7",
    "git_tree_had_changes": false,
    "note": "S11 fix F-31 (D033): half bath door 7 moved to its right wall; groups 01 and 06 reimported; house check 19/19",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-16T20:48:10+00:00"
   },
   {
    "name": "ModelVIII-20261112T191905Z.zip",
@@ -295,6 +296,21 @@
    "git_head": "3b3304e4f195987884d1dfdd9eb5771a40c17e49",
    "git_tree_had_changes": false,
    "note": "S12 step 2: interior detail reimported and approved (D037, D038); house check 19/19, 666 meshes",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261116T204744Z.zip",
+   "created_utc": "2026-11-16T20:47:44+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 510306058,
+   "sha256": "e520037a02d359e260a0f614c7100e1b237ae5bc7f69f3bd62508a2e90bf9650",
+   "files": 1582,
+   "tree_sha256": "0a51ea9a4b61960c88021958cf969c10e76f2cce68abb43ad0a2dcc2dcf60ce6",
+   "git_head": "3b3304e4f195987884d1dfdd9eb5771a40c17e49",
+   "git_tree_had_changes": false,
+   "note": "S12 steps 3-4: the interior looks, the 18 room lights and the upper-floor Nanite fallback, approved (D039)",
    "milestone": false
   }
  ]

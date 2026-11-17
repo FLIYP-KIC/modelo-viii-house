@@ -1,0 +1,59 @@
+{
+ "started_at_utc": "2026-11-16T16:38:07+00:00",
+ "spots_set": "s12-check",
+ "modes": [
+  "lit",
+  "basecolor"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261116T163807Z",
+ "finished_at_utc": "2026-11-16T16:38:38+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S12 step 4 diagnosis: the master shower's floor, to see whether the mosaic variant renders",
+   "mode": "lit",
+   "file": "work/s11-views-20261116T163807Z/master-shower-floor-lit.png",
+   "bytes": 2259601
+  },
+  {
+   "spot": "S12 step 4 diagnosis: the master shower's floor, to see whether the mosaic variant renders",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261116T163807Z/master-shower-floor-basecolor.png",
+   "bytes": 348156
+  },
+  {
+   "spot": "S12 step 4 diagnosis: the shared shower's floor",
+   "mode": "lit",
+   "file": "work/s11-views-20261116T163807Z/shared-shower-floor-lit.png",
+   "bytes": 2069177
+  },
+  {
+   "spot": "S12 step 4 diagnosis: the shared shower's floor",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261116T163807Z/shared-shower-floor-basecolor.png",
+   "bytes": 382467
+  },
+  {
+   "spot": "S12 step 4 diagnosis: the shared bath's mirror, nearly face-on from the doorway side",
+   "mode": "lit",
+   "file": "work/s11-views-20261116T163807Z/shared-bath-mirror-lit.png",
+   "bytes": 2171975
+  },
+  {
+   "spot": "S12 step 4 diagnosis: the shared bath's mirror, nearly face-on from the doorway side",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261116T163807Z/shared-bath-mirror-basecolor.png",
+   "bytes": 401961
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 6
+}

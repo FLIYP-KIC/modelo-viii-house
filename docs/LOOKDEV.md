@@ -6,8 +6,14 @@ a room without breaking the update loop. Decisions behind it: D004 (Unreal owns 
 D013 (storage), D014 (free/CC0 only), D021 (level layout), D023 (this system).
 
 **The S11 reference area's look is approved** (LOOK-001, D034, 2026-11-11). The 10 instances judged there are
-`approved`; the other 8 stay `proposed` until a room that shows them is approved. Approval is of the look, not of a
+`approved`; the other 8 stayed `proposed` until a room that shows them is approved (after the S12 approval below, 19
+are `approved` and 6 `proposed`). Approval is of the look, not of a
 product: tile sizes and products stay open until they are named (FIN-001, RFI-008, RFI-009).
+
+**The S12 rooms' looks are approved** (D039, 2026-11-16, on 36 day and 36 lights-on stills): the bathroom wall tile,
+white porcelain, still water, brushed chrome, the white shelving and four room variants (the shower mosaic, the
+one-piece stair, the shared bath's mirror and the ceilings' smoother plaster), with the rooms' 18 E-1 lights.
+`MI_Concrete_Polished` stays `proposed` for S13 to set with the carport.
 
 ## The approved look (S11, LOOK-001, D034)
 
@@ -28,19 +34,27 @@ add a room variant only where a room really differs (How to dress a room, below)
 | Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
 
 Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
-`MI_Metal_ApplianceDark`, `MI_Metal_BrushedChrome`, `MI_Porcelain_White`, `MI_Water_Still`, and S12's three stand-ins
-`MI_Tile_BathWall`, `MI_Concrete_Polished` and `MI_Metal_WireShelving` (D037).
+`MI_Metal_ApplianceDark` and `MI_Concrete_Polished` (S12's stand-in, for S13).
 
 **Noted at the approval, for later rooms and sessions** (checklist results in the
 [step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
 
 | Note | Where it goes |
 | --- | --- |
-| The ceiling plaster's bump reads grainy, like stipple, up close | try a finer or weaker bump when the next room is dressed |
+| The ceiling plaster's bump reads grainy, like stipple, up close | done in S12: `MI_Plaster_WarmWhite_Ceiling`, half the bump, on the ceilings only (D039) |
 | Worktop and table edges are square, with no rounding | DETAIL-001 (geometry, in Blender) |
 | The refrigerator and the cooktop are plain placeholder shapes | S16 appliances (D017) |
 | Reflections in the rear glass doors are coarse and stepped up close; contact shadows under small furniture are faint | software Lumen's limits (D008); S14 tunes the walkthrough |
 | The outside is a flat placeholder ground to the horizon | S15, the site |
+
+**Noted at the S12 approval** (D039; checklist results in the [S12 looks session](sessions/2026-11-13-claude-s12-looks.md)):
+
+| Note | Where it goes |
+| --- | --- |
+| The storage closet's concrete reads as a formed concrete wall laid flat (round tie holes, panel lines), not a polished floor | S13 sets `MI_Concrete_Polished` with the carport; a floor texture would be a new CC0 download, needing approval |
+| The shared bath's mirror renders dark at the room still's grazing angle | software Lumen's limit (D008), accepted for now; S14 may try a reflection capture |
+| With the lights on, a few tiny bright points shine on the corners of bedroom 1's closet-door frames | highlights, not holes (gone with the lights off); no action |
+| The rooms upstairs are empty and read very white | staging, if the owner wants it (STAGE-001's pattern) |
 
 Each later room's look approval runs the same checklist ([phase 3](build-plan/phase-3-realism.md)) on fresh pictures.
 
@@ -160,15 +174,19 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `MI_Porcelain_White` | White porcelain | glazed vitreous china | 0.80, roughness 0.06 |
 | `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
 | `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
-| `MI_Tile_BathWall` | Bathroom wall tile | the showers' wall tile and the wall behind the WCs (A-6, A-5; S12, D037); a stand-in for step 3 | 0.80/0.79/0.76, roughness 0.15, 60 × 40 cm, 2 mm joints |
-| `MI_Concrete_Polished` | Polished concrete floor | the carport's and the storage closet's floors (A-6; S12, D037); a stand-in for step 3 and S13 | Concrete Wall 008, 0.42/0.41/0.39, roughness 0.3, normal 0.2 |
-| `MI_Metal_WireShelving` | Wire shelving | the closets' and the laundry's white wire shelving (A-6 details 3-6; S12, D037); solid boards for now | 0.80/0.80/0.78, roughness 0.45 |
+| `MI_Tile_BathWall` | Bathroom wall tile | the showers' wall tile and the wall behind the WCs (A-6, A-5; S12, D037); stack bond, set out from world position from the shower floors' top (S12 step 3, D039) | 0.80/0.79/0.76, roughness 0.15, 60 × 40 cm, 2 mm joints |
+| `MI_Concrete_Polished` | Polished concrete floor | the carport's and the storage closet's floors (A-6; S12, D037); a stand-in, still `proposed`: it reads as a concrete wall (S12 step 4), for S13 to set | Concrete Wall 008, 0.42/0.41/0.39, roughness 0.3, normal 0.2 |
+| `MI_Metal_WireShelving` | Wire shelving | the closets' and the laundry's white wire shelving (A-6 details 3-6; S12, D037); plain white solid boards (the owner's choice, D039) | 0.80/0.80/0.78, roughness 0.45 |
 
 Room variants (child instances with no Blender material; `object_overrides` in `materials.json` says where they go):
 
 | Variant | Parent | Where | Look |
 | --- | --- | --- | --- |
 | `MI_Metal_Chrome_Kitchen` | `MI_Metal_Chrome` | the chrome slots of the kitchen's two sink bowls, the stone top's sink lining and the four cooktop burners (S11 step 3) | satin stainless steel, 0.56/0.57/0.58, roughness 0.35; the faucet stays polished chrome |
+| `MI_FloorTile_Ceramic_ShowerMosaic` | `MI_FloorTile_Ceramic` | the two shower floors (S12 step 3) | 5 × 5 cm mosaic, 2 mm joints, roughness 0.45, set out from world position at the master shower floor's corner |
+| `MI_FloorTile_Ceramic_StairPiece` | `MI_FloorTile_Ceramic` | the 15 treads and risers (S12 step 3) | no tile grid: one piece per tread and per riser; the landing and the stair's base keep the floor tile |
+| `MI_Metal_Chrome_Mirror` | `MI_Metal_Chrome` | the shared bath's mirror (S12 step 3) | silvered, 0.9, roughness 0.08; dark at grazing angles on this Mac (D008) |
+| `MI_Plaster_WarmWhite_Ceiling` | `MI_Plaster_WarmWhite` | the upper floor slab and the roof slab, the ceilings (S12 step 3) | normal 0.15 instead of 0.35 |
 
 Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
 
@@ -201,9 +219,11 @@ The reasons for each value are in `materials.json` (`why`).
   its own `source_folder`, `evidence` and `unreal_folder`. A set may leave out a map; an instance must not switch on a
   map its set lacks (`test_lookdev_data.py` checks).
 
-## Ground-floor tile rendering
+## Floor tile rendering
 
 On the imported group 01 ground-floor finish component, the look-dev pass sets `disallow_nanite`. The tile uses its fallback mesh while the slab and the rest of the house keep their existing settings. Two fixed-camera comparisons reproduced a mottled concrete-like band with the original tile setting. Switching only the tile to fallback cleared both views. `lookdev_assign.py --apply` sets the component flag, `--check` verifies it, and `--remove` clears it along with the look-dev materials. Reapply and check after a group 01 reimport. [S11 measurements and pictures](sessions/2026-11-06-codex-s11-floor.md)
+
+S12 step 4 added the group 02 upper floor finish, the same kind of thin sheet (16 m long, 8 mm thick). With Nanite on it drew over the 2 cm shower floors and their drains, so the shower mosaic and the drains never showed; with `r.Nanite 0` both appeared. `lookdev_assign.py` keeps the two sheets in `FLOOR_FALLBACKS` and reports them under `floor_fallbacks` (S11's reports say `ground_floor_fallback`). Reapply and check after a group 01 or 02 reimport. [S12 record](sessions/2026-11-13-claude-s12-looks.md)
 
 ## How to dress a room
 

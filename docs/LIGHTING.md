@@ -3,7 +3,8 @@
 Written in plan session S11, step 5 (2026-11-09), for the living/kitchen reference area (LOOK-001). S14 extends it to
 the whole house. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering), D017 (generic site),
 D029 (the neighbourhood and the assumed orientation). The owner approved this lit look for the reference area on 2026-11-09 (D030), and with the whole look on 2026-11-11
-(LOOK-001, D034): the data's `status` is `approved`. The site, the house's orientation and the fixture products stay
+(LOOK-001, D034): the data's `status` is `approved`. The 18 lights of the S12 rooms were approved with their
+looks on 2026-11-16 (D039). The site, the house's orientation and the fixture products stay
 assumptions (D029, RFI-007).
 
 ## The pieces
@@ -109,6 +110,36 @@ E-1 housing in the Blender model (group 12, a 30 × 30 × 6 cm box below the 8 f
 
 No IES profiles are used: no product is chosen, and a download would need TOOLING_SECURITY.md and the owner's approval.
 A flat face that lights its half-space evenly (Lambertian) is a fair model of a flush-mount diffuser.
+
+## The fixtures in the S12 rooms
+
+S12 step 3 (D039, the owner's list) added the E-1 lights of the rooms S12 dresses; the owner approved their look on
+the S12 room stills on 2026-11-16 (step 4). The types are assumptions like the rest (RFI-007): 13 ceiling lights as
+above, 800 lm in the small closets, and 5 wall sconces. A sconce (`wall_sconce_led`) is a 9 × 9 cm glowing face under
+its E-1 housing, shining down (the shade is not known), 450 lm (about a 40 W bulb), with a 6 m reach to save frame time;
+shadows stay on so its light does not pass through walls. The porch, carport and front-wall lights (E1-024, -034…-037)
+wait for S13.
+
+| E-1 | Room | Where | Assumed fixture | Lumens | Colour |
+| --- | --- | --- | --- | --- | --- |
+| E1-030 | Stair (17) | stair, lower flight | LED wall sconce, shining down | 450 | 3000 K |
+| E1-031 | Storage closet (8) | storage closet under the stair | 12-inch LED flush mount | 800 | 3000 K |
+| E1-033 | Half bath (6) | half bath | LED wall sconce, shining down | 450 | 3000 K |
+| E1-076 | Bedroom 1 (9) | bedroom 1 | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-077 | Bedroom 2 (10) | bedroom 2 | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-078 | Laundry (14) | laundry | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-079 | Walk-in closet (13), bedroom 2 | bedroom 2's walk-in closet | 12-inch LED flush mount | 800 | 3000 K |
+| E1-080 | Hall (18) | upstairs hall, rear | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-081 | Bathroom (15) | shared bath, by the mirror | LED wall sconce, shining down | 450 | 3000 K |
+| E1-082 | Bathroom (15) | shared bath | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-083 | Bedroom 3 (11) | bedroom 3 | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-084 | Stair (17) | stair, upper flight | LED wall sconce, shining down | 450 | 3000 K |
+| E1-085 | Hall (18) | upstairs hall, at the stair | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-086 | Master walk-in closet | master walk-in closet | 12-inch LED flush mount | 800 | 3000 K |
+| E1-087 | Master bathroom (16) | master bath | LED wall sconce, shining down | 450 | 3000 K |
+| E1-088 | Master bathroom (16) | master bath, rear | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-089 | Master bedroom (12) | master bedroom | 12-inch LED flush mount | 1,100 | 3000 K |
+| E1-090 | Master bathroom (16) | master bath, front | 12-inch LED flush mount | 1,100 | 3000 K |
 
 ## Looks
 

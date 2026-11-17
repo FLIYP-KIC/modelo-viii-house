@@ -4,6 +4,7 @@
  "status": "approved",
  "notes": [
   "Approved by the owner with the S11 reference area's look on 2026-11-11 (LOOK-001, D034); the light itself since D030. The site, the house's orientation and the fixture products stay assumptions (D029, RFI-007).",
+  "The 18 S12 fixtures (13 ceiling lights, 5 wall sconces) were approved with the S12 rooms' looks on 2026-11-16 (S12 step 4, D039); their types stay assumptions (RFI-007).",
   "Sun position from the site, the date and the time (NOAA equations); the house's orientation on its lot is an assumption (site.plan_y_bearing_why).",
   "Physically based units: the sun in lux, the fixtures in lumens, exposure in EV100 like a camera. Fixture type, output and colour are assumptions: the E-sheets give positions only (RFI-007).",
   "The template's sun, sky light and height fog in L_House are switched off, not deleted (template_actors); --remove switches them back on."
@@ -65,6 +66,19 @@
    "attenuation_radius_cm": 1500,
    "barn_door_length_cm": 0,
    "cast_shadows": true
+  },
+  "wall_sconce_led": {
+   "description": "LED wall sconce (assumed): a small glowing face under its E-1 housing, shining down",
+   "status": "assumed: the E-sheets have no fixture schedule (RFI-007); 3000 K is RFI-007's stated default. The shade (up, down or all round) is not known; modelled as a down-light (S12 step 3, D039)",
+   "asset_key": "Sconce",
+   "temperature_k": 3000,
+   "face_m": [0.09, 0.09],
+   "face_below_housing_cm": 0.1,
+   "light_below_face_cm": 0.1,
+   "attenuation_radius_cm": 600,
+   "attenuation_why": "a 450 lm sconce lights its own room (under 2 lux at 6 m); a shorter reach than the ceiling lights' 15 m saves frame time with every light on. Shadows stay on, or the light would pass through walls",
+   "barn_door_length_cm": 0,
+   "cast_shadows": true
   }
  },
  "fixtures": [
@@ -73,14 +87,32 @@
   {"id": "E1-029", "room": "Living room (2)", "where": "toward the stair", "type": "flush_led_12in", "lumens": 1100},
   {"id": "E1-025", "room": "Dining room (3)", "where": "over the dining table", "type": "flush_led_12in", "lumens": 1100},
   {"id": "E1-026", "room": "Family room (4)", "where": "family room", "type": "flush_led_12in", "lumens": 1100},
-  {"id": "E1-027", "room": "Kitchen (5)", "where": "kitchen, over the aisle", "type": "flush_led_12in", "lumens": 1600}
+  {"id": "E1-027", "room": "Kitchen (5)", "where": "kitchen, over the aisle", "type": "flush_led_12in", "lumens": 1600},
+  {"id": "E1-030", "room": "Stair (17)", "where": "stair, lower flight", "type": "wall_sconce_led", "lumens": 450},
+  {"id": "E1-031", "room": "Storage closet (8)", "where": "storage closet under the stair", "type": "flush_led_12in", "lumens": 800},
+  {"id": "E1-033", "room": "Half bath (6)", "where": "half bath", "type": "wall_sconce_led", "lumens": 450},
+  {"id": "E1-076", "room": "Bedroom 1 (9)", "where": "bedroom 1", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-077", "room": "Bedroom 2 (10)", "where": "bedroom 2", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-078", "room": "Laundry (14)", "where": "laundry", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-079", "room": "Walk-in closet (13), bedroom 2", "where": "bedroom 2's walk-in closet", "type": "flush_led_12in", "lumens": 800},
+  {"id": "E1-080", "room": "Hall (18)", "where": "upstairs hall, rear", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-081", "room": "Bathroom (15)", "where": "shared bath, by the mirror", "type": "wall_sconce_led", "lumens": 450},
+  {"id": "E1-082", "room": "Bathroom (15)", "where": "shared bath", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-083", "room": "Bedroom 3 (11)", "where": "bedroom 3", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-084", "room": "Stair (17)", "where": "stair, upper flight", "type": "wall_sconce_led", "lumens": 450},
+  {"id": "E1-085", "room": "Hall (18)", "where": "upstairs hall, at the stair", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-086", "room": "Master walk-in closet", "where": "master walk-in closet", "type": "flush_led_12in", "lumens": 800},
+  {"id": "E1-087", "room": "Master bathroom (16)", "where": "master bath", "type": "wall_sconce_led", "lumens": 450},
+  {"id": "E1-088", "room": "Master bathroom (16)", "where": "master bath, rear", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-089", "room": "Master bedroom (12)", "where": "master bedroom", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-090", "room": "Master bathroom (16)", "where": "master bath, front", "type": "flush_led_12in", "lumens": 1100}
  ],
- "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12).",
+ "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12). S12 step 3 (D039, owner-approved list): the 18 fixtures of the S12 rooms, 13 ceiling lights at 1,100 lm (800 lm in the two walk-in closets and the storage closet, small rooms) and 5 wall sconces at 450 lm (a small sconce, about a 40 W bulb); the owner approved their look on the S12 room stills on 2026-11-16 (S12 step 4, D039). The exterior fixtures (E1-024, -034, -035, -036, -037) wait for S13.",
  "looks": {
   "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": false,
           "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},
   "day-lights-on": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": true,
-                    "why": "the same afternoon with the six ceiling lights on, as in many real-estate photos"}
+                    "why": "the same afternoon with every interior light on (S11's six, S12's eighteen), as in many real-estate photos"}
  },
  "default_look": "day"
 }
