@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-11-06",
+  "status_updated": "2026-11-17",
   "current_revision": "v3.1",
   "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Living/kitchen reference room (S11, LOOK-001): the first owner look approval"
+  "next_milestone": "Exterior envelope (S13): the owner approves the step 1 survey list, then one Blender rebuild (step 2), the exterior looks and lights (step 3) and the exterior stills (step 4)"
 }

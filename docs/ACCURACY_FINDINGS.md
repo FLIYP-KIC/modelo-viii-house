@@ -395,3 +395,41 @@ Also found, not geometry errors:
   plaster, and the upper slab's stair-well edges are still concrete (D026).
 - **Toilet facings (D003):** rechecked from the export bounds: the half bath's WC faces +Y, the shared bath's −Y, the
   master's and the bidet +X.
+
+## S13 step 1 (2026-11-17): the exterior survey
+
+The four facades, the roof and the carport of v3.1 were compared with A-3 (elevations, its vectors dumped by
+`scripts/extract_pdf_vectors.swift`), A-6 (window and door schedules, window details 1 and 2), A-2 (roof drainage),
+A-1, E-1 and the T-1 rendering, using orthographic elevations and two overviews of the v3.1 master rendered read-only
+in Blender (master SHA-256 `cf9b3ebd…` before and after), the v3.1 export records and a read-only survey of which
+materials face outward. Nothing was changed. S05b had already matched every window and door to A-1 and A-3 (heights,
+sills, counts D 13, E 2, F 3) and tabled the front's open conflicts (RFI-003, DRAW-003); those still hold and are not
+repeated. The findings below have proposed checks in [s13-survey-checks.json](../evidence/v3/s13-survey-checks.json)
+(10 checks, the room audit's format), run read-only on v3.1: 1 ok, 5 wrong, 4 missing, as expected before any fix
+([s13-survey-audit.json](../evidence/v3/s13-survey-audit.json)). Pictures and crops are in
+[evidence/v3/s13-survey/](../evidence/v3/s13-survey/); the element-by-element table is in the
+[survey session](sessions/2026-11-17-claude-s13-survey.md).
+
+| # | Checks | Area | Severity | Drawing says | v3.1 model has | Fix |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-50 | EX-01…EX-03 | Front facade: the frame around window A | wrong | A-3's right corner option (vectors): the frame is a box 2'-6" deep, its face 6" in front of the ground floor's front wall (on the slab edges' plane, y −0.152 m) and its back on the 19'-6" volume's face; its bands run 8'-0"–9'-6" and 16'-6"–18'-0". A-1's second floor draws "ROOF ABOVE" 2'-6" in front of the bedroom glazing; T-1's rendering shows a deep white frame | The 18'-0" top band is `White frame upper fascia`, 10" deep at y 0.503–0.762 m, 2'-2" behind the front plane. On the front plane only the roof slab's edge and the parapet stand (16'-6"–17'-7"), so from the street the band reads 1'-1" tall and stepped instead of 1'-6" and flush. No side members | Step 2: the top band as one 2'-6" box on the front plane, 16'-6"–18'-0", x 1.270–4.978 m (A-3's front elevation, scaled, agrees with that width). The frame's left member and the blank panel beside window A are measured from A-3's and A-1's vectors first. The bottom band's height (9'-4" on S-2, 9'-6"/9'-7" on A-3) and the 19'-6" volume stay with RFI-003 |
+| F-51 | EX-04 | Right facade, front end | missing | A-3's right corner option: a grey face labelled "EXPOSED CONCRETE TEXTURE", 1'-0" deep, 9'-6"–16'-6", between the frame's bands, directly in front of the 19'-6" volume (y about 0.30–0.61 m). A-1 does not draw it, so its thickness across the facade is not given | Nothing: between the bands the frame's side is open. Outside, `MI_Concrete_Exposed` dresses only slab edges (F-52) | Step 2: a 1'-0" × 7'-0" piece in `Concrete` at the right edge, thickness provisional (4", like a fin) |
+| F-52 | — (face survey) | All four facades, slab edges | wrong (finish) | A-3 draws plain walls on the side elevations, A-6's finish schedule plasters every wall, and T-1's rendering shows one smooth finish; no sheet asks for exposed slab edges | The outer edges of the ground slab (6"), the upper floor slab (6") and the roof slab (5") wear `Concrete` on all four sides, 17.4 m² ([exterior-faces.json](../evidence/v3/s13-survey/exterior-faces.json)): Unreal draws three bands of formed concrete (`MI_Concrete_Exposed`, tie holes and all) around the house | Step 2: the slabs' outward faces in `Warm white plaster` (Blender material slots), tops and undersides unchanged |
+| F-53 | EX-05, EX-06, EX-08 | Every window and glass door | missing (detail) | A-6 details 1 and 2 (not to scale): aluminium frames and sashes about 3 5/8"–3 13/16" high at head and sill and 5 5/16" where two sashes meet, profiles about 3 5/8"–3 7/8" deep in the 6" wall; the single-hung window sits to the inside with a 2" outer reveal, a sloped sill with caulk and a drip at the head | Every frame is a 1 1/16" × 1 11/16" (2.7 × 4.3 cm) box centred in the wall; one 11 mm glass sheet; no sills or drips. The frames read as hairlines next to T-1's dark, broad frames | Step 2 (plan task 1): frame and sash profiles at A-6's sightlines, set at A-6's depth in the wall; exterior sills sloped out with a drip; the same treatment on doors 1–3 |
+| F-54 | EX-07 | Windows D (13) | missing | A-6's elevation of D and every D on A-3 draw two sashes, the lower one with an up arrow (single hung), and A-6 has a single-hung detail; the schedule calls D "glass projected window" (RFI-019) | One pane per window | Step 2: a meeting rail at mid-height (two equal sashes, as drawn); the operation type stays RFI-019 |
+| F-55 | EX-10 | Door 1, the main entrance | missing (detail) | A-3's front elevation and A-6's door 1 elevation draw a long vertical pull bar, about 3'-9" (A-3) to 4'-6" (A-6), scaled | An 8 3/8" handle like the interior doors' | Step 2: a pull bar about 3'-9" long, length provisional |
+| F-56 | — | Roof | missing (detail) | A-2: ridges, valleys and swales falling 1/2"–3" to the nine drains (ridge detail B) | `Roof finish \| drainage falls simplified`, a flat 9 mm sheet; the drains sit on it | Owner's choice: build the falls (seen only from above or a drone) or keep the roof flat and labelled simplified |
+| F-57 | EX-09 | Roof drains | missing (detail) | A-2 detail A: each leader runs inside the concrete wall or column and discharges at its base, over the 18" splash block | The drains (A2-009…017) are chrome discs; the 8 splash blocks are there; no outlets at the walls' base | Step 2: a short pipe outlet over each splash block |
+
+Also found, not geometry errors:
+
+- **Window C (RFI-019):** A-6's schedule makes it 3'-0" wide; A-1 writes 2'-6" and A-3's right corner option draws it
+  2'-6" × 5'-0" (vectors: 45 × 90 points). The model keeps 2'-6" (UF-34).
+- **Window and door counts, sills and heads:** unchanged since S05b and still right (EL-01…EL-10, RF-01…RF-09 ok).
+- **The carport's left side:** A-3's left corner option draws it open 8'-1" high between the front pier and the porch;
+  the model has the 5'-0" pier and the 9'-0" opening (no change).
+- **Garage door (D022, RFI-014):** modelled closed, 4 × 6 panes of clear glass in a bronze frame; T-1's rendering shows
+  dark tinted glass. A look choice for step 3.
+- **Exterior lights:** E-1's five exterior fixtures (E1-024 rear, E1-034 porch, E1-035 and E1-036 carport, E1-037 the
+  wall light on the carport pier) have housings in the model but no Unreal lights yet (LIGHTING.md).
+- **Toilet facings (D003):** not affected.

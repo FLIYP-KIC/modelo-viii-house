@@ -1503,6 +1503,71 @@
       "sha256": "525fd8ca8385b4d4678008b915969f027811f8a1a50a4df54bd42e0a33d5ae12"
     },
     {
+      "path": "evidence/v3/s13-survey/A3-front-elevation-crop.jpg",
+      "bytes": 140202,
+      "sha256": "92bd773e697ea7c1fc49af95dcbb15314cd7ed4d8e33ca7120e431f30c73ff2a"
+    },
+    {
+      "path": "evidence/v3/s13-survey/A3-right-option-front-end-crop.jpg",
+      "bytes": 51626,
+      "sha256": "79afd5551c7ae90159c8709a5a477650f1763fa3718f01cf34af3deb30ff92f9"
+    },
+    {
+      "path": "evidence/v3/s13-survey/A6-window-details-1-2-crop.jpg",
+      "bytes": 185172,
+      "sha256": "ed0a26385f64930d2308542f201258d42d436a7c1947144683665a1f2ed69e53"
+    },
+    {
+      "path": "evidence/v3/s13-survey/exterior-faces.json",
+      "bytes": 6548,
+      "sha256": "b857d4fe0671fa158344cba5a268a7ad38d1cfe60f720e51d5ead86ea9553ce2"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-front.jpg",
+      "bytes": 72591,
+      "sha256": "440a35c940cfec02433e692c534b3c0b3047103346f9e1f5b8f6fb8ee7466b61"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-left.jpg",
+      "bytes": 86789,
+      "sha256": "9d96cb6c227fc6f999b48b7b62f8c20d836e0437d76299df6d47af7018d6372e"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-rear.jpg",
+      "bytes": 58150,
+      "sha256": "e45e30e51060512173bfd80c6b72d154c49302f039eb5b57bb7e43f54267fb6a"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-right.jpg",
+      "bytes": 78615,
+      "sha256": "5b07281ff1d9aec37b69fab1d37dc38845894c1448a46f01ea64af981e706b35"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-plan-roof.jpg",
+      "bytes": 76085,
+      "sha256": "ebfb3bd2b3997cc86db9cf6e9650e3bd88f15e4bbedd400ed85f42b936c7e1fe"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-view-front-three-quarter.jpg",
+      "bytes": 91679,
+      "sha256": "6ab1ee6dd0f95b4170f24fdb9daa4f9db449a2e6b50995c1686e0a5b78ca3674"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-view-rear-three-quarter.jpg",
+      "bytes": 82881,
+      "sha256": "80555d4c6d570b1d6d11709ffef909852c0a9a9d196825ec79a2ee52df9249e6"
+    },
+    {
+      "path": "evidence/v3/s13-survey-audit.json",
+      "bytes": 7470,
+      "sha256": "09a747637c1d984af5f0628cdd5edde94955402f1aa8ac22fb9300550776bd01"
+    },
+    {
+      "path": "evidence/v3/s13-survey-checks.json",
+      "bytes": 7152,
+      "sha256": "aba87b078cf2e962359a5c51db73834e9403e7ccb09fc5fc0c121ed967f78d1f"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-17 — S13 step 1: the exterior survey (read-only)
+
+- S13, the exterior envelope, has started. The four facades, the roof and the carport of v3.1 were compared with A-3 (and its vectors), A-6, A-2, A-1, E-1 and T-1's rendering. Nothing in the model or in Unreal changed.
+- Eight findings, F-50…F-57: the frame around the master window should be a 2'-6" box on the front plane (the model's top band is a 10" strip 2'-2" back); A-3's 1'-0" exposed-concrete piece at the right front is missing; the slab edges show concrete on every facade where the drawings plaster; window and door frames are hairlines with no sills or drips (A-6 details 1–2); windows D lack their two sashes; door 1 lacks its long pull bar; the roof is flat where A-2 draws falls; the drain outlets are missing. One drawing question, RFI-019 (window D's operation, window C's width).
+- Ten proposed checks (`evidence/v3/s13-survey-checks.json`) run on v3.1: 1 ok, 5 wrong, 4 missing, as expected before a fix. Pictures in `evidence/v3/s13-survey/` ([session](docs/sessions/2026-11-17-claude-s13-survey.md)).
+- Next: the owner approves the step 2 list (one Blender rebuild), then the looks and the five exterior lights (step 3) and the exterior stills (step 4).
+
 ## 2026-11-16 — S12 step 4: the room stills, a floor fix and the owner's approval (D039)
 
 - In Unreal: the step 3 looks and the 18 room lights built, applied (676/677 slots) and placed (509/509 checks). The first stills showed the shower floors in the 60 cm floor tile, without their drains. Two ideas were tried and undone (restated switches; variants built straight from their masters). With `r.Nanite 0` the mosaic and drains appeared: Nanite drew the group 02 upper floor finish (16 m × 8 mm) over the 2 cm shower floors. `lookdev_assign.py` now keeps a component-level Nanite fallback on both thin floor sheets, groups 01 and 02 (`FLOOR_FALLBACKS`; check: floor fallback 2/2).
