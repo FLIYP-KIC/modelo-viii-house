@@ -313,7 +313,8 @@
    "git_head": "3b3304e4f195987884d1dfdd9eb5771a40c17e49",
    "git_tree_had_changes": false,
    "note": "S12 steps 3-4: the interior looks, the 18 room lights and the upper-floor Nanite fallback, approved (D039)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-18T16:43:19+00:00"
   },
   {
    "name": "ModelVIII-20261117T182036Z.zip",
@@ -344,6 +345,21 @@
    "git_tree_had_changes": false,
    "note": "S13 step 3: the exterior looks and the five outdoor lights (D041), Concrete 034 imported; the looks stay proposed until step 4",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261118T164307Z.zip",
+   "created_utc": "2026-11-18T16:43:07+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 515581056,
+   "sha256": "8eba06a0c4b715928becd457a25e6c419beeaa4bd76e4a1d48bf9154e2641615",
+   "files": 1627,
+   "tree_sha256": "f3a29fa4bf628a4b3f0fe062965afba7cbed565b9e0d2b56a7756df9e4467f50",
+   "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
+   "git_tree_had_changes": false,
+   "note": "S13 done: the exterior approved (D040-D042), the slabs' Nanite fallback",
+   "milestone": true
   }
  ]
 }

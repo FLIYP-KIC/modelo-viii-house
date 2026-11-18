@@ -119,8 +119,8 @@ above, 800 lm in the small closets, and 5 wall sconces. A sconce (`wall_sconce_l
 its E-1 housing, shining down (the shade is not known), 450 lm (about a 40 W bulb), with a 6 m reach to save frame time;
 shadows stay on so its light does not pass through walls. S13 step 3 (D041, the owner's choice: match the inside) added the
 five outdoor lights: E1-034 (porch), E1-035 and E1-036 (carport) and E1-024 (rear overhang) at 1,100 lm, and E1-037 (the
-carport's front pier) as a 450 lm sconce. All 29 are placed (609/609 checks), off in `day`; the outdoor five have not yet been
-seen switched on (S13 step 4).
+carport's front pier) as a 450 lm sconce. All 29 are placed (609/609 checks), off in `day`, on in `day-lights-on`; the owner approved the
+outdoor five on 2026-11-18 (D042).
 
 | E-1 | Room | Where | Assumed fixture | Lumens | Colour |
 | --- | --- | --- | --- | --- | --- |

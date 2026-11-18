@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-18 — S13 done: the exterior stills and the owner's approval (D042)
+
+- A thin dark line along the walls proved to be a 2 cm slit that Nanite drew at the long slabs' edges. The three concrete slabs now draw their fallback mesh, as the two floor sheets do (`floor fallback 5/5`); no geometry changed, and the ceilings are unchanged.
+- The five outdoor lights were seen on at their E-1 places; the final exterior stills were taken; the review checklist passed with notes; house check 19/19 over 705 meshes. The owner answered "Approve the looks": the six S13 looks and the outdoor lights are `approved`.
+- Milestone backup `ModelVIII-20261118T164307Z.zip` (516 MB, 1,627 files), verified; the prune moved `ModelVIII-20261116T204744Z.zip` to the Trash; claim released ([session](docs/sessions/2026-11-18-claude-s13-stills.md)).
+
 ## 2026-11-18 — S13 step 3: the exterior looks and lights in Unreal (D041)
 
 - The owner decided six looks one at a time: a downloaded CC0 texture for the polished concrete (ambientCG Concrete 034, picked from four previews; size, SHA-256s and scan recorded), a smoother and lighter exposed concrete, 60 × 120 cm light-grey stone-look facade tile (RFI-008 provisional), a white reflective roof coating, dark tinted glass in a black frame for the garage door, and the five E-1 outdoor lights as inside.

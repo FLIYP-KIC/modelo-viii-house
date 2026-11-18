@@ -92,6 +92,19 @@
    {"id": "garage-door", "name": "S13 step 3: the garage door close, its tinted glass and black frame", "location": [450, 350, 140], "rotation": [0, -90, 0]},
    {"id": "roof-above", "name": "S13 step 3: the roof from above the front left corner, its white coating", "location": [-600, 600, 1400], "rotation": [-27, -55, 0]},
    {"id": "storage-closet", "name": "S13 step 3: the storage closet's polished concrete floor (as S12's spot)", "location": [475, -740, 110], "rotation": [-25, 25, 0]}
+  ],
+  "s13-check": [
+   {"id": "right-wall-close", "name": "S13 step 4 diagnosis: the right wall at the upper floor's level, the thin dark line", "location": [1000, -850, 260], "rotation": [0, 180, 0]},
+   {"id": "left-wall-close", "name": "S13 step 4 diagnosis: the left wall at the upper floor's level", "location": [-220, -1050, 260], "rotation": [0, 0, 0]},
+   {"id": "rear-wall-close", "name": "S13 step 4 diagnosis: the rear wall at the upper floor's level", "location": [380, -1830, 260], "rotation": [0, 90, 0]},
+   {"id": "right-wall-foot", "name": "S13 step 4 diagnosis: the foot of the right wall, at the ground floor's level", "location": [1000, -850, 40], "rotation": [0, 180, 0]},
+   {"id": "left-wide", "name": "S13 step 4 diagnosis: the left side, to see that the 1 m scale cube is hidden", "location": [-850, -800, 250], "rotation": [5, 0, 0]}
+  ],
+  "s13-lights": [
+   {"id": "porch-light", "name": "S13 step 4: the porch's ceiling light E1-034, on", "location": [63, -340, 150], "rotation": [28, -90, 0]},
+   {"id": "carport-lights", "name": "S13 step 4: the carport's two ceiling lights E1-035 and E1-036, on", "location": [450, -60, 120], "rotation": [23, -90, 0]},
+   {"id": "rear-light", "name": "S13 step 4: the rear overhang's ceiling light E1-024, on", "location": [554, -1850, 140], "rotation": [19, 90, 0]},
+   {"id": "pier-light", "name": "S13 step 4: the wall light E1-037 on the carport's front pier, on", "location": [-130, 30, 150], "rotation": [12, -31, 0]}
   ]
  }
 }

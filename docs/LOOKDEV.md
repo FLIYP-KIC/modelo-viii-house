@@ -15,8 +15,8 @@ white porcelain, still water, brushed chrome, the white shelving and four room v
 one-piece stair, the shared bath's mirror and the ceilings' smoother plaster), with the rooms' 18 E-1 lights.
 `MI_Concrete_Polished` stayed `proposed` for S13.
 
-**The S13 exterior looks are set and `proposed`** (D041, 2026-11-18): the owner chose them one at a time and kept the two
-known limits below; they become `approved` only on the step 4 stills.
+**The S13 exterior looks are approved** (D041, D042, 2026-11-18): the polished and exposed concrete, the facade tile, the roof
+coating and the garage door's two variants, with the two known limits below. RFI-008 still names no tile product.
 
 ## The approved look (S11, LOOK-001, D034)
 
@@ -36,8 +36,7 @@ add a room variant only where a room really differs (How to dress a room, below)
 | Furniture | `staging` pieces in their own sub-level, checked CC0 models or built pieces | Staging (below), D025, D028, D032 |
 | Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
 
-Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
-`MI_Metal_ApplianceDark`, `MI_Concrete_Polished` and the garage door's two variants (S13, D041: until the step 4 stills).
+Still `proposed`: `MI_Ground_Illustrative` (S15) and `MI_Metal_ApplianceDark` (S16).
 
 **Noted at the approval, for later rooms and sessions** (checklist results in the
 [step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
@@ -192,8 +191,8 @@ Room variants (child instances with no Blender material; `object_overrides` in `
 | `MI_FloorTile_Ceramic_StairPiece` | `MI_FloorTile_Ceramic` | the 15 treads and risers (S12 step 3) | no tile grid: one piece per tread and per riser; the landing and the stair's base keep the floor tile |
 | `MI_Metal_Chrome_Mirror` | `MI_Metal_Chrome` | the shared bath's mirror (S12 step 3) | silvered, 0.9, roughness 0.08; dark at grazing angles on this Mac (D008) |
 | `MI_Plaster_WarmWhite_Ceiling` | `MI_Plaster_WarmWhite` | the upper floor slab and the roof slab, the ceilings (S12 step 3) | normal 0.15 instead of 0.35 |
-| `MI_Glass_Tinted_GarageDoor` | `MI_Glass_Clear` | the garage door's glass (S13 step 3, `proposed`) | dark grey tint 0.06/0.07/0.07, opacity 0.55, roughness 0.03 |
-| `MI_Aluminium_Black_GarageDoor` | `MI_Aluminium_DarkBronze` | the garage door's frame (S13 step 3, `proposed`) | black paint 0.025, roughness 0.45 |
+| `MI_Glass_Tinted_GarageDoor` | `MI_Glass_Clear` | the garage door's glass (S13 step 3) | dark grey tint 0.06/0.07/0.07, opacity 0.55, roughness 0.03 |
+| `MI_Aluminium_Black_GarageDoor` | `MI_Aluminium_DarkBronze` | the garage door's frame (S13 step 3) | black paint 0.025, roughness 0.45 |
 
 Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
 
@@ -231,6 +230,8 @@ The reasons for each value are in `materials.json` (`why`).
 On the imported group 01 ground-floor finish component, the look-dev pass sets `disallow_nanite`. The tile uses its fallback mesh while the slab and the rest of the house keep their existing settings. Two fixed-camera comparisons reproduced a mottled concrete-like band with the original tile setting. Switching only the tile to fallback cleared both views. `lookdev_assign.py --apply` sets the component flag, `--check` verifies it, and `--remove` clears it along with the look-dev materials. Reapply and check after a group 01 reimport. [S11 measurements and pictures](sessions/2026-11-06-codex-s11-floor.md)
 
 S12 step 4 added the group 02 upper floor finish, the same kind of thin sheet (16 m long, 8 mm thick). With Nanite on it drew over the 2 cm shower floors and their drains, so the shower mosaic and the drains never showed; with `r.Nanite 0` both appeared. `lookdev_assign.py` keeps the two sheets in `FLOOR_FALLBACKS` and reports them under `floor_fallbacks` (S11's reports say `ground_floor_fallback`). Reapply and check after a group 01 or 02 reimport. [S12 record](sessions/2026-11-13-claude-s12-looks.md)
+
+S13 step 4 (D042) added the ground, upper and roof slabs: with Nanite on, the 16 m slabs' edges drew about 2 cm short of the walls, a slit along every facade (gone with `r.Nanite 0`; the model has no gap). The five components are in `FLOOR_FALLBACKS`; after a reimport of group 01, 02 or 03, `--check` must report `floor fallback 5/5`.
 
 ## How to dress a room
 

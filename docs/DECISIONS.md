@@ -433,3 +433,11 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **After the first pictures (2026-11-18):** the carport floor showed the 1.1 m photo repeating faintly, and the garage door's tinted glass came out lighter than T-1 (the carport shows clearly through it). Offered refining both, the owner answered **"Keep as they are"**; both are recorded as known limits in LOOKDEV.md.
 - **Status:** the changed and new instances stay `proposed` until the owner approves them on the step 4 stills.
 - **Why:** the owner's choices; the drawings leave these finishes to the developer or unspecified, and T-1 is the developer's own look.
+
+## D042 — the slabs draw without Nanite, and the exterior is approved (owner: "Approve the looks", 2026-11-18)
+
+- **Trigger:** S13 step 4. A thin dark line ran along the side and rear walls at the upper floor's level. Close-ups showed a slit about 2 cm tall at the top of the upper slab's edge; the model has no gap there, and with `r.Nanite 0` the slit was gone on every wall.
+- **Answer:** the ground, upper and roof slabs join the two thin floor sheets in `lookdev_assign.py`'s `FLOOR_FALLBACKS`: their components draw the fallback mesh (`disallow_nanite`), and every other mesh keeps Nanite. `--check` now reports `floor fallback 5/5`. Same-camera comparisons show the ceilings unchanged. No geometry changed.
+- **Approved:** on six exterior stills, the five outdoor lights switched on and the review checklist, the owner answered "Approve the looks": `MI_Concrete_Polished`, `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Glass_Tinted_GarageDoor`, `MI_Aluminium_Black_GarageDoor` and the five outdoor lights are `approved`. Approval is of the look, not of a product: RFI-007, RFI-008, RFI-014 and RFI-003 stay open.
+- **Accepted limits (D041):** the carport floor's faint 1.1 m repeat and garage glass lighter than T-1.
+- **Why:** the slit was a rendering fault on geometry that is correct, so the fix belongs in Unreal's settings, not in the model. S13's exit criterion is an exterior with no unlabelled provisional elements.

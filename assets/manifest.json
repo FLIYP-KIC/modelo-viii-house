@@ -1558,6 +1558,66 @@
       "sha256": "45f03f5fcb2d3029e6483f64c8d5c76ca89e89a7c96260de05822b85e0a4d7c3"
     },
     {
+      "path": "evidence/unreal/2026-11-18-s13-stills/front-three-quarter.jpg",
+      "bytes": 111976,
+      "sha256": "3b130b1f099cbc186cb5e943e0dbf179e191e55eb9e4134569143bdb9f743334"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/front.jpg",
+      "bytes": 118627,
+      "sha256": "3eb8cd40896dcc7785a06adeb30fe30966c0d6dd98339b0eec6383e957f38422"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/left.jpg",
+      "bytes": 112153,
+      "sha256": "8006072b0d57b775ce254874a6eb5cc5261d72a73302119d9d33957a524d691b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/lookdev-assign-apply-20261118T154933Z.json",
+      "bytes": 2756,
+      "sha256": "c06c8a7daa1535774ce4000d77022e90a00f41bdb6badfafee7b0271218734e3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/outdoor-lights-on.jpg",
+      "bytes": 257441,
+      "sha256": "a2fdaa9a7a3458e733304e0d3f7e32179f94f329d5111e48cdddc81b5a48c1b2"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/rear.jpg",
+      "bytes": 118300,
+      "sha256": "3726cf759616202e057468ee494e33bd06564e73622d87735e446178a5332c1b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/right-front-corner.jpg",
+      "bytes": 125127,
+      "sha256": "3e69e7c8097212a881835453099abd312131abd91344fef802afa44c9265fcb6"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/right.jpg",
+      "bytes": 86072,
+      "sha256": "fbeb1c8093b8cecbdd1ca303bc454e7a56cbfeaf0fe65a44fb1b6e75b726961f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/s11-views-s13-20261118T161635Z.json",
+      "bytes": 7691,
+      "sha256": "6d78b16392d844d481d1ea96d126ba4c1e72e43e3c69a426beaa8ad454d9aea1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/s13-exterior-stills.jpg",
+      "bytes": 266342,
+      "sha256": "3a56757191011ad0a04d66b21140ab18ef802700e6bb156dbed229d3d943b86a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/verify-after.json",
+      "bytes": 384031,
+      "sha256": "6cca598d49130e2e25766bdb39e355c065d72f8ca463282d677f3851a509f1dc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/wall-slit-before-after.jpg",
+      "bytes": 267086,
+      "sha256": "4a14973dcf67ac3aba4771dfd6e35ab2e660b68778ba6a071961947997e22c56"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -2090,7 +2150,7 @@
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
       "bytes": 384031,
-      "sha256": "45f03f5fcb2d3029e6483f64c8d5c76ca89e89a7c96260de05822b85e0a4d7c3"
+      "sha256": "6cca598d49130e2e25766bdb39e355c065d72f8ca463282d677f3851a509f1dc"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -2269,8 +2329,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 16799,
-      "sha256": "29c89c4e54b279684d5f3a2b902212560262c91838facc1396a03b30d95bcf1f"
+      "bytes": 17513,
+      "sha256": "c33ee81a99edede105967830c633bdd02c733bdf9e7d9ff7ffa2a97a750062d6"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -2279,18 +2339,18 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 10370,
-      "sha256": "d2f72b0e6c96ef79b9924347d54c33d9a2a23a7ef40f89f873a2f33fd6b9b3c8"
+      "bytes": 10416,
+      "sha256": "59547442ff01b3e0ca228c460bf14f006331e30454d53329883b3e5197fc5f18"
     },
     {
       "path": "unreal/lookdev/materials.json",
       "bytes": 30425,
-      "sha256": "01a12de3bb90633bbf0ae4eb88ccbe1fb045bb3c2c83fc2bc731b2f7d0ad9c8a"
+      "sha256": "e7b8e4a0eae568f5b1db42ebc25320792649f7e4169c33ee750c6e5cc02b5c2a"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 11346,
-      "sha256": "3dc0b47a04082c8c98530f5f873635960322219ebb17408351c15a3ef795c785"
+      "bytes": 12839,
+      "sha256": "c49bb156348053998f79db82b35a16421683a44c0bf1d85ffbfb4d784e5e8bce"
     },
     {
       "path": "unreal/staging/staging.json",
