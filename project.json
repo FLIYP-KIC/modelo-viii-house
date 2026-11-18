@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-11-17",
+  "status_updated": "2026-11-18",
   "current_revision": "v3.1",
   "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Exterior envelope (S13): the exterior looks and lights (step 3, owner decisions), then the exterior stills (step 4)"
+  "next_milestone": "Exterior envelope (S13): the exterior stills, the outdoor lights switched on and the owner's approval of the looks (step 4)"
 }

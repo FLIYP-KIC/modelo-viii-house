@@ -430,5 +430,6 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   5. **Garage door:** **dark tinted glass in a black frame** (recommended), two room variants on the door alone; the windows keep clear glass and bronze.
   6. **Exterior lights** (E1-024, E1-034…E1-037): **the same assumed fixtures as inside** (recommended): four 12-inch LED ceiling lights at 1,100 lm and the pier's LED wall light at 450 lm, 3000 K, off in `day`, on in `day-lights-on` (RFI-007).
 - **One script change:** Concrete 034 is a 2:1 photo, so the opaque masters gain `TextureAspect` (V repeat over U repeat, default 1: every other material is unchanged), filled from the texture set's `aspect`.
+- **After the first pictures (2026-11-18):** the carport floor showed the 1.1 m photo repeating faintly, and the garage door's tinted glass came out lighter than T-1 (the carport shows clearly through it). Offered refining both, the owner answered **"Keep as they are"**; both are recorded as known limits in LOOKDEV.md.
 - **Status:** the changed and new instances stay `proposed` until the owner approves them on the step 4 stills.
 - **Why:** the owner's choices; the drawings leave these finishes to the developer or unspecified, and T-1 is the developer's own look.

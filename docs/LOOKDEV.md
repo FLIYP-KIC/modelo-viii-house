@@ -13,7 +13,10 @@ product: tile sizes and products stay open until they are named (FIN-001, RFI-00
 **The S12 rooms' looks are approved** (D039, 2026-11-16, on 36 day and 36 lights-on stills): the bathroom wall tile,
 white porcelain, still water, brushed chrome, the white shelving and four room variants (the shower mosaic, the
 one-piece stair, the shared bath's mirror and the ceilings' smoother plaster), with the rooms' 18 E-1 lights.
-`MI_Concrete_Polished` stays `proposed` for S13 to set with the carport.
+`MI_Concrete_Polished` stayed `proposed` for S13.
+
+**The S13 exterior looks are set and `proposed`** (D041, 2026-11-18): the owner chose them one at a time and kept the two
+known limits below; they become `approved` only on the step 4 stills.
 
 ## The approved look (S11, LOOK-001, D034)
 
@@ -34,7 +37,7 @@ add a room variant only where a room really differs (How to dress a room, below)
 | Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
 
 Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Ground_Illustrative`,
-`MI_Metal_ApplianceDark` and `MI_Concrete_Polished` (S12's stand-in, for S13).
+`MI_Metal_ApplianceDark`, `MI_Concrete_Polished` and the garage door's two variants (S13, D041: until the step 4 stills).
 
 **Noted at the approval, for later rooms and sessions** (checklist results in the
 [step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
@@ -51,7 +54,8 @@ Still `proposed`: `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Wate
 
 | Note | Where it goes |
 | --- | --- |
-| The storage closet's concrete reads as a formed concrete wall laid flat (round tie holes, panel lines), not a polished floor | S13 sets `MI_Concrete_Polished` with the carport; a floor texture would be a new CC0 download, needing approval |
+| The storage closet's concrete read as a formed concrete wall laid flat (round tie holes, panel lines), not a polished floor | Replaced in S13 step 3 by ambientCG Concrete 034 (D041). **Known limit, kept by the owner:** the 1.1 m photo repeats faintly across the 6 m carport floor |
+| The garage door's tinted glass is lighter than the developer's T-1 rendering: the carport shows clearly through it (S13 step 3) | **Known limit, kept by the owner** (D041): `Opacity` 0.55, the glass master's range ends at 0.6 |
 | The shared bath's mirror renders dark at the room still's grazing angle | software Lumen's limit (D008), accepted for now; S14 may try a reflection capture |
 | With the lights on, a few tiny bright points shine on the corners of bedroom 1's closet-door frames | highlights, not holes (gone with the lights off); no action |
 | The rooms upstairs are empty and read very white | staging, if the owner wants it (STAGE-001's pattern) |
@@ -113,6 +117,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `UVToMetres` | 1 | 0.01–100 | metres per UV unit. House meshes have 1 UV unit = 1 m (S07a world box projection), so leave it at 1 there. On an engine shape scaled by S, use S |
 | `WorldAligned` | 0 | 0 or 1 | 1 maps from world position (box projection, 1 m per unit) and ignores UVs. The normal map's directions still follow the mesh's own UVs, so keep `NormalStrength` low with it and check vertical faces |
 | `TextureScale_m` | 2 | 0.1–10 | real size of one texture repeat. A texture set fills in its own size (`covers_m`) |
+| `TextureAspect` | 1 | 0.1–10 | the photo's V repeat over its U repeat: 1 for a square photo, 0.5 for a 2:1 one. A texture set that is not square fills in its own (`aspect`) (S13) |
 | `GrainRotate90` (wood) | 0 | 0 or 1 | 1 turns the grain from V (vertical on doors) to U |
 
 **Surface**
@@ -158,9 +163,9 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | Instance | Blender material | Look | Main values |
 | --- | --- | --- | --- |
 | `MI_Plaster_WarmWhite` | Warm white plaster | white matte paint over smooth plaster (A-6) | flat colour 0.78/0.76/0.72 (S11 step 3: the photo's stains read as black specks), with Poly Haven Painted Plaster Wall's bumps and roughness; roughness 0.9 |
-| `MI_Concrete_Exposed` | Concrete | exposed concrete (A-3) | Concrete Wall 008, 0.30/0.29/0.27, roughness 0.8 |
-| `MI_FacadeTile_Proposed` | Facade tile – provisional finish | 30 × 60 cm tile, long side horizontal (owner's proposed default, RFI-008) | warm grey 0.42/0.39/0.35, roughness 0.45 |
-| `MI_Roof_Waterproofing` | Roof waterproofing | light elastomeric coating | 0.62 grey, roughness 0.85 |
+| `MI_Concrete_Exposed` | Concrete | the right wall's exposed-concrete panel (A-3, F-51), the splash blocks, the driveway's indicative extension, the water meter's box | ambientCG Concrete 034, 0.45/0.44/0.42, roughness 0.75 (D041) |
+| `MI_FacadeTile_Proposed` | Facade tile – provisional finish | 60 × 120 cm light-grey stone-look tile, long side horizontal, 2 mm joints (the owner's choice, D041; RFI-008 open) | Concrete 034 at contrast 0.6, 0.55/0.55/0.53, roughness 0.5 |
+| `MI_Roof_Waterproofing` | Roof waterproofing | white reflective elastomeric coating (the owner's choice, D041) | 0.80/0.80/0.78, roughness 0.85, Concrete 034's relief at 0.3 |
 | `MI_Ground_Illustrative` | Neutral display ground | illustrative ground (D012); not used until S15 | 0.22, roughness 0.95 |
 | `MI_FloorTile_Ceramic` | Light limestone floor | 60 × 60 cm ceramic tile (owner's proposed default, RFI-009) | 0.60/0.56/0.50, roughness 0.35, 3 mm joints |
 | `MI_Worktop_Stone` | Pale stone worktop | honed white marble (the owner's pick in S11 step 3; product RFI-009); also the backsplash's 4" band and the vanity and laundry tops | ambientCG Marble 021, toned to 0.80/0.79/0.77, roughness 0.22, normal 0.3, mapped from world position (`WorldAligned` 1) |
@@ -175,7 +180,7 @@ Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is li
 | `MI_Glass_Clear` | Clear blue-green architectural glass | clear float glass | opacity 0.12, roughness 0.02 |
 | `MI_Water_Still` | Fixture \| Water | still water | opacity 0.25, roughness 0 |
 | `MI_Tile_BathWall` | Bathroom wall tile | the showers' wall tile and the wall behind the WCs (A-6, A-5; S12, D037); stack bond, set out from world position from the shower floors' top (S12 step 3, D039) | 0.80/0.79/0.76, roughness 0.15, 60 × 40 cm, 2 mm joints |
-| `MI_Concrete_Polished` | Polished concrete floor | the carport's and the storage closet's floors (A-6; S12, D037); a stand-in, still `proposed`: it reads as a concrete wall (S12 step 4), for S13 to set | Concrete Wall 008, 0.42/0.41/0.39, roughness 0.3, normal 0.2 |
+| `MI_Concrete_Polished` | Polished concrete floor | the carport's and the storage closet's floors (A-6; S12, D037; the owner's texture, D041) | ambientCG Concrete 034, 0.42/0.41/0.39, roughness 0.28, normal 0.25 |
 | `MI_Metal_WireShelving` | Wire shelving | the closets' and the laundry's white wire shelving (A-6 details 3-6; S12, D037); plain white solid boards (the owner's choice, D039) | 0.80/0.80/0.78, roughness 0.45 |
 
 Room variants (child instances with no Blender material; `object_overrides` in `materials.json` says where they go):
@@ -187,6 +192,8 @@ Room variants (child instances with no Blender material; `object_overrides` in `
 | `MI_FloorTile_Ceramic_StairPiece` | `MI_FloorTile_Ceramic` | the 15 treads and risers (S12 step 3) | no tile grid: one piece per tread and per riser; the landing and the stair's base keep the floor tile |
 | `MI_Metal_Chrome_Mirror` | `MI_Metal_Chrome` | the shared bath's mirror (S12 step 3) | silvered, 0.9, roughness 0.08; dark at grazing angles on this Mac (D008) |
 | `MI_Plaster_WarmWhite_Ceiling` | `MI_Plaster_WarmWhite` | the upper floor slab and the roof slab, the ceilings (S12 step 3) | normal 0.15 instead of 0.35 |
+| `MI_Glass_Tinted_GarageDoor` | `MI_Glass_Clear` | the garage door's glass (S13 step 3, `proposed`) | dark grey tint 0.06/0.07/0.07, opacity 0.55, roughness 0.03 |
+| `MI_Aluminium_Black_GarageDoor` | `MI_Aluminium_DarkBronze` | the garage door's frame (S13 step 3, `proposed`) | black paint 0.025, roughness 0.45 |
 
 Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
 
@@ -204,7 +211,7 @@ The reasons for each value are in `materials.json` (`why`).
   through [TOOLING_SECURITY.md](TOOLING_SECURITY.md) before use, and the owner's approval for the download.
   `lookdev_build.py` refuses any file whose SHA-256 is not in its set's download record
   (`evidence/lookdev/2026-11-03-s10-texture-downloads.json` for the S10 Poly Haven sets,
-  `…/2026-11-09-s11-texture-downloads.json` for the ambientCG stone). A source that publishes no checksums (ambientCG)
+  `…/2026-11-09-s11-texture-downloads.json` for the ambientCG stone, `…/2026-11-17-s13-texture-downloads.json` for ambientCG Concrete 034). A source that publishes no checksums (ambientCG)
   is checked by its stated download size instead, and the SHA-256s are recorded on arrival (trust on first use: they
   prove the files have not changed since, not where they came from).
 - **Archives:** take only the image maps out of a downloaded zip. Never open a `.blend` from one (it can carry Python).
@@ -213,8 +220,8 @@ The reasons for each value are in `materials.json` (`why`).
   occlusion, G = roughness, B = metallic).
 - **Not in Git** (D013): the downloads stay in `~/Tools/quarantine/<date>-<source>/`; the imported copies travel in
   the Unreal archives.
-- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (the source's stated real size, or
-  a judged one, said so in `why`), its `linear_mean` and, with an ARM map, its `arm_roughness_mean`. Measure those on a
+- **Adding a set:** add it under `textures` in `materials.json` with its `covers_m` (the source's stated real size across
+  the photo's width, or a judged one, said so in `why`), its `aspect` if the photo is not square, its `linear_mean` and, with an ARM map, its `arm_roughness_mean`. Measure those on a
   256 px copy (linear = sRGB decoded); the S10 session record shows how. A set from another source or download names
   its own `source_folder`, `evidence` and `unreal_folder`. A set may leave out a map; an instance must not switch on a
   map its set lacks (`test_lookdev_data.py` checks).

@@ -297,7 +297,8 @@
    "git_head": "3b3304e4f195987884d1dfdd9eb5771a40c17e49",
    "git_tree_had_changes": false,
    "note": "S12 step 2: interior detail reimported and approved (D037, D038); house check 19/19, 666 meshes",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-18T14:43:17+00:00"
   },
   {
    "name": "ModelVIII-20261116T204744Z.zip",
@@ -327,6 +328,21 @@
    "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
    "git_tree_had_changes": false,
    "note": "S13 step 2: the exterior rebuild (F-50...F-59) reimported, groups 01-05 and 13, approved (D040)",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261118T144306Z.zip",
+   "created_utc": "2026-11-18T14:43:06+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 515581014,
+   "sha256": "12c9e135ece64522658f923199c70a6eeabbd04192e241b0b0fd668ce20e6a5c",
+   "files": 1627,
+   "tree_sha256": "3108874c357eca4a7a991af209de913cb38ba95243ae0ce99b146455dae99cf5",
+   "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
+   "git_tree_had_changes": false,
+   "note": "S13 step 3: the exterior looks and the five outdoor lights (D041), Concrete 034 imported; the looks stay proposed until step 4",
    "milestone": false
   }
  ]

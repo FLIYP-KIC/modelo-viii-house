@@ -1,9 +1,10 @@
 # Changelog
 
-## 2026-11-17 — S13 step 3: the exterior looks and lights decided (D041)
+## 2026-11-18 — S13 step 3: the exterior looks and lights in Unreal (D041)
 
 - The owner decided six looks one at a time: a downloaded CC0 texture for the polished concrete (ambientCG Concrete 034, picked from four previews; size, SHA-256s and scan recorded), a smoother and lighter exposed concrete, 60 × 120 cm light-grey stone-look facade tile (RFI-008 provisional), a white reflective roof coating, dark tinted glass in a black frame for the garage door, and the five E-1 outdoor lights as inside.
-- Data: `materials.json` (the texture set, four instances, two garage-door variants), `lighting.json` (five fixtures), `views.json` (four spots); the opaque masters gain `TextureAspect` for a 2:1 photo (default 1, no other material changes). Unreal next ([session](docs/sessions/2026-11-17-claude-s13-looks.md)).
+- Data: `materials.json` (the texture set, four instances, two garage-door variants), `lighting.json` (five fixtures), `views.json` (four spots); the opaque masters gain `TextureAspect` for a 2:1 photo (default 1, no other material changes) ([session](docs/sessions/2026-11-17-claude-s13-looks.md)).
+- In Unreal: build passed, look-dev 717/718 (floor fallback 2/2), 29 lights placed (609/609 checks), house check 19/19, 30 pictures from 15 spots. The owner kept two known limits: a faint 1.1 m repeat in the carport floor and garage glass lighter than the T-1 rendering. The looks stay `proposed` until step 4. Backup `ModelVIII-20261118T144306Z.zip` (516 MB, 1,627 files), verified; the prune moved `ModelVIII-20261113T190940Z.zip` to the Trash; claim released.
 
 ## 2026-11-17 — S13 step 2: the exterior rebuilt in Blender and Unreal, approved (D040)
 

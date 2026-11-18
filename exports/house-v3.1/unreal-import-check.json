@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-17T17:24:30+00:00",
+ "checked_at_utc": "2026-11-18T14:09:43+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -4208,7 +4208,7 @@
      "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___frame.Garage_door___carport_glass_sectional___frame"
     ],
     "materials": [
-     "MI_Aluminium_DarkBronze"
+     "MI_Aluminium_Black_GarageDoor"
     ],
     "bounds_cm": [
      [
@@ -4232,7 +4232,7 @@
      "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___glass.Garage_door___carport_glass_sectional___glass"
     ],
     "materials": [
-     "MI_Glass_Clear"
+     "MI_Glass_Tinted_GarageDoor"
     ],
     "bounds_cm": [
      [
@@ -17335,6 +17335,6 @@
    }
   ]
  },
- "level_actor_count": 812,
- "mesh_actor_count": 761
+ "level_actor_count": 822,
+ "mesh_actor_count": 766
 }

@@ -1463,6 +1463,101 @@
       "sha256": "bbb634f278289f49e3b6df3c782e2a5f3f7dfd2179e272bf16cea49491c53a6f"
     },
     {
+      "path": "evidence/unreal/2026-11-18-s13-looks/carport-floor-lit-exp-1.jpg",
+      "bytes": 115654,
+      "sha256": "2c8c85c4cbc3df92e1b4f6a010a188678663d2cbd1f4203c1b26b4dfc4c9eb6a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/door-1-porch-lit-exp-3.jpg",
+      "bytes": 96950,
+      "sha256": "cb043ab15cc6e3275ad4131cf76ad1310a5dc618e448fd88d8c740b33ef4148b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-frame-lit-exp-3.jpg",
+      "bytes": 107596,
+      "sha256": "1b599af796d41aee70e400e6473b9461ad791dbde428841a456cf205cdba03a9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-lit-exp-3.jpg",
+      "bytes": 106132,
+      "sha256": "62abfd56103092a5e86063f8d891a60b5099d2405164c2221152a1809336d1bf"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-three-quarter-lit-exp-3.jpg",
+      "bytes": 98675,
+      "sha256": "b1c8fd291258a47b5ce9e1862f0badbdf1c17b398cb156cfc0a78b61422c0d11"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/garage-door-lit-exp-3.jpg",
+      "bytes": 125245,
+      "sha256": "fd4d29717e4b93e6e5dbeadc3f0bb60dfaaee78e0cc7fb5f50fa574126cd4ea9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/left-lit-exp-3.jpg",
+      "bytes": 100787,
+      "sha256": "37b36622cdfbb96ba800e20487289b63c8bc7faead61e8b8a003a1baf597eaa1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lighting-place-place-20261118T140908Z.json",
+      "bytes": 196838,
+      "sha256": "13f1484bac926f22784385dd24765750bdb3af1df873f5fa79fbe675d7b4183c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-assign-apply-20261118T140654Z.json",
+      "bytes": 2131,
+      "sha256": "e3681f59d18c5efe315dad4008730c81bc9e7be7657a5587f16a624e6a4c81f8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-assign-check-20261118T140742Z.json",
+      "bytes": 2016,
+      "sha256": "aa36e19740bb10278eb7c68ee56d8e8bf2d557b2b46369121ea5496f09eba6af"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-build-materials-20261118T140551Z.json",
+      "bytes": 26665,
+      "sha256": "6bee9b989ca12e17ba9c4036c1396923755df6006aa9352004a1b9e8351c5faa"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/rear-lit-exp-3.jpg",
+      "bytes": 106646,
+      "sha256": "7d7805bdc533fd25ad1811b3b1fb1eb75c6d6eeb3f0a3368a4fb1d28d3e4e146"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/right-front-corner-lit-exp-3.jpg",
+      "bytes": 111578,
+      "sha256": "6f38561eade88c33d32cb3a576dfd8789310c1aa855d532787a25216ca0b9240"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/right-lit-exp-3.jpg",
+      "bytes": 79625,
+      "sha256": "cb438c1df8c54d16bb3d45fc22d2902fa77a465c8ab2e57333904a4639e5d7b3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/roof-above-lit-exp-3.jpg",
+      "bytes": 78652,
+      "sha256": "3400bca3547e75ac297273852c99e9a5dc8fce24d2cca9981e70b31dfdc275c3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/s11-views-s13-20261118T141309Z.json",
+      "bytes": 7691,
+      "sha256": "08d285ebec8120aaf40868ffed4dcd3fc8519e1c078fd0cc9ad518f0f6a3d2fb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/s13-looks-sheet.jpg",
+      "bytes": 302584,
+      "sha256": "13082f8683a27a13bbe62a4431ee38a322272f87a97e455dd3e3db7dea07c44b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/storage-closet-lit-exp-1.jpg",
+      "bytes": 112202,
+      "sha256": "613386b536f8de1398f8c49ba2d4731111c1519c315590451801a8f57c55ef23"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/verify-after.json",
+      "bytes": 384031,
+      "sha256": "45f03f5fcb2d3029e6483f64c8d5c76ca89e89a7c96260de05822b85e0a4d7c3"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1994,8 +2089,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 384013,
-      "sha256": "91f919cc9835e12548d6714740e1c990a4c9cb42a0c06f8392710bb0979b7e2d"
+      "bytes": 384031,
+      "sha256": "45f03f5fcb2d3029e6483f64c8d5c76ca89e89a7c96260de05822b85e0a4d7c3"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -2174,8 +2269,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 16029,
-      "sha256": "7f779d4d5c3b3f4e306dae2c38067f18ca5676c9cf63d38f283b2639a59ef309"
+      "bytes": 16799,
+      "sha256": "29c89c4e54b279684d5f3a2b902212560262c91838facc1396a03b30d95bcf1f"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
