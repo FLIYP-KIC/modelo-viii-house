@@ -12,7 +12,8 @@
   "S-3 roof beams and S-1 column sizes: columns 1-3 sit inside block walls (the nibs are checked by GF-08 and GF-18); S-3 was not read for dropped beams in S05b",
   "Mounting heights of switches, receptacles and smoke detectors: the E-3 notes were not read in S05b",
   "Materials (S12, D037): the polished-concrete floors of the carport and the storage closet, the plaster on the stair's undersides and on the upper slab's stair-well edges, and the bathroom wall tile's material are checked by eye in the build record and the pictures; room_audit.py has no material rule",
-  "Absent objects (S12, D037): that the master WC's undrawn 4\" wall and v2's oak closet shelves are gone is checked by the build record's 'removed' rows; room_audit.py has no rule for an object that must be absent"
+  "Absent objects (S12, D037): that the master WC's undrawn 4\" wall and v2's oak closet shelves are gone is checked by the build record's 'removed' rows; room_audit.py has no rule for an object that must be absent",
+  "S13 (D040): the slabs' edges in plaster (F-52) and the panel's concrete face are materials, checked on the face survey and the pictures; window frames other than the ones EX-05...EX-07 measure, the exterior sills' slope and the drips are checked by test_exterior_detail.py and the pictures; the roof stays flat and labelled simplified (F-56: the approved list did not include its falls)"
  ],
  "checks": [
   {
@@ -4410,6 +4411,266 @@
     ]
    },
    "note": "F-49 (D038): A-1 projects the bath's front wall 1'-0\" beyond the bedroom's (UF-31), so the frame on the bedroom's facade stops at the bath. v2's fascia ran on to x 1.27 m, a 1'-1\" ledge across the shower's floor; its left return, a column in the shower's corner, is removed (the build record's 'removed' row)"
+  },
+  {
+   "id": "EX-01",
+   "area": "Front facade, the frame around window A",
+   "what": "the frame's top band stands on the front plane (the roof slab's front edge), not 2'-2\" behind it",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Roof slab | 5 in nominal",
+     "min"
+    ],
+    "to": [
+     "White frame upper fascia",
+     "min"
+    ]
+   },
+   "note": "S13 survey finding F-50. A-3 right corner option (vectors): the frame's front face at x 407.84 pt, 6\" (9 pt) in front of the ground floor's front wall (416.84 pt), which is where the slab edges stand (y -0.152 m); A-1's second floor plan draws 'ROOF ABOVE' 2'-6\" in front of the bedroom glazing. The model's 18'-0\" fascia starts at y 0.503 m"
+  },
+  {
+   "id": "EX-02",
+   "area": "Front facade, the frame around window A",
+   "what": "the frame's top band is 2'-6\" deep, back to the 19'-6\" volume's face",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "2'-6\"",
+   "tolerance_m": 0.02,
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "White frame upper fascia"
+   },
+   "note": "F-50. A-3 right corner option: the band's box runs from 407.84 to 452.84 pt (45 pt, 2'-6\"); the 19'-6\" volume's face is at 452.84 pt. In the model that face (Tall front facade) is at y 0.594 m, 2'-5 3/8\" behind the slab edge, so the tolerance is 2 cm. The model's fascia is 10\" deep (y 0.503-0.762 m)"
+  },
+  {
+   "id": "EX-03",
+   "area": "Front facade, the frame around window A",
+   "what": "the frame's top band tops out at T.O.P.-2, 18'-0\"",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "18'-0\"",
+   "measure": {
+    "type": "level",
+    "object": "White frame upper fascia",
+    "side": "max"
+   },
+   "note": "F-50, a control: the height is right (A-3 right corner option: 951.4-978.4 pt, 16'-6\" to 18'-0\"); only its depth and position are wrong. From the street the model's front plane reaches only 17'-7\" there (the roof parapet)"
+  },
+  {
+   "id": "EX-04",
+   "area": "Right facade, front end",
+   "what": "the 1'-0\" deep exposed-concrete panel in the right wall, in front of the 19'-6\" volume",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "present",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "exposed concrete panel"
+    ]
+   },
+   "note": "F-51. A-3 right corner option: a grey-filled face labelled 'EXPOSED CONCRETE TEXTURE', x 434.84-452.84 pt (1'-0\"), y 825.4-951.4 pt (9'-6\" to 16'-6\"). The model has nothing there: the frame's side is open. S13 step 2 (D040): that stretch of the 6\" right wall (`UF right side | wall.005`) became its own piece, concrete on its outer face"
+  },
+  {
+   "id": "EX-05",
+   "area": "All windows",
+   "what": "frame sightline: window A's sill frame 3 5/8\" high, not 1 1/16\"",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "3.625\"",
+   "tolerance_m": 0.013,
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "UF A master front glazing | rail"
+   },
+   "note": "F-53. A-6 detail 1 (projected window, NTS) writes 3 13/16\" at the head, 5 5/16\" at the meeting of two sashes and 3 5/8\" at the sill. Every model frame is a 2.7 cm (1 1/16\") bar"
+  },
+  {
+   "id": "EX-06",
+   "area": "All windows",
+   "what": "frame depth: profiles about 3 5/8\" deep in the 6\" wall, not 1 11/16\"",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "3.625\"",
+   "tolerance_m": 0.013,
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "GF D paired side window | jamb"
+   },
+   "note": "F-53. A-6 details 1 and 2 (NTS) draw the profiles across about 3 5/8\" to 3 7/8\" of the 6\" wall; the single-hung one sits to the inside with a 2\" outer reveal. Model frames are 4.3 cm deep and centred"
+  },
+  {
+   "id": "EX-07",
+   "area": "Windows D (13)",
+   "what": "a meeting rail splits each D window into two sashes",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "present",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "meeting rail"
+    ]
+   },
+   "note": "F-54. A-6's elevation of D and every D on A-3 draw two sashes with an up arrow on the lower one (single hung), and A-6 has a single-hung detail; the schedule calls D a projected window (RFI-019). The model's D windows are one pane each"
+  },
+  {
+   "id": "EX-08",
+   "area": "All windows",
+   "what": "an exterior sill sloped out under each window",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "present",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "exterior sill"
+    ]
+   },
+   "note": "F-53. A-6 detail 2: a sloped sill with caulk under the frame and a drip at the head. The model has none"
+  },
+  {
+   "id": "EX-09",
+   "area": "Roof drains (8 at the main roof)",
+   "what": "each leader's outlet at the wall's base over its splash block",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "present",
+   "measure": {
+    "type": "keywords",
+    "keywords": [
+     "drain outlet"
+    ]
+   },
+   "note": "F-57. A-2 detail A: the PVC leader runs inside the concrete wall or column and discharges to grade at its base; the 8 splash blocks are modelled (A2-001...008), the outlets are not"
+  },
+  {
+   "id": "EX-10",
+   "area": "Door 1 (main entrance)",
+   "what": "a long vertical pull bar, not a short handle",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "3'-0\"",
+   "tolerance_m": 0.01,
+   "measure": {
+    "type": "extent",
+    "axis": "z",
+    "object": "Door 1 | main entrance | handle"
+   },
+   "note": "F-55. A-3's front elevation and A-6's door 1 elevation (vectors) both draw a 3'-0\" pull bar from 2'-6\" to 5'-6\" above the floor (the survey's scaled 3'-9\" was corrected in step 2). v3.1 before step 2: an 8 3/8\" handle"
+  },
+  {
+   "id": "EX-11",
+   "area": "Front facade, the frame around window A",
+   "what": "the frame's left member is 1'-8\" wide",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "1'-8\"",
+   "measure": {
+    "type": "extent",
+    "axis": "x",
+    "object": "Front frame | left member"
+   },
+   "note": "F-50. A-3 front elevation (vectors): 436.16-466.16 pt between the bands"
+  },
+  {
+   "id": "EX-12",
+   "area": "Front facade, the frame around window A",
+   "what": "the left member reaches the front plane",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "0\"",
+   "measure": {
+    "type": "distance",
+    "axis": "y",
+    "from": [
+     "Roof slab | 5 in nominal",
+     "min"
+    ],
+    "to": [
+     "Front frame | left member",
+     "min"
+    ]
+   },
+   "note": "F-50"
+  },
+  {
+   "id": "EX-13",
+   "area": "Right facade, front end",
+   "what": "the exposed-concrete panel is 1'-0\" deep",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "1'-0\"",
+   "measure": {
+    "type": "extent",
+    "axis": "y",
+    "object": "Exposed concrete panel | right front"
+   },
+   "note": "F-51. A-3 right corner option: 434.84-452.84 pt"
+  },
+  {
+   "id": "EX-14",
+   "area": "Right facade, front end",
+   "what": "the panel starts 9'-6\" up",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "9'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Exposed concrete panel | right front",
+    "side": "min"
+   },
+   "note": "F-51. A-3 right corner option: 825.4 pt"
+  },
+  {
+   "id": "EX-15",
+   "area": "Left facade, splash block A2-003",
+   "what": "the splash block sits on the ground (-0'-8\")",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "-0'-8\"",
+   "measure": {
+    "type": "level",
+    "object": "A2-003 | splash block 18 x 18 in | Exterior",
+    "side": "min"
+   },
+   "note": "F-58: it floated at the floor's level, 21 cm up"
+  },
+  {
+   "id": "EX-16",
+   "area": "Front, splash block A2-008",
+   "what": "the splash block sits on the entrance walkway",
+   "sheet": "A-2",
+   "pdf_page": 3,
+   "expected": "-0'-6.84\"",
+   "measure": {
+    "type": "level",
+    "object": "A2-008 | splash block 18 x 18 in | Exterior",
+    "side": "min"
+   },
+   "note": "F-58: it floated at the floor's level, 18 cm over the walkway (indicative, -0.1737 m)"
+  },
+  {
+   "id": "EX-17",
+   "area": "Front facade, the 19'-6\" volume",
+   "what": "the tiled volume still tops out at T.O.P.-3, 19'-6\"",
+   "sheet": "A-3",
+   "pdf_page": 4,
+   "expected": "19'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Tall front facade | top 19 ft 6 in",
+    "side": "max"
+   },
+   "note": "F-59, a control: the volume was cut back from the walls it ran through; its height and face stay"
   }
  ]
 }

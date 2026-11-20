@@ -1,0 +1,182 @@
+{
+ "started_at_utc": "2026-11-17T17:25:01+00:00",
+ "spots_set": "s13",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261117T172501Z",
+ "exposure_offsets": [
+  -2.0,
+  -3.0
+ ],
+ "exposure_offset_before": 0.0,
+ "exposure_offset_after": 0.0,
+ "finished_at_utc": "2026-11-17T17:26:38+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S13 step 2: the front from the street, the frame around window A and the garage door",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-lit-exp-2.png",
+   "bytes": 1854323,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the front from the street, the frame around window A and the garage door",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-lit-exp-3.png",
+   "bytes": 1907577,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the front and the right side from the right front corner",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-three-quarter-lit-exp-2.png",
+   "bytes": 1864389,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the front and the right side from the right front corner",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-three-quarter-lit-exp-3.png",
+   "bytes": 1872375,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the rear, door 2 and windows D",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/rear-lit-exp-2.png",
+   "bytes": 1997559,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the rear, door 2 and windows D",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/rear-lit-exp-3.png",
+   "bytes": 1995704,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the right side, windows C, D, F and G, the concrete panel at its front end",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/right-lit-exp-2.png",
+   "bytes": 1985475,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the right side, windows C, D, F and G, the concrete panel at its front end",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/right-lit-exp-3.png",
+   "bytes": 1942169,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the left side, windows D and E, the porch and the frame's left member",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/left-lit-exp-2.png",
+   "bytes": 1719546,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the left side, windows D and E, the porch and the frame's left member",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/left-lit-exp-3.png",
+   "bytes": 1821944,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: close to the frame's top band and left member",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-frame-lit-exp-2.png",
+   "bytes": 2030484,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: close to the frame's top band and left member",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/front-frame-lit-exp-3.png",
+   "bytes": 2079527,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the concrete panel and the corner of the tiled volume (F-51, F-59)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/right-front-corner-lit-exp-2.png",
+   "bytes": 2157346,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the concrete panel and the corner of the tiled volume (F-51, F-59)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/right-front-corner-lit-exp-3.png",
+   "bytes": 2146737,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: a pair of windows D on the left wall, sashes, sill and drip (F-53, F-54)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/window-d-left-lit-exp-2.png",
+   "bytes": 1833934,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: a pair of windows D on the left wall, sashes, sill and drip (F-53, F-54)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/window-d-left-lit-exp-3.png",
+   "bytes": 2060808,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: door 1 from the porch, its frame and pull bar (F-53, F-55)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/door-1-porch-lit-exp-2.png",
+   "bytes": 2129372,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: door 1 from the porch, its frame and pull bar (F-53, F-55)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/door-1-porch-lit-exp-3.png",
+   "bytes": 2170313,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: a leader outlet over its splash block at the rear left (F-57)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/drain-outlet-lit-exp-2.png",
+   "bytes": 1372785,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: a leader outlet over its splash block at the rear left (F-57)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/drain-outlet-lit-exp-3.png",
+   "bytes": 1462669,
+   "r.ExposureOffset": -3.0
+  },
+  {
+   "spot": "S13 step 2: the master bedroom's front wall from inside, where the tiled volume lay on it (F-59)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/master-bedroom-front-lit-exp-2.png",
+   "bytes": 2273856,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S13 step 2: the master bedroom's front wall from inside, where the tiled volume lay on it (F-59)",
+   "mode": "lit",
+   "file": "work/s11-views-20261117T172501Z/master-bedroom-front-lit-exp-3.png",
+   "bytes": 2135356,
+   "r.ExposureOffset": -3.0
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 22
+}

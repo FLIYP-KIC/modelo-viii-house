@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-11-18 — S13 done: the exterior stills and the owner's approval (D042)
+
+- A thin dark line along the walls proved to be a 2 cm slit that Nanite drew at the long slabs' edges. The three concrete slabs now draw their fallback mesh, as the two floor sheets do (`floor fallback 5/5`); no geometry changed, and the ceilings are unchanged.
+- The five outdoor lights were seen on at their E-1 places; the final exterior stills were taken; the review checklist passed with notes; house check 19/19 over 705 meshes. The owner answered "Approve the looks": the six S13 looks and the outdoor lights are `approved`.
+- Milestone backup `ModelVIII-20261118T164307Z.zip` (516 MB, 1,627 files), verified; the prune moved `ModelVIII-20261116T204744Z.zip` to the Trash; claim released ([session](docs/sessions/2026-11-18-claude-s13-stills.md)).
+
+## 2026-11-18 — S13 step 3: the exterior looks and lights in Unreal (D041)
+
+- The owner decided six looks one at a time: a downloaded CC0 texture for the polished concrete (ambientCG Concrete 034, picked from four previews; size, SHA-256s and scan recorded), a smoother and lighter exposed concrete, 60 × 120 cm light-grey stone-look facade tile (RFI-008 provisional), a white reflective roof coating, dark tinted glass in a black frame for the garage door, and the five E-1 outdoor lights as inside.
+- Data: `materials.json` (the texture set, four instances, two garage-door variants), `lighting.json` (five fixtures), `views.json` (four spots); the opaque masters gain `TextureAspect` for a 2:1 photo (default 1, no other material changes) ([session](docs/sessions/2026-11-17-claude-s13-looks.md)).
+- In Unreal: build passed, look-dev 717/718 (floor fallback 2/2), 29 lights placed (609/609 checks), house check 19/19, 30 pictures from 15 spots. The owner kept two known limits: a faint 1.1 m repeat in the carport floor and garage glass lighter than the T-1 rendering. The looks stay `proposed` until step 4. Backup `ModelVIII-20261118T144306Z.zip` (516 MB, 1,627 files), verified; the prune moved `ModelVIII-20261113T190940Z.zip` to the Trash; claim released.
+
+## 2026-11-17 — S13 step 2: the exterior rebuilt in Blender and Unreal, approved (D040)
+
+- The owner approved the step 2 list ("Approve the list"). Both masters are rebuilt by `build_v3.py` with the new `scripts/exterior_detail.py` (18 offline tests): the frame around the master window is a 2'-6" box on the front plane with its 1'-8" left member (F-50); A-3's exposed concrete is a 1'-0" panel in the right wall (F-51); the slab edges are plaster (F-52); every window and glass door has A-6's frame sizes, sills and drips (F-53), windows D their two sashes (F-54), door 1 a 3'-0" pull bar (F-55); the roof drains have outlets (F-57). Found while building and fixed: two splash blocks floating at the floor's level (F-58) and overlapping surfaces on the facades that would flicker in Unreal (F-59). The roof stays flat (F-56 was not asked for).
+- Room audits 284 ok of 286 (as before, plus EX-01…EX-17), master audit 25/25; the export changed groups 01, 02, 03, 04, 05 and 13 (39 objects added, none removed; 705 meshes). Pictures in `evidence/v3/s13-step2/` ([session](docs/sessions/2026-11-17-claude-s13-step2.md)).
+- In Unreal: groups 01, 02, 03, 04, 05 and 13 reimported from this worktree after a no-change test, mesh rules, look-dev 717/718 (floor fallback 2/2), house check 19/19 over 705 meshes, 22 exterior pictures from eleven new spots. The owner approved: "Approve the changes". Backup `ModelVIII-20261117T182036Z.zip` (511 MB, 1,623 files), verified; the prune moved `ModelVIII-20261112T191905Z.zip` to the Trash; claim released.
+
+## 2026-11-17 — S13 step 1: the exterior survey (read-only)
+
+- S13, the exterior envelope, has started. The four facades, the roof and the carport of v3.1 were compared with A-3 (and its vectors), A-6, A-2, A-1, E-1 and T-1's rendering. Nothing in the model or in Unreal changed.
+- Eight findings, F-50…F-57: the frame around the master window should be a 2'-6" box on the front plane (the model's top band is a 10" strip 2'-2" back); A-3's 1'-0" exposed-concrete piece at the right front is missing; the slab edges show concrete on every facade where the drawings plaster; window and door frames are hairlines with no sills or drips (A-6 details 1–2); windows D lack their two sashes; door 1 lacks its long pull bar; the roof is flat where A-2 draws falls; the drain outlets are missing. One drawing question, RFI-019 (window D's operation, window C's width).
+- Ten proposed checks (`evidence/v3/s13-survey-checks.json`) run on v3.1: 1 ok, 5 wrong, 4 missing, as expected before a fix. Pictures in `evidence/v3/s13-survey/` ([session](docs/sessions/2026-11-17-claude-s13-survey.md)).
+- Next: the owner approves the step 2 list (one Blender rebuild), then the looks and the five exterior lights (step 3) and the exterior stills (step 4).
+
 ## 2026-11-16 — S12 step 4: the room stills, a floor fix and the owner's approval (D039)
 
 - In Unreal: the step 3 looks and the 18 room lights built, applied (676/677 slots) and placed (509/509 checks). The first stills showed the shower floors in the 60 cm floor tile, without their drains. Two ideas were tried and undone (restated switches; variants built straight from their masters). With `r.Nanite 0` the mosaic and drains appeared: Nanite drew the group 02 upper floor finish (16 m × 8 mm) over the 2 cm shower floors. `lookdev_assign.py` now keeps a component-level Nanite fallback on both thin floor sheets, groups 01 and 02 (`FLOOR_FALLBACKS`; check: floor fallback 2/2).

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-10-porch-steps",
-  "exported_at_utc": "2026-11-13T15:20:50+00:00",
+  "exported_at_utc": "2026-11-17T16:58:25+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/10-porch-steps/export-spec.json",
   "drawing_reference": "A-1 porch; A-3 front elevation",
@@ -180,8 +180,8 @@
   ],
   "fbx": {
     "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
-    "bytes": 21980,
-    "sha256": "463836ea385c7d0fb7d502587669233520810137abdd86bd60e5af2bb3065100"
+    "bytes": 21996,
+    "sha256": "71c71a881bdbbd4e693dbfb9de3dc5b6da259d1c5490619e01098beaaea504af"
   },
   "fbx_contents": {
     "fbx_version": 7400,

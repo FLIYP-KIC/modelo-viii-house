@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-13T18:37:43+00:00",
+ "checked_at_utc": "2026-11-18T16:17:41+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -22,14 +22,14 @@
    "name": "every_mesh_matched_once",
    "status": "passed",
    "actual": {},
-   "expected": "666 meshes"
+   "expected": "705 meshes"
   },
   {
    "name": "bounds_match_blender_with_y_negated",
    "status": "passed",
    "actual": {
     "max_drift_cm": 0.0001,
-    "compared": 666
+    "compared": 705
    },
    "expected": "<= 0.5 cm"
   },
@@ -187,63 +187,63 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "879047c7c6c17f73e07d76eae33d337787e8bf12374b4b201aa75eda8ef12a8b"
+   "fbx_sha256": "f34348f24f2f17329e893a155caf4ad3169cbbef408a4b307edf8561563b25e3"
   },
   {
    "id": "02",
    "level": "/Game/House/Maps/L_House_02_UF_Shell",
    "content": "/Game/House/Architecture/02_UF_Shell",
-   "record_meshes": 45,
+   "record_meshes": 46,
    "orphan_mesh_assets": [],
-   "matched_once": 45,
+   "matched_once": 46,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "076bde4a1d345bba7ae200d6db1b9e7d56a884ae79fa15ccb57cf861aa83e9fd"
+   "fbx_sha256": "57412738d4971161c3528c17dfe7d4b8d6f09c9c1fe962924429b5d54121c379"
   },
   {
    "id": "03",
    "level": "/Game/House/Maps/L_House_03_Roof",
    "content": "/Game/House/Architecture/03_Roof",
-   "record_meshes": 14,
+   "record_meshes": 15,
    "orphan_mesh_assets": [],
-   "matched_once": 14,
+   "matched_once": 15,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b94e1963d6271813fba5d11a590aa728e78b9e54a10f198d527aae9af80e1597"
+   "fbx_sha256": "fb8fb51f3f84947f15575eb82c54611f49eb86fb21cdf2e360c7f13ada01bf23"
   },
   {
    "id": "04",
    "level": "/Game/House/Maps/L_House_04_GF_Openings",
    "content": "/Game/House/Architecture/04_GF_Openings",
-   "record_meshes": 64,
+   "record_meshes": 72,
    "orphan_mesh_assets": [],
-   "matched_once": 64,
+   "matched_once": 72,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7f1fb1748d119df88dc1e0f9893979bd24c30fa51057087a448f5f1cfef6d4a6"
+   "fbx_sha256": "8b6abf384b29fbe1b65a4836b1af338477c6fc67c2d13f8f8ef973ce40e20f42"
   },
   {
    "id": "05",
    "level": "/Game/House/Maps/L_House_05_UF_Openings",
    "content": "/Game/House/Architecture/05_UF_Openings",
-   "record_meshes": 73,
+   "record_meshes": 94,
    "orphan_mesh_assets": [],
-   "matched_once": 73,
+   "matched_once": 94,
    "missing": [],
    "duplicated": {},
-   "max_drift_cm": 0.0001,
+   "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "c7fd406b73f81a2c559bac72813fc7167f0e76f9bb14fa530c2127ab476ce6e0"
+   "fbx_sha256": "feee3be0554e63cd160c0e3c44dda3a9d14a4a964e538aba09af95fde3fa5b3c"
   },
   {
    "id": "06",
@@ -257,7 +257,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "a9b0125ac5883d270967d1e361c8d2621fdd9d600df2720478629a55511df586"
+   "fbx_sha256": "b35dc73edfbabb93e7f5a2a13ec6a833bbba11a155ffd009cb4e978299547f7d"
   },
   {
    "id": "07",
@@ -271,7 +271,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "457aba31aa7a9581c19ed92d238127510c8d8864f92d430abdf4de5bf7047f08"
+   "fbx_sha256": "66083cceff4adc6a8e7f1dbb65086deef065b220b039b93af3a0d172298785f3"
   },
   {
    "id": "08",
@@ -285,7 +285,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b9c5d4685a586a4d2962c2120bd8c2b016bae08775ae3a87b2cc41ea745c6445"
+   "fbx_sha256": "5b0797047d0582503ebe28af2647645e55f41feb0a464ad11393ca784f58bea3"
   },
   {
    "id": "09",
@@ -299,7 +299,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "7225d97d2a77f5cbe6464e873cb33f62d94733170558815defad4f0e9e07dd25"
+   "fbx_sha256": "e8ee916f4ef092873952cf2ee02762e40bd5668dbb538c4edb17f402863c8fed"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "463836ea385c7d0fb7d502587669233520810137abdd86bd60e5af2bb3065100"
+   "fbx_sha256": "71c71a881bdbbd4e693dbfb9de3dc5b6da259d1c5490619e01098beaaea504af"
   },
   {
    "id": "12",
@@ -327,21 +327,21 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "ccd14cd54c858cc5d38b7847059002cfd47e99e8dcf8fd73fbf368ff98345d6a"
+   "fbx_sha256": "8dbb6ed649f0d783a1a37d8040d200928a5f2a5ea726da6c030a1dfe1bd891f5"
   },
   {
    "id": "13",
    "level": "/Game/House/Maps/L_House_13_Plumbing",
    "content": "/Game/House/Fixtures/13_Plumbing",
-   "record_meshes": 36,
+   "record_meshes": 44,
    "orphan_mesh_assets": [],
-   "matched_once": 36,
+   "matched_once": 44,
    "missing": [],
    "duplicated": {},
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "0f2624ec3269fa6888b05ab2026bf8f3abf0b0ba9039981f2dba0b7c6a00d560"
+   "fbx_sha256": "262753ac4831335669dd1748928a45181caf8883a23ea26c3eea02b237fce18c"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fdb076f64c7d7f92eacdaec06e1eac6dd641bde15c752adc2b9a1797a407bed0"
+   "fbx_sha256": "2e209fc3c007afc726936a020324b3977c8efb701a6fe4de420ece3c3f563eef"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "eee858b71f3cb3d9d3244a5ea7c0e92a463fe68a13aa945d4103084db6013329"
+   "fbx_sha256": "720e5e97ce13ed6b07ecff8283bddf3b163aba8f42a7b495a83d6b3d69e52200"
   }
  ],
  "objects": {
@@ -511,7 +511,7 @@
       -0.0
      ],
      [
-      767.08,
+      766.98,
       0.0,
       0.762
      ]
@@ -770,12 +770,12 @@
     ],
     "bounds_cm": [
      [
-      0.0,
-      -1597.76,
+      0.1,
+      -1597.66,
       0.0
      ],
      [
-      767.08,
+      766.98,
       -594.36,
       0.762
      ]
@@ -790,7 +790,8 @@
      "/Game/House/Architecture/01_GF_Shell/Ground_slab___footprint_A-1.Ground_slab___footprint_A-1"
     ],
     "materials": [
-     "MI_Concrete_Exposed"
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
      [
@@ -1216,6 +1217,31 @@
    }
   ],
   "02": [
+   {
+    "name": "Exposed concrete panel | right front",
+    "actor_label": "Exposed_concrete_panel___right_front",
+    "level": "/Game/House/Maps/L_House_02_UF_Shell",
+    "static_meshes": [
+     "/Game/House/Architecture/02_UF_Shell/Exposed_concrete_panel___right_front.Exposed_concrete_panel___right_front"
+    ],
+    "materials": [
+     "MI_Concrete_Exposed",
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      751.84,
+      -59.436,
+      289.56
+     ],
+     [
+      767.08,
+      -28.956,
+      502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
    {
     "name": "Porch canopy | A-2 low roof",
     "actor_label": "Porch_canopy___A-2_low_roof",
@@ -2237,7 +2263,7 @@
     "bounds_cm": [
      [
       751.84,
-      -393.598,
+      -393.6,
       259.08
      ],
      [
@@ -2260,13 +2286,13 @@
     ],
     "bounds_cm": [
      [
-      0.0,
-      -1597.762,
+      0.1,
+      -1597.662,
       259.08
      ],
      [
-      767.08,
-      15.24,
+      766.98,
+      15.14,
       259.842
      ]
     ],
@@ -2281,7 +2307,7 @@
     ],
     "materials": [
      "MI_Concrete_Exposed",
-     "MI_Plaster_WarmWhite"
+     "MI_Plaster_WarmWhite_Ceiling"
     ],
     "bounds_cm": [
      [
@@ -2361,12 +2387,36 @@
      [
       751.84,
       -228.6,
-      515.62
+      535.94
      ],
      [
       767.08,
       -76.2,
       594.36
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Front frame | left member",
+    "actor_label": "Front_frame___left_member",
+    "level": "/Game/House/Maps/L_House_03_Roof",
+    "static_meshes": [
+     "/Game/House/Architecture/03_Roof/Front_frame___left_member.Front_frame___left_member"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      127.0,
+      -30.48,
+      259.08
+     ],
+     [
+      177.8,
+      15.24,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -2455,7 +2505,7 @@
     ],
     "bounds_cm": [
      [
-      142.24,
+      497.84,
       -0.04,
       515.62
      ],
@@ -2485,7 +2535,7 @@
      ],
      [
       142.24,
-      15.2,
+      -59.436,
       535.94
      ]
     ],
@@ -2548,7 +2598,7 @@
     ],
     "materials": [
      "MI_Concrete_Exposed",
-     "MI_Plaster_WarmWhite"
+     "MI_Plaster_WarmWhite_Ceiling"
     ],
     "bounds_cm": [
      [
@@ -2625,12 +2675,12 @@
     "bounds_cm": [
      [
       127.0,
-      -76.2,
-      502.92
+      -59.436,
+      515.62
      ],
      [
       497.84,
-      -50.292,
+      15.24,
       548.64
      ]
     ],
@@ -2650,14 +2700,14 @@
     ],
     "bounds_cm": [
      [
-      17.983,
-      -602.513,
-      2.743
+      24.447,
+      -601.98,
+      9.207
      ],
      [
-      124.054,
-      -601.447,
-      236.017
+      117.589,
+      -601.345,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -2674,14 +2724,14 @@
     ],
     "bounds_cm": [
      [
-      118.262,
-      -605.79,
-      91.44
+      111.239,
+      -605.463,
+      76.962
      ],
      [
-      120.091,
-      -598.17,
-      112.776
+      114.414,
+      -597.863,
+      168.402
      ]
     ],
     "drift_cm": 0.0
@@ -2699,13 +2749,13 @@
     "bounds_cm": [
      [
       15.24,
-      -604.114,
+      -606.425,
       -0.0
      ],
      [
-      17.983,
-      -599.846,
-      238.76
+      24.447,
+      -596.9,
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -2722,14 +2772,14 @@
     ],
     "bounds_cm": [
      [
-      124.054,
-      -604.114,
+      117.589,
+      -606.425,
       -0.0
      ],
      [
       126.797,
-      -599.846,
-      238.76
+      -596.9,
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -2746,14 +2796,14 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -604.114,
+      24.447,
+      -606.425,
       -0.0
      ],
      [
-      126.797,
-      -599.846,
-      2.743
+      117.589,
+      -596.9,
+      9.208
      ]
     ],
     "drift_cm": 0.0
@@ -2770,13 +2820,13 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -604.114,
-      236.017
+      24.447,
+      -606.425,
+      234.156
      ],
      [
-      126.797,
-      -599.846,
+      117.589,
+      -596.9,
       243.84
      ]
     ],
@@ -2794,17 +2844,17 @@
     ],
     "bounds_cm": [
      [
-      17.983,
-      -1506.753,
-      2.743
+      24.448,
+      -1506.855,
+      9.207
      ],
      [
-      93.777,
-      -1505.687,
-      236.017
+      89.773,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | glass.001",
@@ -2818,17 +2868,17 @@
     ],
     "bounds_cm": [
      [
-      99.263,
-      -1506.753,
-      2.743
+      103.267,
+      -1506.855,
+      9.207
      ],
      [
-      175.057,
-      -1505.687,
-      236.017
+      171.053,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | glass.002",
@@ -2842,17 +2892,17 @@
     ],
     "bounds_cm": [
      [
-      180.543,
-      -1506.753,
-      2.743
+      184.547,
+      -1506.855,
+      9.207
      ],
      [
-      256.337,
-      -1505.687,
-      236.017
+      252.333,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | glass.003",
@@ -2866,17 +2916,17 @@
     ],
     "bounds_cm": [
      [
-      261.823,
-      -1506.753,
-      2.743
+      265.827,
+      -1506.855,
+      9.207
      ],
      [
-      337.617,
-      -1505.687,
-      236.017
+      331.152,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | handle",
@@ -2890,13 +2940,13 @@
     ],
     "bounds_cm": [
      [
-      87.986,
-      -1510.03,
+      82.61,
+      -1510.347,
       91.44
      ],
      [
-      89.814,
-      -1502.41,
+      84.439,
+      -1502.727,
       112.776
      ]
     ],
@@ -2914,13 +2964,13 @@
     ],
     "bounds_cm": [
      [
-      169.266,
-      -1510.03,
+      163.89,
+      -1510.347,
       91.44
      ],
      [
-      171.094,
-      -1502.41,
+      165.719,
+      -1502.727,
       112.776
      ]
     ],
@@ -2938,13 +2988,13 @@
     ],
     "bounds_cm": [
      [
-      250.546,
-      -1510.03,
+      245.17,
+      -1510.347,
       91.44
      ],
      [
-      252.374,
-      -1502.41,
+      246.999,
+      -1502.727,
       112.776
      ]
     ],
@@ -2962,13 +3012,13 @@
     ],
     "bounds_cm": [
      [
-      331.826,
-      -1510.03,
+      325.361,
+      -1510.347,
       91.44
      ],
      [
-      333.654,
-      -1502.41,
+      327.19,
+      -1502.727,
       112.776
      ]
     ],
@@ -2987,16 +3037,16 @@
     "bounds_cm": [
      [
       15.24,
-      -1508.354,
+      -1511.3,
       -0.0
      ],
      [
-      17.983,
-      -1504.086,
-      238.76
+      24.448,
+      -1501.775,
+      243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | jamb.001",
@@ -3010,17 +3060,17 @@
     ],
     "bounds_cm": [
      [
-      337.617,
-      -1508.354,
+      331.152,
+      -1511.3,
       -0.0
      ],
      [
       340.36,
-      -1504.086,
-      238.76
+      -1501.775,
+      243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | mullion",
@@ -3034,17 +3084,17 @@
     ],
     "bounds_cm": [
      [
-      95.148,
-      -1508.354,
-      -0.0
+      89.773,
+      -1511.3,
+      9.207
      ],
      [
-      97.892,
-      -1504.086,
-      238.76
+      103.267,
+      -1501.775,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | mullion.001",
@@ -3058,17 +3108,17 @@
     ],
     "bounds_cm": [
      [
-      176.428,
-      -1508.354,
-      -0.0
+      171.053,
+      -1511.3,
+      9.207
      ],
      [
-      179.172,
-      -1504.086,
-      238.76
+      184.547,
+      -1501.775,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | mullion.002",
@@ -3082,17 +3132,17 @@
     ],
     "bounds_cm": [
      [
-      257.708,
-      -1508.354,
-      -0.0
+      252.333,
+      -1511.3,
+      9.207
      ],
      [
-      260.452,
-      -1504.086,
-      238.76
+      265.827,
+      -1501.775,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | rail",
@@ -3106,17 +3156,17 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -1508.354,
+      24.448,
+      -1511.3,
       -0.0
      ],
      [
-      340.36,
-      -1504.086,
-      2.743
+      331.152,
+      -1501.775,
+      9.208
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 2 | rear four-panel glazing | rail.001",
@@ -3130,17 +3180,17 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -1508.354,
-      236.017
+      24.448,
+      -1511.3,
+      234.156
      ],
      [
-      340.36,
-      -1504.086,
+      331.152,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Door 3 | carport entrance | glass",
@@ -3154,14 +3204,14 @@
     ],
     "bounds_cm": [
      [
-      358.343,
-      -617.753,
-      2.743
+      364.808,
+      -617.22,
+      9.207
      ],
      [
-      449.377,
-      -616.687,
-      236.017
+      442.913,
+      -616.585,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3178,17 +3228,17 @@
     ],
     "bounds_cm": [
      [
-      362.306,
-      -621.03,
+      368.77,
+      -620.713,
       91.44
      ],
      [
-      364.134,
-      -613.41,
+      370.599,
+      -613.093,
       112.776
      ]
     ],
-    "drift_cm": 0.0
+    "drift_cm": 0.0001
    },
    {
     "name": "Door 3 | carport entrance | jamb",
@@ -3203,13 +3253,13 @@
     "bounds_cm": [
      [
       355.6,
-      -619.354,
+      -621.665,
       -0.0
      ],
      [
-      358.343,
-      -615.086,
-      238.76
+      364.808,
+      -612.14,
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -3226,14 +3276,14 @@
     ],
     "bounds_cm": [
      [
-      449.377,
-      -619.354,
+      442.913,
+      -621.665,
       -0.0
      ],
      [
       452.12,
-      -615.086,
-      238.76
+      -612.14,
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -3250,14 +3300,14 @@
     ],
     "bounds_cm": [
      [
-      355.6,
-      -619.354,
+      364.808,
+      -621.665,
       -0.0
      ],
      [
-      452.12,
-      -615.086,
-      2.743
+      442.913,
+      -612.14,
+      9.208
      ]
     ],
     "drift_cm": 0.0
@@ -3274,13 +3324,13 @@
     ],
     "bounds_cm": [
      [
-      355.6,
-      -619.354,
-      236.017
+      364.808,
+      -621.665,
+      234.156
      ],
      [
-      452.12,
-      -615.086,
+      442.913,
+      -612.14,
       243.84
      ]
     ],
@@ -3431,6 +3481,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "GF D paired side window | exterior sill",
+    "actor_label": "GF_D_paired_side_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___exterior_sill.GF_D_paired_side_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      -0.0,
+      -1391.92,
+      106.68
+     ],
+     [
+      2.54,
+      -777.24,
+      107.95
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "GF D paired side window | glass",
     "actor_label": "GF_D_paired_side_window___glass",
     "level": "/Game/House/Maps/L_House_04_GF_Openings",
@@ -3442,14 +3516,14 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -1312.977,
-      109.423
+      6.985,
+      -1308.973,
+      115.887
      ],
      [
-      8.153,
-      -1242.263,
-      241.097
+      7.62,
+      -1248.728,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3466,14 +3540,14 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -1389.177,
-      109.423
+      6.985,
+      -1382.712,
+      115.887
      ],
      [
-      8.153,
-      -1318.463,
-      241.097
+      7.62,
+      -1322.467,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3490,14 +3564,14 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -850.697,
-      109.423
+      6.985,
+      -846.693,
+      115.887
      ],
      [
-      8.153,
-      -779.983,
-      241.097
+      7.62,
+      -786.447,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3514,17 +3588,41 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -926.897,
-      109.423
+      6.985,
+      -920.432,
+      115.887
      ],
      [
-      8.153,
-      -856.183,
-      241.097
+      7.62,
+      -860.187,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF D paired side window | head drip",
+    "actor_label": "GF_D_paired_side_window___head_drip",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___head_drip.GF_D_paired_side_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      -0.0,
+      -1391.92,
+      242.57
+     ],
+     [
+      1.27,
+      -777.24,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "GF D paired side window | jamb",
@@ -3538,17 +3636,17 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1242.263,
+      2.54,
+      -1248.728,
       106.68
      ],
      [
-      9.754,
+      12.065,
       -1239.52,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D paired side window | jamb.001",
@@ -3562,13 +3660,13 @@
     ],
     "bounds_cm": [
      [
-      5.486,
+      2.54,
       -1391.92,
       106.68
      ],
      [
-      9.754,
-      -1389.177,
+      12.065,
+      -1382.712,
       243.84
      ]
     ],
@@ -3586,12 +3684,12 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -779.983,
+      2.54,
+      -786.447,
       106.68
      ],
      [
-      9.754,
+      12.065,
       -777.24,
       243.84
      ]
@@ -3610,17 +3708,41 @@
     ],
     "bounds_cm": [
      [
-      5.486,
+      2.54,
       -929.64,
       106.68
      ],
      [
-      9.754,
-      -926.897,
+      12.065,
+      -920.432,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF D paired side window | meeting rail",
+    "actor_label": "GF_D_paired_side_window___meeting_rail",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_paired_side_window___meeting_rail.GF_D_paired_side_window___meeting_rail"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      2.54,
+      -1382.712,
+      171.847
+     ],
+     [
+      12.065,
+      -786.447,
+      178.197
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "GF D paired side window | mullion",
@@ -3634,14 +3756,14 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1317.092,
-      106.68
+      2.54,
+      -1322.467,
+      115.887
      ],
      [
-      9.754,
-      -1314.348,
-      243.84
+      12.065,
+      -1308.973,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3658,14 +3780,14 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -854.812,
-      106.68
+      2.54,
+      -860.187,
+      115.887
      ],
      [
-      9.754,
-      -852.068,
-      243.84
+      12.065,
+      -846.693,
+      234.156
      ]
     ],
     "drift_cm": 0.0
@@ -3682,14 +3804,14 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1391.92,
+      2.54,
+      -1382.712,
       106.68
      ],
      [
-      9.754,
-      -1239.52,
-      109.423
+      12.065,
+      -1248.728,
+      115.887
      ]
     ],
     "drift_cm": 0.0
@@ -3706,13 +3828,13 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1391.92,
-      241.097
+      2.54,
+      -1382.712,
+      234.156
      ],
      [
-      9.754,
-      -1239.52,
+      12.065,
+      -1248.728,
       243.84
      ]
     ],
@@ -3730,14 +3852,14 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -929.64,
+      2.54,
+      -920.432,
       106.68
      ],
      [
-      9.754,
-      -777.24,
-      109.423
+      12.065,
+      -786.447,
+      115.887
      ]
     ],
     "drift_cm": 0.0
@@ -3754,14 +3876,38 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -929.64,
-      241.097
+      2.54,
+      -920.432,
+      234.156
      ],
      [
-      9.754,
-      -777.24,
+      12.065,
+      -786.447,
       243.84
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF D rear window | exterior sill",
+    "actor_label": "GF_D_rear_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___exterior_sill.GF_D_rear_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      355.6,
+      -1513.84,
+      106.68
+     ],
+     [
+      751.84,
+      -1511.3,
+      107.95
      ]
     ],
     "drift_cm": 0.0
@@ -3778,17 +3924,17 @@
     ],
     "bounds_cm": [
      [
-      358.343,
-      -1506.753,
-      109.423
+      364.808,
+      -1506.855,
+      115.887
      ],
      [
-      428.854,
-      -1505.687,
-      241.097
+      422.389,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | glass.001",
@@ -3802,17 +3948,41 @@
     ],
     "bounds_cm": [
      [
-      678.383,
-      -1506.753,
-      109.423
+      684.847,
+      -1506.855,
+      115.887
      ],
      [
-      749.097,
-      -1505.687,
-      241.097
+      742.633,
+      -1506.22,
+      234.156
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF D rear window | head drip",
+    "actor_label": "GF_D_rear_window___head_drip",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___head_drip.GF_D_rear_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      355.6,
+      -1513.84,
+      242.57
+     ],
+     [
+      751.84,
+      -1512.57,
+      243.84
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | jamb",
@@ -3827,16 +3997,16 @@
     "bounds_cm": [
      [
       355.6,
-      -1508.354,
+      -1511.3,
       106.68
      ],
      [
-      358.343,
-      -1504.086,
+      364.808,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | jamb.001",
@@ -3850,17 +4020,17 @@
     ],
     "bounds_cm": [
      [
-      428.854,
-      -1508.354,
+      422.389,
+      -1511.3,
       106.68
      ],
      [
       431.597,
-      -1504.086,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | jamb.002",
@@ -3875,16 +4045,16 @@
     "bounds_cm": [
      [
       675.64,
-      -1508.354,
+      -1511.3,
       106.68
      ],
      [
-      678.383,
-      -1504.086,
+      684.847,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | jamb.003",
@@ -3898,17 +4068,41 @@
     ],
     "bounds_cm": [
      [
-      749.097,
-      -1508.354,
+      742.633,
+      -1511.3,
       106.68
      ],
      [
       751.84,
-      -1504.086,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "GF D rear window | meeting rail",
+    "actor_label": "GF_D_rear_window___meeting_rail",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/GF_D_rear_window___meeting_rail.GF_D_rear_window___meeting_rail"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      364.808,
+      -1511.3,
+      171.847
+     ],
+     [
+      742.633,
+      -1501.775,
+      178.197
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | rail",
@@ -3922,17 +4116,17 @@
     ],
     "bounds_cm": [
      [
-      355.6,
-      -1508.354,
+      364.808,
+      -1511.3,
       106.68
      ],
      [
-      431.597,
-      -1504.086,
-      109.423
+      422.389,
+      -1501.775,
+      115.887
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | rail.001",
@@ -3946,17 +4140,17 @@
     ],
     "bounds_cm": [
      [
-      355.6,
-      -1508.354,
-      241.097
+      364.808,
+      -1511.3,
+      234.156
      ],
      [
-      431.597,
-      -1504.086,
+      422.389,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | rail.002",
@@ -3970,17 +4164,17 @@
     ],
     "bounds_cm": [
      [
-      675.64,
-      -1508.354,
+      684.847,
+      -1511.3,
       106.68
      ],
      [
-      751.84,
-      -1504.086,
-      109.423
+      742.633,
+      -1501.775,
+      115.887
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "GF D rear window | rail.003",
@@ -3994,17 +4188,17 @@
     ],
     "bounds_cm": [
      [
-      675.64,
-      -1508.354,
-      241.097
+      684.847,
+      -1511.3,
+      234.156
      ],
      [
-      751.84,
-      -1504.086,
+      742.633,
+      -1501.775,
       243.84
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "Garage door | carport glass sectional | frame",
@@ -4014,7 +4208,7 @@
      "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___frame.Garage_door___carport_glass_sectional___frame"
     ],
     "materials": [
-     "MI_Aluminium_DarkBronze"
+     "MI_Aluminium_Black_GarageDoor"
     ],
     "bounds_cm": [
      [
@@ -4038,7 +4232,7 @@
      "/Game/House/Architecture/04_GF_Openings/Garage_door___carport_glass_sectional___glass.Garage_door___carport_glass_sectional___glass"
     ],
     "materials": [
-     "MI_Glass_Clear"
+     "MI_Glass_Tinted_GarageDoor"
     ],
     "bounds_cm": [
      [
@@ -4055,6 +4249,30 @@
     "drift_cm": 0.0
    },
    {
+    "name": "Window F | powder room | exterior sill",
+    "actor_label": "Window_F___powder_room___exterior_sill",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___exterior_sill.Window_F___powder_room___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      248.717,
+      -612.14,
+      182.88
+     ],
+     [
+      309.677,
+      -609.6,
+      184.15
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
     "name": "Window F | powder room | glass",
     "actor_label": "Window_F___powder_room___glass",
     "level": "/Game/House/Maps/L_House_04_GF_Openings",
@@ -4066,14 +4284,38 @@
     ],
     "bounds_cm": [
      [
-      251.46,
-      -617.753,
-      185.623
+      257.924,
+      -617.22,
+      192.087
      ],
      [
-      306.934,
-      -616.687,
-      241.097
+      300.469,
+      -616.585,
+      234.156
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Window F | powder room | head drip",
+    "actor_label": "Window_F___powder_room___head_drip",
+    "level": "/Game/House/Maps/L_House_04_GF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/04_GF_Openings/Window_F___powder_room___head_drip.Window_F___powder_room___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      248.717,
+      -610.87,
+      242.57
+     ],
+     [
+      309.677,
+      -609.6,
+      243.84
      ]
     ],
     "drift_cm": 0.0
@@ -4091,12 +4333,12 @@
     "bounds_cm": [
      [
       248.717,
-      -619.354,
+      -621.665,
       182.88
      ],
      [
-      251.46,
-      -615.086,
+      257.924,
+      -612.14,
       243.84
      ]
     ],
@@ -4114,13 +4356,13 @@
     ],
     "bounds_cm": [
      [
-      306.934,
-      -619.354,
+      300.469,
+      -621.665,
       182.88
      ],
      [
       309.677,
-      -615.086,
+      -612.14,
       243.84
      ]
     ],
@@ -4138,14 +4380,14 @@
     ],
     "bounds_cm": [
      [
-      248.717,
-      -619.354,
+      257.924,
+      -621.665,
       182.88
      ],
      [
-      309.677,
-      -615.086,
-      185.623
+      300.469,
+      -612.14,
+      192.087
      ]
     ],
     "drift_cm": 0.0
@@ -4162,13 +4404,13 @@
     ],
     "bounds_cm": [
      [
-      248.717,
-      -619.354,
-      241.097
+      257.924,
+      -621.665,
+      234.156
      ],
      [
-      309.677,
-      -615.086,
+      300.469,
+      -612.14,
       243.84
      ]
     ],
@@ -4176,6 +4418,30 @@
    }
   ],
   "05": [
+   {
+    "name": "UF A master front glazing | exterior sill",
+    "actor_label": "UF_A_master_front_glazing___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___exterior_sill.UF_A_master_front_glazing___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      314.96,
+      -63.5,
+      292.1
+     ],
+     [
+      497.84,
+      -60.96,
+      293.37
+     ]
+    ],
+    "drift_cm": 0.0
+   },
    {
     "name": "UF A master front glazing | fixed-light divider",
     "actor_label": "UF_A_master_front_glazing___fixed-light_divider",
@@ -4188,14 +4454,14 @@
     ],
     "bounds_cm": [
      [
-      314.96,
-      -70.714,
-      353.06
+      324.168,
+      -73.025,
+      347.532
      ],
      [
-      497.84,
-      -66.446,
-      355.498
+      488.633,
+      -63.5,
+      361.026
      ]
     ],
     "drift_cm": 0.0
@@ -4212,14 +4478,14 @@
     ],
     "bounds_cm": [
      [
-      317.703,
-      -69.113,
-      294.843
+      324.168,
+      -68.58,
+      301.308
      ],
      [
-      403.657,
-      -68.047,
-      502.717
+      488.633,
+      -67.945,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4236,14 +4502,38 @@
     ],
     "bounds_cm": [
      [
-      409.143,
-      -69.113,
-      294.843
+      413.147,
+      -68.58,
+      361.026
      ],
      [
-      495.097,
-      -68.047,
-      502.717
+      488.633,
+      -67.945,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF A master front glazing | head drip",
+    "actor_label": "UF_A_master_front_glazing___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_A_master_front_glazing___head_drip.UF_A_master_front_glazing___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      314.96,
+      -62.23,
+      501.65
+     ],
+     [
+      497.84,
+      -60.96,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -4261,12 +4551,12 @@
     "bounds_cm": [
      [
       314.96,
-      -70.714,
+      -73.025,
       292.1
      ],
      [
-      317.703,
-      -66.446,
+      324.168,
+      -63.5,
       505.46
      ]
     ],
@@ -4284,13 +4574,13 @@
     ],
     "bounds_cm": [
      [
-      495.097,
-      -70.714,
+      488.633,
+      -73.025,
       292.1
      ],
      [
       497.84,
-      -66.446,
+      -63.5,
       505.46
      ]
     ],
@@ -4308,14 +4598,14 @@
     ],
     "bounds_cm": [
      [
-      405.028,
-      -70.714,
-      292.1
+      399.653,
+      -73.025,
+      361.026
      ],
      [
-      407.772,
-      -66.446,
-      505.46
+      413.147,
+      -63.5,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4332,14 +4622,14 @@
     ],
     "bounds_cm": [
      [
-      314.96,
-      -70.714,
+      324.168,
+      -73.025,
       292.1
      ],
      [
-      497.84,
-      -66.446,
-      294.843
+      488.633,
+      -63.5,
+      301.308
      ]
     ],
     "drift_cm": 0.0
@@ -4356,14 +4646,38 @@
     ],
     "bounds_cm": [
      [
-      314.96,
-      -70.714,
-      502.717
+      324.168,
+      -73.025,
+      493.236
      ],
      [
-      497.84,
-      -66.446,
+      488.633,
+      -63.5,
       505.46
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF B entry bay glazing | exterior sill",
+    "actor_label": "UF_B_entry_bay_glazing___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___exterior_sill.UF_B_entry_bay_glazing___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -596.9,
+      292.1
+     ],
+     [
+      114.3,
+      -594.36,
+      293.37
      ]
     ],
     "drift_cm": 0.0
@@ -4380,14 +4694,14 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -604.114,
-      355.6
+      24.448,
+      -606.425,
+      350.072
      ],
      [
-      114.3,
-      -599.846,
-      358.038
+      105.093,
+      -596.9,
+      363.566
      ]
     ],
     "drift_cm": 0.0
@@ -4404,14 +4718,38 @@
     ],
     "bounds_cm": [
      [
-      17.983,
-      -602.513,
-      294.843
+      24.448,
+      -601.98,
+      301.308
      ],
      [
-      111.557,
-      -601.447,
-      505.257
+      105.093,
+      -601.345,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF B entry bay glazing | head drip",
+    "actor_label": "UF_B_entry_bay_glazing___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_B_entry_bay_glazing___head_drip.UF_B_entry_bay_glazing___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      15.24,
+      -595.63,
+      501.65
+     ],
+     [
+      114.3,
+      -594.36,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -4429,12 +4767,12 @@
     "bounds_cm": [
      [
       15.24,
-      -604.114,
+      -606.425,
       292.1
      ],
      [
-      17.983,
-      -599.846,
+      24.448,
+      -596.9,
       508.0
      ]
     ],
@@ -4452,13 +4790,13 @@
     ],
     "bounds_cm": [
      [
-      111.557,
-      -604.114,
+      105.093,
+      -606.425,
       292.1
      ],
      [
       114.3,
-      -599.846,
+      -596.9,
       508.0
      ]
     ],
@@ -4476,14 +4814,14 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -604.114,
+      24.448,
+      -606.425,
       292.1
      ],
      [
-      114.3,
-      -599.846,
-      294.843
+      105.093,
+      -596.9,
+      301.308
      ]
     ],
     "drift_cm": 0.0
@@ -4500,14 +4838,38 @@
     ],
     "bounds_cm": [
      [
-      15.24,
-      -604.114,
-      505.257
+      24.448,
+      -606.425,
+      493.236
      ],
      [
-      114.3,
-      -599.846,
+      105.093,
+      -596.9,
       508.0
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF C master side window | exterior sill",
+    "actor_label": "UF_C_master_side_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___exterior_sill.UF_C_master_side_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      764.54,
+      -469.798,
+      350.52
+     ],
+     [
+      767.08,
+      -393.598,
+      351.79
      ]
     ],
     "drift_cm": 0.0
@@ -4524,14 +4886,38 @@
     ],
     "bounds_cm": [
      [
-      758.927,
-      -467.055,
-      353.263
+      759.46,
+      -460.591,
+      359.728
      ],
      [
-      759.993,
-      -396.342,
-      500.177
+      760.095,
+      -402.806,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF C master side window | head drip",
+    "actor_label": "UF_C_master_side_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_C_master_side_window___head_drip.UF_C_master_side_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      765.81,
+      -469.798,
+      501.65
+     ],
+     [
+      767.08,
+      -393.598,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -4548,12 +4934,12 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -396.342,
+      755.015,
+      -402.806,
       350.52
      ],
      [
-      761.594,
+      764.54,
       -393.598,
       502.92
      ]
@@ -4572,13 +4958,13 @@
     ],
     "bounds_cm": [
      [
-      757.326,
+      755.015,
       -469.798,
       350.52
      ],
      [
-      761.594,
-      -467.055,
+      764.54,
+      -460.591,
       502.92
      ]
     ],
@@ -4596,14 +4982,14 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -469.798,
+      755.015,
+      -460.591,
       350.52
      ],
      [
-      761.594,
-      -393.598,
-      353.263
+      764.54,
+      -402.806,
+      359.728
      ]
     ],
     "drift_cm": 0.0
@@ -4620,14 +5006,38 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -469.798,
-      500.177
+      755.015,
+      -460.591,
+      493.236
      ],
      [
-      761.594,
-      -393.598,
+      764.54,
+      -402.806,
       502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D left window | exterior sill",
+    "actor_label": "UF_D_left_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___exterior_sill.UF_D_left_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      -0.0,
+      -1277.722,
+      365.76
+     ],
+     [
+      2.54,
+      -609.6,
+      367.03
      ]
     ],
     "drift_cm": 0.0
@@ -4644,14 +5054,14 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -1274.978,
-      368.503
+      6.985,
+      -1268.514,
+      374.968
      ],
      [
-      8.153,
-      -1204.265,
-      500.177
+      7.62,
+      -1210.729,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4668,14 +5078,38 @@
     ],
     "bounds_cm": [
      [
-      7.087,
-      -683.057,
-      368.503
+      6.985,
+      -676.593,
+      374.968
      ],
      [
-      8.153,
-      -612.343,
-      500.177
+      7.62,
+      -618.807,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D left window | head drip",
+    "actor_label": "UF_D_left_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___head_drip.UF_D_left_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      -0.0,
+      -1277.722,
+      501.65
+     ],
+     [
+      1.27,
+      -609.6,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -4692,17 +5126,17 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1204.265,
+      2.54,
+      -1210.729,
       365.76
      ],
      [
-      9.754,
+      12.065,
       -1201.522,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D left window | jamb.001",
@@ -4716,13 +5150,13 @@
     ],
     "bounds_cm": [
      [
-      5.486,
+      2.54,
       -1277.722,
       365.76
      ],
      [
-      9.754,
-      -1274.978,
+      12.065,
+      -1268.514,
       502.92
      ]
     ],
@@ -4740,12 +5174,12 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -612.343,
+      2.54,
+      -618.807,
       365.76
      ],
      [
-      9.754,
+      12.065,
       -609.6,
       502.92
      ]
@@ -4764,14 +5198,38 @@
     ],
     "bounds_cm": [
      [
-      5.486,
+      2.54,
       -685.8,
       365.76
      ],
      [
-      9.754,
-      -683.057,
+      12.065,
+      -676.593,
       502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D left window | meeting rail",
+    "actor_label": "UF_D_left_window___meeting_rail",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_left_window___meeting_rail.UF_D_left_window___meeting_rail"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      2.54,
+      -1268.514,
+      430.927
+     ],
+     [
+      12.065,
+      -618.807,
+      437.277
      ]
     ],
     "drift_cm": 0.0
@@ -4788,17 +5246,17 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1277.722,
+      2.54,
+      -1268.514,
       365.76
      ],
      [
-      9.754,
-      -1201.522,
-      368.503
+      12.065,
+      -1210.729,
+      374.968
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D left window | rail.001",
@@ -4812,17 +5270,17 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -1277.722,
-      500.177
+      2.54,
+      -1268.514,
+      493.236
      ],
      [
-      9.754,
-      -1201.522,
+      12.065,
+      -1210.729,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D left window | rail.002",
@@ -4836,14 +5294,14 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -685.8,
+      2.54,
+      -676.593,
       365.76
      ],
      [
-      9.754,
-      -609.6,
-      368.503
+      12.065,
+      -618.807,
+      374.968
      ]
     ],
     "drift_cm": 0.0
@@ -4860,14 +5318,38 @@
     ],
     "bounds_cm": [
      [
-      5.486,
-      -685.8,
-      500.177
+      2.54,
+      -676.593,
+      493.236
      ],
      [
-      9.754,
-      -609.6,
+      12.065,
+      -618.807,
       502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D paired rear window | exterior sill",
+    "actor_label": "UF_D_paired_rear_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___exterior_sill.UF_D_paired_rear_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      101.6,
+      -1582.522,
+      365.76
+     ],
+     [
+      629.92,
+      -1579.982,
+      367.03
      ]
     ],
     "drift_cm": 0.0
@@ -4884,14 +5366,14 @@
     ],
     "bounds_cm": [
      [
-      104.343,
-      -1575.435,
-      368.503
+      110.808,
+      -1575.537,
+      374.968
      ],
      [
-      175.057,
-      -1574.368,
-      500.177
+      171.053,
+      -1574.902,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4908,14 +5390,14 @@
     ],
     "bounds_cm": [
      [
-      180.543,
-      -1575.435,
-      368.503
+      184.547,
+      -1575.537,
+      374.968
      ],
      [
-      251.257,
-      -1574.368,
-      500.177
+      244.792,
+      -1574.902,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4932,14 +5414,14 @@
     ],
     "bounds_cm": [
      [
-      480.263,
-      -1575.435,
-      368.503
+      486.727,
+      -1575.537,
+      374.968
      ],
      [
-      550.977,
-      -1574.368,
-      500.177
+      546.973,
+      -1574.902,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -4956,14 +5438,38 @@
     ],
     "bounds_cm": [
      [
-      556.463,
-      -1575.435,
-      368.503
+      560.467,
+      -1575.537,
+      374.968
      ],
      [
-      627.177,
-      -1574.368,
-      500.177
+      620.713,
+      -1574.902,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D paired rear window | head drip",
+    "actor_label": "UF_D_paired_rear_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___head_drip.UF_D_paired_rear_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      101.6,
+      -1582.522,
+      501.65
+     ],
+     [
+      629.92,
+      -1581.252,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -4981,16 +5487,16 @@
     "bounds_cm": [
      [
       101.6,
-      -1577.035,
+      -1579.982,
       365.76
      ],
      [
-      104.343,
-      -1572.768,
+      110.808,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | jamb.001",
@@ -5004,17 +5510,17 @@
     ],
     "bounds_cm": [
      [
-      251.257,
-      -1577.035,
+      244.792,
+      -1579.982,
       365.76
      ],
      [
       254.0,
-      -1572.768,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | jamb.002",
@@ -5029,16 +5535,16 @@
     "bounds_cm": [
      [
       477.52,
-      -1577.035,
+      -1579.982,
       365.76
      ],
      [
-      480.263,
-      -1572.768,
+      486.727,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | jamb.003",
@@ -5052,17 +5558,41 @@
     ],
     "bounds_cm": [
      [
-      627.177,
-      -1577.035,
+      620.713,
+      -1579.982,
       365.76
      ],
      [
       629.92,
-      -1572.768,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D paired rear window | meeting rail",
+    "actor_label": "UF_D_paired_rear_window___meeting_rail",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_paired_rear_window___meeting_rail.UF_D_paired_rear_window___meeting_rail"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      110.807,
+      -1579.982,
+      430.927
+     ],
+     [
+      620.713,
+      -1570.457,
+      437.277
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | mullion",
@@ -5076,17 +5606,17 @@
     ],
     "bounds_cm": [
      [
-      176.428,
-      -1577.035,
-      365.76
+      171.053,
+      -1579.982,
+      374.968
      ],
      [
-      179.172,
-      -1572.768,
-      502.92
+      184.547,
+      -1570.457,
+      493.236
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | mullion.001",
@@ -5100,17 +5630,17 @@
     ],
     "bounds_cm": [
      [
-      552.348,
-      -1577.035,
-      365.76
+      546.973,
+      -1579.982,
+      374.968
      ],
      [
-      555.092,
-      -1572.768,
-      502.92
+      560.467,
+      -1570.457,
+      493.236
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | rail",
@@ -5124,17 +5654,17 @@
     ],
     "bounds_cm": [
      [
-      101.6,
-      -1577.035,
+      110.808,
+      -1579.982,
       365.76
      ],
      [
-      254.0,
-      -1572.768,
-      368.503
+      244.792,
+      -1570.457,
+      374.968
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | rail.001",
@@ -5148,17 +5678,17 @@
     ],
     "bounds_cm": [
      [
-      101.6,
-      -1577.035,
-      500.177
+      110.808,
+      -1579.982,
+      493.236
      ],
      [
-      254.0,
-      -1572.768,
+      244.792,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | rail.002",
@@ -5172,17 +5702,17 @@
     ],
     "bounds_cm": [
      [
-      477.52,
-      -1577.035,
+      486.727,
+      -1579.982,
       365.76
      ],
      [
-      629.92,
-      -1572.768,
-      368.503
+      620.713,
+      -1570.457,
+      374.968
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D paired rear window | rail.003",
@@ -5196,17 +5726,41 @@
     ],
     "bounds_cm": [
      [
-      477.52,
-      -1577.035,
-      500.177
+      486.727,
+      -1579.982,
+      493.236
      ],
      [
-      629.92,
-      -1572.768,
+      620.713,
+      -1570.457,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D right window | exterior sill",
+    "actor_label": "UF_D_right_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___exterior_sill.UF_D_right_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      764.54,
+      -1338.682,
+      365.76
+     ],
+     [
+      767.08,
+      -1262.482,
+      367.03
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF D right window | glass",
@@ -5220,17 +5774,41 @@
     ],
     "bounds_cm": [
      [
-      758.927,
-      -1335.938,
-      368.503
+      759.46,
+      -1329.474,
+      374.968
      ],
      [
-      759.993,
-      -1265.225,
-      500.177
+      760.095,
+      -1271.689,
+      493.236
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D right window | head drip",
+    "actor_label": "UF_D_right_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___head_drip.UF_D_right_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      765.81,
+      -1338.682,
+      501.65
+     ],
+     [
+      767.08,
+      -1262.482,
+      502.92
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF D right window | jamb",
@@ -5244,17 +5822,17 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1265.225,
+      755.015,
+      -1271.689,
       365.76
      ],
      [
-      761.594,
+      764.54,
       -1262.482,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D right window | jamb.001",
@@ -5268,17 +5846,41 @@
     ],
     "bounds_cm": [
      [
-      757.326,
+      755.015,
       -1338.682,
       365.76
      ],
      [
-      761.594,
-      -1335.938,
+      764.54,
+      -1329.474,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF D right window | meeting rail",
+    "actor_label": "UF_D_right_window___meeting_rail",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_D_right_window___meeting_rail.UF_D_right_window___meeting_rail"
+    ],
+    "materials": [
+     "MI_Aluminium_DarkBronze"
+    ],
+    "bounds_cm": [
+     [
+      755.015,
+      -1329.474,
+      430.927
+     ],
+     [
+      764.54,
+      -1271.689,
+      437.277
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF D right window | rail",
@@ -5292,17 +5894,17 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1338.682,
+      755.015,
+      -1329.474,
       365.76
      ],
      [
-      761.594,
-      -1262.482,
-      368.503
+      764.54,
+      -1271.689,
+      374.968
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF D right window | rail.001",
@@ -5316,17 +5918,41 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1338.682,
-      500.177
+      755.015,
+      -1329.474,
+      493.236
      ],
      [
-      761.594,
-      -1262.482,
+      764.54,
+      -1271.689,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF E bathroom high window | exterior sill",
+    "actor_label": "UF_E_bathroom_high_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___exterior_sill.UF_E_bathroom_high_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      127.0,
+      -444.398,
+      441.96
+     ],
+     [
+      129.54,
+      -162.56,
+      443.23
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF E bathroom high window | glass",
@@ -5340,14 +5966,14 @@
     ],
     "bounds_cm": [
      [
-      134.087,
-      -441.655,
-      444.703
+      133.985,
+      -435.191,
+      451.167
      ],
      [
-      135.153,
-      -325.222,
-      500.177
+      134.62,
+      -331.686,
+      493.236
      ]
     ],
     "drift_cm": 0.0
@@ -5364,14 +5990,38 @@
     ],
     "bounds_cm": [
      [
-      134.087,
-      -281.737,
-      444.703
+      133.985,
+      -275.272,
+      451.167
      ],
      [
-      135.153,
-      -165.303,
-      500.177
+      134.62,
+      -171.767,
+      493.236
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF E bathroom high window | head drip",
+    "actor_label": "UF_E_bathroom_high_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_E_bathroom_high_window___head_drip.UF_E_bathroom_high_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      127.0,
+      -444.398,
+      501.65
+     ],
+     [
+      128.27,
+      -162.56,
+      502.92
      ]
     ],
     "drift_cm": 0.0
@@ -5388,12 +6038,12 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -325.222,
+      129.54,
+      -331.686,
       441.96
      ],
      [
-      136.754,
+      139.065,
       -322.478,
       502.92
      ]
@@ -5412,13 +6062,13 @@
     ],
     "bounds_cm": [
      [
-      132.486,
+      129.54,
       -444.398,
       441.96
      ],
      [
-      136.754,
-      -441.655,
+      139.065,
+      -435.191,
       502.92
      ]
     ],
@@ -5436,12 +6086,12 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -165.303,
+      129.54,
+      -171.767,
       441.96
      ],
      [
-      136.754,
+      139.065,
       -162.56,
       502.92
      ]
@@ -5460,13 +6110,13 @@
     ],
     "bounds_cm": [
      [
-      132.486,
+      129.54,
       -284.48,
       441.96
      ],
      [
-      136.754,
-      -281.737,
+      139.065,
+      -275.272,
       502.92
      ]
     ],
@@ -5484,14 +6134,14 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -444.398,
+      129.54,
+      -435.191,
       441.96
      ],
      [
-      136.754,
-      -322.478,
-      444.703
+      139.065,
+      -331.686,
+      451.167
      ]
     ],
     "drift_cm": 0.0
@@ -5508,13 +6158,13 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -444.398,
-      500.177
+      129.54,
+      -435.191,
+      493.236
      ],
      [
-      136.754,
-      -322.478,
+      139.065,
+      -331.686,
       502.92
      ]
     ],
@@ -5532,14 +6182,14 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -284.48,
+      129.54,
+      -275.272,
       441.96
      ],
      [
-      136.754,
-      -162.56,
-      444.703
+      139.065,
+      -171.767,
+      451.167
      ]
     ],
     "drift_cm": 0.0
@@ -5556,14 +6206,38 @@
     ],
     "bounds_cm": [
      [
-      132.486,
-      -284.48,
-      500.177
+      129.54,
+      -275.272,
+      493.236
      ],
      [
-      136.754,
-      -162.56,
+      139.065,
+      -171.767,
       502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF F service window | exterior sill",
+    "actor_label": "UF_F_service_window___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___exterior_sill.UF_F_service_window___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      764.54,
+      -1191.362,
+      441.96
+     ],
+     [
+      767.08,
+      -922.122,
+      443.23
      ]
     ],
     "drift_cm": 0.0
@@ -5580,17 +6254,17 @@
     ],
     "bounds_cm": [
      [
-      758.927,
-      -1188.618,
-      444.703
+      759.46,
+      -1182.154,
+      451.167
      ],
      [
-      759.993,
-      -1133.145,
-      500.177
+      760.095,
+      -1139.609,
+      493.236
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF F service window | glass.001",
@@ -5604,17 +6278,41 @@
     ],
     "bounds_cm": [
      [
-      758.927,
-      -980.338,
-      444.703
+      759.46,
+      -973.874,
+      451.167
      ],
      [
-      759.993,
-      -924.865,
-      500.177
+      760.095,
+      -931.329,
+      493.236
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF F service window | head drip",
+    "actor_label": "UF_F_service_window___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_F_service_window___head_drip.UF_F_service_window___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      765.81,
+      -1191.362,
+      501.65
+     ],
+     [
+      767.08,
+      -922.122,
+      502.92
+     ]
+    ],
+    "drift_cm": 0.0
    },
    {
     "name": "UF F service window | jamb",
@@ -5628,12 +6326,12 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1133.145,
+      755.015,
+      -1139.609,
       441.96
      ],
      [
-      761.594,
+      764.54,
       -1130.402,
       502.92
      ]
@@ -5652,17 +6350,17 @@
     ],
     "bounds_cm": [
      [
-      757.326,
+      755.015,
       -1191.362,
       441.96
      ],
      [
-      761.594,
-      -1188.618,
+      764.54,
+      -1182.154,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF F service window | jamb.002",
@@ -5676,12 +6374,12 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -924.865,
+      755.015,
+      -931.329,
       441.96
      ],
      [
-      761.594,
+      764.54,
       -922.122,
       502.92
      ]
@@ -5700,17 +6398,17 @@
     ],
     "bounds_cm": [
      [
-      757.326,
+      755.015,
       -983.082,
       441.96
      ],
      [
-      761.594,
-      -980.338,
+      764.54,
+      -973.874,
       502.92
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    },
    {
     "name": "UF F service window | rail",
@@ -5724,14 +6422,14 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1191.362,
+      755.015,
+      -1182.154,
       441.96
      ],
      [
-      761.594,
-      -1130.402,
-      444.703
+      764.54,
+      -1139.609,
+      451.167
      ]
     ],
     "drift_cm": 0.0
@@ -5748,13 +6446,13 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -1191.362,
-      500.177
+      755.015,
+      -1182.154,
+      493.236
      ],
      [
-      761.594,
-      -1130.402,
+      764.54,
+      -1139.609,
       502.92
      ]
     ],
@@ -5772,14 +6470,14 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -983.082,
+      755.015,
+      -973.874,
       441.96
      ],
      [
-      761.594,
-      -922.122,
-      444.703
+      764.54,
+      -931.329,
+      451.167
      ]
     ],
     "drift_cm": 0.0
@@ -5796,14 +6494,38 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -983.082,
-      500.177
+      755.015,
+      -973.874,
+      493.236
      ],
      [
-      761.594,
-      -922.122,
+      764.54,
+      -931.329,
       502.92
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF G stair fixed light | exterior sill",
+    "actor_label": "UF_G_stair_fixed_light___exterior_sill",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___exterior_sill.UF_G_stair_fixed_light___exterior_sill"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      764.54,
+      -792.48,
+      347.98
+     ],
+     [
+      767.08,
+      -731.52,
+      349.25
      ]
     ],
     "drift_cm": 0.0
@@ -5820,14 +6542,38 @@
     ],
     "bounds_cm": [
      [
-      758.927,
-      -789.737,
-      350.723
+      759.46,
+      -783.273,
+      357.187
      ],
      [
-      759.993,
-      -734.263,
-      497.637
+      760.095,
+      -740.727,
+      490.696
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "UF G stair fixed light | head drip",
+    "actor_label": "UF_G_stair_fixed_light___head_drip",
+    "level": "/Game/House/Maps/L_House_05_UF_Openings",
+    "static_meshes": [
+     "/Game/House/Architecture/05_UF_Openings/UF_G_stair_fixed_light___head_drip.UF_G_stair_fixed_light___head_drip"
+    ],
+    "materials": [
+     "MI_Plaster_WarmWhite"
+    ],
+    "bounds_cm": [
+     [
+      765.81,
+      -792.48,
+      499.11
+     ],
+     [
+      767.08,
+      -731.52,
+      500.38
      ]
     ],
     "drift_cm": 0.0
@@ -5844,12 +6590,12 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -734.263,
+      755.015,
+      -740.727,
       347.98
      ],
      [
-      761.594,
+      764.54,
       -731.52,
       500.38
      ]
@@ -5868,13 +6614,13 @@
     ],
     "bounds_cm": [
      [
-      757.326,
+      755.015,
       -792.48,
       347.98
      ],
      [
-      761.594,
-      -789.737,
+      764.54,
+      -783.273,
       500.38
      ]
     ],
@@ -5892,14 +6638,14 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -792.48,
+      755.015,
+      -783.273,
       347.98
      ],
      [
-      761.594,
-      -731.52,
-      350.723
+      764.54,
+      -740.727,
+      357.187
      ]
     ],
     "drift_cm": 0.0
@@ -5916,17 +6662,17 @@
     ],
     "bounds_cm": [
      [
-      757.326,
-      -792.48,
-      497.637
+      755.015,
+      -783.273,
+      490.696
      ],
      [
-      761.594,
-      -731.52,
+      764.54,
+      -740.727,
       500.38
      ]
     ],
-    "drift_cm": 0.0001
+    "drift_cm": 0.0
    }
   ],
   "06": [
@@ -9326,7 +10072,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_1.Stair_lower_flight_tread_1"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9350,7 +10096,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_2.Stair_lower_flight_tread_2"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9374,7 +10120,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_3.Stair_lower_flight_tread_3"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9398,7 +10144,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_4.Stair_lower_flight_tread_4"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9422,7 +10168,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_5.Stair_lower_flight_tread_5"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9446,7 +10192,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_6.Stair_lower_flight_tread_6"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9470,7 +10216,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_lower_flight_tread_7.Stair_lower_flight_tread_7"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_StairPiece"
     ],
     "bounds_cm": [
      [
@@ -9518,7 +10264,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_10.Stair_upper_flight_tread_10"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9543,7 +10289,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_11.Stair_upper_flight_tread_11"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9568,7 +10314,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_12.Stair_upper_flight_tread_12"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9593,7 +10339,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_13.Stair_upper_flight_tread_13"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9618,7 +10364,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_14.Stair_upper_flight_tread_14"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9643,7 +10389,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_15.Stair_upper_flight_tread_15"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9668,7 +10414,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_8.Stair_upper_flight_tread_8"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -9693,7 +10439,7 @@
      "/Game/House/Architecture/08_Stairs/Stair_upper_flight_tread_9.Stair_upper_flight_tread_9"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic",
+     "MI_FloorTile_Ceramic_StairPiece",
      "MI_Plaster_WarmWhite"
     ],
     "bounds_cm": [
@@ -11281,7 +12027,7 @@
      "/Game/House/Fixtures/09_Fixtures/Master_shower_floor.Master_shower_floor"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_ShowerMosaic"
     ],
     "bounds_cm": [
      [
@@ -11809,7 +12555,7 @@
      "/Game/House/Fixtures/09_Fixtures/Shared_shower_floor.Shared_shower_floor"
     ],
     "materials": [
-     "MI_FloorTile_Ceramic"
+     "MI_FloorTile_Ceramic_ShowerMosaic"
     ],
     "bounds_cm": [
      [
@@ -11929,7 +12675,7 @@
      "/Game/House/Fixtures/09_Fixtures/UF_shared_bath_mirror.UF_shared_bath_mirror"
     ],
     "materials": [
-     "MI_Metal_Chrome"
+     "MI_Metal_Chrome_Mirror"
     ],
     "bounds_cm": [
      [
@@ -13069,12 +13815,12 @@
      [
       -45.56,
       -1117.66,
-      0.762
+      -20.32
      ],
      [
       0.16,
       -1071.94,
-      5.762
+      -15.32
      ]
     ],
     "drift_cm": 0.0
@@ -13187,14 +13933,14 @@
     ],
     "bounds_cm": [
      [
-      83.94,
+      81.077,
       -98.96,
-      0.762
+      -17.374
      ],
      [
-      129.66,
+      126.797,
       -53.24,
-      5.762
+      -12.374
      ]
     ],
     "drift_cm": 0.0
@@ -13411,6 +14157,198 @@
       157.6,
       -78.8,
       519.534
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-001",
+    "actor_label": "Drain_outlet___A2-001",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-001.Drain_outlet___A2-001"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      -10.16,
+      -1571.01,
+      -10.24
+     ],
+     [
+      0.0,
+      -1563.39,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-002",
+    "actor_label": "Drain_outlet___A2-002",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-002.Drain_outlet___A2-002"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      767.08,
+      -1571.01,
+      -10.24
+     ],
+     [
+      777.24,
+      -1563.39,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-003",
+    "actor_label": "Drain_outlet___A2-003",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-003.Drain_outlet___A2-003"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      -10.16,
+      -1098.61,
+      -10.24
+     ],
+     [
+      0.0,
+      -1090.99,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-004",
+    "actor_label": "Drain_outlet___A2-004",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-004.Drain_outlet___A2-004"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      767.08,
+      -1098.61,
+      -10.24
+     ],
+     [
+      777.24,
+      -1090.99,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-005",
+    "actor_label": "Drain_outlet___A2-005",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-005.Drain_outlet___A2-005"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      -10.16,
+      -628.61,
+      -10.24
+     ],
+     [
+      0.0,
+      -620.99,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-006",
+    "actor_label": "Drain_outlet___A2-006",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-006.Drain_outlet___A2-006"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      767.08,
+      -628.61,
+      -10.24
+     ],
+     [
+      777.24,
+      -620.99,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-007",
+    "actor_label": "Drain_outlet___A2-007",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-007.Drain_outlet___A2-007"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      767.08,
+      -82.21,
+      -10.24
+     ],
+     [
+      777.24,
+      -74.59,
+      -2.62
+     ]
+    ],
+    "drift_cm": 0.0
+   },
+   {
+    "name": "Drain outlet | A2-008",
+    "actor_label": "Drain_outlet___A2-008",
+    "level": "/Game/House/Maps/L_House_13_Plumbing",
+    "static_meshes": [
+     "/Game/House/Fixtures/13_Plumbing/Drain_outlet___A2-008.Drain_outlet___A2-008"
+    ],
+    "materials": [
+     "MI_Porcelain_White"
+    ],
+    "bounds_cm": [
+     [
+      116.637,
+      -79.91,
+      -7.294
+     ],
+     [
+      126.797,
+      -72.29,
+      0.326
      ]
     ],
     "drift_cm": 0.0
@@ -16397,6 +17335,6 @@
    }
   ]
  },
- "level_actor_count": 737,
- "mesh_actor_count": 704
+ "level_actor_count": 822,
+ "mesh_actor_count": 766
 }

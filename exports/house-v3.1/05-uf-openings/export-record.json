@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-05-uf-openings",
-  "exported_at_utc": "2026-11-13T15:20:46+00:00",
+  "exported_at_utc": "2026-11-17T16:58:21+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/05-uf-openings/export-spec.json",
   "drawing_reference": "A-2; A-6 door and window schedules (PDF 7)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 73
+      "actual": 94
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 73,
-      "expected": 73
+      "actual": 94,
+      "expected": 94
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 73,
+        "compared": 94,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 73,
+        "compared": 94,
         "over_tolerance_m": {}
       }
     },
@@ -124,6 +124,33 @@
   "skipped_hidden": [],
   "objects": [
     {
+      "name": "UF A master front glazing | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF A master front glazing | exterior sill",
+      "bounds_m": [
+        [
+          3.1496,
+          0.6096,
+          2.921
+        ],
+        [
+          4.9784,
+          0.635,
+          2.9337
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "1ec0a8b681cfaa8792d13f8680114a61fa6947f71c849d4d735c9387a4378954"
+      }
+    },
+    {
       "name": "UF A master front glazing | fixed-light divider",
       "type": "MESH",
       "parent": null,
@@ -134,20 +161,20 @@
       "mesh": "UF A master front glazing | fixed-light divider",
       "bounds_m": [
         [
-          3.1496,
-          0.664464,
-          3.5306
+          3.241675,
+          0.635,
+          3.475323
         ],
         [
-          4.9784,
-          0.707136,
-          3.554984
+          4.886325,
+          0.73025,
+          3.610261
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "556ea778a0d9ca8ad539aa39071357a5fa1dc718c6b0ded88e3f350a68c62168"
+        "sha256": "bb5eb571971f3fb9bee0a610854cb1b615f6d262f078e3cdeff53ae53b2e1a67"
       }
     },
     {
@@ -161,20 +188,20 @@
       "mesh": "UF A master front glazing | glass",
       "bounds_m": [
         [
-          3.177032,
-          0.680466,
-          2.948432
+          3.241675,
+          0.67945,
+          3.013075
         ],
         [
-          4.036568,
-          0.691134,
-          5.027168
+          4.886325,
+          0.6858,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "0068882daf915ffae050349fdc53ecf1bc6652890ca489163d242b2b8552d0e3"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "aea3359c7f930776df827bac9d33eb9576e026575115652efc40fadf0832b73c"
       }
     },
     {
@@ -188,20 +215,47 @@
       "mesh": "UF A master front glazing | glass.001",
       "bounds_m": [
         [
-          4.091432,
-          0.680466,
-          2.948432
+          4.131469,
+          0.67945,
+          3.610261
         ],
         [
-          4.950968,
-          0.691134,
-          5.027168
+          4.886325,
+          0.6858,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "049c723405655c6e73683a0fcb0f3699aee6b1e6cd7a7599b06e18907e27aa91"
+        "sha256": "73da694d0f78df8bbbcf5a326100b0d8f6c474dbe61c83a4adb36512c0d977b0"
+      }
+    },
+    {
+      "name": "UF A master front glazing | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF A master front glazing | head drip",
+      "bounds_m": [
+        [
+          3.1496,
+          0.6096,
+          5.0165
+        ],
+        [
+          4.9784,
+          0.6223,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "5ce849d1923fe636afbfec852f9010ed68e8318b0b995dfb84b836b54845f121"
       }
     },
     {
@@ -216,19 +270,19 @@
       "bounds_m": [
         [
           3.1496,
-          0.664464,
+          0.635,
           2.921
         ],
         [
-          3.177032,
-          0.707136,
+          3.241675,
+          0.73025,
           5.0546
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d3b7610359c5141e997e6bf2583c9148b87368ebe0b906670c8e0e9b041598ff"
+        "sha256": "aad78545086384928702b2d09e7f1495c1004256ad84c993ddea8290ce8caf93"
       }
     },
     {
@@ -242,20 +296,20 @@
       "mesh": "UF A master front glazing | jamb.001",
       "bounds_m": [
         [
-          4.950968,
-          0.664464,
+          4.886325,
+          0.635,
           2.921
         ],
         [
           4.9784,
-          0.707136,
+          0.73025,
           5.0546
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "ceed770ee7f30025ad763c23e9486e1e92010925f44489dc0e648cf02e4ec907"
+        "sha256": "46829890d4cd5e4f02eba0c9f205e6cfbcdf4b38e833329924d25de3088281ac"
       }
     },
     {
@@ -269,20 +323,20 @@
       "mesh": "UF A master front glazing | mullion",
       "bounds_m": [
         [
-          4.050284,
-          0.664464,
-          2.921
+          3.996531,
+          0.635,
+          3.610261
         ],
         [
-          4.077716,
-          0.707136,
-          5.0546
+          4.131469,
+          0.73025,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "b7bba562eb3d0872f783cc3350be0ceb89b1bdc15b1c3aa5df1a118a892a525c"
+        "sha256": "b68aecbd312590f46dbb3a8cc4d328f5cb021b9813cca49a42088cea08e501ae"
       }
     },
     {
@@ -296,20 +350,20 @@
       "mesh": "UF A master front glazing | rail",
       "bounds_m": [
         [
-          3.1496,
-          0.664464,
+          3.241675,
+          0.635,
           2.921
         ],
         [
-          4.9784,
-          0.707136,
-          2.948432
+          4.886325,
+          0.73025,
+          3.013075
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7618ec329b710d665eb8d97f7e04c9c5ee443648a677f6c7710b9c428ce9abce"
+        "sha256": "24ca0029bb03320d6254a7c8cfea7c883eec018af30d1dccf68101425f6142d6"
       }
     },
     {
@@ -323,20 +377,47 @@
       "mesh": "UF A master front glazing | rail.001",
       "bounds_m": [
         [
-          3.1496,
-          0.664464,
-          5.027168
+          3.241675,
+          0.635,
+          4.932363
         ],
         [
-          4.9784,
-          0.707136,
+          4.886325,
+          0.73025,
           5.0546
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "177258bbb5745c0036b1d0fe3216196dedbcd753ac34920d6c85c142321af84e"
+        "sha256": "a44cf6f5961d1845ec110cda8575429a1e9c6ae6fb17cce2d0422f175da23f0f"
+      }
+    },
+    {
+      "name": "UF B entry bay glazing | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF B entry bay glazing | exterior sill",
+      "bounds_m": [
+        [
+          0.1524,
+          5.9436,
+          2.921
+        ],
+        [
+          1.143,
+          5.969,
+          2.9337
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "0066578bc811bc2eafda740bed293fd6025d16f12343e7086499d121c4ab323a"
       }
     },
     {
@@ -350,20 +431,20 @@
       "mesh": "UF B entry bay glazing | fixed-light divider",
       "bounds_m": [
         [
-          0.1524,
-          5.998464,
-          3.556
+          0.244475,
+          5.969,
+          3.500723
         ],
         [
-          1.143,
-          6.041136,
-          3.580384
+          1.050925,
+          6.06425,
+          3.635661
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "5bcaa4db490366ed64afeb8d28d3d79ac241bfc517b15704c5857a258d6c0f36"
+        "sha256": "12953d25ba03a755bbfbf622fb66adc46f0d0fa200d6d26373770659a5804f59"
       }
     },
     {
@@ -377,20 +458,47 @@
       "mesh": "UF B entry bay glazing | glass",
       "bounds_m": [
         [
-          0.179832,
-          6.014466,
-          2.948432
+          0.244475,
+          6.01345,
+          3.013075
         ],
         [
-          1.115568,
-          6.025134,
-          5.052568
+          1.050925,
+          6.0198,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "6419175d9dcd4d48844fc550384a817c365cde9cb0ca9f3d2306b98216d53497"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "d81b8bc9852d5eb1bf2c4746cedc39a51206ba55ca667f8ddf1f9c2e326ff23c"
+      }
+    },
+    {
+      "name": "UF B entry bay glazing | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF B entry bay glazing | head drip",
+      "bounds_m": [
+        [
+          0.1524,
+          5.9436,
+          5.0165
+        ],
+        [
+          1.143,
+          5.9563,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "e5f9b8e8c461eff30194fcf0f6bdb34a2ada47649552e431e6f36525826cb719"
       }
     },
     {
@@ -405,19 +513,19 @@
       "bounds_m": [
         [
           0.1524,
-          5.998464,
+          5.969,
           2.921
         ],
         [
-          0.179832,
-          6.041136,
+          0.244475,
+          6.06425,
           5.08
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "dac5b0ee94d63f4bcfd3bb4efeec4dc8e7682b8ba944d16a6ca15a70d5a0b592"
+        "sha256": "35a8900dfe9ef6f0cf368d82029de899d583ae69b0914da69b7b7ded0cbc90fc"
       }
     },
     {
@@ -431,20 +539,20 @@
       "mesh": "UF B entry bay glazing | jamb.001",
       "bounds_m": [
         [
-          1.115568,
-          5.998464,
+          1.050925,
+          5.969,
           2.921
         ],
         [
           1.143,
-          6.041136,
+          6.06425,
           5.08
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "41cf5cb763aa582fba882d43c9bfd80f4f6b9ac26fb1a2490366487e9e7ecd53"
+        "sha256": "70a0a5ea4529e0591c0f5a227ee834cec7918cbdc98f669191cbd7c40faf13a2"
       }
     },
     {
@@ -458,20 +566,20 @@
       "mesh": "UF B entry bay glazing | rail",
       "bounds_m": [
         [
-          0.1524,
-          5.998464,
+          0.244475,
+          5.969,
           2.921
         ],
         [
-          1.143,
-          6.041136,
-          2.948432
+          1.050925,
+          6.06425,
+          3.013075
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "6c67a1220fca70ebdd65191326481cfaf98f7f3ef63900bb933c3f1e8d7d03c0"
+        "sha256": "f654c712a31b21c79a5f9229f326f90e86bd7ee312151b6506082b78bf8d504d"
       }
     },
     {
@@ -485,20 +593,47 @@
       "mesh": "UF B entry bay glazing | rail.001",
       "bounds_m": [
         [
-          0.1524,
-          5.998464,
-          5.052568
+          0.244475,
+          5.969,
+          4.932363
         ],
         [
-          1.143,
-          6.041136,
+          1.050925,
+          6.06425,
           5.08
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "21458158eab467e202134205f4d47f2a622cc4bf250904595d60953a1a73b87a"
+        "sha256": "8086750c84767c00dc906eccd97788adc27118273e25f14e2dc251fefaab26a7"
+      }
+    },
+    {
+      "name": "UF C master side window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF C master side window | exterior sill",
+      "bounds_m": [
+        [
+          7.6454,
+          3.935984,
+          3.5052
+        ],
+        [
+          7.6708,
+          4.697984,
+          3.5179
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "3cf37a982f375ee051b0dea8bce29159ac640d06489bcd8be5c2efe24734d2b2"
       }
     },
     {
@@ -512,20 +647,47 @@
       "mesh": "UF C master side window | glass",
       "bounds_m": [
         [
-          7.589266,
-          3.963416,
-          3.532632
+          7.5946,
+          4.028059,
+          3.597275
         ],
         [
-          7.599934,
-          4.670552,
-          5.001768
+          7.60095,
+          4.605909,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4790f71d0d6e9740319211a484ed8f263706226038f8a1311b1b3aea3ade9cd0"
+        "sha256": "aa90bab71d373f3ed88546834253d133c2ed05c9e9c7bd583f8a7b9a8040ae13"
+      }
+    },
+    {
+      "name": "UF C master side window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF C master side window | head drip",
+      "bounds_m": [
+        [
+          7.6581,
+          3.935984,
+          5.0165
+        ],
+        [
+          7.6708,
+          4.697984,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "a2eb60a68ba362cf1eade60cfe9eee2faa7604f2d712da4667d4eda8702317c3"
       }
     },
     {
@@ -539,20 +701,20 @@
       "mesh": "UF C master side window | jamb",
       "bounds_m": [
         [
-          7.573264,
+          7.55015,
           3.935984,
           3.5052
         ],
         [
-          7.615936,
-          3.963416,
+          7.6454,
+          4.028059,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "487d5e9e854008a67790479ac6ee9dca97deff66eeee22e478d52e812c24e9f3"
+        "sha256": "31e8ef30a5d1e59740f1eb5957e51d20dc310357e7eb5a53dfa161431060f683"
       }
     },
     {
@@ -566,12 +728,12 @@
       "mesh": "UF C master side window | jamb.001",
       "bounds_m": [
         [
-          7.573264,
-          4.670552,
+          7.55015,
+          4.605909,
           3.5052
         ],
         [
-          7.615936,
+          7.6454,
           4.697984,
           5.0292
         ]
@@ -579,7 +741,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1edefdd0fc7ce06e4e862067759d9e98c66016b26f130ea77a3e8d89878cbd6e"
+        "sha256": "3f331c21a0e7a1db6fcd1b5be18e8e50fa5b0dc31b5a9d84826c690d2525cb87"
       }
     },
     {
@@ -593,20 +755,20 @@
       "mesh": "UF C master side window | rail",
       "bounds_m": [
         [
-          7.573264,
-          3.935984,
+          7.55015,
+          4.028059,
           3.5052
         ],
         [
-          7.615936,
-          4.697984,
-          3.532632
+          7.6454,
+          4.605909,
+          3.597275
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c60e4d560f89a2db4cee24f986a99f671d91c06e7366da3d3afb6a7d7c0cbe44"
+        "sha256": "5f7415f67b47eff071de3d723caf392d164b087c6cc285b38f818f1b4ad5dbf2"
       }
     },
     {
@@ -620,20 +782,47 @@
       "mesh": "UF C master side window | rail.001",
       "bounds_m": [
         [
-          7.573264,
-          3.935984,
-          5.001768
+          7.55015,
+          4.028059,
+          4.932363
         ],
         [
-          7.615936,
-          4.697984,
+          7.6454,
+          4.605909,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "548e7b9e46a5a92e49de73486e79ac5bc67a3b032f53924b4b9dac0ff09e8fcd"
+        "sha256": "42434c68bfd50cf1693f49b5f6f0ed727e808cddb2d9a978ec58c67468a9f46c"
+      }
+    },
+    {
+      "name": "UF D left window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D left window | exterior sill",
+      "bounds_m": [
+        [
+          -0.0,
+          6.096,
+          3.6576
+        ],
+        [
+          0.0254,
+          12.777216,
+          3.6703
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "b7e7ec75db0b14e2c96618bb23ce331981b915586b860e9a0642dcb3230067d2"
       }
     },
     {
@@ -647,20 +836,20 @@
       "mesh": "UF D left window | glass",
       "bounds_m": [
         [
-          0.070866,
-          12.042648,
-          3.685032
+          0.06985,
+          12.107291,
+          3.749675
         ],
         [
-          0.081534,
-          12.749784,
-          5.001768
+          0.0762,
+          12.685141,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "7238cf20dcac03fa9abc117860cc9c3b4c75311a86b8000eb55c10ae49297afa"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "52642650a754e78e26230694f4cabbd6e09e5bc9eff4f5103e604055f93d843c"
       }
     },
     {
@@ -674,20 +863,47 @@
       "mesh": "UF D left window | glass.001",
       "bounds_m": [
         [
-          0.070866,
-          6.123432,
-          3.685032
+          0.06985,
+          6.188075,
+          3.749675
         ],
         [
-          0.081534,
-          6.830568,
-          5.001768
+          0.0762,
+          6.765925,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "dcf6ef1b036b499f91d46a219b6a7ff106b37d4d74e62ba4b2aa5038d55be0c6"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "ddf9421ea1dcee9af047c7dabec0122202a7d572038ab745c821d673f0f3c4a7"
+      }
+    },
+    {
+      "name": "UF D left window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D left window | head drip",
+      "bounds_m": [
+        [
+          -0.0,
+          6.096,
+          5.0165
+        ],
+        [
+          0.0127,
+          12.777216,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "d0fa16a952e504a4fc1e3541ca126145d8c561972488b0d36a1fef08952cd54a"
       }
     },
     {
@@ -701,20 +917,20 @@
       "mesh": "UF D left window | jamb",
       "bounds_m": [
         [
-          0.054864,
+          0.0254,
           12.015216,
           3.6576
         ],
         [
-          0.097536,
-          12.042647,
+          0.12065,
+          12.107291,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "3f085dcd9ac59f973501c1c3bb67afecdfcaf2176a9a5b00443b22ab3af84d26"
+        "sha256": "0b05eaaa85c62fcae289980765c941aa29f6766ec0bac462cba3da8040735c6d"
       }
     },
     {
@@ -728,12 +944,12 @@
       "mesh": "UF D left window | jamb.001",
       "bounds_m": [
         [
-          0.054864,
-          12.749784,
+          0.0254,
+          12.685141,
           3.6576
         ],
         [
-          0.097536,
+          0.12065,
           12.777216,
           5.0292
         ]
@@ -741,7 +957,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7cb171294e0ba00a2dc5ca9a847c1c87351a231ed1344b922ab3adc805bddca9"
+        "sha256": "e568a5a531b946ef9ef236515a7891d88e1c6c9bbf54bf4db79cbe0acc24a3e7"
       }
     },
     {
@@ -755,20 +971,20 @@
       "mesh": "UF D left window | jamb.002",
       "bounds_m": [
         [
-          0.054864,
+          0.0254,
           6.096,
           3.6576
         ],
         [
-          0.097536,
-          6.123432,
+          0.12065,
+          6.188075,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "ec6bd8b259b7b595bcb662db16aca4efb7f7a2a52654d7725340670d567c16c2"
+        "sha256": "fe7ba8c043dd38a22ef97633cb82a450b453e26769b5720f3c23a4aa36952229"
       }
     },
     {
@@ -782,12 +998,12 @@
       "mesh": "UF D left window | jamb.003",
       "bounds_m": [
         [
-          0.054864,
-          6.830568,
+          0.0254,
+          6.765925,
           3.6576
         ],
         [
-          0.097536,
+          0.12065,
           6.858,
           5.0292
         ]
@@ -795,7 +1011,34 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4273714ac826290d747210c01eb2cdc20dba7a374dab5334609693975bf611e3"
+        "sha256": "b55457b520ffc771870223c5aa4f95225effd77757e936fafd932054e597fbe8"
+      }
+    },
+    {
+      "name": "UF D left window | meeting rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D left window | meeting rail",
+      "bounds_m": [
+        [
+          0.0254,
+          6.188075,
+          4.309269
+        ],
+        [
+          0.12065,
+          12.685141,
+          4.372769
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "6c77e5b02c42696c4baf00ad5e222dcf052acd3e8ff23499db232f8b078906b6"
       }
     },
     {
@@ -809,20 +1052,20 @@
       "mesh": "UF D left window | rail",
       "bounds_m": [
         [
-          0.054864,
-          12.015217,
+          0.0254,
+          12.107291,
           3.6576
         ],
         [
-          0.097536,
-          12.777216,
-          3.685032
+          0.12065,
+          12.685141,
+          3.749675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "14657a168cab31af78dcf4a0771c86c2d823435c9d9658cc4a87e5f57c20814e"
+        "sha256": "417f3293d5d12882e1016ee58d171d898059dbee8397ef8e34031f995674eeb6"
       }
     },
     {
@@ -836,20 +1079,20 @@
       "mesh": "UF D left window | rail.001",
       "bounds_m": [
         [
-          0.054864,
-          12.015217,
-          5.001768
+          0.0254,
+          12.107291,
+          4.932363
         ],
         [
-          0.097536,
-          12.777216,
+          0.12065,
+          12.685141,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "53cc9adc32cb4aa20b441a222ebb5660e051658fe496ac0df40c50f54069ce39"
+        "sha256": "17947c8e04925200128c40afc9fa5baf67ccd283c96835c73008da110395e8f3"
       }
     },
     {
@@ -863,20 +1106,20 @@
       "mesh": "UF D left window | rail.002",
       "bounds_m": [
         [
-          0.054864,
-          6.096,
+          0.0254,
+          6.188075,
           3.6576
         ],
         [
-          0.097536,
-          6.858,
-          3.685032
+          0.12065,
+          6.765925,
+          3.749675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "3344b23b925a1c740064a364d679ff0875e0600e675093204b1383d4bc4d3726"
+        "sha256": "b353d1c9e4d7b158019aa624bf2f1257588464cfb31440600fa84a2f02230966"
       }
     },
     {
@@ -890,20 +1133,47 @@
       "mesh": "UF D left window | rail.003",
       "bounds_m": [
         [
-          0.054864,
-          6.096,
-          5.001768
+          0.0254,
+          6.188075,
+          4.932363
         ],
         [
-          0.097536,
-          6.858,
+          0.12065,
+          6.765925,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "2e7116deb1be8626951dc6e7063e4ca3c9dfdf2c275e486338cec70c67d5fb12"
+        "sha256": "8b6ed43947df3be753e2257334471f6ebdf59d8fe053b00810b322702150b9fc"
+      }
+    },
+    {
+      "name": "UF D paired rear window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D paired rear window | exterior sill",
+      "bounds_m": [
+        [
+          1.016,
+          15.799816,
+          3.6576
+        ],
+        [
+          6.2992,
+          15.825215,
+          3.6703
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "34fb08b5df97aec2b25c561979ce3ff39e978e8b0bc8bdd12f980a7ba38fb8c0"
       }
     },
     {
@@ -917,20 +1187,20 @@
       "mesh": "UF D paired rear window | glass",
       "bounds_m": [
         [
-          1.043432,
-          15.743682,
-          3.685032
+          1.108075,
+          15.749016,
+          3.749675
         ],
         [
-          1.750568,
-          15.75435,
-          5.001768
+          1.710531,
+          15.755365,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "38844a2c1410c05616a546a32f93c2d0d755426db2a27bffea9d074acaaaae04"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "a1e3f19d13491a5cdc5677ef07a090f72a2cc9aadc712e05182636aeb9a80b08"
       }
     },
     {
@@ -944,20 +1214,20 @@
       "mesh": "UF D paired rear window | glass.001",
       "bounds_m": [
         [
-          1.805432,
-          15.743682,
-          3.685032
+          1.845469,
+          15.749016,
+          3.749675
         ],
         [
-          2.512568,
-          15.75435,
-          5.001768
+          2.447925,
+          15.755365,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "aa45e7f41ad267463d846ccabbd1ce6ab741b397b4d648428a8ba1ee370102c4"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "9cec2b1daabce830f0c0e6becd112b622e0c8898efda7c9bb6c0c6cbe51d13c8"
       }
     },
     {
@@ -971,20 +1241,20 @@
       "mesh": "UF D paired rear window | glass.002",
       "bounds_m": [
         [
-          4.802632,
-          15.743682,
-          3.685032
+          4.867275,
+          15.749016,
+          3.749675
         ],
         [
-          5.509768,
-          15.75435,
-          5.001768
+          5.469731,
+          15.755365,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "ffb67245d36105a65257f1e865d289cc527ae964178f4a6db6888ecfeae5c891"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "a905a339301101f526e998dc8465cfc11c62cc9eb5cfb055ea1566a36bda566b"
       }
     },
     {
@@ -998,20 +1268,47 @@
       "mesh": "UF D paired rear window | glass.003",
       "bounds_m": [
         [
-          5.564632,
-          15.743682,
-          3.685032
+          5.604669,
+          15.749016,
+          3.749675
         ],
         [
-          6.271768,
-          15.75435,
-          5.001768
+          6.207125,
+          15.755365,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "d4d918d859e973adfbc9793b9c62846a2b443219ab065fb262b8300101950472"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "99e75b1ab7ef74351b79b8160281fcba8ba536720927d21a39484346a63c2e8f"
+      }
+    },
+    {
+      "name": "UF D paired rear window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D paired rear window | head drip",
+      "bounds_m": [
+        [
+          1.016,
+          15.812516,
+          5.0165
+        ],
+        [
+          6.2992,
+          15.825215,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "fb6974a700ae54aa75093609cd18edeae291de3f6644f79dcc1fa5debabed696"
       }
     },
     {
@@ -1026,19 +1323,19 @@
       "bounds_m": [
         [
           1.016,
-          15.72768,
+          15.704566,
           3.6576
         ],
         [
-          1.043432,
-          15.770351,
+          1.108075,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4f57b9d92414895eb372aa13c3fed109db629bcaf9268e9ebf171f42258c920d"
+        "sha256": "13446836f2ebe66f08c6560b12a7082d4337af79cf0fb4036bd3c0a416fb9ba9"
       }
     },
     {
@@ -1052,20 +1349,20 @@
       "mesh": "UF D paired rear window | jamb.001",
       "bounds_m": [
         [
-          2.512568,
-          15.72768,
+          2.447925,
+          15.704566,
           3.6576
         ],
         [
           2.54,
-          15.770351,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "610002dafb99945ef087529944036fdeba016f91f928e798bc4a9b2a4d0ce002"
+        "sha256": "05033cb5a849310ce3e6d5d8dd83be3a1c23cc79e9ebfad97dc22383bef83781"
       }
     },
     {
@@ -1080,19 +1377,19 @@
       "bounds_m": [
         [
           4.7752,
-          15.72768,
+          15.704566,
           3.6576
         ],
         [
-          4.802632,
-          15.770351,
+          4.867275,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "98fb510b51f963525199e99a3ecd4205bc2721ee49e6222c87b7a65883f20f9c"
+        "sha256": "a631ae586be084368dfc6536ef9977bf8dd26838b035a5dd018880512ac26b4b"
       }
     },
     {
@@ -1106,20 +1403,47 @@
       "mesh": "UF D paired rear window | jamb.003",
       "bounds_m": [
         [
-          6.271768,
-          15.72768,
+          6.207125,
+          15.704566,
           3.6576
         ],
         [
           6.2992,
-          15.770351,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0fe9d8c93aa4faeab39babd5d611f39020c32c107dee9876f44289626f3697d8"
+        "sha256": "759710f3af832e43da9ac8710cbda47ea694f8f44f8cfdffbf44ed41fb6d894f"
+      }
+    },
+    {
+      "name": "UF D paired rear window | meeting rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D paired rear window | meeting rail",
+      "bounds_m": [
+        [
+          1.108075,
+          15.704566,
+          4.309269
+        ],
+        [
+          6.207125,
+          15.799816,
+          4.372769
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "f0d2e1f6d31041964292eb0e131176d9cef31ad6122344898749002039c912f3"
       }
     },
     {
@@ -1133,20 +1457,20 @@
       "mesh": "UF D paired rear window | mullion",
       "bounds_m": [
         [
-          1.764284,
-          15.72768,
-          3.6576
+          1.710531,
+          15.704566,
+          3.749675
         ],
         [
-          1.791716,
-          15.770351,
-          5.0292
+          1.845469,
+          15.799816,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "5be60a53a225aed08a5facb9e5a4ffe0bec8b89127ebea702b2c79d66feb3d8d"
+        "sha256": "e7581f3c2bbe5b4a7d5eaaa15806e933445c383c7b44bdff54b73cbdfa0074ce"
       }
     },
     {
@@ -1160,20 +1484,20 @@
       "mesh": "UF D paired rear window | mullion.001",
       "bounds_m": [
         [
-          5.523484,
-          15.72768,
-          3.6576
+          5.469731,
+          15.704566,
+          3.749675
         ],
         [
-          5.550916,
-          15.770351,
-          5.0292
+          5.604669,
+          15.799816,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "031ea57438629527b260b510679c1c2514ae0b9155bf16f6981c003dd2b28db1"
+        "sha256": "68f0a85b1dc41c3cb5fc851d509f9feb7132e227c487a86f74e4c58689ad4a41"
       }
     },
     {
@@ -1187,20 +1511,20 @@
       "mesh": "UF D paired rear window | rail",
       "bounds_m": [
         [
-          1.016,
-          15.72768,
+          1.108075,
+          15.704566,
           3.6576
         ],
         [
-          2.54,
-          15.770351,
-          3.685032
+          2.447925,
+          15.799816,
+          3.749675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "5fbaf3abe7479489ee1341bafee425aede0a619e06698140a318852f2718bd8b"
+        "sha256": "d2133bfcbb84e588791b5ab424c9e713ffbfc72978feefe2e7b91218f9571015"
       }
     },
     {
@@ -1214,20 +1538,20 @@
       "mesh": "UF D paired rear window | rail.001",
       "bounds_m": [
         [
-          1.016,
-          15.72768,
-          5.001768
+          1.108075,
+          15.704566,
+          4.932363
         ],
         [
-          2.54,
-          15.770351,
+          2.447925,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "634976e0b5e637b98039ddc3f5ab67ad3ea7b02b973a7f1d5787a54eca985be8"
+        "sha256": "0d235d65aa50aecef20a3cd7aae97fea6d979d5a0360ce7ed552a7bd2ddef704"
       }
     },
     {
@@ -1241,20 +1565,20 @@
       "mesh": "UF D paired rear window | rail.002",
       "bounds_m": [
         [
-          4.7752,
-          15.72768,
+          4.867275,
+          15.704566,
           3.6576
         ],
         [
-          6.2992,
-          15.770351,
-          3.685032
+          6.207125,
+          15.799816,
+          3.749675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "be867829d92d1019e7cd92259295cd515df8b44e241f56c0eef6b359c6d9937a"
+        "sha256": "3984f5171e175060caf0b003cdb54336179c7022e4bbfbc9f4878eafc756f2c0"
       }
     },
     {
@@ -1268,20 +1592,47 @@
       "mesh": "UF D paired rear window | rail.003",
       "bounds_m": [
         [
-          4.7752,
-          15.72768,
-          5.001768
+          4.867275,
+          15.704566,
+          4.932363
         ],
         [
-          6.2992,
-          15.770351,
+          6.207125,
+          15.799816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "fbc4d0b6eaf842bef5e919ba8a681b46eafaabe9cbed021f79084e72d920d2a5"
+        "sha256": "cacf0c3b8788f3abf19e82bfbe5e49d7682fbc089f456681cc4405dcdda74642"
+      }
+    },
+    {
+      "name": "UF D right window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D right window | exterior sill",
+      "bounds_m": [
+        [
+          7.6454,
+          12.624816,
+          3.6576
+        ],
+        [
+          7.6708,
+          13.386816,
+          3.6703
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "9c1cd0762885d0e56ebf8d315184e1311e784391e76603c98b3f543d3fb979c1"
       }
     },
     {
@@ -1295,20 +1646,47 @@
       "mesh": "UF D right window | glass",
       "bounds_m": [
         [
-          7.589266,
-          12.652248,
-          3.685032
+          7.5946,
+          12.716891,
+          3.749675
         ],
         [
-          7.599934,
-          13.359385,
-          5.001768
+          7.60095,
+          13.294741,
+          4.932363
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "74472636391dd25b2f3fbcab5f084dd11a8963873d3c2556b3380952f7825520"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "ef651ae732a4dff6da281332b1c91a2b6b39bee5dd576700e77da8b7ff843378"
+      }
+    },
+    {
+      "name": "UF D right window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF D right window | head drip",
+      "bounds_m": [
+        [
+          7.6581,
+          12.624816,
+          5.0165
+        ],
+        [
+          7.6708,
+          13.386816,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "06980a8373e46d390e927052eab6ddf1a8e284b8a628c51d8ef09c66682f4e4d"
       }
     },
     {
@@ -1322,20 +1700,20 @@
       "mesh": "UF D right window | jamb",
       "bounds_m": [
         [
-          7.573264,
+          7.55015,
           12.624816,
           3.6576
         ],
         [
-          7.615936,
-          12.652247,
+          7.6454,
+          12.716891,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "079b62087ed11f5b2b105fba8956158e547ac2eddecea44f3576b6ad279fd337"
+        "sha256": "fd29d30bf0659d6bfa8e456e666878149b391cba8d579be13c6270aca5c191ec"
       }
     },
     {
@@ -1349,12 +1727,12 @@
       "mesh": "UF D right window | jamb.001",
       "bounds_m": [
         [
-          7.573264,
-          13.359385,
+          7.55015,
+          13.294741,
           3.6576
         ],
         [
-          7.615936,
+          7.6454,
           13.386816,
           5.0292
         ]
@@ -1362,7 +1740,34 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9cd498f8adff0731fa53da30581e01895d01b2c3f54b5b931c270461bd8d0b82"
+        "sha256": "14effe5abe68b584154f065df25b5c3b87b9a8c9e102567f79536e8feb803411"
+      }
+    },
+    {
+      "name": "UF D right window | meeting rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "UF D right window | meeting rail",
+      "bounds_m": [
+        [
+          7.55015,
+          12.716891,
+          4.309269
+        ],
+        [
+          7.6454,
+          13.294741,
+          4.372769
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "2527d2d4a444983bc87786f235b23d8345056073d61897f3e583f331c1e241c1"
       }
     },
     {
@@ -1376,20 +1781,20 @@
       "mesh": "UF D right window | rail",
       "bounds_m": [
         [
-          7.573264,
-          12.624817,
+          7.55015,
+          12.716891,
           3.6576
         ],
         [
-          7.615936,
-          13.386816,
-          3.685032
+          7.6454,
+          13.294741,
+          3.749675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "206a937d65f9891610b8cd30071b9f8edb34ddb2f327216bcd907555b9af3362"
+        "sha256": "a7d09770ae6a841a4c5d069e788c1f860885aba334f8d6258d6d37bbf0727f0d"
       }
     },
     {
@@ -1403,20 +1808,47 @@
       "mesh": "UF D right window | rail.001",
       "bounds_m": [
         [
-          7.573264,
-          12.624817,
-          5.001768
+          7.55015,
+          12.716891,
+          4.932363
         ],
         [
-          7.615936,
-          13.386816,
+          7.6454,
+          13.294741,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d49f723d375f11208f59cb0cf7d169b8218ab43501b3fe1911b65c95c4148c96"
+        "sha256": "f57af3456d8e29b7ca57a5c3f1098b688dd661662f0ffd3d4c2b002780f99e81"
+      }
+    },
+    {
+      "name": "UF E bathroom high window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF E bathroom high window | exterior sill",
+      "bounds_m": [
+        [
+          1.27,
+          1.6256,
+          4.4196
+        ],
+        [
+          1.2954,
+          4.443984,
+          4.4323
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "ba19e4d44505fc12be11e0d8b0c2ca7ec710d2a3c60aec26a2674187cd0b6d1c"
       }
     },
     {
@@ -1430,20 +1862,20 @@
       "mesh": "UF E bathroom high window | glass",
       "bounds_m": [
         [
-          1.340866,
-          3.252216,
-          4.447032
+          1.33985,
+          3.316859,
+          4.511675
         ],
         [
-          1.351534,
-          4.416552,
-          5.001768
+          1.3462,
+          4.351909,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "8bcee07dbc66b3a2e358bd9c45b6e0518c28ad7a82f05589ba8d850f466fe963"
+        "sha256": "7d597eaa40fff948ef4594e33aaf394957a3802416aa38fa531feb641aeac3cc"
       }
     },
     {
@@ -1457,20 +1889,47 @@
       "mesh": "UF E bathroom high window | glass.001",
       "bounds_m": [
         [
-          1.340866,
-          1.653032,
-          4.447032
+          1.33985,
+          1.717675,
+          4.511675
         ],
         [
-          1.351534,
-          2.817368,
-          5.001768
+          1.3462,
+          2.752725,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "fc12d2a64819e5e3ae4fcfcb7b0c99d438e1dfe012397d00edb1962245e26e25"
+        "sha256": "148e68b64313a8cdd3feb965a69270ef609e21f7c72627a6cf22b5a69115baa8"
+      }
+    },
+    {
+      "name": "UF E bathroom high window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF E bathroom high window | head drip",
+      "bounds_m": [
+        [
+          1.27,
+          1.6256,
+          5.0165
+        ],
+        [
+          1.2827,
+          4.443984,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "ff163cfcece451d81e55696ac6d7cca5e9925770560da2ceb7ed8f370af7ad90"
       }
     },
     {
@@ -1484,20 +1943,20 @@
       "mesh": "UF E bathroom high window | jamb",
       "bounds_m": [
         [
-          1.324864,
+          1.2954,
           3.224784,
           4.4196
         ],
         [
-          1.367536,
-          3.252216,
+          1.39065,
+          3.316859,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "66f636ac2cae3b7c74142bcf08b8b96b017349401f720180e91bdad4e8bb0b2a"
+        "sha256": "11043000448f011131c2059ada50c275c1f2bc01bdb525837a156088461f935c"
       }
     },
     {
@@ -1511,12 +1970,12 @@
       "mesh": "UF E bathroom high window | jamb.001",
       "bounds_m": [
         [
-          1.324864,
-          4.416552,
+          1.2954,
+          4.351909,
           4.4196
         ],
         [
-          1.367536,
+          1.39065,
           4.443984,
           5.0292
         ]
@@ -1524,7 +1983,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0fd5630dd3235807242f7eabc188d52176e5e144d50a2d0b2fd64ada5c9f0617"
+        "sha256": "0d1e3647586e4eaf0418b0d01df0fb15f7b441f197d2e057708e254c8bbe12e7"
       }
     },
     {
@@ -1538,20 +1997,20 @@
       "mesh": "UF E bathroom high window | jamb.002",
       "bounds_m": [
         [
-          1.324864,
+          1.2954,
           1.6256,
           4.4196
         ],
         [
-          1.367536,
-          1.653032,
+          1.39065,
+          1.717675,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9de22cdab073b530c9f6af7b14a70825774f2a840208e92a73aa91437e292bac"
+        "sha256": "9a083f6faba96f23659e85daa74600e288a562f23ea3a878407e8ebf865fa6b3"
       }
     },
     {
@@ -1565,12 +2024,12 @@
       "mesh": "UF E bathroom high window | jamb.003",
       "bounds_m": [
         [
-          1.324864,
-          2.817368,
+          1.2954,
+          2.752725,
           4.4196
         ],
         [
-          1.367536,
+          1.39065,
           2.8448,
           5.0292
         ]
@@ -1578,7 +2037,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "11464c0fbd3414b7c653838feae6bab358649c6309415de7d6bc8522197a0479"
+        "sha256": "28fe609cd49284867178568d839439eae1e23a3d19a5d8c09b6ad186b50587c9"
       }
     },
     {
@@ -1592,20 +2051,20 @@
       "mesh": "UF E bathroom high window | rail",
       "bounds_m": [
         [
-          1.324864,
-          3.224784,
+          1.2954,
+          3.316859,
           4.4196
         ],
         [
-          1.367536,
-          4.443984,
-          4.447032
+          1.39065,
+          4.351909,
+          4.511675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "6456143072043df036728ddf8ba224bd69c37cb3afcca7aa76e8cd1f5ad815ef"
+        "sha256": "615cf010cbab60e2cb302602aaaa8affbec353d315b66beb1cbf2058cbc77e8f"
       }
     },
     {
@@ -1619,20 +2078,20 @@
       "mesh": "UF E bathroom high window | rail.001",
       "bounds_m": [
         [
-          1.324864,
-          3.224784,
-          5.001768
+          1.2954,
+          3.316859,
+          4.932363
         ],
         [
-          1.367536,
-          4.443984,
+          1.39065,
+          4.351909,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f0cc730879693ff5400257757e672ade9b6b2080218cecd4f2c22090c2e27f53"
+        "sha256": "e3cd274928f020e996c4be53ce835573432426fa2caa2c28a68f311a2309c12b"
       }
     },
     {
@@ -1646,20 +2105,20 @@
       "mesh": "UF E bathroom high window | rail.002",
       "bounds_m": [
         [
-          1.324864,
-          1.6256,
+          1.2954,
+          1.717675,
           4.4196
         ],
         [
-          1.367536,
-          2.8448,
-          4.447032
+          1.39065,
+          2.752725,
+          4.511675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "610730c6f9fb2707a6f5be76d0a5f39fd5b0ffe25d17a0b0705efa0f023587ba"
+        "sha256": "3875186193961e617b468189a2c0c847658777c3ce6b48ca18038aab58b1dc26"
       }
     },
     {
@@ -1673,20 +2132,47 @@
       "mesh": "UF E bathroom high window | rail.003",
       "bounds_m": [
         [
-          1.324864,
-          1.6256,
-          5.001768
+          1.2954,
+          1.717675,
+          4.932363
         ],
         [
-          1.367536,
-          2.8448,
+          1.39065,
+          2.752725,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0a3750fb534acfbfa852d12780bb6e856c6e57e3c788da5ad85649b1e2c10555"
+        "sha256": "8ccf1cf1372356a3f58e55437d9fd2b6cf06198dfe40ed52c502a57019ec88c4"
+      }
+    },
+    {
+      "name": "UF F service window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF F service window | exterior sill",
+      "bounds_m": [
+        [
+          7.6454,
+          9.221216,
+          4.4196
+        ],
+        [
+          7.6708,
+          11.913616,
+          4.4323
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "b921d3b6b86f68f30d5bab838e2fd3b2312cb68860a4ad015d4c25de7c8f51eb"
       }
     },
     {
@@ -1700,20 +2186,20 @@
       "mesh": "UF F service window | glass",
       "bounds_m": [
         [
-          7.589266,
-          11.331449,
-          4.447032
+          7.5946,
+          11.396091,
+          4.511675
         ],
         [
-          7.599934,
-          11.886184,
-          5.001768
+          7.60095,
+          11.821541,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "a38f811474196822696ea5bc0c7577affb29e0089bd91f2a72b140f4825878f0"
+        "sha256": "aa7e4afa4fab477bb1a2b4d3006622c9e6cb37b3ff7a9e629dcce17efc63ed59"
       }
     },
     {
@@ -1727,20 +2213,47 @@
       "mesh": "UF F service window | glass.001",
       "bounds_m": [
         [
-          7.589266,
-          9.248649,
-          4.447032
+          7.5946,
+          9.313292,
+          4.511675
         ],
         [
-          7.599934,
-          9.803384,
-          5.001768
+          7.60095,
+          9.738741,
+          4.932363
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e50f7c6cb30a2e8ddee121708437756e8ec1fd6a15d6e6933adde127890e2e57"
+        "sha256": "16e634377ee6508a75c5f656fa371785e4c8c2acd7796c8dcb0edd2002711878"
+      }
+    },
+    {
+      "name": "UF F service window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF F service window | head drip",
+      "bounds_m": [
+        [
+          7.6581,
+          9.221216,
+          5.0165
+        ],
+        [
+          7.6708,
+          11.913616,
+          5.0292
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "ccaf64d29bb70287f0cb9aefcd5741e7037c2046b7137fa5ea15c46fef7d3c04"
       }
     },
     {
@@ -1754,20 +2267,20 @@
       "mesh": "UF F service window | jamb",
       "bounds_m": [
         [
-          7.573264,
+          7.55015,
           11.304016,
           4.4196
         ],
         [
-          7.615936,
-          11.331448,
+          7.6454,
+          11.396091,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "a5f27ec6d0fc6ada24ef818d9c3b3da5313e30edf82c9996cc227ad687dc93cb"
+        "sha256": "7f61ae7e46e843b297c90be618919eac53b58ac684dd5e6f30926be94229fa08"
       }
     },
     {
@@ -1781,12 +2294,12 @@
       "mesh": "UF F service window | jamb.001",
       "bounds_m": [
         [
-          7.573264,
-          11.886185,
+          7.55015,
+          11.821541,
           4.4196
         ],
         [
-          7.615936,
+          7.6454,
           11.913616,
           5.0292
         ]
@@ -1794,7 +2307,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "d1b418d0928443dd5cc71e7aadbaf81b6246fabdb9fc34d3ef80c563db7727c2"
+        "sha256": "a2255eec7d0064c3b186a567ac1047f372b5a986119ca4e0ec0df4bd10334577"
       }
     },
     {
@@ -1808,20 +2321,20 @@
       "mesh": "UF F service window | jamb.002",
       "bounds_m": [
         [
-          7.573264,
+          7.55015,
           9.221216,
           4.4196
         ],
         [
-          7.615936,
-          9.248648,
+          7.6454,
+          9.313292,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "bab23205ca5b2e2a4faf5e221014f0f801cacffa276904e1a54517c67267be46"
+        "sha256": "b4170455671abaeed02b77da1dedaa7fbd9ffba89b4fbf6ffc47613e6cea6aba"
       }
     },
     {
@@ -1835,20 +2348,20 @@
       "mesh": "UF F service window | jamb.003",
       "bounds_m": [
         [
-          7.573264,
-          9.803384,
+          7.55015,
+          9.738741,
           4.4196
         ],
         [
-          7.615936,
-          9.830815,
+          7.6454,
+          9.830816,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9fb79507ba63cbdc192c0b7716f4c51b775f90f78b5b777f2e45d3e1bf4353ae"
+        "sha256": "ae014b74e436ef3217ed5faec7c5d9217cb1d5c94b579f3c0e88a25dec94a1ce"
       }
     },
     {
@@ -1862,20 +2375,20 @@
       "mesh": "UF F service window | rail",
       "bounds_m": [
         [
-          7.573264,
-          11.304016,
+          7.55015,
+          11.396091,
           4.4196
         ],
         [
-          7.615936,
-          11.913616,
-          4.447032
+          7.6454,
+          11.821541,
+          4.511675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "8bb3683c1bb0982322035aea58bd72c27f4c39714e28d51d5d15a11d3c0bc17d"
+        "sha256": "d5bad59a3ef34229fb6ea74690a2a736c8634fd1202e9b2083785acd247e4a52"
       }
     },
     {
@@ -1889,20 +2402,20 @@
       "mesh": "UF F service window | rail.001",
       "bounds_m": [
         [
-          7.573264,
-          11.304016,
-          5.001768
+          7.55015,
+          11.396091,
+          4.932363
         ],
         [
-          7.615936,
-          11.913616,
+          7.6454,
+          11.821541,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "5626a5f12624eda08c6b833c9af89826b98af2ff7c98c829c71be9199c613fcc"
+        "sha256": "1201d8154a99130084c6716f80048ddfee5dd84a15c52e249ea5dfb3bbcef1ed"
       }
     },
     {
@@ -1916,20 +2429,20 @@
       "mesh": "UF F service window | rail.002",
       "bounds_m": [
         [
-          7.573264,
-          9.221216,
+          7.55015,
+          9.313292,
           4.4196
         ],
         [
-          7.615936,
-          9.830816,
-          4.447032
+          7.6454,
+          9.738741,
+          4.511675
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "cd1698fb15de7f0eccf3ab0b1913941ef839115773e0172cdc00d4a7492a5692"
+        "sha256": "ad8b98d1a9bd464d12eaecac0f941e9d5a2456de5f7509580fc5c26a039d2fd4"
       }
     },
     {
@@ -1943,20 +2456,47 @@
       "mesh": "UF F service window | rail.003",
       "bounds_m": [
         [
-          7.573264,
-          9.221216,
-          5.001768
+          7.55015,
+          9.313292,
+          4.932363
         ],
         [
-          7.615936,
-          9.830816,
+          7.6454,
+          9.738741,
           5.0292
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c955a3993c3bbc3b37a2df33d5c746e2cf838280104ecf1cafe9e421f002e20c"
+        "sha256": "1209f6becab48ab399c67eb9ab65c1692b12250f6a6e29fe4f1341243f3ac225"
+      }
+    },
+    {
+      "name": "UF G stair fixed light | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF G stair fixed light | exterior sill",
+      "bounds_m": [
+        [
+          7.6454,
+          7.3152,
+          3.4798
+        ],
+        [
+          7.6708,
+          7.9248,
+          3.4925
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "994f81616211669c3b454953e4e7789f28a311b5d57a493120b820b3ce807f68"
       }
     },
     {
@@ -1970,20 +2510,47 @@
       "mesh": "UF G stair fixed light | glass",
       "bounds_m": [
         [
-          7.589266,
-          7.342632,
-          3.507232
+          7.5946,
+          7.407275,
+          3.571875
         ],
         [
-          7.599934,
-          7.897368,
-          4.976368
+          7.60095,
+          7.832726,
+          4.906962
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "cdb3bdcca3fdcf1e83d1ffddb31904f0c7fce686e2eb386773ce4e63eda01a9c"
+        "sha256": "4f884b1c3993cb0cd5fafffa6055db445c26bb13c2823cef92594053b609d7c7"
+      }
+    },
+    {
+      "name": "UF G stair fixed light | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "UF G stair fixed light | head drip",
+      "bounds_m": [
+        [
+          7.6581,
+          7.3152,
+          4.9911
+        ],
+        [
+          7.6708,
+          7.9248,
+          5.0038
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "9e9331f0df9898f3cb840800917bc36c46f857bbcf031e8567a3f3eb68f2429c"
       }
     },
     {
@@ -1997,20 +2564,20 @@
       "mesh": "UF G stair fixed light | jamb",
       "bounds_m": [
         [
-          7.573264,
+          7.55015,
           7.3152,
           3.4798
         ],
         [
-          7.615936,
-          7.342632,
+          7.6454,
+          7.407275,
           5.0038
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0a1218c6b8120024178414b30fe6fdace6bc6c31b9f5efb048569cd50f23983f"
+        "sha256": "2ff72c750dc177af88e332f2a5c1ec31c25d2a7e1f326964dd1b8ae9d26a7848"
       }
     },
     {
@@ -2024,12 +2591,12 @@
       "mesh": "UF G stair fixed light | jamb.001",
       "bounds_m": [
         [
-          7.573264,
-          7.897368,
+          7.55015,
+          7.832726,
           3.4798
         ],
         [
-          7.615936,
+          7.6454,
           7.9248,
           5.0038
         ]
@@ -2037,7 +2604,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "cf56a080af665913b158f5acf31fad05fd322b64adda85aeb02c7668f21c99e6"
+        "sha256": "b010c1c73976ae369eb57e37112947220d09e412d50ac131b338a11a99ac6c19"
       }
     },
     {
@@ -2051,20 +2618,20 @@
       "mesh": "UF G stair fixed light | rail",
       "bounds_m": [
         [
-          7.573264,
-          7.3152,
+          7.55015,
+          7.407275,
           3.4798
         ],
         [
-          7.615936,
-          7.9248,
-          3.507232
+          7.6454,
+          7.832726,
+          3.571875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7af5f43fad552bab893d629dfbd22a865ff1e19b8d3351049ebd111d7dbca1dc"
+        "sha256": "31a0371982726933dbc711c1ece3789b2b14af0c85019052e818424aa0ec041c"
       }
     },
     {
@@ -2078,27 +2645,27 @@
       "mesh": "UF G stair fixed light | rail.001",
       "bounds_m": [
         [
-          7.573264,
-          7.3152,
-          4.976367
+          7.55015,
+          7.407275,
+          4.906962
         ],
         [
-          7.615936,
-          7.9248,
+          7.6454,
+          7.832726,
           5.0038
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c9e61431a31e4af4886669431982851251601e2a09d28656ea88a41f98b91e7b"
+        "sha256": "a82ad52dff59779ded6a0c3d875110a3ddfa27dbf50a0b47206e87d024b51e18"
       }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
-    "bytes": 349500,
-    "sha256": "c7fd406b73f81a2c559bac72813fc7167f0e76f9bb14fa530c2127ab476ce6e0"
+    "bytes": 448284,
+    "sha256": "feee3be0554e63cd160c0e3c44dda3a9d14a4a964e538aba09af95fde3fa5b3c"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -2112,56 +2679,73 @@
       "CoordAxisSign": 1
     },
     "model_names": [
+      "UF A master front glazing | exterior sill",
       "UF A master front glazing | fixed-light divider",
       "UF A master front glazing | glass",
       "UF A master front glazing | glass.001",
+      "UF A master front glazing | head drip",
       "UF A master front glazing | jamb",
       "UF A master front glazing | jamb.001",
       "UF A master front glazing | mullion",
       "UF A master front glazing | rail",
       "UF A master front glazing | rail.001",
+      "UF B entry bay glazing | exterior sill",
       "UF B entry bay glazing | fixed-light divider",
       "UF B entry bay glazing | glass",
+      "UF B entry bay glazing | head drip",
       "UF B entry bay glazing | jamb",
       "UF B entry bay glazing | jamb.001",
       "UF B entry bay glazing | rail",
       "UF B entry bay glazing | rail.001",
+      "UF C master side window | exterior sill",
       "UF C master side window | glass",
+      "UF C master side window | head drip",
       "UF C master side window | jamb",
       "UF C master side window | jamb.001",
       "UF C master side window | rail",
       "UF C master side window | rail.001",
+      "UF D left window | exterior sill",
       "UF D left window | glass",
       "UF D left window | glass.001",
+      "UF D left window | head drip",
       "UF D left window | jamb",
       "UF D left window | jamb.001",
       "UF D left window | jamb.002",
       "UF D left window | jamb.003",
+      "UF D left window | meeting rail",
       "UF D left window | rail",
       "UF D left window | rail.001",
       "UF D left window | rail.002",
       "UF D left window | rail.003",
+      "UF D paired rear window | exterior sill",
       "UF D paired rear window | glass",
       "UF D paired rear window | glass.001",
       "UF D paired rear window | glass.002",
       "UF D paired rear window | glass.003",
+      "UF D paired rear window | head drip",
       "UF D paired rear window | jamb",
       "UF D paired rear window | jamb.001",
       "UF D paired rear window | jamb.002",
       "UF D paired rear window | jamb.003",
+      "UF D paired rear window | meeting rail",
       "UF D paired rear window | mullion",
       "UF D paired rear window | mullion.001",
       "UF D paired rear window | rail",
       "UF D paired rear window | rail.001",
       "UF D paired rear window | rail.002",
       "UF D paired rear window | rail.003",
+      "UF D right window | exterior sill",
       "UF D right window | glass",
+      "UF D right window | head drip",
       "UF D right window | jamb",
       "UF D right window | jamb.001",
+      "UF D right window | meeting rail",
       "UF D right window | rail",
       "UF D right window | rail.001",
+      "UF E bathroom high window | exterior sill",
       "UF E bathroom high window | glass",
       "UF E bathroom high window | glass.001",
+      "UF E bathroom high window | head drip",
       "UF E bathroom high window | jamb",
       "UF E bathroom high window | jamb.001",
       "UF E bathroom high window | jamb.002",
@@ -2170,8 +2754,10 @@
       "UF E bathroom high window | rail.001",
       "UF E bathroom high window | rail.002",
       "UF E bathroom high window | rail.003",
+      "UF F service window | exterior sill",
       "UF F service window | glass",
       "UF F service window | glass.001",
+      "UF F service window | head drip",
       "UF F service window | jamb",
       "UF F service window | jamb.001",
       "UF F service window | jamb.002",
@@ -2180,63 +2766,82 @@
       "UF F service window | rail.001",
       "UF F service window | rail.002",
       "UF F service window | rail.003",
+      "UF G stair fixed light | exterior sill",
       "UF G stair fixed light | glass",
+      "UF G stair fixed light | head drip",
       "UF G stair fixed light | jamb",
       "UF G stair fixed light | jamb.001",
       "UF G stair fixed light | rail",
       "UF G stair fixed light | rail.001"
     ],
     "geometry_names": [
+      "UF A master front glazing | exterior sill",
       "UF A master front glazing | fixed-light divider",
       "UF A master front glazing | glass",
       "UF A master front glazing | glass.001",
+      "UF A master front glazing | head drip",
       "UF A master front glazing | jamb",
       "UF A master front glazing | jamb.001",
       "UF A master front glazing | mullion",
       "UF A master front glazing | rail",
       "UF A master front glazing | rail.001",
+      "UF B entry bay glazing | exterior sill",
       "UF B entry bay glazing | fixed-light divider",
       "UF B entry bay glazing | glass",
+      "UF B entry bay glazing | head drip",
       "UF B entry bay glazing | jamb",
       "UF B entry bay glazing | jamb.001",
       "UF B entry bay glazing | rail",
       "UF B entry bay glazing | rail.001",
+      "UF C master side window | exterior sill",
       "UF C master side window | glass",
+      "UF C master side window | head drip",
       "UF C master side window | jamb",
       "UF C master side window | jamb.001",
       "UF C master side window | rail",
       "UF C master side window | rail.001",
+      "UF D left window | exterior sill",
       "UF D left window | glass",
       "UF D left window | glass.001",
+      "UF D left window | head drip",
       "UF D left window | jamb",
       "UF D left window | jamb.001",
       "UF D left window | jamb.002",
       "UF D left window | jamb.003",
+      "UF D left window | meeting rail",
       "UF D left window | rail",
       "UF D left window | rail.001",
       "UF D left window | rail.002",
       "UF D left window | rail.003",
+      "UF D paired rear window | exterior sill",
       "UF D paired rear window | glass",
       "UF D paired rear window | glass.001",
       "UF D paired rear window | glass.002",
       "UF D paired rear window | glass.003",
+      "UF D paired rear window | head drip",
       "UF D paired rear window | jamb",
       "UF D paired rear window | jamb.001",
       "UF D paired rear window | jamb.002",
       "UF D paired rear window | jamb.003",
+      "UF D paired rear window | meeting rail",
       "UF D paired rear window | mullion",
       "UF D paired rear window | mullion.001",
       "UF D paired rear window | rail",
       "UF D paired rear window | rail.001",
       "UF D paired rear window | rail.002",
       "UF D paired rear window | rail.003",
+      "UF D right window | exterior sill",
       "UF D right window | glass",
+      "UF D right window | head drip",
       "UF D right window | jamb",
       "UF D right window | jamb.001",
+      "UF D right window | meeting rail",
       "UF D right window | rail",
       "UF D right window | rail.001",
+      "UF E bathroom high window | exterior sill",
       "UF E bathroom high window | glass",
       "UF E bathroom high window | glass.001",
+      "UF E bathroom high window | head drip",
       "UF E bathroom high window | jamb",
       "UF E bathroom high window | jamb.001",
       "UF E bathroom high window | jamb.002",
@@ -2245,8 +2850,10 @@
       "UF E bathroom high window | rail.001",
       "UF E bathroom high window | rail.002",
       "UF E bathroom high window | rail.003",
+      "UF F service window | exterior sill",
       "UF F service window | glass",
       "UF F service window | glass.001",
+      "UF F service window | head drip",
       "UF F service window | jamb",
       "UF F service window | jamb.001",
       "UF F service window | jamb.002",
@@ -2255,7 +2862,9 @@
       "UF F service window | rail.001",
       "UF F service window | rail.002",
       "UF F service window | rail.003",
+      "UF G stair fixed light | exterior sill",
       "UF G stair fixed light | glass",
+      "UF G stair fixed light | head drip",
       "UF G stair fixed light | jamb",
       "UF G stair fixed light | jamb.001",
       "UF G stair fixed light | rail",

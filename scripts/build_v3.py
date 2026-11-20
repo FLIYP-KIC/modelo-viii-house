@@ -2,9 +2,10 @@
 
 Applies the drawing corrections F-01...F-06 and F-14...F-49 from docs/ACCURACY_FINDINGS.md (F-24...F-26: the
 stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: the S11 door check; F-40, F-41: the
-doors measured against A-1's swings; F-42...F-49: the S12 interior survey and step 2, interior_detail.py), the owner's design
+doors measured against A-1's swings; F-42...F-49: the S12 interior survey and step 2, interior_detail.py; F-50...F-59: the S13
+exterior survey and step 2, exterior_detail.py), the owner's design
 answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py; D037:
-the S12 interior detail), places
+the S12 interior detail; D040: the S13 exterior detail), places
 the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
@@ -27,6 +28,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import place_elements  # noqa: E402  (module beside this script, found once ROOT is known)
 import room_detail  # noqa: E402  (pure geometry of the S11 reference room, tested by test_room_detail.py)
 import interior_detail as idt  # noqa: E402  (pure geometry of the S12 interiors, tested by test_interior_detail.py)
+import exterior_detail as edt  # noqa: E402  (pure geometry of the S13 exterior, tested by test_exterior_detail.py)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -1001,6 +1003,136 @@ def fix_interiors():
         step()
 
 
+# --- S13 step 2 (D040): the exterior, F-50...F-59; the geometry is exterior_detail.py's
+def add_wedges(fix, name, wedges, material, collection):
+    """A new object of triangular prisms, each six world points (the triangle at one end, then at the other)."""
+    points = [Vector(q) for wedge in wedges for q in wedge]
+    middle = Vector(tuple((min(q[i] for q in points) + max(q[i] for q in points)) / 2 for i in range(3)))
+    bm = bmesh.new()
+    for wedge in wedges:
+        v = [bm.verts.new(Vector(q) - middle) for q in wedge]
+        for face in ((0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)):
+            bm.faces.new([v[i] for i in face])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name)
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
+    o.matrix_world = Matrix.Translation(middle)
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
+
+
+def expect_bounds(name, low, high):
+    found = world_bounds(obj(name))
+    if any(abs(a - b) > 1e-3 for a, b in zip((*found[0], *found[1]), (*low, *high))):
+        raise RuntimeError(f"{name} is {snapshot(obj(name))}, not where the S13 survey measured it")
+
+
+def fix_front_frame():
+    """F-50: the frame's top band as a 2'-6" box on the front plane, and its 1'-8" left member; F-51: the right
+    wall's exposed-concrete panel in front of the 19'-6" volume."""
+    band = "White frame upper fascia"
+    expect_bounds(band, (edt.FRAME_X[0], 0.50292, edt.ROOF_SLAB[0]), (edt.FRAME_X[1], 0.762, edt.FRAME_TOP))
+    expect_bounds("Tall front facade | top 19 ft 6 in", (edt.FRAME_X[1], edt.VOLUME_FACE, 3.048), (7.6708, 0.762, 5.9436))
+    expect_bounds("Roof parapet.002", (1.4224, -0.152, edt.ROOF_SLAB[1]), (7.5186, 0.0004, 5.3594))
+    expect_bounds("Roof parapet.003", (1.27, -0.152, edt.ROOF_SLAB[1]), (1.4224, 6.0964, 5.3594))
+    expect_bounds("UF bathroom left return | wall.002", (1.27, edt.BATH_FACE, edt.UF_SLAB_TOP), (1.4224, 1.6256, edt.ROOF_SLAB[0]))
+    expect_bounds("Carport white fascia", (1.27, -0.152, 2.438), (7.6708, 0.0, edt.FASCIA_TOP))
+    collection = obj(band).users_collection[0].name
+    set_boxes("F-50", band, [edt.frame_top_band()], "the frame's top band: 2'-6\" deep on the front plane, on the roof slab")
+    set_face("F-50", "Roof parapet.002", "x", "min", edt.FRAME_X[1])      # the band takes its place in front of window A
+    set_face("F-50", "Roof parapet.003", "y", "min", edt.VOLUME_FACE)     # and of the bath
+    add_boxes("F-50", "Front frame | left member", edt.frame_left_member(), "Warm white plaster", collection)
+    expect_bounds(edt.RIGHT_WALL, *edt.RIGHT_WALL_BOUNDS)
+    wall, panel = edt.concrete_panel()
+    set_boxes("F-51", edt.RIGHT_WALL, wall, "its stretch in front of the 19'-6\" volume, 9'-6\" up, became the concrete panel")
+    add_box("F-51", "Exposed concrete panel | right front", *panel, "Concrete", obj(edt.RIGHT_WALL).users_collection[0].name)
+    paint_faces("F-51", "Exposed concrete panel | right front", "Warm white plaster", lambda normal, points: normal.x < 0.9,
+                "inner, end and edge")             # only the facade's face is exposed concrete
+
+
+def fix_slab_edges():
+    """F-52: the three slabs' edges, the facades' only outward concrete, take the plaster; tops and undersides keep
+    their materials. The upper slab's stair-well edges are plaster already (D037)."""
+    for name in ("Ground slab | footprint A-1", "Upper floor slab | 6 in", "Roof slab | 5 in nominal"):
+        if paint_faces("F-52", name, "Warm white plaster", lambda normal, points: abs(normal.z) < 0.1, "vertical edge") < 4:
+            raise RuntimeError(f"{name}: fewer than four edges painted")
+
+
+def fix_openings():
+    """F-53: frames, glass, sills and drips; F-54: window D's meeting rails; F-55: door 1's pull bar."""
+    for prefix, assembly in edt.ASSEMBLIES.items():
+        objects = [o for o in scene.objects if o.name.startswith(prefix + " | ")]
+        unknown = [o.name for o in objects if edt.kind(o.name) not in edt.FRAME_KINDS + ("glass", "handle")]
+        if unknown or not objects:
+            raise RuntimeError(f"{prefix}: unexpected parts {unknown} or none")
+        parts = {o.name: tuple(tuple(v) for v in world_bounds(o)) for o in objects}
+        out = edt.layout(assembly, parts)
+        fix = "F-54" if assembly.single_hung else "F-53"
+        for name, boxes in out["parts"].items():
+            what = "glass" if edt.kind(name) == "glass" else "frame"
+            set_boxes("F-53", name, boxes, f"{what} at A-6's profile: {len(boxes)} box(es)")
+        collection = objects[0].users_collection[0].name
+        if out["meeting rail"]:
+            add_boxes(fix, f"{prefix} | meeting rail", out["meeting rail"], "Dark bronze aluminum", collection)
+        if out["exterior sill"]:
+            add_wedges("F-53", f"{prefix} | exterior sill", out["exterior sill"], "Warm white plaster", collection)
+            add_boxes("F-53", f"{prefix} | head drip", out["head drip"], "Warm white plaster", collection)
+        for name, move in out["moves"].items():
+            if name == edt.PULL_BAR:
+                frame = [parts[n] for n in parts if edt.kind(n) in edt.FRAME_KINDS]
+                door = (tuple(min(b[0][i] for b in frame) for i in range(3)), tuple(max(b[1][i] for b in frame) for i in range(3)))
+                glass = out["parts"][prefix + " | glass"][0]
+                def u_centre(n):
+                    u = edt.local(assembly.normal, parts[n])[0]
+                    return (u[0] + u[1]) / 2
+                latch = min((n for n in parts if edt.kind(n) == "jamb"), key=lambda n: abs(u_centre(n) - u_centre(name)))
+                set_box("F-55", name, *edt.pull_bar(assembly.normal, door, out["parts"][latch][0], (glass[0][1] + glass[1][1]) / 2))
+            else:
+                translate("F-53", [obj(name)], move)
+
+
+def fix_drains():
+    """F-58: two splash blocks down to the ground; F-57: a leader outlet over each block."""
+    for block, wall in edt.OUTLET_WALLS.items():
+        o = next(o for o in scene.objects if o.name.startswith(block + " | "))
+        low, high = world_bounds(o)
+        if block in edt.FLOATING_BLOCKS:
+            if abs(low.z - 0.00762) > 1e-3:
+                raise RuntimeError(f"{o.name} no longer floats at the floor's level: {snapshot(o)}")
+            dx = edt.PIER_FACE - high.x if block == "A2-008" and high.x > edt.PIER_FACE else 0.0
+            translate("F-58", [o], (dx, 0, edt.FLOATING_BLOCKS[block] - low.z))
+            low, high = world_bounds(o)
+        add_box("F-57", f"Drain outlet | {block}", *edt.outlet((tuple(low), tuple(high)), wall), "White porcelain",
+                o.users_collection[0].name)
+
+
+def fix_overlaps():
+    """F-59: the tiled volume and its return clear the right wall, the slab and the parapet; the floor finishes' outer
+    edges move 1 mm inside the walls' faces."""
+    expect_bounds(edt.TALL_FACADE, *edt.TALL_FACADE_BOUNDS)
+    set_boxes("F-59", edt.TALL_FACADE, edt.tall_facade(), "clear of the right wall, the roof slab, the parapet and the bedroom wall")
+    expect_bounds(edt.RETURN, (7.5184, 0.762, edt.ROOF_SLAB[1]), (edt.RIGHT_FACE, 2.286, 5.9436))
+    set_face("F-59", edt.RETURN, "z", "min", edt.PARAPET_TOP)
+    faces = {"Upper floor finish": (("x", "min"), ("x", "max"), ("y", "min"), ("y", "max")),
+             "Ground floor finish": (("x", "min"), ("x", "max"), ("y", "max")),
+             "Carport floor | polished concrete": (("x", "max"),)}
+    for name, sides in faces.items():
+        for axis, side in sides:
+            low, high = world_bounds(obj(name))
+            value = (low if side == "min" else high)[AXES[axis]]
+            set_face("F-59", name, axis, side, value + (edt.FINISH_INSET if side == "min" else -edt.FINISH_INSET))
+
+
+def fix_exteriors():
+    for step in (fix_front_frame, fix_slab_edges, fix_openings, fix_drains, fix_overlaps):
+        step()
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -1094,7 +1226,7 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09, S11 and S12 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-49, the owner's carport garage door (D022), S11 kitchen joinery (D026) and S12 interior detail (D037), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09, S11, S12 and S13 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-59, the owner's carport garage door (D022), S11 kitchen joinery (D026), S12 interior detail (D037) and S13 exterior detail (D040), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
@@ -1102,7 +1234,7 @@ try:
                  fix_master_wc, fix_powder_door, fix_master_partition, fix_bedroom_3_doors, fix_master_bedroom_door,
                  fix_door_hands, fix_master_wardrobe_door, fix_laundry_door, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room, fix_interiors):  # these last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room, fix_interiors, fix_exteriors):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

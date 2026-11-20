@@ -117,8 +117,10 @@ S12 step 3 (D039, the owner's list) added the E-1 lights of the rooms S12 dresse
 the S12 room stills on 2026-11-16 (step 4). The types are assumptions like the rest (RFI-007): 13 ceiling lights as
 above, 800 lm in the small closets, and 5 wall sconces. A sconce (`wall_sconce_led`) is a 9 × 9 cm glowing face under
 its E-1 housing, shining down (the shade is not known), 450 lm (about a 40 W bulb), with a 6 m reach to save frame time;
-shadows stay on so its light does not pass through walls. The porch, carport and front-wall lights (E1-024, -034…-037)
-wait for S13.
+shadows stay on so its light does not pass through walls. S13 step 3 (D041, the owner's choice: match the inside) added the
+five outdoor lights: E1-034 (porch), E1-035 and E1-036 (carport) and E1-024 (rear overhang) at 1,100 lm, and E1-037 (the
+carport's front pier) as a 450 lm sconce. All 29 are placed (609/609 checks), off in `day`, on in `day-lights-on`; the owner approved the
+outdoor five on 2026-11-18 (D042).
 
 | E-1 | Room | Where | Assumed fixture | Lumens | Colour |
 | --- | --- | --- | --- | --- | --- |

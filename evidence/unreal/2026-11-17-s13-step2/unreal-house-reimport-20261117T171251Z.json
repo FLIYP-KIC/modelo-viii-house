@@ -1,0 +1,187 @@
+{
+ "run_at_utc": "2026-11-17T17:12:43+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "action": "reimport",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "groups": [
+  {
+   "id": "01",
+   "level": "/Game/House/Maps/L_House_01_GF_Shell",
+   "content": "/Game/House/Architecture/01_GF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/01_GF_Shell/SceneImport_Modelo-VIII-v3_1-01-gf-shell.SceneImport_Modelo-VIII-v3_1-01-gf-shell",
+   "stored_source": "<worktrees>/lucid-euler-1d129c/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source": "<repo>/exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 5,
+    "StaticMesh": 35
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 5,
+    "StaticMesh": 35
+   },
+   "assets_added": [],
+   "assets_removed": []
+  },
+  {
+   "id": "02",
+   "level": "/Game/House/Maps/L_House_02_UF_Shell",
+   "content": "/Game/House/Architecture/02_UF_Shell",
+   "scene_import_asset": "/Game/House/Architecture/02_UF_Shell/SceneImport_Modelo-VIII-v3_1-02-uf-shell.SceneImport_Modelo-VIII-v3_1-02-uf-shell",
+   "stored_source": "<worktrees>/lucid-euler-1d129c/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source": "<repo>/exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 45
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 46
+   },
+   "assets_added": [
+    "Exposed_concrete_panel___right_front"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "03",
+   "level": "/Game/House/Maps/L_House_03_Roof",
+   "content": "/Game/House/Architecture/03_Roof",
+   "scene_import_asset": "/Game/House/Architecture/03_Roof/SceneImport_Modelo-VIII-v3_1-03-roof.SceneImport_Modelo-VIII-v3_1-03-roof",
+   "stored_source": "<worktrees>/lucid-euler-1d129c/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source": "<repo>/exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 14
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 15
+   },
+   "assets_added": [
+    "Front_frame___left_member"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "04",
+   "level": "/Game/House/Maps/L_House_04_GF_Openings",
+   "content": "/Game/House/Architecture/04_GF_Openings",
+   "scene_import_asset": "/Game/House/Architecture/04_GF_Openings/SceneImport_Modelo-VIII-v3_1-04-gf-openings.SceneImport_Modelo-VIII-v3_1-04-gf-openings",
+   "stored_source": "<worktrees>/modelo-viii-s08-export-22a6ad/exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+   "source": "<repo>/exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 64
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 72
+   },
+   "assets_added": [
+    "GF_D_paired_side_window___exterior_sill",
+    "GF_D_paired_side_window___head_drip",
+    "GF_D_paired_side_window___meeting_rail",
+    "GF_D_rear_window___exterior_sill",
+    "GF_D_rear_window___head_drip",
+    "GF_D_rear_window___meeting_rail",
+    "Warm_white_plaster",
+    "Window_F___powder_room___exterior_sill",
+    "Window_F___powder_room___head_drip"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "05",
+   "level": "/Game/House/Maps/L_House_05_UF_Openings",
+   "content": "/Game/House/Architecture/05_UF_Openings",
+   "scene_import_asset": "/Game/House/Architecture/05_UF_Openings/SceneImport_Modelo-VIII-v3_1-05-uf-openings.SceneImport_Modelo-VIII-v3_1-05-uf-openings",
+   "stored_source": "<worktrees>/modelo-viii-s08-export-22a6ad/exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
+   "source": "<repo>/exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 2,
+    "StaticMesh": 73
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 3,
+    "StaticMesh": 94
+   },
+   "assets_added": [
+    "UF_A_master_front_glazing___exterior_sill",
+    "UF_A_master_front_glazing___head_drip",
+    "UF_B_entry_bay_glazing___exterior_sill",
+    "UF_B_entry_bay_glazing___head_drip",
+    "UF_C_master_side_window___exterior_sill",
+    "UF_C_master_side_window___head_drip",
+    "UF_D_left_window___exterior_sill",
+    "UF_D_left_window___head_drip",
+    "UF_D_left_window___meeting_rail",
+    "UF_D_paired_rear_window___exterior_sill",
+    "UF_D_paired_rear_window___head_drip",
+    "UF_D_paired_rear_window___meeting_rail",
+    "UF_D_right_window___exterior_sill",
+    "UF_D_right_window___head_drip",
+    "UF_D_right_window___meeting_rail",
+    "UF_E_bathroom_high_window___exterior_sill",
+    "UF_E_bathroom_high_window___head_drip",
+    "UF_F_service_window___exterior_sill",
+    "UF_F_service_window___head_drip",
+    "UF_G_stair_fixed_light___exterior_sill",
+    "UF_G_stair_fixed_light___head_drip",
+    "Warm_white_plaster"
+   ],
+   "assets_removed": []
+  },
+  {
+   "id": "13",
+   "level": "/Game/House/Maps/L_House_13_Plumbing",
+   "content": "/Game/House/Fixtures/13_Plumbing",
+   "scene_import_asset": "/Game/House/Fixtures/13_Plumbing/SceneImport_Modelo-VIII-v3_1-13-plumbing.SceneImport_Modelo-VIII-v3_1-13-plumbing",
+   "stored_source": "<worktrees>/lucid-euler-1d129c/exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
+   "source": "<repo>/exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
+   "source_changed": true,
+   "import_scene_returned": true,
+   "assets_before": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 36
+   },
+   "assets_after": {
+    "InterchangeSceneImportAsset": 1,
+    "MaterialInstanceConstant": 4,
+    "StaticMesh": 44
+   },
+   "assets_added": [
+    "Drain_outlet___A2-001",
+    "Drain_outlet___A2-002",
+    "Drain_outlet___A2-003",
+    "Drain_outlet___A2-004",
+    "Drain_outlet___A2-005",
+    "Drain_outlet___A2-006",
+    "Drain_outlet___A2-007",
+    "Drain_outlet___A2-008"
+   ],
+   "assets_removed": []
+  }
+ ]
+}

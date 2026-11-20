@@ -149,13 +149,13 @@
     },
     {
       "path": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-      "bytes": 1026285,
-      "sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b"
+      "bytes": 1068401,
+      "sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32"
     },
     {
       "path": "assets/models/Modelo-VIII-reviewed-v3.blend",
-      "bytes": 874692,
-      "sha256": "e8661464e45cc53c3f596ab43c308128d46cd6315a4f9b2903b823adda8c5b50"
+      "bytes": 888405,
+      "sha256": "581de5c17a38a826086a64ceb7d51319cbe3c2963cb3fbffd0a93ea50f2a9dca"
     },
     {
       "path": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -179,8 +179,8 @@
     },
     {
       "path": "assets/previews/house-ground-floor-v3.png",
-      "bytes": 1371596,
-      "sha256": "ed15385b3f7dd807a320c261f94f6c0550848d29bd7f67216eb12f8af3e08377"
+      "bytes": 1374440,
+      "sha256": "8b6dc20823865abf58a13002d297dd876cd7349fbe981338e818f83494ceb812"
     },
     {
       "path": "assets/previews/house-tour-poster-v2.png",
@@ -194,8 +194,8 @@
     },
     {
       "path": "assets/previews/house-upper-floor-v3.png",
-      "bytes": 1384712,
-      "sha256": "70085c1d9830902066ffb21aa487f022bab9ebfe975b9816179f2e7c114ea32f"
+      "bytes": 1384543,
+      "sha256": "34b67ff6b434cc36f67fc53133845f17bcc2248e8d07512586f1a41bc1050e6c"
     },
     {
       "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
@@ -301,6 +301,11 @@
       "path": "evidence/lookdev/2026-11-11-s11-family-room-downloads.json",
       "bytes": 18923,
       "sha256": "12a0c65882637b3d491787cdba6902bef3d398a67361b799be4a8afe077afe85"
+    },
+    {
+      "path": "evidence/lookdev/2026-11-17-s13-texture-downloads.json",
+      "bytes": 2993,
+      "sha256": "3a0a5962db1cbb46deba5ec0737fbc7e1f83b9aa679145fa5d480531f6fea5d7"
     },
     {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
@@ -1368,6 +1373,251 @@
       "sha256": "d148ea376e19c98184ef7db8a4f5c02c14739ed258c3e69faa1f8d15ff20cc15"
     },
     {
+      "path": "evidence/unreal/2026-11-17-s13-step2/door-1-porch-lit-exp-3.jpg",
+      "bytes": 95820,
+      "sha256": "fc124cb4040a8893a47b816747fcc7ed7c87ac190bf38efff41cd2a2ad01acdb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/drain-outlet-lit-exp-3.jpg",
+      "bytes": 60573,
+      "sha256": "c4535335a9c6deba79bf34a27570c34b054f7ac106f3a9225ee6abae51c2b83b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/front-frame-lit-exp-3.jpg",
+      "bytes": 109629,
+      "sha256": "802cb1d42e53dce08bed5f4b6b5c096f80eebbfcc34107bfda01d28ec6c6a085"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/front-lit-exp-3.jpg",
+      "bytes": 113127,
+      "sha256": "b928f5d6fb164a4148716fc18dd4262516d6e1cccdcb7b83fdc436ffe3eebeec"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/front-three-quarter-lit-exp-3.jpg",
+      "bytes": 101820,
+      "sha256": "63e82ce439e75dc13d8c5edc1dd426e0f59ea1888b584a6b556471b0a6c4c2ac"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/left-lit-exp-3.jpg",
+      "bytes": 99711,
+      "sha256": "5267fd3375d7b980cf15276f996c479d0807d1f248cb2dd348d189fe2ff5f0d9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/lookdev-assign-check-20261117T172358Z.json",
+      "bytes": 1943,
+      "sha256": "ed6a2235126f1bd4758ac40e0286672e8f1581b5beb5211a33f6d335e5255161"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/master-bedroom-front-lit-exp-2.jpg",
+      "bytes": 76435,
+      "sha256": "13a522b75d7e7cbd93fe8139a704f41796f14cfb340dd587e30fc3c8db73a036"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/rear-lit-exp-3.jpg",
+      "bytes": 108949,
+      "sha256": "68a384d5d9c77cd3ba50fa6cc9152b4cf01fc15372e5ca0e4a39cd6b219a008f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/right-front-corner-lit-exp-3.jpg",
+      "bytes": 117517,
+      "sha256": "3e489c66cfbd14430d653ed07d507086a8cfdcad6a32aec715a8e38e0dc7cafa"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/right-lit-exp-3.jpg",
+      "bytes": 81190,
+      "sha256": "8cb7d4c60fb1b753b2bc7772dda55c9ca73647d269e1f70d65f11a1f25006673"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/s11-views-s13-20261117T172638Z.json",
+      "bytes": 5789,
+      "sha256": "8ea0adb08d2b6a1858b6ea06a191da4c7352a8129924259132367f920817a027"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/s13-step2-unreal-sheet.jpg",
+      "bytes": 260747,
+      "sha256": "29813a822f747a75b04e3805b91d51b09a7e6fe58c1ed05088fde144853abf02"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/unreal-house-reimport-20261117T170922Z.json",
+      "bytes": 1098,
+      "sha256": "b8b71df463a523489546a3ae1e7d3301c55a330bb3e6fbe2f58b31012113b630"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/unreal-house-reimport-20261117T171251Z.json",
+      "bytes": 6890,
+      "sha256": "1a738764d7b536a7e4b8e3a3ae13051e9e417847f0ad49e51da0e766c674560c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/verify-after.json",
+      "bytes": 384013,
+      "sha256": "91f919cc9835e12548d6714740e1c990a4c9cb42a0c06f8392710bb0979b7e2d"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/verify-before.json",
+      "bytes": 363707,
+      "sha256": "9b62b604c04877e1946a21857fe8b26ea961dd5e33aa279504f6267546e762fb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-17-s13-step2/window-d-left-lit-exp-3.jpg",
+      "bytes": 67791,
+      "sha256": "bbb634f278289f49e3b6df3c782e2a5f3f7dfd2179e272bf16cea49491c53a6f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/carport-floor-lit-exp-1.jpg",
+      "bytes": 115654,
+      "sha256": "2c8c85c4cbc3df92e1b4f6a010a188678663d2cbd1f4203c1b26b4dfc4c9eb6a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/door-1-porch-lit-exp-3.jpg",
+      "bytes": 96950,
+      "sha256": "cb043ab15cc6e3275ad4131cf76ad1310a5dc618e448fd88d8c740b33ef4148b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-frame-lit-exp-3.jpg",
+      "bytes": 107596,
+      "sha256": "1b599af796d41aee70e400e6473b9461ad791dbde428841a456cf205cdba03a9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-lit-exp-3.jpg",
+      "bytes": 106132,
+      "sha256": "62abfd56103092a5e86063f8d891a60b5099d2405164c2221152a1809336d1bf"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/front-three-quarter-lit-exp-3.jpg",
+      "bytes": 98675,
+      "sha256": "b1c8fd291258a47b5ce9e1862f0badbdf1c17b398cb156cfc0a78b61422c0d11"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/garage-door-lit-exp-3.jpg",
+      "bytes": 125245,
+      "sha256": "fd4d29717e4b93e6e5dbeadc3f0bb60dfaaee78e0cc7fb5f50fa574126cd4ea9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/left-lit-exp-3.jpg",
+      "bytes": 100787,
+      "sha256": "37b36622cdfbb96ba800e20487289b63c8bc7faead61e8b8a003a1baf597eaa1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lighting-place-place-20261118T140908Z.json",
+      "bytes": 196838,
+      "sha256": "13f1484bac926f22784385dd24765750bdb3af1df873f5fa79fbe675d7b4183c"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-assign-apply-20261118T140654Z.json",
+      "bytes": 2131,
+      "sha256": "e3681f59d18c5efe315dad4008730c81bc9e7be7657a5587f16a624e6a4c81f8"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-assign-check-20261118T140742Z.json",
+      "bytes": 2016,
+      "sha256": "aa36e19740bb10278eb7c68ee56d8e8bf2d557b2b46369121ea5496f09eba6af"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/lookdev-build-materials-20261118T140551Z.json",
+      "bytes": 26665,
+      "sha256": "6bee9b989ca12e17ba9c4036c1396923755df6006aa9352004a1b9e8351c5faa"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/rear-lit-exp-3.jpg",
+      "bytes": 106646,
+      "sha256": "7d7805bdc533fd25ad1811b3b1fb1eb75c6d6eeb3f0a3368a4fb1d28d3e4e146"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/right-front-corner-lit-exp-3.jpg",
+      "bytes": 111578,
+      "sha256": "6f38561eade88c33d32cb3a576dfd8789310c1aa855d532787a25216ca0b9240"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/right-lit-exp-3.jpg",
+      "bytes": 79625,
+      "sha256": "cb438c1df8c54d16bb3d45fc22d2902fa77a465c8ab2e57333904a4639e5d7b3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/roof-above-lit-exp-3.jpg",
+      "bytes": 78652,
+      "sha256": "3400bca3547e75ac297273852c99e9a5dc8fce24d2cca9981e70b31dfdc275c3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/s11-views-s13-20261118T141309Z.json",
+      "bytes": 7691,
+      "sha256": "08d285ebec8120aaf40868ffed4dcd3fc8519e1c078fd0cc9ad518f0f6a3d2fb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/s13-looks-sheet.jpg",
+      "bytes": 302584,
+      "sha256": "13082f8683a27a13bbe62a4431ee38a322272f87a97e455dd3e3db7dea07c44b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/storage-closet-lit-exp-1.jpg",
+      "bytes": 112202,
+      "sha256": "613386b536f8de1398f8c49ba2d4731111c1519c315590451801a8f57c55ef23"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-looks/verify-after.json",
+      "bytes": 384031,
+      "sha256": "45f03f5fcb2d3029e6483f64c8d5c76ca89e89a7c96260de05822b85e0a4d7c3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/front-three-quarter.jpg",
+      "bytes": 111976,
+      "sha256": "3b130b1f099cbc186cb5e943e0dbf179e191e55eb9e4134569143bdb9f743334"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/front.jpg",
+      "bytes": 118627,
+      "sha256": "3eb8cd40896dcc7785a06adeb30fe30966c0d6dd98339b0eec6383e957f38422"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/left.jpg",
+      "bytes": 112153,
+      "sha256": "8006072b0d57b775ce254874a6eb5cc5261d72a73302119d9d33957a524d691b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/lookdev-assign-apply-20261118T154933Z.json",
+      "bytes": 2756,
+      "sha256": "c06c8a7daa1535774ce4000d77022e90a00f41bdb6badfafee7b0271218734e3"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/outdoor-lights-on.jpg",
+      "bytes": 257441,
+      "sha256": "a2fdaa9a7a3458e733304e0d3f7e32179f94f329d5111e48cdddc81b5a48c1b2"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/rear.jpg",
+      "bytes": 118300,
+      "sha256": "3726cf759616202e057468ee494e33bd06564e73622d87735e446178a5332c1b"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/right-front-corner.jpg",
+      "bytes": 125127,
+      "sha256": "3e69e7c8097212a881835453099abd312131abd91344fef802afa44c9265fcb6"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/right.jpg",
+      "bytes": 86072,
+      "sha256": "fbeb1c8093b8cecbdd1ca303bc454e7a56cbfeaf0fe65a44fb1b6e75b726961f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/s11-views-s13-20261118T161635Z.json",
+      "bytes": 7691,
+      "sha256": "6d78b16392d844d481d1ea96d126ba4c1e72e43e3c69a426beaa8ad454d9aea1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/s13-exterior-stills.jpg",
+      "bytes": 266342,
+      "sha256": "3a56757191011ad0a04d66b21140ab18ef802700e6bb156dbed229d3d943b86a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/verify-after.json",
+      "bytes": 384031,
+      "sha256": "6cca598d49130e2e25766bdb39e355c065d72f8ca463282d677f3851a509f1dc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-18-s13-stills/wall-slit-before-after.jpg",
+      "bytes": 267086,
+      "sha256": "4a14973dcf67ac3aba4771dfd6e35ab2e660b68778ba6a071961947997e22c56"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -1419,8 +1669,8 @@
     },
     {
       "path": "evidence/v3/build-v3-record.json",
-      "bytes": 167432,
-      "sha256": "451547a8729563103429ca1479fbbff469ce0f97e6dca1aa5dfb51a3c5105738"
+      "bytes": 251705,
+      "sha256": "bc2ef7fb908c8f9893c9cb9d1d439399c7d3eaeb17609077bb36ab82dd3f4cff"
     },
     {
       "path": "evidence/v3/element-positions.json",
@@ -1430,7 +1680,7 @@
     {
       "path": "evidence/v3/export-prep-record.json",
       "bytes": 1684,
-      "sha256": "2f195cbc84d36677603a56baa5c6541ea8fe17c7030a22e0455d4d23bfda69a7"
+      "sha256": "1403652664991c3e0215bbb81661ee8489397aa7ee3f2b7403ef3a0363fd2dae"
     },
     {
       "path": "evidence/v3/format-test-record.json",
@@ -1440,7 +1690,7 @@
     {
       "path": "evidence/v3/master-audit.json",
       "bytes": 4778,
-      "sha256": "d0828208bce201b2809820315bdd41919088f469536637edeff724c4ed2dad1b"
+      "sha256": "c05548dbbac700e729b0c54dd1fe9346005dda27711c94e43e77b365c282e0ea"
     },
     {
       "path": "evidence/v3/room-audit-v2.json",
@@ -1449,18 +1699,18 @@
     },
     {
       "path": "evidence/v3/room-audit-v3.1.json",
-      "bytes": 110634,
-      "sha256": "81533df6af325609032e7181e3408fc1f424fb014c5360592bceb97eef769c5b"
+      "bytes": 121061,
+      "sha256": "02265710c5706ce388e26e6f0e124ebc32311fa356341ae70039f9f54211ec3c"
     },
     {
       "path": "evidence/v3/room-audit-v3.json",
-      "bytes": 110632,
-      "sha256": "9423422d4e251364fed3613a457f72f3b450980d18bb24058f7bb241114aef6a"
+      "bytes": 121059,
+      "sha256": "28350ad8bc1bc8c59557eb724f262996820ed71ea74866588cc2b114f19cf005"
     },
     {
       "path": "evidence/v3/room-expectations.json",
-      "bytes": 102678,
-      "sha256": "6d4ae6f7a45e2bdd5e47241633d25a51a3ac3a7e02fb24d9bbb2d50f81ed62a2"
+      "bytes": 111516,
+      "sha256": "06a3c7db6bcdcfe73958380856f434332d617678acaeb27ed03d2f0c3246c7c4"
     },
     {
       "path": "evidence/v3/s12-step2/blender-views.jpg",
@@ -1503,6 +1753,146 @@
       "sha256": "525fd8ca8385b4d4678008b915969f027811f8a1a50a4df54bd42e0a33d5ae12"
     },
     {
+      "path": "evidence/v3/s13-step2/closeup-door-1-porch.jpg",
+      "bytes": 56647,
+      "sha256": "2783a8a36099136bb2c3e23ca967ffd095a9359d3670ba95414e329b0cf6614f"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-drain-outlet-rear-left.jpg",
+      "bytes": 40919,
+      "sha256": "9735b7d8390d0082ac72919307b2317b185138d1783f5df163b1987876236280"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-front-frame-left.jpg",
+      "bytes": 102523,
+      "sha256": "3aa9e4d19faac3331e0bba5d3c783d8abbe37dc52b55ff18eee90853b0d59972"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-outlet-a2-007.jpg",
+      "bytes": 47093,
+      "sha256": "d2da306d03156a5a003b3b3e52f15743679942ca486ec4d2c33e393d02443572"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-outlet-a2-008.jpg",
+      "bytes": 67584,
+      "sha256": "d3e13b088e56baed56dbec2a8efbb484bd7a14729a6c46bc22b7fec89fa73f3f"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-right-front-corner.jpg",
+      "bytes": 93877,
+      "sha256": "38c0d5155c7fa5f38e91bd6f7aa9d1ec0c64b2982911337a40d35939cfdf48ed"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-window-a-head.jpg",
+      "bytes": 62657,
+      "sha256": "7ee2e86672fe46de2d22a36e3698ab9483a2c5387210ce099e37916c79630d0f"
+    },
+    {
+      "path": "evidence/v3/s13-step2/closeup-window-d-left.jpg",
+      "bytes": 59426,
+      "sha256": "85d10fd50f9ff3dda46e2083bcebfe328a3ead8c6c252a4223716c101d1cc1dd"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-elev-front.jpg",
+      "bytes": 75404,
+      "sha256": "da43a5d6ec7df85e5cc4f46c8d3d10876e64fb3bc395ebda202543227e6068fa"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-elev-left.jpg",
+      "bytes": 88776,
+      "sha256": "8916c460f6a4d34481b0ee6f67a391c081c31a3e68ed75e7dd1faaa83fd47f0c"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-elev-rear.jpg",
+      "bytes": 64610,
+      "sha256": "53fd04c87868747681e1e657ee973ff86887da9a73afe649fb91872452ae1fc9"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-elev-right.jpg",
+      "bytes": 76691,
+      "sha256": "ff5f09e2f0bdeb466d61e93fc2adf5adbc6f4ae68d2699894a1c1ec642f0c453"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-plan-roof.jpg",
+      "bytes": 75390,
+      "sha256": "680cddff3c07106c40c2e8f64087cfd12ec403996f4685aea9594dcbd5f649ac"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-view-front-three-quarter.jpg",
+      "bytes": 92277,
+      "sha256": "292e414b41f1e2e8f64cf35a811ae14e9ace5e8eb91ed0f6950a0d8414e3eb21"
+    },
+    {
+      "path": "evidence/v3/s13-step2/v3.1-view-rear-three-quarter.jpg",
+      "bytes": 86834,
+      "sha256": "e880f7f376498177d0f834703548490c9d48fac775192f0c765a3bca62bc9b8d"
+    },
+    {
+      "path": "evidence/v3/s13-survey/A3-front-elevation-crop.jpg",
+      "bytes": 140202,
+      "sha256": "92bd773e697ea7c1fc49af95dcbb15314cd7ed4d8e33ca7120e431f30c73ff2a"
+    },
+    {
+      "path": "evidence/v3/s13-survey/A3-right-option-front-end-crop.jpg",
+      "bytes": 51626,
+      "sha256": "79afd5551c7ae90159c8709a5a477650f1763fa3718f01cf34af3deb30ff92f9"
+    },
+    {
+      "path": "evidence/v3/s13-survey/A6-window-details-1-2-crop.jpg",
+      "bytes": 185172,
+      "sha256": "ed0a26385f64930d2308542f201258d42d436a7c1947144683665a1f2ed69e53"
+    },
+    {
+      "path": "evidence/v3/s13-survey/exterior-faces.json",
+      "bytes": 6548,
+      "sha256": "b857d4fe0671fa158344cba5a268a7ad38d1cfe60f720e51d5ead86ea9553ce2"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-front.jpg",
+      "bytes": 72591,
+      "sha256": "440a35c940cfec02433e692c534b3c0b3047103346f9e1f5b8f6fb8ee7466b61"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-left.jpg",
+      "bytes": 86789,
+      "sha256": "9d96cb6c227fc6f999b48b7b62f8c20d836e0437d76299df6d47af7018d6372e"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-rear.jpg",
+      "bytes": 58150,
+      "sha256": "e45e30e51060512173bfd80c6b72d154c49302f039eb5b57bb7e43f54267fb6a"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-elev-right.jpg",
+      "bytes": 78615,
+      "sha256": "5b07281ff1d9aec37b69fab1d37dc38845894c1448a46f01ea64af981e706b35"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-plan-roof.jpg",
+      "bytes": 76085,
+      "sha256": "ebfb3bd2b3997cc86db9cf6e9650e3bd88f15e4bbedd400ed85f42b936c7e1fe"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-view-front-three-quarter.jpg",
+      "bytes": 91679,
+      "sha256": "6ab1ee6dd0f95b4170f24fdb9daa4f9db449a2e6b50995c1686e0a5b78ca3674"
+    },
+    {
+      "path": "evidence/v3/s13-survey/v3.1-view-rear-three-quarter.jpg",
+      "bytes": 82881,
+      "sha256": "80555d4c6d570b1d6d11709ffef909852c0a9a9d196825ec79a2ee52df9249e6"
+    },
+    {
+      "path": "evidence/v3/s13-survey-audit.json",
+      "bytes": 7470,
+      "sha256": "09a747637c1d984af5f0628cdd5edde94955402f1aa8ac22fb9300550776bd01"
+    },
+    {
+      "path": "evidence/v3/s13-survey-checks.json",
+      "bytes": 7152,
+      "sha256": "aba87b078cf2e962359a5c51db73834e9403e7ccb09fc5fc0c121ed967f78d1f"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"
@@ -1539,13 +1929,13 @@
     },
     {
       "path": "exports/house-v3.1/01-gf-shell/Modelo-VIII-v3.1-01-gf-shell.fbx",
-      "bytes": 126428,
-      "sha256": "879047c7c6c17f73e07d76eae33d337787e8bf12374b4b201aa75eda8ef12a8b"
+      "bytes": 126604,
+      "sha256": "f34348f24f2f17329e893a155caf4ad3169cbbef408a4b307edf8561563b25e3"
     },
     {
       "path": "exports/house-v3.1/01-gf-shell/export-record.json",
-      "bytes": 26530,
-      "sha256": "4508ac6dbc58e2cb01ec2090d039f7eb380040e3e874cb685699babdca2a1cf2"
+      "bytes": 26562,
+      "sha256": "ac214824d9d0a87534b4693d7b59c2bd4226c6d06075abe87a44990ec85792f2"
     },
     {
       "path": "exports/house-v3.1/01-gf-shell/export-spec.json",
@@ -1554,13 +1944,13 @@
     },
     {
       "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
-      "bytes": 160668,
-      "sha256": "076bde4a1d345bba7ae200d6db1b9e7d56a884ae79fa15ccb57cf861aa83e9fd"
+      "bytes": 164236,
+      "sha256": "57412738d4971161c3528c17dfe7d4b8d6f09c9c1fe962924429b5d54121c379"
     },
     {
       "path": "exports/house-v3.1/02-uf-shell/export-record.json",
-      "bytes": 32763,
-      "sha256": "bf371f3bf82336f24137576cbc844bf3934d7979a7bf4c23855c88636e6bd845"
+      "bytes": 33471,
+      "sha256": "1f030e550a3918b6fb1d397077de9c766831ae83a5b10c4b02cee9baef2d6860"
     },
     {
       "path": "exports/house-v3.1/02-uf-shell/export-spec.json",
@@ -1569,13 +1959,13 @@
     },
     {
       "path": "exports/house-v3.1/03-roof/Modelo-VIII-v3.1-03-roof.fbx",
-      "bytes": 58460,
-      "sha256": "b94e1963d6271813fba5d11a590aa728e78b9e54a10f198d527aae9af80e1597"
+      "bytes": 61868,
+      "sha256": "fb8fb51f3f84947f15575eb82c54611f49eb86fb21cdf2e360c7f13ada01bf23"
     },
     {
       "path": "exports/house-v3.1/03-roof/export-record.json",
-      "bytes": 12338,
-      "sha256": "49f7d19ff8f3f817f624607f9845313e7481ae049996a9de8dcdc5c1dcc84112"
+      "bytes": 12982,
+      "sha256": "806f943ba687847656108f0669f735cde82be6ece3e1583574ecaf89b571570e"
     },
     {
       "path": "exports/house-v3.1/03-roof/export-spec.json",
@@ -1584,13 +1974,13 @@
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-      "bytes": 315740,
-      "sha256": "7f1fb1748d119df88dc1e0f9893979bd24c30fa51057087a448f5f1cfef6d4a6"
+      "bytes": 363980,
+      "sha256": "8b6abf384b29fbe1b65a4836b1af338477c6fc67c2d13f8f8ef973ce40e20f42"
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/export-record.json",
-      "bytes": 48044,
-      "sha256": "32c3539f9b951d4000a6e3309691603520e5e725fafea27204b2503473713914"
+      "bytes": 53466,
+      "sha256": "54cc70397eae7f36c6c952b3c3398176481ccddc9440293e48986f3c94d6fbc3"
     },
     {
       "path": "exports/house-v3.1/04-gf-openings/export-spec.json",
@@ -1599,13 +1989,13 @@
     },
     {
       "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
-      "bytes": 349500,
-      "sha256": "c7fd406b73f81a2c559bac72813fc7167f0e76f9bb14fa530c2127ab476ce6e0"
+      "bytes": 448284,
+      "sha256": "feee3be0554e63cd160c0e3c44dda3a9d14a4a964e538aba09af95fde3fa5b3c"
     },
     {
       "path": "exports/house-v3.1/05-uf-openings/export-record.json",
-      "bytes": 53468,
-      "sha256": "e7547ca86338e316d901cad2f4d41acff41f0b0dd786fdc9fee4a0a9a0c99a09"
+      "bytes": 67811,
+      "sha256": "051a8559068050931efdeec98fb3222b2549b7afed6706b498ed9165c6e32ee0"
     },
     {
       "path": "exports/house-v3.1/05-uf-openings/export-spec.json",
@@ -1615,12 +2005,12 @@
     {
       "path": "exports/house-v3.1/06-gf-partitions/Modelo-VIII-v3.1-06-gf-partitions.fbx",
       "bytes": 70940,
-      "sha256": "a9b0125ac5883d270967d1e361c8d2621fdd9d600df2720478629a55511df586"
+      "sha256": "b35dc73edfbabb93e7f5a2a13ec6a833bbba11a155ffd009cb4e978299547f7d"
     },
     {
       "path": "exports/house-v3.1/06-gf-partitions/export-record.json",
       "bytes": 13481,
-      "sha256": "ac9f20ee6cdbc2a3a5ef096a98a24fbc26903d60b24fd19ecd29b99ece0d9e1b"
+      "sha256": "7bd7e7f9a7796f2d67d083a39ca8e1d8ff7c236b1279abf23b6158b58ab49aa6"
     },
     {
       "path": "exports/house-v3.1/06-gf-partitions/export-spec.json",
@@ -1630,12 +2020,12 @@
     {
       "path": "exports/house-v3.1/07-uf-partitions/Modelo-VIII-v3.1-07-uf-partitions.fbx",
       "bytes": 509900,
-      "sha256": "457aba31aa7a9581c19ed92d238127510c8d8864f92d430abdf4de5bf7047f08"
+      "sha256": "66083cceff4adc6a8e7f1dbb65086deef065b220b039b93af3a0d172298785f3"
     },
     {
       "path": "exports/house-v3.1/07-uf-partitions/export-record.json",
       "bytes": 82113,
-      "sha256": "ef9f4f07e8505d7fa0f44e946060767438545c06a60121122fd63dae33014464"
+      "sha256": "8a0db9f87aa5099deac1c7edc15929899da5f80080da7a89dd56bf310cb575e7"
     },
     {
       "path": "exports/house-v3.1/07-uf-partitions/export-spec.json",
@@ -1644,13 +2034,13 @@
     },
     {
       "path": "exports/house-v3.1/08-stairs/Modelo-VIII-v3.1-08-stairs.fbx",
-      "bytes": 149996,
-      "sha256": "b9c5d4685a586a4d2962c2120bd8c2b016bae08775ae3a87b2cc41ea745c6445"
+      "bytes": 150012,
+      "sha256": "5b0797047d0582503ebe28af2647645e55f41feb0a464ad11393ca784f58bea3"
     },
     {
       "path": "exports/house-v3.1/08-stairs/export-record.json",
       "bytes": 23229,
-      "sha256": "056b6b5ce2521725581f9204f4f8e9543ea605ab3d3673aaea03940bdae4e5c0"
+      "sha256": "42ae4f5ebbecdcda7ad2a6a8002bcc99efee782b72335796c905a229b0ad9463"
     },
     {
       "path": "exports/house-v3.1/08-stairs/export-spec.json",
@@ -1659,13 +2049,13 @@
     },
     {
       "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-      "bytes": 682780,
-      "sha256": "7225d97d2a77f5cbe6464e873cb33f62d94733170558815defad4f0e9e07dd25"
+      "bytes": 682796,
+      "sha256": "e8ee916f4ef092873952cf2ee02762e40bd5668dbb538c4edb17f402863c8fed"
     },
     {
       "path": "exports/house-v3.1/09-fixtures/export-record.json",
       "bytes": 73378,
-      "sha256": "200c3b420ae8a6218d660f10ded84f32520d596121007bb6a9fa2eb31408ab72"
+      "sha256": "54e63624a257c45631e7845c8cdfc28131975e2ce965b06705b08b409616dac7"
     },
     {
       "path": "exports/house-v3.1/09-fixtures/export-spec.json",
@@ -1674,13 +2064,13 @@
     },
     {
       "path": "exports/house-v3.1/10-porch-steps/Modelo-VIII-v3.1-10-porch-steps.fbx",
-      "bytes": 21980,
-      "sha256": "463836ea385c7d0fb7d502587669233520810137abdd86bd60e5af2bb3065100"
+      "bytes": 21996,
+      "sha256": "71c71a881bdbbd4e693dbfb9de3dc5b6da259d1c5490619e01098beaaea504af"
     },
     {
       "path": "exports/house-v3.1/10-porch-steps/export-record.json",
       "bytes": 4827,
-      "sha256": "4e484f628682d1000506b084a0990dc4931cabfbeb6a423caf0de88e28fc347f"
+      "sha256": "9a23ee05a78bd6a9d29eac9d351cf0414832422105a92f0cfc970b4ce09fd966"
     },
     {
       "path": "exports/house-v3.1/10-porch-steps/export-spec.json",
@@ -1689,13 +2079,13 @@
     },
     {
       "path": "exports/house-v3.1/12-lighting/Modelo-VIII-v3.1-12-lighting.fbx",
-      "bytes": 123644,
-      "sha256": "ccd14cd54c858cc5d38b7847059002cfd47e99e8dcf8fd73fbf368ff98345d6a"
+      "bytes": 123660,
+      "sha256": "8dbb6ed649f0d783a1a37d8040d200928a5f2a5ea726da6c030a1dfe1bd891f5"
     },
     {
       "path": "exports/house-v3.1/12-lighting/export-record.json",
       "bytes": 24790,
-      "sha256": "a93d015026159dcce3623dcc53d972457eeabfe2fd7b50a76980931d6475c5f1"
+      "sha256": "8fbb92787092fb3fd8e007425756c67cc15646e38f229053924203042cdeea1c"
     },
     {
       "path": "exports/house-v3.1/12-lighting/export-spec.json",
@@ -1704,13 +2094,13 @@
     },
     {
       "path": "exports/house-v3.1/13-plumbing/Modelo-VIII-v3.1-13-plumbing.fbx",
-      "bytes": 151164,
-      "sha256": "0f2624ec3269fa6888b05ab2026bf8f3abf0b0ba9039981f2dba0b7c6a00d560"
+      "bytes": 175708,
+      "sha256": "262753ac4831335669dd1748928a45181caf8883a23ea26c3eea02b237fce18c"
     },
     {
       "path": "exports/house-v3.1/13-plumbing/export-record.json",
-      "bytes": 29258,
-      "sha256": "974787d67a2c82d832a97b7597d25e112eafbf9609a1f8bfe9c9dc2131511890"
+      "bytes": 34259,
+      "sha256": "9e1d23559b813fe42e4da93cbc4733e81b53b1478869c18f9c5a5177f690019c"
     },
     {
       "path": "exports/house-v3.1/13-plumbing/export-spec.json",
@@ -1720,12 +2110,12 @@
     {
       "path": "exports/house-v3.1/14-electrical/Modelo-VIII-v3.1-14-electrical.fbx",
       "bytes": 362588,
-      "sha256": "fdb076f64c7d7f92eacdaec06e1eac6dd641bde15c752adc2b9a1797a407bed0"
+      "sha256": "2e209fc3c007afc726936a020324b3977c8efb701a6fe4de420ece3c3f563eef"
     },
     {
       "path": "exports/house-v3.1/14-electrical/export-record.json",
       "bytes": 68987,
-      "sha256": "87cf12fc50ec99b5238878e49fa69cc955101cabf7c20b5fbf9ffa20ace5bd72"
+      "sha256": "683ec9ac8a3e7faff968628181472865827d35e570cd63085c31c87a77496b6f"
     },
     {
       "path": "exports/house-v3.1/14-electrical/export-spec.json",
@@ -1735,12 +2125,12 @@
     {
       "path": "exports/house-v3.1/15-mechanical/Modelo-VIII-v3.1-15-mechanical.fbx",
       "bytes": 58060,
-      "sha256": "eee858b71f3cb3d9d3244a5ea7c0e92a463fe68a13aa945d4103084db6013329"
+      "sha256": "720e5e97ce13ed6b07ecff8283bddf3b163aba8f42a7b495a83d6b3d69e52200"
     },
     {
       "path": "exports/house-v3.1/15-mechanical/export-record.json",
       "bytes": 12304,
-      "sha256": "f6f879a4ce30df40b3251c19197b196d439096a00db42b8651295b0fb637e653"
+      "sha256": "04717225768f1af7d17c491da499564866f84d2f65ed619ed7125dd7954b305c"
     },
     {
       "path": "exports/house-v3.1/15-mechanical/export-spec.json",
@@ -1749,8 +2139,8 @@
     },
     {
       "path": "exports/house-v3.1/export-summary.json",
-      "bytes": 8833,
-      "sha256": "bc95ceca1407e502603ecfef8463af7e4f2fed0141e43cad3faa5e18ffa97bd9"
+      "bytes": 9248,
+      "sha256": "a1a55bb400a64d9fcac9dee4a0477e93ef6994e578424b65035b99bd793e7687"
     },
     {
       "path": "exports/house-v3.1/groups.json",
@@ -1759,8 +2149,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 363493,
-      "sha256": "70a54994ef9085edf28582797fe4cf631d987843853b93c5acf3c583423daac6"
+      "bytes": 384031,
+      "sha256": "6cca598d49130e2e25766bdb39e355c065d72f8ca463282d677f3851a509f1dc"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -1939,8 +2329,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 15290,
-      "sha256": "32d65040e735970fc8eea46da34f817d809c6b61831412047c85193f271a14f5"
+      "bytes": 17513,
+      "sha256": "c33ee81a99edede105967830c633bdd02c733bdf9e7d9ff7ffa2a97a750062d6"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -1949,18 +2339,18 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 9558,
-      "sha256": "f2224377b74d49d4e0141d5a348bfb97c265d89d92f88620f40b6d1a3183391c"
+      "bytes": 10416,
+      "sha256": "59547442ff01b3e0ca228c460bf14f006331e30454d53329883b3e5197fc5f18"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 27605,
-      "sha256": "898f91300d7ae2228d34478672e70dcdbf4e2db1dbf7b8f323d49d35ab8fe131"
+      "bytes": 30425,
+      "sha256": "e7b8e4a0eae568f5b1db42ebc25320792649f7e4169c33ee750c6e5cc02b5c2a"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 8809,
-      "sha256": "68f16cfe95954b7dadfe6ce732adebf271a36221265687ff7cfd7fcfbd6de500"
+      "bytes": 12839,
+      "sha256": "c49bb156348053998f79db82b35a16421683a44c0bf1d85ffbfb4d784e5e8bce"
     },
     {
       "path": "unreal/staging/staging.json",

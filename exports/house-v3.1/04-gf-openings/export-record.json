@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-04-gf-openings",
-  "exported_at_utc": "2026-11-13T15:20:46+00:00",
+  "exported_at_utc": "2026-11-17T16:58:20+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "cf9b3ebdaf0b96b219d891a04b1187eb370113dd48ff4a2b3b0832539851827b",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/04-gf-openings/export-spec.json",
   "drawing_reference": "A-1; A-6 door and window schedules (PDF 7)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 64
+      "actual": 72
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -82,8 +82,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 64,
-      "expected": 64
+      "actual": 72,
+      "expected": 72
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -107,11 +107,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 64,
+        "compared": 72,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 64,
+        "compared": 72,
         "over_tolerance_m": {}
       }
     },
@@ -134,20 +134,20 @@
       "mesh": "Door 1 | main entrance | glass",
       "bounds_m": [
         [
-          0.179832,
-          6.014466,
-          0.027432
+          0.244475,
+          6.01345,
+          0.092075
         ],
         [
-          1.240536,
-          6.025134,
-          2.360168
+          1.175893,
+          6.0198,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f0e7610d6a853c22c0f9ebe9c0a1ae68227f2aed67af4c8533d637dfa29f8f44"
+        "sha256": "bb3b424d9a7034dedccd5cdd970fb1dccc29e4eb800bcf2fdab36cf085a48feb"
       }
     },
     {
@@ -161,20 +161,20 @@
       "mesh": "Door 1 | main entrance | handle",
       "bounds_m": [
         [
-          1.182624,
-          5.9817,
-          0.9144
+          1.112393,
+          5.978625,
+          0.76962
         ],
         [
-          1.200912,
-          6.0579,
-          1.12776
+          1.144143,
+          6.054625,
+          1.68402
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "b599f0d5a090305e59b8680732df7d8000b4cde24b1bc240376ee84df1d30519"
+        "sha256": "11e6be8ddbf01722b41ceb71ba7b72593664952d7abaaf62d269de3512bba526"
       }
     },
     {
@@ -189,19 +189,19 @@
       "bounds_m": [
         [
           0.1524,
-          5.998464,
+          5.969,
           0.0
         ],
         [
-          0.179832,
-          6.041136,
-          2.3876
+          0.244475,
+          6.06425,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0a3e26b966020bc78013f3f47ebf4593c1ea70e2a3455096f9e1ba183f411e8a"
+        "sha256": "4812b1d3ca21967f6d88ddac2ba8b9460998c4000a3c6033c2eaec8f3ceea69b"
       }
     },
     {
@@ -215,20 +215,20 @@
       "mesh": "Door 1 | main entrance | jamb.001",
       "bounds_m": [
         [
-          1.240536,
-          5.998464,
+          1.175893,
+          5.969,
           0.0
         ],
         [
           1.267968,
-          6.041136,
-          2.3876
+          6.06425,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7ea3c2949f249819b0836e0461e547d254fa53735e71d1dd5645659b68dcdfc4"
+        "sha256": "5a3d08465019650196afbf3c790448d02a6b258f2d88b70b0a0f6afc5af798c4"
       }
     },
     {
@@ -242,20 +242,20 @@
       "mesh": "Door 1 | main entrance | rail",
       "bounds_m": [
         [
-          0.1524,
-          5.998464,
+          0.244475,
+          5.969,
           0.0
         ],
         [
-          1.267968,
-          6.041136,
-          0.027432
+          1.175893,
+          6.06425,
+          0.092075
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "5138c4b99c54bb4bb2dc8667180ad7afdd45f43f435cee8bae2b797025f3dd7e"
+        "sha256": "212a934556a62c5db23887746996f6f0189bd79286b591c7f4931dec2f594afc"
       }
     },
     {
@@ -269,20 +269,20 @@
       "mesh": "Door 1 | main entrance | rail.001",
       "bounds_m": [
         [
-          0.1524,
-          5.998464,
-          2.360168
+          0.244475,
+          5.969,
+          2.341563
         ],
         [
-          1.267968,
-          6.041136,
+          1.175893,
+          6.06425,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4974ee92c28a90b7a8ebe2f00eaa36a1a11fe168e10877de9e7cfa13fc429b81"
+        "sha256": "a22fd5b6650548727958c5267c6e6b342e8e2e7bdf9718893fe3d08a07adfcd9"
       }
     },
     {
@@ -296,20 +296,20 @@
       "mesh": "Door 2 | rear four-panel glazing | glass",
       "bounds_m": [
         [
-          0.179832,
-          15.056866,
-          0.027432
+          0.244475,
+          15.0622,
+          0.092075
         ],
         [
-          0.937768,
-          15.067533,
-          2.360168
+          0.897731,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9ecaa232ed0906875d9d20b02ee69613ecf3fadc7d31116467150e3f0079772c"
+        "sha256": "d6f98036a031e7cd1e344f72aa2eb23245465a526919ee4c51cf3fcb4fd6ae40"
       }
     },
     {
@@ -323,20 +323,20 @@
       "mesh": "Door 2 | rear four-panel glazing | glass.001",
       "bounds_m": [
         [
-          0.992632,
-          15.056866,
-          0.027432
+          1.032669,
+          15.0622,
+          0.092075
         ],
         [
-          1.750568,
-          15.067533,
-          2.360168
+          1.710531,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "51d2c5bf37dde9bae7e42bd42649508e8b4bcc17690b95ac3887bad7154fe1d1"
+        "sha256": "31ac7ca0b3c30486ec8a0527638e8584b22b7b0b6be1a40de44355b5e5360395"
       }
     },
     {
@@ -350,20 +350,20 @@
       "mesh": "Door 2 | rear four-panel glazing | glass.002",
       "bounds_m": [
         [
-          1.805432,
-          15.056866,
-          0.027432
+          1.845469,
+          15.0622,
+          0.092075
         ],
         [
-          2.563368,
-          15.067533,
-          2.360168
+          2.523331,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "0129870c15070f0f7d318f759a3ce5ed47247beb9d5bd9d0f1c97805c345b2ae"
+        "sha256": "d114e69e5bd3a1071cd39bee35ab9a1892e5a672f069b0cf2ad40b10be0246f7"
       }
     },
     {
@@ -377,20 +377,20 @@
       "mesh": "Door 2 | rear four-panel glazing | glass.003",
       "bounds_m": [
         [
-          2.618232,
-          15.056866,
-          0.027432
+          2.658269,
+          15.0622,
+          0.092075
         ],
         [
-          3.376168,
-          15.067533,
-          2.360168
+          3.311525,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "ca0ddede5fc2499b102e2464d3f1844b28d5b9503a9d738a26ed307cfac9b1e3"
+        "sha256": "5f86185b23db5ead2c4ccb6fb5c553175b13e01575c66a8ff880bf5502643659"
       }
     },
     {
@@ -404,20 +404,20 @@
       "mesh": "Door 2 | rear four-panel glazing | handle",
       "bounds_m": [
         [
-          0.879856,
-          15.024099,
+          0.826103,
+          15.027274,
           0.9144
         ],
         [
-          0.898144,
-          15.1003,
+          0.844391,
+          15.103475,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7ae5c80cde58d5d9f239172aab582d0b4846f2c92aa02fd8f7035546940b37c0"
+        "sha256": "3bb61197efcae99c51c563e9aaeb5417020cf7f5789a07740f78dca1ac24ad87"
       }
     },
     {
@@ -431,20 +431,20 @@
       "mesh": "Door 2 | rear four-panel glazing | handle.001",
       "bounds_m": [
         [
-          1.692656,
-          15.024099,
+          1.638903,
+          15.027274,
           0.9144
         ],
         [
-          1.710944,
-          15.1003,
+          1.657191,
+          15.103475,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "b011a31ef7403619f31687c82bae1949e74bea9d9833f535332c8f0a338c0116"
+        "sha256": "c99c54be74f19a7d9ea6da9b303c6bc70ba64c6de10408ff8debf9e01cf2a61f"
       }
     },
     {
@@ -458,20 +458,20 @@
       "mesh": "Door 2 | rear four-panel glazing | handle.002",
       "bounds_m": [
         [
-          2.505456,
-          15.024099,
+          2.451703,
+          15.027274,
           0.9144
         ],
         [
-          2.523744,
-          15.1003,
+          2.469991,
+          15.103475,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "2a713ffdb3496b77907caa247d0caabb3a7b657c9fecc376a4acd9db25a0b041"
+        "sha256": "0431809e9709d10c57f032be00fca1bf539e7d9ee55969d3e94324b6ab39ed39"
       }
     },
     {
@@ -485,20 +485,20 @@
       "mesh": "Door 2 | rear four-panel glazing | handle.003",
       "bounds_m": [
         [
-          3.318256,
-          15.024099,
+          3.253613,
+          15.027274,
           0.9144
         ],
         [
-          3.336544,
-          15.1003,
+          3.271901,
+          15.103475,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7d135c773cf18a06acd29e399c432c5565d74ac1eaf3d8411d99b2772f4aa5c4"
+        "sha256": "17b5dd1f0b4ffe3daf0d41b68147fc98ae1643daed058404b11f6c781f191f3b"
       }
     },
     {
@@ -513,19 +513,19 @@
       "bounds_m": [
         [
           0.1524,
-          15.040864,
+          15.01775,
           0.0
         ],
         [
-          0.179832,
-          15.083535,
-          2.3876
+          0.244475,
+          15.113,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "80cba1b9340c04e5b1e2f402c3a72f116af190dcbf8c0f9546d69af018a81d6f"
+        "sha256": "aac5fb06791ba912ba08b80c6a9dcbab886395a84834ecb23ed73dd181c3bd36"
       }
     },
     {
@@ -539,20 +539,20 @@
       "mesh": "Door 2 | rear four-panel glazing | jamb.001",
       "bounds_m": [
         [
-          3.376168,
-          15.040864,
+          3.311525,
+          15.01775,
           0.0
         ],
         [
           3.4036,
-          15.083535,
-          2.3876
+          15.113,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "41ece0e2319c9dbf2ee26f288bdb7cb2ee22727056f746f47763deb84dd133c9"
+        "sha256": "7793720bbcefc7a128c50ce3248c8a35cbccfb3fbdbc91886d567f3b21b7dc86"
       }
     },
     {
@@ -566,20 +566,20 @@
       "mesh": "Door 2 | rear four-panel glazing | mullion",
       "bounds_m": [
         [
-          0.951484,
-          15.040864,
-          0.0
+          0.897731,
+          15.01775,
+          0.092075
         ],
         [
-          0.978916,
-          15.083535,
-          2.3876
+          1.032669,
+          15.113,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "502cfb08b1150951355a36dc0c5bbf9fe6252ef1c678651d8127d1e59d521191"
+        "sha256": "7900a9ae2e1deb850869c3a70c83ed4f8f1d71789927990e9faacd9dc7dda344"
       }
     },
     {
@@ -593,20 +593,20 @@
       "mesh": "Door 2 | rear four-panel glazing | mullion.001",
       "bounds_m": [
         [
-          1.764284,
-          15.040864,
-          0.0
+          1.710531,
+          15.01775,
+          0.092075
         ],
         [
-          1.791716,
-          15.083535,
-          2.3876
+          1.845469,
+          15.113,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f5313dd9f09f14b8c0fc595a416964b8d865e09111043a4942d1507eb02df000"
+        "sha256": "eefde0c85d776a6651ecfcef74bfebac06d1eb3657585b7ff47e28fac7f1250e"
       }
     },
     {
@@ -620,20 +620,20 @@
       "mesh": "Door 2 | rear four-panel glazing | mullion.002",
       "bounds_m": [
         [
-          2.577084,
-          15.040864,
-          0.0
+          2.523331,
+          15.01775,
+          0.092075
         ],
         [
-          2.604516,
-          15.083535,
-          2.3876
+          2.658269,
+          15.113,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "eb50bf9e68a498d0ccccb08ae8edfc8bc0070b37e7f68623f66dd341a9add698"
+        "sha256": "46e9c8afc127fba1f801660ce71b6d1e1b3dfa9b6dbe79cd085349389b0b4f61"
       }
     },
     {
@@ -647,20 +647,20 @@
       "mesh": "Door 2 | rear four-panel glazing | rail",
       "bounds_m": [
         [
-          0.1524,
-          15.040864,
+          0.244475,
+          15.01775,
           0.0
         ],
         [
-          3.4036,
-          15.083535,
-          0.027432
+          3.311525,
+          15.113,
+          0.092075
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "a608fb37fe6815644186ef0c2337e92e7dff28005e6937f9ab5d31f67bff6a31"
+        "sha256": "b8a902e8772195268b5ba41ab943ce8586f397d1641255037e342252839badb9"
       }
     },
     {
@@ -674,20 +674,20 @@
       "mesh": "Door 2 | rear four-panel glazing | rail.001",
       "bounds_m": [
         [
-          0.1524,
-          15.040864,
-          2.360168
+          0.244475,
+          15.01775,
+          2.341563
         ],
         [
-          3.4036,
-          15.083535,
+          3.311525,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "026c1c0f350271e9a8e89af2977c9c4b6e9a43ff65322f758ae1092dab28cf32"
+        "sha256": "7f8b015f38d697f1e33d5ff36721bd4e01265b9dc22c3f18369f7defc11b2c7f"
       }
     },
     {
@@ -701,20 +701,20 @@
       "mesh": "Door 3 | carport entrance | glass",
       "bounds_m": [
         [
-          3.583432,
-          6.166866,
-          0.027432
+          3.648075,
+          6.16585,
+          0.092075
         ],
         [
-          4.493768,
-          6.177534,
-          2.360168
+          4.429125,
+          6.1722,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "fdb3e8b2c096420a5545ad9ef318f2f090b41fb38210aec1c6df472d25b841d1"
+        "sha256": "cdda59a047ffa8895fec52cc94011b7f066dfa91826a0b632df4cc472b09e781"
       }
     },
     {
@@ -728,20 +728,20 @@
       "mesh": "Door 3 | carport entrance | handle",
       "bounds_m": [
         [
-          3.623056,
-          6.1341,
+          3.687699,
+          6.130926,
           0.9144
         ],
         [
-          3.641344,
-          6.2103,
+          3.705987,
+          6.207125,
           1.12776
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "894c7a14479b37d491d6695d0a6e156293d3f06047592fd6e207ede5b9001d03"
+        "sha256": "cae2afb4a3c525c2acb2cce0541f4d0cf8ea702a0a4cb113e1f4c0e0093624ed"
       }
     },
     {
@@ -756,19 +756,19 @@
       "bounds_m": [
         [
           3.556,
-          6.150864,
+          6.1214,
           0.0
         ],
         [
-          3.583432,
-          6.193536,
-          2.3876
+          3.648075,
+          6.21665,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "e0c4a1320c37163ee3f018a55d8b042b84dc765311c1461822290c84713d2ab9"
+        "sha256": "1d043a9a37bfe7917971b14369409ddb06bd31c017717fb33f9b737b90a92933"
       }
     },
     {
@@ -782,20 +782,20 @@
       "mesh": "Door 3 | carport entrance | jamb.001",
       "bounds_m": [
         [
-          4.493768,
-          6.150864,
+          4.429125,
+          6.1214,
           0.0
         ],
         [
           4.5212,
-          6.193536,
-          2.3876
+          6.21665,
+          2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "2abf1428e1eda7d0ff52b8f3e9a3dbd0a0765328d0958ace82b772ec10be3b5a"
+        "sha256": "7c1b2a9dd2be52007c486a3fa031f756325c51004c71ac6d6daeb38ba41b52c8"
       }
     },
     {
@@ -809,20 +809,20 @@
       "mesh": "Door 3 | carport entrance | rail",
       "bounds_m": [
         [
-          3.556,
-          6.150864,
+          3.648075,
+          6.1214,
           0.0
         ],
         [
-          4.5212,
-          6.193536,
-          0.027432
+          4.429125,
+          6.21665,
+          0.092075
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "974e1de9935f6ddcd9f8a7ddccac0e15fd0c8381320b096d5a65595809e67134"
+        "sha256": "083cc414fa0102fcdc841da104dbd04916dcfd0027130da5b09cb053c1a57e39"
       }
     },
     {
@@ -836,20 +836,20 @@
       "mesh": "Door 3 | carport entrance | rail.001",
       "bounds_m": [
         [
-          3.556,
-          6.150864,
-          2.360168
+          3.648075,
+          6.1214,
+          2.341563
         ],
         [
-          4.5212,
-          6.193536,
+          4.429125,
+          6.21665,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "31b947e00fa515b7866c6b04163dd93004a19e4297fd4c4b1b7264dd16940b23"
+        "sha256": "4a0daffd734ded1efdb26bfad7c0708c451d2f74d448ed4cfaf33d33d5f7d64c"
       }
     },
     {
@@ -1015,6 +1015,33 @@
       }
     },
     {
+      "name": "GF D paired side window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF D paired side window | exterior sill",
+      "bounds_m": [
+        [
+          -0.0,
+          7.7724,
+          1.0668
+        ],
+        [
+          0.0254,
+          13.9192,
+          1.0795
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "7bd81351c6dec73ff61064d4647544752fc01657d0cdf8a79e6b5723bbbf013d"
+      }
+    },
+    {
       "name": "GF D paired side window | glass",
       "type": "MESH",
       "parent": null,
@@ -1025,20 +1052,20 @@
       "mesh": "GF D paired side window | glass",
       "bounds_m": [
         [
-          0.070866,
-          12.422632,
-          1.094232
+          0.06985,
+          12.487275,
+          1.158875
         ],
         [
-          0.081534,
-          13.129768,
-          2.410968
+          0.0762,
+          13.089731,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "ed43100ae86eddfa94adaa10e0bf945db6dd71b6ee91d1c530ad5ab09a039611"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "dd7817559b7fc5b39058bddc180ddd45e3044cb20c119b1063c66861ba014e8e"
       }
     },
     {
@@ -1052,20 +1079,20 @@
       "mesh": "GF D paired side window | glass.001",
       "bounds_m": [
         [
-          0.070866,
-          13.184632,
-          1.094232
+          0.06985,
+          13.224669,
+          1.158875
         ],
         [
-          0.081534,
-          13.891768,
-          2.410968
+          0.0762,
+          13.827125,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "038410e7bdb73aa8ac9be402ea655bad4e8ca346989c1c4ca9f9fdcf4e9fa4ee"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "5f1915231db0bc11c033b8af1ab227b81c9cf839c4e195cf391bff22a54b2e5a"
       }
     },
     {
@@ -1079,20 +1106,20 @@
       "mesh": "GF D paired side window | glass.002",
       "bounds_m": [
         [
-          0.070866,
-          7.799832,
-          1.094232
+          0.06985,
+          7.864475,
+          1.158875
         ],
         [
-          0.081534,
-          8.506968,
-          2.410968
+          0.0762,
+          8.466931,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "26e683bae8c36227b076c703fb08dfaf8586c40ed12bd34d1edc0b295b3a8765"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "dca4e16264fbf2cdbfebf73de006f7e69192c356d6e33a5084761b70770b670b"
       }
     },
     {
@@ -1106,20 +1133,47 @@
       "mesh": "GF D paired side window | glass.003",
       "bounds_m": [
         [
-          0.070866,
-          8.561831,
-          1.094232
+          0.06985,
+          8.601869,
+          1.158875
         ],
         [
-          0.081534,
-          9.268968,
-          2.410968
+          0.0762,
+          9.204325,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "29717665ac0ba1ecdd6b3b6e0a87898ee05750fe5a55341aa36478df4e49f3b7"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "d5d30344c5f6cee8bf1a689b963a21889387c6509aff30d0a9999d890d03477c"
+      }
+    },
+    {
+      "name": "GF D paired side window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF D paired side window | head drip",
+      "bounds_m": [
+        [
+          -0.0,
+          7.7724,
+          2.4257
+        ],
+        [
+          0.0127,
+          13.9192,
+          2.4384
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "ddb242165a5a483b247a6fdd41c9e6f36b39ff3fc2e11e3d53f6b91094ae3900"
       }
     },
     {
@@ -1133,20 +1187,20 @@
       "mesh": "GF D paired side window | jamb",
       "bounds_m": [
         [
-          0.054864,
-          12.395201,
+          0.0254,
+          12.3952,
           1.0668
         ],
         [
-          0.097536,
-          12.422632,
+          0.12065,
+          12.487275,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "42d2931b74ebbef3a47ddc90751a6e43b53f4268b6bb71c54e5215c44026c7ba"
+        "sha256": "4499a4becd5a448666f24745e1b485e384b81ce0e730a6eb76cdb826f6df24a7"
       }
     },
     {
@@ -1160,12 +1214,12 @@
       "mesh": "GF D paired side window | jamb.001",
       "bounds_m": [
         [
-          0.054864,
-          13.891768,
+          0.0254,
+          13.827125,
           1.0668
         ],
         [
-          0.097536,
+          0.12065,
           13.9192,
           2.4384
         ]
@@ -1173,7 +1227,7 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9fd4f1af383ebb78b9d37bb2b2a3ba5836f0490764a62273df0c4f7695ce5dce"
+        "sha256": "2bb0807c98499274cc0e1b914bfd1807835d83c5cd029bd6ca6cc7820c20c8c8"
       }
     },
     {
@@ -1187,20 +1241,20 @@
       "mesh": "GF D paired side window | jamb.002",
       "bounds_m": [
         [
-          0.054864,
+          0.0254,
           7.7724,
           1.0668
         ],
         [
-          0.097536,
-          7.799832,
+          0.12065,
+          7.864475,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1554519ea599fdcbe0315e6ce6749beb20ea67ca9cd9e9d53a56326756812f9f"
+        "sha256": "0b1f599c4c36fba2f605a088d76f96a40db94147b2730edbf75d2b4bbeec4098"
       }
     },
     {
@@ -1214,12 +1268,12 @@
       "mesh": "GF D paired side window | jamb.003",
       "bounds_m": [
         [
-          0.054864,
-          9.268969,
+          0.0254,
+          9.204325,
           1.0668
         ],
         [
-          0.097536,
+          0.12065,
           9.2964,
           2.4384
         ]
@@ -1227,7 +1281,34 @@
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "8a3061ae7fbec5e0afc2020344ab3363ca0ad75c022a17b95919216c07b298dd"
+        "sha256": "c9c2efaad327b91214f4f395a0a3b8bd07dcbc1d1cece83619b3ffbccfc13dd4"
+      }
+    },
+    {
+      "name": "GF D paired side window | meeting rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D paired side window | meeting rail",
+      "bounds_m": [
+        [
+          0.0254,
+          7.864475,
+          1.718469
+        ],
+        [
+          0.12065,
+          13.827125,
+          1.781969
+        ]
+      ],
+      "geometry": {
+        "vertices": 32,
+        "faces": 24,
+        "sha256": "0970d840d50c4ef88d39d2010c4b6fcc61aba94d0ff52143c3fa30163a37f3ce"
       }
     },
     {
@@ -1241,20 +1322,20 @@
       "mesh": "GF D paired side window | mullion",
       "bounds_m": [
         [
-          0.054864,
-          13.143484,
-          1.0668
+          0.0254,
+          13.089731,
+          1.158875
         ],
         [
-          0.097536,
-          13.170916,
-          2.4384
+          0.12065,
+          13.224669,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1042359689028b2270784e4ad3a762b6d1edf13f64df8e21f6215ae8b8699f79"
+        "sha256": "ffc26059953d360251780e7882157d5bab085d302a6fada348a385459d91d64e"
       }
     },
     {
@@ -1268,20 +1349,20 @@
       "mesh": "GF D paired side window | mullion.001",
       "bounds_m": [
         [
-          0.054864,
-          8.520684,
-          1.0668
+          0.0254,
+          8.466931,
+          1.158875
         ],
         [
-          0.097536,
-          8.548116,
-          2.4384
+          0.12065,
+          8.601869,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "7cc80a9657f1fcba7805e51bca27168af62f1cd5b74e4f973dfa4787f23d2757"
+        "sha256": "e37c71b70128a73e7aa92719a48b6dd58c8d8ab6153a7405e6ece66cddebc070"
       }
     },
     {
@@ -1295,20 +1376,20 @@
       "mesh": "GF D paired side window | rail",
       "bounds_m": [
         [
-          0.054864,
-          12.3952,
+          0.0254,
+          12.487275,
           1.0668
         ],
         [
-          0.097536,
-          13.9192,
-          1.094232
+          0.12065,
+          13.827125,
+          1.158875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "3344caaf7106015bc78d2fc26f11b4e4eb44f01e9abbea4ab2bda519484004de"
+        "sha256": "ab0f7cff7eff79ad7d6ba4ee4e57c3f60f94c37b559a33a802d8d1be36dd2a7b"
       }
     },
     {
@@ -1322,20 +1403,20 @@
       "mesh": "GF D paired side window | rail.001",
       "bounds_m": [
         [
-          0.054864,
-          12.3952,
-          2.410968
+          0.0254,
+          12.487275,
+          2.341563
         ],
         [
-          0.097536,
-          13.9192,
+          0.12065,
+          13.827125,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "85a8cc421064ae9fba07bf05751aa1a8d10a086900862703e1c2acb840846970"
+        "sha256": "1e80a12cfb793a64f4f1db7548fcd587b00912b3b6da67bdc6cfbce1f63eac98"
       }
     },
     {
@@ -1349,20 +1430,20 @@
       "mesh": "GF D paired side window | rail.002",
       "bounds_m": [
         [
-          0.054864,
-          7.7724,
+          0.0254,
+          7.864475,
           1.0668
         ],
         [
-          0.097536,
-          9.2964,
-          1.094232
+          0.12065,
+          9.204325,
+          1.158875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "370327df5eb39e0676dac7c0a78cbb0c2cf587c372587e840e2b1405c979cc5c"
+        "sha256": "26745f7a1f05e31b5e4e5469fd5e7d8ffaefdd3fc8464d7ab6f754805e9a3335"
       }
     },
     {
@@ -1376,20 +1457,47 @@
       "mesh": "GF D paired side window | rail.003",
       "bounds_m": [
         [
-          0.054864,
-          7.7724,
-          2.410968
+          0.0254,
+          7.864475,
+          2.341563
         ],
         [
-          0.097536,
-          9.2964,
+          0.12065,
+          9.204325,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "07e886396cfb358c9c6c4eed4ab83d41e42017e5ad707f8fba28edb817e7eec3"
+        "sha256": "510ec0e3f6f98cdbd6a88db3edd20dea0219fc7119184f95d9e7be49a9d85699"
+      }
+    },
+    {
+      "name": "GF D rear window | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF D rear window | exterior sill",
+      "bounds_m": [
+        [
+          3.556,
+          15.113,
+          1.0668
+        ],
+        [
+          7.5184,
+          15.138399,
+          1.0795
+        ]
+      ],
+      "geometry": {
+        "vertices": 12,
+        "faces": 10,
+        "sha256": "da30fc1a3ed98d968f0fc67113c1d3c4e2d9b589bef350e4c02ae10c438222f2"
       }
     },
     {
@@ -1403,20 +1511,20 @@
       "mesh": "GF D rear window | glass",
       "bounds_m": [
         [
-          3.583432,
-          15.056866,
-          1.094232
+          3.648075,
+          15.0622,
+          1.158875
         ],
         [
-          4.288536,
-          15.067533,
-          2.410968
+          4.223893,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "30b989ecd183b8253be0a7ed6365a0e1b74864e197bff7eb1df1509f6adca899"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "3b3e2845d9b8878d6a033dbab664bf2ef95a03cb9a60f72220bbd5431d288f0e"
       }
     },
     {
@@ -1430,20 +1538,47 @@
       "mesh": "GF D rear window | glass.001",
       "bounds_m": [
         [
-          6.783832,
-          15.056866,
-          1.094232
+          6.848475,
+          15.0622,
+          1.158875
         ],
         [
-          7.490968,
-          15.067533,
-          2.410968
+          7.426325,
+          15.068549,
+          2.341563
         ]
       ],
       "geometry": {
-        "vertices": 56,
-        "faces": 54,
-        "sha256": "99a7c92ca1fcdaefa605d385672204f59d62defc7b5c7b1d5ac35f4f17f67ade"
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "5f6f1b9920f7355243fcd03ac9bbe5ba5a963b2729c8d410dd4c90e337a1b328"
+      }
+    },
+    {
+      "name": "GF D rear window | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "GF D rear window | head drip",
+      "bounds_m": [
+        [
+          3.556,
+          15.1257,
+          2.4257
+        ],
+        [
+          7.5184,
+          15.138399,
+          2.4384
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "5ff66cd2cb76d6bbb868586380f3cc09cd47e5ca194c0f12fe6ccc12caef823b"
       }
     },
     {
@@ -1458,19 +1593,19 @@
       "bounds_m": [
         [
           3.556,
-          15.040864,
+          15.01775,
           1.0668
         ],
         [
-          3.583432,
-          15.083535,
+          3.648075,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "789438288f85ddbd7d9c7ff2ec8a5cda3f98fa28719fd1946eeb113b2059ae0a"
+        "sha256": "93779d756bb750652c92b4d9868a0f1159cfd8088bcd342c4c385d5df956d440"
       }
     },
     {
@@ -1484,20 +1619,20 @@
       "mesh": "GF D rear window | jamb.001",
       "bounds_m": [
         [
-          4.288536,
-          15.040864,
+          4.223893,
+          15.01775,
           1.0668
         ],
         [
           4.315968,
-          15.083535,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1890a59069e5b89d3c0423668c46aad6b2c346b1bb06f74f768a2820ed7c1114"
+        "sha256": "bcb9dfbd15c1f60524ded3d9632cd4ab1e70c5940b46307069261d6a6da73e46"
       }
     },
     {
@@ -1512,19 +1647,19 @@
       "bounds_m": [
         [
           6.7564,
-          15.040864,
+          15.01775,
           1.0668
         ],
         [
-          6.783832,
-          15.083535,
+          6.848475,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "1166fed8d493002aefbfd280e1585f3c6cdd487ffa5b1005970e91bf4f1e144e"
+        "sha256": "23e308ef1a2c7b3a699547348b0d19437b3253ff0cbf46c0f80295b232c8b897"
       }
     },
     {
@@ -1538,20 +1673,47 @@
       "mesh": "GF D rear window | jamb.003",
       "bounds_m": [
         [
-          7.490968,
-          15.040864,
+          7.426325,
+          15.01775,
           1.0668
         ],
         [
           7.5184,
-          15.083535,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "427e9fbca9ee26d8863ef3240a3999cb6e66119ab758e445c6ecad5e642d1aad"
+        "sha256": "a65e7ed8c781c7804ce793b338ed4c57f6f831d94e9b22aeba5e3fd28602ca42"
+      }
+    },
+    {
+      "name": "GF D rear window | meeting rail",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Dark bronze aluminum"
+      ],
+      "mesh": "GF D rear window | meeting rail",
+      "bounds_m": [
+        [
+          3.648075,
+          15.01775,
+          1.718469
+        ],
+        [
+          7.426325,
+          15.113,
+          1.781969
+        ]
+      ],
+      "geometry": {
+        "vertices": 16,
+        "faces": 12,
+        "sha256": "7ab551ac32a80e033746cb30b3ea2ef1462af92cd1e3736cb9e4ef322a76428e"
       }
     },
     {
@@ -1565,20 +1727,20 @@
       "mesh": "GF D rear window | rail",
       "bounds_m": [
         [
-          3.556,
-          15.040864,
+          3.648075,
+          15.01775,
           1.0668
         ],
         [
-          4.315968,
-          15.083535,
-          1.094232
+          4.223893,
+          15.113,
+          1.158875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f1168c7b5ed85796be85aed149cdba911de8525aad9f06143e16e9bb5c706f1b"
+        "sha256": "f6ad4e9ae2499a14ad4ad1325e133ac794d682b7b421e4e8d04a51a38e2f48e4"
       }
     },
     {
@@ -1592,20 +1754,20 @@
       "mesh": "GF D rear window | rail.001",
       "bounds_m": [
         [
-          3.556,
-          15.040864,
-          2.410968
+          3.648075,
+          15.01775,
+          2.341563
         ],
         [
-          4.315968,
-          15.083535,
+          4.223893,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "de44260f23b8e922c7947fb417cf248e7277f6fabe2a54e9d985964ae1c58fa7"
+        "sha256": "121107ee689dd103f46c59896bbc51e4c26dbc00e21ead627276ed2f0fa3427e"
       }
     },
     {
@@ -1619,20 +1781,20 @@
       "mesh": "GF D rear window | rail.002",
       "bounds_m": [
         [
-          6.7564,
-          15.040864,
+          6.848475,
+          15.01775,
           1.0668
         ],
         [
-          7.5184,
-          15.083535,
-          1.094232
+          7.426325,
+          15.113,
+          1.158875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "4d012f290950c3d29aa2f79baac78d55385c79bf08ed0f601193b9ba2797bc8b"
+        "sha256": "f00d63e60fe022a82b3a3b538b7cceec83c523b3cf744ca73904a06276c45a5f"
       }
     },
     {
@@ -1646,20 +1808,20 @@
       "mesh": "GF D rear window | rail.003",
       "bounds_m": [
         [
-          6.7564,
-          15.040864,
-          2.410968
+          6.848475,
+          15.01775,
+          2.341563
         ],
         [
-          7.5184,
-          15.083535,
+          7.426325,
+          15.113,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "cefda18981e132040b39797938cf5ec80e32ff57d368ee4a78072c1d74ce53bf"
+        "sha256": "ccdf1f834bed7fba9a2f77e01f56b84aaf9ffb902319c8e69ef56d25499ba6e3"
       }
     },
     {
@@ -1717,6 +1879,33 @@
       }
     },
     {
+      "name": "Window F | powder room | exterior sill",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Window F | powder room | exterior sill",
+      "bounds_m": [
+        [
+          2.487168,
+          6.096,
+          1.8288
+        ],
+        [
+          3.096768,
+          6.1214,
+          1.8415
+        ]
+      ],
+      "geometry": {
+        "vertices": 6,
+        "faces": 5,
+        "sha256": "e8695ebceeb28a107db1eb94c025ee617a34802b75279c68014cd5228ad79576"
+      }
+    },
+    {
       "name": "Window F | powder room | glass",
       "type": "MESH",
       "parent": null,
@@ -1727,20 +1916,47 @@
       "mesh": "Window F | powder room | glass",
       "bounds_m": [
         [
-          2.5146,
-          6.166866,
-          1.856232
+          2.579243,
+          6.16585,
+          1.920875
         ],
         [
-          3.069336,
-          6.177534,
-          2.410968
+          3.004693,
+          6.1722,
+          2.341563
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "425672971a9675130b38a324f67b9d1c5d80546786f81bbf5205e4175ade0d46"
+        "sha256": "a0f691ed71840bd433665a573024bcb8fc93e8b84f8482c074b3350b7e218db9"
+      }
+    },
+    {
+      "name": "Window F | powder room | head drip",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Warm white plaster"
+      ],
+      "mesh": "Window F | powder room | head drip",
+      "bounds_m": [
+        [
+          2.487168,
+          6.096,
+          2.4257
+        ],
+        [
+          3.096768,
+          6.1087,
+          2.4384
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f623011f9e9f14956c317302d344e6cae847c5cfd35d163864ffca8e3cf2f444"
       }
     },
     {
@@ -1755,19 +1971,19 @@
       "bounds_m": [
         [
           2.487168,
-          6.150864,
+          6.1214,
           1.8288
         ],
         [
-          2.5146,
-          6.193536,
+          2.579243,
+          6.21665,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "3bf26a01704d59c16b3e9d1ffc4aec9e842e7c98a5c86df36a86b4defefe277b"
+        "sha256": "7bff9b02b0f61ee0c596d449d5ba7ec4f5696898aaba57b8c9548044877e1b40"
       }
     },
     {
@@ -1781,20 +1997,20 @@
       "mesh": "Window F | powder room | jamb.001",
       "bounds_m": [
         [
-          3.069336,
-          6.150864,
+          3.004693,
+          6.1214,
           1.8288
         ],
         [
           3.096768,
-          6.193536,
+          6.21665,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "c329d38e5ba342eb14fbd56863c937880696ab605d271ca7c966df95822f386a"
+        "sha256": "5697dbb3deb9eae96bcee459831e414449b98dba0c45341e1fc1a6fc8d8dcfce"
       }
     },
     {
@@ -1808,20 +2024,20 @@
       "mesh": "Window F | powder room | rail",
       "bounds_m": [
         [
-          2.487168,
-          6.150864,
+          2.579243,
+          6.1214,
           1.8288
         ],
         [
-          3.096768,
-          6.193536,
-          1.856232
+          3.004693,
+          6.21665,
+          1.920875
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "99e731be0095ac76d3d32d670b61081b1d13d0cde9795d6c824f9010fb987b6d"
+        "sha256": "2eb3d976f9e3b0d2dc9a8eef8e903b07f64bfbbdbdd7efb8d5fed9911d53abf1"
       }
     },
     {
@@ -1835,27 +2051,27 @@
       "mesh": "Window F | powder room | rail.001",
       "bounds_m": [
         [
-          2.487168,
-          6.150864,
-          2.410968
+          2.579243,
+          6.1214,
+          2.341563
         ],
         [
-          3.096768,
-          6.193536,
+          3.004693,
+          6.21665,
           2.4384
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "8c2f163271874b2b3e59600b861fbaf8bc829db74044f194e22d200c45da9275"
+        "sha256": "9eb9c00dbcbb173dd2895ea07ac43492191fc773fcc88537abd44c9c9517d41a"
       }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/04-gf-openings/Modelo-VIII-v3.1-04-gf-openings.fbx",
-    "bytes": 315740,
-    "sha256": "7f1fb1748d119df88dc1e0f9893979bd24c30fa51057087a448f5f1cfef6d4a6"
+    "bytes": 363980,
+    "sha256": "8b6abf384b29fbe1b65a4836b1af338477c6fc67c2d13f8f8ef973ce40e20f42"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -1902,33 +2118,41 @@
       "Door 4 | storage sliding | jamb.001",
       "Door 4 | storage sliding | rail",
       "Door 4 | storage sliding | rail.001",
+      "GF D paired side window | exterior sill",
       "GF D paired side window | glass",
       "GF D paired side window | glass.001",
       "GF D paired side window | glass.002",
       "GF D paired side window | glass.003",
+      "GF D paired side window | head drip",
       "GF D paired side window | jamb",
       "GF D paired side window | jamb.001",
       "GF D paired side window | jamb.002",
       "GF D paired side window | jamb.003",
+      "GF D paired side window | meeting rail",
       "GF D paired side window | mullion",
       "GF D paired side window | mullion.001",
       "GF D paired side window | rail",
       "GF D paired side window | rail.001",
       "GF D paired side window | rail.002",
       "GF D paired side window | rail.003",
+      "GF D rear window | exterior sill",
       "GF D rear window | glass",
       "GF D rear window | glass.001",
+      "GF D rear window | head drip",
       "GF D rear window | jamb",
       "GF D rear window | jamb.001",
       "GF D rear window | jamb.002",
       "GF D rear window | jamb.003",
+      "GF D rear window | meeting rail",
       "GF D rear window | rail",
       "GF D rear window | rail.001",
       "GF D rear window | rail.002",
       "GF D rear window | rail.003",
       "Garage door | carport glass sectional | frame",
       "Garage door | carport glass sectional | glass",
+      "Window F | powder room | exterior sill",
       "Window F | powder room | glass",
+      "Window F | powder room | head drip",
       "Window F | powder room | jamb",
       "Window F | powder room | jamb.001",
       "Window F | powder room | rail",
@@ -1968,33 +2192,41 @@
       "Door 4 | storage sliding | jamb.001",
       "Door 4 | storage sliding | rail",
       "Door 4 | storage sliding | rail.001",
+      "GF D paired side window | exterior sill",
       "GF D paired side window | glass",
       "GF D paired side window | glass.001",
       "GF D paired side window | glass.002",
       "GF D paired side window | glass.003",
+      "GF D paired side window | head drip",
       "GF D paired side window | jamb",
       "GF D paired side window | jamb.001",
       "GF D paired side window | jamb.002",
       "GF D paired side window | jamb.003",
+      "GF D paired side window | meeting rail",
       "GF D paired side window | mullion",
       "GF D paired side window | mullion.001",
       "GF D paired side window | rail",
       "GF D paired side window | rail.001",
       "GF D paired side window | rail.002",
       "GF D paired side window | rail.003",
+      "GF D rear window | exterior sill",
       "GF D rear window | glass",
       "GF D rear window | glass.001",
+      "GF D rear window | head drip",
       "GF D rear window | jamb",
       "GF D rear window | jamb.001",
       "GF D rear window | jamb.002",
       "GF D rear window | jamb.003",
+      "GF D rear window | meeting rail",
       "GF D rear window | rail",
       "GF D rear window | rail.001",
       "GF D rear window | rail.002",
       "GF D rear window | rail.003",
       "Garage door | carport glass sectional | frame",
       "Garage door | carport glass sectional | glass",
+      "Window F | powder room | exterior sill",
       "Window F | powder room | glass",
+      "Window F | powder room | head drip",
       "Window F | powder room | jamb",
       "Window F | powder room | jamb.001",
       "Window F | powder room | rail",

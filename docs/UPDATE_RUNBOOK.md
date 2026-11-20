@@ -96,8 +96,8 @@ python3 scripts/run_house_export.py
    - It deletes only mesh assets that no record names, no actor in any loaded house level uses, and no other asset references.
    - It refuses to run unless every house sub-level is loaded.
 5. Look-dev materials: `py "<repo>/scripts/unreal/lookdev_assign.py" --apply`, then `py "<repo>/scripts/unreal/lookdev_assign.py" --check`. The same pass
-   keeps the Nanite fallback on the two thin floor-tile sheets (groups 01 and 02, LOOKDEV.md "Floor tile rendering"):
-   after a group 01 or 02 reimport, `--check` must report `floor fallback 2/2 as expected`.
+   keeps the Nanite fallback on the two thin floor-tile sheets and the three concrete slabs (groups 01, 02 and 03, LOOKDEV.md
+   "Floor tile rendering"): after a reimport of any of them, `--check` must report `floor fallback 5/5 as expected`.
    - The check must say `passed`, with every slot but the 1 m scale cube's carrying an instance.
    - If `--apply` stops on other overrides, find out who set them before using `--force`.
    - A new Blender material has no instance yet: add it to `exports/material-map.json` and `unreal/lookdev/materials.json` (LOOKDEV.md), run `lookdev_build.py`, then apply again.

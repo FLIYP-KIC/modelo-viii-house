@@ -105,9 +105,14 @@
   {"id": "E1-087", "room": "Master bathroom (16)", "where": "master bath", "type": "wall_sconce_led", "lumens": 450},
   {"id": "E1-088", "room": "Master bathroom (16)", "where": "master bath, rear", "type": "flush_led_12in", "lumens": 1100},
   {"id": "E1-089", "room": "Master bedroom (12)", "where": "master bedroom", "type": "flush_led_12in", "lumens": 1100},
-  {"id": "E1-090", "room": "Master bathroom (16)", "where": "master bath, front", "type": "flush_led_12in", "lumens": 1100}
+  {"id": "E1-090", "room": "Master bathroom (16)", "where": "master bath, front", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-034", "room": "Porch (1)", "where": "porch, under the canopy", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-035", "room": "Carport (7)", "where": "carport, left", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-036", "room": "Carport (7)", "where": "carport, right", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-024", "room": "Exterior", "where": "rear, under the upper floor's overhang", "type": "flush_led_12in", "lumens": 1100},
+  {"id": "E1-037", "room": "Exterior", "where": "front, the carport's left pier above the meter", "type": "wall_sconce_led", "lumens": 450}
  ],
- "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12). S12 step 3 (D039, owner-approved list): the 18 fixtures of the S12 rooms, 13 ceiling lights at 1,100 lm (800 lm in the two walk-in closets and the storage closet, small rooms) and 5 wall sconces at 450 lm (a small sconce, about a 40 W bulb); the owner approved their look on the S12 room stills on 2026-11-16 (S12 step 4, D039). The exterior fixtures (E1-024, -034, -035, -036, -037) wait for S13.",
+ "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12). S12 step 3 (D039, owner-approved list): the 18 fixtures of the S12 rooms, 13 ceiling lights at 1,100 lm (800 lm in the two walk-in closets and the storage closet, small rooms) and 5 wall sconces at 450 lm (a small sconce, about a 40 W bulb); the owner approved their look on the S12 room stills on 2026-11-16 (S12 step 4, D039). S13 step 3 (D041, the owner's choice: match the inside): the five exterior fixtures, four ceiling lights at 1,100 lm (the porch, the carport's two, the rear overhang) and the pier's wall light at 450 lm, the same assumed types, off in `day`, on in `day-lights-on`; the owner approved them on 2026-11-18 (D042).",
  "looks": {
   "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": false,
           "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},

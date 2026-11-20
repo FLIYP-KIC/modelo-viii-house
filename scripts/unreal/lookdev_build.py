@@ -157,6 +157,8 @@ def instance_values(row, data, textures):
         if lacking:
             raise RuntimeError(f"{row['name']} switches on {lacking} but its texture set {texture_set} has no such map")
         scalars.setdefault("TextureScale_m", spec["covers_m"])
+        if "aspect" in spec:  # a photo that is not square: its V repeat over its U repeat (S13)
+            scalars.setdefault("TextureAspect", spec["aspect"])
         vectors["TextureMean"] = spec["linear_mean"]  # TextureContrast scales the photo around it
         if "target_colour" in row:
             vectors["BaseTint"] = [round(t / m, 4) for t, m in zip(row["target_colour"], spec["linear_mean"])]

@@ -20,9 +20,10 @@ left untouched for comparison. A reimport that adds or renames an object brings 
 
 Before applying it looks for overrides it did not set (another material than the import's or an instance's) and
 stops, listing them, unless --force is given: those would otherwise be replaced, and --remove would not restore them.
-The same apply/check/remove cycle manages a component-level Nanite fallback on the two thin floor-tile sheets
-(FLOOR_FALLBACKS): the group 01 ground floor finish (S11 floor comparison) and the group 02 upper floor finish (S12
-step 4: with Nanite on, the 16 m sheet drew over the 2 cm shower floors and their drains). Only the record's
+The same apply/check/remove cycle manages a component-level Nanite fallback (FLOOR_FALLBACKS) on the two thin
+floor-tile sheets, the group 01 ground floor finish (S11 floor comparison) and the group 02 upper floor finish (S12
+step 4: with Nanite on, the 16 m sheet drew over the 2 cm shower floors and their drains), and on the three concrete
+slabs (S13 step 4: with Nanite on, a slit showed along every facade where a slab meets the walls). Only the record's
 objects are touched; the 1 m scale cube (SCALE_REF_1m_cube, the engine's grid material) is left as the only
 expected slot without an instance. Applying and removing save only the sub-levels they changed, without a
 revision-control checkout (IMPORT-001), plus any look-dev instance left unsaved because Unreal switched on its
@@ -45,6 +46,13 @@ FLOOR_FALLBACKS = (
      "mesh": "/Game/House/Architecture/01_GF_Shell/Ground_floor_finish.Ground_floor_finish"},
     {"group": "02", "object": "Upper floor finish", "level": "/Game/House/Maps/L_House_02_UF_Shell",
      "mesh": "/Game/House/Architecture/02_UF_Shell/Upper_floor_finish.Upper_floor_finish"},
+    # S13 step 4: with Nanite on, the 16 m slabs' edges drew about 2 cm short of the walls, a slit along every facade
+    {"group": "01", "object": "Ground slab | footprint A-1", "level": "/Game/House/Maps/L_House_01_GF_Shell",
+     "mesh": "/Game/House/Architecture/01_GF_Shell/Ground_slab___footprint_A-1.Ground_slab___footprint_A-1"},
+    {"group": "02", "object": "Upper floor slab | 6 in", "level": "/Game/House/Maps/L_House_02_UF_Shell",
+     "mesh": "/Game/House/Architecture/02_UF_Shell/Upper_floor_slab___6_in.Upper_floor_slab___6_in"},
+    {"group": "03", "object": "Roof slab | 5 in nominal", "level": "/Game/House/Maps/L_House_03_Roof",
+     "mesh": "/Game/House/Architecture/03_Roof/Roof_slab___5_in_nominal.Roof_slab___5_in_nominal"},
 )
 EXPECTED_WITHOUT_INSTANCE = {"SCALE_REF_1m_cube"}
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
