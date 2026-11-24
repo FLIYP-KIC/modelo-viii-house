@@ -441,3 +441,17 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Approved:** on six exterior stills, the five outdoor lights switched on and the review checklist, the owner answered "Approve the looks": `MI_Concrete_Polished`, `MI_Concrete_Exposed`, `MI_FacadeTile_Proposed`, `MI_Roof_Waterproofing`, `MI_Glass_Tinted_GarageDoor`, `MI_Aluminium_Black_GarageDoor` and the five outdoor lights are `approved`. Approval is of the look, not of a product: RFI-007, RFI-008, RFI-014 and RFI-003 stay open.
 - **Accepted limits (D041):** the carport floor's faint 1.1 m repeat and garage glass lighter than T-1.
 - **Why:** the slit was a rendering fault on geometry that is correct, so the fix belongs in Unreal's settings, not in the model. S13's exit criterion is an exterior with no unlabelled provisional elements.
+
+## D043 — the S14 lighting list (owner: "Approve the list", 2026-11-24; F-60)
+
+- **Trigger:** S14 step 1, the lighting survey ([session](sessions/2026-11-24-claude-s14-survey.md)), proposed an eight-item list for step 2.
+- **Answer:** the owner approved it as proposed:
+  1. **F-60:** closets 8 and 9's frame heads reach the roof slab's underside, as F-39 did for the doors (`fix_door_heads`), with UF-100 and UF-101 in the room audit; group 07 reimported.
+  2. **Three new looks** in `lighting.json` on the same date (15 February): `morning` (9:00 am, lights off), `golden-hour` (5:30 pm, lights on) and `twilight` (6:45 pm, every light on) (LOOK-002); each exposure picked by the owner from a bracket.
+  3. **An inside and an outside exposure** for each look (day: EV 11 inside, EV 14 outside), with a short blend at the openings.
+  4. **White balance and tone curve** stay Unreal's defaults (6500 K, the filmic curve), written down in LIGHTING.md; the doubled `ExtendDefaultLuminanceRange` line in DefaultEngine.ini goes.
+  5. **A light-leak pass** in pictures, any leak fixed in Blender.
+  6. **Speed and memory** with all 29 lights on; Lumen settings change only with before/after numbers.
+  7. **Source rows** in LIGHTING.md for every light, the sun and the sky; stills labelled "orientation assumed".
+  8. **Stills per key time** for the owner's lighting review (plan S14's gate).
+- **Why:** plan S14's tasks; the drawings (A-6) set the closet fronts' height; the times of day follow listing-photo practice (LIGHTING.md, LOOK-002). The orientation and the fixture types stay assumptions (D029, RFI-007).

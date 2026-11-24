@@ -466,20 +466,26 @@ def fix_laundry_door():
 # --- F-39: every door's rough opening is 8'-0" high, up to the slab (A-6 doors schedule); the doors are 7'-10" (door 4:
 # 8'-0"), and the 2" over them is the frame's head. v2's heads stop at the doors, which left a 5 cm slit through the
 # wall above 15 of the 16: each head now reaches the slab's underside. Runs late: it only fills.
+# --- F-60 (S14 step 1, D043): A-6 schedules the glass closet fronts 8 and 9 the same way (8'-0" rough openings, 7'-10"
+# doors), but their objects are named "Closet 8 | ..." and "Closet 9 | ...", so the F-39 pass missed them.
+DOOR_HEAD_PREFIXES = {"Door ": "F-39", "Interior door | ": "F-39", "Closet 8 | ": "F-60", "Closet 9 | ": "F-60"}
+
+
 def fix_door_heads():
     ceilings = sorted(world_bounds(obj(name))[0].z for name in SLABS)
-    heads = [o for o in scene.objects if o.name.startswith(("Door ", "Interior door | ")) and o.name.endswith(" | rail.001")]
+    heads = [(o, finding) for o in scene.objects for prefix, finding in DOOR_HEAD_PREFIXES.items()
+             if o.name.startswith(prefix) and o.name.endswith(" | rail.001")]
     raised = 0
-    for head in heads:
+    for head, finding in heads:
         top = world_bounds(head)[1].z
         ceiling = next((z for z in ceilings if z > top - DOOR_FIT), None)
         if ceiling is None or ceiling - top > 0.06:
             raise RuntimeError(f"{head.name}: no slab within 6 cm above its top at {top:.4f} m")
         if ceiling - top > DOOR_FIT:
-            set_face("F-39", head.name, "z", "max", ceiling)
+            set_face(finding, head.name, "z", "max", ceiling)
             raised += 1
-    if (len(heads), raised) != (16, 15):
-        raise RuntimeError(f"expected 16 door heads with 15 short of the slab, found {len(heads)} and {raised}")
+    if (len(heads), raised) != (18, 17):
+        raise RuntimeError(f"expected 18 door heads with 17 short of the slab, found {len(heads)} and {raised}")
 
 
 # --- F-14 master bedroom / walk-in closet partition 3" back (A-1 vectors y 4.698-4.850 m)

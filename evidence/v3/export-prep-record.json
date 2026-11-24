@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-17T16:58:15+00:00",
+  "built_at_utc": "2026-11-24T15:02:02+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
@@ -50,6 +50,6 @@
     "Laundry utility sink v2 | tap",
     "Kitchen sink v2 | faucet"
   ],
-  "input_sha256": "581de5c17a38a826086a64ceb7d51319cbe3c2963cb3fbffd0a93ea50f2a9dca",
-  "output_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32"
+  "input_sha256": "438a6d8d8196d851392caf7ff15e9e18cb721fc2557c82298553dce144fa1c6e",
+  "output_sha256": "3dcb5b16f7145786643651c99ba376d9600ba79ab66af3e9a2c47556e9d0796a"
 }
