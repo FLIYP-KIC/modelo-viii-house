@@ -1893,6 +1893,26 @@
       "sha256": "aba87b078cf2e962359a5c51db73834e9403e7ccb09fc5fc0c121ed967f78d1f"
     },
     {
+      "path": "evidence/v3/s14-survey/A6-doors-schedule.png",
+      "bytes": 131820,
+      "sha256": "fc1ae3d20759412bff3c2c555a7ce5bc77cdc125ce21e884c6539905bfd326e0"
+    },
+    {
+      "path": "evidence/v3/s14-survey/lighting-survey.json",
+      "bytes": 5024,
+      "sha256": "3269e1c6d884208a07723886d5c4cbbcab1ef2215e0dbea945f5280854c2b7ec"
+    },
+    {
+      "path": "evidence/v3/s14-survey-audit.json",
+      "bytes": 1714,
+      "sha256": "01f14ee71c5ef2bc44113220f4ba12469f49c1adabf49651124613ddfa693559"
+    },
+    {
+      "path": "evidence/v3/s14-survey-checks.json",
+      "bytes": 1913,
+      "sha256": "e5fce575d999fa16b4d635061612eb4e748d8e6b2b2384174f6456cf9c28776c"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-24T14:57:00+00:00",
+  "blender_version": "5.2.3 LTS",
+  "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
+  "spec": "evidence/v3/s14-survey-checks.json",
+  "tolerance_m": 0.01,
+  "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",
+  "results": [
+    {
+      "id": "UF-100",
+      "area": "Bedroom 1 (9)",
+      "what": "bedroom 1 closet front's (door 8) frame head at the slab's underside (8'-6\" + 8'-0\")",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "16'-6\"",
+      "note": "F-60 (S14 step 1): the head stops 5.1 cm under the roof slab, an open slit across the 3.05 m front; F-39's fix_door_heads only raised objects named 'Door ...' and 'Interior door | ...'",
+      "expected_m": 5.0292,
+      "actual_m": 4.9784,
+      "actual_ft_in": "16'-4\"",
+      "delta_cm": -5.1,
+      "status": "wrong"
+    },
+    {
+      "id": "UF-101",
+      "area": "Hall (18)",
+      "what": "linen closet front's (door 9) frame head at the slab's underside (8'-6\" + 8'-0\")",
+      "sheet": "A-6",
+      "pdf_page": 7,
+      "expected": "16'-6\"",
+      "note": "F-60 (S14 step 1): as UF-100, across the 1.73 m front",
+      "expected_m": 5.0292,
+      "actual_m": 4.9784,
+      "actual_ft_in": "16'-4\"",
+      "delta_cm": -5.1,
+      "status": "wrong"
+    }
+  ],
+  "summary": {
+    "wrong": 2
+  },
+  "not_checked": [
+    "Light leaks that only show in Unreal (Nanite slits at long thin meshes, as in S12 and S13): the step 3 leak pass looks for them in pictures"
+  ],
+  "status": "ran"
+}

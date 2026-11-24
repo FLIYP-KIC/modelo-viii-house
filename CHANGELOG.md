@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-24 — S14 step 1: the lighting survey (read-only)
+
+- Morning check: PR #23 (S13) was merged on 2026-11-19 and CI on `main` passed; Unreal is unchanged since its last backup; the handoff notes now say so.
+- S14, lighting design, has started. All 29 E-1 lights already have their Unreal light; the sun is real for the neighbourhood (orientation assumed); one time of day and one exposure exist.
+- One finding, F-60: the glass fronts of bedroom 1's closet and the linen closet stop 5.1 cm under the ceiling slab with nothing above them, an open slit; A-6 gives them 8'-0" rough openings like every door. Two proposed checks (UF-100, UF-101) run on v3.1: 2 wrong, as expected before a fix ([session](docs/sessions/2026-11-24-claude-s14-survey.md)).
+- Next: the owner approves the step 2 list (F-60, three new times of day, inside and outside exposure, a light-leak pass, speed, stills).
+
 ## 2026-11-18 — S13 done: the exterior stills and the owner's approval (D042)
 
 - A thin dark line along the walls proved to be a 2 cm slit that Nanite drew at the long slabs' edges. The three concrete slabs now draw their fallback mesh, as the two floor sheets do (`floor fallback 5/5`); no geometry changed, and the ceilings are unchanged.

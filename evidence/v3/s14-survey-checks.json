@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "status": "proposed in S14 step 1 (2026-11-24) and run on the unchanged v3.1 (s14-survey-audit.json); not in room-expectations.json until the owner approves the step 2 list",
+ "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
+ "model_scene": "Modelo VIII - Architectural Model",
+ "tolerance_m": 0.01,
+ "conventions": "As evidence/v3/room-expectations.json: model metres, +X left to right on A-1, +Y front (carport) to rear, +Z up; faces are object bounds. The expected value follows F-39's rule (UF-79...UF-89): a frame's head reaches the slab's underside, 8'-0\" above the upper floor (16'-6\"). A-6's doors schedule (crop: evidence/v3/s14-survey/A6-doors-schedule.png) gives doors 8 (10'-0\") and 9 (5'-9\") the same 8'-0\" rough opening as every door, with 7'-10\" doors.",
+ "not_checked": [
+  "Light leaks that only show in Unreal (Nanite slits at long thin meshes, as in S12 and S13): the step 3 leak pass looks for them in pictures"
+ ],
+ "checks": [
+  {
+   "id": "UF-100",
+   "area": "Bedroom 1 (9)",
+   "what": "bedroom 1 closet front's (door 8) frame head at the slab's underside (8'-6\" + 8'-0\")",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Closet 8 | bedroom 1 | rail.001",
+    "side": "max"
+   },
+   "note": "F-60 (S14 step 1): the head stops 5.1 cm under the roof slab, an open slit across the 3.05 m front; F-39's fix_door_heads only raised objects named 'Door ...' and 'Interior door | ...'"
+  },
+  {
+   "id": "UF-101",
+   "area": "Hall (18)",
+   "what": "linen closet front's (door 9) frame head at the slab's underside (8'-6\" + 8'-0\")",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Closet 9 | linen | rail.001",
+    "side": "max"
+   },
+   "note": "F-60 (S14 step 1): as UF-100, across the 1.73 m front"
+  }
+ ]
+}
