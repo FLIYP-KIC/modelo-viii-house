@@ -105,6 +105,19 @@
    {"id": "carport-lights", "name": "S13 step 4: the carport's two ceiling lights E1-035 and E1-036, on", "location": [450, -60, 120], "rotation": [23, -90, 0]},
    {"id": "rear-light", "name": "S13 step 4: the rear overhang's ceiling light E1-024, on", "location": [554, -1850, 140], "rotation": [19, 90, 0]},
    {"id": "pier-light", "name": "S13 step 4: the wall light E1-037 on the carport's front pier, on", "location": [-130, 30, 150], "rotation": [12, -31, 0]}
+  ],
+  "s14": [
+   {"id": "kitchen-wide", "name": "S14: kitchen, wide from the family room (inside exposure; as s11)", "location": [560, -1420, 160], "rotation": [-12, 90, 0]},
+   {"id": "living-to-dining", "name": "S14: living room toward the dining and family rooms (inside; as s11)", "location": [150, -690, 160], "rotation": [-5, -75, 0]},
+   {"id": "master-bedroom", "name": "S14: the master bedroom from its front corner (inside; as s12)", "location": [720, -100, 420], "rotation": [-12, -133, 0]},
+   {"id": "bedroom1", "name": "S14: bedroom 1 toward its door and the glass closet doors (inside; as s12)", "location": [720, -1550, 420], "rotation": [-12, 131, 0]},
+   {"id": "closet8-head", "name": "S14 F-60: the top of bedroom 1's glass closet front (door 8) at the ceiling", "location": [600, -1420, 430], "rotation": [24, 90, 0]},
+   {"id": "linen-head", "name": "S14 F-60: the top of the linen closet's glass front (door 9) at the ceiling, from the hall", "location": [380, -1100, 430], "rotation": [28, 180, 0]},
+   {"id": "front", "name": "S14: the front from the street (outside exposure; as s13)", "location": [384, 900, 250], "rotation": [5, -90, 0]},
+   {"id": "front-three-quarter", "name": "S14: the front and the right side (outside; as s13)", "location": [1300, 800, 250], "rotation": [3, -129, 0]},
+   {"id": "left", "name": "S14: the left side and the porch (outside; as s13)", "location": [-850, -800, 250], "rotation": [5, 0, 0]},
+   {"id": "door-1-porch", "name": "S14: door 1 from the porch (outside exposure; as s13)", "location": [70, -320, 130], "rotation": [0, -90, 0]},
+   {"id": "carport-floor", "name": "S14: the carport from inside the closed garage door (outside exposure; as s13)", "location": [200, -80, 160], "rotation": [-20, -47, 0]}
   ]
  }
 }

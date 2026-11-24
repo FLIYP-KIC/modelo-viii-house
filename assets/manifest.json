@@ -1618,6 +1618,26 @@
       "sha256": "4a14973dcf67ac3aba4771dfd6e35ab2e660b68778ba6a071961947997e22c56"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step2/lighting-place-day.json",
+      "bytes": 218570,
+      "sha256": "a3366b69cd0cd4e03a067aa356ca657b089763259ae6c08cfa49450be6f07adb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step2/s11-views-s14-day.json",
+      "bytes": 2591,
+      "sha256": "5b6aff965a9372134cac088a27c08141cd661a02d2f40924e86182bb32084af0"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step2/s14-day-inside-sheet.jpg",
+      "bytes": 137931,
+      "sha256": "f104abcd58ecb011eeafa0424a2c88bc5b958e0ddf93059e22a70e2a99f1c9ac"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step2/s14-day-outside-sheet.jpg",
+      "bytes": 138443,
+      "sha256": "8eb0dca9eaac4720c36dd7d22d0c3d436e3881bf027e8e735fbd14938f3318d4"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step2/verify-after.json",
       "bytes": 384031,
       "sha256": "18121695c127d704db45daf7f1a0669c9d81889929b0cf9b0e030ba6eea866c7"
@@ -2379,8 +2399,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 12839,
-      "sha256": "c49bb156348053998f79db82b35a16421683a44c0bf1d85ffbfb4d784e5e8bce"
+      "bytes": 14615,
+      "sha256": "573c280c0c83d775a1fa9fe6d9b5da2277245f66f43afd2ee1f7a5ac9ddac552"
     },
     {
       "path": "unreal/staging/staging.json",
