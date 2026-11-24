@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "unreal/lighting/lighting.json").read_text(encoding="utf-8"))
 RECORD = json.loads((ROOT / DATA["export_record"]).read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
+RECORD_GROUP_01 = json.loads((ROOT / "exports/house-v3.1/01-gf-shell/export-record.json").read_text(encoding="utf-8"))
 # Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3.
 TEMPLATE_SWITCHES = {"DirectionalLight": "affects_world", "SkyLight": "affects_world", "ExponentialHeightFog": "visible"}
 ASSET_NAME = re.compile(r"^[A-Za-z0-9_]+$")
@@ -77,12 +78,17 @@ class SunTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             lm.solar_position(18.0, -66.0, datetime(2026, 2, 15, 15, 30))
 
-    def test_every_look_is_in_daylight_at_the_site(self):
+    def test_every_look_is_in_daylight_or_civil_twilight_at_the_site(self):
         for name, look in DATA["looks"].items():
             when = lm.parse_time(look["time_local"])
             self.assertIsNotNone(when.tzinfo, name)
             self.assertEqual(when.utcoffset(), timedelta(hours=-4), f"{name}: Puerto Rico keeps AST, UTC-4, all year")
-            self.assertGreater(lm.solar_position(DATA["site"]["latitude_deg"], DATA["site"]["longitude_deg"], when)[1], 5, name)
+            elevation = lm.solar_position(DATA["site"]["latitude_deg"], DATA["site"]["longitude_deg"], when)[1]
+            if look.get("twilight"):  # S14 (D043): after sunset, while the sky is still lit (civil twilight, to -6 degrees)
+                self.assertTrue(-6 < elevation < 0, f"{name}: {elevation:.1f} degrees")
+                self.assertTrue(look["fixtures_on"], f"{name}: a twilight look has every light on")
+            else:
+                self.assertGreater(elevation, 5, name)
 
 
 class DirectionTests(unittest.TestCase):
@@ -247,6 +253,60 @@ class FixtureTests(unittest.TestCase):
     def test_unknown_look_is_refused(self):
         with self.assertRaises(ValueError):
             lm.look_plan(DATA, RECORD, "no-such-look")
+
+
+OUTDOOR = {"E1-024", "E1-034", "E1-035", "E1-036", "E1-037"}  # rear overhang, porch, carport, carport pier (S13, D041)
+
+
+def inside_boxes_holding(point_m):
+    return [b["name"] for b in DATA["exposure"]["inside"] if all(b["min_m"][i] <= point_m[i] <= b["max_m"][i] for i in range(3))]
+
+
+class ExposureAreaTests(unittest.TestCase):
+    """S14 (D043): an outside exposure (the unbound volume) and an inside one (a bound volume per box)."""
+
+    def test_every_look_has_both_exposures(self):
+        for name, look in DATA["looks"].items():
+            self.assertTrue(3 <= look["ev100_outside"] <= 16, name)
+            self.assertGreaterEqual(look["ev100_outside"], look["ev100"], f"{name}: outside is the brighter scene")
+            plan = lm.look_plan(DATA, RECORD, name)
+            self.assertEqual(plan["exposure_bias_outside"], -look["ev100_outside"])
+            self.assertEqual(len(plan["inside_volumes"]), len(DATA["exposure"]["inside"]))
+
+    def test_boxes_lie_within_the_house_and_blend_a_little(self):
+        slab = next(o for o in RECORD_GROUP_01["objects"] if o["name"] == "Ground slab | footprint A-1")["bounds_m"]
+        for box in DATA["exposure"]["inside"]:
+            for axis in (0, 1):
+                self.assertGreaterEqual(box["min_m"][axis], slab[0][axis] - 0.16, box["name"])
+                self.assertLessEqual(box["max_m"][axis], slab[1][axis] + 1e-3, box["name"])
+        self.assertTrue(0 < DATA["exposure"]["inside_blend_radius_cm"] <= 100)
+
+    def test_indoor_lights_are_inside_and_outdoor_lights_outside(self):
+        # A point 30 cm under each E-1 housing stands in the room it lights: the boxes must follow the walls.
+        for fixture in DATA["fixtures"]:
+            _, ((x0, y0, z0), (x1, y1, _)) = lm.housing_bounds(RECORD, fixture["id"])
+            holding = inside_boxes_holding(((x0 + x1) / 2, (y0 + y1) / 2, z0 - 0.3))
+            if fixture["id"] in OUTDOOR:
+                self.assertEqual(holding, [], fixture["id"])
+            else:
+                self.assertTrue(holding, f"{fixture['id']} ({fixture['room']}) is in no inside box")
+
+    def test_unreal_boxes_negate_y(self):
+        for box, plan in zip(DATA["exposure"]["inside"], lm.inside_volume_plan(DATA)):
+            self.assertAlmostEqual(plan["centre_cm"][1], -(box["min_m"][1] + box["max_m"][1]) * 50, places=2)
+            self.assertTrue(all(h > 0 for h in plan["half_size_cm"]), box["name"])
+
+    def test_a_sun_below_the_horizon_lights_no_surface(self):
+        for name, look in DATA["looks"].items():
+            plan = lm.look_plan(DATA, RECORD, name)
+            self.assertEqual(plan["sun_surface_scale"], 0.0 if plan["sun_elevation_deg"] <= 0 else 1.0, name)
+            self.assertEqual(plan["twilight"], bool(look.get("twilight")), name)
+        self.assertEqual(lm.look_plan(DATA, RECORD, "twilight")["sun_surface_scale"], 0.0)
+
+    def test_inverted_box_is_refused(self):
+        bad = {"exposure": {"inside": [{"name": "x", "min_m": [1, 0, 0], "max_m": [0, 1, 1]}]}}
+        with self.assertRaises(ValueError):
+            lm.inside_volume_plan(bad)
 
 
 if __name__ == "__main__":

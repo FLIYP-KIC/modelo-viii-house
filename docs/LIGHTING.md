@@ -143,6 +143,22 @@ outdoor five on 2026-11-18 (D042).
 | E1-089 | Master bedroom (12) | master bedroom | 12-inch LED flush mount | 1,100 | 3000 K |
 | E1-090 | Master bathroom (16) | master bath, front | 12-inch LED flush mount | 1,100 | 3000 K |
 
+## The outdoor fixtures, the sun and the sky (source rows, S14)
+
+Plan S14 asks for a source for every light. The outdoor five were added in S13 step 3 (D041) and approved in D042.
+
+| Light | Where | Assumed fixture | Output | Colour | Source |
+| --- | --- | --- | --- | --- | --- |
+| E1-034 | porch ceiling | 12-inch LED flush mount | 1,100 lm | 3000 K | position per E-1; fixture assumed (RFI-007) |
+| E1-035 | carport ceiling, left | same | 1,100 lm | 3000 K | same |
+| E1-036 | carport ceiling, right | same | 1,100 lm | 3000 K | same |
+| E1-024 | under the upper floor's rear overhang | same | 1,100 lm | 3000 K | same |
+| E1-037 | the carport's front pier | LED wall sconce, shining down | 450 lm | 3000 K | same |
+| Sun | the site (D029), the look's date and time | directional light, atmosphere sun | 128,000 lux outside the atmosphere | from the sky atmosphere | NOAA solar position; orientation assumed (D029, SITE-001) |
+| Sky | the template's sky atmosphere and clouds | sky light, real-time capture | intensity 1 | from the sky | Unreal's sky atmosphere; no HDRI |
+
+Every still says **orientation assumed**: the lot is not known, so the sun's direction on the house is illustrative.
+
 ## Looks
 
 A look is a time, an exposure and whether the fixtures are on (`looks` in the JSON). The sun carries the placed look's
@@ -150,8 +166,24 @@ name as a tag, so `--check` knows what to compare with.
 
 | Look | Time | Sun | EV100 | Fixtures |
 | --- | --- | --- | --- | --- |
-| `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 | off |
-| `day-lights-on` | the same | the same | 11 | on |
+| `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 (outside 14) | off |
+| `day-lights-on` | the same | the same | 11 (outside 14) | on |
+| `morning` (S14, proposed) | 15 Feb 2026, 9:00 am | 116° (east-south-east), 28° up | 11 (outside 14), first estimates | off |
+| `golden-hour` (S14, proposed) | 15 Feb 2026, 5:30 pm | 252° (west-south-west), 12° up | 10 (outside 12.5), first estimates | on |
+| `twilight` (S14, proposed) | 15 Feb 2026, 6:45 pm | 5° below the horizon (sunset 6:24 pm) | 6 (outside 7), first estimates | on |
+
+**Inside and outside exposure (S14, D043).** A look has two exposures: `ev100` inside and `ev100_outside` outside.
+The unbound volume carries the outside one; one bound box per row of `exposure.inside` (the ground floor in three
+boxes, the upper floor in two, to the walls' outer faces) carries the inside one at a higher priority, and a camera
+within 50 cm of a box blends between them. So an exterior picture no longer needs `--exposure-offsets -3`, and a walk
+out of the front door re-exposes as a photographer would. The carport, the porch, the porch's low roof and the rear
+overhang count as outside. `test_lighting.py` checks that every indoor E-1 light stands in a box and every outdoor one
+in none. The three new looks' exposures are first estimates until the owner picks each from a bracket.
+
+**White balance and tone curve (S14, D043).** Both stay at Unreal's defaults, set once for the whole project by not
+overriding them: white balance 6500 K (daylight), so the 3000 K lamps look warm beside the windows, as in a photograph
+taken in daylight; the filmic tone curve, with the local-exposure contrast at 0.8 (DefaultEngine.ini). No post-process
+volume here overrides either.
 
 **Listing-photo practice** (web research for the owner, 2026-11-11, practitioner and vendor sources; LOOK-002):
 interiors are usually photographed in bright, soft daylight (mid-morning to mid-afternoon or an overcast day) with

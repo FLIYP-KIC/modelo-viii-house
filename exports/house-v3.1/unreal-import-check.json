@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-18T16:17:41+00:00",
+ "checked_at_utc": "2026-11-24T15:18:07+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -187,7 +187,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "f34348f24f2f17329e893a155caf4ad3169cbbef408a4b307edf8561563b25e3"
+   "fbx_sha256": "541a1d44822b707aca52db6a5c7c7ccfa3c5f5875efa9ccfab7891a9c146e32a"
   },
   {
    "id": "02",
@@ -201,7 +201,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "57412738d4971161c3528c17dfe7d4b8d6f09c9c1fe962924429b5d54121c379"
+   "fbx_sha256": "d2282f5ba0489a8d504a261367180ef5957d15bb65d8b0afa73b3a5f21c24447"
   },
   {
    "id": "03",
@@ -215,7 +215,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "fb8fb51f3f84947f15575eb82c54611f49eb86fb21cdf2e360c7f13ada01bf23"
+   "fbx_sha256": "a05f591d8087f0a9e4728e472545cbcc8125aaa37166c1e805c5577a577fcf1d"
   },
   {
    "id": "04",
@@ -229,7 +229,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "8b6abf384b29fbe1b65a4836b1af338477c6fc67c2d13f8f8ef973ce40e20f42"
+   "fbx_sha256": "d7f92c2a8638c2bccc492d87ada36d89bd6a2db190b482c6da6d0806b4b0293d"
   },
   {
    "id": "05",
@@ -243,7 +243,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "feee3be0554e63cd160c0e3c44dda3a9d14a4a964e538aba09af95fde3fa5b3c"
+   "fbx_sha256": "e135a5a7afa40da317b47ed00b846496014678f7e615d4f5a008d1b5095dc1bb"
   },
   {
    "id": "06",
@@ -257,7 +257,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "b35dc73edfbabb93e7f5a2a13ec6a833bbba11a155ffd009cb4e978299547f7d"
+   "fbx_sha256": "e2ac4715da9eb39703f64a01baf07201a3c858d9c33ff29e2956e9ed7661c309"
   },
   {
    "id": "07",
@@ -271,7 +271,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "66083cceff4adc6a8e7f1dbb65086deef065b220b039b93af3a0d172298785f3"
+   "fbx_sha256": "edf0e46859cfa197d30aa84e72a969880527e37e51d1702178f21ddfa71881f7"
   },
   {
    "id": "08",
@@ -285,7 +285,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "5b0797047d0582503ebe28af2647645e55f41feb0a464ad11393ca784f58bea3"
+   "fbx_sha256": "075482f228276da915927f39b0bd4079e6287a1acba5e54db00e4107cef6eb24"
   },
   {
    "id": "09",
@@ -299,7 +299,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "e8ee916f4ef092873952cf2ee02762e40bd5668dbb538c4edb17f402863c8fed"
+   "fbx_sha256": "973e34f40472b22ccff3499e0ec28b116e1abfe12f05feaa4d61b8167ae14562"
   },
   {
    "id": "10",
@@ -313,7 +313,7 @@
    "max_drift_cm": 0.0,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "71c71a881bdbbd4e693dbfb9de3dc5b6da259d1c5490619e01098beaaea504af"
+   "fbx_sha256": "a528b01573eec521376b9e723ff2a24bcc43301d5171e18da8c2d81e73f6083d"
   },
   {
    "id": "12",
@@ -327,7 +327,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "8dbb6ed649f0d783a1a37d8040d200928a5f2a5ea726da6c030a1dfe1bd891f5"
+   "fbx_sha256": "fd646a0139178d3f5f94d00b44a4572c5b6a370cab6cce43788add48a652731a"
   },
   {
    "id": "13",
@@ -341,7 +341,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "262753ac4831335669dd1748928a45181caf8883a23ea26c3eea02b237fce18c"
+   "fbx_sha256": "db7fe73dc441e57c2461f5a95e0c27f903879293c6fbf222c860f44c449f14d7"
   },
   {
    "id": "14",
@@ -355,7 +355,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "2e209fc3c007afc726936a020324b3977c8efb701a6fe4de420ece3c3f563eef"
+   "fbx_sha256": "7802f1f701ecb5fccafa5ca3d43d83d3907527743e2370fda65cb1f780e36e4e"
   },
   {
    "id": "15",
@@ -369,7 +369,7 @@
    "max_drift_cm": 0.0001,
    "in_wrong_level": [],
    "wrong_mesh_asset": {},
-   "fbx_sha256": "720e5e97ce13ed6b07ecff8283bddf3b163aba8f42a7b495a83d6b3d69e52200"
+   "fbx_sha256": "ad2f7a6510781acffe2644be08143765aabfb1c4d954c22aa16dc37653e3cb7e"
   }
  ],
  "objects": {
@@ -7657,7 +7657,7 @@
      [
       751.84,
       -1255.268,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0001
@@ -7873,7 +7873,7 @@
      [
       256.134,
       -1016.0,
-      497.84
+      502.92
      ]
     ],
     "drift_cm": 0.0

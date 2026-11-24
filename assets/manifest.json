@@ -1618,6 +1618,16 @@
       "sha256": "4a14973dcf67ac3aba4771dfd6e35ab2e660b68778ba6a071961947997e22c56"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step2/verify-after.json",
+      "bytes": 384031,
+      "sha256": "18121695c127d704db45daf7f1a0669c9d81889929b0cf9b0e030ba6eea866c7"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step2/verify-before.json",
+      "bytes": 384026,
+      "sha256": "f2465133fadf9d6bc8bb63fc7e53d42ed0c410978482c5d7c5c7d26f5f43f7df"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -2170,7 +2180,7 @@
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
       "bytes": 384031,
-      "sha256": "6cca598d49130e2e25766bdb39e355c065d72f8ca463282d677f3851a509f1dc"
+      "sha256": "18121695c127d704db45daf7f1a0669c9d81889929b0cf9b0e030ba6eea866c7"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -2324,8 +2334,8 @@
     },
     {
       "path": "unreal/ModelVIII/Config/DefaultEngine.ini",
-      "bytes": 3015,
-      "sha256": "e49467eadf64990b43dbdd5d37f1eb3456463b6e521c8cf84020465f23005fb9"
+      "bytes": 2952,
+      "sha256": "935fd76632a2c306fcb22ce8c8b1ac68d20ccbec0b112d344082bd55fa6d06ae"
     },
     {
       "path": "unreal/ModelVIII/Config/DefaultGame.ini",
@@ -2359,8 +2369,8 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 10416,
-      "sha256": "59547442ff01b3e0ca228c460bf14f006331e30454d53329883b3e5197fc5f18"
+      "bytes": 13465,
+      "sha256": "d27430a7d899000060cee2ca2b3ad81ec2199d6241e4dcc47886d60754e1d031"
     },
     {
       "path": "unreal/lookdev/materials.json",

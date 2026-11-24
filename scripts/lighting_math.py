@@ -165,6 +165,19 @@ def diffuser_instance_name(data, fixture):
     return f"{data['diffuser']['instance_prefix']}{kind['asset_key']}_{int(round(fixture['lumens']))}lm"
 
 
+def inside_volume_plan(data):
+    """Each inside exposure box (house metres, +Y to the rear) as an Unreal centre and half size in cm (Y negated)."""
+    plans = []
+    for box in data["exposure"]["inside"]:
+        (x0, y0, z0), (x1, y1, z1) = box["min_m"], box["max_m"]
+        if not (x0 < x1 and y0 < y1 and z0 < z1):
+            raise ValueError(f"inside exposure box {box['name']!r}: min_m must be below max_m on every axis")
+        plans.append({"name": box["name"],
+                      "centre_cm": [round((x0 + x1) * 50.0, 3), round(-(y0 + y1) * 50.0, 3), round((z0 + z1) * 50.0, 3)],
+                      "half_size_cm": [round((x1 - x0) * 50.0, 3), round((y1 - y0) * 50.0, 3), round((z1 - z0) * 50.0, 3)]})
+    return plans
+
+
 def look_plan(data, record, name=None):
     """Everything the Unreal script sets for one look, worked out without Unreal."""
     name = name or data["default_look"]
@@ -178,6 +191,12 @@ def look_plan(data, record, name=None):
     return {
         "look": name, "time_local": look["time_local"], "sun_azimuth_deg": round(azimuth, 3),
         "sun_elevation_deg": round(elevation, 3), "sun_rotation": {"pitch": round(pitch, 4), "yaw": round(yaw, 4)},
+        # Below the horizon the sun still lights the sky atmosphere (twilight), but Unreal's ground-level transmittance
+        # ignores the planet (SkyAtmosphereCommonData.cpp, TransmittanceMinLightElevationAngle -90), so it would light
+        # the house from below: its diffuse and specular scales go to 0 (S14, D043).
+        "sun_surface_scale": 1.0 if elevation > 0 else 0.0, "twilight": bool(look.get("twilight")),
         "ev100": float(look["ev100"]), "exposure_bias": exposure_bias(look["ev100"]),
+        "ev100_outside": float(look["ev100_outside"]), "exposure_bias_outside": exposure_bias(look["ev100_outside"]),
+        "inside_volumes": inside_volume_plan(data),
         "fixtures_on": bool(look["fixtures_on"]), "fixtures": fixture_plan(data, record, look["fixtures_on"]),
     }
