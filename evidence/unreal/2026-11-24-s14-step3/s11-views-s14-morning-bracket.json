@@ -1,0 +1,260 @@
+{
+ "started_at_utc": "2026-11-25T02:33:57+00:00",
+ "spots_set": "s14",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261125T023357Z",
+ "exposure_offsets": [
+  1.0,
+  0.0,
+  -1.0
+ ],
+ "exposure_offset_before": 0.0,
+ "exposure_offset_after": 0.0,
+ "finished_at_utc": "2026-11-25T02:35:58+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S14: kitchen, wide from the family room (inside exposure; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/kitchen-wide-lit-exp+1.png",
+   "bytes": 2669710,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: kitchen, wide from the family room (inside exposure; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/kitchen-wide-lit-exp0.png",
+   "bytes": 2804309,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: kitchen, wide from the family room (inside exposure; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/kitchen-wide-lit-exp-1.png",
+   "bytes": 2793011,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: living room toward the dining and family rooms (inside; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/living-to-dining-lit-exp+1.png",
+   "bytes": 2144347,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: living room toward the dining and family rooms (inside; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/living-to-dining-lit-exp0.png",
+   "bytes": 2401996,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: living room toward the dining and family rooms (inside; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/living-to-dining-lit-exp-1.png",
+   "bytes": 2555549,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: the master bedroom from its front corner (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/master-bedroom-lit-exp+1.png",
+   "bytes": 1851993,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: the master bedroom from its front corner (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/master-bedroom-lit-exp0.png",
+   "bytes": 2158401,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: the master bedroom from its front corner (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/master-bedroom-lit-exp-1.png",
+   "bytes": 2382937,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: bedroom 1 toward its door and the glass closet doors (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/bedroom1-lit-exp+1.png",
+   "bytes": 1919257,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: bedroom 1 toward its door and the glass closet doors (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/bedroom1-lit-exp0.png",
+   "bytes": 2164465,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: bedroom 1 toward its door and the glass closet doors (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/bedroom1-lit-exp-1.png",
+   "bytes": 2376207,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14 F-60: the top of bedroom 1's glass closet front (door 8) at the ceiling",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/closet8-head-lit-exp+1.png",
+   "bytes": 2078007,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14 F-60: the top of bedroom 1's glass closet front (door 8) at the ceiling",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/closet8-head-lit-exp0.png",
+   "bytes": 2203480,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14 F-60: the top of bedroom 1's glass closet front (door 8) at the ceiling",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/closet8-head-lit-exp-1.png",
+   "bytes": 2185891,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14 F-60: the top of the linen closet's glass front (door 9) at the ceiling, from the hall",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/linen-head-lit-exp+1.png",
+   "bytes": 2305693,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14 F-60: the top of the linen closet's glass front (door 9) at the ceiling, from the hall",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/linen-head-lit-exp0.png",
+   "bytes": 2366826,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14 F-60: the top of the linen closet's glass front (door 9) at the ceiling, from the hall",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/linen-head-lit-exp-1.png",
+   "bytes": 2286944,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: the front from the street (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-lit-exp+1.png",
+   "bytes": 1857990,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: the front from the street (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-lit-exp0.png",
+   "bytes": 1857808,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: the front from the street (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-lit-exp-1.png",
+   "bytes": 1796097,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: the front and the right side (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-three-quarter-lit-exp+1.png",
+   "bytes": 1741612,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: the front and the right side (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-three-quarter-lit-exp0.png",
+   "bytes": 1771696,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: the front and the right side (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/front-three-quarter-lit-exp-1.png",
+   "bytes": 1721512,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: the left side and the porch (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/left-lit-exp+1.png",
+   "bytes": 2002312,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: the left side and the porch (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/left-lit-exp0.png",
+   "bytes": 1948657,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: the left side and the porch (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/left-lit-exp-1.png",
+   "bytes": 1936839,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: door 1 from the porch (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/door-1-porch-lit-exp+1.png",
+   "bytes": 2255985,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: door 1 from the porch (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/door-1-porch-lit-exp0.png",
+   "bytes": 2126827,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: door 1 from the porch (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/door-1-porch-lit-exp-1.png",
+   "bytes": 1974502,
+   "r.ExposureOffset": -1.0
+  },
+  {
+   "spot": "S14: the carport from inside the closed garage door (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/carport-floor-lit-exp+1.png",
+   "bytes": 2583384,
+   "r.ExposureOffset": 1.0
+  },
+  {
+   "spot": "S14: the carport from inside the closed garage door (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/carport-floor-lit-exp0.png",
+   "bytes": 2378908,
+   "r.ExposureOffset": 0.0
+  },
+  {
+   "spot": "S14: the carport from inside the closed garage door (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261125T023357Z/carport-floor-lit-exp-1.png",
+   "bytes": 2171043,
+   "r.ExposureOffset": -1.0
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 33
+}
