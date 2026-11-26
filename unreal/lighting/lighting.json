@@ -72,7 +72,8 @@
    "face_m": [0.29, 0.29],
    "face_below_housing_cm": 0.1,
    "light_below_face_cm": 0.1,
-   "attenuation_radius_cm": 1500,
+   "attenuation_radius_cm": 800,
+   "attenuation_why": "S14 step 3 (2026-11-26, the owner's 'Try the shorter reach'): 15 m reached past the house's 7.7 x 16 m, so with every light on each room paid for nearly every ceiling light's light and shadows (10.5-22 fps against 24-30 with none). At 8 m Unreal's falloff window changes the light by under 5 % within 3 m of the fixture and about 26 % at 5 m, where other fixtures and daylight dominate. Shadows stay on, or the light would pass through walls",
    "barn_door_length_cm": 0,
    "cast_shadows": true
   },
