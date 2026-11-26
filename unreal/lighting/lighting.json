@@ -128,7 +128,7 @@
   "day-lights-on": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": true,
                     "why": "the same afternoon with every interior light on (S11's six, S12's eighteen), as in many real-estate photos"},
   "morning": {"time_local": "2026-02-15T09:00:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": false,
-              "status": "proposed (S14, D043): both exposures are first estimates, to be picked by the owner from a bracket",
+              "status": "approved (S14 step 3): the owner picked B, the planned EV 11 inside and EV 14 outside, from a one-stop bracket on 2026-11-26",
               "why": "a dry-season morning: the sun in the east-south-east, 28 degrees up, on the right side and, at a slant, the front"},
   "golden-hour": {"time_local": "2026-02-15T17:30:00-04:00", "ev100": 10.0, "ev100_outside": 12.5, "fixtures_on": true,
                   "status": "proposed (S14, D043): both exposures are first estimates, to be picked by the owner from a bracket",
