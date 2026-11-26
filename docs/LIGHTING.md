@@ -168,9 +168,10 @@ name as a tag, so `--check` knows what to compare with.
 | --- | --- | --- | --- | --- |
 | `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 (outside 14) | off |
 | `day-lights-on` | the same | the same | 11 (outside 14) | on |
-| `morning` (S14, proposed) | 15 Feb 2026, 9:00 am | 116° (east-south-east), 28° up | 11 (outside 14), first estimates | off |
-| `golden-hour` (S14, proposed) | 15 Feb 2026, 5:30 pm | 252° (west-south-west), 12° up | 10 (outside 12.5), first estimates | on |
-| `twilight` (S14, proposed) | 15 Feb 2026, 6:45 pm | 5° below the horizon (sunset 6:24 pm) | 6 (outside 7), first estimates | on |
+| `morning` (S14) | 15 Feb 2026, 9:00 am | 116° (east-south-east), 28° up | 11 (outside 14), the owner's pick | off |
+| `golden-hour` (S14) | 15 Feb 2026, 5:30 pm | 252° (west-south-west), 12° up | 10 (outside 13.5), the owner's pick | on |
+| `golden-hour-lights-off` (S14, a check) | the same | the same | 10 (outside 13.5) | off: for the light-leak pass only |
+| `twilight` (S14) | 15 Feb 2026, 6:45 pm | 5° below the horizon (sunset 6:24 pm); its light on surfaces off | 5 (outside 6), the owner's pick | on |
 
 **Inside and outside exposure (S14, D043).** A look has two exposures: `ev100` inside and `ev100_outside` outside.
 The unbound volume carries the outside one; one bound box per row of `exposure.inside` (the ground floor in three
@@ -178,7 +179,8 @@ boxes, the upper floor in two, to the walls' outer faces) carries the inside one
 within 50 cm of a box blends between them. So an exterior picture no longer needs `--exposure-offsets -3`, and a walk
 out of the front door re-exposes as a photographer would. The carport, the porch, the porch's low roof and the rear
 overhang count as outside. `test_lighting.py` checks that every indoor E-1 light stands in a box and every outdoor one
-in none. The three new looks' exposures are first estimates until the owner picks each from a bracket.
+in none. The owner picked the three new looks' exposures from brackets on 2026-11-26 (S14 step 3): `morning` as
+estimated, `golden-hour` one stop darker outside, `twilight` one stop brighter both ways.
 
 **White balance and tone curve (S14, D043).** Both stay at Unreal's defaults, set once for the whole project by not
 overriding them: white balance 6500 K (daylight), so the 3000 K lamps look warm beside the windows, as in a photograph

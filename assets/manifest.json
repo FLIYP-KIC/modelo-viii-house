@@ -2449,8 +2449,8 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 13642,
-      "sha256": "95b6583603a1cb0d950d7d199eae63dbd8b88fd59ba1fa1bd3e3a4fa5da8882c"
+      "bytes": 14100,
+      "sha256": "ec5fbba4aed4f21b47f32bbcd88e6a8f7fd544fe017f30d78d80a79b7dff2686"
     },
     {
       "path": "unreal/lookdev/materials.json",
@@ -2459,8 +2459,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 14615,
-      "sha256": "573c280c0c83d775a1fa9fe6d9b5da2277245f66f43afd2ee1f7a5ac9ddac552"
+      "bytes": 21010,
+      "sha256": "a72aebcb4bb3d47253a88c086cb04bf227306fe9121ace5c276f77030c794f67"
     },
     {
       "path": "unreal/staging/staging.json",

@@ -133,6 +133,9 @@
   "golden-hour": {"time_local": "2026-02-15T17:30:00-04:00", "ev100": 10.0, "ev100_outside": 13.5, "fixtures_on": true,
                   "status": "approved (S14 step 3): the owner picked B inside (the planned EV 10) and C outside (one stop darker than the planned 12.5, so 13.5, keeping the warm walls from washing out) from a one-stop bracket on 2026-11-26",
                   "why": "listing practice for the front (LOOK-002): the sun low in the west-south-west, 12 degrees up, warm on the left side and raking across the front, every light on"},
+  "golden-hour-lights-off": {"time_local": "2026-02-15T17:30:00-04:00", "ev100": 10.0, "ev100_outside": 13.5, "fixtures_on": false,
+                             "status": "a check, not a look for stills (S14 step 3, D043 item 5): golden-hour's low sun with every light off, for the light-leak pass in pictures, taken brightened",
+                             "why": "a slit of sunlight through a gap in the model shows best in a dark room under a low sun"},
   "twilight": {"time_local": "2026-02-15T18:45:00-04:00", "ev100": 5.0, "ev100_outside": 6.0, "fixtures_on": true, "twilight": true,
                "status": "approved (S14 step 3): the owner picked B, one stop brighter than the first estimates (EV 6 and 7), from a two-stop bracket on 2026-11-26",
                "why": "the listing 'hero' time (LOOK-002): about 20 minutes after sunset (6:24 pm), the sun 5 degrees below the horizon, the sky still blue and every light inside and out on"}
