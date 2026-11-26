@@ -2449,8 +2449,8 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 13603,
-      "sha256": "2938c003bce0c93cb1fda4443da93c88e240bde7c84672df0612d4844eec796b"
+      "bytes": 13642,
+      "sha256": "95b6583603a1cb0d950d7d199eae63dbd8b88fd59ba1fa1bd3e3a4fa5da8882c"
     },
     {
       "path": "unreal/lookdev/materials.json",
