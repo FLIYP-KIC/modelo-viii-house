@@ -1648,6 +1648,11 @@
       "sha256": "f2465133fadf9d6bc8bb63fc7e53d42ed0c410978482c5d7c5c7d26f5f43f7df"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour-lights-off.json",
+      "bytes": 218661,
+      "sha256": "744293536c26bb35b95dc4713aa050414766893a0334096da4b0858884146c0e"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour.json",
       "bytes": 218344,
       "sha256": "990ed5d30b741d5525ef3cf4c1450282b530f29ace24c80afc5e40c0abd55dde"
@@ -1668,6 +1673,11 @@
       "sha256": "d95ceab33d542ca6b0eaa1f382a911ec308364c650ce105ce5b2a77cb8271146"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-leaks-dark.json",
+      "bytes": 9396,
+      "sha256": "19073c0140e299d3409f34510fed516cb63b7ed236f8de4e89bfee8c97094bc7"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-morning-bracket.json",
       "bytes": 8094,
       "sha256": "2e1a4978653b7e034b3ed66396d40db07cc329a697b1cafd909e38b751ca28fd"
@@ -1686,6 +1696,21 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-golden-hour-outside-bracket.jpg",
       "bytes": 349113,
       "sha256": "c806f588088d738b7691b0cf170fc990f012186c8ae7b937ba9685896f47c0e4"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-leaks-dark-1.jpg",
+      "bytes": 334325,
+      "sha256": "c9fcddd110a85a68bed998baac4d19146a5b85db53faba29eef8e883cc6870bc"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-leaks-dark-2.jpg",
+      "bytes": 244173,
+      "sha256": "7caeca490fc45ae0b0c18188a1e8bde24b92d7b0ae5e84b55d26b26b7ba08c47"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-leaks-dark-3.jpg",
+      "bytes": 211885,
+      "sha256": "6a12b823ea5e3e1a14e12a214e9168e031cc238157d71e1b7d9a0b2469b4cdfc"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-morning-inside-bracket.jpg",
