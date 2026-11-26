@@ -1648,14 +1648,34 @@
       "sha256": "f2465133fadf9d6bc8bb63fc7e53d42ed0c410978482c5d7c5c7d26f5f43f7df"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour.json",
+      "bytes": 218344,
+      "sha256": "990ed5d30b741d5525ef3cf4c1450282b530f29ace24c80afc5e40c0abd55dde"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-morning.json",
       "bytes": 218588,
       "sha256": "47636553d6859b5d85f26b5f90f612d48b33d15ac501d6ba9e09889ee7b343cf"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-golden-hour-bracket.json",
+      "bytes": 8094,
+      "sha256": "d95ceab33d542ca6b0eaa1f382a911ec308364c650ce105ce5b2a77cb8271146"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-morning-bracket.json",
       "bytes": 8094,
       "sha256": "2e1a4978653b7e034b3ed66396d40db07cc329a697b1cafd909e38b751ca28fd"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-golden-hour-inside-bracket.jpg",
+      "bytes": 358821,
+      "sha256": "73d664efaa6bc688f68528eaec55b5d92e0d6cdfbbb572f1b003d0419a699a3e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-golden-hour-outside-bracket.jpg",
+      "bytes": 349113,
+      "sha256": "c806f588088d738b7691b0cf170fc990f012186c8ae7b937ba9685896f47c0e4"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-morning-inside-bracket.jpg",
