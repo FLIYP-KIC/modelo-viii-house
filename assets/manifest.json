@@ -1668,6 +1668,11 @@
       "sha256": "2e8a15569b6b2ea93715b8d53c2d252e9ff279ab90b6a353ac10880ba9f0bd14"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour-final.json",
+      "bytes": 218252,
+      "sha256": "c193becbf46424de26becdbcb326b633f21146c6a86767fddfe5ec156e301c77"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour-lights-off.json",
       "bytes": 218661,
       "sha256": "744293536c26bb35b95dc4713aa050414766893a0334096da4b0858884146c0e"
@@ -1711,6 +1716,11 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-golden-hour-bracket.json",
       "bytes": 8094,
       "sha256": "d95ceab33d542ca6b0eaa1f382a911ec308364c650ce105ce5b2a77cb8271146"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-golden-hour-final.json",
+      "bytes": 2591,
+      "sha256": "dbca81d40c6eb2f4e4416691ec5fbb2abe54cd0cb519b7f11bb7f065a78f0559"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-leaks-dark.json",
@@ -1776,6 +1786,16 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-reach-outside-before-after.jpg",
       "bytes": 217825,
       "sha256": "ef0f46fac38d4f225ce0774e46ea2c4fbe0e7b00730a1676213680e1a3113b69"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-review-inside.jpg",
+      "bytes": 382292,
+      "sha256": "6c8ad4d5b1c06a0ecebe319dedc025a5758be777f041a8a88938dea126b127b4"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-review-outside.jpg",
+      "bytes": 343455,
+      "sha256": "7c56ed97362feb410bed5ed68fcb222f2673672326c6c6b71c207d5655b8cc7e"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-twilight-inside-bracket.jpg",
