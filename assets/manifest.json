@@ -1648,6 +1648,21 @@
       "sha256": "f2465133fadf9d6bc8bb63fc7e53d42ed0c410978482c5d7c5c7d26f5f43f7df"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/fps-house-day-lights-off.json",
+      "bytes": 1464,
+      "sha256": "bf29a295d7c6fa1c1173c834e0337d3e23b9f733cf31de7233f5a059dbb2e057"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/fps-house-twilight.json",
+      "bytes": 1464,
+      "sha256": "b83b09f4f613025f7878a2b74e7e195598d005bc40e8d47422603355804466ec"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-day.json",
+      "bytes": 218570,
+      "sha256": "2e8a15569b6b2ea93715b8d53c2d252e9ff279ab90b6a353ac10880ba9f0bd14"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-golden-hour-lights-off.json",
       "bytes": 218661,
       "sha256": "744293536c26bb35b95dc4713aa050414766893a0334096da4b0858884146c0e"
@@ -1663,9 +1678,19 @@
       "sha256": "47636553d6859b5d85f26b5f90f612d48b33d15ac501d6ba9e09889ee7b343cf"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-twilight-ev5.json",
+      "bytes": 218298,
+      "sha256": "5047ae387b10d4d54c9de1091f7070e5763c901d397f6a902194f597f8995bc7"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-twilight.json",
       "bytes": 218298,
       "sha256": "72323a68b6827ed7a529324e47e08f9eac2ab1a88d18a85a2a7b28272bf85a29"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/memory-twilight.txt",
+      "bytes": 4060,
+      "sha256": "8942e3225014129ad9afb0c582d1f49f6eca51408321ce9210efa22974c625a2"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-golden-hour-bracket.json",
