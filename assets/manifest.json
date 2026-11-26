@@ -1658,6 +1658,11 @@
       "sha256": "47636553d6859b5d85f26b5f90f612d48b33d15ac501d6ba9e09889ee7b343cf"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-twilight.json",
+      "bytes": 218298,
+      "sha256": "72323a68b6827ed7a529324e47e08f9eac2ab1a88d18a85a2a7b28272bf85a29"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-golden-hour-bracket.json",
       "bytes": 8094,
       "sha256": "d95ceab33d542ca6b0eaa1f382a911ec308364c650ce105ce5b2a77cb8271146"
@@ -1666,6 +1671,11 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-morning-bracket.json",
       "bytes": 8094,
       "sha256": "2e1a4978653b7e034b3ed66396d40db07cc329a697b1cafd909e38b751ca28fd"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s11-views-s14-twilight-bracket.json",
+      "bytes": 13138,
+      "sha256": "f4843721d905a62d86e82e86b687728c8f765d51e267859c6176b546cb8d7124"
     },
     {
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-golden-hour-inside-bracket.jpg",
@@ -1686,6 +1696,16 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-morning-outside-bracket.jpg",
       "bytes": 310054,
       "sha256": "4b6236121499200ec114a9d80015067c8df4fe0237553c95b04275242b262ab9"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-twilight-inside-bracket.jpg",
+      "bytes": 427685,
+      "sha256": "f83c431e5476b9e7632bcff5466eaf4c4f042c498f9f9d39f3085b55ebee989e"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/s14-twilight-outside-bracket.jpg",
+      "bytes": 301615,
+      "sha256": "5e0a69cc73df5c9faa6e66a58c16612206d4624faec8e5ccdd0e68df7db84c67"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
