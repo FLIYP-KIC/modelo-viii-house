@@ -40,7 +40,16 @@
   "method": "manual",
   "apply_physical_camera_exposure": false,
   "why": "One fixed exposure, set by hand like a camera, so the brightness does not drift between views. Unreal's bias is -EV100 (lighting_math.exposure_bias). Lower EV = brighter picture.",
-  "location_cm": [383, -800, 150]
+  "location_cm": [383, -800, 150],
+  "inside_why": "S14 (D043): this unbound volume holds the outside exposure (each look's ev100_outside); one bound volume per box below holds the inside exposure (ev100) and wins by priority, so a still or a walk re-exposes at the walls as a photographer would. A camera within inside_blend_radius_cm of a box blends between the two. Boxes run to the walls' outer faces (export records of groups 01 and 02, v3.1); the carport, the porch, the porch's low roof and the rear overhang (E1-024) stay outside",
+  "inside_blend_radius_cm": 50,
+  "inside": [
+   {"name": "ground floor left", "min_m": [0.0, 6.1, 0.0], "max_m": [3.48, 15.978, 2.438], "why": "living, dining, half bath: from the carport's back wall (y 6.1) to the rear wall's outer face; right edge in the rear nib (x 3.4-3.56)"},
+   {"name": "ground floor middle", "min_m": [3.48, 6.1, 0.0], "max_m": [4.62, 15.14, 2.438], "why": "the middle of the living room and the family room: from the carport's back wall to the rear wall (y 15.14); the rear overhang behind it stays outside"},
+   {"name": "ground floor right", "min_m": [4.62, 6.48, 0.0], "max_m": [7.671, 15.14, 2.438], "why": "the storage closet, kitchen, family room and stair: from door 4's plane (y 6.48), behind the carport's recess, to the rear wall"},
+   {"name": "upper floor", "min_m": [1.42, -0.152, 2.591], "max_m": [7.671, 15.83, 5.029], "why": "everything over the carport and behind it, right of the master bath's left return wall (x 1.27-1.42), to the rear wall's outer face"},
+   {"name": "upper floor left", "min_m": [0.0, 5.94, 2.591], "max_m": [1.42, 15.83, 5.029], "why": "the left strip behind the porch bay's front wall (y 5.94); in front of it, over the porch's low roof, is outside"}
+  ]
  },
  "template_actors": [
   {"class": "DirectionalLight", "switch": "affects_world", "why": "replaced by the sun placed here"},
@@ -63,7 +72,8 @@
    "face_m": [0.29, 0.29],
    "face_below_housing_cm": 0.1,
    "light_below_face_cm": 0.1,
-   "attenuation_radius_cm": 1500,
+   "attenuation_radius_cm": 800,
+   "attenuation_why": "S14 step 3 (2026-11-26; tried at the owner's 'Try the shorter reach', kept at 'Keep the 8 m reach': about 30 % faster at every spot with every light on, every picture within 3 % of its brightness): 15 m reached past the house's 7.7 x 16 m, so with every light on each room paid for nearly every ceiling light's light and shadows (10.5-22 fps against 24-30 with none). At 8 m Unreal's falloff window changes the light by under 5 % within 3 m of the fixture and about 26 % at 5 m, where other fixtures and daylight dominate. Shadows stay on, or the light would pass through walls",
    "barn_door_length_cm": 0,
    "cast_shadows": true
   },
@@ -114,10 +124,22 @@
  ],
  "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12). S12 step 3 (D039, owner-approved list): the 18 fixtures of the S12 rooms, 13 ceiling lights at 1,100 lm (800 lm in the two walk-in closets and the storage closet, small rooms) and 5 wall sconces at 450 lm (a small sconce, about a 40 W bulb); the owner approved their look on the S12 room stills on 2026-11-16 (S12 step 4, D039). S13 step 3 (D041, the owner's choice: match the inside): the five exterior fixtures, four ceiling lights at 1,100 lm (the porch, the carport's two, the rear overhang) and the pier's wall light at 450 lm, the same assumed types, off in `day`, on in `day-lights-on`; the owner approved them on 2026-11-18 (D042).",
  "looks": {
-  "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": false,
+  "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": false,
           "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},
-  "day-lights-on": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "fixtures_on": true,
-                    "why": "the same afternoon with every interior light on (S11's six, S12's eighteen), as in many real-estate photos"}
+  "day-lights-on": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": true,
+                    "why": "the same afternoon with every interior light on (S11's six, S12's eighteen), as in many real-estate photos"},
+  "morning": {"time_local": "2026-02-15T09:00:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": false,
+              "status": "approved (S14 step 3): the owner picked B, the planned EV 11 inside and EV 14 outside, from a one-stop bracket on 2026-11-26",
+              "why": "a dry-season morning: the sun in the east-south-east, 28 degrees up, on the right side and, at a slant, the front"},
+  "golden-hour": {"time_local": "2026-02-15T17:30:00-04:00", "ev100": 10.0, "ev100_outside": 13.5, "fixtures_on": true,
+                  "status": "approved (S14 step 3): the owner picked B inside (the planned EV 10) and C outside (one stop darker than the planned 12.5, so 13.5, keeping the warm walls from washing out) from a one-stop bracket on 2026-11-26",
+                  "why": "listing practice for the front (LOOK-002): the sun low in the west-south-west, 12 degrees up, warm on the left side and raking across the front, every light on"},
+  "golden-hour-lights-off": {"time_local": "2026-02-15T17:30:00-04:00", "ev100": 10.0, "ev100_outside": 13.5, "fixtures_on": false,
+                             "status": "a check, not a look for stills (S14 step 3, D043 item 5): golden-hour's low sun with every light off, for the light-leak pass in pictures, taken brightened",
+                             "why": "a slit of sunlight through a gap in the model shows best in a dark room under a low sun"},
+  "twilight": {"time_local": "2026-02-15T18:45:00-04:00", "ev100": 5.0, "ev100_outside": 6.0, "fixtures_on": true, "twilight": true,
+               "status": "approved (S14 step 3): the owner picked B, one stop brighter than the first estimates (EV 6 and 7), from a two-stop bracket on 2026-11-26",
+               "why": "the listing 'hero' time (LOOK-002): about 20 minutes after sunset (6:24 pm), the sun 5 degrees below the horizon, the sky still blue and every light inside and out on"}
  },
  "default_look": "day"
 }

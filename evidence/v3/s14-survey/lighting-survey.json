@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "made": "S14 step 1, 2026-11-24, read-only",
+ "inputs": [
+  "exports/house-v3.1/*/export-record.json (bounds of the v3.1 export)",
+  "unreal/lighting/lighting.json site (D029)",
+  "scripts/lighting_math.py solar_position (NOAA)"
+ ],
+ "frame_gap_scan": {
+  "method": "every wall, jamb, mullion, rail, glass and door-leaf object whose top lies 0.2-12 cm under a slab's underside; 'filled_by' = objects whose bounds hold the point midway up the gap over the object's centre. Bounds are axis-aligned boxes, so this finds gaps over straight pieces only; Unreal-side slits (Nanite) need pictures",
+  "slab_undersides_m": [
+   -0.1524,
+   2.4384,
+   5.0292
+  ],
+  "objects_scanned": 329,
+  "gaps": 93,
+  "open_gaps": [
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | glass",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | glass.001",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | glass.002",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | glass.003",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | jamb",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | jamb.001",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | mullion",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | mullion.001",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | mullion.002",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 8 | bedroom 1 | rail.001",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | glass",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | glass.001",
+    "top_m": 4.951,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 7.8,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | jamb",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | jamb.001",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | mullion",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   },
+   {
+    "group": "07-uf-partitions",
+    "object": "Closet 9 | linen | rail.001",
+    "top_m": 4.9784,
+    "slab_underside_m": 5.0292,
+    "gap_cm": 5.1,
+    "filled_by": []
+   }
+  ],
+  "filled_gaps_count": 77
+ },
+ "house_side_bearings_deg": {
+  "front (-Y)": 186.0,
+  "rear (+Y)": 6.0,
+  "right (+X)": 96.0,
+  "left (-X)": 276.0,
+  "why": "site.plan_y_bearing_deg 6 (assumed, D029)"
+ },
+ "sun_15_feb": [
+  {
+   "time_local": "2026-02-15 07:00 AST",
+   "azimuth_deg": 103.5,
+   "elevation_deg": 0.9
+  },
+  {
+   "time_local": "2026-02-15 09:00 AST",
+   "azimuth_deg": 115.5,
+   "elevation_deg": 27.8
+  },
+  {
+   "time_local": "2026-02-15 10:00 AST",
+   "azimuth_deg": 125.0,
+   "elevation_deg": 40.2
+  },
+  {
+   "time_local": "2026-02-15 12:30 AST",
+   "azimuth_deg": 175.4,
+   "elevation_deg": 59.4
+  },
+  {
+   "time_local": "2026-02-15 15:30 AST",
+   "azimuth_deg": 237.1,
+   "elevation_deg": 38.1
+  },
+  {
+   "time_local": "2026-02-15 17:00 AST",
+   "azimuth_deg": 249.4,
+   "elevation_deg": 18.9
+  },
+  {
+   "time_local": "2026-02-15 17:30 AST",
+   "azimuth_deg": 252.4,
+   "elevation_deg": 12.2
+  },
+  {
+   "time_local": "2026-02-15 18:00 AST",
+   "azimuth_deg": 255.1,
+   "elevation_deg": 5.3
+  },
+  {
+   "time_local": "2026-02-15 18:24 AST",
+   "azimuth_deg": 257.0,
+   "elevation_deg": -0.2
+  },
+  {
+   "time_local": "2026-02-15 18:40 AST",
+   "azimuth_deg": 258.2,
+   "elevation_deg": -3.9
+  },
+  {
+   "time_local": "2026-02-15 18:50 AST",
+   "azimuth_deg": 258.9,
+   "elevation_deg": -6.2
+  }
+ ],
+ "sunset_local": "about 18:24 AST"
+}

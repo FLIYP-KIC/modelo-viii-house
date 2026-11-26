@@ -120,7 +120,9 @@ its E-1 housing, shining down (the shade is not known), 450 lm (about a 40 W bul
 shadows stay on so its light does not pass through walls. S13 step 3 (D041, the owner's choice: match the inside) added the
 five outdoor lights: E1-034 (porch), E1-035 and E1-036 (carport) and E1-024 (rear overhang) at 1,100 lm, and E1-037 (the
 carport's front pier) as a 450 lm sconce. All 29 are placed (609/609 checks), off in `day`, on in `day-lights-on`; the owner approved the
-outdoor five on 2026-11-18 (D042).
+outdoor five on 2026-11-18 (D042). Since S14 step 3 (D044) the ceiling lights reach 8 m instead of 15 m: 15 m reached past the
+whole house, so with every light on each room paid for nearly every light's shadows. The light within 3 m of a fixture
+changes by under 5 %, and every S14 view stayed within 3 % of its brightness.
 
 | E-1 | Room | Where | Assumed fixture | Lumens | Colour |
 | --- | --- | --- | --- | --- | --- |
@@ -143,6 +145,22 @@ outdoor five on 2026-11-18 (D042).
 | E1-089 | Master bedroom (12) | master bedroom | 12-inch LED flush mount | 1,100 | 3000 K |
 | E1-090 | Master bathroom (16) | master bath, front | 12-inch LED flush mount | 1,100 | 3000 K |
 
+## The outdoor fixtures, the sun and the sky (source rows, S14)
+
+Plan S14 asks for a source for every light. The outdoor five were added in S13 step 3 (D041) and approved in D042.
+
+| Light | Where | Assumed fixture | Output | Colour | Source |
+| --- | --- | --- | --- | --- | --- |
+| E1-034 | porch ceiling | 12-inch LED flush mount | 1,100 lm | 3000 K | position per E-1; fixture assumed (RFI-007) |
+| E1-035 | carport ceiling, left | same | 1,100 lm | 3000 K | same |
+| E1-036 | carport ceiling, right | same | 1,100 lm | 3000 K | same |
+| E1-024 | under the upper floor's rear overhang | same | 1,100 lm | 3000 K | same |
+| E1-037 | the carport's front pier | LED wall sconce, shining down | 450 lm | 3000 K | same |
+| Sun | the site (D029), the look's date and time | directional light, atmosphere sun | 128,000 lux outside the atmosphere | from the sky atmosphere | NOAA solar position; orientation assumed (D029, SITE-001) |
+| Sky | the template's sky atmosphere and clouds | sky light, real-time capture | intensity 1 | from the sky | Unreal's sky atmosphere; no HDRI |
+
+Every still says **orientation assumed**: the lot is not known, so the sun's direction on the house is illustrative.
+
 ## Looks
 
 A look is a time, an exposure and whether the fixtures are on (`looks` in the JSON). The sun carries the placed look's
@@ -150,8 +168,26 @@ name as a tag, so `--check` knows what to compare with.
 
 | Look | Time | Sun | EV100 | Fixtures |
 | --- | --- | --- | --- | --- |
-| `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 | off |
-| `day-lights-on` | the same | the same | 11 | on |
+| `day` (default) | 15 Feb 2026, 3:30 pm | 237° (south-west), 38° up | 11 (outside 14) | off |
+| `day-lights-on` | the same | the same | 11 (outside 14) | on |
+| `morning` (S14) | 15 Feb 2026, 9:00 am | 116° (east-south-east), 28° up | 11 (outside 14), the owner's pick | off |
+| `golden-hour` (S14) | 15 Feb 2026, 5:30 pm | 252° (west-south-west), 12° up | 10 (outside 13.5), the owner's pick | on |
+| `golden-hour-lights-off` (S14, a check) | the same | the same | 10 (outside 13.5) | off: for the light-leak pass only |
+| `twilight` (S14) | 15 Feb 2026, 6:45 pm | 5° below the horizon (sunset 6:24 pm); its light on surfaces off | 5 (outside 6), the owner's pick | on |
+
+**Inside and outside exposure (S14, D043).** A look has two exposures: `ev100` inside and `ev100_outside` outside.
+The unbound volume carries the outside one; one bound box per row of `exposure.inside` (the ground floor in three
+boxes, the upper floor in two, to the walls' outer faces) carries the inside one at a higher priority, and a camera
+within 50 cm of a box blends between them. So an exterior picture no longer needs `--exposure-offsets -3`, and a walk
+out of the front door re-exposes as a photographer would. The carport, the porch, the porch's low roof and the rear
+overhang count as outside. `test_lighting.py` checks that every indoor E-1 light stands in a box and every outdoor one
+in none. The owner picked the three new looks' exposures from brackets on 2026-11-26 (S14 step 3): `morning` as
+estimated, `golden-hour` one stop darker outside, `twilight` one stop brighter both ways.
+
+**White balance and tone curve (S14, D043).** Both stay at Unreal's defaults, set once for the whole project by not
+overriding them: white balance 6500 K (daylight), so the 3000 K lamps look warm beside the windows, as in a photograph
+taken in daylight; the filmic tone curve, with the local-exposure contrast at 0.8 (DefaultEngine.ini). No post-process
+volume here overrides either.
 
 **Listing-photo practice** (web research for the owner, 2026-11-11, practitioner and vendor sources; LOOK-002):
 interiors are usually photographed in bright, soft daylight (mid-morning to mid-afternoon or an overcast day) with
@@ -160,6 +196,22 @@ sunset; the "hero" shot at twilight, about 15–30 minutes after sunset, with ev
 on 15 February the sun sets at about 6:24 pm (18° up at 5 pm, 5° at 6 pm). `day` and `day-lights-on` match the interior
 practice; golden-hour and twilight looks would need more interior light (lamps, pendants as `staging`) and the site
 (S15) to read well.
+
+## Speed (S14 step 3, 2026-11-26)
+
+`lookdev_fps.py --spots house` in a 1920 × 954 Play window, Unreal in front; frames per second at the front, the
+raised three-quarter, the living room toward the kitchen and the upper hall:
+
+| Lights | Front | Three-quarter | Living | Upper hall |
+| --- | --- | --- | --- | --- |
+| none (`day`) | 24.9 | 28.1 | 24.2 | 29.5 |
+| all 29 (`twilight`), 15 m reach | 19.4 | 22.1 | 10.5 | 14.0 |
+| all 29 (`twilight`), 8 m reach (kept) | 25.2 | 28.7 | 13.9 | 17.6 |
+
+S11 measured 29.4–36.6 with six lights on a fresher editor and a smaller house; this editor had been open two days and
+used 14 of the Mac's 16 GB while Play ran. Stills and clips render offline, so speed matters only for live walks.
+With every light on the interiors stay slow (PERF-001): shadow settings for the local lights are the next lever,
+changed only with before/after numbers.
 
 ## What this Mac can reach
 

@@ -4671,6 +4671,34 @@
     "side": "max"
    },
    "note": "F-59, a control: the volume was cut back from the walls it ran through; its height and face stay"
+  },
+  {
+   "id": "UF-100",
+   "area": "Bedroom 1 (9)",
+   "what": "bedroom 1 closet front's (door 8) frame head at the slab's underside (8'-6\" + 8'-0\")",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Closet 8 | bedroom 1 | rail.001",
+    "side": "max"
+   },
+   "note": "F-60 (S14 step 1, fixed in step 2, D043): the head stops 5.1 cm under the roof slab, an open slit across the 3.05 m front; F-39's fix_door_heads only raised objects named 'Door ...' and 'Interior door | ...'"
+  },
+  {
+   "id": "UF-101",
+   "area": "Hall (18)",
+   "what": "linen closet front's (door 9) frame head at the slab's underside (8'-6\" + 8'-0\")",
+   "sheet": "A-6",
+   "pdf_page": 7,
+   "expected": "16'-6\"",
+   "measure": {
+    "type": "level",
+    "object": "Closet 9 | linen | rail.001",
+    "side": "max"
+   },
+   "note": "F-60 (S14 step 1, fixed in step 2, D043): as UF-100, across the 1.73 m front"
   }
  ]
 }

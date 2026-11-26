@@ -1,0 +1,88 @@
+{
+ "started_at_utc": "2026-11-24T16:09:04+00:00",
+ "spots_set": "s14",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261124T160904Z",
+ "finished_at_utc": "2026-11-24T16:10:14+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S14: kitchen, wide from the family room (inside exposure; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/kitchen-wide-lit.png",
+   "bytes": 2803618
+  },
+  {
+   "spot": "S14: living room toward the dining and family rooms (inside; as s11)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/living-to-dining-lit.png",
+   "bytes": 2310064
+  },
+  {
+   "spot": "S14: the master bedroom from its front corner (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/master-bedroom-lit.png",
+   "bytes": 2177925
+  },
+  {
+   "spot": "S14: bedroom 1 toward its door and the glass closet doors (inside; as s12)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/bedroom1-lit.png",
+   "bytes": 2224761
+  },
+  {
+   "spot": "S14 F-60: the top of bedroom 1's glass closet front (door 8) at the ceiling",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/closet8-head-lit.png",
+   "bytes": 2229921
+  },
+  {
+   "spot": "S14 F-60: the top of the linen closet's glass front (door 9) at the ceiling, from the hall",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/linen-head-lit.png",
+   "bytes": 2396411
+  },
+  {
+   "spot": "S14: the front from the street (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/front-lit.png",
+   "bytes": 1889262
+  },
+  {
+   "spot": "S14: the front and the right side (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/front-three-quarter-lit.png",
+   "bytes": 1854934
+  },
+  {
+   "spot": "S14: the left side and the porch (outside; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/left-lit.png",
+   "bytes": 1850789
+  },
+  {
+   "spot": "S14: door 1 from the porch (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/door-1-porch-lit.png",
+   "bytes": 2209335
+  },
+  {
+   "spot": "S14: the carport from inside the closed garage door (outside exposure; as s13)",
+   "mode": "lit",
+   "file": "work/s11-views-20261124T160904Z/carport-floor-lit.png",
+   "bytes": 2581984
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 11
+}

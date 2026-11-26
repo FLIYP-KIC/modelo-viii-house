@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at_utc": "2026-11-17T16:57:57+00:00",
+  "built_at_utc": "2026-11-24T15:01:45+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v2.blend",
   "output_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
@@ -7018,6 +7018,64 @@
         [
           3.1201,
           4.6228,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-60",
+      "object": "Closet 8 | bedroom 1 | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          4.4704,
+          12.5527,
+          4.951
+        ],
+        [
+          7.5184,
+          12.5954,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          4.4704,
+          12.5527,
+          4.951
+        ],
+        [
+          7.5184,
+          12.5954,
+          5.0292
+        ]
+      ]
+    },
+    {
+      "fix": "F-60",
+      "object": "Closet 9 | linen | rail.001",
+      "action": "z max 4.9784 -> 5.0292 m",
+      "before": [
+        [
+          2.5187,
+          10.16,
+          4.951
+        ],
+        [
+          2.5613,
+          11.9136,
+          4.9784
+        ]
+      ],
+      "after": [
+        [
+          2.5187,
+          10.16,
+          4.951
+        ],
+        [
+          2.5613,
+          11.9136,
           5.0292
         ]
       ]
@@ -14677,5 +14735,5 @@
     }
   ],
   "input_sha256": "56ac834002981ad2f0962be2d4b91809f0d70e0154e55ab76dbf5d4d11484ac1",
-  "output_sha256": "581de5c17a38a826086a64ceb7d51319cbe3c2963cb3fbffd0a93ea50f2a9dca"
+  "output_sha256": "438a6d8d8196d851392caf7ff15e9e18cb721fc2557c82298553dce144fa1c6e"
 }

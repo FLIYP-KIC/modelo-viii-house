@@ -329,7 +329,8 @@
    "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
    "git_tree_had_changes": false,
    "note": "S13 step 2: the exterior rebuild (F-50...F-59) reimported, groups 01-05 and 13, approved (D040)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-11-26T18:31:09+00:00"
   },
   {
    "name": "ModelVIII-20261118T144306Z.zip",
@@ -359,6 +360,21 @@
    "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
    "git_tree_had_changes": false,
    "note": "S13 done: the exterior approved (D040-D042), the slabs' Nanite fallback",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261126T183044Z.zip",
+   "created_utc": "2026-11-26T18:30:44+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 515518222,
+   "sha256": "f7a6f7f7cda727590023368c5624a8bd8e4a3d2353ede924849204c7ab8934a7",
+   "files": 1627,
+   "tree_sha256": "c0f9e2f30854f9bd1ecba59ac6c4452f3566a6186ce147adb8a2941c141445c8",
+   "git_head": "26e30487ffec8679c8695db4f3aebbdeef964fbf",
+   "git_tree_had_changes": false,
+   "note": "S14 done: lighting approved (D043, D044): morning, golden-hour, twilight looks, inside/outside exposure, ceiling lights' reach 8 m; F-60 reimported",
    "milestone": true
   }
  ]

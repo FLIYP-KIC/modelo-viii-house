@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-11-26 — S14 done: the lighting review approved (D044)
+
+- Three new times of day, each at the brightness the owner picked from sample pictures: morning (9:00 am, lights off), golden hour (5:30 pm, lights on; one stop darker outside than first estimated) and twilight (6:45 pm, every light on; one stop brighter).
+- Twilight's sun, 5° below the horizon, no longer lights the house: only the sky does.
+- A light-leak pass over 36 inside views, with the lights off under a low sun, found no leak. A faint shading band on some walls is noted for later (LOOK-003).
+- Speed with every light on: shortening the ceiling lights' reach from 15 m to 8 m made every spot about 30 % faster with no visible change (the owner kept it). Interiors with all 29 lights stay slower than with none (PERF-001).
+- The owner approved the lighting on review sheets of every S14 view at the four times of day. House check 19/19; milestone backup `ModelVIII-20261126T183044Z.zip` ([session](docs/sessions/2026-11-26-claude-s14-step3.md)).
+
+## 2026-11-24 — S14 step 2: the closet fix (F-60), the new looks and inside/outside exposure (D043)
+
+- The owner approved the step 2 list (D043). Bedroom 1's glass closet and the linen closet now reach the ceiling (F-60), in Blender and in Unreal (group 07 reimported; house check 19/19).
+- Each look now has an inside and an outside exposure: outside pictures are exposed correctly by themselves (day: EV 11 inside, EV 14 outside); the porch and the carport count as outside.
+- The three new looks went in as data; the white balance and tone curve are written down in LIGHTING.md, with a source row for every light, the sun and the sky ([session](docs/sessions/2026-11-24-claude-s14-step2.md)).
+
+## 2026-11-24 — S14 step 1: the lighting survey (read-only)
+
+- Morning check: PR #23 (S13) was merged on 2026-11-19 and CI on `main` passed; Unreal is unchanged since its last backup; the handoff notes now say so.
+- S14, lighting design, has started. All 29 E-1 lights already have their Unreal light; the sun is real for the neighbourhood (orientation assumed); one time of day and one exposure exist.
+- One finding, F-60: the glass fronts of bedroom 1's closet and the linen closet stop 5.1 cm under the ceiling slab with nothing above them, an open slit; A-6 gives them 8'-0" rough openings like every door. Two proposed checks (UF-100, UF-101) run on v3.1: 2 wrong, as expected before a fix ([session](docs/sessions/2026-11-24-claude-s14-survey.md)).
+- Next: the owner approves the step 2 list (F-60, three new times of day, inside and outside exposure, a light-leak pass, speed, stills).
+
 ## 2026-11-18 — S13 done: the exterior stills and the owner's approval (D042)
 
 - A thin dark line along the walls proved to be a 2 cm slit that Nanite drew at the long slabs' edges. The three concrete slabs now draw their fallback mesh, as the two floor sheets do (`floor fallback 5/5`); no geometry changed, and the ceilings are unchanged.

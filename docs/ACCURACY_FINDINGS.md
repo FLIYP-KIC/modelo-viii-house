@@ -435,3 +435,19 @@ Also found, not geometry errors:
 - **Exterior lights:** E-1's five exterior fixtures (E1-024 rear, E1-034 porch, E1-035 and E1-036 carport, E1-037 the
   wall light on the carport pier) have housings in the model but no Unreal lights yet (LIGHTING.md).
 - **Toilet facings (D003):** not affected.
+
+## S14 step 1 (2026-11-24): the lighting survey
+
+A read-only scan of the v3.1 export records for pieces that stop short of a slab with nothing over them (a path for
+light), then A-6's doors schedule for the two it found. Master SHA-256 `e34eafe6…` before and after. The scan and its
+method are in [lighting-survey.json](../evidence/v3/s14-survey/lighting-survey.json); the two proposed checks, run on
+v3.1 (2 wrong, as expected before a fix), in [s14-survey-checks.json](../evidence/v3/s14-survey-checks.json) and
+[s14-survey-audit.json](../evidence/v3/s14-survey-audit.json); the [survey session](sessions/2026-11-24-claude-s14-survey.md)
+has the rest of the lighting survey.
+
+| # | Checks | Area | Severity | Drawing says | v3.1 model has | Fix |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-60 | UF-100, UF-101 | Closet fronts 8 (bedroom 1, 10'-0") and 9 (linen, 5'-9") | gap | A-6's doors schedule ([crop](../evidence/v3/s14-survey/A6-doors-schedule.png)): both have an 8'-0" rough opening and 7'-10" doors, like every door; the 2" over the doors is the frame's head (F-39) | The frame heads top at 4.978 m under the roof slab at 5.029 m and nothing fills the 5.1 cm: an open slit across each front at the ceiling. F-39's `fix_door_heads` raised only objects named `Door …` and `Interior door \| …` | Proposed for S14 step 2: raise both heads to the slab's underside, as F-39 |
+
+Also found: the other 77 pieces that stop under a slab (door frames, the stair's fixed light) have a head or wall over
+them. All 29 E-1 lights have their Unreal light.

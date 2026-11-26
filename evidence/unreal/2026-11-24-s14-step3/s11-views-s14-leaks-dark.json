@@ -1,0 +1,279 @@
+{
+ "started_at_utc": "2026-11-26T16:42:52+00:00",
+ "spots_set": "s14-leaks",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261126T164252Z",
+ "exposure_offsets": [
+  -2.0
+ ],
+ "exposure_offset_before": 0.0,
+ "exposure_offset_after": 0.0,
+ "finished_at_utc": "2026-11-26T16:46:32+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S14 leak pass: kitchen, wide from the family room (moved 0.6 m forward on 2026-11-11: the bar shelf stands at its first place)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/kitchen-wide-lit-exp-2.png",
+   "bytes": 2695069,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: kitchen, island and worktop close",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/kitchen-island-lit-exp-2.png",
+   "bytes": 2717187,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: kitchen, sink wall from the aisle",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/kitchen-sink-wall-lit-exp-2.png",
+   "bytes": 2613502,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: kitchen, from the living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/kitchen-from-living-lit-exp-2.png",
+   "bytes": 2700538,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: living room, toward the dining and family rooms",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/living-to-dining-lit-exp-2.png",
+   "bytes": 2544988,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: dining room, wall base and floor",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/dining-wall-base-lit-exp-2.png",
+   "bytes": 2524230,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: family room, from behind the sofa to the TV wall and the bar shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/family-sofa-to-tv-lit-exp-2.png",
+   "bytes": 2601602,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: family room, from the TV wall's kitchen end to the sofa and the bar shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/family-tv-corner-lit-exp-2.png",
+   "bytes": 2779840,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: family room, from the kitchen aisle by the refrigerator",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/family-from-kitchen-lit-exp-2.png",
+   "bytes": 2671500,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: half bath door 7 in its right wall, from the hall inside the carport door (F-31)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/powder-door-from-hall-lit-exp-2.png",
+   "bytes": 2528133,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: half bath rear wall, closed, from the living room (F-31)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/powder-wall-from-living-lit-exp-2.png",
+   "bytes": 2380618,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 3's door in its rear wall, from the hall's rear end (F-32)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom3-door-from-hall-lit-exp-2.png",
+   "bytes": 2489406,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 3, toward its door and the closed hall wall (F-32, F-33)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom3-from-inside-lit-exp-2.png",
+   "bytes": 2355005,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 3's walk-in closet door in the closet's rear wall (F-33)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/closet-door-from-bedroom3-lit-exp-2.png",
+   "bytes": 2403317,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the hall toward the master bedroom's door, the hall wall closed (F-33, F-34)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/hall-to-master-bedroom-lit-exp-2.png",
+   "bytes": 2379515,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the master bath's and the master bedroom's doors from the bedroom (F-34, F-36)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-bedroom-doors-lit-exp-2.png",
+   "bytes": 2483409,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the laundry's door, facing it from the hall's rear end (F-37)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/laundry-door-lit-exp-2.png",
+   "bytes": 2493902,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 2's walk-in closet door from the bedroom (F-38)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom2-closet-door-lit-exp-2.png",
+   "bytes": 2496423,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: door 3 from the hall inside it (F-35)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/carport-door-from-hall-lit-exp-2.png",
+   "bytes": 2472386,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the master bedroom's door and its walk-in closet's door, set 3\" further back (F-34, F-40)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-closet-door-lit-exp-2.png",
+   "bytes": 2489416,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the master shower's half-width glass, its wall tile, head and drain (F-42, F-49)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-shower-lit-exp-2.png",
+   "bytes": 2307019,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: door 7 at the partition after the 3'-1\" WC wall, the hung double vanity (F-43)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-door7-lit-exp-2.png",
+   "bytes": 2580923,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the shared bath: the hung vanity with drawers, the shower's glass panel and tile (F-42)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/shared-bath-lit-exp-2.png",
+   "bytes": 2441546,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the half bath's new vanity under its basin (F-44)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/half-bath-lit-exp-2.png",
+   "bytes": 2565164,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the laundry tub on legs and the wire shelf's brackets (F-45)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/laundry-lit-exp-2.png",
+   "bytes": 2548674,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the passage inside door 3, up at the closed wall over the storage closet (F-46)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/passage-lit-exp-2.png",
+   "bytes": 2288098,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the master walk-in closet's wire shelving and rod (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-wic-lit-exp-2.png",
+   "bytes": 2440551,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the stepped tile base on the stair (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/stair-lit-exp-2.png",
+   "bytes": 2415163,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 3's walk-in closet shelving on its left and front walls (F-48)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom3-wic-lit-exp-2.png",
+   "bytes": 2336648,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the upstairs hall's tile base (F-29)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/upstairs-hall-lit-exp-2.png",
+   "bytes": 2490741,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 1 from its rear-right corner, toward its door and the glass closet doors (door 8)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom1-lit-exp-2.png",
+   "bytes": 2454663,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 2 from its rear corner, toward its door and the walk-in closet's door",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom2-lit-exp-2.png",
+   "bytes": 2468382,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 3 from inside its door, toward the window wall and the wardrobe",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom3-lit-exp-2.png",
+   "bytes": 2463427,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the master bedroom from its front corner, toward the hall door and the walk-in closet's door",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/master-bedroom-lit-exp-2.png",
+   "bytes": 2382026,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: bedroom 2's walk-in closet, its shelving and rod",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/bedroom2-wic-lit-exp-2.png",
+   "bytes": 2319305,
+   "r.ExposureOffset": -2.0
+  },
+  {
+   "spot": "S14 leak pass: the storage closet under the stair, its polished concrete floor (F-47)",
+   "mode": "lit",
+   "file": "work/s11-views-20261126T164252Z/storage-closet-lit-exp-2.png",
+   "bytes": 2495993,
+   "r.ExposureOffset": -2.0
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 36
+}

@@ -14,7 +14,9 @@ From unreal/lighting/lighting.json, with the maths in scripts/lighting_math.py (
    (colour of the light's temperature times its luminance, lumens / (pi x face area)), read back and saved.
 3. Makes or reuses the always-loaded sub-level L_House_Lighting and places, labelled "Lighting <name>" in the outliner
    folder "Lighting": the sun (directional light, lux, atmosphere sun), the sky light (real-time capture), an
-   unbound post-process volume at a high priority (manual exposure, bias = -EV100), and per fixture a rect light (lumens, colour
+   unbound post-process volume at a high priority (manual exposure, bias = -EV100: the look's outside exposure), one
+   bound box volume per `exposure.inside` row at a higher priority with a short blend (the look's inside exposure,
+   S14, D043), and per fixture a rect light (lumens, colour
    temperature, shadows; switched off when the look has the fixtures off) and its glowing face (hidden when off).
    The sun carries the look's name as a tag.
 4. Switches the template's sun and sky light off (Affects World) and hides its height fog, then checks every value it
@@ -40,6 +42,8 @@ HERE = Path(__file__).resolve().parent
 LOOK_TAG = "lighting_look="
 LOCATION_TOLERANCE_CM = 0.05
 EXPOSURE_PRIORITY = 100.0  # above any other unbound volume a later session might add at the default 0
+INSIDE_PRIORITY = EXPOSURE_PRIORITY + 1.0  # the inside boxes win over the outside (unbound) exposure (S14, D043)
+BOX_TOLERANCE_CM = 0.5  # an inside box's placed bounds against its data
 REOPEN = ("close L_House and choose Don't Save, open it again, then run lighting_place.py --check (or --remove) "
           "to see where it stands")
 DIRECTION_TOLERANCE = 1e-4
@@ -215,7 +219,9 @@ def place_sun(data, plan, new):
                       ("light_source_angle", float(data["sun"]["source_angle_deg"])),
                       ("atmosphere_sun_light", True),
                       ("atmosphere_sun_light_index", int(data["sun"]["atmosphere_sun_light_index"])),
-                      ("use_temperature", False), ("cast_shadows", True), ("affects_world", True)))
+                      ("use_temperature", False), ("cast_shadows", True), ("affects_world", True),
+                      ("diffuse_scale", float(plan["sun_surface_scale"])),
+                      ("specular_scale", float(plan["sun_surface_scale"]))))
     actor.set_editor_property("tags", [unreal.Name(LOOK_TAG + plan["look"])])
 
 
@@ -229,20 +235,54 @@ def place_sky(data, new):
                       ("lower_hemisphere_is_black", bool(sky["lower_hemisphere_is_black"])), ("affects_world", True)))
 
 
-def exposure_values(plan):
+def exposure_values(bias):
     return (("override_auto_exposure_method", True), ("auto_exposure_method", unreal.AutoExposureMethod.AEM_MANUAL),
-            ("override_auto_exposure_bias", True), ("auto_exposure_bias", float(plan["exposure_bias"])),
+            ("override_auto_exposure_bias", True), ("auto_exposure_bias", float(bias)),
             ("override_auto_exposure_apply_physical_camera_exposure", True),
             ("auto_exposure_apply_physical_camera_exposure", False))
 
 
+def inside_label(box):
+    return f"exposure inside {box['name']}"
+
+
+def set_exposure_settings(volume, bias):
+    settings = volume.get_editor_property("settings")
+    set_props(settings, exposure_values(bias))
+    volume.set_editor_property("settings", settings)
+
+
+def brush_shape(volume):
+    builder = volume.get_editor_property("brush_builder")
+    return builder.get_class().get_name() if builder is not None else None
+
+
 def place_exposure(data, plan, new):
+    """The outside exposure (unbound) and one inside box per data row (bound, higher priority, blended)."""
     volume = spawn(data, new, "exposure", unreal.PostProcessVolume, data["exposure"]["location_cm"], rotator(0, 0))
     volume.set_editor_property("unbound", True)
     volume.set_editor_property("priority", EXPOSURE_PRIORITY)
-    settings = volume.get_editor_property("settings")
-    set_props(settings, exposure_values(plan))
-    volume.set_editor_property("settings", settings)
+    set_exposure_settings(volume, plan["exposure_bias_outside"])
+    for box in plan["inside_volumes"]:
+        place_inside_exposure(data, plan, box, new)
+
+
+def place_inside_exposure(data, plan, box, new):
+    label = inside_label(box)
+    volume = spawn(data, new, label, unreal.PostProcessVolume, box["centre_cm"], rotator(0, 0))
+    # The editor's box-volume factory gives a volume placed from Python a cube brush (UActorFactoryBoxVolume, a
+    # UCubeBuilder); scaling the actor sizes it. Any other shape, or none, would not cover the box: refuse.
+    if brush_shape(volume) != "CubeBuilder":
+        raise RuntimeError(f"{label}: the placed volume's brush is {brush_shape(volume)}, not a box")
+    _, extent = volume.get_actor_bounds(False)
+    if min(extent.x, extent.y, extent.z) < 1.0:
+        raise RuntimeError(f"{label}: the placed volume has no size ({extent})")
+    half = box["half_size_cm"]
+    volume.set_actor_scale3d(unreal.Vector(half[0] / extent.x, half[1] / extent.y, half[2] / extent.z))
+    volume.set_editor_property("unbound", False)
+    volume.set_editor_property("priority", INSIDE_PRIORITY)
+    volume.set_editor_property("blend_radius", float(data["exposure"]["inside_blend_radius_cm"]))
+    set_exposure_settings(volume, plan["exposure_bias"])
 
 
 def place_fixture(data, fixture, instance, plane, new):
@@ -308,7 +348,8 @@ def check_sun(checks, data, plan, actor):
                                        ("light_source_angle", float(data["sun"]["source_angle_deg"])),
                                        ("atmosphere_sun_light", True),
                                        ("atmosphere_sun_light_index", int(data["sun"]["atmosphere_sun_light_index"])),
-                                       ("affects_world", True)))
+                                       ("affects_world", True), ("diffuse_scale", float(plan["sun_surface_scale"])),
+                                       ("specular_scale", float(plan["sun_surface_scale"]))))
 
 
 def check_sky(checks, data, actor):
@@ -322,10 +363,23 @@ def check_sky(checks, data, actor):
                                              ("affects_world", True)))
 
 
-def check_exposure(checks, data, plan, volume):
+def check_exposure(checks, data, plan, actors):
+    volume = actors["exposure"]
     check(checks, "exposure: unbound", bool(volume.get_editor_property("unbound")), True, volume.get_editor_property("unbound"))
     check_props(checks, "exposure", volume, (("priority", EXPOSURE_PRIORITY),))
-    check_props(checks, "exposure", volume.get_editor_property("settings"), exposure_values(plan))
+    check_props(checks, "exposure", volume.get_editor_property("settings"), exposure_values(plan["exposure_bias_outside"]))
+    for box in plan["inside_volumes"]:
+        label, inside = inside_label(box), actors[inside_label(box)]
+        check(checks, f"{label}: bound", not inside.get_editor_property("unbound"), False, inside.get_editor_property("unbound"))
+        check(checks, f"{label}: box brush", brush_shape(inside) == "CubeBuilder", "CubeBuilder", brush_shape(inside))
+        origin, extent = inside.get_actor_bounds(False)
+        check(checks, f"{label}: centre", near(box["centre_cm"], (origin.x, origin.y, origin.z), BOX_TOLERANCE_CM),
+              box["centre_cm"], xyz(origin))
+        check(checks, f"{label}: half size", near(box["half_size_cm"], (extent.x, extent.y, extent.z), BOX_TOLERANCE_CM),
+              box["half_size_cm"], xyz(extent))
+        check_props(checks, label, inside, (("priority", INSIDE_PRIORITY),
+                                            ("blend_radius", float(data["exposure"]["inside_blend_radius_cm"]))))
+        check_props(checks, label, inside.get_editor_property("settings"), exposure_values(plan["exposure_bias"]))
     rivals = []
     for other in actors_sub.get_all_level_actors():
         # This script's own volumes are left to the expected-set check: a re-run's previous volume still stands
@@ -381,14 +435,15 @@ def instance_path(data, fixture):
 def check_all(data, plan, actors, template):
     """Every value this script sets, read back from the actors given ({label: actor}) and the template's switches."""
     checks = []
-    expected = {"sun", "sky light", "exposure"} | {f"{k} {f['id']}" for f in plan["fixtures"] for k in ("light", "face")}
+    expected = ({"sun", "sky light", "exposure"} | {inside_label(b) for b in plan["inside_volumes"]}
+                | {f"{k} {f['id']}" for f in plan["fixtures"] for k in ("light", "face")})
     check(checks, "actors: exactly the expected set", set(actors) == expected,
           sorted(expected), sorted(actors))
     if set(actors) != expected:
         return checks
     check_sun(checks, data, plan, actors["sun"])
     check_sky(checks, data, actors["sky light"])
-    check_exposure(checks, data, plan, actors["exposure"])
+    check_exposure(checks, data, plan, actors)
     for fixture in plan["fixtures"]:
         check_fixture(checks, data, fixture, actors[f"light {fixture['id']}"], actors[f"face {fixture['id']}"],
                       instance_path(data, fixture))
@@ -471,6 +526,9 @@ def run_check(data, plan, template, report):
     unsaved = sorted(p.get_name() for p in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages() if p.get_name() in levels)
     check(checks, "levels saved", not unsaved, [], unsaved)
     check(checks, "no lighting actors outside the sub-level", not elsewhere, [], [a.get_actor_label() for a in elsewhere])
+    labels = [a.get_actor_label() for a in inside]
+    duplicates = sorted({label for label in labels if labels.count(label) > 1})
+    check(checks, "no two lighting actors share a label", not duplicates, [], duplicates)  # by_label keeps one of each
     report["checks"] = checks
     return checks
 

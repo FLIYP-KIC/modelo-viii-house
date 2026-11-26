@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-02-uf-shell",
-  "exported_at_utc": "2026-11-17T16:58:19+00:00",
+  "exported_at_utc": "2026-11-24T15:02:09+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "e34eafe62f8b26570837f662d9a1418d648ecd40210b82d37136f10f398f1d32",
+  "input_sha256": "3dcb5b16f7145786643651c99ba376d9600ba79ab66af3e9a2c47556e9d0796a",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/02-uf-shell/export-spec.json",
   "drawing_reference": "A-2 upper floor plan; A-3/A-4",
@@ -1372,7 +1372,7 @@
   "fbx": {
     "path": "exports/house-v3.1/02-uf-shell/Modelo-VIII-v3.1-02-uf-shell.fbx",
     "bytes": 164236,
-    "sha256": "57412738d4971161c3528c17dfe7d4b8d6f09c9c1fe962924429b5d54121c379"
+    "sha256": "d2282f5ba0489a8d504a261367180ef5957d15bb65d8b0afa73b3a5f21c24447"
   },
   "fbx_contents": {
     "fbx_version": 7400,
