@@ -120,7 +120,9 @@ its E-1 housing, shining down (the shade is not known), 450 lm (about a 40 W bul
 shadows stay on so its light does not pass through walls. S13 step 3 (D041, the owner's choice: match the inside) added the
 five outdoor lights: E1-034 (porch), E1-035 and E1-036 (carport) and E1-024 (rear overhang) at 1,100 lm, and E1-037 (the
 carport's front pier) as a 450 lm sconce. All 29 are placed (609/609 checks), off in `day`, on in `day-lights-on`; the owner approved the
-outdoor five on 2026-11-18 (D042).
+outdoor five on 2026-11-18 (D042). Since S14 step 3 (D044) the ceiling lights reach 8 m instead of 15 m: 15 m reached past the
+whole house, so with every light on each room paid for nearly every light's shadows. The light within 3 m of a fixture
+changes by under 5 %, and every S14 view stayed within 3 % of its brightness.
 
 | E-1 | Room | Where | Assumed fixture | Lumens | Colour |
 | --- | --- | --- | --- | --- | --- |
@@ -194,6 +196,22 @@ sunset; the "hero" shot at twilight, about 15–30 minutes after sunset, with ev
 on 15 February the sun sets at about 6:24 pm (18° up at 5 pm, 5° at 6 pm). `day` and `day-lights-on` match the interior
 practice; golden-hour and twilight looks would need more interior light (lamps, pendants as `staging`) and the site
 (S15) to read well.
+
+## Speed (S14 step 3, 2026-11-26)
+
+`lookdev_fps.py --spots house` in a 1920 × 954 Play window, Unreal in front; frames per second at the front, the
+raised three-quarter, the living room toward the kitchen and the upper hall:
+
+| Lights | Front | Three-quarter | Living | Upper hall |
+| --- | --- | --- | --- | --- |
+| none (`day`) | 24.9 | 28.1 | 24.2 | 29.5 |
+| all 29 (`twilight`), 15 m reach | 19.4 | 22.1 | 10.5 | 14.0 |
+| all 29 (`twilight`), 8 m reach (kept) | 25.2 | 28.7 | 13.9 | 17.6 |
+
+S11 measured 29.4–36.6 with six lights on a fresher editor and a smaller house; this editor had been open two days and
+used 14 of the Mac's 16 GB while Play ran. Stills and clips render offline, so speed matters only for live walks.
+With every light on the interiors stay slow (PERF-001): shadow settings for the local lights are the next lever,
+changed only with before/after numbers.
 
 ## What this Mac can reach
 

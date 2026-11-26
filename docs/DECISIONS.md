@@ -455,3 +455,13 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   7. **Source rows** in LIGHTING.md for every light, the sun and the sky; stills labelled "orientation assumed".
   8. **Stills per key time** for the owner's lighting review (plan S14's gate).
 - **Why:** plan S14's tasks; the drawings (A-6) set the closet fronts' height; the times of day follow listing-photo practice (LIGHTING.md, LOOK-002). The orientation and the fixture types stay assumptions (D029, RFI-007).
+
+## D044 — the S14 lighting approved: the exposures, the 8 m reach and the review (owner, 2026-11-24 to 26)
+
+- **Trigger:** S14 step 3 ([session](sessions/2026-11-26-claude-s14-step3.md)): brackets of the three new looks, a light-leak pass, speed with every light on, and the stills for plan S14's lighting review.
+- **Answers:**
+  1. **Step 2's pictures** ("Approve the changes", 2026-11-24): the closet fix (F-60) and the outside exposure.
+  2. **Exposures**, each from a one-stop bracket (twilight two stops), inside / outside EV100: `morning` B, 11 / 14 as estimated; `golden-hour` B inside and C outside, 10 / 13.5 (one stop darker outside, so the warm walls do not wash out); `twilight` B both ways, 5 / 6 (one stop brighter than the estimates).
+  3. **The ceiling lights' reach** 15 m → 8 m ("Try the shorter reach", then "Keep the 8 m reach", 2026-11-26): about 30 % faster with every light on (13.9–28.7 fps against 10.5–22.1), every S14 view within 3 % of its brightness.
+  4. **The lighting** ("Approve the lighting", 2026-11-26) on the review sheets: every S14 view at the four times of day.
+- **Why:** plan S14's gate; D043's list. A one-stop step is about what a photographer would change; the reach's falloff window changes the light by under 5 % within 3 m of a fixture. Lumen and shadow settings are unchanged; with every light on, the interiors stay slower than with none (PERF-001).

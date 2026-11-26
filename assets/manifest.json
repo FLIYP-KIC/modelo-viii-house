@@ -1663,6 +1663,11 @@
       "sha256": "b83b09f4f613025f7878a2b74e7e195598d005bc40e8d47422603355804466ec"
     },
     {
+      "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-day-final.json",
+      "bytes": 218478,
+      "sha256": "b38a94e529d9ba32ee3be8087d8f58e491e18e2aad90728cbcd365ebe085b2e4"
+    },
+    {
       "path": "evidence/unreal/2026-11-24-s14-step3/lighting-place-day.json",
       "bytes": 218570,
       "sha256": "2e8a15569b6b2ea93715b8d53c2d252e9ff279ab90b6a353ac10880ba9f0bd14"
@@ -1806,6 +1811,11 @@
       "path": "evidence/unreal/2026-11-24-s14-step3/s14-twilight-outside-bracket.jpg",
       "bytes": 301615,
       "sha256": "5e0a69cc73df5c9faa6e66a58c16612206d4624faec8e5ccdd0e68df7db84c67"
+    },
+    {
+      "path": "evidence/unreal/2026-11-24-s14-step3/verify-final.json",
+      "bytes": 384031,
+      "sha256": "2b76e4f325cdf76cb8e3a3898ad405994ee8f5ee583537236087e0a17950ef76"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
@@ -2360,7 +2370,7 @@
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
       "bytes": 384031,
-      "sha256": "18121695c127d704db45daf7f1a0669c9d81889929b0cf9b0e030ba6eea866c7"
+      "sha256": "2b76e4f325cdf76cb8e3a3898ad405994ee8f5ee583537236087e0a17950ef76"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -2539,8 +2549,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 17513,
-      "sha256": "c33ee81a99edede105967830c633bdd02c733bdf9e7d9ff7ffa2a97a750062d6"
+      "bytes": 18303,
+      "sha256": "b369f729e7cf0b2cf1b75e5e787d54d4f6b6a363a3bbb1009281cb891d379f49"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
