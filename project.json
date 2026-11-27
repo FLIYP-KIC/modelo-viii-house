@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Lighting design (S14) and site and landscape (S15), when the owner chooses"
+  "next_milestone": "Site and landscape (S15): the owner confirms the facing and approves the step 2 list"
 }

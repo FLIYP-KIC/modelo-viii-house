@@ -2113,6 +2113,26 @@
       "sha256": "e5fce575d999fa16b4d635061612eb4e748d8e6b2b2384174f6456cf9c28776c"
     },
     {
+      "path": "evidence/v3/s15-survey/ground-2018-vs-2025.jpg",
+      "bytes": 324105,
+      "sha256": "22d6b2fccf20262e2561ca15c22a71105aed8d09e8325ec0cf13f41bab19306f"
+    },
+    {
+      "path": "evidence/v3/s15-survey/ground-500m-2025.jpg",
+      "bytes": 188655,
+      "sha256": "19d169feead2c65b80c8533ddcc96c11ef9969ff4faf3b1e32560e81d70fa63a"
+    },
+    {
+      "path": "evidence/v3/s15-survey/proposed-layout.jpg",
+      "bytes": 205415,
+      "sha256": "5edd5f28c9aef1194a96969413cce6ebbf914c56267f871e6aced7718355fa12"
+    },
+    {
+      "path": "evidence/v3/s15-survey/site-survey.json",
+      "bytes": 6511,
+      "sha256": "bd12a1a85925afa6f808698704c470ac2d91790b2af193fe576305e55ae7e42d"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

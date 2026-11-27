@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-27 — S15 step 1: the site survey (read-only)
+
+- Morning check: PR #24 (S14) was merged on 2026-11-26; the handoff notes now say so. Unreal's content is unchanged since its last backup (only the merged settings file differs).
+- S15, site and landscape, has started. The owner gave the house's map pin. Public data, with the owner's go-ahead (USGS 1 m lidar from 2018 and 2023–25, OpenStreetMap), shows the lot on the graded pad of a new subdivision just north of Hacienda Isabel: an interior lot, almost flat, with the existing houses' yards about 1.8 m lower behind it.
+- The house probably faces the new street to the north (about 8°), the reverse of the assumed facing: on the looks' date the front would have no direct sun. The owner confirms before anything turns.
+- Free CC0 plants that read as Puerto Rico's south coast were found on Poly Haven; no free realistic palm. A proposed step 2 list (ground, standard driveway and walk, sidewalk and street, block walls) waits for the owner ([session](docs/sessions/2026-11-27-claude-s15-survey.md)).
+
 ## 2026-11-26 — S14 done: the lighting review approved (D044)
 
 - Three new times of day, each at the brightness the owner picked from sample pictures: morning (9:00 am, lights off), golden hour (5:30 pm, lights on; one stop darker outside than first estimated) and twilight (6:45 pm, every light on; one stop brighter).
