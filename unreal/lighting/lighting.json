@@ -5,7 +5,7 @@
  "notes": [
   "Approved by the owner with the S11 reference area's look on 2026-11-11 (LOOK-001, D034); the light itself since D030. The site, the house's orientation and the fixture products stay assumptions (D029, RFI-007).",
   "The 18 S12 fixtures (13 ceiling lights, 5 wall sconces) were approved with the S12 rooms' looks on 2026-11-16 (S12 step 4, D039); their types stay assumptions (RFI-007).",
-  "Sun position from the site, the date and the time (NOAA equations); the house's orientation on its lot is an assumption (site.plan_y_bearing_why).",
+  "Sun position from the site, the date and the time (NOAA equations); the house's orientation on its lot comes from the owner's lot on public maps, not a survey (site.plan_y_bearing_why, D045).",
   "Physically based units: the sun in lux, the fixtures in lumens, exposure in EV100 like a camera. Fixture type, output and colour are assumptions: the E-sheets give positions only (RFI-007).",
   "The template's sun, sky light and height fog in L_House are switched off, not deleted (template_actors); --remove switches them back on."
  ],
@@ -19,8 +19,8 @@
   "latitude_deg": 18.034,
   "longitude_deg": -66.368,
   "status": "owner supplied, 2026-11-09: the neighbourhood (a map pin), not the lot; rounded to 0.001 degree (about 100 m), which moves the sun by under 0.01 degree",
-  "plan_y_bearing_deg": 6.0,
-  "plan_y_bearing_why": "Assumed. The subdivision's streets run east-west, turned about 6 degrees clockwise (satellite view, 2026-11-09, +/- 2 degrees), and its houses face the streets, so a house faces about 186 (south) or 6 (north). This assumes a house on the north side of its street: front to the south, rear (+Y) toward 6 degrees, the living and dining side windows toward 276 (west). A house across the street would have 186 here. The lot is not known (SITE-001)."
+  "plan_y_bearing_deg": 188.0,
+  "plan_y_bearing_why": "S15 (D045): the owner's lot is on the south side of a new street (S15 step 1, the owner's map pin and the USGS lidar), and the owner confirmed on 2026-11-27 that the carport faces that street. The street grid turns 8 +/- 1.5 degrees clockwise from north (unreal/site/site.json), so the front faces about 8 (north), the rear (+Y) 188, the carport side (+X) 278 (west) and the porch, living and dining side (-X) 98 (east). Until then (D029) the front was assumed to face 186 (south). From public maps, not surveyed (SITE-001)."
  },
  "sun": {
   "illuminance_lux": 128000,

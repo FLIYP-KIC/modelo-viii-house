@@ -198,6 +198,16 @@
       "sha256": "baf3c0ef1adc3f8f682ee8bf1ee85ccffe2de2037357288bf7768adee4252aed"
     },
     {
+      "path": "assets/site/terrain-2025.json",
+      "bytes": 1236,
+      "sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02"
+    },
+    {
+      "path": "assets/site/terrain-2025.png",
+      "bytes": 323586,
+      "sha256": "0f8012dd1556d4248be2cb11bfae18611dd9e29d12169a7b5720264b05f6fa24"
+    },
+    {
       "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
       "bytes": 9153552,
       "sha256": "b9113f6d427bc70ced3a5be414f4b21b22be7f5b1dd256ee54947e350e5d2fe5"
@@ -2113,6 +2123,36 @@
       "sha256": "e5fce575d999fa16b4d635061612eb4e748d8e6b2b2384174f6456cf9c28776c"
     },
     {
+      "path": "evidence/v3/s15-step2/blender-aerial.jpg",
+      "bytes": 111458,
+      "sha256": "87d191eb0dd0bca9ef2e812444eb6839b6faef03b950975259b7bb0cf905e522"
+    },
+    {
+      "path": "evidence/v3/s15-step2/blender-frontage.jpg",
+      "bytes": 78252,
+      "sha256": "5f657c27788f2d858ebfc40f36042d0db3b63754a8b779f3cdd664340b7f243a"
+    },
+    {
+      "path": "evidence/v3/s15-step2/blender-porch.jpg",
+      "bytes": 54784,
+      "sha256": "e676b1e42a6e904b2e3e74db544cad5e56849c899966b3f19be2134ec4edd98b"
+    },
+    {
+      "path": "evidence/v3/s15-step2/blender-rear.jpg",
+      "bytes": 76940,
+      "sha256": "c08d33f6c8d42c404e06d51c61a783e6f8d11419fe45256962baf8503ad35cb8"
+    },
+    {
+      "path": "evidence/v3/s15-step2/blender-street.jpg",
+      "bytes": 65318,
+      "sha256": "14185c4eec25fedfa6578505ec544d0e821d52bb98d8af9532f8f04e37c9fae0"
+    },
+    {
+      "path": "evidence/v3/s15-step2/blender-wide.jpg",
+      "bytes": 116910,
+      "sha256": "472215ff56121e8a893cbece08225e72098fb049cdb69bc3ff73abe16ab9f951"
+    },
+    {
       "path": "evidence/v3/s15-survey/ground-2018-vs-2025.jpg",
       "bytes": 324105,
       "sha256": "22d6b2fccf20262e2561ca15c22a71105aed8d09e8325ec0cf13f41bab19306f"
@@ -2498,6 +2538,21 @@
       "sha256": "dbc76fd303ab3222ed46db79ef1258389e79526c3ea0b763940b48aec69b5b78"
     },
     {
+      "path": "exports/site/s15/site-build-record.json",
+      "bytes": 1393,
+      "sha256": "439c494b00fb90ddf2bf188ffd1c87b50be6d626fd087c1a1d6e85e20638d1f7"
+    },
+    {
+      "path": "exports/site/s15/site_ground.glb",
+      "bytes": 2414124,
+      "sha256": "bd9abd1e273498634129338b55e8fa226ea0d703f41d51a228efd412fadc3c1d"
+    },
+    {
+      "path": "exports/site/s15/site_works.glb",
+      "bytes": 338932,
+      "sha256": "5def35d4678a4f2ef8e6f6a0466d217c49eddaf86868adf0817cc9ba06f8b88b"
+    },
+    {
       "path": "exports/staging/s11/counter_stool.glb",
       "bytes": 35364,
       "sha256": "28482f4d6346b7427c281ee87c6fd8ed1be444ba6dee2cdc860b0bee71c51976"
@@ -2579,18 +2634,23 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 14702,
-      "sha256": "92347c4acf2d9262e2c614180b1171a5407222f11443ae69c66d3faa0715005e"
+      "bytes": 14828,
+      "sha256": "21adf770e41229c56337528b8f82acad87ed4d7ffc4f1b57721dc39eea1dd2b3"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 30425,
-      "sha256": "e7b8e4a0eae568f5b1db42ebc25320792649f7e4169c33ee750c6e5cc02b5c2a"
+      "bytes": 31606,
+      "sha256": "445d8b470a0287c884f999d714ff7687305a93755b929e826a1b02e834e606ae"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 21010,
-      "sha256": "a72aebcb4bb3d47253a88c086cb04bf227306fe9121ace5c276f77030c794f67"
+      "bytes": 22375,
+      "sha256": "39ccd691d5e5f7e3c494a9ad7b9089f3fcbc2c46ca657711d042e11c54009d1a"
+    },
+    {
+      "path": "unreal/site/site.json",
+      "bytes": 6377,
+      "sha256": "03f9f92ee3852f4d1eec184363bae47a4079aaef383312e2988c9dad15223515"
     },
     {
       "path": "unreal/staging/staging.json",

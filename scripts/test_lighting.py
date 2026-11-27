@@ -112,19 +112,27 @@ class DirectionTests(unittest.TestCase):
         self.assertAlmostEqual(lm.sun_rotation_unreal(180, 40, 0.0)[0], -40, places=9)
 
     def test_light_enters_from_the_sun_side_of_the_house(self):
-        # Checked against the plan, not the formula: with the front to the south (bearing 6), a western sun shines in
-        # through the house's left (-X) side, so its light travels along +X; a southern sun shines in through the front
-        # (the house's -Y), so its light travels toward the rear, the house's +Y, which is Unreal -Y.
+        # Checked against the plan, not the formula: with the front to the north (bearing 188, S15 / D045), a western
+        # sun shines in through the house's right (+X, carport) side, so its light travels along -X; a southern sun
+        # shines in through the rear (the house's +Y), so its light travels toward the front, the house's -Y, which is
+        # Unreal +Y.
         bearing = DATA["site"]["plan_y_bearing_deg"]
+        self.assertAlmostEqual(bearing, 188.0, places=6)
         west = lm.forward_from_rotation(*lm.sun_rotation_unreal(270, 30, bearing))
-        self.assertGreater(west[0], 0.85)
+        self.assertLess(west[0], -0.85)
         self.assertLess(west[2], 0)
-        south = lm.forward_from_rotation(*lm.sun_rotation_unreal(186, 30, bearing))
-        self.assertLess(south[1], -0.85)
-        # The default look's afternoon sun (south-west) comes in through the front-left: +X and toward the rear.
+        south = lm.forward_from_rotation(*lm.sun_rotation_unreal(188, 30, bearing))
+        self.assertGreater(south[1], 0.85)
+        # The default look's afternoon sun (south-west) comes in through the rear-right: toward -X and the front.
         plan = lm.look_plan(DATA, RECORD)
         sun = lm.forward_from_rotation(plan["sun_rotation"]["pitch"], plan["sun_rotation"]["yaw"])
-        self.assertTrue(sun[0] > 0 and sun[1] < 0 and sun[2] < 0, sun)
+        self.assertTrue(sun[0] < 0 and sun[1] > 0 and sun[2] < 0, sun)
+
+    def test_orientation_matches_the_site_grid(self):
+        # The rear points along the street grid's bearing turned half round: the carport faces the new street (D045).
+        site = json.loads((ROOT / "unreal/site/site.json").read_text(encoding="utf-8"))
+        self.assertAlmostEqual(DATA["site"]["plan_y_bearing_deg"], (site["layout"]["grid_bearing_deg"] + 180) % 360, places=6)
+        self.assertAlmostEqual(lm.bearing_of_house_direction(0, -1, DATA["site"]["plan_y_bearing_deg"]), 8.0, places=6)
 
     def test_azimuth_wraps_smoothly(self):
         a = lm.forward_from_rotation(*lm.sun_rotation_unreal(359.5, 40, 6.0))
@@ -134,7 +142,7 @@ class DirectionTests(unittest.TestCase):
     def test_site_orientation(self):
         bearing = DATA["site"]["plan_y_bearing_deg"]
         self.assertTrue(0 <= bearing < 360)
-        # The documented reading: front about 186, the living and dining side windows (the house's -X) about 276.
+        # The documented reading (D045): front about 8, the living and dining side windows (the house's -X) about 98.
         self.assertAlmostEqual(lm.bearing_of_house_direction(0, -1, bearing), (bearing + 180) % 360, places=9)
         self.assertAlmostEqual(lm.bearing_of_house_direction(-1, 0, bearing), (bearing + 270) % 360, places=9)
 

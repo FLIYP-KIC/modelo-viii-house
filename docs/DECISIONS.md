@@ -465,3 +465,18 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   3. **The ceiling lights' reach** 15 m → 8 m ("Try the shorter reach", then "Keep the 8 m reach", 2026-11-26): about 30 % faster with every light on (13.9–28.7 fps against 10.5–22.1), every S14 view within 3 % of its brightness.
   4. **The lighting** ("Approve the lighting", 2026-11-26) on the review sheets: every S14 view at the four times of day.
 - **Why:** plan S14's gate; D043's list. A one-stop step is about what a photographer would change; the reach's falloff window changes the light by under 5 % within 3 m of a fixture. Lumen and shadow settings are unchanged; with every light on, the interiors stay slower than with none (PERF-001).
+
+## D045 — the S15 site from the owner's lot on public maps (owner: "Yes, approve the list", 2026-11-27)
+
+- **Trigger:** S15 step 1, the site survey ([session](sessions/2026-11-27-claude-s15-survey.md)), from the owner's map pin; S15 step 2 ([session](sessions/2026-11-27-claude-s15-step2.md)).
+- **Answers:**
+  1. **The facing:** the carport opens onto the new street to the north (the owner, answering "Does your carport open onto the new street to the north?"). `plan_y_bearing_deg` 6 → 188: the front faces about 8° (north), the rear 188°, the carport side (+X) 278° (west), the porch, living and dining side (−X) 98° (east). D029's assumption (front to the south) ends; the looks keep their dates and times (15 February), so the front has no direct sun in them.
+  2. **The step 2 list,** as proposed in the survey record: the site's basis, the facing, the ground, standard paving, block walls, CC0 surface textures asked for one by one, and pictures before step 3.
+- **What it means:**
+  - **Basis:** the ground is the USGS 3DEP 1 m lidar of 2023–25 around the pin (public domain), graded where the new street and its lots go; the existing neighbours come from OpenStreetMap and the lidar. Everything is labelled "from public maps, not surveyed". The street, the neighbours' lots, the walls and the lot sizes are `proposed`. This replaces D012/D017's "illustrative" for the ground, the street and the existing houses (SITE-001).
+  - **Layout** (`unreal/site/site.json`): the property line 10'-0" in front of the carport (A-1, P-1), a 1.15 m sidewalk, a 1.5 m planting strip holding the P-1 meter, valve and cleanout, a 6" curb and an 8 m street; 11 m wide lots (a placeholder) 24.35 m deep, the rear line 13 m behind the pin; the street follows its graded bed's long profile (about 1.4 m up to the east end, 2.6 m down to the west end), each lot flat at its own level, the house's lot at the house's grade.
+  - **Paving:** a broom-finished concrete driveway the carport's width, falling 5 % to the sidewalk, with an apron and a curb cut clear of the meter; the master's indicative walk from the sidewalk to the porch steps.
+  - **Walls:** 1.8 m plastered block walls between the lots from the house's front line back, and at the rear, where they retain the drop to the existing yards; the front left open, as drawn.
+  - **Privacy:** the pin's coordinates stay out of the repository (`.local/site-pin.json`, git-ignored, on the owner's Mac); the heights are committed without them.
+  - **Built:** `scripts/site_detail.py` (pure Python) and `scripts/site_build.py` make two `.glb` models in house coordinates; Unreal places them with the S11 staging placer (`--staging unreal/site/site.json`) in their own sub-level, `L_House_Site`. The house is not touched.
+- **Why:** the owner's lot is known; public 1 m lidar and map data give the real ground, street grid and neighbours, and the drawings fix the front yard. A survey or the developer's lot plan would replace the placeholders.

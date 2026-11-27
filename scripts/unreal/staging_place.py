@@ -25,6 +25,10 @@ From unreal/staging/staging.json, in this order:
    (IMPORT-001), and makes L_House the current level again.
 
 It never touches the house's imported actors or their sub-levels. verify_house.py needs --allow "Staging" afterwards.
+
+S15 (D045) places the site with the same script: --staging unreal/site/site.json (sub-level L_House_Site, outliner
+folder "Site", label prefix "Site | "; two models built by scripts/run_site_build.py in house coordinates, whose
+bounds come from their build record: "bounds_from_record"); verify_house.py then needs --allow "Site" as well.
 Writes work/staging-place-<mode>-<UTC>.json.
 """
 
@@ -84,8 +88,15 @@ def checked_source(data, model, spec):
         record = json.loads(common.repo_path(data["built"]["record"], ".json", "exports").read_text(encoding="utf-8"))
         rows = [r for r in record["pieces"] if r["piece"] == model]
         if record.get("status") != "built" or len(rows) != 1:
-            raise RuntimeError(f"{model}: not in {data['built']['record']}; run scripts/run_staging_build.py")
-        folder, source, extent = common.REPO, common.REPO / rows[0]["file"], pieces_lib.extent(pieces_lib.PIECES[model])
+            raise RuntimeError(f"{model}: not in {data['built']['record']}; run its build (scripts/run_staging_build.py "
+                               "or scripts/run_site_build.py)")
+        # a staging piece's extent comes from its boxes; a site model (S15) is built in house coordinates and its
+        # record carries its bounds
+        if data["built"].get("bounds_from_record"):
+            extent = tuple(map(tuple, rows[0]["bounds_m"]))
+        else:
+            extent = pieces_lib.extent(pieces_lib.PIECES[model])
+        folder, source = common.REPO, common.REPO / rows[0]["file"]
     for row in rows:
         path = folder / row["file"]
         if not path.is_file() or sha256(path) != row["sha256"]:
@@ -238,7 +249,7 @@ def place(data, piece, mesh, built_materials, new):
 
 def dress(data, piece, actor, location, built_materials):
     actor.set_actor_label(f"{data['label_prefix']}{piece['name']}")
-    actor.set_folder_path(OUTLINER_FOLDER)
+    actor.set_folder_path(data.get("outliner_folder", OUTLINER_FOLDER))
     slots = {}
     if data["models"][piece["model"]]["source"] == "built":
         component = actor.static_mesh_component

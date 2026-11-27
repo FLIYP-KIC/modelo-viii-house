@@ -253,7 +253,16 @@
    "why": "S11 staging (D028), no Blender material: the built rug's natural flat-woven jute, placed by staging_place.py"},
   {"name": "MI_Staging_Screen", "parent": "M_Arch_Metal", "status": "staging",
    "base_colour": [0.02, 0.02, 0.02], "scalars": {"Metallic": 0.0, "Roughness": 0.06},
-   "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"}
+   "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"},
+  {"name": "MI_Site_DryGround", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.24, 0.21, 0.15], "scalars": {"Roughness": 0.95, "MacroAmount": 0.2, "MacroScale_m": 8.0},
+   "why": "S15 step 2 (D045), no Blender material: the lidar ground around the lot (unreal/site/site.json): Santa Isabel's dry south coast, bare soil and dry grass, a flat stand-in until a CC0 ground texture is chosen (each download asked first)"},
+  {"name": "MI_Site_Lawn", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.12, 0.16, 0.06], "scalars": {"Roughness": 0.95, "MacroAmount": 0.15, "MacroScale_m": 4.0},
+   "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3"},
+  {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.1, 0.1, 0.1], "scalars": {"Roughness": 0.85, "MacroAmount": 0.1, "MacroScale_m": 6.0},
+   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

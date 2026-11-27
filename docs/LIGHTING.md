@@ -2,7 +2,7 @@
 
 Written in plan session S11, step 5 (2026-11-09), for the living/kitchen reference area (LOOK-001). S14 extends it to
 the whole house. Decisions behind it: D004 (Unreal owns presentation), D008 (Mac rendering), D017 (generic site),
-D029 (the neighbourhood and the assumed orientation). The owner approved this lit look for the reference area on 2026-11-09 (D030), and with the whole look on 2026-11-11
+D029 (the neighbourhood) and D045 (the owner's lot: the front faces about 8°, north, `plan_y_bearing_deg` 188; until S15 the front was assumed to face south). The owner approved this lit look for the reference area on 2026-11-09 (D030), and with the whole look on 2026-11-11
 (LOOK-001, D034): the data's `status` is `approved`. The 18 lights of the S12 rooms were approved with their
 looks on 2026-11-16 (D039). The site, the house's orientation and the fixture products stay
 assumptions (D029, RFI-007).
@@ -156,10 +156,10 @@ Plan S14 asks for a source for every light. The outdoor five were added in S13 s
 | E1-036 | carport ceiling, right | same | 1,100 lm | 3000 K | same |
 | E1-024 | under the upper floor's rear overhang | same | 1,100 lm | 3000 K | same |
 | E1-037 | the carport's front pier | LED wall sconce, shining down | 450 lm | 3000 K | same |
-| Sun | the site (D029), the look's date and time | directional light, atmosphere sun | 128,000 lux outside the atmosphere | from the sky atmosphere | NOAA solar position; orientation assumed (D029, SITE-001) |
+| Sun | the site (D029), the look's date and time | directional light, atmosphere sun | 128,000 lux outside the atmosphere | from the sky atmosphere | NOAA solar position; orientation from the owner's lot on public maps (D045, SITE-001), not surveyed |
 | Sky | the template's sky atmosphere and clouds | sky light, real-time capture | intensity 1 | from the sky | Unreal's sky atmosphere; no HDRI |
 
-Every still says **orientation assumed**: the lot is not known, so the sun's direction on the house is illustrative.
+Stills before S15 step 2 say **orientation assumed** (front to the south). Since D045 (2026-11-27) the facing comes from the owner's lot on public maps: stills say **orientation from public maps, not surveyed**. On the looks' date (15 February) the front has no direct sun.
 
 ## Looks
 

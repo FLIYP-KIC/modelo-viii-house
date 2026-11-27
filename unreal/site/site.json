@@ -1,0 +1,83 @@
+{
+ "schema_version": 1,
+ "purpose": "Plan S15 (D045): the owner's lot and its street, built by script and placed by scripts/unreal/staging_place.py --staging unreal/site/site.json in its own sub-level of L_House. The ground is the USGS 1 m lidar (2023-25) around the owner's pin, graded flat where the new street and its lots go; the paving, curbs and walls are built from the layout below (scripts/site_detail.py). Everything is 'from public maps, not surveyed'; the street, the neighbours' lots and every wall are `proposed`. House metres (Blender coordinates): +X left to right on A-1, +Y from the front (carport) to the rear, z 0 at the floor, the ground at -0'-8\" (A-3).",
+ "status": "proposed",
+ "decision": "D045",
+ "sublevel": "/Game/House/Maps/L_House_Site",
+ "content": "/Game/House/Site",
+ "label_prefix": "Site | ",
+ "outliner_folder": "Site",
+ "pipeline": "/Game/House/Pipelines/Staging_GLTFAssets_CombineAll",
+ "pipeline_source": "/Interchange/Pipelines/DefaultGLTFAssetsPipeline.DefaultGLTFAssetsPipeline",
+ "material_pipeline": "/Interchange/Pipelines/DefaultGLTFPipeline.DefaultGLTFPipeline",
+ "built": {
+  "record": "exports/site/s15/site-build-record.json",
+  "bounds_from_record": true,
+  "materials": {
+   "Site ground": "MI_Site_DryGround",
+   "Site lawn": "MI_Site_Lawn",
+   "Site concrete": "MI_Concrete_Exposed",
+   "Site asphalt": "MI_Site_Asphalt",
+   "Site wall": "MI_Plaster_WarmWhite"
+  }
+ },
+ "models": {
+  "site_ground": {"source": "built"},
+  "site_works": {"source": "built"}
+ },
+ "pieces": [
+  {"name": "Ground", "model": "site_ground", "location_m": [0, 0, 0], "facing_deg": -90, "why": "the lidar ground around the lot, 440 x 440 m, graded under the new street and its lots; built in house coordinates, so it is placed at the origin unturned"},
+  {"name": "Paving and walls", "model": "site_works", "location_m": [0, 0, 0], "facing_deg": -90, "why": "lot lawns, driveways, walks, sidewalks, planting strips, curbs, the street and the block walls; built in house coordinates"}
+ ],
+ "terrain": {
+  "heights": "assets/site/terrain-2025.png",
+  "record": "assets/site/terrain-2025.json",
+  "half_size_m": 220.0,
+  "spacing_m": 2.0
+ },
+ "layout": {
+  "grade_m": -0.2032,
+  "grade_why": "A-3: the ground 8\" below the first floor; the lot is graded flat at it (the pad at the pin, S15 step 1)",
+  "grid_bearing_deg": 8.0,
+  "grid_bearing_why": "S15 step 1: the street grid turns 8 +/- 1.5 degrees clockwise from north (OpenStreetMap street 7.0, building edges 9.3, lidar lot walls about 7.5). The owner confirmed on 2026-11-27 that the carport faces the new street to the north, so the house's +Y (rear) points to 180 + 8 = 188 (lighting.json plan_y_bearing_deg)",
+  "pin_in_house_m": [3.835, 8.3],
+  "pin_why": "The owner's pin taken as the house's centre across the street (X 3.835, half the 7.67 m width) and 8.3 m behind the carport front, which puts the new street's centre 18.2 m north of the pin, between the screenshot's dirt road (about 17 m) and the lidar's lowest line (22 m). The pin's own coordinates stay out of the repository (.local/site-pin.json on the owner's Mac)",
+  "lot_width_m": 11.0,
+  "lot_width_why": "placeholder: the 7.67 m house plus about 1.67 m each side; the lot's real width is not known",
+  "lots": [-8, 6],
+  "lots_why": "lot i is centred 11 i m east-south-east of the house's lot (lot 0); -8 to 6 cover the graded strip of the 2023-25 lidar, about 90 m west and 70 m east of the house. Lots across the street face it, turned 180 degrees; odd lots are mirrored, as a developer alternates a model",
+  "front_line_y": -3.048,
+  "front_line_why": "A-1 and P-1: the property line 10'-0\" in front of the carport",
+  "rear_line_y": 21.3,
+  "rear_line_why": "13 m behind the pin, just clear of the existing houses' rear (OpenStreetMap: the nearest comes to 13.4 m) and on top of the lidar's 1.8 m drop to their yards; a 5.3 m back yard",
+  "sidewalk_y": [-3.048, -4.2],
+  "strip_y": [-4.2, -5.7],
+  "curb_y": [-5.7, -5.85],
+  "pavement_y": [-5.85, -13.85],
+  "cross_section_why": "P-1: the sidewalk behind the property line, then a planting strip that holds the water meter, its valve and the site cleanout (Y -4.23 to -4.99); a 6\" curb; an 8 m street (standard, proposed). The far side mirrors this about the street's centre (Y -9.85)",
+  "sidewalk_top": -0.15,
+  "strip_top": -0.175,
+  "curb_top": -0.15,
+  "low_curb_top": -0.27,
+  "gutter_top": -0.30,
+  "crown_top": -0.22,
+  "levels_why": "the P-1 boxes' tops are at -0.15 (meter, valve) and -0.169 (cleanout): the sidewalk is flush with the meter, the strip just under the cleanout; a 15 cm curb face over the gutter; a 2 % crown; the curb drops to a 3 cm lip at each driveway",
+  "driveway_x": [1.27, 7.67],
+  "driveway_why": "A-1: the carport's full width (the master's indicative driveway, X 1.271-7.672); it falls from the carport floor (z 0) to the sidewalk, 5 %",
+  "apron_x": [1.95, 7.37],
+  "apron_why": "the curb cut and the driveway apron across the planting strip, kept clear of the meter and valve (X 1.49-1.79, P-1) and inside the 19'-0\" between the carport piers",
+  "walk_x": [0.091, 1.158],
+  "walk_y_end": 5.121,
+  "walk_top": -0.17374,
+  "walk_why": "the master's indicative entrance walkway (X 0.091-1.158, top -0.174; splash block A2-008 sits on it) from the sidewalk to the porch's lower step (Y 5.121); its first metre rises to the sidewalk",
+  "side_wall_from_y": 0.0,
+  "wall_height_m": 1.8,
+  "wall_thickness_m": 0.15,
+  "rear_wall_thickness_m": 0.2,
+  "walls_why": "proposed (not drawn): plastered block walls 1.8 m high between lots, from the house's front line back, and at the rear, where the rear wall also retains the 1.8 m drop to the existing yards; the front stays open, as drawn. The rear walls run 15 m past the last lots so the graded ground can fall to the natural ground behind them",
+  "profile_window_m": 20.0,
+  "profile_why": "the new street is not flat: its graded bed in the 2023-25 lidar rises about 1.4 m east of the house and falls about 2.6 m to the west end. The street, curbs, strips and sidewalks follow that bed's profile (the ground along the street's centre line, averaged over 20 m); each lot is flat at the profile's height at its centre; the house's lot keeps the house's grade",
+  "blend_m": 15.0,
+  "blend_why": "beyond the last lots the graded ground falls back to the lidar ground over 15 m"
+ }
+}

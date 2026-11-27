@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-27 — S15 step 2: the ground, the paving and the walls (D045)
+
+- The owner confirmed that the carport faces the new street to the north and approved the list. The house now faces about 8° (north) for the sun; the looks keep their dates and times.
+- The site is built from the 2023–25 lidar around the lot: the ground over 440 × 440 m, and a new street with 30 lots, each with a lawn, a concrete driveway falling 5 % from the carport, a walk to the porch, a sidewalk, a planting strip that holds the water meter, valve and cleanout, a curb, and 1.8 m block walls at the sides and rear. The street follows its real slope (1.4 m up to the east, 2.6 m down to the west), so each lot sits at its own level; the house's lot keeps the house's level.
+- Checked under the house in Blender, by 23 new offline tests and by a code review, whose findings are fixed. The lot's coordinates stay out of the project files. Next: the owner runs one line in Unreal ([session](docs/sessions/2026-11-27-claude-s15-step2.md)).
+
 ## 2026-11-27 — S15 step 1: the site survey (read-only)
 
 - Morning check: PR #24 (S14) was merged on 2026-11-26; the handoff notes now say so. Unreal's content is unchanged since its last backup (only the merged settings file differs).

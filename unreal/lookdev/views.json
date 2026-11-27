@@ -5,7 +5,7 @@
   "level": "/Game/House/Maps/L_LookDev",
   "label_prefix": "LookDev ",
   "floor": {"centre": [0, 0, 0], "size_m": 6, "material": "MI_LookDev_FloorTile"},
-  "sample_wall": {"columns_x": [-275, -165, -55, 55, 165, 275], "rows_z": [50, 160, 270, 380, 490], "y": 350, "label_size_cm": 6},
+  "sample_wall": {"columns_x": [-275, -165, -55, 55, 165, 275], "rows_z": [50, 160, 270, 380, 490, 600], "y": 350, "label_size_cm": 6},
   "reference_cube": {"centre": [50, -50, 50], "material": "MI_LookDev_Grey18"},
   "grey_card": {"centre": [-200, -150, 120], "scale": [0.3, 0.02, 0.4], "material": "MI_LookDev_Grey18"},
   "chrome_ball": {"centre": [-100, -150, 120], "diameter_cm": 30, "material": "MI_LookDev_ChromeBall"},
@@ -156,6 +156,16 @@
    {"id": "master-bedroom", "name": "S14 leak pass: the master bedroom from its front corner, toward the hall door and the walk-in closet's door", "location": [720, -100, 420], "rotation": [-12, -133, 0]},
    {"id": "bedroom2-wic", "name": "S14 leak pass: bedroom 2's walk-in closet, its shelving and rod", "location": [160, -1170, 420], "rotation": [-15, 133, 0]},
    {"id": "storage-closet", "name": "S14 leak pass: the storage closet under the stair, its polished concrete floor (F-47)", "location": [475, -740, 110], "rotation": [-25, 25, 0]}
+  ],
+  "s15": [
+   {"id": "street-front", "name": "S15 step 2: the front from the sidewalk across the new street", "location": [384, 1600, 145], "rotation": [0, -90, 0]},
+   {"id": "street-west", "name": "S15 step 2: the street from 26 m west, the house among its neighbours' lots", "location": [3000, 985, 75], "rotation": [2, -159, 0]},
+   {"id": "street-east", "name": "S15 step 2: the street from 26 m east, up the street's slope", "location": [-2200, 985, 170], "rotation": [0, -21, 0]},
+   {"id": "frontage", "name": "S15 step 2: the driveway, the sidewalk, the planting strip with the P-1 meter, valve and cleanout, and the curb, from the street", "location": [450, 700, 130], "rotation": [-12, -90, 0]},
+   {"id": "porch-walk", "name": "S15 step 2: the walk from the sidewalk to the porch steps (splash block A2-008 on it)", "location": [-50, 260, 145], "rotation": [-8, -81, 0]},
+   {"id": "rear-over-wall", "name": "S15 step 2: the back yard and the rear wall from a neighbour's upper floor behind", "location": [384, -3000, 450], "rotation": [-10, 90, 0]},
+   {"id": "aerial-front", "name": "S15 step 2: the lot from above the street", "location": [384, 4000, 2500], "rotation": [-32, -90, 0]},
+   {"id": "aerial-wide", "name": "S15 step 2: the new street and its lots, the hills behind", "location": [-6000, 6000, 6000], "rotation": [-34, -43, 0]}
   ]
  }
 }
