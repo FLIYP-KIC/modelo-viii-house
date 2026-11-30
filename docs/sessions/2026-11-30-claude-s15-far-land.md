@@ -113,8 +113,13 @@ Ground 105 and 110 darker and rockier) with "Yes, download it".
   colour (0.24, 0.20, 0.13), a little lighter and less saturated than the photo, toward the satellite picture's pale
   graded ground; normal 0.8; `MI_Site_FarGround`'s flat colour matches that target, so the joint 220 m out stays
   hidden. ASSET_SOURCES row added. `test_lookdev_data.py` passes.
-- Next: the owner runs `s15_site_step2.py` once more (the look-dev build imports the texture and rebuilds the
-  instance; everything else is reused).
+- First Unreal run (16:38 AST, `s15_site_step2.py`): all six steps passed (look-dev 38 instances, 22 textures;
+  placement reused all three models; house check 19/19; 16/16 pictures). Close up (over the rear wall) the ground
+  reads as dry dirt with pebbles. Two faults: from above, the 2.8 m repeat shows as a grid, and the porch picture
+  carried a see-through dark band and a ghosted panel at the porch that no earlier run had (taken 66 s after the
+  look-dev build; probably the lighting and shadow caches still settling after the rebuild: to confirm on a retake).
+  Fix for the grid: `MacroAmount` 0.3 (the master's most) over 20 m, `TextureContrast` 0.75.
+- Next: the owner runs `s15_site_step2.py` once more.
 
 ## Validation
 
