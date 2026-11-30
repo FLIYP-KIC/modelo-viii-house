@@ -3,7 +3,7 @@
 ## 2026-11-30 — S15: step 2 approved; the far land and sea (D046)
 
 - The owner approved the far land on the Unreal pictures ("Approve"). Next: the textures, each download asked for first.
-- The first texture: the owner approved downloading ambientCG's Ground 109 (dry dirt with small pebbles, free CC0, 32 MB) for the dry ground. Checked and set on the ground; next, the owner runs the Unreal line to see it.
+- The first texture: the owner approved downloading ambientCG's Ground 109 (dry dirt with small pebbles, free CC0, 32 MB) for the dry ground. Checked and set on the ground. In Unreal it reads as dry dirt with pebbles up close; from above its repeat showed as a grid, now toned down. A first picture's odd marks at the porch were gone on the retake ([sheet](evidence/unreal/2026-11-30-s15-ground-texture/s15-ground-site-sheet.jpg)).
 - The owner approved the ground, paving and walls and chose to close the ground's edge with real land ("Approve, real land").
 - One more download from the same government elevation service (4.3 MB, under the owner's 5 MB limit): the land about 10 km around the lot at 20 m squares, from the mountains to the north to the sea about 8 km south. The lot's coordinates stay out of the project files.
 - The far land joins the detailed ground with no gap, carries on to the horizon, and the sea lies at sea level beyond the shore. Checked by 9 new offline tests, a code review and in Blender, then placed in Unreal by the same line: both ends of the street now end in real hills and no view reaches the end of the ground ([session](docs/sessions/2026-11-30-claude-s15-far-land.md)).

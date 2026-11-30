@@ -119,7 +119,12 @@ Ground 105 and 110 darker and rockier) with "Yes, download it".
   carried a see-through dark band and a ghosted panel at the porch that no earlier run had (taken 66 s after the
   look-dev build; probably the lighting and shadow caches still settling after the rebuild: to confirm on a retake).
   Fix for the grid: `MacroAmount` 0.3 (the master's most) over 20 m, `TextureContrast` 0.75.
-- Next: the owner runs `s15_site_step2.py` once more.
+- Retake (16:44 AST, the same line): all six steps passed, house check 19/19, 16/16 pictures
+  ([sheet](../../evidence/unreal/2026-11-30-s15-ground-texture/s15-ground-site-sheet.jpg),
+  [first run against the retake](../../evidence/unreal/2026-11-30-s15-ground-texture/first-run-vs-retake.jpg)). The
+  porch's dark band and ghosted panel are gone: they were the caches settling after the first build, not the scene.
+  From above, the repeat is broken into large patches and only faintly visible; step 3's plants cover most of it.
+  Close up the ground reads as dry dirt with pebbles. Waits for the owner's approval.
 
 ## Validation
 

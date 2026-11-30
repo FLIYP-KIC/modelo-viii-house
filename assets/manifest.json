@@ -1883,6 +1883,36 @@
       "sha256": "c093a7c6934affe7f6878764476e8b3e795996aa83aecd32783339a45bfd072c"
     },
     {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/first-run-vs-retake.jpg",
+      "bytes": 101496,
+      "sha256": "27356a3d4a11821dd170f8490aa2c041b3d686b36a6049acbe18837df910b880"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/lookdev-build.json",
+      "bytes": 29711,
+      "sha256": "42577cbec5e034b24b51e9796bed582181bd770970ddd24bc21b50ab431a354f"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/rear-over-wall.jpg",
+      "bytes": 89215,
+      "sha256": "bdaf7d218fffa27ae6fefa8a056cad794a4e1f80679422fdd4940f353d5c9b96"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/s11-views-s15.json",
+      "bytes": 3738,
+      "sha256": "1b93ef879d8fbceeabcfc015ca8a3b0a88e0e40bd9421bf85882f675a0254a87"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/s15-ground-site-sheet.jpg",
+      "bytes": 343475,
+      "sha256": "4aa41c8e379e9fe6e7c8d4925453330c88d4cc3fcadd79c1e1f08235c430f7e5"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-ground-texture/verify-after.json",
+      "bytes": 384031,
+      "sha256": "2b55179acfd1a927787809dbbe12ea2428eeacdc52d5d56f63db6934cebeef7e"
+    },
+    {
       "path": "evidence/unreal/2026-11-30-s15-step2/aerial-wide.jpg",
       "bytes": 87969,
       "sha256": "c778616c401cef999ee7a63c17644e13531e0fd33b86814e21aa3116eadf2c54"
