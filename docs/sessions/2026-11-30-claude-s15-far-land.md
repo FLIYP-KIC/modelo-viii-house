@@ -108,8 +108,12 @@ read as Puerto Rico's dry south coast.
   step 3's plants will set it.
 - The lot's real size and survey (SITE-001); RFI-005; a summer look (step 4).
 
+## Owner's answer
+
+2026-11-30: "Approve": the far land and sea are approved as pictured (D046).
+
 ## Next action
 
-The owner's approval of the far land on the sheet. Then the texture downloads one by one (ground, grass, asphalt,
+Done: the owner approved the far land. Next: the texture downloads one by one (ground, grass, asphalt,
 broom concrete), then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
