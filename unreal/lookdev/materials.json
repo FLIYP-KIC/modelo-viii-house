@@ -57,6 +57,18 @@
    "linear_mean": [0.213, 0.162, 0.093],
    "why": "ambientCG Ground 109, the owner's download for the dry ground (S15, 2026-11-30): beige-brown dry dirt with small pebbles, the bare graded ground around a new subdivision. ambientCG gives its size, about 2.8 x 2.8 m (the 2048 x 2048 photo). No ARM map: the ground's roughness is even; the colour map's linear mean measured (0.213, 0.162, 0.093)"
   },
+  "Grass007": {
+   "files": {
+    "BaseColor": "Grass007_2K-JPG_Color.jpg",
+    "Normal": "Grass007_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 2.0,
+   "linear_mean": [0.12, 0.216, 0.023],
+   "why": "ambientCG Grass 007, the owner's download for the lawns (S15, 2026-11-30): a yard lawn with weeds and small bare patches, whose variety hides its repeat. ambientCG states no size (a procedural set); 2.0 m across is judged from the photo: its weed rosettes, about 150 px of 2048, are taken as 15-20 cm, its round leaves (about 18 px) as 1.5-2 cm. No ARM map; the colour map's linear mean measured (0.12, 0.216, 0.023)"
+  },
   "cotton_jersey": {
    "files": {"BaseColor": "cotton_jersey_diff_2k.jpg", "Normal": "cotton_jersey_nor_dx_2k.png", "ARM": "cotton_jersey_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
@@ -270,9 +282,10 @@
    "target_colour": [0.24, 0.2, 0.13], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
    "scalars": {"Roughness": 0.95, "NormalStrength": 0.8, "TextureContrast": 0.75, "MacroAmount": 0.3, "MacroScale_m": 20.0},
    "why": "S15 step 2 (D045), no Blender material: the lidar ground around the lot (unreal/site/site.json): Santa Isabel's dry south coast, bare soil and dry grass, a flat stand-in until a CC0 ground texture is chosen (each download asked first). 2026-11-30: the owner's download, ambientCG Ground 109 (dry dirt with pebbles), at its stated 2.8 m; the target colour a little lighter and less saturated than the photo's mean (0.213, 0.162, 0.093), toward the pale graded ground of the satellite picture. Its first pictures showed the 2.8 m repeat as a grid from above: the large-scale variation is at the master's most (0.3 over 20 m) and the photo's contrast at 0.75"},
-  {"name": "MI_Site_Lawn", "parent": "M_Arch_Opaque", "status": "proposed",
-   "base_colour": [0.12, 0.16, 0.06], "scalars": {"Roughness": 0.95, "MacroAmount": 0.15, "MacroScale_m": 4.0},
-   "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3"},
+  {"name": "MI_Site_Lawn", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Grass007",
+   "target_colour": [0.12, 0.16, 0.06], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.9, "NormalStrength": 0.6, "TextureContrast": 0.85, "MacroAmount": 0.25, "MacroScale_m": 6.0},
+   "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3. 2026-11-30: the owner's download, ambientCG Grass 007 (a lawn with weeds and bare patches), at a judged 2.0 m; the target colour keeps the stand-in's dry-season green, duller and less yellow than the photo's mean (0.12, 0.216, 0.023); large-scale variation 0.25 over 6 m and contrast 0.85 against a visible repeat (the dry ground's first pictures)"},
   {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.1, 0.1, 0.1], "scalars": {"Roughness": 0.85, "MacroAmount": 0.1, "MacroScale_m": 6.0},
    "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"},

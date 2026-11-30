@@ -126,6 +126,20 @@ Ground 105 and 110 darker and rockier) with "Yes, download it".
   From above, the repeat is broken into large patches and only faintly visible; step 3's plants cover most of it.
   Close up the ground reads as dry dirt with pebbles. The owner answered "Approve" (2026-11-30).
 
+## The lawns' texture
+
+The owner answered "May I download Grass 007 (about 36 MB) for the lawns?" (asked with its name, source, licence,
+file name, size and a preview; Grass 004, 005 and 006 were plain greens that repeat visibly) with "Yes, download it".
+
+- `Grass007_2K-JPG.zip` into the same quarantine folder: 36,116,983 bytes, the API's stated size, SHA-256 `36629fd5…`.
+  Only the colour and DirectX normal maps taken out (2048 × 2048 baseline JPEGs); scan: nothing flagged. Colour map
+  linear mean (0.12, 0.216, 0.023). Added to the same download record.
+- ambientCG gives no size for this procedural set: 2.0 m across is judged from the photo (weed rosettes about 150 px
+  of 2048 taken as 15–20 cm; round leaves about 18 px as 1.5–2 cm).
+- `MI_Site_Lawn` uses it with the stand-in's dry-season green as its target colour, normal 0.6, contrast 0.85 and
+  large-scale variation 0.25 over 6 m (against the repeat the dry ground showed). `test_lookdev_data.py` passes.
+- Next: the owner runs `s15_site_step2.py` once more; retake the pictures if any carry marks from the rebuild.
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.

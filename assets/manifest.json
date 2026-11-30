@@ -329,8 +329,8 @@
     },
     {
       "path": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
-      "bytes": 2935,
-      "sha256": "69a152879ac71218c62372d13a67a10ad0a61cd6103a27eb73a00af429050527"
+      "bytes": 5082,
+      "sha256": "001b12b6b1dcf706f8aac77d7685ffd8f1a961839c331ff6fdad4f5d95ef09c8"
     },
     {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
@@ -2774,8 +2774,8 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 33871,
-      "sha256": "f04cd6d4ea01487b5043ca478f55ff80bddf26e82ba93c2e00f5544b45ab4c58"
+      "bytes": 35195,
+      "sha256": "75acfb3349c21b6c3e78154d0a940435e1eddf8533c42bc079ad133de403c2aa"
     },
     {
       "path": "unreal/lookdev/views.json",

@@ -1,29 +1,53 @@
 {
- "session": "S15 (2026-11-30)",
- "source": "ambientCG (ambientcg.com), asset Ground109, 2K-JPG download; details from its public API (api/v2/full_json?id=Ground109) and page: about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry",
+ "session": "S15 (2026-11-30): Ground109, then Grass007",
+ "source": "ambientCG (ambientcg.com), 2K-JPG downloads; details from its public API (api/v2/full_json?id=...) and pages: Ground109, about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry; Grass007, no stated size (procedural), released 2025-02-02",
  "licence": "CC0 1.0 (docs.ambientcg.com/license: all ambientCG assets, files and preview renders)",
- "owner_approval": "2026-11-30, in the S15 far-land session: asked 'May I download Ground 109 (about 32 MB) for the dry ground?' with its name, source, licence, file name and size, and a picture of its preview; the owner answered 'Yes, download it'",
+ "owner_approval": [
+  "2026-11-30, in the S15 far-land session: asked 'May I download Ground 109 (about 32 MB) for the dry ground?' with its name, source, licence, file name and size, and a picture of its preview; the owner answered 'Yes, download it'",
+  "2026-11-30, in the S15 far-land session: asked 'May I download Grass 007 (about 36 MB) for the lawns?' with its name, source, licence, file name and size, and a picture of its preview (compared with Grass 004, 005 and 006, plain greens that repeat visibly); the owner answered 'Yes, download it'"
+ ],
  "quarantine_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg/",
- "archive": {
-  "file": "Ground109_2K-JPG.zip",
-  "url": "https://ambientcg.com/get?file=Ground109_2K-JPG.zip",
-  "bytes": 31761974,
-  "expected_bytes": 31761974,
-  "size_match": true,
-  "sha256": "1f32c5ffa599e32c61405417d9b682dcc23e6ccc38f8a3a09880f204a481e0c8",
-  "not_extracted": [
-   "Ground109_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
-   "Ground109_2K-JPG.usdc",
-   "Ground109_2K-JPG.mtlx",
-   "Ground109_2K-JPG.tres",
-   "Ground109_2K-JPG_AmbientOcclusion.jpg",
-   "Ground109_2K-JPG_Displacement.jpg",
-   "Ground109_2K-JPG_NormalGL.jpg",
-   "Ground109_2K-JPG_Roughness.jpg",
-   "Ground109.png (preview)"
-  ]
- },
- "check": "ambientCG publishes no checksums; the archive's size matched the API's stated size, and the two maps are 2048 x 2048 baseline JPEGs (file(1)), matching the stated square 2.8 m",
+ "archives": [
+  {
+   "file": "Ground109_2K-JPG.zip",
+   "url": "https://ambientcg.com/get?file=Ground109_2K-JPG.zip",
+   "bytes": 31761974,
+   "expected_bytes": 31761974,
+   "size_match": true,
+   "sha256": "1f32c5ffa599e32c61405417d9b682dcc23e6ccc38f8a3a09880f204a481e0c8",
+   "not_extracted": [
+    "Ground109_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
+    "Ground109_2K-JPG.usdc",
+    "Ground109_2K-JPG.mtlx",
+    "Ground109_2K-JPG.tres",
+    "Ground109_2K-JPG_AmbientOcclusion.jpg",
+    "Ground109_2K-JPG_Displacement.jpg",
+    "Ground109_2K-JPG_NormalGL.jpg",
+    "Ground109_2K-JPG_Roughness.jpg",
+    "Ground109.png (preview)"
+   ]
+  },
+  {
+   "file": "Grass007_2K-JPG.zip",
+   "url": "https://ambientcg.com/get?file=Grass007_2K-JPG.zip",
+   "bytes": 36116983,
+   "expected_bytes": 36116983,
+   "size_match": true,
+   "sha256": "36629fd576a993325a8880e1824454ccf9c05ba579e0c8d0922a83dc6e928a2a",
+   "not_extracted": [
+    "Grass007_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
+    "Grass007_2K-JPG.usdc",
+    "Grass007_2K-JPG.mtlx",
+    "Grass007_2K-JPG.tres",
+    "Grass007_2K-JPG_AmbientOcclusion.jpg",
+    "Grass007_2K-JPG_Displacement.jpg",
+    "Grass007_2K-JPG_NormalGL.jpg",
+    "Grass007_2K-JPG_Roughness.jpg",
+    "Grass007.png (preview)"
+   ]
+  }
+ ],
+ "check": "ambientCG publishes no checksums; each archive's size matched the API's stated size, and each set's two maps are 2048 x 2048 baseline JPEGs (file(1))",
  "files": [
   {
    "asset": "Ground109",
@@ -42,31 +66,71 @@
    "bytes": 8354079,
    "sha256": "2009eb840999d02f64cd8fb09482219b8d3d7195ee147a6b7c6399a2edc9ed75",
    "checked": true
+  },
+  {
+   "asset": "Grass007",
+   "map": "Color",
+   "file": "Grass007/Grass007_2K-JPG_Color.jpg",
+   "from_archive": "Grass007_2K-JPG.zip",
+   "bytes": 6821230,
+   "sha256": "eaec45cd8b1295309fb90dfd714a2155620317ea158c02c5ac7a231a22f72f1c",
+   "checked": true
+  },
+  {
+   "asset": "Grass007",
+   "map": "NormalDX",
+   "file": "Grass007/Grass007_2K-JPG_NormalDX.jpg",
+   "from_archive": "Grass007_2K-JPG.zip",
+   "bytes": 9116881,
+   "sha256": "35d214f4140f4adc5a3a50d7c1d687954b39a9fdd3e03baf4956608428978c25",
+   "checked": true
   }
  ],
  "linear_mean": {
-  "value": [
+  "Ground109": [
    0.213,
    0.162,
    0.093
   ],
+  "Grass007": [
+   0.12,
+   0.216,
+   0.023
+  ],
   "method": "the colour map's sRGB values converted to linear and averaged over a 512 x 512 resample (Pillow, python3 -I, reading the file by path from a script outside the folder)"
  },
- "scan": {
-  "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-30-s15-ambientcg --output work/s15-ambientcg-scan.json",
-  "summary": {
-   "executables": 0,
-   "scripts": 0,
-   "binaries": 3,
-   "links_outside": 0,
-   "files_with_hidden_unicode": 0,
-   "files_with_instruction_phrases": 0,
-   "files_with_risky_calls": 0,
-   "files_with_encoded_blobs": 0,
-   "files_with_urls": 0
+ "scan": [
+  {
+   "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-30-s15-ambientcg --output work/s15-ambientcg-scan.json",
+   "summary": {
+    "executables": 0,
+    "scripts": 0,
+    "binaries": 3,
+    "links_outside": 0,
+    "files_with_hidden_unicode": 0,
+    "files_with_instruction_phrases": 0,
+    "files_with_risky_calls": 0,
+    "files_with_encoded_blobs": 0,
+    "files_with_urls": 0
+   },
+   "result": "the 3 'binaries' are the two JPEG maps and the downloaded zip itself; nothing else flagged"
   },
-  "result": "the 3 'binaries' are the two JPEG maps and the downloaded zip itself; nothing else flagged"
- },
+  {
+   "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-30-s15-ambientcg --output work/s15-ambientcg-scan-2.json",
+   "summary": {
+    "executables": 0,
+    "scripts": 0,
+    "binaries": 6,
+    "links_outside": 0,
+    "files_with_hidden_unicode": 0,
+    "files_with_instruction_phrases": 0,
+    "files_with_risky_calls": 0,
+    "files_with_encoded_blobs": 0,
+    "files_with_urls": 0
+   },
+   "result": "the 6 'binaries' are the four JPEG maps and the two downloaded zips; nothing else flagged"
+  }
+ ],
  "in_git": false,
  "note": "The image files are not committed (D013). The imported copies travel in the Unreal archives."
 }
