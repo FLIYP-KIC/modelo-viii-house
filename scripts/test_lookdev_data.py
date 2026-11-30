@@ -25,6 +25,7 @@ DOWNLOADS = json.loads((ROOT / DOWNLOADS_PATH).read_text(encoding="utf-8"))
 ASSET_SOURCES = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
 FAMILY_EXCEPTIONS = {"M_Arch_Water": "M_Arch_Glass"}  # materials.json notes: water is a glass instance
 NON_METAL_ALBEDO = (0.02, 0.9)
+MAX_TINT_SPREAD = 1.6  # largest / smallest channel of a target_colour's tint; the others were 1.01-1.49 in S15
 
 
 def key(name):
@@ -159,6 +160,9 @@ class LookDevData(unittest.TestCase):
                 mean = MATERIALS["textures"][row["texture_set"]]["linear_mean"]
                 tint = [t / m for t, m in zip(row["target_colour"], mean)]
                 self.assertTrue(all(0.25 <= t <= 4.0 for t in tint), f"{name}: tint {tint} is extreme")
+                # The tint multiplies every pixel, so channels far apart change the hue of the photo's own details,
+                # not only its average: S15's first lawn tint (1.0, 0.74, 2.61) turned Grass007's brown stems purple.
+                self.assertLessEqual(max(tint) / min(tint), MAX_TINT_SPREAD, f"{name}: tint {tint} shifts the hue")
 
     def test_textures_are_registered_and_checked(self):
         # The same rule as lookdev_build.approved_files: a matching MD5 (Poly Haven) or "checked" (ambientCG, no checksum).

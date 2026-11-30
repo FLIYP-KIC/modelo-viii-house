@@ -33,6 +33,8 @@
   covering the turned far square, the sea at sea level and to the south, both skirt rings where and as high as
   described).
 - **Registers:** ASSET_SOURCES (the far heights; the site models), TOOLING_SECURITY (the second USGS request).
+- **Textures (later the same day):** ambientCG Ground 109 on `MI_Site_DryGround` and Grass 007 on `MI_Site_Lawn`
+  (sections below); `scripts/test_lookdev_data.py` limits a target colour's tint spread (`MAX_TINT_SPREAD` 1.6).
 
 ## Method
 
@@ -138,7 +140,27 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
   of 2048 taken as 15–20 cm; round leaves about 18 px as 1.5–2 cm).
 - `MI_Site_Lawn` uses it with the stand-in's dry-season green as its target colour, normal 0.6, contrast 0.85 and
   large-scale variation 0.25 over 6 m (against the repeat the dry ground showed). `test_lookdev_data.py` passes.
-- Next: the owner runs `s15_site_step2.py` once more; retake the pictures if any carry marks from the rebuild.
+- First Unreal run (17:31 AST, `s15_site_step2.py`): all six steps passed (look-dev 38 instances, 24 textures;
+  placement reused all three models; mesh rules 0 changes; lighting 672/672; house check 19/19; 16/16 pictures).
+  The porch picture again carried the rebuild's marks; the pictures-only retake (18:09 AST,
+  `s11_views.py --spots s15 --first-warmup 30`) was clean.
+- The retake showed a fault close up: the lawn's small brown stems were purple. Cause: BaseTint = target / the
+  photo's mean was (1.0, 0.74, 2.61); the stand-in's greyer green asked for 2.6 times the photo's blue, and a tint
+  multiplies every pixel, so the stems (linear mean of the reddish pixels, 1.4 % of the photo: 0.259, 0.155, 0.071)
+  became (0.26, 0.12, 0.19). Fix: target (0.12, 0.17, 0.025), the photo's own hue a little less green (tint 1.0,
+  0.79, 1.09); checked first on the photo itself ([first against fixed](../../evidence/unreal/2026-11-30-s15-lawn-texture/tint-first-vs-fixed.jpg)).
+  New check in `test_lookdev_data.py`: a tint's largest channel at most 1.6 times its smallest
+  (`MAX_TINT_SPREAD`; the other textured instances measure 1.01–1.49; the first lawn tint 3.52 fails it, the fixed
+  one 1.38 passes). Code review (code-reviewer agent): no problems; the limit is close above the pale oak's 1.49.
+- Second run, split so the pictures come a few minutes after the rebuild: `s15_site_step2.py --no-pictures`
+  (18:40 AST: look-dev 38 instances, `MI_Site_Lawn` BaseTint (1.0, 0.787, 1.087) read back in the report; placement
+  3 placed, 0 imported; mesh rules 0 changes; lighting 672/672; house check 19/19), then
+  `s11_views.py --spots s15 --first-warmup 30` (18:46 AST, 16/16 pictures,
+  [sheet](../../evidence/unreal/2026-11-30-s15-lawn-texture/s15-lawn-site-sheet.jpg)). The stems are brown
+  ([close up, before and after](../../evidence/unreal/2026-11-30-s15-lawn-texture/lawn-close-before-after.jpg)), the
+  porch is clean, and up close the lawn reads as a mown yard lawn with weeds. From above the lawns are a brighter,
+  yellower green than the stand-in's; an even darkening (all three channels together) would dull them without
+  bringing the purple back.
 
 ## Validation
 
@@ -156,6 +178,6 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
 
 ## Next action
 
-Done: the owner approved the far land. Next: the texture downloads one by one (ground, grass, asphalt,
-broom concrete), then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+Done: the owner approved the far land and the dry ground. Next: the owner's answer on the lawns, then the asphalt
+and broom-concrete downloads one by one, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.

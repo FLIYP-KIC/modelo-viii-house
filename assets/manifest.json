@@ -1913,6 +1913,41 @@
       "sha256": "2b55179acfd1a927787809dbbe12ea2428eeacdc52d5d56f63db6934cebeef7e"
     },
     {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/lawn-close-before-after.jpg",
+      "bytes": 66475,
+      "sha256": "916cf578dc24b2a43c33864df347b56f4ee7ef187770d314f4ff9b6aa45013b4"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/lookdev-build.json",
+      "bytes": 30712,
+      "sha256": "8be0cf5a34c291ed78eaa984a5304ec3b1f84bdef1eaafc08e63988d61202416"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/s11-views-s15-first-tint.json",
+      "bytes": 3739,
+      "sha256": "0ab18e94e4b2b8738e6036d07e9fc68c61e5c79f25a290f9f6a6d7539239f662"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/s11-views-s15.json",
+      "bytes": 3739,
+      "sha256": "0064bdb37c4fbf19b31b9d7883aab0cad2f4c9d6f8087fd81d93b17f131462a1"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/s15-lawn-site-sheet.jpg",
+      "bytes": 353662,
+      "sha256": "260129e781e8d4b46637ad77599d854a62b5ccb7288e0e157314b08a9f5a1b3a"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/tint-first-vs-fixed.jpg",
+      "bytes": 233521,
+      "sha256": "041787beb19d66f18e7abda14ab774fa79d3903b21ba7eb4bdfda97c504bd0fb"
+    },
+    {
+      "path": "evidence/unreal/2026-11-30-s15-lawn-texture/verify-after.json",
+      "bytes": 384031,
+      "sha256": "5bbfa27f187325fd618fed695b1d71a5fc1690ce08f4844883ec62972162be24"
+    },
+    {
       "path": "evidence/unreal/2026-11-30-s15-step2/aerial-wide.jpg",
       "bytes": 87969,
       "sha256": "c778616c401cef999ee7a63c17644e13531e0fd33b86814e21aa3116eadf2c54"
@@ -2774,8 +2809,8 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 35195,
-      "sha256": "75acfb3349c21b6c3e78154d0a940435e1eddf8533c42bc079ad133de403c2aa"
+      "bytes": 35301,
+      "sha256": "8bb5bcc0977d1b943a2d9f028a97998976326fb36162cc5df0719a2bcee80089"
     },
     {
       "path": "unreal/lookdev/views.json",
