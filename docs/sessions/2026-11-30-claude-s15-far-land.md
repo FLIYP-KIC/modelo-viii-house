@@ -160,7 +160,7 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
   ([close up, before and after](../../evidence/unreal/2026-11-30-s15-lawn-texture/lawn-close-before-after.jpg)), the
   porch is clean, and up close the lawn reads as a mown yard lawn with weeds. From above the lawns are a brighter,
   yellower green than the stand-in's; an even darkening (all three channels together) would dull them without
-  bringing the purple back.
+  bringing the purple back. The owner answered "Approve" (2026-11-30), keeping this green.
 
 ## Validation
 
@@ -178,6 +178,6 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
 
 ## Next action
 
-Done: the owner approved the far land and the dry ground. Next: the owner's answer on the lawns, then the asphalt
-and broom-concrete downloads one by one, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+Done: the owner approved the far land, the dry ground and the lawns. Next: the asphalt and broom-concrete
+downloads one by one, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
