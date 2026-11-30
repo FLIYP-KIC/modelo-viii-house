@@ -124,7 +124,7 @@ Ground 105 and 110 darker and rockier) with "Yes, download it".
   [first run against the retake](../../evidence/unreal/2026-11-30-s15-ground-texture/first-run-vs-retake.jpg)). The
   porch's dark band and ghosted panel are gone: they were the caches settling after the first build, not the scene.
   From above, the repeat is broken into large patches and only faintly visible; step 3's plants cover most of it.
-  Close up the ground reads as dry dirt with pebbles. Waits for the owner's approval.
+  Close up the ground reads as dry dirt with pebbles. The owner answered "Approve" (2026-11-30).
 
 ## Validation
 
