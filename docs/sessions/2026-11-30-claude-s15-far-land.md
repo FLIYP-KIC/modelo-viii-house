@@ -1,0 +1,95 @@
+# Session: S15, the far land and sea (D046)
+
+## Identity
+
+- Date/time/timezone: 2026-11-30, about 11:30–13:00 AST (UTC−4).
+- Agent/tool: Claude Code desktop app (Claude Opus 5.5), with approval prompts on (Unreal is open: see the
+  [step 2 record](2026-11-27-claude-s15-step2.md), "Unreal"). Blender 5.2.3 LTS in the background (the site build and
+  a scratch check of the three models, never saved). Python 3 with Pillow for the one download.
+- Human request and authorized scope: the owner answered "How should I close the ground's edge?" with "Approve, real
+  land": step 2's ground, paving and walls approved as pictured, and the edge closed with real land from the same USGS
+  service, one download of at most 5 MB, at 20 m cells, about 10 km out (D046).
+- Branch and starting commit: `agent/claude-s15-site-2026-11-27` at `c6e9b76`, worktree
+  `.claude/worktrees/s12-interior-looks-19759c`, draft PR #25 (Auto-fix on).
+- Files/claims owned: the S15 claim on the Unreal content (WORK_IN_PROGRESS.md), unchanged; no Blender master edited.
+
+## Changes
+
+- **D046** (DECISIONS.md): the owner's approval of step 2 and the far land.
+- **The far heights:** `assets/site/terrain-far.png` and `.json`, from `scripts/fetch_site_far.py` (new): 1077 × 1077
+  cells of 20 m around the pin, land −0.05 to 737 m, the sea 16 % of the square, the highest shore 1.4 m, no inland gap;
+  no coordinates.
+- **The far model:** `scripts/site_far.py` (new) builds `site_far`: 153 rings out to 9.5 km from the ground's own outer
+  row, a skirt to 200 km and a sea plane at sea level (57,002 vertices, 111,871 faces, `exports/site/s15/site_far.glb`,
+  2.5 MB). `site_detail.py` gives its ground grid's lines (`ground_lines`, the ground unchanged) and adds the model when
+  site.json has `far`; `site_build.py` maps its UVs at 1 unit = 1 km and records the far heights' checksum. The ground
+  and the works rebuilt byte for byte identical, so Unreal keeps them.
+- **Data:** `unreal/site/site.json` `far` (every number with its reason), the model, the piece (out of distance-field
+  lighting) and two material slots; `unreal/lookdev/materials.json` `MI_Site_FarGround`, `MI_Site_Sea` (`proposed`).
+- **Unreal:** `scripts/unreal/staging_place.py` sets a piece's own `component` settings (four allowed, each read back)
+  and adds a millionth of the bound to the 1 cm bounds tolerance (float32 at 200 km); the S11 staging is unchanged.
+- **Tests:** `scripts/test_site.py` 32 tests (9 new: the far record, the shared edge, no crack between rings, every
+  face looking up with no edge twice the same way, nothing inside the ground, the surveys' agreement, the far heights
+  covering the turned far square, the sea at sea level and to the south, both skirt rings where and as high as
+  described).
+- **Registers:** ASSET_SOURCES (the far heights; the site models), TOOLING_SECURITY (the second USGS request).
+
+## Method
+
+- **The download.** Locking the 1 m lidar raster (as `fetch_site_terrain.py` does) at 20 m cells returned an empty,
+  1,973-byte image twice: the service does not draw that raster at this cell size. Unlocked, the service's best source
+  answered 5.3 MB uncompressed: the script stopped reading at 5 MB and wrote nothing. Asked again with LZ77 compression:
+  4,344,529 bytes, kept. A shaded relief of the stored heights showed the Cordillera's foothills to the north, the
+  coastal plain, and the coast about 8 km south.
+- **The joint.** Along the ground's outer row the far heights are 0.15 m above the 1 m heights (median), between −7.8 and
+  +4.9 m locally (newer grading, banks the 20 m cells smooth over). The median is removed everywhere; the local
+  difference, taken at the same place along the edge, fades out over 200 m, so the far land meets the ground exactly.
+- **Blender check** (a scratch script imports the three models into an empty scene; Workbench, four views; the final
+  sheet is [evidence](../../evidence/v3/s15-far/blender-far-check.jpg)). The first build carried
+  the shore's low land flat across the sea to the horizon (thin strips on the sea's horizon). Sloping it to the sea
+  floor over the 190 km skirt still left strips; the fix sinks land under 30 m to the sea floor within 2 km past the
+  9.5 km edge (of the edge's 404 points: 4 on the south side, 16 and 25 at the south ends of the west and east sides)
+  and keeps higher land flat; after the review the skirt's heights are also averaged along the edge (2 points either
+  side at 11.5 km, 8 at 200 km) and sunk smoothly (a smoothstep over 30 m above the sea). The final views: the sea
+  clean to the horizon, the hills to the north, a real hill at the street's east end.
+
+## Evidence
+
+- `assets/site/terrain-far.json`: the answer's SHA-256 and size, what was found.
+- `exports/site/s15/site-build-record.json`: the three models' SHA-256, bounds and counts, and the far heights' record
+  checksum.
+- `scripts/test_site.py`: 32 tests pass under Python 3.14 and 3.11; `test_lookdev_data.py`, `test_staging.py`,
+  `test_lighting.py` pass.
+
+## Review
+
+A code-reviewer agent read the new and changed scripts and data (read-only; it ran the four test files and the
+project check and probed the built mesh: all 111,871 faces look up, no degenerate or doubled edge, the zipper closes at
+t = 1, ring 0 shares the ground's own vertices, the ground and works models unchanged, no coordinate in any changed
+file, the S11 staging path unchanged). Verdict: approve. Its findings and what was done:
+
+| Severity | Finding | Done |
+| --- | --- | --- |
+| Medium | Nothing ties `fetch_site_far.HALF_M` to the far square turned by the grid bearing: at 8° the corners have two cells to spare, past about 8.3° sampling would fail (loudly, but the data cannot be fetched offline) | A test samples the far square's corners and side midpoints; a bearing change now fails it before a build |
+| Medium | The crack test counted undirected edges: a flipped triangle or skirt quad would pass; the skirt test looked only at the 200 km ring | New test: every face looks up and no edge runs twice the same way; the skirt test checks both rings' place, point count and every height |
+| Medium | The skirt's per-point switch between flat and sea floor made radial fins: 126 of 400 neighbours more than 20 m apart, up to 119 m | The skirt's heights are averaged along the edge and sunk with a smoothstep: at 11.5 km at most 54 m between points 230 m apart (72 over 20 m), at 200 km at most 27 m between points 4 km apart |
+| Medium/Low | Unreal: complex-as-simple collision and a distance field are built for the 400 km mesh; the component flag only keeps it out of distance-field lighting | Kept: collision lets the walker leave the lot; the property name is the one `lighting_place.py` already sets, and the placer reads it back. The import's time and memory are to be watched in the Unreal run |
+| Low | The first ring's tolerance (12 m) was loose | 10 m (8.2 m measured) |
+| Low | Smooth shading across the skirt's long faces | Left: cosmetic, 9.5 km away |
+| Low | The sea is any edge-joined cell without a height | Guarded by the highest-shore check (1.4 m) |
+
+## Validation
+
+- `python3 scripts/check_project.py`: see the commit.
+
+## Open questions
+
+- The far land's colour: it starts as the dry ground's, so the joint does not show; textures (asked one by one) and
+  step 3's plants will set it.
+- The lot's real size and survey (SITE-001); RFI-005; a summer look (step 4).
+
+## Next action
+
+The owner runs `scripts/unreal/s15_site_step2.py` once more in Unreal (L_House is open): the look-dev build adds the
+two instances, the placer keeps the ground and works and imports the far land, then the mesh rules, the sun, the house
+check and the eight pictures. Then the texture downloads one by one, then step 3.

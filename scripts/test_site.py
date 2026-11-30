@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Offline checks of the S15 site (D045): the stored lidar heights, the grading, the layout against the house's own
-export records (the P-1 boxes, the carport floor, the porch steps, splash block A2-008), the site staying out of the
-house, and the committed .glb models matching a fresh build of site_detail.py. Standard library only.
+"""Offline checks of the S15 site (D045, D046): the stored lidar heights, the grading, the layout against the house's
+own export records (the P-1 boxes, the carport floor, the porch steps, splash block A2-008), the site staying out of the
+house, the far land joining the ground without a crack, and the committed .glb models matching a fresh build of
+site_detail.py. Standard library only.
 
     python3 scripts/test_site.py -v
 """
@@ -15,6 +16,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
+import site_far as sf  # noqa: E402
 
 SITE = sd.load_site()
 LAYOUT = SITE["layout"]
@@ -93,9 +95,15 @@ class HeightsTests(unittest.TestCase):
         self.assertAlmostEqual(high, record["elevation_range_m"][1], delta=0.006)
         self.assertRegex(record["response_sha256"], r"^[0-9a-f]{64}$")
 
-    def test_the_record_keeps_coordinates_out(self):
+    def test_the_records_keep_coordinates_out(self):
         # No latitude/longitude or window keys, and no number the size of an EPSG:32161 coordinate (about 2 x 10^5 m)
-        record = json.loads((ROOT / SITE["terrain"]["record"]).read_text(encoding="utf-8"))
+        for spec in (SITE["terrain"], SITE["far"]):
+            with self.subTest(record=spec["record"]):
+                self.check_no_coordinates(json.loads((ROOT / spec["record"]).read_text(encoding="utf-8")))
+        self.assertNotIn("18.03", json.dumps(SITE))
+        self.assertNotIn("66.36", json.dumps(SITE))
+
+    def check_no_coordinates(self, record):
 
         def walk(value, key=""):
             if isinstance(value, dict):
@@ -108,8 +116,6 @@ class HeightsTests(unittest.TestCase):
             elif isinstance(value, (int, float)) and key != "response_bytes":
                 self.assertFalse(1e5 <= abs(value) < 1e7, f"{key}: {value} looks like a coordinate")
         walk(record)
-        self.assertNotIn("18.03", json.dumps(SITE))
-        self.assertNotIn("66.36", json.dumps(SITE))
 
     def test_the_pin_is_the_house_grade(self):
         self.assertAlmostEqual(TERRAIN.natural(*LAYOUT["pin_in_house_m"]), LAYOUT["grade_m"], delta=0.01)
@@ -281,6 +287,116 @@ class MeshTests(unittest.TestCase):
         self.assertEqual(set(SITE["models"]), set(MODELS))
 
 
+class FarLandTests(unittest.TestCase):
+    FAR = MODELS["site_far"]
+    EDGE = sf.edge_ring(SITE)
+    HALF = SITE["terrain"]["half_size_m"]
+
+    def land_faces(self):
+        return [f for f, m in self.FAR["faces"] if m == sf.FAR_GROUND]
+
+    def test_far_heights_match_their_record(self):
+        far = sf.FarTerrain(SITE)
+        record = json.loads((ROOT / SITE["far"]["record"]).read_text(encoding="utf-8"))
+        land = [far.base + v * far.unit for v in far.values if v != far.sea_value]
+        self.assertAlmostEqual(min(land), record["land_range_m"][0], delta=far.unit)
+        self.assertAlmostEqual(max(land), record["land_range_m"][1], delta=far.unit)
+        self.assertAlmostEqual(1 - len(land) / len(far.values), record["sea_share"], delta=1e-4)
+        self.assertLess(record["highest_shore_m"], 15.0)
+
+    def test_far_land_starts_on_the_grounds_own_edge(self):
+        # The first ring is the ground mesh's outer row, the very same vertices: the two meshes share their edge.
+        ground = set(MODELS["site_ground"]["vertices"])
+        first = self.FAR["vertices"][:len(self.EDGE)]
+        self.assertEqual(len(first), 2 * (len(sd.ground_lines(SITE)[0]) + len(sd.ground_lines(SITE)[1])) - 4)
+        for vertex in first:
+            self.assertIn(vertex, ground)
+
+    def test_far_land_has_no_crack_between_its_rings(self):
+        # Every edge is shared by two faces, but the ground's edge (shared with the ground) and the skirt's outer edge.
+        count = {}
+        for face in self.land_faces():
+            for a, b in zip(face, face[1:] + face[:1]):
+                count[frozenset((a, b))] = count.get(frozenset((a, b)), 0) + 1
+        self.assertEqual(max(count.values()), 2)
+        open_edges = {e for e, n in count.items() if n == 1}
+        n = len(self.EDGE)
+        inner = {frozenset((k, (k + 1) % n)) for k in range(n)}
+        self.assertTrue(inner <= open_edges, "the ground's edge is not used once")
+        skirt = open_edges - inner
+        for edge in skirt:
+            for index in edge:
+                x, y, _ = self.FAR["vertices"][index]
+                px, py = LAYOUT["pin_in_house_m"]
+                self.assertAlmostEqual(max(abs(x - px), abs(y - py)), SITE["far"]["skirt_half_size_m"], delta=0.01)
+
+    def test_far_land_stays_outside_the_ground(self):
+        px, py = LAYOUT["pin_in_house_m"]
+        for face in self.land_faces():
+            for index in face:
+                x, y, _ = self.FAR["vertices"][index]
+                self.assertGreaterEqual(max(abs(x - px), abs(y - py)), self.HALF - 1e-6)
+
+    def test_the_surveys_agree_and_meet(self):
+        self.assertLess(abs(self.FAR["join_offset_m"]), 1.0, "the far heights' datum is off")
+        # one ring out, the far land is within a few metres of the edge it leans away from
+        size = sf.ring_sizes(self.HALF, SITE["far"])[0]
+        ring = self.FAR["vertices"][len(self.EDGE):len(self.EDGE) + len(sf.square_ring((0, 0), size, SITE["far"]["near_step_m"]))]
+        for x, y, z in ring:
+            nearest = min(self.EDGE, key=lambda p: (p[0] - x) ** 2 + (p[1] - y) ** 2)
+            self.assertLess(abs(z - sd.ground_z(GRADING, nearest[0], nearest[1])), 10.0)  # 8.2 m at worst (2026-11-30)
+
+    def test_far_heights_cover_the_far_square_as_turned(self):
+        # fetch_site_far.HALF_M was sized for far.half_size_m turned by grid_bearing_deg; sampling raises outside it
+        far, half = sf.FarTerrain(SITE), SITE["far"]["half_size_m"]
+        px, py = LAYOUT["pin_in_house_m"]
+        for dx in (-half, 0.0, half):
+            for dy in (-half, 0.0, half):
+                far.elevation(px + dx, py + dy)
+
+    def test_every_face_looks_up_and_no_edge_runs_twice_the_same_way(self):
+        # A flipped triangle or skirt quad would still share its edges; its winding gives it away.
+        seen = set()
+        for face, _ in self.FAR["faces"]:
+            points = [self.FAR["vertices"][i] for i in face]
+            self.assertGreater(normal(points)[2], 0.0, f"face {face} does not look up")
+            for a, b in zip(face, face[1:] + face[:1]):
+                self.assertNotIn((a, b), seen)
+                seen.add((a, b))
+
+    def test_the_sea_lies_at_sea_level_far_below_the_lot_and_to_the_south(self):
+        sea = [[self.FAR["vertices"][i] for i in f] for f, m in self.FAR["faces"] if m == sf.SEA]
+        self.assertEqual(len(sea), 1)
+        self.assertEqual({round(z, 6) for _, _, z in sea[0]}, {round(self.FAR["sea_z"], 6)})
+        self.assertLess(self.FAR["sea_z"], min(z for _, _, z in MODELS["site_ground"]["vertices"]) - 40.0)
+        under = [(x, y) for x, y, z in self.FAR["vertices"][:-4] if z < self.FAR["sea_z"]]
+        self.assertTrue(under, "no land under the sea: the shore is missing")
+        px, py = LAYOUT["pin_in_house_m"]
+        self.assertGreater(sum(y for _, y in under) / len(under), py, "the sea is not to the south (+Y)")
+
+
+    def test_the_skirt_rings_lie_where_and_as_high_as_described(self):
+        # Two rings: skirt_drop_m past the far edge, then at skirt_half_size_m; each one point per edge point, its
+        # height the edge's averaged and sunk where low. The Blender check of 2026-11-30 showed the shore's skirt as
+        # strips across the sea to the horizon; the review found ridges running out as streaks.
+        spec, (px, py) = SITE["far"], LAYOUT["pin_in_house_m"]
+        sea_z, floor = self.FAR["sea_z"], self.FAR["sea_z"] + spec["sea_floor_m"]
+        vertices = self.FAR["vertices"][:-4]
+        edge = [v for v in vertices if abs(max(abs(v[0] - px), abs(v[1] - py)) - spec["half_size_m"]) < 0.01]
+        edge_z = [z for _, _, z in edge]
+        for size, either_side in zip((spec["half_size_m"] + spec["skirt_drop_m"], spec["skirt_half_size_m"]),
+                                     spec["skirt_smooth_points"]):
+            ring = [v for v in vertices if abs(max(abs(v[0] - px), abs(v[1] - py)) - size) < 0.01]
+            with self.subTest(ring=size):
+                self.assertEqual(len(ring), len(edge))
+                want = sf.skirt_heights(edge_z, either_side, sea_z, floor, spec["skirt_coast_m"])
+                for (_, _, z), w, k in zip(ring, want, range(len(ring))):
+                    self.assertAlmostEqual(z, w, delta=1e-9)
+                    near = [edge_z[(k + d) % len(edge)] for d in range(-either_side, either_side + 1)]
+                    if sum(near) / len(near) <= sea_z:  # where the edge is sea, the skirt lies under the sea
+                        self.assertLess(z, sea_z)
+
+
 class BuildRecordTests(unittest.TestCase):
     def test_committed_models_match_a_fresh_build(self):
         import hashlib
@@ -290,6 +406,7 @@ class BuildRecordTests(unittest.TestCase):
                          "site.json changed since the build: run scripts/run_site_build.py")
         self.assertEqual(record["terrain_record_sha256"],
                          hashlib.sha256((ROOT / SITE["terrain"]["record"]).read_bytes()).hexdigest())
+        self.assertEqual(record["far_record_sha256"], hashlib.sha256((ROOT / SITE["far"]["record"]).read_bytes()).hexdigest())
         rows = {r["piece"]: r for r in record["pieces"]}
         self.assertEqual(set(rows), set(MODELS))
         for name, mesh in MODELS.items():

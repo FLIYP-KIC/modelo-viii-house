@@ -1,7 +1,7 @@
 {
  "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
  "blender": "5.2.3 LTS",
- "site_sha256": "03f9f92ee3852f4d1eec184363bae47a4079aaef383312e2988c9dad15223515",
+ "site_sha256": "28f7fa4a8c1615721ef8492e38956c1d3802ec6a17d3d1dbabe169543f4223df",
  "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
  "pieces": [
   {
@@ -54,7 +54,33 @@
     "Site wall"
    ],
    "geometry_sha256": "d98ae7a5eb606cf0ad67009264185a8c8989a731079635eff6d3e673d39f08cb"
+  },
+  {
+   "piece": "site_far",
+   "file": "exports/site/s15/site_far.glb",
+   "bytes": 2503396,
+   "sha256": "c0fbde1e2e2d1f83fa26bafaef2809d907316eea514e2b8a78899cb1934edd7d",
+   "bounds_m": [
+    [
+     -199996.165,
+     -199991.7,
+     -81.0945
+    ],
+    [
+     200003.835,
+     200008.3,
+     566.5857
+    ]
+   ],
+   "vertices": 57002,
+   "faces": 111871,
+   "materials": [
+    "Site far ground",
+    "Site sea"
+   ],
+   "geometry_sha256": "b4c96c14a2ed154aa11eb510756848c3c9c87a3680bdf0053e3073c434170c48"
   }
  ],
- "status": "built"
+ "status": "built",
+ "far_record_sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488"
 }

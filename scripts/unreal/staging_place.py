@@ -46,6 +46,9 @@ HERE = Path(__file__).resolve().parent
 OUTLINER_FOLDER = "Staging"
 SOURCE_TAG = "staging_source_sha256"
 BOUNDS_TOLERANCE_CM = 1.0
+BOUNDS_RELATIVE = 1e-6  # plus this share of the bound: float32 keeps about 7 digits (the S15 far land reaches 200 km)
+COMPONENT_SETTINGS = {"affect_distance_field_lighting", "affect_dynamic_indirect_lighting", "cast_shadow",
+                      "visible_in_ray_tracing"}
 assets_lib = unreal.EditorAssetLibrary
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 levels_sub = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -179,8 +182,10 @@ def bounds_report(mesh, extent):
     box = mesh.get_bounding_box()
     got = ((box.min.x, box.min.y, box.min.z), (box.max.x, box.max.y, box.max.z))
     drift = max(abs(a - b) for a, b in zip(got[0] + got[1], want[0] + want[1]))
-    if drift > BOUNDS_TOLERANCE_CM:
-        raise RuntimeError(f"{mesh.get_name()}: bounds {got} differ from the model's {want} by {drift:.2f} cm")
+    allowed = BOUNDS_TOLERANCE_CM + BOUNDS_RELATIVE * max(abs(v) for v in want[0] + want[1])
+    if drift > allowed:
+        raise RuntimeError(f"{mesh.get_name()}: bounds {got} differ from the model's {want} by {drift:.2f} cm "
+                           f"(allowed {allowed:.2f})")
     return {"bounds_cm": [list(got[0]), list(got[1])], "bounds_drift_cm": round(drift, 3)}
 
 
@@ -259,11 +264,29 @@ def dress(data, piece, actor, location, built_materials):
                 raise RuntimeError(f"{piece['name']}: slot '{slot}' has no look-dev instance in staging.json")
             component.set_material(index, match)
             slots[str(slot)] = match.get_name()
+    settings = component_settings(piece, actor.static_mesh_component)
     got = actor.get_actor_location()
     if max(abs(a - b) for a, b in zip((got.x, got.y, got.z), (location.x, location.y, location.z))) > 0.01:
         raise RuntimeError(f"{piece['name']} did not land where it was placed")
-    return {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
-            "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
+    placed = {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
+              "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
+    if settings:
+        placed["component"] = settings
+    return placed
+
+
+def component_settings(piece, component):
+    """A piece's own mesh-component settings (site.json "component", the S15 far land): only those in
+    COMPONENT_SETTINGS, each read back."""
+    wanted = piece.get("component", {})
+    unknown = sorted(set(wanted) - COMPONENT_SETTINGS)
+    if unknown:
+        raise RuntimeError(f"{piece['name']}: component settings {unknown} are not ones this script sets")
+    for name, value in wanted.items():
+        component.set_editor_property(name, value)
+        if component.get_editor_property(name) != value:
+            raise RuntimeError(f"{piece['name']}: {name} did not take the value {value}")
+    return dict(wanted)
 
 
 def save_levels(world, level, persistent):

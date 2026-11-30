@@ -208,6 +208,16 @@
       "sha256": "0f8012dd1556d4248be2cb11bfae18611dd9e29d12169a7b5720264b05f6fa24"
     },
     {
+      "path": "assets/site/terrain-far.json",
+      "bytes": 1517,
+      "sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488"
+    },
+    {
+      "path": "assets/site/terrain-far.png",
+      "bytes": 1476057,
+      "sha256": "4daf653ca0bc1df7ae8734936660f8acc741fdd5004a4914aef8cba2cef2b040"
+    },
+    {
       "path": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
       "bytes": 9153552,
       "sha256": "b9113f6d427bc70ced3a5be414f4b21b22be7f5b1dd256ee54947e350e5d2fe5"
@@ -2163,6 +2173,11 @@
       "sha256": "e5fce575d999fa16b4d635061612eb4e748d8e6b2b2384174f6456cf9c28776c"
     },
     {
+      "path": "evidence/v3/s15-far/blender-far-check.jpg",
+      "bytes": 61852,
+      "sha256": "9147534997e92a689768b55c3901b819f8d8226a520126ff50d19cb6035a26bf"
+    },
+    {
       "path": "evidence/v3/s15-step2/blender-aerial.jpg",
       "bytes": 111458,
       "sha256": "87d191eb0dd0bca9ef2e812444eb6839b6faef03b950975259b7bb0cf905e522"
@@ -2579,8 +2594,13 @@
     },
     {
       "path": "exports/site/s15/site-build-record.json",
-      "bytes": 1393,
-      "sha256": "439c494b00fb90ddf2bf188ffd1c87b50be6d626fd087c1a1d6e85e20638d1f7"
+      "bytes": 1997,
+      "sha256": "c3692d614d07e549acb64d33d63fe28c9267e017917e0e55f4ce37afbfe28766"
+    },
+    {
+      "path": "exports/site/s15/site_far.glb",
+      "bytes": 2503396,
+      "sha256": "c0fbde1e2e2d1f83fa26bafaef2809d907316eea514e2b8a78899cb1934edd7d"
     },
     {
       "path": "exports/site/s15/site_ground.glb",
@@ -2679,8 +2699,8 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 31606,
-      "sha256": "445d8b470a0287c884f999d714ff7687305a93755b929e826a1b02e834e606ae"
+      "bytes": 32497,
+      "sha256": "a27fdedc4c57bc5db4070d986d2ce06ad16c1cefd40c79d66f28dd31714893b5"
     },
     {
       "path": "unreal/lookdev/views.json",
@@ -2689,8 +2709,8 @@
     },
     {
       "path": "unreal/site/site.json",
-      "bytes": 6377,
-      "sha256": "03f9f92ee3852f4d1eec184363bae47a4079aaef383312e2988c9dad15223515"
+      "bytes": 8157,
+      "sha256": "28f7fa4a8c1615721ef8492e38956c1d3802ec6a17d3d1dbabe169543f4223df"
     },
     {
       "path": "unreal/staging/staging.json",

@@ -262,7 +262,13 @@
    "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3"},
   {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.1, 0.1, 0.1], "scalars": {"Roughness": 0.85, "MacroAmount": 0.1, "MacroScale_m": 6.0},
-   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"}
+   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"},
+  {"name": "MI_Site_FarGround", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.24, 0.21, 0.15], "scalars": {"Roughness": 0.95, "MacroAmount": 0.0},
+   "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},
+  {"name": "MI_Site_Sea", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.02, 0.06, 0.08], "scalars": {"Roughness": 0.08, "MacroAmount": 0.0},
+   "why": "S15 (D046), no Blender material: the Caribbean about 8 km south of the lot, one flat plane at sea level; a dark blue-green with a sharp sky reflection, seen only from far away. A stand-in, not a water shader"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

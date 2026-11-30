@@ -4,8 +4,8 @@ by scripts/run_site_build.py, never on the house master:
     blender --background --factory-startup --disable-autoexec --python scripts/site_build.py -- --output DIR --record FILE
 
 Each model becomes one mesh in house coordinates (placed at the origin, unturned, by staging_place.py). UVs are planar
-at 1 UV unit = 1 m, as on the house, so the look-dev textures keep their real size: a face that looks up or down maps
-(x, y); a wall face maps (its run along x or y, z). The ground is smooth-shaded, the built works flat. Materials are
+at 1 UV unit = 1 m, as on the house, so the look-dev textures keep their real size (the far land, D046: one UV unit is
+its uv_m, 1 km): a face that looks up or down maps (x, y); a wall face maps (its run along x or y, z). The ground is smooth-shaded, the built works flat. Materials are
 plain stand-ins whose names Unreal maps to look-dev instances (unreal/site/site.json "built"). Writes the record ("pieces", as staging_place.py reads it): per
 model the .glb's SHA-256, size, bounds and counts, and the terrain record it was built from.
 """
@@ -21,9 +21,11 @@ import bpy
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
+import site_far  # noqa: E402
 
 PREVIEW_COLOURS = {sd.GROUND: (0.40, 0.35, 0.25, 1.0), sd.LAWN: (0.25, 0.40, 0.12, 1.0), sd.CONCRETE: (0.65, 0.64, 0.60, 1.0),
-                   sd.ASPHALT: (0.12, 0.12, 0.12, 1.0), sd.WALL: (0.85, 0.83, 0.78, 1.0)}
+                   sd.ASPHALT: (0.12, 0.12, 0.12, 1.0), sd.WALL: (0.85, 0.83, 0.78, 1.0),
+                   site_far.FAR_GROUND: (0.40, 0.35, 0.25, 1.0), site_far.SEA: (0.05, 0.15, 0.25, 1.0)}
 
 
 def material(name):
@@ -35,7 +37,7 @@ def material(name):
     return made
 
 
-def planar_uvs(mesh):
+def planar_uvs(mesh, metres_per_uv):
     layer = mesh.uv_layers.new(name="UVMap")
     for poly in mesh.polygons:
         n = poly.normal
@@ -47,7 +49,7 @@ def planar_uvs(mesh):
             axes = (0, 2)
         for index in poly.loop_indices:
             co = mesh.vertices[mesh.loops[index].vertex_index].co
-            layer.data[index].uv = (co[axes[0]], co[axes[1]])
+            layer.data[index].uv = (co[axes[0]] / metres_per_uv, co[axes[1]] / metres_per_uv)
 
 
 def make_object(name, data):
@@ -62,7 +64,7 @@ def make_object(name, data):
     mesh.update()
     if mesh.validate(verbose=False):
         raise RuntimeError(f"{name}: Blender had to repair the generated mesh")
-    planar_uvs(mesh)
+    planar_uvs(mesh, data.get("uv_m", 1.0))
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.scene.collection.objects.link(obj)
     return obj, names
@@ -111,6 +113,8 @@ def main():
                        "never in the house master",
               "blender": bpy.app.version_string, "site_sha256": hashlib.sha256((ROOT / sd.SITE).read_bytes()).hexdigest(),
               "terrain_record_sha256": hashlib.sha256(terrain_record).hexdigest(), "pieces": [], "status": "failed"}
+    if "far" in site:
+        record["far_record_sha256"] = hashlib.sha256((ROOT / site["far"]["record"]).read_bytes()).hexdigest()
     try:
         terrain = sd.Terrain(site)
         record["pieces"] = [build(name, data, folder) for name, data in sd.models(site, terrain).items()]

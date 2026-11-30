@@ -18,22 +18,41 @@
    "Site lawn": "MI_Site_Lawn",
    "Site concrete": "MI_Concrete_Exposed",
    "Site asphalt": "MI_Site_Asphalt",
-   "Site wall": "MI_Plaster_WarmWhite"
+   "Site wall": "MI_Plaster_WarmWhite",
+   "Site far ground": "MI_Site_FarGround",
+   "Site sea": "MI_Site_Sea"
   }
  },
  "models": {
   "site_ground": {"source": "built"},
-  "site_works": {"source": "built"}
+  "site_works": {"source": "built"},
+  "site_far": {"source": "built"}
  },
  "pieces": [
   {"name": "Ground", "model": "site_ground", "location_m": [0, 0, 0], "facing_deg": -90, "why": "the lidar ground around the lot, 440 x 440 m, graded under the new street and its lots; built in house coordinates, so it is placed at the origin unturned"},
-  {"name": "Paving and walls", "model": "site_works", "location_m": [0, 0, 0], "facing_deg": -90, "why": "lot lawns, driveways, walks, sidewalks, planting strips, curbs, the street and the block walls; built in house coordinates"}
+  {"name": "Paving and walls", "model": "site_works", "location_m": [0, 0, 0], "facing_deg": -90, "why": "lot lawns, driveways, walks, sidewalks, planting strips, curbs, the street and the block walls; built in house coordinates"},
+  {"name": "Far land and sea", "model": "site_far", "location_m": [0, 0, 0], "facing_deg": -90, "component": {"affect_distance_field_lighting": false}, "why": "D046: the land about 9.5 km out on every side, a flat skirt to 200 km and the sea, so no view reaches the end of the ground; built in house coordinates. Kept out of distance-field lighting: a 400 km mesh's distance field is far too coarse to shade the house with"}
  ],
  "terrain": {
   "heights": "assets/site/terrain-2025.png",
   "record": "assets/site/terrain-2025.json",
   "half_size_m": 220.0,
   "spacing_m": 2.0
+ },
+ "far": {
+  "heights": "assets/site/terrain-far.png",
+  "record": "assets/site/terrain-far.json",
+  "half_size_m": 9500.0,
+  "near_step_m": 20.0,
+  "growth": 0.02,
+  "join_blend_m": 200.0,
+  "skirt_half_size_m": 200000.0,
+  "skirt_coast_m": 30.0,
+  "skirt_drop_m": 2000.0,
+  "skirt_smooth_points": [2, 8],
+  "sea_floor_m": -3.0,
+  "uv_m": 1000.0,
+  "why": "D046 (the owner chose real land, 2026-11-30): the step 2 pictures showed the ground ending 220 m from the lot. Around the 440 m ground lie rings of the 20 m heights out to 9.5 km (the hills to the north, the coastal plain and the shore to the south), 20 m apart near the ground and 2 % of their distance farther out; the two surveys' local difference at the joint fades out over 200 m; each outer point is carried out to 200 km (its heights the edge's, averaged over 2 then 8 points either side, about 0.4 and 1.5 km, so ridges and valleys do not run out as streaks; land less than 30 m above the sea sinks smoothly under it within 2 km: otherwise strips of the shore ran across the sea to the horizon), and a flat sea lies at sea level under it all, its cells 3 m under, so the shore falls where the land meets the sea. One UV unit is 1 km on this model (its own look-dev instances)"
  },
  "layout": {
   "grade_m": -0.2032,

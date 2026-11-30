@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — S15: step 2 approved; the far land and sea (D046)
+
+- The owner approved the ground, paving and walls and chose to close the ground's edge with real land ("Approve, real land").
+- One more download from the same government elevation service (4.3 MB, under the owner's 5 MB limit): the land about 10 km around the lot at 20 m squares, from the mountains to the north to the sea about 8 km south. The lot's coordinates stay out of the project files.
+- The far land joins the detailed ground with no gap, carries on to the horizon, and the sea lies at sea level beyond the shore. Checked by 9 new offline tests, a code review and in Blender; next, the owner runs the Unreal line once more ([session](docs/sessions/2026-11-30-claude-s15-far-land.md)).
+
 ## 2026-11-30 — S15 step 2 in Unreal: the site placed, its ground's edge to close
 
 - This chat now asks before each action while Unreal runs (the project's rule for Unreal's MCP server), and Unreal was opened on the house.

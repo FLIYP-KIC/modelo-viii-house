@@ -303,7 +303,8 @@ def grid_lines(low, high, spacing, keys):
     return sorted(set(round(v, 4) for v in lines + keys))
 
 
-def ground_mesh(site, grading):
+def ground_lines(site):
+    """The ground grid's x and y lines (scripts/site_far.py joins the far land to its outermost lines)."""
     layout, spec = site["layout"], site["terrain"]
     half, spacing = spec["half_size_m"], spec["spacing_m"]
     px, py = layout["pin_in_house_m"]
@@ -312,6 +313,11 @@ def ground_mesh(site, grading):
     lot_lines = [lot_centre_x(layout, k) + layout["lot_width_m"] / 2 for k in range(first, last + 2)]
     xs = grid_lines(px - half, px + half, spacing, [*lot_lines, x0 - layout["blend_m"], x1 + layout["blend_m"]])
     ys = grid_lines(py - half, py + half, spacing, [*street_band(layout), *(y for w in rear_walls(layout) for y in w)])
+    return xs, ys
+
+
+def ground_mesh(site, grading):
+    xs, ys = ground_lines(site)
     vertices = [(x, y, ground_z(grading, x, y)) for y in ys for x in xs]
     n = len(xs)
     faces = [((j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i), GROUND)
@@ -488,7 +494,11 @@ def works_mesh(site, grading):
 
 def models(site, terrain):
     grading = Grading(site, terrain)
-    return {"site_ground": ground_mesh(site, grading), "site_works": works_mesh(site, grading)}
+    built = {"site_ground": ground_mesh(site, grading), "site_works": works_mesh(site, grading)}
+    if "far" in site:  # D046: the land and sea around the ground (imported here: site_far imports this module)
+        import site_far
+        built["site_far"] = site_far.far_mesh(site, grading, site_far.FarTerrain(site))
+    return built
 
 
 def digest(mesh):
