@@ -98,6 +98,24 @@ show land all round, no void; no joint shows 220 m out. No warning in the log. T
 ground's flat tan, read as sand: the ground texture (or a greener stand-in) and step 3's plants are what will make it
 read as Puerto Rico's dry south coast.
 
+## The dry ground's texture
+
+The owner answered "May I download Ground 109 (about 32 MB) for the dry ground?" (asked with its name, source,
+licence, file name, size and a preview picture, after comparing ambientCG's dry-ground sets: Ground 037 too green,
+Ground 105 and 110 darker and rockier) with "Yes, download it".
+
+- `Ground109_2K-JPG.zip` into the new `~/Tools/quarantine/2026-11-30-s15-ambientcg/`: 31,761,974 bytes, the API's
+  stated size (ambientCG publishes no checksum), SHA-256 `1f32c5ff…`. Only the colour and DirectX normal maps were
+  taken out (2048 × 2048 baseline JPEGs); the `.blend` and the rest stay unopened. `scan_quarantine.py`: nothing
+  flagged. Colour map linear mean (0.213, 0.162, 0.093). Record:
+  [evidence/lookdev/2026-11-30-s15-texture-downloads.json](../../evidence/lookdev/2026-11-30-s15-texture-downloads.json).
+- `materials.json`: the set `Ground109` (2.8 m, ambientCG's stated size); `MI_Site_DryGround` uses it with a target
+  colour (0.24, 0.20, 0.13), a little lighter and less saturated than the photo, toward the satellite picture's pale
+  graded ground; normal 0.8; `MI_Site_FarGround`'s flat colour matches that target, so the joint 220 m out stays
+  hidden. ASSET_SOURCES row added. `test_lookdev_data.py` passes.
+- Next: the owner runs `s15_site_step2.py` once more (the look-dev build imports the texture and rebuilds the
+  instance; everything else is reused).
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.

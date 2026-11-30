@@ -45,6 +45,18 @@
    "unreal_folder": "/Game/House/Textures/ambientCG",
    "covers_m": 1.1, "aspect": 0.5, "linear_mean": [0.482, 0.482, 0.482],
    "why": "ambientCG Concrete 034, the owner's pick for the polished concrete (S13 step 3, D041): smooth trowelled concrete with soft mottling. ambientCG gives its size, 110 x 55 cm (the 2048 x 1024 photo), so it repeats every 1.1 m across and 0.55 m along. No ARM map: a polished floor's roughness is even; the colour map is a neutral grey (linear mean 0.482, measured)"},
+  "Ground109": {
+   "files": {
+    "BaseColor": "Ground109_2K-JPG_Color.jpg",
+    "Normal": "Ground109_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 2.8,
+   "linear_mean": [0.213, 0.162, 0.093],
+   "why": "ambientCG Ground 109, the owner's download for the dry ground (S15, 2026-11-30): beige-brown dry dirt with small pebbles, the bare graded ground around a new subdivision. ambientCG gives its size, about 2.8 x 2.8 m (the 2048 x 2048 photo). No ARM map: the ground's roughness is even; the colour map's linear mean measured (0.213, 0.162, 0.093)"
+  },
   "cotton_jersey": {
    "files": {"BaseColor": "cotton_jersey_diff_2k.jpg", "Normal": "cotton_jersey_nor_dx_2k.png", "ARM": "cotton_jersey_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
@@ -254,9 +266,10 @@
   {"name": "MI_Staging_Screen", "parent": "M_Arch_Metal", "status": "staging",
    "base_colour": [0.02, 0.02, 0.02], "scalars": {"Metallic": 0.0, "Roughness": 0.06},
    "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"},
-  {"name": "MI_Site_DryGround", "parent": "M_Arch_Opaque", "status": "proposed",
-   "base_colour": [0.24, 0.21, 0.15], "scalars": {"Roughness": 0.95, "MacroAmount": 0.2, "MacroScale_m": 8.0},
-   "why": "S15 step 2 (D045), no Blender material: the lidar ground around the lot (unreal/site/site.json): Santa Isabel's dry south coast, bare soil and dry grass, a flat stand-in until a CC0 ground texture is chosen (each download asked first)"},
+  {"name": "MI_Site_DryGround", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Ground109",
+   "target_colour": [0.24, 0.2, 0.13], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.95, "NormalStrength": 0.8, "TextureContrast": 1.0, "MacroAmount": 0.2, "MacroScale_m": 8.0},
+   "why": "S15 step 2 (D045), no Blender material: the lidar ground around the lot (unreal/site/site.json): Santa Isabel's dry south coast, bare soil and dry grass, a flat stand-in until a CC0 ground texture is chosen (each download asked first). 2026-11-30: the owner's download, ambientCG Ground 109 (dry dirt with pebbles), at its stated 2.8 m; the target colour a little lighter and less saturated than the photo's mean (0.213, 0.162, 0.093), toward the pale graded ground of the satellite picture"},
   {"name": "MI_Site_Lawn", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.12, 0.16, 0.06], "scalars": {"Roughness": 0.95, "MacroAmount": 0.15, "MacroScale_m": 4.0},
    "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3"},
@@ -264,8 +277,8 @@
    "base_colour": [0.1, 0.1, 0.1], "scalars": {"Roughness": 0.85, "MacroAmount": 0.1, "MacroScale_m": 6.0},
    "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"},
   {"name": "MI_Site_FarGround", "parent": "M_Arch_Opaque", "status": "proposed",
-   "base_colour": [0.24, 0.21, 0.15], "scalars": {"Roughness": 0.95, "MacroAmount": 0.0},
-   "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},
+   "base_colour": [0.24, 0.2, 0.13], "scalars": {"Roughness": 0.95, "MacroAmount": 0.0},
+   "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour (since 2026-11-30 its textured target colour) so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},
   {"name": "MI_Site_Sea", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.02, 0.06, 0.08], "scalars": {"Roughness": 0.08, "MacroAmount": 0.0},
    "why": "S15 (D046), no Blender material: the Caribbean about 8 km south of the lot, one flat plane at sea level; a dark blue-green with a sharp sky reflection, seen only from far away. A stand-in, not a water shader"}
