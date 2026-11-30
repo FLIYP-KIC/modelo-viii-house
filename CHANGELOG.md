@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — S15 step 2 in Unreal: the site placed, its ground's edge to close
+
+- This chat now asks before each action while Unreal runs (the project's rule for Unreal's MCP server), and Unreal was opened on the house.
+- One line put the site into Unreal: the ground, the paving and the walls in their own sub-level, walkable in Play mode; the sun now lights the house from the rear right, as the north facing requires. The house check passed 19/19 and 16 pictures were taken ([sheet](evidence/unreal/2026-11-30-s15-step2/s15-step2-site-sheet.jpg)).
+- The pictures match the Blender check, with one fault to fix: the ground stops 220 m from the lot, and past it a dark band shows at the end of the street and a black void in the views from above. The owner chooses the fix ([session](docs/sessions/2026-11-27-claude-s15-step2.md)).
+
 ## 2026-11-27 — S15 step 2: the ground, the paving and the walls (D045)
 
 - The owner confirmed that the carport faces the new street to the north and approved the list. The house now faces about 8° (north) for the sun; the looks keep their dates and times.
