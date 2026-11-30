@@ -1,0 +1,121 @@
+{
+ "run_at_utc": "2026-11-30T16:13:59+00:00",
+ "mode": "place",
+ "staging_file": "unreal/site/site.json",
+ "sublevel": "/Game/House/Maps/L_House_Site",
+ "removed": 2,
+ "sublevel_created": false,
+ "models": {
+  "site_ground": {
+   "source": "exports/site/s15/site_ground.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_ground/site_ground/StaticMeshes/site_ground.site_ground",
+   "bounds_cm": [
+    [
+     -21616.5,
+     -22830.0,
+     -2579.665771484375
+    ],
+    [
+     22383.5,
+     21170.0,
+     1349.0362548828125
+    ]
+   ],
+   "bounds_drift_cm": 0.004
+  },
+  "site_works": {
+   "source": "exports/site/s15/site_works.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_works/site_works/StaticMeshes/site_works.site_works",
+   "bounds_cm": [
+    [
+     -7766.5,
+     -2152.0,
+     -899.5454711914062
+    ],
+    [
+     11233.5,
+     4122.0,
+     284.5037841796875
+    ]
+   ],
+   "bounds_drift_cm": 0.005
+  },
+  "site_far": {
+   "source": "exports/site/s15/site_far.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Site/site_far/site_far/StaticMeshes/site_far.site_far",
+   "bounds_cm": [
+    [
+     -19999618.0,
+     -20000830.0,
+     -8109.44921875
+    ],
+    [
+     20000382.0,
+     19999170.0,
+     56658.5703125
+    ]
+   ],
+   "bounds_drift_cm": 1.5
+  }
+ },
+ "pieces": [
+  {
+   "label": "Site | Ground",
+   "model": "site_ground",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_ground": "MI_Site_DryGround"
+   }
+  },
+  {
+   "label": "Site | Paving and walls",
+   "model": "site_works",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_asphalt": "MI_Site_Asphalt",
+    "Site_concrete": "MI_Concrete_Exposed",
+    "Site_lawn": "MI_Site_Lawn",
+    "Site_wall": "MI_Plaster_WarmWhite"
+   }
+  },
+  {
+   "label": "Site | Far land and sea",
+   "model": "site_far",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_far_ground": "MI_Site_FarGround",
+    "Site_sea": "MI_Site_Sea"
+   },
+   "component": {
+    "affect_distance_field_lighting": false
+   }
+  }
+ ],
+ "placed": 3,
+ "material_packages_saved": [
+  "/Game/House/Materials/Instances/MI_Site_FarGround",
+  "/Game/House/Materials/Instances/MI_Site_Sea"
+ ],
+ "status": "passed"
+}

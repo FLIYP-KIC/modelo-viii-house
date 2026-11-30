@@ -1,0 +1,39 @@
+{
+ "run_at_utc": "2026-11-30T16:14:07+00:00",
+ "mode": "apply",
+ "content": "/Game/House/Site",
+ "level": "/Game/House/Maps/L_House",
+ "applied": {
+  "site_far": [
+   "complex_as_simple"
+  ]
+ },
+ "levels_saved": [],
+ "meshes": {
+  "site_far": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "site_ground": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  },
+  "site_works": {
+   "collision_complexity": "CTF_USE_COMPLEX_AS_SIMPLE",
+   "default_collision": "QUERY_AND_PHYSICS",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": false,
+   "breaks": []
+  }
+ },
+ "meshes_breaking_a_rule": []
+}

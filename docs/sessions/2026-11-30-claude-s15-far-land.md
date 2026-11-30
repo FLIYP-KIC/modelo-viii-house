@@ -78,6 +78,26 @@ file, the S11 staging path unchanged). Verdict: approve. Its findings and what w
 | Low | Smooth shading across the skirt's long faces | Left: cosmetic, 9.5 km away |
 | Low | The sea is any edge-joined cell without a height | Guarded by the highest-shore check (1.4 m) |
 
+## Unreal
+
+2026-11-30, about 12:14 AST: the owner ran `s15_site_step2.py` once more (L_House open). All six steps passed
+([evidence](../../evidence/unreal/2026-11-30-s15-far/)):
+
+| Step | Result |
+| --- | --- |
+| 1. `lookdev_build.py` | 6 masters, 38 instances (`MI_Site_FarGround`, `MI_Site_Sea` new) |
+| 2. `staging_place.py` | the ground and works reused (bounds within 0.005 cm), `site_far` imported (built in 0.9 s, its distance field 3.3 MB, bounds within 1.5 cm at 200 km, 20 cm allowed); 3 actors placed, 2 removed; `Site \| Far land and sea` out of distance-field lighting, read back |
+| 3. `apply_mesh_rules.py` | `site_far` complex-as-simple collision, Nanite on; none breaking a rule |
+| 4. `lighting_place.py --look day` | 672/672 |
+| 5. `verify_house.py` | 19/19 |
+| 6. `s11_views.py --spots s15` | passed, 16/16 pictures ([sheet](../../evidence/unreal/2026-11-30-s15-far/s15-far-site-sheet.jpg)) |
+
+**Review of the pictures:** the ground's edge no longer shows. Both ends of the street end in real hills (a high
+one at the west end), the hills stand behind the house from the existing yards, and both aerial views
+show land all round, no void; no joint shows 220 m out. No warning in the log. The ground and far land, both the dry
+ground's flat tan, read as sand: the ground texture (or a greener stand-in) and step 3's plants are what will make it
+read as Puerto Rico's dry south coast.
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.
@@ -90,6 +110,6 @@ file, the S11 staging path unchanged). Verdict: approve. Its findings and what w
 
 ## Next action
 
-The owner runs `scripts/unreal/s15_site_step2.py` once more in Unreal (L_House is open): the look-dev build adds the
-two instances, the placer keeps the ground and works and imports the far land, then the mesh rules, the sun, the house
-check and the eight pictures. Then the texture downloads one by one, then step 3.
+The owner's approval of the far land on the sheet. Then the texture downloads one by one (ground, grass, asphalt,
+broom concrete), then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+until the step's backup.
