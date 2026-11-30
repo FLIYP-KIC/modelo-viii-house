@@ -69,6 +69,18 @@
    "linear_mean": [0.12, 0.216, 0.023],
    "why": "ambientCG Grass 007, the owner's download for the lawns (S15, 2026-11-30): a yard lawn with weeds and small bare patches, whose variety hides its repeat. ambientCG states no size (a procedural set); 2.0 m across is judged from the photo: its weed rosettes, about 150 px of 2048, are taken as 15-20 cm, its round leaves (about 18 px) as 1.5-2 cm. No ARM map; the colour map's linear mean measured (0.12, 0.216, 0.023)"
   },
+  "Asphalt020L": {
+   "files": {
+    "BaseColor": "Asphalt020L_2K-JPG_Color.jpg",
+    "Normal": "Asphalt020L_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 4.6,
+   "linear_mean": [0.155, 0.158, 0.145],
+   "why": "ambientCG Asphalt 020 L, the owner's download for the new street (S15, 2026-11-30): clean, smooth, dark grey asphalt with a fine stone mix (about 1-2 cm), a recently paved residential street. ambientCG gives its size, 4.6 x 4.6 m (the 2048 x 2048 photo), so it repeats about twice across the 8 m street and its soft blotches hide the repeat. No ARM map: the street's roughness is even; the colour map's linear mean measured (0.155, 0.158, 0.145)"
+  },
   "cotton_jersey": {
    "files": {"BaseColor": "cotton_jersey_diff_2k.jpg", "Normal": "cotton_jersey_nor_dx_2k.png", "ARM": "cotton_jersey_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
@@ -286,9 +298,10 @@
    "target_colour": [0.12, 0.17, 0.025], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
    "scalars": {"Roughness": 0.9, "NormalStrength": 0.6, "TextureContrast": 0.85, "MacroAmount": 0.25, "MacroScale_m": 6.0},
    "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3. 2026-11-30: the owner's download, ambientCG Grass 007 (a lawn with weeds and bare patches), at a judged 2.0 m; large-scale variation 0.25 over 6 m and contrast 0.85 against a visible repeat (the dry ground's first pictures). The target colour is the photo's own hue a little less green (tint 1.0, 0.79, 1.09): a first target (0.12, 0.16, 0.06), the stand-in's greyer green, multiplied the photo's blue by 2.6 and turned its brown stems purple in Unreal"},
-  {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed",
-   "base_colour": [0.1, 0.1, 0.1], "scalars": {"Roughness": 0.85, "MacroAmount": 0.1, "MacroScale_m": 6.0},
-   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo); a flat stand-in until a CC0 asphalt texture is chosen"},
+  {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Asphalt020L",
+   "target_colour": [0.1, 0.1, 0.1], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.85, "NormalStrength": 0.7, "MacroAmount": 0.1, "MacroScale_m": 12.0},
+   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo). 2026-11-30: the owner's download, ambientCG Asphalt 020 L (clean, smooth, dark grey), at its stated 4.6 m; the target colour keeps the stand-in's grey (tint 0.65, 0.63, 0.69: the photo darker, its hue kept); large-scale variation 0.1 over 12 m, the soft wear of a street a few years old, and the photo's contrast as taken"},
   {"name": "MI_Site_FarGround", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.24, 0.2, 0.13], "scalars": {"Roughness": 0.95, "MacroAmount": 0.0},
    "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour (since 2026-11-30 its textured target colour) so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},

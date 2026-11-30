@@ -1,10 +1,11 @@
 {
- "session": "S15 (2026-11-30): Ground109, then Grass007",
- "source": "ambientCG (ambientcg.com), 2K-JPG downloads; details from its public API (api/v2/full_json?id=...) and pages: Ground109, about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry; Grass007, no stated size (procedural), released 2025-02-02",
+ "session": "S15 (2026-11-30): Ground109, then Grass007, then Asphalt020L",
+ "source": "ambientCG (ambientcg.com), 2K-JPG downloads; details from its public API (api/v2/full_json?id=...) and pages: Ground109, about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry; Grass007, no stated size (procedural), released 2025-02-02; Asphalt020L, 4.6 x 4.6 m (the API's dimensionX/Y 460 cm), released 2021-09-26, photogrammetry",
  "licence": "CC0 1.0 (docs.ambientcg.com/license: all ambientCG assets, files and preview renders)",
  "owner_approval": [
   "2026-11-30, in the S15 far-land session: asked 'May I download Ground 109 (about 32 MB) for the dry ground?' with its name, source, licence, file name and size, and a picture of its preview; the owner answered 'Yes, download it'",
-  "2026-11-30, in the S15 far-land session: asked 'May I download Grass 007 (about 36 MB) for the lawns?' with its name, source, licence, file name and size, and a picture of its preview (compared with Grass 004, 005 and 006, plain greens that repeat visibly); the owner answered 'Yes, download it'"
+  "2026-11-30, in the S15 far-land session: asked 'May I download Grass 007 (about 36 MB) for the lawns?' with its name, source, licence, file name and size, and a picture of its preview (compared with Grass 004, 005 and 006, plain greens that repeat visibly); the owner answered 'Yes, download it'",
+  "2026-11-30, in the S15 far-land session: asked 'May I download Asphalt 020 L (about 38 MB) for the street?' with its name, source, licence, file name and size, its stated 4.6 m size and a picture of its preview (compared with Asphalt 015, 023 S, 030, 031, 032, 033 and Road 006: brownish, pale, speckled, unsized or with lane lines); the owner answered 'Yes, download it'"
  ],
  "quarantine_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg/",
  "archives": [
@@ -45,6 +46,25 @@
     "Grass007_2K-JPG_Roughness.jpg",
     "Grass007.png (preview)"
    ]
+  },
+  {
+   "file": "Asphalt020L_2K-JPG.zip",
+   "url": "https://ambientcg.com/get?file=Asphalt020L_2K-JPG.zip",
+   "bytes": 37948677,
+   "expected_bytes": 37948677,
+   "size_match": true,
+   "sha256": "e2a6c34234563523df4d5a0466994afe5fbd97193835447758b631ccb915975a",
+   "not_extracted": [
+    "Asphalt020L_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
+    "Asphalt020L_2K-JPG.usdc",
+    "Asphalt020L_2K-JPG.mtlx",
+    "Asphalt020L_2K-JPG.tres",
+    "Asphalt020L_2K-JPG_AmbientOcclusion.jpg",
+    "Asphalt020L_2K-JPG_Displacement.jpg",
+    "Asphalt020L_2K-JPG_NormalGL.jpg",
+    "Asphalt020L_2K-JPG_Roughness.jpg",
+    "Asphalt020L.png (preview)"
+   ]
   }
  ],
  "check": "ambientCG publishes no checksums; each archive's size matched the API's stated size, and each set's two maps are 2048 x 2048 baseline JPEGs (file(1))",
@@ -84,6 +104,24 @@
    "bytes": 9116881,
    "sha256": "35d214f4140f4adc5a3a50d7c1d687954b39a9fdd3e03baf4956608428978c25",
    "checked": true
+  },
+  {
+   "asset": "Asphalt020L",
+   "map": "Color",
+   "file": "Asphalt020L/Asphalt020L_2K-JPG_Color.jpg",
+   "from_archive": "Asphalt020L_2K-JPG.zip",
+   "bytes": 5856772,
+   "sha256": "ce717231fed6485ddecb214d2ef02d1d74ee96cd84123a6e02e11dd5e79768b2",
+   "checked": true
+  },
+  {
+   "asset": "Asphalt020L",
+   "map": "NormalDX",
+   "file": "Asphalt020L/Asphalt020L_2K-JPG_NormalDX.jpg",
+   "from_archive": "Asphalt020L_2K-JPG.zip",
+   "bytes": 10060264,
+   "sha256": "98d82c404e4fbc79491a307e13deafabda645caf48433e7b707bd4446d3bc5bb",
+   "checked": true
   }
  ],
  "linear_mean": {
@@ -96,6 +134,11 @@
    0.12,
    0.216,
    0.023
+  ],
+  "Asphalt020L": [
+   0.155,
+   0.158,
+   0.145
   ],
   "method": "the colour map's sRGB values converted to linear and averaged over a 512 x 512 resample (Pillow, python3 -I, reading the file by path from a script outside the folder)"
  },
@@ -129,6 +172,21 @@
     "files_with_urls": 0
    },
    "result": "the 6 'binaries' are the four JPEG maps and the two downloaded zips; nothing else flagged"
+  },
+  {
+   "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-30-s15-ambientcg --output work/s15-ambientcg-scan-3.json",
+   "summary": {
+    "executables": 0,
+    "scripts": 0,
+    "binaries": 9,
+    "links_outside": 0,
+    "files_with_hidden_unicode": 0,
+    "files_with_instruction_phrases": 0,
+    "files_with_risky_calls": 0,
+    "files_with_encoded_blobs": 0,
+    "files_with_urls": 0
+   },
+   "result": "the 9 'binaries' are the six JPEG maps and the three downloaded zips; nothing else flagged"
   }
  ],
  "in_git": false,

@@ -162,6 +162,22 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
   yellower green than the stand-in's; an even darkening (all three channels together) would dull them without
   bringing the purple back. The owner answered "Approve" (2026-11-30), keeping this green.
 
+## The street's texture
+
+The owner answered "May I download Asphalt 020 L (about 38 MB) for the street?" (asked with its name, source,
+licence, file name, size, its stated 4.6 m and a preview, after comparing eight of ambientCG's asphalts: Asphalt 032
+and 033 brownish and coarse, 030 and 031 pale and worn, 023 S white-speckled and 1.25 m, 015 unsized, Road 006 with
+lane lines) with "Yes, download it".
+
+- `Asphalt020L_2K-JPG.zip` into the same quarantine folder: 37,948,677 bytes, the API's stated size, SHA-256
+  `e2a6c342…`. Only the colour and DirectX normal maps taken out (2048 × 2048 baseline JPEGs); scan: nothing flagged.
+  Colour map linear mean (0.155, 0.158, 0.145). Added to the same download record and to ASSET_SOURCES.
+- A 3 × 3 repeat of the colour map shows only soft blotches; at full size the stone mix is about 1–2 cm.
+- `MI_Site_Asphalt` uses it at its stated 4.6 m (about twice across the 8 m street) with the stand-in's grey as its
+  target (0.1, 0.1, 0.1): tint (0.65, 0.63, 0.69), spread 1.09, within the new 1.6 limit; normal 0.7, roughness
+  0.85, large-scale variation 0.1 over 12 m. `test_lookdev_data.py` passes.
+- Next: the owner runs `s15_site_step2.py --no-pictures`, then the picture line a few minutes later.
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.
@@ -178,6 +194,6 @@ file name, size and a preview; Grass 004, 005 and 006 were plain greens that rep
 
 ## Next action
 
-Done: the owner approved the far land, the dry ground and the lawns. Next: the asphalt and broom-concrete
-downloads one by one, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+Done: the owner approved the far land, the dry ground and the lawns; the asphalt is downloaded (owner: "Yes,
+download it") and set on the street. Next: its Unreal run and the owner's answer, then the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
