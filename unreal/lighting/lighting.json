@@ -89,6 +89,19 @@
    "attenuation_why": "a 450 lm sconce lights its own room (under 2 lux at 6 m); a shorter reach than the ceiling lights' 15 m saves frame time with every light on. Shadows stay on, or the light would pass through walls",
    "barn_door_length_cm": 0,
    "cast_shadows": true
+  },
+  "cobra_head_led": {
+   "description": "LED cobra-head street light (assumed): a glowing face under the head's lens, shining down",
+   "status": "proposed (S15 step 3 part 2, D047): no utility drawing; a typical residential LED head of about 5,000 lumens (a 40-50 W LED), 4000 K, the common colour of LED street lights; its head is built by scripts/site_street.py",
+   "asset_key": "Cobra",
+   "temperature_k": 4000,
+   "face_m": [0.3, 0.3],
+   "face_below_housing_cm": 0.1,
+   "light_below_face_cm": 0.1,
+   "attenuation_radius_cm": 2500,
+   "attenuation_why": "from 8.3 m up, 5,000 lm give about 23 lux under the head, 1.3 lux 15 m along the street and 0.2 lux at 25 m, where its reach ends; the next light is 66 m on. Shadows on: the poles, cars and walls cast them",
+   "barn_door_length_cm": 0,
+   "cast_shadows": true
   }
  },
  "fixtures": [
@@ -123,6 +136,12 @@
   {"id": "E1-037", "room": "Exterior", "where": "front, the carport's left pier above the meter", "type": "wall_sconce_led", "lumens": 450}
  ],
  "fixtures_why": "1,100 lumens is a common 12-inch LED flush light (about a 75 W bulb); the kitchen's single light is brighter for cooking. Positions are the E-1 housings in the Blender model (group 12). S12 step 3 (D039, owner-approved list): the 18 fixtures of the S12 rooms, 13 ceiling lights at 1,100 lm (800 lm in the two walk-in closets and the storage closet, small rooms) and 5 wall sconces at 450 lm (a small sconce, about a 40 W bulb); the owner approved their look on the S12 room stills on 2026-11-16 (S12 step 4, D039). S13 step 3 (D041, the owner's choice: match the inside): the five exterior fixtures, four ceiling lights at 1,100 lm (the porch, the carport's two, the rear overhang) and the pier's wall light at 450 lm, the same assumed types, off in `day`, on in `day-lights-on`; the owner approved them on 2026-11-18 (D042).",
+ "site_fixtures": [
+  {"id": "S15-SL1", "room": "Street", "where": "pole 2 of 6, across the street, on the line between lots -6 and -5", "type": "cobra_head_led", "lumens": 5000, "on_in_looks": ["twilight"], "housing_bounds_m": [[64.175, -12.63, 6.7354], [64.495, -12.18, 6.8354]]},
+  {"id": "S15-SL2", "room": "Street", "where": "pole 4 of 6, across the street, on the line between lots 0 and 1", "type": "cobra_head_led", "lumens": 5000, "on_in_looks": ["twilight"], "housing_bounds_m": [[-1.825, -12.63, 8.125], [-1.505, -12.18, 8.225]]},
+  {"id": "S15-SL3", "room": "Street", "where": "pole 6 of 6, across the street, near the street's east end", "type": "cobra_head_led", "lumens": 5000, "on_in_looks": ["twilight"], "housing_bounds_m": [[-66.825, -12.63, 9.5203], [-66.505, -12.18, 9.6203]]}
+ ],
+ "site_fixtures_why": "S15 step 3 part 2 (D047): the street lights, not drawn on the E-sheets: their places are the lenses of the heads scripts/site_street.py builds (house metres, housing_bounds_m), written here by `python3 scripts/site_street.py --write-lights` from unreal/site/site.json (scripts/test_site.py checks they agree). Each is on only in the looks it names (on_in_looks), whatever the look's fixtures_on: the street lights burn in the twilight look only.",
  "looks": {
   "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": false,
           "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},

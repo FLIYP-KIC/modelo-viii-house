@@ -8,8 +8,9 @@ L_House open (Output Log, Cmd box):
 
 From unreal/lighting/lighting.json, with the maths in scripts/lighting_math.py (tested offline):
 1. Works out the look without changing anything: the sun's direction from the site, date and time; each fixture's
-   light and glowing face under the centre of its E-sheet housing (group 12's export record); and checks that the
-   template's sun, sky light and height fog are each in L_House exactly once.
+   light and glowing face under the centre of its E-sheet housing (group 12's export record) or, for the site's
+   street lights (S15, D047; lighting.json site_fixtures), under its head's lens; and checks that the template's sun,
+   sky light and height fog are each in L_House exactly once.
 2. Rebuilds the face material M_Light_Diffuser and one instance per fixture type and output in /Game/House/Lighting
    (colour of the light's temperature times its luminance, lumens / (pi x face area)), read back and saved.
 3. Makes or reuses the always-loaded sub-level L_House_Lighting and places, labelled "Lighting <name>" in the outliner
@@ -17,7 +18,8 @@ From unreal/lighting/lighting.json, with the maths in scripts/lighting_math.py (
    unbound post-process volume at a high priority (manual exposure, bias = -EV100: the look's outside exposure), one
    bound box volume per `exposure.inside` row at a higher priority with a short blend (the look's inside exposure,
    S14, D043), and per fixture a rect light (lumens, colour
-   temperature, shadows; switched off when the look has the fixtures off) and its glowing face (hidden when off).
+   temperature, shadows; switched off when the look has the fixtures off, or, for a fixture that names its looks
+   (on_in_looks: the street lights), in every other look) and its glowing face (hidden when off).
    The sun carries the look's name as a tag.
 4. Switches the template's sun and sky light off (Affects World) and hides its height fog, then checks every value it
    set by reading it back, and that no other post-process volume overrides the exposure. Only when that passes are
@@ -610,7 +612,8 @@ def main():
     if "plan" in report:
         plan = report["plan"]
         summary = (f"look {plan['look']}, sun azimuth {plan['sun_azimuth_deg']:.1f} elevation {plan['sun_elevation_deg']:.1f}, "
-                   f"EV100 {plan['ev100']}, {len(plan['fixtures'])} fixtures {'on' if plan['fixtures_on'] else 'off'}; "
+                   f"EV100 {plan['ev100']}, {sum(f['on'] for f in plan['fixtures'])} of {len(plan['fixtures'])} "
+                   f"fixtures on; "
                    f"{len(report['checks']) - len(failed(report['checks']))}/{len(report['checks'])} checks; ")
     log = unreal.log if status == "passed" else unreal.log_error
     log(f"lighting_place ({mode}): {status}; {summary}report {output}")

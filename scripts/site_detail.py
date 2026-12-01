@@ -61,6 +61,23 @@ def write_text_whole(path, text):
         raise
 
 
+def rewrite_list(path, key, rows):
+    """Replace one top-level list of a hand-formatted JSON file (one row per line, as in site.json's pieces), keeping
+    every other byte; refused, with nothing written, if the file is not laid out as this expects. Returns the rows."""
+    text = path.read_text(encoding="utf-8")
+    data = json.loads(text)
+    head = f' "{key}": [\n'
+    if text.count(head) != 1 or "\n ]," not in text[text.find(head):]:
+        raise ValueError(f"{path.name}: no single top-level list {key!r} laid out one row per line; nothing was written")
+    start = text.index(head)
+    end = text.index("\n ],", start)
+    new = text[:start] + f' "{key}": [\n  ' + ",\n  ".join(json.dumps(r, ensure_ascii=False) for r in rows) + text[end:]
+    if json.loads(new) != {**data, key: rows}:
+        raise ValueError(f"{path.name}: rewriting its {key} would change more than the {key}; nothing was written")
+    write_text_whole(path, new)
+    return rows
+
+
 # --- 16-bit grey PNG, every row stored unfiltered (filter 0), so reading needs no unfiltering ---------------------
 def _chunk(kind, data):
     return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data) & 0xFFFFFFFF)
@@ -519,6 +536,9 @@ def models(site, terrain):
     if "neighbours" in site:  # D047: copies of this house on the other lots and the existing houses behind
         import site_neighbours
         built.update(site_neighbours.models(site, grading))
+    if "street" in site:  # D047 part 2: the poles, wires, street lights' heads and a hydrant
+        import site_street
+        built.update(site_street.models(site, grading))
     return built
 
 

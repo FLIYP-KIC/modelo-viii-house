@@ -23,7 +23,9 @@ DATA = json.loads((ROOT / "unreal/lighting/lighting.json").read_text(encoding="u
 RECORD = json.loads((ROOT / DATA["export_record"]).read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
 RECORD_GROUP_01 = json.loads((ROOT / "exports/house-v3.1/01-gf-shell/export-record.json").read_text(encoding="utf-8"))
-# Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3.
+# Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3. The site's
+# street lights (S15 step 3 part 2, D047) are lighting.json's site_fixtures; scripts/test_site.py checks their places.
+ROWS = {f["id"]: f for f in lm.all_fixtures(DATA)}
 TEMPLATE_SWITCHES = {"DirectionalLight": "affects_world", "SkyLight": "affects_world", "ExponentialHeightFog": "visible"}
 ASSET_NAME = re.compile(r"^[A-Za-z0-9_]+$")
 
@@ -175,7 +177,7 @@ class LightUnitTests(unittest.TestCase):
 
     def test_face_instances_follow_type_and_output(self):
         names = {}
-        for fixture in DATA["fixtures"]:
+        for fixture in lm.all_fixtures(DATA):
             key = (fixture["type"], fixture["lumens"])
             names.setdefault(lm.diffuser_instance_name(DATA, fixture), set()).add(key)
         self.assertTrue(all(len(keys) == 1 for keys in names.values()), "one face instance per type and output")
@@ -220,7 +222,8 @@ class DataTests(unittest.TestCase):
             self.assertTrue(0 < kind["face_below_housing_cm"] <= 1 and 0 < kind["light_below_face_cm"] <= 1, name)
             self.assertGreaterEqual(kind["attenuation_radius_cm"], 500, f"{name}: reaches across its room")
             self.assertTrue(kind["cast_shadows"], f"{name}: without shadows a light passes through walls")
-            self.assertIn("RFI-007", kind["status"], f"{name}: an assumption, not a scheduled fixture")
+            self.assertTrue("RFI-007" in kind["status"] or "D047" in kind["status"],
+                            f"{name}: an assumption (the E-sheets' RFI-007, the street's D047), not a scheduled fixture")
 
 
 class FixtureTests(unittest.TestCase):
@@ -245,8 +248,10 @@ class FixtureTests(unittest.TestCase):
         for name in DATA["looks"]:
             plan = lm.look_plan(DATA, RECORD, name)
             self.assertEqual(plan["fixtures_on"], DATA["looks"][name]["fixtures_on"])
+            self.assertEqual([f["id"] for f in plan["fixtures"]], list(ROWS))
             for fixture in plan["fixtures"]:
-                _, ((x0, y0, z0), (x1, y1, _)) = lm.housing_bounds(RECORD, fixture["id"])
+                row = ROWS[fixture["id"]]
+                _, ((x0, y0, z0), (x1, y1, _)) = lm.fixture_housing(RECORD, row)
                 face, light = fixture["face_location_cm"], fixture["light_location_cm"]
                 self.assertAlmostEqual(face[0], (x0 + x1) * 50, places=6)
                 self.assertAlmostEqual(face[1], -(y0 + y1) * 50, places=6, msg="Y negated for Unreal")
@@ -256,7 +261,38 @@ class FixtureTests(unittest.TestCase):
                 self.assertTrue(all(f <= h for f, h in zip(fixture["face_m"], fixture["housing_m"])), "face fits the housing")
                 self.assertAlmostEqual(fixture["face_luminance_nits"],
                                        fixture["lumens"] / (math.pi * fixture["face_m"][0] * fixture["face_m"][1]), places=2)
-                self.assertEqual(fixture["on"], plan["fixtures_on"])
+                if "on_in_looks" in row:  # a street light: on in the looks it names only, whatever the look's switch
+                    self.assertEqual(fixture["on"], name in row["on_in_looks"], f"{fixture['id']} in {name}")
+                else:
+                    self.assertEqual(fixture["on"], plan["fixtures_on"])
+
+    def test_street_lights(self):
+        site = DATA["site_fixtures"]
+        self.assertTrue(site, "S15 step 3 part 2 (D047): the street lights")
+        ids = [f["id"] for f in site]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertFalse(set(ids) & {f["id"] for f in DATA["fixtures"]})
+        for fixture in site:
+            self.assertTrue(fixture["id"].startswith("S15-SL") and ASSET_NAME.match(fixture["id"].replace("-", "_")))
+            self.assertEqual(fixture["type"], "cobra_head_led")
+            self.assertTrue(1000 <= fixture["lumens"] <= 20000, fixture["id"])
+            self.assertEqual(fixture["on_in_looks"], ["twilight"], "D047: lit only in the twilight look")
+            self.assertTrue(DATA["looks"]["twilight"].get("twilight"))
+            (x0, y0, z0), (x1, y1, z1) = fixture["housing_bounds_m"]
+            self.assertTrue(x0 < x1 and y0 < y1 and z0 < z1, fixture["id"])
+            self.assertLess(y1, 0.0, f"{fixture['id']}: over the street, in front of the house")
+            self.assertTrue(ASSET_NAME.match(lm.diffuser_instance_name(DATA, fixture)), fixture["id"])
+        for name, look in DATA["looks"].items():
+            on = [f["id"] for f in lm.look_plan(DATA, RECORD, name)["fixtures"] if f["id"] in ids and f["on"]]
+            self.assertEqual(on, ids if name == "twilight" else [], name)
+
+    def test_a_misspelt_look_in_on_in_looks_is_refused(self):
+        data = json.loads(json.dumps(DATA))
+        data["site_fixtures"][0]["on_in_looks"] = ["twilght"]
+        with self.assertRaises(ValueError):
+            lm.look_plan(data, RECORD, "day")
+        for fixture in lm.all_fixtures(DATA):
+            self.assertTrue(set(fixture.get("on_in_looks", [])) <= set(DATA["looks"]), fixture["id"])
 
     def test_unknown_look_is_refused(self):
         with self.assertRaises(ValueError):
@@ -298,6 +334,9 @@ class ExposureAreaTests(unittest.TestCase):
                 self.assertEqual(holding, [], fixture["id"])
             else:
                 self.assertTrue(holding, f"{fixture['id']} ({fixture['room']}) is in no inside box")
+        for fixture in DATA["site_fixtures"]:  # the street lights stand outside, under the outside exposure
+            (x0, y0, z0), (x1, y1, _) = fixture["housing_bounds_m"]
+            self.assertEqual(inside_boxes_holding(((x0 + x1) / 2, (y0 + y1) / 2, z0 - 0.3)), [], fixture["id"])
 
     def test_unreal_boxes_negate_y(self):
         for box, plan in zip(DATA["exposure"]["inside"], lm.inside_volume_plan(DATA)):

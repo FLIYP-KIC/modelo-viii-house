@@ -116,18 +116,10 @@ def models(site, grading):
 
 def write_pieces(root=sd.ROOT):
     """Replace site.json's house-copy pieces with placements(); every other piece and value stays as it is."""
-    path = root / sd.SITE
-    text = path.read_text(encoding="utf-8")
-    site = json.loads(text)
+    site = sd.load_site(root)
     grading = sd.Grading(site, sd.Terrain(site, root))
     kept = [p for p in site["pieces"] if not p["name"].startswith(PIECE_PREFIX)]
-    pieces = kept + placements(site, grading)
-    start = text.index(' "pieces": [\n')
-    end = text.index("\n ],", start)
-    new = text[:start] + ' "pieces": [\n  ' + ",\n  ".join(json.dumps(p, ensure_ascii=False) for p in pieces) + text[end:]
-    if json.loads(new) != {**site, "pieces": pieces}:  # the file's layout was not the one this edit expects
-        raise ValueError(f"{sd.SITE}: rewriting its pieces would change more than the pieces; nothing was written")
-    sd.write_text_whole(path, new)
+    pieces = sd.rewrite_list(root / sd.SITE, "pieces", kept + placements(site, grading))
     return len(pieces) - len(kept)
 
 

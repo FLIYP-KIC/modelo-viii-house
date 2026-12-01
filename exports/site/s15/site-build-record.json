@@ -1,7 +1,7 @@
 {
  "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
  "blender": "5.2.3 LTS",
- "site_sha256": "35c4d5cab73712cfb76226d22345c9f9121e7a730f70b3033338b4e493892e8f",
+ "site_sha256": "90ab76a223da3d0a00f27edbce592920fb1258ce9f232960e92987c3fe36105d",
  "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
  "pieces": [
   {
@@ -171,6 +171,33 @@
     "Neighbour roof"
    ],
    "geometry_sha256": "d55657d6726aef7ca10646ccf2aa49972e9d4cadcdae22733c2e79a6bf96a1fe"
+  },
+  {
+   "piece": "site_street",
+   "file": "exports/site/s15/site_street.glb",
+   "bytes": 244440,
+   "sha256": "4888c64e9aeac3306d9744632c1aa27f091e768091afb079df2265c9d58f5ee7",
+   "bounds_m": [
+    [
+     -66.8268,
+     -15.65,
+     -3.1819
+    ],
+    [
+     96.4968,
+     -5.1,
+     12.0893
+    ]
+   ],
+   "vertices": 4394,
+   "faces": 3007,
+   "materials": [
+    "Street hydrant",
+    "Street metal",
+    "Street pole",
+    "Street wire"
+   ],
+   "geometry_sha256": "49b1ca45ccd4f70af1307b20ec4fc606a24ada8861691c4f0700241377743def"
   }
  ],
  "status": "built",

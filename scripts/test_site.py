@@ -2,7 +2,8 @@
 """Offline checks of the S15 site (D045, D046, D047): the stored lidar heights, the grading, the layout against the
 house's own export records (the P-1 boxes, the carport floor, the porch steps, splash block A2-008), the site staying out
 of the house, the far land joining the ground without a crack, the neighbours (copies of the house placed by the paving's
-rule, the existing houses clear of the street), and the committed .glb models matching a fresh build of site_detail.py.
+rule, the existing houses clear of the street), the street's poles, wires, lights and hydrant (where they stand, their
+clearances, the lights' rows in lighting.json), and the committed .glb models matching a fresh build of site_detail.py.
 Standard library only.
 
     python3 scripts/test_site.py -v
@@ -19,6 +20,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
 import site_far as sf  # noqa: E402
 import site_neighbours as sn  # noqa: E402
+import site_street as sst  # noqa: E402
 import staging_pieces as sp  # noqa: E402
 
 SITE = sd.load_site()
@@ -28,7 +30,7 @@ GRADING = sd.Grading(SITE, TERRAIN)
 MODELS = sd.models(SITE, TERRAIN)
 HOUSE = (0.0, 7.67, 0.0, 15.978)  # the ground slab's footprint (group 01 export record), x0 x1 y0 y1
 COPIES = (sn.COPY, sn.MIRRORED)  # the house's own shape, built where the house stands and placed on other lots
-GROUND_LIKE = {name: mesh for name, mesh in MODELS.items() if name not in COPIES}
+GROUND_LIKE = {name: mesh for name, mesh in MODELS.items() if name not in COPIES + (sst.STREET,)}  # StreetTests: tubes
 COPY_PIECES = [p for p in SITE["pieces"] if p["name"].startswith(sn.PIECE_PREFIX)]
 
 
@@ -538,6 +540,149 @@ class NeighbourTests(unittest.TestCase):
         for name in SITE["neighbours"]["paints"] + [n for p in SITE["pieces"] for n in p.get("materials", {}).values()]:
             with self.subTest(instance=name):
                 self.assertIn(name, names)
+
+
+def signed_volume(mesh):
+    """The enclosed volume of a closed mesh: positive when every face winds counter-clockwise seen from outside."""
+    total = 0.0
+    for indices, _ in mesh["faces"]:
+        a = mesh["vertices"][indices[0]]
+        for b, c in zip(indices[1:], indices[2:]):
+            total += sst.dot(a, sst.cross(mesh["vertices"][b], mesh["vertices"][c])) / 6.0
+    return total
+
+
+def distance_to_segment(p, a, b):
+    ab, ap = sst.sub(b, a), sst.sub(p, a)
+    t = max(0.0, min(1.0, sst.dot(ap, ab) / sst.dot(ab, ab)))
+    d = sst.sub(ap, sst.scale(ab, t))
+    return math.sqrt(sst.dot(d, d))
+
+
+class StreetTests(unittest.TestCase):
+    """S15 step 3 part 2 (D047): poles, wires, street lights and a hydrant (scripts/site_street.py)."""
+    POLES = sst.poles(SITE, GRADING)
+    MESH = MODELS[sst.STREET]
+
+    def test_shapes_wind_outward(self):
+        box = sst.Mesh()
+        box.box(1.0, 3.0, -1.0, 0.5, 2.0, 2.5, "x")
+        self.assertAlmostEqual(signed_volume(box.mesh()), 2.0 * 1.5 * 0.5, places=9)
+        # away from the origin, so that every face (both caps included) counts toward the volume
+        for path in ([(5, 3, 2), (5, 3, 4)], [(5, 3, 2), (8, 3, 2)], [(5, 3, 2), (7, 4, 2.5), (9, 4, 1.5), (10, 6, 2)]):
+            tube = sst.Mesh()
+            tube.sweep(path, [0.1] * len(path), 24, "x")
+            self.assertGreater(signed_volume(tube.mesh()), 0.0, f"a tube along {path} is inside out")
+        tube = sst.Mesh()  # a cap turned the wrong way would take its disc off the volume instead of adding it
+        tube.sweep([(5, 3, 2), (5, 3, 4)], [0.1, 0.1], 64, "x")
+        self.assertAlmostEqual(signed_volume(tube.mesh()), math.pi * 0.01 * 2, delta=0.002)
+
+    def test_poles_stand_in_the_far_strip_on_lot_lines_clear_of_the_aprons(self):
+        (p0, p1), first, last = LAYOUT["strip_y"], *LAYOUT["lots"]
+        strip = sorted((sd.mirror_y(LAYOUT, p0), sd.mirror_y(LAYOUT, p1)))
+        r = sst.POLE_RADII_M[0]
+        self.assertEqual(len(self.POLES), 6)
+        self.assertEqual([p["number"] for p in self.POLES if p["light"]], [2, 4, 6])
+        for pole in self.POLES:
+            with self.subTest(pole=pole["number"]):
+                self.assertTrue(strip[0] + r < pole["y"] < strip[1] - r, "inside the far planting strip")
+                inset = SITE["street"]["end_pole_inset_m"] if pole["k"] in (first, last + 1) else 0.0
+                self.assertAlmostEqual(abs(pole["x"] - sst.lot_line_x(LAYOUT, pole["k"])), inset, places=6)
+                x0, x1 = sd.lots_x_range(LAYOUT)
+                self.assertTrue(x0 + r < pole["x"] < x1 - r, "within the street's lots")
+                for lot in (lot for lot in sd.lots(LAYOUT) if lot.across):
+                    xs = sorted(lot.place(LAYOUT, x, 0.0)[0] for x in LAYOUT["apron_x"])
+                    self.assertGreater(max(xs[0] - pole["x"], pole["x"] - xs[1]) - r, 0.5, f"lot {lot.index}'s apron")
+                top = top_at(sd.LAWN, pole["x"], pole["y"])
+                self.assertIsNotNone(top)
+                # the strip's top runs straight between lot lines, the profile curves: millimetres apart
+                self.assertAlmostEqual(pole["ground"], top, delta=0.01, msg="the pole stands on the strip's lawn")
+
+    def test_wires_clear_the_street_and_each_other(self):
+        rests = [sst.wire_points(p) for p in self.POLES]
+        paths = {name: sst.wire_path([r[name] for r in rests], sag) for name, _, sag in sst.WIRES}
+        for name, path in paths.items():
+            with self.subTest(wire=name):
+                # the wires run over the planting strip, along the street: 4.7 m is the US code's least over a road
+                clearance = min(z - sst.strip_ground(GRADING, x) for x, _, z in path)
+                self.assertGreater(clearance, 4.7 if name == "telecom" else 7.5, "over the strip below")
+                self.assertTrue(all(abs(a[1] - b[1]) < 1e-9 for a, b in zip(path, path[1:])), "a straight run in plan")
+                half = sst.WIRE_SEGMENTS // 2
+                for span in range(len(self.POLES) - 1):  # each span sags at its middle by about its sag
+                    a, mid, b = (path[span * sst.WIRE_SEGMENTS + j] for j in (0, half, sst.WIRE_SEGMENTS))
+                    drop = (a[2] + b[2]) / 2 - mid[2]
+                    sag = dict((n, s) for n, _, s in sst.WIRES)[name] * (abs(b[0] - a[0]) / sst.NOMINAL_SPAN_M) ** 2
+                    self.assertAlmostEqual(drop, sag, delta=0.002, msg=f"span {span + 1}")
+                for pole in (p for p in self.POLES if p["light"]):  # and passes clear of the street lights' heads
+                    x0, x1, y0, y1, z0, z1 = sst.head_box(pole)
+                    gap = min(math.dist(q, (min(max(q[0], x0), x1), min(max(q[1], y0), y1),
+                                            min(max(q[2], z0), z1 + sst.HEAD_UPPER_M))) for q in path)
+                    self.assertGreater(gap, 0.5, f"pole {pole['number']}'s head")
+        names = list(paths)
+        for i, a in enumerate(names):
+            for b in names[i + 1:]:
+                gap = min(math.dist(p, q) for p in paths[a] for q in paths[b])
+                self.assertGreater(gap, 0.6, f"{a} and {b} come within {gap:.2f} m")
+        for pole in self.POLES:  # each wire rests on its pole's insulator or bracket, clear of the light's arm
+            for name, point in sst.wire_points(pole).items():
+                self.assertLess(math.hypot(point[0] - pole["x"], point[1] - pole["y"]), sst.CROSSARM_HALF_M)
+                if pole["light"]:
+                    x0, x1, y0, y1, z0, z1 = sst.head_box(pole)
+                    arm = ((pole["x"], pole["y"], pole["ground"] + sst.ARM_Z_M), (pole["x"], (y0 + y1) / 2, z1))
+                    self.assertGreater(distance_to_segment(point, *arm), 0.9, f"{name} and the light's arm")
+
+    def test_street_lights_in_lighting_json_are_the_heads_built_here(self):
+        lighting = json.loads((ROOT / sst.LIGHTING).read_text(encoding="utf-8"))
+        self.assertEqual(lighting["site_fixtures"], sst.light_fixtures(SITE, GRADING),
+                         "run: python3 scripts/site_street.py --write-lights")
+        self.assertIn(SITE["street"]["light_type"], lighting["fixture_types"])
+        near, far = LAYOUT["pavement_y"][0], sd.mirror_y(LAYOUT, LAYOUT["pavement_y"][0])
+        for row in lighting["site_fixtures"]:
+            (x0, y0, z0), (x1, y1, _) = row["housing_bounds_m"]
+            with self.subTest(light=row["id"]):
+                self.assertTrue(far < y0 < y1 < near, "the lens over the street")
+                self.assertTrue(7.5 < z0 - (LAYOUT["crown_top"] + GRADING.delta((x0 + x1) / 2)) < 9.5, "about 8.3 m up")
+                face = lighting["fixture_types"][row["type"]]["face_m"]
+                self.assertTrue(face[0] <= x1 - x0 and face[1] <= y1 - y0, "the glowing face fits the lens")
+                under = [points for points in faces_with(self.MESH, sst.METAL) if normal(points)[2] < -0.99
+                         and all(abs(p[2] - z0) < 1e-3 for p in points)
+                         and min(p[0] for p in points) <= x0 + 1e-3 and max(p[0] for p in points) >= x1 - 1e-3
+                         and min(p[1] for p in points) <= y0 + 1e-3 and max(p[1] for p in points) >= y1 - 1e-3]
+                self.assertEqual(len(under), 1, "the lens is the underside of a head built in the model")
+
+    def test_hydrant_stands_in_this_sides_strip_clear_of_the_house_boxes(self):
+        x, y, ground, toward = sst.hydrant_place(SITE, GRADING)
+        p0, p1 = LAYOUT["strip_y"]
+        reach = max(r for _, _, r, _ in sst.HYDRANT_PARTS)
+        self.assertTrue(p1 + reach < y < p0 - reach, "inside this side's planting strip")
+        self.assertEqual(toward, -1.0, "the pumper nozzle faces the street")
+        self.assertAlmostEqual(ground, top_at(sd.LAWN, x, y), delta=0.01)
+        for lot in (lot for lot in sd.lots(LAYOUT) if not lot.across):
+            xs = sorted(lot.place(LAYOUT, v, 0.0)[0] for v in LAYOUT["apron_x"])
+            self.assertGreater(max(xs[0] - x, x - xs[1]), reach + 0.5, f"lot {lot.index}'s apron")
+        for name in ("P1-011", "P1-001", "P1-003"):
+            (x0, _, _), (x1, _, _) = house_object("13-plumbing", name)
+            self.assertGreater(max(x0 - x, x - x1), 2.0, name)
+
+    def test_nothing_in_the_house_or_at_a_camera(self):
+        x0, x1, y0, y1 = HOUSE
+        views = json.loads((ROOT / "unreal/lookdev/views.json").read_text(encoding="utf-8"))
+        cameras = [(s["id"], (s["location"][0] / 100, -s["location"][1] / 100, s["location"][2] / 100))
+                   for s in views["spots"]["s15"]]
+        for x, y, z in self.MESH["vertices"]:
+            self.assertFalse(x0 < x < x1 and y0 < y < y1, f"inside the house at ({x:.2f}, {y:.2f})")
+        for spot, camera in cameras:
+            gap = min(math.dist(camera, v) for v in self.MESH["vertices"])
+            self.assertGreater(gap, 1.0, f"the {spot} camera is {gap:.2f} m from the street's details")
+
+    def test_one_model_of_four_materials_placed_at_the_origin(self):
+        self.assertEqual({m for _, m in self.MESH["faces"]}, {sst.POLE, sst.METAL, sst.WIRE, sst.HYDRANT})
+        self.assertTrue(self.MESH["smooth"])
+        pieces = [p for p in SITE["pieces"] if p["model"] == sst.STREET]
+        self.assertEqual(len(pieces), 1)
+        n = len(self.MESH["vertices"])
+        self.assertTrue(all(0 <= i < n for f, _ in self.MESH["faces"] for i in f))
+        self.assertLess(n, 20000, "a light model")
 
 
 class BuildRecordTests(unittest.TestCase):

@@ -138,12 +138,34 @@ def housing_bounds(record, fixture_id):
     return found[0]["name"], found[0]["bounds_m"]
 
 
-def fixture_plan(data, record, fixtures_on):
-    """Each fixture's light and glowing face: Unreal locations (cm) under the centre of its housing's bottom face."""
+def all_fixtures(data):
+    """The E-sheet fixtures, then the site's (S15, D047: the street lights; lighting.json site_fixtures)."""
+    return data["fixtures"] + data.get("site_fixtures", [])
+
+
+def fixture_housing(record, fixture):
+    """(name, bounds in house metres) of what a fixture hangs under: its E-sheet housing in group 12's record, or, for
+    a site fixture, the bounds its row gives (a street light's lens, from scripts/site_street.py)."""
+    if "housing_bounds_m" in fixture:
+        return f"{fixture['id']} | {fixture['where']}", fixture["housing_bounds_m"]
+    return housing_bounds(record, fixture["id"])
+
+
+def fixture_on(fixture, look_name, look):
+    """A fixture that names its looks (on_in_looks) is on in exactly those; every other follows the look's
+    fixtures_on."""
+    if "on_in_looks" in fixture:
+        return look_name in fixture["on_in_looks"]
+    return bool(look["fixtures_on"])
+
+
+def fixture_plan(data, record, look_name, look):
+    """Each fixture's light and glowing face: Unreal locations (cm) under the centre of its housing's bottom face, and
+    whether it is on in this look."""
     plans = []
-    for fixture in data["fixtures"]:
+    for fixture in all_fixtures(data):
         kind = data["fixture_types"][fixture["type"]]
-        name, ((x0, y0, z0), (x1, y1, _)) = housing_bounds(record, fixture["id"])
+        name, ((x0, y0, z0), (x1, y1, _)) = fixture_housing(record, fixture)
         width_m, height_m = kind["face_m"]
         cx, cy = (x0 + x1) / 2.0, (y0 + y1) / 2.0
         face_z = z0 * 100.0 - kind["face_below_housing_cm"]
@@ -155,7 +177,7 @@ def fixture_plan(data, record, fixtures_on):
             "light_location_cm": [cx * 100.0, -cy * 100.0, face_z - kind["light_below_face_cm"]],
             "face_rgb": [round(c, 6) for c in temperature_rgb(kind["temperature_k"])],
             "face_luminance_nits": round(rect_luminance_nits(fixture["lumens"], width_m, height_m), 3),
-            "on": bool(fixtures_on),
+            "on": fixture_on(fixture, look_name, look),
         })
     return plans
 
@@ -183,6 +205,10 @@ def look_plan(data, record, name=None):
     name = name or data["default_look"]
     if name not in data["looks"]:
         raise ValueError(f"no look named {name!r}; looks: {sorted(data['looks'])}")
+    for fixture in all_fixtures(data):
+        unknown = sorted(set(fixture.get("on_in_looks", [])) - set(data["looks"]))
+        if unknown:  # a misspelt look would leave the fixture dark in every look
+            raise ValueError(f"{fixture['id']}: on_in_looks names no look {unknown}; looks: {sorted(data['looks'])}")
     look = data["looks"][name]
     site = data["site"]
     when = parse_time(look["time_local"])
@@ -198,5 +224,5 @@ def look_plan(data, record, name=None):
         "ev100": float(look["ev100"]), "exposure_bias": exposure_bias(look["ev100"]),
         "ev100_outside": float(look["ev100_outside"]), "exposure_bias_outside": exposure_bias(look["ev100_outside"]),
         "inside_volumes": inside_volume_plan(data),
-        "fixtures_on": bool(look["fixtures_on"]), "fixtures": fixture_plan(data, record, look["fixtures_on"]),
+        "fixtures_on": bool(look["fixtures_on"]), "fixtures": fixture_plan(data, record, name, look),
     }

@@ -23,11 +23,12 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
 import site_far  # noqa: E402
 import site_neighbours  # noqa: E402
+import site_street  # noqa: E402
 
 PREVIEW_COLOURS = {sd.GROUND: (0.40, 0.35, 0.25, 1.0), sd.LAWN: (0.25, 0.40, 0.12, 1.0), sd.CONCRETE: (0.65, 0.64, 0.60, 1.0),
                    sd.ASPHALT: (0.12, 0.12, 0.12, 1.0), sd.WALL: (0.85, 0.83, 0.78, 1.0),
                    site_far.FAR_GROUND: (0.40, 0.35, 0.25, 1.0), site_far.SEA: (0.05, 0.15, 0.25, 1.0),
-                   **site_neighbours.PREVIEW}
+                   **site_neighbours.PREVIEW, **site_street.PREVIEW}
 
 
 def material(name):

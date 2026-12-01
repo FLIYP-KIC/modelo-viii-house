@@ -158,6 +158,7 @@ Plan S14 asks for a source for every light. The outdoor five were added in S13 s
 | E1-037 | the carport's front pier | LED wall sconce, shining down | 450 lm | 3000 K | same |
 | Sun | the site (D029), the look's date and time | directional light, atmosphere sun | 128,000 lux outside the atmosphere | from the sky atmosphere | NOAA solar position; orientation from the owner's lot on public maps (D045, SITE-001), not surveyed |
 | Sky | the template's sky atmosphere and clouds | sky light, real-time capture | intensity 1 | from the sky | Unreal's sky atmosphere; no HDRI |
+| S15-SL1…3 | the street: cobra heads on poles 2, 4 and 6 across the street (S15 step 3 part 2, D047) | LED cobra head, shining down; **on in `twilight` only** | 5,000 lm, 25 m reach | 4000 K | lighting.json `site_fixtures` (`on_in_looks`), placed under each head's lens, which `scripts/site_street.py --write-lights` writes from the site model; `proposed`, no utility drawing |
 
 Stills before S15 step 2 say **orientation assumed** (front to the south). Since D045 (2026-11-27) the facing comes from the owner's lot on public maps: stills say **orientation from public maps, not surveyed**. On the looks' date (15 February) the front has no direct sun.
 

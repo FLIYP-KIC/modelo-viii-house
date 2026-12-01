@@ -2423,6 +2423,11 @@
       "sha256": "4228d27197131bb9bdc15527e6a7e34015e8efa9d338097a60482f9e11b1fcd3"
     },
     {
+      "path": "evidence/v3/s15-step3/blender-street-check.jpg",
+      "bytes": 241679,
+      "sha256": "5677c71a6f38bc7ef3e4f501ae05950a36718674e396d631ff7e63e1f2f02d23"
+    },
+    {
       "path": "evidence/v3/s15-step3/plant-candidates.jpg",
       "bytes": 247005,
       "sha256": "b4a3e172587d489af3a1a6f49252e49d7b6205310530539619a90621e7522c24"
@@ -2814,8 +2819,8 @@
     },
     {
       "path": "exports/site/s15/site-build-record.json",
-      "bytes": 4160,
-      "sha256": "cdfab5ced9f05ce6b7640d90c12269fec1f8ffb8f63b655c818027d2b24c2657"
+      "bytes": 4702,
+      "sha256": "17094e18667824f996e9853484e3eacd5cf799e97e348d34c36dfe0f18a32b2a"
     },
     {
       "path": "exports/site/s15/site_existing.glb",
@@ -2841,6 +2846,11 @@
       "path": "exports/site/s15/site_house_copy_mirrored.glb",
       "bytes": 1335484,
       "sha256": "19e2ba410d7679a8cfc4520bb388543f4b3b5367eef80f5a62fd756d83919b1e"
+    },
+    {
+      "path": "exports/site/s15/site_street.glb",
+      "bytes": 244440,
+      "sha256": "4888c64e9aeac3306d9744632c1aa27f091e768091afb079df2265c9d58f5ee7"
     },
     {
       "path": "exports/site/s15/site_works.glb",
@@ -2929,23 +2939,23 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 14828,
-      "sha256": "21adf770e41229c56337528b8f82acad87ed4d7ffc4f1b57721dc39eea1dd2b3"
+      "bytes": 16931,
+      "sha256": "25afeade92dbc800b5271f5cf3d49a66bade8734746209700c6c51bc7d278308"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 40194,
-      "sha256": "e78b39703cf608bc3e65b8965bb05d8e563504e8dc8b5fb5d194caba3d5b9836"
+      "bytes": 41329,
+      "sha256": "4b6bc34b2741141173f5866b09e18c2b0eb70b08badca9bd55827699e1fd556d"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 22380,
-      "sha256": "79c67785c08870515dccc33491bbb782fe8a0fc956c32a1cc1df9b3ce0bf417d"
+      "bytes": 22385,
+      "sha256": "72450f4de68890a2001decd5032bdd3bbf85c795c2c7e42cf97eb0c6f0f9a0f9"
     },
     {
       "path": "unreal/site/site.json",
-      "bytes": 18672,
-      "sha256": "35c4d5cab73712cfb76226d22345c9f9121e7a730f70b3033338b4e493892e8f"
+      "bytes": 20383,
+      "sha256": "90ab76a223da3d0a00f27edbce592920fb1258ce9f232960e92987c3fe36105d"
     },
     {
       "path": "unreal/staging/staging.json",
