@@ -2098,9 +2098,34 @@
       "sha256": "a06e47df23fb3f362cbd0e5d156cbbc101b975b6af8e7a6aa1e62ce4c73de826"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-plants/leaves-kept-zoom.jpg",
+      "bytes": 93418,
+      "sha256": "653bfe03d76118e2afd49c675ec53ea8eb5773f82a47796fcdffd95df5217a1b"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/lookdev-build.json",
+      "bytes": 35863,
+      "sha256": "c0d8a2b44acff0cf2ce6fa833ee5a3160726f1d72069dd12a33d9182c111dd95"
+    },
+    {
       "path": "evidence/unreal/2026-12-01-s15-plants/mesh-rules-plants-first.json",
       "bytes": 1342,
       "sha256": "1782d629260360fd7fac8a9f8b5d34a6fbf746496dc72c1e3849f0c08105fe5e"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/mesh-rules-plants.json",
+      "bytes": 1833,
+      "sha256": "fad89b50bffd2592815debf5cb311c74998d07912a0ad269e100bd9a4f221272"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/s11-views-s15.json",
+      "bytes": 3742,
+      "sha256": "25c49085c5bd3032d7f5d811666dc6bd10e050f6a53a59fe0d10014cd958b9dc"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/s15-plants-day-sheet.jpg",
+      "bytes": 419411,
+      "sha256": "397c788d985e261c1caccbb5d22b385f77a1e367a50a856cd5fc8a003e755bf9"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-plants/s15-plants-first-sheet.jpg",
@@ -2111,6 +2136,11 @@
       "path": "evidence/unreal/2026-12-01-s15-plants/staging-place-plants.json",
       "bytes": 53152,
       "sha256": "a1f5f73cc75523f78f6f0fcd910e5d7c0a5532d7c2f80655ccf7580e48d1f5f6"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/verify-after.json",
+      "bytes": 384033,
+      "sha256": "2c2ad71f7c8f2a9bb00b207291a90a13a85c4bd6ea6155b2cb4b15f40d486922"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-street/lighting-twilight.json",
