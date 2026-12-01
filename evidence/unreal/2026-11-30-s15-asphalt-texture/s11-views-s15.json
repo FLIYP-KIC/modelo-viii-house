@@ -1,0 +1,119 @@
+{
+ "started_at_utc": "2026-12-01T15:07:31+00:00",
+ "spots_set": "s15",
+ "modes": [
+  "lit",
+  "normal"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 30.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261201T150731Z",
+ "finished_at_utc": "2026-12-01T15:09:02+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S15 step 2: the front from the sidewalk across the new street",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/street-front-lit.png",
+   "bytes": 2725630
+  },
+  {
+   "spot": "S15 step 2: the front from the sidewalk across the new street",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/street-front-normal.png",
+   "bytes": 1730920
+  },
+  {
+   "spot": "S15 step 2: the street from 26 m west, the house among its neighbours' lots",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/street-west-lit.png",
+   "bytes": 2675360
+  },
+  {
+   "spot": "S15 step 2: the street from 26 m west, the house among its neighbours' lots",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/street-west-normal.png",
+   "bytes": 1704579
+  },
+  {
+   "spot": "S15 step 2: the street from 26 m east, up the street's slope",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/street-east-lit.png",
+   "bytes": 2725297
+  },
+  {
+   "spot": "S15 step 2: the street from 26 m east, up the street's slope",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/street-east-normal.png",
+   "bytes": 1665479
+  },
+  {
+   "spot": "S15 step 2: the driveway, the sidewalk, the planting strip with the P-1 meter, valve and cleanout, and the curb, from the street",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/frontage-lit.png",
+   "bytes": 2464801
+  },
+  {
+   "spot": "S15 step 2: the driveway, the sidewalk, the planting strip with the P-1 meter, valve and cleanout, and the curb, from the street",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/frontage-normal.png",
+   "bytes": 1672406
+  },
+  {
+   "spot": "S15 step 2: the walk from the sidewalk to the porch steps (splash block A2-008 on it)",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/porch-walk-lit.png",
+   "bytes": 2593501
+  },
+  {
+   "spot": "S15 step 2: the walk from the sidewalk to the porch steps (splash block A2-008 on it)",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/porch-walk-normal.png",
+   "bytes": 1960930
+  },
+  {
+   "spot": "S15 step 2: the back yard and the rear wall from a neighbour's upper floor behind",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/rear-over-wall-lit.png",
+   "bytes": 2477429
+  },
+  {
+   "spot": "S15 step 2: the back yard and the rear wall from a neighbour's upper floor behind",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/rear-over-wall-normal.png",
+   "bytes": 1210445
+  },
+  {
+   "spot": "S15 step 2: the lot from above the street",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/aerial-front-lit.png",
+   "bytes": 2930473
+  },
+  {
+   "spot": "S15 step 2: the lot from above the street",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/aerial-front-normal.png",
+   "bytes": 1859382
+  },
+  {
+   "spot": "S15 step 2: the new street and its lots, the hills behind",
+   "mode": "lit",
+   "file": "work/s11-views-20261201T150731Z/aerial-wide-lit.png",
+   "bytes": 2941313
+  },
+  {
+   "spot": "S15 step 2: the new street and its lots, the hills behind",
+   "mode": "normal",
+   "file": "work/s11-views-20261201T150731Z/aerial-wide-normal.png",
+   "bytes": 1938509
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 16
+}

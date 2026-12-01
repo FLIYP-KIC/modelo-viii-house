@@ -176,7 +176,15 @@ lane lines) with "Yes, download it".
 - `MI_Site_Asphalt` uses it at its stated 4.6 m (about twice across the 8 m street) with the stand-in's grey as its
   target (0.1, 0.1, 0.1): tint (0.65, 0.63, 0.69), spread 1.09, within the new 1.6 limit; normal 0.7, roughness
   0.85, large-scale variation 0.1 over 12 m. `test_lookdev_data.py` passes.
-- Next: the owner runs `s15_site_step2.py --no-pictures`, then the picture line a few minutes later.
+- Unreal, split as for the lawns: `s15_site_step2.py --no-pictures` (2026-11-30, 18:55 AST: look-dev 38
+  instances, 26 textures, the two asphalt maps imported with the SHA-256s checked above and `MI_Site_Asphalt` BaseTint
+  (0.645, 0.633, 0.69) read back in the report, no other instance changed; placement 3 placed, 0 imported; mesh rules
+  0 changes; lighting 672/672; house check 19/19), then `s11_views.py --spots s15 --first-warmup 30` (2026-12-01,
+  11:07 AST, 16/16 pictures, [sheet](../../evidence/unreal/2026-11-30-s15-asphalt-texture/s15-asphalt-site-sheet.jpg)). The porch is clean. Up close
+  the street reads as fine, even asphalt instead of a flat grey
+  ([close up, before and after](../../evidence/unreal/2026-11-30-s15-asphalt-texture/asphalt-close-before-after.jpg)); its average shade in the
+  pictures is within 3 of 255 of the stand-in's, so the texture adds detail without changing the tone. From straight
+  above a faint, soft blotchy repeat of about 4.6 m shows; from the street and the wide view it does not.
 
 ## Validation
 
@@ -195,5 +203,6 @@ lane lines) with "Yes, download it".
 ## Next action
 
 Done: the owner approved the far land, the dry ground and the lawns; the asphalt is downloaded (owner: "Yes,
-download it") and set on the street. Next: its Unreal run and the owner's answer, then the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+download it"), set on the street and in Unreal (house check 19/19, 16/16 pictures). Next: the owner's answer on the
+street, then the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
