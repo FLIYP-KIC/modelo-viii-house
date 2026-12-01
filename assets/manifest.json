@@ -2118,6 +2118,11 @@
       "sha256": "fad89b50bffd2592815debf5cb311c74998d07912a0ad269e100bd9a4f221272"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-plants/s11-views-s15-thinned.json",
+      "bytes": 3742,
+      "sha256": "620fcd564d4251e71e1c8cdeefcb7871084a5dcbeaf7442c432526b21c76ffc5"
+    },
+    {
       "path": "evidence/unreal/2026-12-01-s15-plants/s11-views-s15.json",
       "bytes": 3742,
       "sha256": "25c49085c5bd3032d7f5d811666dc6bd10e050f6a53a59fe0d10014cd958b9dc"
@@ -2131,6 +2136,16 @@
       "path": "evidence/unreal/2026-12-01-s15-plants/s15-plants-first-sheet.jpg",
       "bytes": 416473,
       "sha256": "e836bfb4fa99a5fad92b57804aa8acb8c5b0ebc5df96cee036b686e599afc4de"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/s15-plants-thinned-sheet.jpg",
+      "bytes": 418414,
+      "sha256": "88f83d2a0cbd2089c088a1d3f70cd3f721ec15a6143efafd3759c10c450f53bd"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/staging-place-plants-thinned.json",
+      "bytes": 35303,
+      "sha256": "7327f668c87c1182ce18e97f94f807460fe3dec05bdddafb5a9d9ce541c42bd1"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-plants/staging-place-plants.json",
