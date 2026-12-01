@@ -184,7 +184,7 @@ lane lines) with "Yes, download it".
   the street reads as fine, even asphalt instead of a flat grey
   ([close up, before and after](../../evidence/unreal/2026-11-30-s15-asphalt-texture/asphalt-close-before-after.jpg)); its average shade in the
   pictures is within 3 of 255 of the stand-in's, so the texture adds detail without changing the tone. From straight
-  above a faint, soft blotchy repeat of about 4.6 m shows; from the street and the wide view it does not.
+  above a faint, soft blotchy repeat of about 4.6 m shows; from the street and the wide view it does not. The owner answered "Approve" (2026-12-01), keeping it as pictured.
 
 ## Validation
 
@@ -202,7 +202,6 @@ lane lines) with "Yes, download it".
 
 ## Next action
 
-Done: the owner approved the far land, the dry ground and the lawns; the asphalt is downloaded (owner: "Yes,
-download it"), set on the street and in Unreal (house check 19/19, 16/16 pictures). Next: the owner's answer on the
-street, then the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+Done: the owner approved the far land, the dry ground, the lawns and the street (Asphalt 020 L, in Unreal: house
+check 19/19, 16/16 pictures). Next: the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
