@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — S15: the step 3 list
+
+- The list for step 3 is ready for the owner's approval: simplified copies of this house on the new street's other lots, the existing houses behind from public maps, power poles and street lights, and five free plants from Poly Haven (each download asked for first). There is still no free palm ([session](docs/sessions/2026-12-01-claude-s15-step3.md), [plant previews](evidence/v3/s15-step3/plant-candidates.jpg)).
+
 ## 2026-11-30 — S15: step 2 approved; the far land and sea (D046)
 
 - The owner approved the far land on the Unreal pictures ("Approve"). Next: the textures, each download asked for first.

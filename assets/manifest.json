@@ -2378,6 +2378,11 @@
       "sha256": "472215ff56121e8a893cbece08225e72098fb049cdb69bc3ff73abe16ab9f951"
     },
     {
+      "path": "evidence/v3/s15-step3/plant-candidates.jpg",
+      "bytes": 247005,
+      "sha256": "b4a3e172587d489af3a1a6f49252e49d7b6205310530539619a90621e7522c24"
+    },
+    {
       "path": "evidence/v3/s15-survey/ground-2018-vs-2025.jpg",
       "bytes": 324105,
       "sha256": "22d6b2fccf20262e2561ca15c22a71105aed8d09e8325ec0cf13f41bab19306f"
