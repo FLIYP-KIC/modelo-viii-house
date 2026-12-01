@@ -3059,8 +3059,8 @@
     },
     {
       "path": "unreal/site/plants.json",
-      "bytes": 55158,
-      "sha256": "f4a37a66a2e3e31c8e998f2dc09b7de251eaf8a2e4109b1e85ff80f41d077585"
+      "bytes": 37227,
+      "sha256": "49163d1be291029c439b3d428508a85aade33b48f24d169fe103a3e691e74bbc"
     },
     {
       "path": "unreal/site/site.json",
