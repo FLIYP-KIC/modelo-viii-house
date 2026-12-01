@@ -225,7 +225,8 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
   the pictures is within 3 of 255 of before in red and green and 7–8 lower in blue: a touch warmer, cream rather than
   grey up close. At full size the 1 m repeat shows as a faint regular grid on the driveway (the photo's own stains and
   patches recurring); at the normal views it does not stand out.
-- Next: the owner's answer.
+- The owner answered "Approve" (2026-12-01), keeping it as pictured (the warmth, the faint grid up close and the
+  lines' direction as they are).
 
 ## Validation
 
@@ -244,6 +245,6 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
 ## Next action
 
 Done: the owner approved the far land, the dry ground, the lawns and the street (Asphalt 020 L, in Unreal: house
-check 19/19, 16/16 pictures). Concrete 048 is downloaded (owner: "Yes, download it"), set on the site's paving and in Unreal (house check 19/19,
-16/16 pictures); next, the owner's answer, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+check 19/19, 16/16 pictures). the paving (Concrete 048, in Unreal: house check 19/19, 16/16 pictures): all four site textures are approved. Next:
+the owner quits Unreal, the backup from the main checkout and the claim released, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
