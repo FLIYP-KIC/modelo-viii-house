@@ -1,11 +1,12 @@
 {
- "session": "S15 (2026-11-30): Ground109, then Grass007, then Asphalt020L",
- "source": "ambientCG (ambientcg.com), 2K-JPG downloads; details from its public API (api/v2/full_json?id=...) and pages: Ground109, about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry; Grass007, no stated size (procedural), released 2025-02-02; Asphalt020L, 4.6 x 4.6 m (the API's dimensionX/Y 460 cm), released 2021-09-26, photogrammetry",
+ "session": "S15 (2026-11-30 to 2026-12-01): Ground109, then Grass007, then Asphalt020L, then Concrete048",
+ "source": "ambientCG (ambientcg.com), 2K-JPG downloads; details from its public API (api/v2/full_json?id=...) and pages: Ground109, about 2.8 x 2.8 m, released 2026-08-17, surface photogrammetry; Grass007, no stated size (procedural), released 2025-02-02; Asphalt020L, 4.6 x 4.6 m (the API's dimensionX/Y 460 cm), released 2021-09-26, photogrammetry; Concrete048, no stated size (the API's dimensionX/Y 0), released 2025-10-10, height field photogrammetry",
  "licence": "CC0 1.0 (docs.ambientcg.com/license: all ambientCG assets, files and preview renders)",
  "owner_approval": [
   "2026-11-30, in the S15 far-land session: asked 'May I download Ground 109 (about 32 MB) for the dry ground?' with its name, source, licence, file name and size, and a picture of its preview; the owner answered 'Yes, download it'",
   "2026-11-30, in the S15 far-land session: asked 'May I download Grass 007 (about 36 MB) for the lawns?' with its name, source, licence, file name and size, and a picture of its preview (compared with Grass 004, 005 and 006, plain greens that repeat visibly); the owner answered 'Yes, download it'",
-  "2026-11-30, in the S15 far-land session: asked 'May I download Asphalt 020 L (about 38 MB) for the street?' with its name, source, licence, file name and size, its stated 4.6 m size and a picture of its preview (compared with Asphalt 015, 023 S, 030, 031, 032, 033 and Road 006: brownish, pale, speckled, unsized or with lane lines); the owner answered 'Yes, download it'"
+  "2026-11-30, in the S15 far-land session: asked 'May I download Asphalt 020 L (about 38 MB) for the street?' with its name, source, licence, file name and size, its stated 4.6 m size and a picture of its preview (compared with Asphalt 015, 023 S, 030, 031, 032, 033 and Road 006: brownish, pale, speckled, unsized or with lane lines); the owner answered 'Yes, download it'",
+  "2026-12-01, in the S15 far-land session: asked 'May I download Concrete 048 (about 29 MB) for the driveways, walks and sidewalks?' with its name, source, licence, file name and size, its judged 1 m size and a picture of its preview as downloaded, toned and repeated 3 x 3 (compared with Concrete 002, 004, 006, 013, 014, 016, 025, 030, 045, 047 A and Asphalt 014: none of them a broom finish); the owner answered 'Yes, download it'"
  ],
  "quarantine_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg/",
  "archives": [
@@ -65,6 +66,26 @@
     "Asphalt020L_2K-JPG_Roughness.jpg",
     "Asphalt020L.png (preview)"
    ]
+  },
+  {
+   "file": "Concrete048_2K-JPG.zip",
+   "url": "https://ambientcg.com/get?file=Concrete048_2K-JPG.zip",
+   "bytes": 28990525,
+   "expected_bytes": 28990525,
+   "size_match": true,
+   "sha256": "c61a3e7f03c625889c7fd71351a928217a15e81ea26e6f7dda16865b2882e483",
+   "not_extracted": [
+    "Concrete048_2K-JPG.blend (can carry Python, TOOLING_SECURITY.md)",
+    "Concrete048_2K-JPG.usdc",
+    "Concrete048_2K-JPG.mtlx",
+    "Concrete048_2K-JPG.tres",
+    "Concrete048_2K-JPG_AmbientOcclusion.jpg",
+    "Concrete048_2K-JPG_Displacement.jpg",
+    "Concrete048_2K-JPG_Metalness.jpg",
+    "Concrete048_2K-JPG_NormalGL.jpg",
+    "Concrete048_2K-JPG_Roughness.jpg",
+    "Concrete048.png (preview)"
+   ]
   }
  ],
  "check": "ambientCG publishes no checksums; each archive's size matched the API's stated size, and each set's two maps are 2048 x 2048 baseline JPEGs (file(1))",
@@ -122,6 +143,24 @@
    "bytes": 10060264,
    "sha256": "98d82c404e4fbc79491a307e13deafabda645caf48433e7b707bd4446d3bc5bb",
    "checked": true
+  },
+  {
+   "asset": "Concrete048",
+   "map": "Color",
+   "file": "Concrete048/Concrete048_2K-JPG_Color.jpg",
+   "from_archive": "Concrete048_2K-JPG.zip",
+   "bytes": 4839090,
+   "sha256": "46e5f6a7670eb797ecbd6f6a45497d3cb4d9f44fac25792d9253a948bde28c9a",
+   "checked": true
+  },
+  {
+   "asset": "Concrete048",
+   "map": "NormalDX",
+   "file": "Concrete048/Concrete048_2K-JPG_NormalDX.jpg",
+   "from_archive": "Concrete048_2K-JPG.zip",
+   "bytes": 7389082,
+   "sha256": "633ff847f3b9930a27ab5b5b92b4797cae283232bf52f598d616320232661751",
+   "checked": true
   }
  ],
  "linear_mean": {
@@ -139,6 +178,11 @@
    0.155,
    0.158,
    0.145
+  ],
+  "Concrete048": [
+   0.363,
+   0.314,
+   0.243
   ],
   "method": "the colour map's sRGB values converted to linear and averaged over a 512 x 512 resample (Pillow, python3 -I, reading the file by path from a script outside the folder)"
  },
@@ -187,6 +231,21 @@
     "files_with_urls": 0
    },
    "result": "the 9 'binaries' are the six JPEG maps and the three downloaded zips; nothing else flagged"
+  },
+  {
+   "tool": "python3 -I scripts/scan_quarantine.py ~/Tools/quarantine/2026-11-30-s15-ambientcg --output work/s15-ambientcg-scan-4.json",
+   "summary": {
+    "executables": 0,
+    "scripts": 0,
+    "binaries": 12,
+    "links_outside": 0,
+    "files_with_hidden_unicode": 0,
+    "files_with_instruction_phrases": 0,
+    "files_with_risky_calls": 0,
+    "files_with_encoded_blobs": 0,
+    "files_with_urls": 0
+   },
+   "result": "the 12 'binaries' are the eight JPEG maps and the four downloaded zips; nothing else flagged"
   }
  ],
  "in_git": false,

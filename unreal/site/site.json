@@ -16,7 +16,7 @@
   "materials": {
    "Site ground": "MI_Site_DryGround",
    "Site lawn": "MI_Site_Lawn",
-   "Site concrete": "MI_Concrete_Exposed",
+   "Site concrete": "MI_Site_Concrete",
    "Site asphalt": "MI_Site_Asphalt",
    "Site wall": "MI_Plaster_WarmWhite",
    "Site far ground": "MI_Site_FarGround",

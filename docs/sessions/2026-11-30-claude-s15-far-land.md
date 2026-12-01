@@ -33,8 +33,11 @@
   covering the turned far square, the sea at sea level and to the south, both skirt rings where and as high as
   described).
 - **Registers:** ASSET_SOURCES (the far heights; the site models), TOOLING_SECURITY (the second USGS request).
-- **Textures (later the same day):** ambientCG Ground 109 on `MI_Site_DryGround` and Grass 007 on `MI_Site_Lawn`
-  (sections below); `scripts/test_lookdev_data.py` limits a target colour's tint spread (`MAX_TINT_SPREAD` 1.6).
+- **Textures (later the same day and on 2026-12-01):** ambientCG Ground 109 on `MI_Site_DryGround`, Grass 007 on
+  `MI_Site_Lawn`, Asphalt 020 L on `MI_Site_Asphalt` and Concrete 048 on the new `MI_Site_Concrete` (site.json's
+  "Site concrete" slot, until then on the house's `MI_Concrete_Exposed`; the site models rebuilt byte for byte
+  identical, only the build record's site.json checksum changed) (sections below); `scripts/test_lookdev_data.py`
+  limits a target colour's tint spread (`MAX_TINT_SPREAD` 1.6).
 
 ## Method
 
@@ -186,6 +189,32 @@ lane lines) with "Yes, download it".
   pictures is within 3 of 255 of the stand-in's, so the texture adds detail without changing the tone. From straight
   above a faint, soft blotchy repeat of about 4.6 m shows; from the street and the wide view it does not. The owner answered "Approve" (2026-12-01), keeping it as pictured.
 
+## The paving's texture
+
+D045 asks for a broom-finished concrete driveway. None of ambientCG's materials is named a broom finish; of twelve
+concretes compared by their previews and flat colour maps (Concrete 002, 004, 006, 013, 014, 016, 025, 030, 045, 047 A,
+048 and Asphalt 014), only Concrete 048 has fine brush lines running one way; the others are smooth or formed wall
+finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answered "May I download Concrete 048 (about
+29 MB) for the driveways, walks and sidewalks?" (asked with its name, source, licence, file name, size, its judged
+1 m size and a picture of the photo as downloaded, toned and repeated 3 × 3) with "Yes, download it" (2026-12-01).
+
+- `Concrete048_2K-JPG.zip` into the same quarantine folder: 28,990,525 bytes, the API's stated size, SHA-256
+  `c61a3e7f…`. Only the colour and DirectX normal maps taken out (2048 × 2048 baseline JPEGs); scan: 12 binaries, nothing
+  flagged. Colour map linear mean (0.363, 0.314, 0.243), a beige concrete. Added to the same download record and to
+  ASSET_SOURCES.
+- ambientCG gives no size: about 1.0 m across is judged (brush lines about 15 px apart taken as about 7 mm, pinholes
+  4–6 px as 2–3 mm).
+- Its own instance, `MI_Site_Concrete`, on site.json's "Site concrete" slot (driveways, walks, sidewalks, aprons and
+  curbs), so the house's approved `MI_Concrete_Exposed` (the front panel, splash blocks, meter box) stays as it is; the
+  master's indicative driveway and walk are not imported (group 10), so nothing overlaps. Target (0.45, 0.43, 0.38), a
+  touch warmer than the house's (0.45, 0.44, 0.42): toned to that exactly in a preview, the photo's light streaks
+  turned bluish; tint (1.24, 1.37, 1.56), spread 1.26. Normal 0.8, roughness 0.8, contrast 0.8 against the photo's
+  stains, large-scale variation 0.12 over 4 m against its 1 m repeat. `test_lookdev_data.py` and `test_site.py` pass.
+- The brush lines run along V, which the site's planar UVs put along house Y: across the sidewalks (as real sidewalks
+  are broomed) but along the driveways and the porch walk (real driveways are usually broomed across). To be judged in
+  the pictures; turning them there would mean swapping those slabs' UVs in `site_detail.py`.
+- Next: the owner runs `s15_site_step2.py --no-pictures`, then the picture line a few minutes later.
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.
@@ -203,5 +232,6 @@ lane lines) with "Yes, download it".
 ## Next action
 
 Done: the owner approved the far land, the dry ground, the lawns and the street (Asphalt 020 L, in Unreal: house
-check 19/19, 16/16 pictures). Next: the broom-concrete download, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+check 19/19, 16/16 pictures). Concrete 048 is downloaded (owner: "Yes, download it") and set on the site's paving; next, its Unreal run and the
+owner's answer, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.

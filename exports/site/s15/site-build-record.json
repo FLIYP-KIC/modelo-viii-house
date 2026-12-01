@@ -1,7 +1,7 @@
 {
  "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
  "blender": "5.2.3 LTS",
- "site_sha256": "28f7fa4a8c1615721ef8492e38956c1d3802ec6a17d3d1dbabe169543f4223df",
+ "site_sha256": "fb54e498b2541918086f91b6cd19dd0a63a7edf9af67ef6464c03c9871925aad",
  "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
  "pieces": [
   {
