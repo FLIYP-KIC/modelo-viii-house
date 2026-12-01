@@ -1,8 +1,10 @@
 # Changelog
 
-## 2026-12-01 — S15: the step 3 list
+## 2026-12-01 — S15: the step 3 list (D047) and the neighbours
 
 - The list for step 3 is ready for the owner's approval: simplified copies of this house on the new street's other lots, the existing houses behind from public maps, power poles and street lights, and five free plants from Poly Haven (each download asked for first). There is still no free palm ([session](docs/sessions/2026-12-01-claude-s15-step3.md), [plant previews](evidence/v3/s15-step3/plant-candidates.jpg)).
+- The owner approved the step 3 list with its defaults ("Approve the list", D047).
+- Part 1, the neighbours: simplified copies of this house stand on the new street's 29 other lots, mirrored on every other lot and in four paint colours, each carport on its driveway; the 53 existing houses nearby (50 behind the lot, 3 past the street's west end) stand as plain two-storey blocks on their mapped outlines. Checked in Blender ([six views](evidence/v3/s15-step3/blender-neighbours-check.jpg)); next, the owner runs the Unreal lines to see them.
 
 ## 2026-11-30 — S15: step 2 approved; the far land and sea (D046)
 

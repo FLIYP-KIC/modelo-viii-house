@@ -198,6 +198,16 @@
       "sha256": "baf3c0ef1adc3f8f682ee8bf1ee85ccffe2de2037357288bf7768adee4252aed"
     },
     {
+      "path": "assets/site/existing-houses.json",
+      "bytes": 13652,
+      "sha256": "c2fc51ca34c29b0e190650d89e42ae2745fbe9ce334dacb80639ee8f0c4f2f03"
+    },
+    {
+      "path": "assets/site/house-shell.json",
+      "bytes": 477492,
+      "sha256": "053e081c58ee86b5ff2ef6801fd760e17c40448e3ae13ec6d061df663efe4a06"
+    },
+    {
       "path": "assets/site/terrain-2025.json",
       "bytes": 1236,
       "sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02"
@@ -2378,6 +2388,11 @@
       "sha256": "472215ff56121e8a893cbece08225e72098fb049cdb69bc3ff73abe16ab9f951"
     },
     {
+      "path": "evidence/v3/s15-step3/blender-neighbours-check.jpg",
+      "bytes": 244377,
+      "sha256": "4228d27197131bb9bdc15527e6a7e34015e8efa9d338097a60482f9e11b1fcd3"
+    },
+    {
       "path": "evidence/v3/s15-step3/plant-candidates.jpg",
       "bytes": 247005,
       "sha256": "b4a3e172587d489af3a1a6f49252e49d7b6205310530539619a90621e7522c24"
@@ -2769,8 +2784,13 @@
     },
     {
       "path": "exports/site/s15/site-build-record.json",
-      "bytes": 1997,
-      "sha256": "c84cab22c39dd3584929297834d5f2a2e5fde86b2717adcf031bb882f509b99d"
+      "bytes": 4160,
+      "sha256": "cdfab5ced9f05ce6b7640d90c12269fec1f8ffb8f63b655c818027d2b24c2657"
+    },
+    {
+      "path": "exports/site/s15/site_existing.glb",
+      "bytes": 74592,
+      "sha256": "f53355753256d380bc19f8ca27dede0bbe26fa3d8f58ff6cbb78ca08b8f18b45"
     },
     {
       "path": "exports/site/s15/site_far.glb",
@@ -2781,6 +2801,16 @@
       "path": "exports/site/s15/site_ground.glb",
       "bytes": 2414124,
       "sha256": "bd9abd1e273498634129338b55e8fa226ea0d703f41d51a228efd412fadc3c1d"
+    },
+    {
+      "path": "exports/site/s15/site_house_copy.glb",
+      "bytes": 1335452,
+      "sha256": "48443b131d8597b300088e7dfc86147ee82d6e630bd74e68d605cfea67ec19bc"
+    },
+    {
+      "path": "exports/site/s15/site_house_copy_mirrored.glb",
+      "bytes": 1335484,
+      "sha256": "19e2ba410d7679a8cfc4520bb388543f4b3b5367eef80f5a62fd756d83919b1e"
     },
     {
       "path": "exports/site/s15/site_works.glb",
@@ -2874,18 +2904,18 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 38667,
-      "sha256": "cccc73be7af8ff010c87345d8f9ba3ab352f011c851f3a51c5e366b14fc379c2"
+      "bytes": 40194,
+      "sha256": "e78b39703cf608bc3e65b8965bb05d8e563504e8dc8b5fb5d194caba3d5b9836"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 22375,
-      "sha256": "39ccd691d5e5f7e3c494a9ad7b9089f3fcbc2c46ca657711d042e11c54009d1a"
+      "bytes": 22380,
+      "sha256": "79c67785c08870515dccc33491bbb782fe8a0fc956c32a1cc1df9b3ce0bf417d"
     },
     {
       "path": "unreal/site/site.json",
-      "bytes": 8154,
-      "sha256": "fb54e498b2541918086f91b6cd19dd0a63a7edf9af67ef6464c03c9871925aad"
+      "bytes": 18672,
+      "sha256": "35c4d5cab73712cfb76226d22345c9f9121e7a730f70b3033338b4e493892e8f"
     },
     {
       "path": "unreal/staging/staging.json",

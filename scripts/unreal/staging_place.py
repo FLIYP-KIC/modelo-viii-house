@@ -29,6 +29,9 @@ It never touches the house's imported actors or their sub-levels. verify_house.p
 S15 (D045) places the site with the same script: --staging unreal/site/site.json (sub-level L_House_Site, outliner
 folder "Site", label prefix "Site | "; two models built by scripts/run_site_build.py in house coordinates, whose
 bounds come from their build record: "bounds_from_record"); verify_house.py then needs --allow "Site" as well.
+S15 step 3 (D047): a built piece may name its own instance for a slot ("materials": {slot: instance}), so one model
+placed many times (the copies of the house on the street's other lots) takes a different paint on each; every slot it
+names must be one of the mesh's, and every instance must exist.
 Writes work/staging-place-<mode>-<UTC>.json.
 """
 
@@ -36,6 +39,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import math
 from pathlib import Path
 import re
 import sys
@@ -255,19 +259,30 @@ def place(data, piece, mesh, built_materials, new):
 def dress(data, piece, actor, location, built_materials):
     actor.set_actor_label(f"{data['label_prefix']}{piece['name']}")
     actor.set_folder_path(data.get("outliner_folder", OUTLINER_FOLDER))
-    slots = {}
+    slots, by_slot, by_name = {}, *built_materials
+    overrides = piece.get("materials", {})
     if data["models"][piece["model"]]["source"] == "built":
-        component = actor.static_mesh_component
+        component, used = actor.static_mesh_component, set()
         for index, slot in enumerate(component.get_material_slot_names()):
-            match = next((m for s, m in built_materials.items() if key(s) == key(slot)), None)
+            own = next((s for s in overrides if key(s) == key(slot)), None)
+            match = by_name[overrides[own]] if own else next((m for s, m in by_slot.items() if key(s) == key(slot)), None)
             if match is None:
                 raise RuntimeError(f"{piece['name']}: slot '{slot}' has no look-dev instance in staging.json")
             component.set_material(index, match)
             slots[str(slot)] = match.get_name()
+            used.update({own} - {None})
+        if set(overrides) - used:
+            raise RuntimeError(f"{piece['name']}: its materials name slots the mesh lacks: {sorted(set(overrides) - used)}")
+    elif overrides:
+        raise RuntimeError(f"{piece['name']}: only a built piece's slots take instances by name")
     settings = component_settings(piece, actor.static_mesh_component)
     got = actor.get_actor_location()
     if max(abs(a - b) for a, b in zip((got.x, got.y, got.z), (location.x, location.y, location.z))) > 0.01:
         raise RuntimeError(f"{piece['name']} did not land where it was placed")
+    # its turn too, by the direction it faces (any of a rotator's equal forms gives the same vector)
+    yaw, forward = math.radians(pieces_lib.yaw_unreal(piece["facing_deg"])), actor.get_actor_forward_vector()
+    if max(abs(forward.x - math.cos(yaw)), abs(forward.y - math.sin(yaw)), abs(forward.z)) > 1e-4:
+        raise RuntimeError(f"{piece['name']} did not turn to its facing")
     placed = {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
               "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
     if settings:
@@ -298,15 +313,19 @@ def save_levels(world, level, persistent):
 
 
 def built_instances(data):
-    """({slot: look-dev instance}, the instances' folder)."""
+    """(({slot: look-dev instance}, {instance name: instance} for the pieces' own "materials"), the instances' folder)."""
     lookdev = json.loads(common.repo_path("unreal/lookdev/materials.json", ".json", "unreal").read_text(encoding="utf-8"))
-    found, folder = {}, lookdev["folders"]["instances"]
-    for slot, name in data["built"]["materials"].items():
+    folder = lookdev["folders"]["instances"]
+    names = set(data.get("built", {}).get("materials", {}).values())
+    names.update(n for piece in data["pieces"] for n in piece.get("materials", {}).values())
+    loaded = {}
+    for name in sorted(names):
         path = f"{folder}/{name}.{name}"
         if not assets_lib.does_asset_exist(path):
             raise RuntimeError(f"{path} does not exist; run lookdev_build.py first. Nothing was changed")
-        found[slot] = assets_lib.load_asset(path)
-    return found, folder
+        loaded[name] = assets_lib.load_asset(path)
+    by_slot = {slot: loaded[name] for slot, name in data.get("built", {}).get("materials", {}).items()}
+    return (by_slot, loaded), folder
 
 
 def run_place(data, world, persistent, report):

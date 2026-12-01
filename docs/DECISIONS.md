@@ -491,3 +491,15 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **Unreal:** placed with the ground in `L_House_Site` by the same line; `staging_place.py` now sets a piece's own component settings (here, out of distance-field lighting: a 400 km mesh's distance field is far too coarse to shade the house with) and allows float32's rounding on very large bounds. Two `proposed` stand-ins: `MI_Site_FarGround` (the dry ground's colour, so the joint does not show) and `MI_Site_Sea`.
 - **Approved:** the owner answered "Approve" on the Unreal pictures of the far land (2026-11-30, [sheet](../evidence/unreal/2026-11-30-s15-far/s15-far-site-sheet.jpg)).
 - **Why:** the owner asked for public elevation data from the start (S15 step 1); the real land puts the hills of the Cordillera to the north and the Caribbean to the south where they are, and no view from the lot or above it reaches the end of the ground.
+
+## D047 — S15 step 3: neighbours, street details and plants (owner: "Approve the list", 2026-12-01)
+
+- **Trigger:** S15 step 2 and its four textures approved and backed up; asked "Do you approve the step 3 list?" ([session](sessions/2026-12-01-claude-s15-step3.md)).
+- **Answers:** "Approve the list", with every default.
+- **What it means:**
+  - **Houses on the new street:** simplified copies of this house on the 29 other lots (its outer shape, carport opening and glass door, front and rear windows, parapet; no interiors), mirrored on alternate lots, in three or four paint colours. `proposed`: the developer's real models are not known.
+  - **The existing houses behind (Hacienda Isabel):** plain plastered blocks with flat roofs on their OpenStreetMap footprints, two storeys assumed (about 6 m). The survey's map answer (2026-11-27) may now be kept in the project, only as shapes in house metres, without coordinates, credited "© OpenStreetMap contributors" (ODbL); this changes the survey's "no map data committed".
+  - **Street details:** concrete power poles with overhead wires, a cobra-head street light on every second pole (lit only in the `twilight` look), a fire hydrant; script-built, `proposed`.
+  - **Plants:** five Poly Haven CC0 models, each download asked for first: `jacaranda_tree` (shade tree in some neighbours' yards), `island_tree_02` (dry-forest trees on the empty land), `searsia_lucida` (scrub; shrubs along lot walls), `periwinkle_plant` (front beds), `grass_medium_01` (tufts on the empty land). Placed by script, the same every run, as instances. The owner's lot: periwinkle in the front beds, the lawn as approved, no tree. No palms for now.
+  - **Order:** neighbours, then street details, then plants, the same eight views and the owner's approval after each; memory read after each part (the far plants thinned first above about 15 GB). Then step 4.
+- **Why:** the owner asked from the start for the house to sit in a neighbourhood with Puerto Rico's plants (S15 step 1); the defaults keep the editor within the Mac's 16 GB and mark everything not drawn as `proposed`.

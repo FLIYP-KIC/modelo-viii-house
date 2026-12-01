@@ -1,7 +1,7 @@
 {
  "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
  "blender": "5.2.3 LTS",
- "site_sha256": "fb54e498b2541918086f91b6cd19dd0a63a7edf9af67ef6464c03c9871925aad",
+ "site_sha256": "35c4d5cab73712cfb76226d22345c9f9121e7a730f70b3033338b4e493892e8f",
  "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
  "pieces": [
   {
@@ -79,8 +79,104 @@
     "Site sea"
    ],
    "geometry_sha256": "b4c96c14a2ed154aa11eb510756848c3c9c87a3680bdf0053e3073c434170c48"
+  },
+  {
+   "piece": "site_house_copy",
+   "file": "exports/site/s15/site_house_copy.glb",
+   "bytes": 1335452,
+   "sha256": "48443b131d8597b300088e7dfc86147ee82d6e630bd74e68d605cfea67ec19bc",
+   "bounds_m": [
+    [
+     -0.046,
+     -0.152,
+     -0.201
+    ],
+    [
+     7.671,
+     15.978,
+     5.944
+    ]
+   ],
+   "vertices": 10626,
+   "faces": 9736,
+   "materials": [
+    "Neighbour concrete",
+    "Neighbour floor concrete",
+    "Neighbour floor tile",
+    "Neighbour frame",
+    "Neighbour glass",
+    "Neighbour metal",
+    "Neighbour paint",
+    "Neighbour roof",
+    "Neighbour tile"
+   ],
+   "geometry_sha256": "cddceb5378a892a5305adf1c08f3612f8a918649ba71fb55ea2a73b99a432970"
+  },
+  {
+   "piece": "site_house_copy_mirrored",
+   "file": "exports/site/s15/site_house_copy_mirrored.glb",
+   "bytes": 1335484,
+   "sha256": "19e2ba410d7679a8cfc4520bb388543f4b3b5367eef80f5a62fd756d83919b1e",
+   "bounds_m": [
+    [
+     -0.001,
+     -0.152,
+     -0.201
+    ],
+    [
+     7.716,
+     15.978,
+     5.944
+    ]
+   ],
+   "vertices": 10626,
+   "faces": 9736,
+   "materials": [
+    "Neighbour concrete",
+    "Neighbour floor concrete",
+    "Neighbour floor tile",
+    "Neighbour frame",
+    "Neighbour glass",
+    "Neighbour metal",
+    "Neighbour paint",
+    "Neighbour roof",
+    "Neighbour tile"
+   ],
+   "geometry_sha256": "17697c84886fa4c4b046c1bdba3dc945c4381edb529b8bad87a2bb863a182498"
+  },
+  {
+   "piece": "site_existing",
+   "file": "exports/site/s15/site_existing.glb",
+   "bytes": 74592,
+   "sha256": "f53355753256d380bc19f8ca27dede0bbe26fa3d8f58ff6cbb78ca08b8f18b45",
+   "bounds_m": [
+    [
+     -206.4,
+     -4.7,
+     -6.3498
+    ],
+    [
+     77.1,
+     162.6,
+     12.2616
+    ]
+   ],
+   "vertices": 790,
+   "faces": 448,
+   "materials": [
+    "Neighbour paint 1",
+    "Neighbour paint 2",
+    "Neighbour paint 3",
+    "Neighbour paint 4",
+    "Neighbour roof"
+   ],
+   "geometry_sha256": "d55657d6726aef7ca10646ccf2aa49972e9d4cadcdae22733c2e79a6bf96a1fe"
   }
  ],
  "status": "built",
- "far_record_sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488"
+ "far_record_sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488",
+ "neighbours_sha256": {
+  "shell": "053e081c58ee86b5ff2ef6801fd760e17c40448e3ae13ec6d061df663efe4a06",
+  "existing": "c2fc51ca34c29b0e190650d89e42ae2745fbe9ce334dacb80639ee8f0c4f2f03"
+ }
 }

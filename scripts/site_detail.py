@@ -17,8 +17,10 @@ counter-clockwise seen from outside (from above for a top face).
 from dataclasses import dataclass
 import json
 import math
+import os
 from pathlib import Path
 import struct
+import tempfile
 import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,6 +43,22 @@ RETAINING_KERB_M = 0.3         # and rises this far above the higher side
 
 def load_site(root=ROOT):
     return json.loads((root / SITE).read_text(encoding="utf-8"))
+
+
+def write_text_whole(path, text):
+    """Write a committed file all or nothing: into a temporary file beside it, then renamed over it, so a failure or a
+    kill midway leaves the old file as it was (S15 step 3's code review)."""
+    path = Path(path)
+    handle, temporary = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+            stream.write(text)
+            stream.flush()
+            os.fsync(stream.fileno())
+        os.replace(temporary, path)
+    except BaseException:
+        Path(temporary).unlink(missing_ok=True)
+        raise
 
 
 # --- 16-bit grey PNG, every row stored unfiltered (filter 0), so reading needs no unfiltering ---------------------
@@ -498,6 +516,9 @@ def models(site, terrain):
     if "far" in site:  # D046: the land and sea around the ground (imported here: site_far imports this module)
         import site_far
         built["site_far"] = site_far.far_mesh(site, grading, site_far.FarTerrain(site))
+    if "neighbours" in site:  # D047: copies of this house on the other lots and the existing houses behind
+        import site_neighbours
+        built.update(site_neighbours.models(site, grading))
     return built
 
 

@@ -22,10 +22,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
 import site_far  # noqa: E402
+import site_neighbours  # noqa: E402
 
 PREVIEW_COLOURS = {sd.GROUND: (0.40, 0.35, 0.25, 1.0), sd.LAWN: (0.25, 0.40, 0.12, 1.0), sd.CONCRETE: (0.65, 0.64, 0.60, 1.0),
                    sd.ASPHALT: (0.12, 0.12, 0.12, 1.0), sd.WALL: (0.85, 0.83, 0.78, 1.0),
-                   site_far.FAR_GROUND: (0.40, 0.35, 0.25, 1.0), site_far.SEA: (0.05, 0.15, 0.25, 1.0)}
+                   site_far.FAR_GROUND: (0.40, 0.35, 0.25, 1.0), site_far.SEA: (0.05, 0.15, 0.25, 1.0),
+                   **site_neighbours.PREVIEW}
 
 
 def material(name):
@@ -115,6 +117,9 @@ def main():
               "terrain_record_sha256": hashlib.sha256(terrain_record).hexdigest(), "pieces": [], "status": "failed"}
     if "far" in site:
         record["far_record_sha256"] = hashlib.sha256((ROOT / site["far"]["record"]).read_bytes()).hexdigest()
+    if "neighbours" in site:  # D047: the house's outside and the existing houses' footprints it was built from
+        record["neighbours_sha256"] = {key: hashlib.sha256((ROOT / site["neighbours"][key]).read_bytes()).hexdigest()
+                                       for key in ("shell", "existing")}
     try:
         terrain = sd.Terrain(site)
         record["pieces"] = [build(name, data, folder) for name, data in sd.models(site, terrain).items()]
