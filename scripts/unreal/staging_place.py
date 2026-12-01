@@ -32,6 +32,13 @@ bounds come from their build record: "bounds_from_record"); verify_house.py then
 S15 step 3 (D047): a built piece may name its own instance for a slot ("materials": {slot: instance}), so one model
 placed many times (the copies of the house on the street's other lots) takes a different paint on each; every slot it
 names must be one of the mesh's, and every instance must exist.
+S15 step 3 part 3 (D047), the plants (--staging unreal/site/plants.json, sub-level L_House_Plants): a piece may carry a
+uniform "scale" (read back like its place and turn), and a Poly Haven model may name imported materials to draw opaque
+("opaque_materials": glTF BLEND leaves whose texture has no alpha; each gets a blend-mode override, saved, and then no
+material of the model may still draw translucent) and may ask for no collision ("collision": false: its mesh is set to
+simple-as-complex with no simple shapes and the NoCollision profile, saved, so its actors are placed without physics
+built from millions of leaf triangles). Both run before any piece is placed, on every run. verify_house.py then needs
+--allow "Plants" too.
 Writes work/staging-place-<mode>-<UTC>.json.
 """
 
@@ -50,6 +57,7 @@ HERE = Path(__file__).resolve().parent
 OUTLINER_FOLDER = "Staging"
 SOURCE_TAG = "staging_source_sha256"
 BOUNDS_TOLERANCE_CM = 1.0
+SCALE_TOLERANCE = 1e-4
 BOUNDS_RELATIVE = 1e-6  # plus this share of the bound: float32 keeps about 7 digits (the S15 far land reaches 200 km)
 COMPONENT_SETTINGS = {"affect_distance_field_lighting", "affect_dynamic_indirect_lighting", "cast_shadow",
                       "visible_in_ray_tracing"}
@@ -253,7 +261,17 @@ def place(data, piece, mesh, built_materials, new):
     if actor is None:
         raise RuntimeError(f"could not place {piece['name']}")
     new.append(actor)
+    scale = piece_scale(piece)
+    if scale != 1.0:
+        actor.set_actor_scale3d(unreal.Vector(scale, scale, scale))
     return dress(data, piece, actor, location, built_materials)
+
+
+def piece_scale(piece):
+    scale = float(piece.get("scale", 1.0))
+    if not 0.01 <= scale <= 100.0:
+        raise RuntimeError(f"{piece['name']}: scale {scale} is not a size this script places")
+    return scale
 
 
 def dress(data, piece, actor, location, built_materials):
@@ -283,10 +301,15 @@ def dress(data, piece, actor, location, built_materials):
     yaw, forward = math.radians(pieces_lib.yaw_unreal(piece["facing_deg"])), actor.get_actor_forward_vector()
     if max(abs(forward.x - math.cos(yaw)), abs(forward.y - math.sin(yaw)), abs(forward.z)) > 1e-4:
         raise RuntimeError(f"{piece['name']} did not turn to its facing")
+    scale, got_scale = piece_scale(piece), actor.get_actor_scale3d()
+    if max(abs(v - scale) for v in (got_scale.x, got_scale.y, got_scale.z)) > SCALE_TOLERANCE:
+        raise RuntimeError(f"{piece['name']} did not take its scale {scale}")
     placed = {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
               "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
     if settings:
         placed["component"] = settings
+    if scale != 1.0:
+        placed["scale"] = scale
     return placed
 
 
@@ -302,6 +325,94 @@ def component_settings(piece, component):
         if component.get_editor_property(name) != value:
             raise RuntimeError(f"{piece['name']}: {name} did not take the value {value}")
     return dict(wanted)
+
+
+TRANSLUCENT_MODES = ("BLEND_TRANSLUCENT", "BLEND_ADDITIVE", "BLEND_MODULATE", "BLEND_ALPHA_COMPOSITE", "BLEND_ALPHA_HOLDOUT")
+
+
+def model_materials(data, model):
+    """{name: [material or instance assets]} in a model's own content folder."""
+    folder, found = f"{data['content']}/{model}", {}
+    for path in assets_lib.list_assets(folder, recursive=True, include_folder=False):
+        if str(assets_lib.find_asset_data(path).asset_class_path.asset_name) in ("MaterialInstanceConstant", "Material"):
+            asset = assets_lib.load_asset(path)
+            found.setdefault(asset.get_name(), []).append(asset)
+    return found
+
+
+def drawn_blend(material):
+    """The blend mode the material draws with now (UMaterialInterface.GetBlendMode, which a material instance takes
+    from its applied overrides), as a name; None where this engine does not expose it to Python."""
+    getter = getattr(material, "get_blend_mode", None)
+    return getattr(getter(), "name", str(getter())) if getter else None
+
+
+def opaque_materials(data, model, spec):
+    """The imported materials a model names under "opaque_materials" (S15 plants), set to draw opaque by a blend-mode
+    override (an instance) or its blend mode (a material) and saved; then no material of the model may draw
+    translucent. [their paths]. Each name must be one material of the model's own folder."""
+    names = spec.get("opaque_materials", [])
+    if not names:
+        return []
+    found = model_materials(data, model)
+    missing = sorted(n for n in names if len(found.get(n, [])) != 1)
+    if missing:
+        raise RuntimeError(f"{model}: opaque_materials {missing} are not one material each in "
+                           f"{data['content']}/{model}; nothing was placed")
+    done = []
+    for name in names:
+        material = found[name][0]
+        if isinstance(material, unreal.MaterialInstanceConstant):
+            overrides = material.get_editor_property("base_property_overrides")
+            changed = not (overrides.get_editor_property("override_blend_mode")
+                           and overrides.get_editor_property("blend_mode") == unreal.BlendMode.BLEND_OPAQUE)
+            if changed:  # the struct comes back as a copy: change it, then set it back
+                overrides.set_editor_property("override_blend_mode", True)
+                overrides.set_editor_property("blend_mode", unreal.BlendMode.BLEND_OPAQUE)
+                material.set_editor_property("base_property_overrides", overrides)
+                unreal.MaterialEditingLibrary.update_material_instance(material)
+        else:
+            changed = material.get_editor_property("blend_mode") != unreal.BlendMode.BLEND_OPAQUE
+            if changed:
+                material.set_editor_property("blend_mode", unreal.BlendMode.BLEND_OPAQUE)
+                unreal.MaterialEditingLibrary.recompile_material(material)
+        if changed:
+            common.save_packages([material.get_outermost()])
+        done.append(material.get_path_name())
+    still = sorted(f"{name} ({mode})" for name, assets in found.items() for a in assets
+                   for mode in [drawn_blend(a)] if mode in TRANSLUCENT_MODES)
+    if still:
+        raise RuntimeError(f"{model}: still drawn translucent after the overrides: {still}; nothing was placed")
+    if any(drawn_blend(found[name][0]) is None for name in names):
+        unreal.log_warning(f"staging_place: {model}: this engine does not report a material's drawn blend mode to "
+                           "Python; the overrides were set and saved but not read back from the drawn material")
+    return done
+
+
+def collision_off(model, spec, mesh):
+    """A model with "collision": false (S15 plants): before any of its actors is placed, its mesh gets simple-as-complex
+    collision with no simple shapes (nothing to build from its triangles) and the NoCollision profile, read back and
+    saved. True if it changed. apply_mesh_rules.py --no-collision checks the same afterwards."""
+    if spec.get("collision", True):
+        return False
+    body = mesh.get_editor_property("body_setup")
+    changed = False
+    if body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX:
+        body.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX)
+        changed = True
+    instance = body.get_editor_property("default_instance")
+    if instance.get_editor_property("collision_enabled") != unreal.CollisionEnabled.NO_COLLISION:
+        instance.set_editor_property("collision_profile_name", "NoCollision")
+        instance.set_editor_property("collision_enabled", unreal.CollisionEnabled.NO_COLLISION)
+        body.set_editor_property("default_instance", instance)
+        changed = True
+    back = body.get_editor_property("default_instance").get_editor_property("collision_enabled")
+    if (body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX
+            or back != unreal.CollisionEnabled.NO_COLLISION):
+        raise RuntimeError(f"{model}: its mesh did not take 'no collision'; nothing was placed")
+    if changed and not assets_lib.save_loaded_asset(mesh, False):
+        raise RuntimeError(f"could not save {mesh.get_path_name()}")
+    return changed
 
 
 def save_levels(world, level, persistent):
@@ -341,6 +452,11 @@ def run_place(data, world, persistent, report):
         meshes[model] = mesh
         models[model] = {"source": str(item["source"]), "files_checked": item["files_checked"],
                          "imported_now": item["state"] == "import", "mesh": mesh.get_path_name(), **checked}
+        opaque = opaque_materials(data, model, data["models"][model])
+        if opaque:
+            models[model]["opaque_materials"] = opaque
+        if not data["models"][model].get("collision", True):
+            models[model]["collision_off_set_now"] = collision_off(model, data["models"][model], mesh)
     old, _ = placed_actors(data)
     level, created = staging_level(world, data["sublevel"])
     new, pieces = [], []

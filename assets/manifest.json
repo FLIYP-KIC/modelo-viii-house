@@ -343,6 +343,11 @@
       "sha256": "a89f8cd4d7f37a07fcec1978711c0a7028e0f251086677d80358a85a791292b1"
     },
     {
+      "path": "evidence/lookdev/2026-12-01-s15-plants-downloads.json",
+      "bytes": 23364,
+      "sha256": "a5afa80982360b33b0e845af403e3aaeb8e6e898034fd8623895f9defcb6e3e9"
+    },
+    {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
       "bytes": 5978,
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"
@@ -2468,6 +2473,11 @@
       "sha256": "4228d27197131bb9bdc15527e6a7e34015e8efa9d338097a60482f9e11b1fcd3"
     },
     {
+      "path": "evidence/v3/s15-step3/blender-plants-check.jpg",
+      "bytes": 262987,
+      "sha256": "e9b34db48ad32bfbba10d91e7f98e46cbcfa3410ff21a04e75a6d60b30a85fac"
+    },
+    {
       "path": "evidence/v3/s15-step3/blender-street-check.jpg",
       "bytes": 241679,
       "sha256": "5677c71a6f38bc7ef3e4f501ae05950a36718674e396d631ff7e63e1f2f02d23"
@@ -2996,6 +3006,11 @@
       "path": "unreal/lookdev/views.json",
       "bytes": 22385,
       "sha256": "72450f4de68890a2001decd5032bdd3bbf85c795c2c7e42cf97eb0c6f0f9a0f9"
+    },
+    {
+      "path": "unreal/site/plants.json",
+      "bytes": 55158,
+      "sha256": "f4a37a66a2e3e31c8e998f2dc09b7de251eaf8a2e4109b1e85ff80f41d077585"
     },
     {
       "path": "unreal/site/site.json",

@@ -5,6 +5,7 @@ Run inside the Unreal Editor (Output Log, Cmd box):
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>]            apply (idempotent)
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>] --check    read only
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json [--check]          every group's folder (S08)
+    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/Plants --no-collision [--check]     the S15 plants
 
 Rules:
 - every static mesh under --content: exact-shape collision ("Use Complex Collision As Simple"), so walls and
@@ -19,6 +20,10 @@ Rules:
   (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03). The same door's
   "... handle" meshes get no collision too, or they would stand alone in the opening (S08); glass doors, which have
   no "door leaf" mesh, keep their collision.
+- with --no-collision (S15 step 3 part 3, D047: the plants): every mesh in those folders gets no collision at all,
+  "Use Simple Collision As Complex" with no simple shapes and the NoCollision profile, so the walker passes through
+  foliage and no later rebuild builds collision from millions of leaf triangles (staging_place.py sets the same
+  before it places the plants: "collision": false). Nanite as above.
 
 Run it again after every reimport: meshes a reimport adds arrive with the pipeline's defaults. Applying saves only
 the meshes it changes, and the levels those changes marked as unsaved (S08). Both modes write
@@ -96,9 +101,12 @@ def state(mesh, no_collision):
             "translucent": is_translucent(mesh), "no_collision_by_rule": mesh.get_name() in no_collision}
 
 
-def breaks(row):
+def breaks(row, collision_off=False):
     problems = []
-    if row["collision_complexity"] != "CTF_USE_COMPLEX_AS_SIMPLE":
+    if collision_off:
+        if row["collision_complexity"] != "CTF_USE_SIMPLE_AS_COMPLEX" or row["default_collision"] != "NO_COLLISION":
+            problems.append("collision not off (--no-collision)")
+    elif row["collision_complexity"] != "CTF_USE_COMPLEX_AS_SIMPLE":
         problems.append("collision not complex-as-simple")
     if row["translucent"] and row["nanite"]:
         problems.append("translucent with Nanite on")
@@ -109,14 +117,17 @@ def breaks(row):
     return problems
 
 
-def apply_rules(mesh, wants_no_collision):
+def apply_rules(mesh, wants_no_collision, collision_off=False):
     """set_editor_property sends the editor's change notifications, which rebuild the body setup's physics data;
-    the StaticMeshEditorSubsystem setter rebuilds the mesh after a Nanite change. Returns the rules applied."""
+    the StaticMeshEditorSubsystem setter rebuilds the mesh after a Nanite change. Returns the rules applied. With
+    collision_off (--no-collision) the trace flag becomes simple-as-complex before anything else, so a later rebuild
+    has no triangles to build collision from."""
     applied = []
     body = mesh.get_editor_property("body_setup")
-    if body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE:
-        body.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)
-        applied.append("complex_as_simple")
+    flag = unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX if collision_off else unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE
+    if body.get_editor_property("collision_trace_flag") != flag:
+        body.set_editor_property("collision_trace_flag", flag)
+        applied.append("simple_as_complex" if collision_off else "complex_as_simple")
     if wants_no_collision:
         instance = body.get_editor_property("default_instance")
         if instance.get_editor_property("collision_enabled") != unreal.CollisionEnabled.NO_COLLISION:
@@ -140,6 +151,8 @@ def main():
     parser.add_argument("--content", nargs="+", default=[])
     parser.add_argument("--groups", help="a house groups.json under exports/: every group's content folder")
     parser.add_argument("--check", action="store_true", help="report only; change nothing")
+    parser.add_argument("--no-collision", action="store_true",
+                        help="every mesh in these folders gets no collision at all (S15 plants)")
     args = parser.parse_args(sys.argv[1:])
     folders = list(args.content)
     if args.groups:
@@ -153,13 +166,13 @@ def main():
     applied, meshes = {}, {}
     for content in folders:
         found = list(static_meshes(content))
-        no_collision = no_collision_names(found)
+        no_collision = {m.get_name() for m in found} if args.no_collision else no_collision_names(found)
         for mesh in found:
             name = f"{content.rstrip('/')}/{mesh.get_name()}" if len(folders) > 1 else mesh.get_name()
             if not args.check:
-                applied[name] = apply_rules(mesh, mesh.get_name() in no_collision)
+                applied[name] = apply_rules(mesh, mesh.get_name() in no_collision, args.no_collision)
             meshes[name] = row = state(mesh, no_collision)
-            row["breaks"] = breaks(row)
+            row["breaks"] = breaks(row, args.no_collision)
         if not args.check:
             assets_lib.save_directory(content, only_if_is_dirty=True, recursive=True)  # also meshes left dirty by an interrupted run
     saved_levels = []
@@ -172,7 +185,7 @@ def main():
         saved_levels = sorted(p.get_name() for p in caused)
     mode = "check" if args.check else "apply"
     report = {"run_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "mode": mode,
-              "content": folders[0] if len(folders) == 1 else folders,
+              "content": folders[0] if len(folders) == 1 else folders, "no_collision": args.no_collision,
               "level": unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_path_name().split(".")[0],
               "applied": {k: v for k, v in applied.items() if v}, "levels_saved": saved_levels, "meshes": meshes,
               "meshes_breaking_a_rule": sorted(name for name, row in meshes.items() if row["breaks"])}

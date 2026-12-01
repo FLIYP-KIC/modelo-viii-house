@@ -3,7 +3,9 @@
 house's own export records (the P-1 boxes, the carport floor, the porch steps, splash block A2-008), the site staying out
 of the house, the far land joining the ground without a crack, the neighbours (copies of the house placed by the paving's
 rule, the existing houses clear of the street), the street's poles, wires, lights and hydrant (where they stand, their
-clearances, the lights' rows in lighting.json), and the committed .glb models matching a fresh build of site_detail.py.
+clearances, the lights' rows in lighting.json), the plants (unreal/site/plants.json: the downloads they come from, the
+beds, shrubs and yard trees on their lots, the scatter on the empty land), and the committed .glb models matching a
+fresh build of site_detail.py.
 Standard library only.
 
     python3 scripts/test_site.py -v
@@ -20,6 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import site_detail as sd  # noqa: E402
 import site_far as sf  # noqa: E402
 import site_neighbours as sn  # noqa: E402
+import site_plants as spl  # noqa: E402
 import site_street as sst  # noqa: E402
 import staging_pieces as sp  # noqa: E402
 
@@ -683,6 +686,190 @@ class StreetTests(unittest.TestCase):
         n = len(self.MESH["vertices"])
         self.assertTrue(all(0 <= i < n for f, _ in self.MESH["faces"] for i in f))
         self.assertLess(n, 20000, "a light model")
+
+
+def boxes_overlap(a, b, gap=0.0):
+    """Whether two plan boxes (x0, y0, x1, y1) come within `gap` of each other."""
+    return a[0] - gap < b[2] and b[0] - gap < a[2] and a[1] - gap < b[3] and b[1] - gap < a[3]
+
+
+def lot_box(lot, x0, x1, y0, y1):
+    """A rectangle of lot 0's layout carried onto a lot, as a plan box."""
+    corners = [lot.place(LAYOUT, x, y) for x in (x0, x1) for y in (y0, y1)]
+    return (min(c[0] for c in corners), min(c[1] for c in corners), max(c[0] for c in corners), max(c[1] for c in corners))
+
+
+class PlantTests(unittest.TestCase):
+    """S15 step 3 part 3 (D047): the five Poly Haven plants (unreal/site/plants.json, scripts/site_plants.py)."""
+    DATA = spl.load()
+    PIECES = DATA["pieces"]
+    LOTS = {(lot.index, lot.across): lot for lot in sd.lots(LAYOUT)}
+
+    def lot_of(self, piece):
+        parts = piece["name"].split("lot ")[1].split(",")[0].split()
+        return self.LOTS[(int(parts[0]), parts[1] == "across")]
+
+    def test_pieces_are_the_layouts(self):
+        self.assertEqual(self.PIECES, spl.pieces(SITE, GRADING, self.DATA), "run: python3 scripts/site_plants.py --write-pieces")
+        names = [p["name"] for p in self.PIECES]
+        self.assertEqual(len(names), len(set(names)))
+        self.assertLess(len(self.PIECES), 400, "every plant is an actor in the editor")
+        for piece in self.PIECES:
+            self.assertIn(piece["model"], self.DATA["models"])
+            self.assertTrue(0.1 <= piece["scale"] <= 2.0 and -180.0 <= piece["facing_deg"] <= 180.0, piece["name"])
+
+    def test_models_are_checked_downloads_drawn_opaque(self):
+        record = json.loads((ROOT / self.DATA["polyhaven"]["s15-plants"]["evidence"]).read_text(encoding="utf-8"))
+        self.assertTrue(record["all_md5_match"])
+        checked = {r["file"] for r in record["files"] if r["md5_match"]}
+        materials = {c["asset"]: set(c["materials"]) for c in record["gltf_checks"]}
+        sources = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
+        for model, spec in self.DATA["models"].items():
+            with self.subTest(model=model):
+                self.assertEqual((spec["source"], spec["batch"]), ("polyhaven", "s15-plants"))
+                self.assertIn(spec["file"], checked)
+                self.assertTrue(any(f.startswith(f"{model}/") and f.endswith(".bin") for f in checked))
+                self.assertTrue(spec["opaque_materials"] and set(spec["opaque_materials"]) <= materials[model])
+                self.assertIs(spec["collision"], False, "the walker passes through foliage; no leaf collision is built")
+                self.assertIn(f"{self.DATA['content']}/{model}", sources)
+
+    def test_extents_and_blend_modes_match_the_downloads(self):
+        folder = Path(self.DATA["polyhaven"]["s15-plants"]["folder"]).expanduser()
+        if not folder.is_dir():
+            self.skipTest("the plants' download folder is not on this machine")
+        for model, spec in self.DATA["models"].items():
+            with self.subTest(model=model):
+                gltf = json.loads((folder / spec["file"]).read_text(encoding="utf-8"))
+                low, high = [math.inf] * 3, [-math.inf] * 3
+                for node in (n for n in gltf["nodes"] if "mesh" in n):
+                    self.assertFalse({"matrix", "children", "rotation", "scale"} & set(node))
+                    t = node.get("translation", [0, 0, 0])
+                    for primitive in gltf["meshes"][node["mesh"]]["primitives"]:
+                        accessor = gltf["accessors"][primitive["attributes"]["POSITION"]]
+                        for i in range(3):
+                            low[i] = min(low[i], accessor["min"][i] + t[i])
+                            high[i] = max(high[i], accessor["max"][i] + t[i])
+                for got, want in zip(spec["local_extent_m"][0] + spec["local_extent_m"][1], sum(sp.gltf_to_local(low, high), ())):
+                    self.assertAlmostEqual(got, want, delta=0.001)
+                blend = {m["name"] for m in gltf["materials"] if m.get("alphaMode") == "BLEND"}
+                self.assertEqual(blend, set(spec["opaque_materials"]), "every BLEND material, and only those")
+                for m in gltf["materials"]:  # a 3-channel JPEG colour: nothing to cut out, so opaque loses nothing
+                    if m["name"] in blend:
+                        image = gltf["images"][gltf["textures"][m["pbrMetallicRoughness"]["baseColorTexture"]["index"]]["source"]]
+                        self.assertTrue(image["uri"].endswith(".jpg"), image["uri"])
+
+    def test_the_houses_lot_has_periwinkle_beside_the_walk_and_nothing_else(self):
+        own = [p for p in self.PIECES if p["name"].startswith(("Periwinkle, lot 0 this side", "Shrub, lot 0 this side",
+                                                               "Jacaranda, lot 0 this side"))]
+        self.assertEqual(len(own), len(self.DATA["layout"]["garden"]["bed_rows_y"]))
+        x0, x1 = sd.lot_x_range(LAYOUT, 0)
+        lot0 = (x0, LAYOUT["front_line_y"], x1, LAYOUT["rear_line_y"])
+        walk_x0, porch = LAYOUT["walk_x"][0], LAYOUT["walk_y_end"]
+        wall_face = x0 + LAYOUT["wall_thickness_m"] / 2
+        for piece in self.PIECES:
+            box = spl.box(self.DATA, piece)
+            if piece in own:
+                self.assertEqual(piece["model"], spl.PERIWINKLE)
+                self.assertTrue(wall_face + 0.5 < box[0] and box[2] < walk_x0 - 0.1, f"{piece['name']}: beside the walk")
+                self.assertTrue(LAYOUT["front_line_y"] < box[1] and box[3] < porch, piece["name"])
+                self.assertLess(piece["location_m"][2] + spl.scaled_extent(self.DATA, spl.PERIWINKLE, 1.0)[1][2], 0.3,
+                                "low enough not to hide the front")
+            else:
+                self.assertFalse(boxes_overlap(box, lot0), f"{piece['name']} stands on the house's lot")
+
+    def test_garden_plants_stand_on_their_lots_lawn_clear_of_house_drive_and_walk(self):
+        garden = spl.garden(SITE, GRADING, self.DATA["layout"]["garden"])
+        self.assertEqual(garden, self.PIECES[:len(garden)])
+        (hx0, hy0, _), (hx1, hy1, _) = json.loads((ROOT / SITE["neighbours"]["shell"]).read_text(encoding="utf-8"))["bounds_m"]
+        house = (hx0, hx1, hy0, hy1)  # the copies' (and the house's own) outside, from the shell
+        for piece in garden:
+            lot, box = self.lot_of(piece), spl.box(self.DATA, piece)
+            with self.subTest(piece=piece["name"]):
+                lx0, lx1 = sd.lot_x_range(LAYOUT, lot.index)
+                inner = LAYOUT["wall_thickness_m"] / 2
+                self.assertTrue(lx0 + inner < box[0] and box[2] < lx1 - inner, "within the lot's side walls")
+                far, near = sorted(sd.mirror_y(LAYOUT, v) if lot.across else v for v in (LAYOUT["front_line_y"], LAYOUT["rear_line_y"]))
+                if piece["model"] == spl.JACARANDA:  # its trunk in the back yard; its crown may reach over the rear wall
+                    self.assertTrue(far < piece["location_m"][1] < near, "the trunk in the back yard")
+                    self.assertTrue(far - 3.0 < box[1] and box[3] < near + 3.0, "the crown at most 3 m over the rear wall")
+                else:
+                    self.assertTrue(far < box[1] and box[3] < near, "between the front line and the rear wall")
+                gap = 0.5 if piece["model"] == spl.JACARANDA else 0.05
+                for x0, x1, y0, y1 in (house, (*LAYOUT["driveway_x"], LAYOUT["front_line_y"], 0.0),
+                                       (*LAYOUT["walk_x"], LAYOUT["front_line_y"], LAYOUT["walk_y_end"])):
+                    self.assertFalse(boxes_overlap(box, lot_box(lot, x0, x1, y0, y1), gap), (x0, x1, y0, y1))
+                sink = {spl.PERIWINKLE: "bed_sink_m", spl.SEARSIA: "shrub_sink_m", spl.JACARANDA: "tree_sink_m"}[piece["model"]]
+                self.assertAlmostEqual(piece["location_m"][2], GRADING.lot_pad(lot.index) - self.DATA["layout"]["garden"][sink], delta=0.001)
+
+    def test_yard_trees_clear_the_existing_houses(self):
+        footprints = json.loads((ROOT / SITE["neighbours"]["existing"]).read_text(encoding="utf-8"))["footprints"]
+        trees = [p for p in self.PIECES if p["model"] == spl.JACARANDA]
+        self.assertEqual(len(trees), 7)
+        for piece in trees:
+            box = spl.box(self.DATA, piece)
+            for ring in footprints:
+                xs, ys = [p[0] for p in ring], [p[1] for p in ring]
+                self.assertFalse(boxes_overlap(box, (min(xs), min(ys), max(xs), max(ys)), 0.5), piece["name"])
+
+    def test_scattered_plants_stand_on_open_ground(self):
+        spec = self.DATA["layout"]["scatter"]
+        footprints = json.loads((ROOT / SITE["neighbours"]["existing"]).read_text(encoding="utf-8"))["footprints"]
+        ground = spl.Ground(SITE, spec, footprints, spl.cameras())
+        scattered = self.PIECES[len(spl.garden(SITE, GRADING, self.DATA["layout"]["garden"])):]
+        self.assertEqual(sum(p["model"] == spl.ISLAND for p in scattered), spec["trees"]["count"])
+        self.assertEqual(sum(p["model"] == spl.SEARSIA for p in scattered), spec["scrub"]["count"])
+        self.assertEqual(sum(p["model"] == spl.GRASS for p in scattered), spec["trees"]["count"] + spec["scrub"]["count"])
+        standing = []
+        x0, x1 = sd.lots_x_range(LAYOUT)
+        for piece in scattered:
+            x, y, z = piece["location_m"]
+            with self.subTest(piece=piece["name"]):
+                self.assertTrue(ground.allows(x, y, piece["model"], spl.reach(self.DATA, piece["model"], piece["scale"])))
+                sink = spec["grass_sink_m"] if piece["model"] == spl.GRASS else \
+                    (spec["trees"] if piece["model"] == spl.ISLAND else spec["scrub"])["sink_m"]
+                self.assertAlmostEqual(z, sd.ground_z(GRADING, x, y) - sink, delta=0.001)
+                self.assertLessEqual(spl.slope(GRADING, x, y), spec["max_slope"])
+                (far0, _), (_, near1) = sorted(sd.rear_walls(LAYOUT))
+                in_band = far0 - 2 < y < near1 + 2
+                self.assertFalse(in_band and x0 - LAYOUT["blend_m"] < x < x1 + LAYOUT["blend_m"],
+                                 "not in the graded strip or its blend past the street's ends")
+                if piece["model"] != spl.GRASS:
+                    standing.append((x, y))
+        gaps = [math.dist(a, b) for i, a in enumerate(standing) for b in standing[i + 1:]]
+        self.assertGreaterEqual(min(gaps), spec["spacing_m"] - 1e-6)
+        for cx, cy, cz in spl.cameras():  # and none within a metre of a camera (a low bed under one is fine)
+            for piece in self.PIECES:
+                box = spl.box(self.DATA, piece)
+                top = piece["location_m"][2] + spl.scaled_extent(self.DATA, piece["model"], piece["scale"])[1][2]
+                self.assertFalse(box[0] - 1 < cx < box[2] + 1 and box[1] - 1 < cy < box[3] + 1 and cz < top + 1.0,
+                                 f"{piece['name']} at a camera")
+
+    def test_open_ground_refuses_the_strip_the_houses_and_the_cameras(self):
+        spec = self.DATA["layout"]["scatter"]
+        square = [(0.0, 0.0), (10.0, 0.0), (10.0, 10.0), (0.0, 10.0)]
+        self.assertEqual(spl.distance_to_ring(5.0, 5.0, square), 0.0)
+        self.assertAlmostEqual(spl.distance_to_ring(13.0, 14.0, square), 5.0)
+        self.assertAlmostEqual(spl.distance_to_ring(-2.0, 5.0, square), 2.0)
+        far_x = SITE["layout"]["pin_in_house_m"][0] - 130.0  # open land past the street's east end
+        house = [(far_x - 5, -60.0), (far_x + 5, -60.0), (far_x + 5, -50.0), (far_x - 5, -50.0)]
+        ground = spl.Ground(SITE, spec, [house], [(far_x, -90.0, 1.5)])
+        self.assertTrue(ground.allows(far_x, -75.0, spl.ISLAND, 1.0))
+        self.assertFalse(ground.allows(far_x, -55.0, spl.ISLAND, 1.0), "inside a house")
+        self.assertFalse(ground.allows(far_x, -48.5, spl.ISLAND, 1.0), "within its reach and the gap of a house")
+        self.assertFalse(ground.allows(far_x, -91.0, spl.ISLAND, 1.0), "at a camera")
+        x0, x1 = sd.lots_x_range(LAYOUT)
+        for x in (x0 + 5.0, x1 + LAYOUT["blend_m"] - 1.0):  # on a lot; in the blend past the west end
+            self.assertFalse(ground.allows(x, sd.street_centre_y(LAYOUT), spl.SEARSIA, 0.5), x)
+        vx0, vx1, vy0, vy1 = spec["rear_view_clear"]
+        self.assertFalse(ground.allows((vx0 + vx1) / 2, vy1 - 0.5, spl.ISLAND, 0.1), "in the view over the rear wall")
+
+    def test_rotations_carry_with_the_lots(self):
+        for lot in sd.lots(LAYOUT):
+            a, b = (0.0, 0.0), (math.cos(math.radians(30.0)), math.sin(math.radians(30.0)))
+            pa, pb = lot.place(LAYOUT, *a), lot.place(LAYOUT, *b)
+            f = math.radians(spl.lot_facing(lot, 30.0))
+            self.assertAlmostEqual(pb[0] - pa[0], math.cos(f), places=9)
+            self.assertAlmostEqual(pb[1] - pa[1], math.sin(f), places=9)
 
 
 class BuildRecordTests(unittest.TestCase):
