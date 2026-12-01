@@ -1,0 +1,840 @@
+{
+ "run_at_utc": "2026-12-01T19:11:54+00:00",
+ "mode": "place",
+ "staging_file": "unreal/site/site.json",
+ "sublevel": "/Game/House/Maps/L_House_Site",
+ "removed": 33,
+ "sublevel_created": false,
+ "models": {
+  "site_ground": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_ground.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_ground/site_ground/StaticMeshes/site_ground.site_ground",
+   "bounds_cm": [
+    [
+     -21616.5,
+     -22830.0,
+     -2579.665771484375
+    ],
+    [
+     22383.5,
+     21170.0,
+     1349.0362548828125
+    ]
+   ],
+   "bounds_drift_cm": 0.004
+  },
+  "site_works": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_works.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_works/site_works/StaticMeshes/site_works.site_works",
+   "bounds_cm": [
+    [
+     -7766.5,
+     -2152.0,
+     -899.5454711914062
+    ],
+    [
+     11233.5,
+     4122.0,
+     284.5037841796875
+    ]
+   ],
+   "bounds_drift_cm": 0.005
+  },
+  "site_far": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_far.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_far/site_far/StaticMeshes/site_far.site_far",
+   "bounds_cm": [
+    [
+     -19999618.0,
+     -20000830.0,
+     -8109.44921875
+    ],
+    [
+     20000382.0,
+     19999170.0,
+     56658.5703125
+    ]
+   ],
+   "bounds_drift_cm": 1.5
+  },
+  "site_house_copy": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_house_copy.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_house_copy/site_house_copy/StaticMeshes/site_house_copy.site_house_copy",
+   "bounds_cm": [
+    [
+     -4.599999904632568,
+     -1597.7999267578125,
+     -20.100000381469727
+    ],
+    [
+     767.0999755859375,
+     15.199999809265137,
+     594.3999633789062
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "site_house_copy_mirrored": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_house_copy_mirrored.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_house_copy_mirrored/site_house_copy_mirrored/StaticMeshes/site_house_copy_mirrored.site_house_copy_mirrored",
+   "bounds_cm": [
+    [
+     -0.10000000149011612,
+     -1597.7999267578125,
+     -20.100000381469727
+    ],
+    [
+     771.6000366210938,
+     15.199999809265137,
+     594.3999633789062
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "site_existing": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_existing.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Site/site_existing/site_existing/StaticMeshes/site_existing.site_existing",
+   "bounds_cm": [
+    [
+     -20640.0,
+     -16260.0009765625,
+     -634.9830932617188
+    ],
+    [
+     7710.0,
+     469.9999694824219,
+     1226.16259765625
+    ]
+   ],
+   "bounds_drift_cm": 0.003
+  },
+  "site_street": {
+   "source": "/Users/foleyfamily/Documents/Blender/Model VIII Santa Isabel/.claude/worktrees/s12-interior-looks-19759c/exports/site/s15/site_street.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Site/site_street/site_street/StaticMeshes/site_street.site_street",
+   "bounds_cm": [
+    [
+     -6682.6796875,
+     510.0,
+     -318.19000244140625
+    ],
+    [
+     9649.6806640625,
+     1565.0,
+     1208.9300537109375
+    ]
+   ],
+   "bounds_drift_cm": 0.001
+  }
+ },
+ "pieces": [
+  {
+   "label": "Site | Ground",
+   "model": "site_ground",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_ground": "MI_Site_DryGround"
+   }
+  },
+  {
+   "label": "Site | Paving and walls",
+   "model": "site_works",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_asphalt": "MI_Site_Asphalt",
+    "Site_concrete": "MI_Site_Concrete",
+    "Site_lawn": "MI_Site_Lawn",
+    "Site_wall": "MI_Plaster_WarmWhite"
+   }
+  },
+  {
+   "label": "Site | Far land and sea",
+   "model": "site_far",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Site_far_ground": "MI_Site_FarGround",
+    "Site_sea": "MI_Site_Sea"
+   },
+   "component": {
+    "affect_distance_field_lighting": false
+   }
+  },
+  {
+   "label": "Site | Existing houses behind",
+   "model": "site_existing",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_paint_1": "MI_Plaster_WarmWhite",
+    "Neighbour_paint_2": "MI_Site_Paint_Sand",
+    "Neighbour_paint_3": "MI_Site_Paint_Grey",
+    "Neighbour_paint_4": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing"
+   }
+  },
+  {
+   "label": "Site | Street details",
+   "model": "site_street",
+   "location_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Street_hydrant": "MI_Site_Hydrant",
+    "Street_metal": "MI_Site_Galvanized",
+    "Street_pole": "MI_Concrete_Exposed",
+    "Street_wire": "MI_Site_Wire"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -8 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    8800.0,
+    0.0,
+    -249.4
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -7 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    7700.0,
+    0.0,
+    -202.7
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -6 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    6600.0,
+    0.0,
+    -157.4
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -5 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    5500.0,
+    0.0,
+    -124.2
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -4 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    4400.0,
+    0.0,
+    -101.4
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -3 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    3300.0,
+    0.0,
+    -79.7
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -2 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    2200.0,
+    0.0,
+    -50.9
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -1 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    1100.0,
+    0.0,
+    -10.3
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 1 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -1100.0,
+    0.0,
+    7.8
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 2 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    -2200.0,
+    0.0,
+    34.1
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 3 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -3300.0,
+    0.0,
+    57.1
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 4 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    -4400.0,
+    0.0,
+    79.9
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 5 this side",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -5500.0,
+    0.0,
+    99.9
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 6 this side",
+   "model": "site_house_copy",
+   "location_cm": [
+    -6600.0,
+    0.0,
+    124.8
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -8 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    9567.0,
+    1970.0,
+    -249.4
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -7 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    8467.0,
+    1970.0,
+    -202.7
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -6 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    7367.0,
+    1970.0,
+    -157.4
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -5 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    6267.0,
+    1970.0,
+    -124.2
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -4 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    5167.0,
+    1970.0,
+    -101.4
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -3 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    4067.0,
+    1970.0,
+    -79.7
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -2 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    2967.0,
+    1970.0,
+    -50.9
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot -1 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    1867.0,
+    1970.0,
+    -10.3
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 0 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    767.0,
+    1970.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 1 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -333.0,
+    1970.0,
+    7.8
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 2 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    -1433.0,
+    1970.0,
+    34.1
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 3 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -2533.0,
+    1970.0,
+    57.1
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Sand",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 4 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    -3633.0,
+    1970.0,
+    79.9
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Grey",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 5 across the street",
+   "model": "site_house_copy_mirrored",
+   "location_cm": [
+    -4733.0,
+    1970.0,
+    99.9
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Site_Paint_Yellow",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  },
+  {
+   "label": "Site | House copy, lot 6 across the street",
+   "model": "site_house_copy",
+   "location_cm": [
+    -5833.0,
+    1970.0,
+    124.8
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Neighbour_concrete": "MI_Concrete_Exposed",
+    "Neighbour_floor_concrete": "MI_Concrete_Polished",
+    "Neighbour_floor_tile": "MI_FloorTile_Ceramic",
+    "Neighbour_frame": "MI_Aluminium_DarkBronze",
+    "Neighbour_glass": "MI_Site_NeighbourGlass",
+    "Neighbour_metal": "MI_Metal_BrushedChrome",
+    "Neighbour_paint": "MI_Plaster_WarmWhite",
+    "Neighbour_roof": "MI_Roof_Waterproofing",
+    "Neighbour_tile": "MI_FacadeTile_Proposed"
+   }
+  }
+ ],
+ "placed": 34,
+ "material_packages_saved": [
+  "/Game/House/Materials/Instances/MI_Site_Galvanized",
+  "/Game/House/Materials/Instances/MI_Site_Hydrant",
+  "/Game/House/Materials/Instances/MI_Site_Wire"
+ ],
+ "status": "passed"
+}

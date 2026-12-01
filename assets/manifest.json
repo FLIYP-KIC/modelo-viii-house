@@ -2088,6 +2088,51 @@
       "sha256": "441b9cd549e135b289b209fdfc678bac373e9179280b9cae7673a019f5d59e94"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-street/lighting-twilight.json",
+      "bytes": 237668,
+      "sha256": "beb6de4285704b5691caf11578965d72f92ab1095d4355b6676c074e0d22af2c"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/lookdev-build.json",
+      "bytes": 35863,
+      "sha256": "9e52a9d4aa506bb153e294662d4689ccb91b6a1d7b77730ed4829b07a61b56d3"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/s11-views-s15-day.json",
+      "bytes": 3741,
+      "sha256": "93f636cbbe6443f2b660c2f1f4ce09353c49ba4cde62070b5ddcadfdce7fd950"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/s11-views-s15-twilight.json",
+      "bytes": 2068,
+      "sha256": "acbcc5ca29ee85f8e9c2dbe3d3a1845323b5c9fdfdf1f0df410ef8e9d51fc6d1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/s15-street-day-sheet.jpg",
+      "bytes": 409730,
+      "sha256": "1fc9e19cea584c2cf038a84bfea004970ee2d419f7faed868d353f666be02e69"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/s15-street-twilight-sheet.jpg",
+      "bytes": 277172,
+      "sha256": "6d8cc8468c8305709277bddd8102446e2c6171b599623b5b0568886a6c271f09"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/staging-place.json",
+      "bytes": 24325,
+      "sha256": "d52b8aea8919fa5051efd143b0b0fe86743ba7566f360c973a3c8b17a2b9828d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/street-east-twilight.jpg",
+      "bytes": 190657,
+      "sha256": "97666bff735432fa7b7aa5695c4ce76872c71bd84e72cf1430c74e4536b9d22d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-street/verify-after.json",
+      "bytes": 384031,
+      "sha256": "345b17e83216ad4314fbff7a35d3b8012ab38bfa796a6f3c43ed8b8d162298a3"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
