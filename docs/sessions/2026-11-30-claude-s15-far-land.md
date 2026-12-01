@@ -11,7 +11,8 @@
   service, one download of at most 5 MB, at 20 m cells, about 10 km out (D046).
 - Branch and starting commit: `agent/claude-s15-site-2026-11-27` at `c6e9b76`, worktree
   `.claude/worktrees/s12-interior-looks-19759c`, draft PR #25 (Auto-fix on).
-- Files/claims owned: the S15 claim on the Unreal content (WORK_IN_PROGRESS.md), unchanged; no Blender master edited.
+- Files/claims owned: the S15 claim on the Unreal content (WORK_IN_PROGRESS.md), held through the textures and
+  released on 2026-12-01 after the backup (below); no Blender master edited.
 
 ## Changes
 
@@ -228,6 +229,12 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
 - The owner answered "Approve" (2026-12-01), keeping it as pictured (the warmth, the faint grid up close and the
   lines' direction as they are).
 
+## Backup
+
+2026-12-01: the owner quit Unreal ("Unreal is closed"; no editor process left). From the main checkout,
+`python3 scripts/archive_unreal.py --note "S15 step 2: …"`: backup `ModelVIII-20261201T155111Z.zip` (576 MB, 1,652 files, verified from this branch's record; the prune moved `ModelVIII-20261118T144306Z.zip` to the Trash). `--status` in the main checkout: unchanged since
+that archive. The new entry and the pruned mark copied into this branch's `unreal/archives.json`; the claim released.
+
 ## Validation
 
 - `python3 scripts/check_project.py`: see the commit.
@@ -244,7 +251,7 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
 
 ## Next action
 
-Done: the owner approved the far land, the dry ground, the lawns and the street (Asphalt 020 L, in Unreal: house
-check 19/19, 16/16 pictures). the paving (Concrete 048, in Unreal: house check 19/19, 16/16 pictures): all four site textures are approved. Next:
-the owner quits Unreal, the backup from the main checkout and the claim released, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
-until the step's backup.
+Done: the owner approved the far land and all four site textures: the dry ground (Ground 109), the lawns (Grass 007),
+the street (Asphalt 020 L) and the paving (Concrete 048), each in Unreal with house check 19/19 and 16/16 pictures. The
+owner quit Unreal (2026-12-01); backup `ModelVIII-20261201T155111Z.zip` (576 MB, 1,652 files, verified from this branch's record; the prune moved `ModelVIII-20261118T144306Z.zip` to the Trash); the main checkout's `archives.json` restored to its commit; the claim
+released. Next: S15 step 3 (neighbours, street details, plants), its list for the owner's approval first.

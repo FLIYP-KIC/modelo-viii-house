@@ -345,7 +345,8 @@
    "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
    "git_tree_had_changes": false,
    "note": "S13 step 3: the exterior looks and the five outdoor lights (D041), Concrete 034 imported; the looks stay proposed until step 4",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-01T15:51:25+00:00"
   },
   {
    "name": "ModelVIII-20261118T164307Z.zip",
@@ -376,6 +377,21 @@
    "git_tree_had_changes": false,
    "note": "S14 done: lighting approved (D043, D044): morning, golden-hour, twilight looks, inside/outside exposure, ceiling lights' reach 8 m; F-60 reimported",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261201T155111Z.zip",
+   "created_utc": "2026-12-01T15:51:11+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 576439611,
+   "sha256": "f7d74fd4fe6923c49507007b73ed34804f3c09b2972541383999ca00670f7f90",
+   "files": 1652,
+   "tree_sha256": "c42a9b41a74bcf7d97d4e6ab8d01f3e7e95d01b139ae52293423704bfc6f2ffa",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 step 2: the site (ground, paving and walls, far land and sea) and its four ambientCG textures approved (D045, D046)",
+   "milestone": false
   }
  ]
 }
