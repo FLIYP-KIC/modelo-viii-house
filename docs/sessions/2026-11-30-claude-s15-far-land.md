@@ -213,7 +213,19 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
 - The brush lines run along V, which the site's planar UVs put along house Y: across the sidewalks (as real sidewalks
   are broomed) but along the driveways and the porch walk (real driveways are usually broomed across). To be judged in
   the pictures; turning them there would mean swapping those slabs' UVs in `site_detail.py`.
-- Next: the owner runs `s15_site_step2.py --no-pictures`, then the picture line a few minutes later.
+- Unreal, split as before: `s15_site_step2.py --no-pictures` (2026-12-01, 11:31 AST: look-dev 39 instances, 28
+  textures, the two maps imported with the SHA-256s checked above, `MI_Site_Concrete` BaseTint (1.24, 1.369, 1.564)
+  read back and no other instance changed, so `MI_Concrete_Exposed` is as approved; placement 3 placed, 0 imported,
+  the works' "Site concrete" slot on `MI_Site_Concrete`; mesh rules 0 changes; lighting 672/672; house check 19/19),
+  then `s11_views.py --spots s15 --first-warmup 30` (11:44 AST, 16/16 pictures,
+  [sheet](../../evidence/unreal/2026-12-01-s15-concrete-texture/s15-concrete-site-sheet.jpg)). The porch is clean.
+- Review ([close up, before and after](../../evidence/unreal/2026-12-01-s15-concrete-texture/concrete-close-before-after.jpg),
+  [the driveway at full size](../../evidence/unreal/2026-12-01-s15-concrete-texture/driveway-full-size.jpg)): the paving reads as broom-finished
+  concrete; the brush lines run toward the carport on the driveway and along the porch walk, as expected. Its shade in
+  the pictures is within 3 of 255 of before in red and green and 7–8 lower in blue: a touch warmer, cream rather than
+  grey up close. At full size the 1 m repeat shows as a faint regular grid on the driveway (the photo's own stains and
+  patches recurring); at the normal views it does not stand out.
+- Next: the owner's answer.
 
 ## Validation
 
@@ -232,6 +244,6 @@ finishes, coarse ridges, exposed aggregate or dark blotchy slabs. The owner answ
 ## Next action
 
 Done: the owner approved the far land, the dry ground, the lawns and the street (Asphalt 020 L, in Unreal: house
-check 19/19, 16/16 pictures). Concrete 048 is downloaded (owner: "Yes, download it") and set on the site's paving; next, its Unreal run and the
-owner's answer, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
+check 19/19, 16/16 pictures). Concrete 048 is downloaded (owner: "Yes, download it"), set on the site's paving and in Unreal (house check 19/19,
+16/16 pictures); next, the owner's answer, then step 3 (neighbours, street details, plants). Unreal stays open with the site; the claim stays
 until the step's backup.
