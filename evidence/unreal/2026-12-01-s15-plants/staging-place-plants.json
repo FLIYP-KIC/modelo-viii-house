@@ -1,0 +1,3117 @@
+{
+ "run_at_utc": "2026-12-01T22:41:50+00:00",
+ "mode": "place",
+ "staging_file": "unreal/site/plants.json",
+ "sublevel": "/Game/House/Maps/L_House_Plants",
+ "removed": 0,
+ "sublevel_created": true,
+ "models": {
+  "jacaranda_tree": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-12-01-s15-polyhaven-plants/jacaranda_tree/jacaranda_tree_1k.gltf",
+   "files_checked": 11,
+   "imported_now": true,
+   "mesh": "/Game/House/Plants/jacaranda_tree/jacaranda_tree_1k/StaticMeshes/jacaranda_tree_1k.jacaranda_tree_1k",
+   "bounds_cm": [
+    [
+     -1292.025146484375,
+     -995.38134765625,
+     -14.661513328552246
+    ],
+    [
+     1149.6798095703125,
+     920.0761108398438,
+     1932.2259521484375
+    ]
+   ],
+   "bounds_drift_cm": 0.038,
+   "opaque_materials": [
+    "/Game/House/Plants/jacaranda_tree/jacaranda_tree_1k/Materials/jacaranda_tree_leaves.jacaranda_tree_leaves"
+   ],
+   "collision_off_set_now": true
+  },
+  "island_tree_02": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-12-01-s15-polyhaven-plants/island_tree_02/island_tree_02_1k.gltf",
+   "files_checked": 11,
+   "imported_now": true,
+   "mesh": "/Game/House/Plants/island_tree_02/island_tree_02_1k/StaticMeshes/island_tree_02_1k.island_tree_02_1k",
+   "bounds_cm": [
+    [
+     -205.23379516601562,
+     -111.41542053222656,
+     -1.701171875
+    ],
+    [
+     215.54074096679688,
+     295.6543273925781,
+     338.95941162109375
+    ]
+   ],
+   "bounds_drift_cm": 0.046,
+   "opaque_materials": [
+    "/Game/House/Plants/island_tree_02/island_tree_02_1k/Materials/island_tree_02_leaves.island_tree_02_leaves"
+   ],
+   "collision_off_set_now": true
+  },
+  "searsia_lucida": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-12-01-s15-polyhaven-plants/searsia_lucida/searsia_lucida_1k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Plants/searsia_lucida/searsia_lucida_1k/StaticMeshes/searsia_lucida_1k.searsia_lucida_1k",
+   "bounds_cm": [
+    [
+     -228.87454223632812,
+     -158.494873046875,
+     -2.4149363040924072
+    ],
+    [
+     248.85714721679688,
+     125.30072021484375,
+     231.47702026367188
+    ]
+   ],
+   "bounds_drift_cm": 0.043,
+   "opaque_materials": [
+    "/Game/House/Plants/searsia_lucida/searsia_lucida_1k/Materials/searsia_lucida_leaves.searsia_lucida_leaves",
+    "/Game/House/Plants/searsia_lucida/searsia_lucida_1k/Materials/searsia_lucida_twigs.searsia_lucida_twigs"
+   ],
+   "collision_off_set_now": true
+  },
+  "periwinkle_plant": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-12-01-s15-polyhaven-plants/periwinkle_plant/periwinkle_plant_1k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Plants/periwinkle_plant/periwinkle_plant_1k/StaticMeshes/periwinkle_plant_1k.periwinkle_plant_1k",
+   "bounds_cm": [
+    [
+     -56.012901306152344,
+     -19.019859313964844,
+     -0.002413990208879113
+    ],
+    [
+     67.52381896972656,
+     13.054685592651367,
+     41.0714225769043
+    ]
+   ],
+   "bounds_drift_cm": 0.045,
+   "opaque_materials": [
+    "/Game/House/Plants/periwinkle_plant/periwinkle_plant_1k/Materials/periwinkle_plant.periwinkle_plant"
+   ],
+   "collision_off_set_now": true
+  },
+  "grass_medium_01": {
+   "source": "/Users/foleyfamily/Tools/quarantine/2026-12-01-s15-polyhaven-plants/grass_medium_01/grass_medium_01_1k.gltf",
+   "files_checked": 5,
+   "imported_now": true,
+   "mesh": "/Game/House/Plants/grass_medium_01/grass_medium_01_1k/StaticMeshes/grass_medium_01_1k.grass_medium_01_1k",
+   "bounds_cm": [
+    [
+     -255.27944946289062,
+     -15.770849227905273,
+     -2.561310052871704
+    ],
+    [
+     305.2189025878906,
+     16.885032653808594,
+     31.696840286254883
+    ]
+   ],
+   "bounds_drift_cm": 0.039,
+   "opaque_materials": [
+    "/Game/House/Plants/grass_medium_01/grass_medium_01_1k/Materials/grass_medium_01.grass_medium_01"
+   ],
+   "collision_off_set_now": true
+  }
+ },
+ "pieces": [
+  {
+   "label": "Plants | Periwinkle, lot -8 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    8770.0,
+    230.0,
+    -270.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -8 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    8770.0,
+    85.0,
+    -270.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -8 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    8770.0,
+    -60.0,
+    -270.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -7 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    7617.0,
+    160.0,
+    -225.0
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot -7 this side",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    8083.5,
+    -2030.0,
+    -228.0
+   ],
+   "yaw": 0.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    6570.0,
+    230.0,
+    -178.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    6570.0,
+    85.0,
+    -178.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    6570.0,
+    -60.0,
+    -178.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -5 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    5417.0,
+    160.0,
+    -146.5
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    4370.0,
+    230.0,
+    -122.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    4370.0,
+    85.0,
+    -122.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    4370.0,
+    -60.0,
+    -122.7
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -3 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    3217.0,
+    160.0,
+    -102.0
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot -3 this side",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    3683.5,
+    -2030.0,
+    -105.0
+   ],
+   "yaw": 0.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2170.0,
+    230.0,
+    -72.2
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2170.0,
+    85.0,
+    -72.2
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2170.0,
+    -60.0,
+    -72.2
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -1 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    1017.0,
+    160.0,
+    -32.6
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -30.0,
+    230.0,
+    -21.3
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -30.0,
+    85.0,
+    -21.3
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -30.0,
+    -60.0,
+    -21.3
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 this side, row 4",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -30.0,
+    -205.0,
+    -21.3
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 this side, row 5",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -30.0,
+    -350.0,
+    -21.3
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 1 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -1183.0,
+    160.0,
+    -14.5
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot 1 this side",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    -716.5,
+    -2030.0,
+    -17.5
+   ],
+   "yaw": 0.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -2230.0,
+    230.0,
+    12.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -2230.0,
+    85.0,
+    12.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -2230.0,
+    -60.0,
+    12.8
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 3 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -3383.0,
+    160.0,
+    34.8
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -4430.0,
+    230.0,
+    58.6
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -4430.0,
+    85.0,
+    58.6
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -4430.0,
+    -60.0,
+    58.6
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 5 this side",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -5583.0,
+    160.0,
+    77.6
+   ],
+   "yaw": 90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot 5 this side",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    -5116.5,
+    -2030.0,
+    74.6
+   ],
+   "yaw": 0.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 this side, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -6630.0,
+    230.0,
+    103.5
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 this side, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -6630.0,
+    85.0,
+    103.5
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 this side, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -6630.0,
+    -60.0,
+    103.5
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -8 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    9597.0,
+    1740.0,
+    -270.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -8 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    9597.0,
+    1885.0,
+    -270.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -8 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    9597.0,
+    2030.0,
+    -270.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -7 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    8550.0,
+    1810.0,
+    -225.0
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    7397.0,
+    1740.0,
+    -178.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    7397.0,
+    1885.0,
+    -178.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -6 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    7397.0,
+    2030.0,
+    -178.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -5 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    6350.0,
+    1810.0,
+    -146.5
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot -5 across",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    5883.5,
+    4000.0,
+    -149.5
+   ],
+   "yaw": 180.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    5197.0,
+    1740.0,
+    -122.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    5197.0,
+    1885.0,
+    -122.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -4 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    5197.0,
+    2030.0,
+    -122.7
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -3 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    4150.0,
+    1810.0,
+    -102.0
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2997.0,
+    1740.0,
+    -72.2
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2997.0,
+    1885.0,
+    -72.2
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot -2 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    2997.0,
+    2030.0,
+    -72.2
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot -1 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    1950.0,
+    1810.0,
+    -32.6
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot -1 across",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    1483.5,
+    4000.0,
+    -35.6
+   ],
+   "yaw": 180.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    797.0,
+    1740.0,
+    -21.3
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    797.0,
+    1885.0,
+    -21.3
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 0 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    797.0,
+    2030.0,
+    -21.3
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 1 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -250.0,
+    1810.0,
+    -14.5
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -1403.0,
+    1740.0,
+    12.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -1403.0,
+    1885.0,
+    12.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 2 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -1403.0,
+    2030.0,
+    12.8
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 3 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -2450.0,
+    1810.0,
+    34.8
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Jacaranda, lot 3 across",
+   "model": "jacaranda_tree",
+   "location_cm": [
+    -2916.5,
+    4000.0,
+    31.8
+   ],
+   "yaw": 180.0,
+   "materials": {},
+   "scale": 0.3
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -3603.0,
+    1740.0,
+    58.6
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -3603.0,
+    1885.0,
+    58.6
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 4 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -3603.0,
+    2030.0,
+    58.6
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Shrub, lot 5 across",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4650.0,
+    1810.0,
+    77.6
+   ],
+   "yaw": -90.0,
+   "materials": {},
+   "scale": 0.35
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 across, row 1",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -5803.0,
+    1740.0,
+    103.5
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 across, row 2",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -5803.0,
+    1885.0,
+    103.5
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Periwinkle, lot 6 across, row 3",
+   "model": "periwinkle_plant",
+   "location_cm": [
+    -5803.0,
+    2030.0,
+    103.5
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 1",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -10548.5,
+    5970.7,
+    438.9
+   ],
+   "yaw": -164.95,
+   "materials": {},
+   "scale": 0.705
+  },
+  {
+   "label": "Plants | Grass at scrub 1",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -10511.1,
+    5694.6,
+    437.7
+   ],
+   "yaw": 135.168,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 2",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -11234.1,
+    -18673.2,
+    -3.8
+   ],
+   "yaw": -94.093,
+   "materials": {},
+   "scale": 0.782
+  },
+  {
+   "label": "Plants | Grass at scrub 2",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -11375.8,
+    -18751.3,
+    -4.7
+   ],
+   "yaw": -113.289,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 1",
+   "model": "island_tree_02",
+   "location_cm": [
+    17497.3,
+    -13268.4,
+    -1976.0
+   ],
+   "yaw": -80.801,
+   "materials": {},
+   "scale": 1.195
+  },
+  {
+   "label": "Plants | Grass at tree 1",
+   "model": "grass_medium_01",
+   "location_cm": [
+    17300.7,
+    -13462.1,
+    -1955.7
+   ],
+   "yaw": 115.926,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 3",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -14573.3,
+    9693.8,
+    671.0
+   ],
+   "yaw": 94.947,
+   "materials": {},
+   "scale": 0.965
+  },
+  {
+   "label": "Plants | Grass at scrub 3",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -14652.3,
+    9874.5,
+    687.6
+   ],
+   "yaw": -24.733,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 4",
+   "model": "searsia_lucida",
+   "location_cm": [
+    8870.8,
+    5888.5,
+    6.2
+   ],
+   "yaw": 68.738,
+   "materials": {},
+   "scale": 0.944
+  },
+  {
+   "label": "Plants | Grass at scrub 4",
+   "model": "grass_medium_01",
+   "location_cm": [
+    8848.8,
+    6053.3,
+    13.5
+   ],
+   "yaw": 149.359,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 5",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -6554.5,
+    -17376.0,
+    -145.2
+   ],
+   "yaw": 43.648,
+   "materials": {},
+   "scale": 0.737
+  },
+  {
+   "label": "Plants | Grass at scrub 5",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -6572.4,
+    -17144.6,
+    -127.2
+   ],
+   "yaw": -84.316,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 6",
+   "model": "searsia_lucida",
+   "location_cm": [
+    2484.3,
+    -11389.4,
+    -542.1
+   ],
+   "yaw": -42.761,
+   "materials": {},
+   "scale": 0.823
+  },
+  {
+   "label": "Plants | Grass at scrub 6",
+   "model": "grass_medium_01",
+   "location_cm": [
+    2318.3,
+    -11368.1,
+    -527.8
+   ],
+   "yaw": -100.829,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 2",
+   "model": "island_tree_02",
+   "location_cm": [
+    -15159.9,
+    8703.7,
+    637.1
+   ],
+   "yaw": 90.426,
+   "materials": {},
+   "scale": 1.45
+  },
+  {
+   "label": "Plants | Grass at tree 2",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -15247.1,
+    8956.7,
+    665.9
+   ],
+   "yaw": 54.264,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 3",
+   "model": "island_tree_02",
+   "location_cm": [
+    20539.6,
+    4285.6,
+    -1802.9
+   ],
+   "yaw": -149.292,
+   "materials": {},
+   "scale": 0.979
+  },
+  {
+   "label": "Plants | Grass at tree 3",
+   "model": "grass_medium_01",
+   "location_cm": [
+    20577.9,
+    4037.6,
+    -1831.5
+   ],
+   "yaw": 7.971,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 4",
+   "model": "island_tree_02",
+   "location_cm": [
+    3971.9,
+    -13135.7,
+    -665.7
+   ],
+   "yaw": -83.509,
+   "materials": {},
+   "scale": 1.309
+  },
+  {
+   "label": "Plants | Grass at tree 4",
+   "model": "grass_medium_01",
+   "location_cm": [
+    3763.7,
+    -13126.7,
+    -649.6
+   ],
+   "yaw": 3.714,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 7",
+   "model": "searsia_lucida",
+   "location_cm": [
+    7466.7,
+    -10904.5,
+    -726.0
+   ],
+   "yaw": -173.368,
+   "materials": {},
+   "scale": 0.668
+  },
+  {
+   "label": "Plants | Grass at scrub 7",
+   "model": "grass_medium_01",
+   "location_cm": [
+    7717.1,
+    -10755.5,
+    -719.2
+   ],
+   "yaw": 53.177,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 5",
+   "model": "island_tree_02",
+   "location_cm": [
+    17398.2,
+    10087.1,
+    -233.4
+   ],
+   "yaw": 45.824,
+   "materials": {},
+   "scale": 1.5
+  },
+  {
+   "label": "Plants | Grass at tree 5",
+   "model": "grass_medium_01",
+   "location_cm": [
+    17439.0,
+    9930.9,
+    -226.7
+   ],
+   "yaw": -39.071,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 6",
+   "model": "island_tree_02",
+   "location_cm": [
+    14499.3,
+    -5457.4,
+    -1764.7
+   ],
+   "yaw": 1.39,
+   "materials": {},
+   "scale": 0.99
+  },
+  {
+   "label": "Plants | Grass at tree 6",
+   "model": "grass_medium_01",
+   "location_cm": [
+    14335.6,
+    -5620.8,
+    -1737.6
+   ],
+   "yaw": -89.277,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 7",
+   "model": "island_tree_02",
+   "location_cm": [
+    1565.3,
+    7165.7,
+    128.0
+   ],
+   "yaw": 107.406,
+   "materials": {},
+   "scale": 1.121
+  },
+  {
+   "label": "Plants | Grass at tree 7",
+   "model": "grass_medium_01",
+   "location_cm": [
+    1415.6,
+    7397.3,
+    142.9
+   ],
+   "yaw": -55.386,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 8",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -9951.5,
+    19706.1,
+    841.6
+   ],
+   "yaw": 101.191,
+   "materials": {},
+   "scale": 0.905
+  },
+  {
+   "label": "Plants | Grass at scrub 8",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9760.5,
+    19667.6,
+    838.2
+   ],
+   "yaw": -95.508,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 9",
+   "model": "searsia_lucida",
+   "location_cm": [
+    559.1,
+    -17410.5,
+    -427.5
+   ],
+   "yaw": 42.32,
+   "materials": {},
+   "scale": 0.706
+  },
+  {
+   "label": "Plants | Grass at scrub 9",
+   "model": "grass_medium_01",
+   "location_cm": [
+    714.7,
+    -17361.1,
+    -429.5
+   ],
+   "yaw": 177.308,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 8",
+   "model": "island_tree_02",
+   "location_cm": [
+    15169.4,
+    2505.0,
+    -476.5
+   ],
+   "yaw": 162.384,
+   "materials": {},
+   "scale": 1.475
+  },
+  {
+   "label": "Plants | Grass at tree 8",
+   "model": "grass_medium_01",
+   "location_cm": [
+    15036.2,
+    2704.0,
+    -401.9
+   ],
+   "yaw": 63.596,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 9",
+   "model": "island_tree_02",
+   "location_cm": [
+    7229.8,
+    11884.0,
+    57.8
+   ],
+   "yaw": 13.545,
+   "materials": {},
+   "scale": 1.164
+  },
+  {
+   "label": "Plants | Grass at tree 9",
+   "model": "grass_medium_01",
+   "location_cm": [
+    7225.2,
+    11648.8,
+    68.1
+   ],
+   "yaw": 63.552,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 10",
+   "model": "island_tree_02",
+   "location_cm": [
+    -1369.0,
+    -5203.8,
+    -221.5
+   ],
+   "yaw": 38.519,
+   "materials": {},
+   "scale": 1.177
+  },
+  {
+   "label": "Plants | Grass at tree 10",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -1216.8,
+    -5126.5,
+    -212.9
+   ],
+   "yaw": -54.333,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 10",
+   "model": "searsia_lucida",
+   "location_cm": [
+    9007.1,
+    19889.1,
+    -797.3
+   ],
+   "yaw": -69.413,
+   "materials": {},
+   "scale": 0.692
+  },
+  {
+   "label": "Plants | Grass at scrub 10",
+   "model": "grass_medium_01",
+   "location_cm": [
+    8731.5,
+    19851.4,
+    -805.9
+   ],
+   "yaw": -141.703,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 11",
+   "model": "island_tree_02",
+   "location_cm": [
+    -2260.2,
+    -6381.7,
+    -231.2
+   ],
+   "yaw": 97.263,
+   "materials": {},
+   "scale": 1.241
+  },
+  {
+   "label": "Plants | Grass at tree 11",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -2217.6,
+    -6546.1,
+    -238.4
+   ],
+   "yaw": -11.668,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 12",
+   "model": "island_tree_02",
+   "location_cm": [
+    -14590.8,
+    623.3,
+    364.3
+   ],
+   "yaw": 103.943,
+   "materials": {},
+   "scale": 1.219
+  },
+  {
+   "label": "Plants | Grass at tree 12",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -14649.8,
+    765.0,
+    365.1
+   ],
+   "yaw": 159.285,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 13",
+   "model": "island_tree_02",
+   "location_cm": [
+    -19475.4,
+    -19823.4,
+    300.7
+   ],
+   "yaw": 100.758,
+   "materials": {},
+   "scale": 1.436
+  },
+  {
+   "label": "Plants | Grass at tree 13",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -19539.3,
+    -20044.6,
+    316.6
+   ],
+   "yaw": -95.171,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 11",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -12754.4,
+    990.5,
+    300.1
+   ],
+   "yaw": -91.273,
+   "materials": {},
+   "scale": 0.692
+  },
+  {
+   "label": "Plants | Grass at scrub 11",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -12987.3,
+    970.2,
+    309.6
+   ],
+   "yaw": 94.891,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 12",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4648.1,
+    6352.9,
+    474.5
+   ],
+   "yaw": 145.324,
+   "materials": {},
+   "scale": 0.912
+  },
+  {
+   "label": "Plants | Grass at scrub 12",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4465.1,
+    6213.9,
+    496.7
+   ],
+   "yaw": 73.654,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 14",
+   "model": "island_tree_02",
+   "location_cm": [
+    -1969.0,
+    8530.9,
+    432.6
+   ],
+   "yaw": -177.675,
+   "materials": {},
+   "scale": 1.274
+  },
+  {
+   "label": "Plants | Grass at tree 14",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -1937.2,
+    8243.5,
+    420.0
+   ],
+   "yaw": -3.683,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 15",
+   "model": "island_tree_02",
+   "location_cm": [
+    -5353.6,
+    14468.0,
+    461.4
+   ],
+   "yaw": -162.692,
+   "materials": {},
+   "scale": 1.306
+  },
+  {
+   "label": "Plants | Grass at tree 15",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -5170.8,
+    14258.3,
+    467.5
+   ],
+   "yaw": 48.918,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 13",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -14221.9,
+    1880.8,
+    369.0
+   ],
+   "yaw": -127.547,
+   "materials": {},
+   "scale": 0.816
+  },
+  {
+   "label": "Plants | Grass at scrub 13",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -14365.3,
+    2038.2,
+    395.5
+   ],
+   "yaw": -176.689,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 16",
+   "model": "island_tree_02",
+   "location_cm": [
+    66.7,
+    5609.5,
+    607.4
+   ],
+   "yaw": -101.108,
+   "materials": {},
+   "scale": 1.162
+  },
+  {
+   "label": "Plants | Grass at tree 16",
+   "model": "grass_medium_01",
+   "location_cm": [
+    356.1,
+    5615.5,
+    606.2
+   ],
+   "yaw": 14.987,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 17",
+   "model": "island_tree_02",
+   "location_cm": [
+    -15327.0,
+    14115.4,
+    808.0
+   ],
+   "yaw": -110.497,
+   "materials": {},
+   "scale": 1.358
+  },
+  {
+   "label": "Plants | Grass at tree 17",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -15407.5,
+    14401.1,
+    826.0
+   ],
+   "yaw": 178.68,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 14",
+   "model": "searsia_lucida",
+   "location_cm": [
+    6900.6,
+    8472.9,
+    258.8
+   ],
+   "yaw": 118.942,
+   "materials": {},
+   "scale": 0.615
+  },
+  {
+   "label": "Plants | Grass at scrub 14",
+   "model": "grass_medium_01",
+   "location_cm": [
+    7100.9,
+    8487.6,
+    249.5
+   ],
+   "yaw": -75.116,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 18",
+   "model": "island_tree_02",
+   "location_cm": [
+    14688.5,
+    3905.1,
+    -336.9
+   ],
+   "yaw": 63.89,
+   "materials": {},
+   "scale": 0.956
+  },
+  {
+   "label": "Plants | Grass at tree 18",
+   "model": "grass_medium_01",
+   "location_cm": [
+    14977.2,
+    3890.7,
+    -331.9
+   ],
+   "yaw": 53.432,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 19",
+   "model": "island_tree_02",
+   "location_cm": [
+    5721.9,
+    -11052.8,
+    -645.2
+   ],
+   "yaw": 104.078,
+   "materials": {},
+   "scale": 1.01
+  },
+  {
+   "label": "Plants | Grass at tree 19",
+   "model": "grass_medium_01",
+   "location_cm": [
+    5596.3,
+    -11217.2,
+    -635.5
+   ],
+   "yaw": 123.402,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 15",
+   "model": "searsia_lucida",
+   "location_cm": [
+    3880.0,
+    9189.5,
+    186.6
+   ],
+   "yaw": -116.03,
+   "materials": {},
+   "scale": 0.938
+  },
+  {
+   "label": "Plants | Grass at scrub 15",
+   "model": "grass_medium_01",
+   "location_cm": [
+    3721.8,
+    9332.5,
+    234.5
+   ],
+   "yaw": -177.801,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 16",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -9071.5,
+    -5281.5,
+    56.4
+   ],
+   "yaw": 124.658,
+   "materials": {},
+   "scale": 0.893
+  },
+  {
+   "label": "Plants | Grass at scrub 16",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -8870.7,
+    -5426.2,
+    45.4
+   ],
+   "yaw": 123.286,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 17",
+   "model": "searsia_lucida",
+   "location_cm": [
+    7822.5,
+    7813.6,
+    137.5
+   ],
+   "yaw": -161.227,
+   "materials": {},
+   "scale": 0.809
+  },
+  {
+   "label": "Plants | Grass at scrub 17",
+   "model": "grass_medium_01",
+   "location_cm": [
+    7848.9,
+    8040.8,
+    185.0
+   ],
+   "yaw": -133.886,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 18",
+   "model": "searsia_lucida",
+   "location_cm": [
+    4564.9,
+    7429.3,
+    96.1
+   ],
+   "yaw": 94.76,
+   "materials": {},
+   "scale": 0.729
+  },
+  {
+   "label": "Plants | Grass at scrub 18",
+   "model": "grass_medium_01",
+   "location_cm": [
+    4393.8,
+    7320.4,
+    93.4
+   ],
+   "yaw": 4.29,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 19",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -7552.4,
+    -17572.0,
+    -149.8
+   ],
+   "yaw": 45.504,
+   "materials": {},
+   "scale": 0.682
+  },
+  {
+   "label": "Plants | Grass at scrub 19",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -7711.0,
+    -17581.2,
+    -134.8
+   ],
+   "yaw": 32.247,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 20",
+   "model": "island_tree_02",
+   "location_cm": [
+    -4152.8,
+    -13020.6,
+    -343.5
+   ],
+   "yaw": -1.856,
+   "materials": {},
+   "scale": 1.107
+  },
+  {
+   "label": "Plants | Grass at tree 20",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4071.1,
+    -12834.8,
+    -328.5
+   ],
+   "yaw": -26.493,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 21",
+   "model": "island_tree_02",
+   "location_cm": [
+    16683.7,
+    8467.2,
+    -248.5
+   ],
+   "yaw": 59.34,
+   "materials": {},
+   "scale": 1.403
+  },
+  {
+   "label": "Plants | Grass at tree 21",
+   "model": "grass_medium_01",
+   "location_cm": [
+    16797.9,
+    8729.2,
+    -240.1
+   ],
+   "yaw": 128.71,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 22",
+   "model": "island_tree_02",
+   "location_cm": [
+    -8309.8,
+    17961.6,
+    701.8
+   ],
+   "yaw": -16.594,
+   "materials": {},
+   "scale": 1.003
+  },
+  {
+   "label": "Plants | Grass at tree 22",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -8098.6,
+    18108.5,
+    700.3
+   ],
+   "yaw": 134.511,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 23",
+   "model": "island_tree_02",
+   "location_cm": [
+    -13478.9,
+    12827.6,
+    743.8
+   ],
+   "yaw": -145.524,
+   "materials": {},
+   "scale": 0.97
+  },
+  {
+   "label": "Plants | Grass at tree 23",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -13637.4,
+    12696.1,
+    744.5
+   ],
+   "yaw": -13.73,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 24",
+   "model": "island_tree_02",
+   "location_cm": [
+    11336.8,
+    -7694.8,
+    -1603.1
+   ],
+   "yaw": -8.15,
+   "materials": {},
+   "scale": 1.466
+  },
+  {
+   "label": "Plants | Grass at tree 24",
+   "model": "grass_medium_01",
+   "location_cm": [
+    11535.8,
+    -7656.7,
+    -1627.7
+   ],
+   "yaw": 0.451,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 25",
+   "model": "island_tree_02",
+   "location_cm": [
+    -1731.9,
+    6057.8,
+    655.0
+   ],
+   "yaw": -11.452,
+   "materials": {},
+   "scale": 1.136
+  },
+  {
+   "label": "Plants | Grass at tree 25",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -1539.1,
+    6257.6,
+    664.3
+   ],
+   "yaw": -45.11,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 20",
+   "model": "searsia_lucida",
+   "location_cm": [
+    5417.4,
+    5554.6,
+    144.6
+   ],
+   "yaw": 112.188,
+   "materials": {},
+   "scale": 0.888
+  },
+  {
+   "label": "Plants | Grass at scrub 20",
+   "model": "grass_medium_01",
+   "location_cm": [
+    5549.1,
+    5684.3,
+    116.6
+   ],
+   "yaw": 165.907,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 21",
+   "model": "searsia_lucida",
+   "location_cm": [
+    1239.5,
+    -11444.7,
+    -515.7
+   ],
+   "yaw": -109.518,
+   "materials": {},
+   "scale": 0.682
+  },
+  {
+   "label": "Plants | Grass at scrub 21",
+   "model": "grass_medium_01",
+   "location_cm": [
+    1498.7,
+    -11339.4,
+    -506.8
+   ],
+   "yaw": -47.205,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 22",
+   "model": "searsia_lucida",
+   "location_cm": [
+    870.5,
+    6751.7,
+    255.9
+   ],
+   "yaw": -48.827,
+   "materials": {},
+   "scale": 0.906
+  },
+  {
+   "label": "Plants | Grass at scrub 22",
+   "model": "grass_medium_01",
+   "location_cm": [
+    998.2,
+    6629.6,
+    289.3
+   ],
+   "yaw": 45.459,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 23",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -2427.2,
+    17685.7,
+    471.2
+   ],
+   "yaw": -129.424,
+   "materials": {},
+   "scale": 0.872
+  },
+  {
+   "label": "Plants | Grass at scrub 23",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -2677.5,
+    17685.4,
+    484.3
+   ],
+   "yaw": 17.994,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 26",
+   "model": "island_tree_02",
+   "location_cm": [
+    -4801.2,
+    -21003.6,
+    -209.1
+   ],
+   "yaw": -159.806,
+   "materials": {},
+   "scale": 1.065
+  },
+  {
+   "label": "Plants | Grass at tree 26",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -5070.1,
+    -20884.5,
+    -199.0
+   ],
+   "yaw": -127.648,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 27",
+   "model": "island_tree_02",
+   "location_cm": [
+    1887.2,
+    -7175.3,
+    -420.4
+   ],
+   "yaw": 155.373,
+   "materials": {},
+   "scale": 1.017
+  },
+  {
+   "label": "Plants | Grass at tree 27",
+   "model": "grass_medium_01",
+   "location_cm": [
+    1754.7,
+    -7414.5,
+    -413.7
+   ],
+   "yaw": -91.262,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 24",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -9349.1,
+    4723.8,
+    343.9
+   ],
+   "yaw": 14.899,
+   "materials": {},
+   "scale": 0.836
+  },
+  {
+   "label": "Plants | Grass at scrub 24",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9539.3,
+    4492.6,
+    319.3
+   ],
+   "yaw": 104.244,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 25",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -9105.8,
+    -20859.7,
+    -72.0
+   ],
+   "yaw": 33.516,
+   "materials": {},
+   "scale": 0.652
+  },
+  {
+   "label": "Plants | Grass at scrub 25",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -8882.4,
+    -20670.1,
+    -102.1
+   ],
+   "yaw": 94.13,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 26",
+   "model": "searsia_lucida",
+   "location_cm": [
+    3041.0,
+    -13909.6,
+    -633.9
+   ],
+   "yaw": -26.971,
+   "materials": {},
+   "scale": 0.913
+  },
+  {
+   "label": "Plants | Grass at scrub 26",
+   "model": "grass_medium_01",
+   "location_cm": [
+    3112.9,
+    -13704.8,
+    -627.2
+   ],
+   "yaw": -128.813,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 27",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4828.7,
+    5130.5,
+    464.3
+   ],
+   "yaw": -70.364,
+   "materials": {},
+   "scale": 0.636
+  },
+  {
+   "label": "Plants | Grass at scrub 27",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4651.7,
+    5145.2,
+    484.5
+   ],
+   "yaw": -117.406,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 28",
+   "model": "island_tree_02",
+   "location_cm": [
+    1203.0,
+    -15864.4,
+    -506.1
+   ],
+   "yaw": -76.355,
+   "materials": {},
+   "scale": 1.493
+  },
+  {
+   "label": "Plants | Grass at tree 28",
+   "model": "grass_medium_01",
+   "location_cm": [
+    1332.6,
+    -15675.6,
+    -495.1
+   ],
+   "yaw": 139.306,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 28",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -17606.3,
+    18709.2,
+    1141.6
+   ],
+   "yaw": -56.92,
+   "materials": {},
+   "scale": 0.714
+  },
+  {
+   "label": "Plants | Grass at scrub 28",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -17485.6,
+    18920.6,
+    1149.7
+   ],
+   "yaw": -9.484,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 29",
+   "model": "island_tree_02",
+   "location_cm": [
+    -9792.2,
+    266.0,
+    203.2
+   ],
+   "yaw": -83.847,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Grass at tree 29",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9930.0,
+    529.6,
+    212.8
+   ],
+   "yaw": -131.074,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 29",
+   "model": "searsia_lucida",
+   "location_cm": [
+    2020.8,
+    10119.1,
+    214.6
+   ],
+   "yaw": 90.66,
+   "materials": {},
+   "scale": 0.954
+  },
+  {
+   "label": "Plants | Grass at scrub 29",
+   "model": "grass_medium_01",
+   "location_cm": [
+    2193.5,
+    10062.7,
+    222.3
+   ],
+   "yaw": 13.359,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 30",
+   "model": "searsia_lucida",
+   "location_cm": [
+    3679.2,
+    -15888.8,
+    -573.9
+   ],
+   "yaw": 113.575,
+   "materials": {},
+   "scale": 0.801
+  },
+  {
+   "label": "Plants | Grass at scrub 30",
+   "model": "grass_medium_01",
+   "location_cm": [
+    3751.5,
+    -16042.3,
+    -574.4
+   ],
+   "yaw": -30.603,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 31",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -1567.5,
+    15761.5,
+    413.0
+   ],
+   "yaw": -146.357,
+   "materials": {},
+   "scale": 0.836
+  },
+  {
+   "label": "Plants | Grass at scrub 31",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -1830.7,
+    15770.5,
+    406.2
+   ],
+   "yaw": 15.319,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 32",
+   "model": "searsia_lucida",
+   "location_cm": [
+    11233.8,
+    -6240.2,
+    -1618.7
+   ],
+   "yaw": 17.833,
+   "materials": {},
+   "scale": 0.667
+  },
+  {
+   "label": "Plants | Grass at scrub 32",
+   "model": "grass_medium_01",
+   "location_cm": [
+    11470.1,
+    -6256.9,
+    -1636.1
+   ],
+   "yaw": -47.653,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 30",
+   "model": "island_tree_02",
+   "location_cm": [
+    194.7,
+    -11298.4,
+    -445.0
+   ],
+   "yaw": 58.058,
+   "materials": {},
+   "scale": 1.424
+  },
+  {
+   "label": "Plants | Grass at tree 30",
+   "model": "grass_medium_01",
+   "location_cm": [
+    101.0,
+    -11514.3,
+    -439.1
+   ],
+   "yaw": -56.087,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 33",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -14012.1,
+    10198.3,
+    660.9
+   ],
+   "yaw": 118.357,
+   "materials": {},
+   "scale": 0.647
+  },
+  {
+   "label": "Plants | Grass at scrub 33",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -13829.8,
+    10094.9,
+    650.4
+   ],
+   "yaw": 162.485,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 31",
+   "model": "island_tree_02",
+   "location_cm": [
+    -10472.5,
+    -1139.6,
+    208.6
+   ],
+   "yaw": -118.171,
+   "materials": {},
+   "scale": 1.454
+  },
+  {
+   "label": "Plants | Grass at tree 31",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -10421.9,
+    -1413.6,
+    208.6
+   ],
+   "yaw": -141.827,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 32",
+   "model": "island_tree_02",
+   "location_cm": [
+    -3110.4,
+    9065.3,
+    404.3
+   ],
+   "yaw": 98.83,
+   "materials": {},
+   "scale": 1.132
+  },
+  {
+   "label": "Plants | Grass at tree 32",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -3266.5,
+    8959.8,
+    408.7
+   ],
+   "yaw": -153.504,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 34",
+   "model": "searsia_lucida",
+   "location_cm": [
+    18407.6,
+    -19628.4,
+    -1892.1
+   ],
+   "yaw": -59.53,
+   "materials": {},
+   "scale": 0.744
+  },
+  {
+   "label": "Plants | Grass at scrub 34",
+   "model": "grass_medium_01",
+   "location_cm": [
+    18515.2,
+    -19758.5,
+    -1900.9
+   ],
+   "yaw": 112.446,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 35",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -18777.6,
+    -16939.6,
+    339.2
+   ],
+   "yaw": -51.878,
+   "materials": {},
+   "scale": 0.863
+  },
+  {
+   "label": "Plants | Grass at scrub 35",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -18884.0,
+    -17075.1,
+    343.6
+   ],
+   "yaw": 149.758,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 33",
+   "model": "island_tree_02",
+   "location_cm": [
+    499.0,
+    14547.5,
+    349.1
+   ],
+   "yaw": -59.487,
+   "materials": {},
+   "scale": 1.195
+  },
+  {
+   "label": "Plants | Grass at tree 33",
+   "model": "grass_medium_01",
+   "location_cm": [
+    382.6,
+    14442.0,
+    351.0
+   ],
+   "yaw": -128.791,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 36",
+   "model": "searsia_lucida",
+   "location_cm": [
+    293.6,
+    -12153.2,
+    -457.1
+   ],
+   "yaw": 68.788,
+   "materials": {},
+   "scale": 0.627
+  },
+  {
+   "label": "Plants | Grass at scrub 36",
+   "model": "grass_medium_01",
+   "location_cm": [
+    31.6,
+    -12037.7,
+    -445.7
+   ],
+   "yaw": 87.597,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 34",
+   "model": "island_tree_02",
+   "location_cm": [
+    -4891.6,
+    9176.6,
+    425.9
+   ],
+   "yaw": -76.418,
+   "materials": {},
+   "scale": 0.949
+  },
+  {
+   "label": "Plants | Grass at tree 34",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4904.6,
+    9018.3,
+    428.9
+   ],
+   "yaw": 17.481,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 37",
+   "model": "searsia_lucida",
+   "location_cm": [
+    8502.6,
+    -7088.7,
+    -689.2
+   ],
+   "yaw": 147.208,
+   "materials": {},
+   "scale": 0.74
+  },
+  {
+   "label": "Plants | Grass at scrub 37",
+   "model": "grass_medium_01",
+   "location_cm": [
+    8623.9,
+    -6897.0,
+    -718.1
+   ],
+   "yaw": -49.431,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 38",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4892.9,
+    -11148.9,
+    -233.8
+   ],
+   "yaw": -174.066,
+   "materials": {},
+   "scale": 0.806
+  },
+  {
+   "label": "Plants | Grass at scrub 38",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4983.5,
+    -11290.6,
+    -221.9
+   ],
+   "yaw": -99.585,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 35",
+   "model": "island_tree_02",
+   "location_cm": [
+    -9390.5,
+    -12897.4,
+    -117.5
+   ],
+   "yaw": 18.871,
+   "materials": {},
+   "scale": 1.051
+  },
+  {
+   "label": "Plants | Grass at tree 35",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9108.4,
+    -12884.8,
+    -121.2
+   ],
+   "yaw": 41.464,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 36",
+   "model": "island_tree_02",
+   "location_cm": [
+    -9629.6,
+    10542.7,
+    534.5
+   ],
+   "yaw": -163.077,
+   "materials": {},
+   "scale": 1.444
+  },
+  {
+   "label": "Plants | Grass at tree 36",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9624.0,
+    10368.6,
+    536.0
+   ],
+   "yaw": 3.459,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 37",
+   "model": "island_tree_02",
+   "location_cm": [
+    -7739.7,
+    11963.4,
+    476.3
+   ],
+   "yaw": -10.741,
+   "materials": {},
+   "scale": 1.417
+  },
+  {
+   "label": "Plants | Grass at tree 37",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -7858.7,
+    12149.8,
+    490.5
+   ],
+   "yaw": 15.536,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 38",
+   "model": "island_tree_02",
+   "location_cm": [
+    20730.6,
+    -21179.4,
+    -1975.8
+   ],
+   "yaw": -125.821,
+   "materials": {},
+   "scale": 1.269
+  },
+  {
+   "label": "Plants | Grass at tree 38",
+   "model": "grass_medium_01",
+   "location_cm": [
+    20609.6,
+    -21279.8,
+    -1940.0
+   ],
+   "yaw": -140.002,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 39",
+   "model": "searsia_lucida",
+   "location_cm": [
+    3253.1,
+    13374.6,
+    215.8
+   ],
+   "yaw": 78.273,
+   "materials": {},
+   "scale": 0.781
+  },
+  {
+   "label": "Plants | Grass at scrub 39",
+   "model": "grass_medium_01",
+   "location_cm": [
+    3288.1,
+    13532.0,
+    217.7
+   ],
+   "yaw": -113.179,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 40",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -2906.8,
+    13715.3,
+    385.2
+   ],
+   "yaw": -125.446,
+   "materials": {},
+   "scale": 0.939
+  },
+  {
+   "label": "Plants | Grass at scrub 40",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -3021.7,
+    13513.0,
+    410.4
+   ],
+   "yaw": -112.765,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 39",
+   "model": "island_tree_02",
+   "location_cm": [
+    10311.6,
+    -5966.9,
+    -1388.2
+   ],
+   "yaw": -148.502,
+   "materials": {},
+   "scale": 1.398
+  },
+  {
+   "label": "Plants | Grass at tree 39",
+   "model": "grass_medium_01",
+   "location_cm": [
+    10504.6,
+    -5765.5,
+    -1424.0
+   ],
+   "yaw": -83.158,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 41",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -9265.3,
+    -3399.2,
+    53.9
+   ],
+   "yaw": 163.677,
+   "materials": {},
+   "scale": 0.992
+  },
+  {
+   "label": "Plants | Grass at scrub 41",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -9309.4,
+    -3601.1,
+    62.0
+   ],
+   "yaw": -138.512,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 42",
+   "model": "searsia_lucida",
+   "location_cm": [
+    1317.2,
+    5231.1,
+    523.7
+   ],
+   "yaw": 169.344,
+   "materials": {},
+   "scale": 0.731
+  },
+  {
+   "label": "Plants | Grass at scrub 42",
+   "model": "grass_medium_01",
+   "location_cm": [
+    1198.2,
+    5443.7,
+    543.4
+   ],
+   "yaw": -108.325,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 40",
+   "model": "island_tree_02",
+   "location_cm": [
+    -15795.8,
+    -2489.6,
+    304.8
+   ],
+   "yaw": -88.265,
+   "materials": {},
+   "scale": 1.152
+  },
+  {
+   "label": "Plants | Grass at tree 40",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -15919.5,
+    -2611.2,
+    337.7
+   ],
+   "yaw": 84.972,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 43",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4476.0,
+    7190.1,
+    280.5
+   ],
+   "yaw": 96.129,
+   "materials": {},
+   "scale": 0.914
+  },
+  {
+   "label": "Plants | Grass at scrub 43",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -4530.9,
+    7437.9,
+    278.1
+   ],
+   "yaw": 71.026,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 44",
+   "model": "searsia_lucida",
+   "location_cm": [
+    -4042.7,
+    13070.7,
+    451.5
+   ],
+   "yaw": 3.701,
+   "materials": {},
+   "scale": 0.851
+  },
+  {
+   "label": "Plants | Grass at scrub 44",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -3985.7,
+    12926.4,
+    451.6
+   ],
+   "yaw": 94.108,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 41",
+   "model": "island_tree_02",
+   "location_cm": [
+    -6058.7,
+    -4623.3,
+    -41.6
+   ],
+   "yaw": 61.264,
+   "materials": {},
+   "scale": 1.003
+  },
+  {
+   "label": "Plants | Grass at tree 41",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -6238.2,
+    -4736.6,
+    -31.9
+   ],
+   "yaw": -129.973,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 42",
+   "model": "island_tree_02",
+   "location_cm": [
+    -17302.0,
+    6492.3,
+    663.2
+   ],
+   "yaw": 148.279,
+   "materials": {},
+   "scale": 0.949
+  },
+  {
+   "label": "Plants | Grass at tree 42",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -17458.3,
+    6285.8,
+    672.9
+   ],
+   "yaw": -63.045,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Scrub 45",
+   "model": "searsia_lucida",
+   "location_cm": [
+    8837.5,
+    -17658.0,
+    -1311.2
+   ],
+   "yaw": 4.149,
+   "materials": {},
+   "scale": 0.787
+  },
+  {
+   "label": "Plants | Grass at scrub 45",
+   "model": "grass_medium_01",
+   "location_cm": [
+    8907.8,
+    -17386.9,
+    -1303.9
+   ],
+   "yaw": 103.581,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 43",
+   "model": "island_tree_02",
+   "location_cm": [
+    9668.4,
+    -17630.1,
+    -1588.7
+   ],
+   "yaw": -54.754,
+   "materials": {},
+   "scale": 0.983
+  },
+  {
+   "label": "Plants | Grass at tree 43",
+   "model": "grass_medium_01",
+   "location_cm": [
+    9652.6,
+    -17813.8,
+    -1571.0
+   ],
+   "yaw": 176.892,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 44",
+   "model": "island_tree_02",
+   "location_cm": [
+    -14199.6,
+    -19989.4,
+    90.9
+   ],
+   "yaw": -176.29,
+   "materials": {},
+   "scale": 0.944
+  },
+  {
+   "label": "Plants | Grass at tree 44",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -14469.9,
+    -20080.1,
+    114.9
+   ],
+   "yaw": 69.547,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 45",
+   "model": "island_tree_02",
+   "location_cm": [
+    -12651.7,
+    1795.7,
+    317.2
+   ],
+   "yaw": -169.228,
+   "materials": {},
+   "scale": 1.283
+  },
+  {
+   "label": "Plants | Grass at tree 45",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -12545.3,
+    1962.9,
+    356.8
+   ],
+   "yaw": -101.655,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 46",
+   "model": "island_tree_02",
+   "location_cm": [
+    -10811.8,
+    11867.0,
+    615.8
+   ],
+   "yaw": -51.171,
+   "materials": {},
+   "scale": 1.458
+  },
+  {
+   "label": "Plants | Grass at tree 46",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -10901.5,
+    11675.9,
+    621.7
+   ],
+   "yaw": -25.702,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 47",
+   "model": "island_tree_02",
+   "location_cm": [
+    -8698.4,
+    -10028.0,
+    -45.0
+   ],
+   "yaw": 23.565,
+   "materials": {},
+   "scale": 1.1
+  },
+  {
+   "label": "Plants | Grass at tree 47",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -8882.3,
+    -10136.7,
+    -17.9
+   ],
+   "yaw": -172.433,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 48",
+   "model": "island_tree_02",
+   "location_cm": [
+    13125.9,
+    10198.4,
+    -86.5
+   ],
+   "yaw": 25.592,
+   "materials": {},
+   "scale": 1.475
+  },
+  {
+   "label": "Plants | Grass at tree 48",
+   "model": "grass_medium_01",
+   "location_cm": [
+    12940.0,
+    10322.5,
+    -64.6
+   ],
+   "yaw": 144.171,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 49",
+   "model": "island_tree_02",
+   "location_cm": [
+    -11422.9,
+    10722.6,
+    601.5
+   ],
+   "yaw": 39.007,
+   "materials": {},
+   "scale": 0.99
+  },
+  {
+   "label": "Plants | Grass at tree 49",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -11392.2,
+    10927.1,
+    609.8
+   ],
+   "yaw": -170.831,
+   "materials": {}
+  },
+  {
+   "label": "Plants | Tree 50",
+   "model": "island_tree_02",
+   "location_cm": [
+    -2913.2,
+    18706.4,
+    508.3
+   ],
+   "yaw": -178.327,
+   "materials": {},
+   "scale": 1.497
+  },
+  {
+   "label": "Plants | Grass at tree 50",
+   "model": "grass_medium_01",
+   "location_cm": [
+    -2760.7,
+    18669.0,
+    507.2
+   ],
+   "yaw": -7.769,
+   "materials": {}
+  }
+ ],
+ "placed": 261,
+ "material_packages_saved": [],
+ "status": "passed"
+}

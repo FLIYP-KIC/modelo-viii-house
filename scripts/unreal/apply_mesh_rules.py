@@ -5,7 +5,8 @@ Run inside the Unreal Editor (Output Log, Cmd box):
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>]            apply (idempotent)
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/<Name> [<more folders>] --check    read only
     py "<repo>/scripts/unreal/apply_mesh_rules.py" --groups exports/house-v3.1/groups.json [--check]          every group's folder (S08)
-    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/Plants --no-collision [--check]     the S15 plants
+    py "<repo>/scripts/unreal/apply_mesh_rules.py" --content /Game/House/Plants --no-collision --preserve-area [--check]
+                                                                                                             the S15 plants
 
 Rules:
 - every static mesh under --content: exact-shape collision ("Use Complex Collision As Simple"), so walls and
@@ -23,7 +24,10 @@ Rules:
 - with --no-collision (S15 step 3 part 3, D047: the plants): every mesh in those folders gets no collision at all,
   "Use Simple Collision As Complex" with no simple shapes and the NoCollision profile, so the walker passes through
   foliage and no later rebuild builds collision from millions of leaf triangles (staging_place.py sets the same
-  before it places the plants: "collision": false). Nanite as above.
+  before it places the plants: "collision": false). Nanite as above;
+- with --preserve-area (the plants): Nanite keeps each mesh's area as it simplifies it with distance (shape
+  preservation "Preserve Area"), so a tree seen from far away keeps its leaves; without it Nanite thins the many small
+  separate leaves away and the trees read as bare branches (S15 step 3 part 3's first pictures).
 
 Run it again after every reimport: meshes a reimport adds arrive with the pipeline's defaults. Applying saves only
 the meshes it changes, and the levels those changes marked as unsaved (S08). Both modes write
@@ -91,18 +95,40 @@ def is_translucent(mesh):
     return False
 
 
-def state(mesh, no_collision):
+def state(mesh, no_collision, preserve_area=False):
     body = mesh.get_editor_property("body_setup")
     complexity = meshes_sub.get_collision_complexity(mesh)
     enabled = body.get_editor_property("default_instance").get_editor_property("collision_enabled")
     return {"collision_complexity": getattr(complexity, "name", str(complexity)),
             "default_collision": getattr(enabled, "name", str(enabled)),
             "nanite": bool(meshes_sub.get_nanite_settings(mesh).get_editor_property("enabled")),
-            "translucent": is_translucent(mesh), "no_collision_by_rule": mesh.get_name() in no_collision}
+            "translucent": is_translucent(mesh), "no_collision_by_rule": mesh.get_name() in no_collision,
+            # read only where asked (--preserve-area), so the house's own runs never depend on this property
+            "nanite_area_kept": area_kept(meshes_sub.get_nanite_settings(mesh)) if preserve_area else None}
 
 
-def breaks(row, collision_off=False):
+def shape_key(settings):
+    """The Nanite settings' property that keeps a simplified mesh's area: shape_preservation (an enum, newer engines)
+    or preserve_area (a flag)."""
+    for name in ("shape_preservation", "preserve_area"):
+        try:
+            settings.get_editor_property(name)
+            return name
+        except Exception:  # not a property of this engine's MeshNaniteSettings
+            continue
+    raise RuntimeError("this engine's Nanite settings have neither shape_preservation nor preserve_area")
+
+
+def area_kept(settings):
+    key = shape_key(settings)
+    value = settings.get_editor_property(key)
+    return value is True if key == "preserve_area" else getattr(value, "name", str(value)).endswith("PRESERVE_AREA")
+
+
+def breaks(row, collision_off=False, preserve_area=False):
     problems = []
+    if preserve_area and not row["nanite_area_kept"]:
+        problems.append("Nanite does not preserve area (--preserve-area)")
     if collision_off:
         if row["collision_complexity"] != "CTF_USE_SIMPLE_AS_COMPLEX" or row["default_collision"] != "NO_COLLISION":
             problems.append("collision not off (--no-collision)")
@@ -117,7 +143,7 @@ def breaks(row, collision_off=False):
     return problems
 
 
-def apply_rules(mesh, wants_no_collision, collision_off=False):
+def apply_rules(mesh, wants_no_collision, collision_off=False, preserve_area=False):
     """set_editor_property sends the editor's change notifications, which rebuild the body setup's physics data;
     the StaticMeshEditorSubsystem setter rebuilds the mesh after a Nanite change. Returns the rules applied. With
     collision_off (--no-collision) the trace flag becomes simple-as-complex before anything else, so a later rebuild
@@ -141,6 +167,13 @@ def apply_rules(mesh, wants_no_collision, collision_off=False):
         nanite.set_editor_property("enabled", wants_nanite)
         meshes_sub.set_nanite_settings(mesh, nanite, True)
         applied.append("nanite_on" if wants_nanite else "nanite_off")
+    if preserve_area:
+        nanite = meshes_sub.get_nanite_settings(mesh)
+        if not area_kept(nanite):
+            key = shape_key(nanite)
+            nanite.set_editor_property(key, True if key == "preserve_area" else unreal.NaniteShapePreservation.PRESERVE_AREA)
+            meshes_sub.set_nanite_settings(mesh, nanite, True)
+            applied.append("nanite_preserve_area")
     if applied:
         assets_lib.save_loaded_asset(mesh)
     return applied
@@ -153,6 +186,8 @@ def main():
     parser.add_argument("--check", action="store_true", help="report only; change nothing")
     parser.add_argument("--no-collision", action="store_true",
                         help="every mesh in these folders gets no collision at all (S15 plants)")
+    parser.add_argument("--preserve-area", action="store_true",
+                        help="Nanite keeps every mesh's area as it simplifies it (foliage: S15 plants)")
     args = parser.parse_args(sys.argv[1:])
     folders = list(args.content)
     if args.groups:
@@ -170,9 +205,9 @@ def main():
         for mesh in found:
             name = f"{content.rstrip('/')}/{mesh.get_name()}" if len(folders) > 1 else mesh.get_name()
             if not args.check:
-                applied[name] = apply_rules(mesh, mesh.get_name() in no_collision, args.no_collision)
-            meshes[name] = row = state(mesh, no_collision)
-            row["breaks"] = breaks(row, args.no_collision)
+                applied[name] = apply_rules(mesh, mesh.get_name() in no_collision, args.no_collision, args.preserve_area)
+            meshes[name] = row = state(mesh, no_collision, args.preserve_area)
+            row["breaks"] = breaks(row, args.no_collision, args.preserve_area)
         if not args.check:
             assets_lib.save_directory(content, only_if_is_dirty=True, recursive=True)  # also meshes left dirty by an interrupted run
     saved_levels = []
@@ -185,7 +220,7 @@ def main():
         saved_levels = sorted(p.get_name() for p in caused)
     mode = "check" if args.check else "apply"
     report = {"run_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "mode": mode,
-              "content": folders[0] if len(folders) == 1 else folders, "no_collision": args.no_collision,
+              "content": folders[0] if len(folders) == 1 else folders, "no_collision": args.no_collision, "preserve_area": args.preserve_area,
               "level": unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_path_name().split(".")[0],
               "applied": {k: v for k, v in applied.items() if v}, "levels_saved": saved_levels, "meshes": meshes,
               "meshes_breaking_a_rule": sorted(name for name, row in meshes.items() if row["breaks"])}

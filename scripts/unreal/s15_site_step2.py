@@ -14,7 +14,8 @@ leaves the project as it was when it fails, so the line can be run again after a
    (checked against their download record), draws their leaves opaque and places them in L_House_Plants;
 4. apply_mesh_rules.py --content /Game/House/Site: exact-shape collision ("complex as simple"), so in Play mode the
    ground and paving carry the walker and the ground's outline does not wall in the house, and Nanite on;
-5. apply_mesh_rules.py --content /Game/House/Plants --no-collision: the plants with no collision, Nanite on;
+5. apply_mesh_rules.py --content /Game/House/Plants --no-collision --preserve-area: the plants with no collision,
+   Nanite on and keeping their leaves' area with distance;
 6. lighting_place.py --look day: the sun for the house's new facing (lighting.json plan_y_bearing_deg 188);
 7. verify_house.py --allow Staging Lighting Render Site Plants: the house itself is unchanged;
 8. s11_views.py --spots s15 --first-warmup 30: eight pictures to work/s11-views-<UTC>/. They keep coming for a few
@@ -35,7 +36,7 @@ STEPS = [
     ("staging_place.py", ["--staging", "unreal/site/site.json"]),
     ("staging_place.py", ["--staging", "unreal/site/plants.json"]),
     ("apply_mesh_rules.py", ["--content", "/Game/House/Site"]),
-    ("apply_mesh_rules.py", ["--content", "/Game/House/Plants", "--no-collision"]),
+    ("apply_mesh_rules.py", ["--content", "/Game/House/Plants", "--no-collision", "--preserve-area"]),
     ("lighting_place.py", ["--look", "day"]),
     ("verify_house.py", ["--allow", "Staging", "Lighting", "Render", "Site", "Plants"]),
     ("s11_views.py", ["--spots", "s15", "--first-warmup", "30"]),

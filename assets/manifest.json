@@ -2093,6 +2093,26 @@
       "sha256": "441b9cd549e135b289b209fdfc678bac373e9179280b9cae7673a019f5d59e94"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-plants/first-run-bare-trees-zoom.jpg",
+      "bytes": 87162,
+      "sha256": "a06e47df23fb3f362cbd0e5d156cbbc101b975b6af8e7a6aa1e62ce4c73de826"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/mesh-rules-plants-first.json",
+      "bytes": 1342,
+      "sha256": "1782d629260360fd7fac8a9f8b5d34a6fbf746496dc72c1e3849f0c08105fe5e"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/s15-plants-first-sheet.jpg",
+      "bytes": 416473,
+      "sha256": "e836bfb4fa99a5fad92b57804aa8acb8c5b0ebc5df96cee036b686e599afc4de"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-plants/staging-place-plants.json",
+      "bytes": 53152,
+      "sha256": "a1f5f73cc75523f78f6f0fcd910e5d7c0a5532d7c2f80655ccf7580e48d1f5f6"
+    },
+    {
       "path": "evidence/unreal/2026-12-01-s15-street/lighting-twilight.json",
       "bytes": 237668,
       "sha256": "beb6de4285704b5691caf11578965d72f92ab1095d4355b6676c074e0d22af2c"
