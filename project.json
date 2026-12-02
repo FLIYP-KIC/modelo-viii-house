@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "Site and landscape (S15): step 2 in Unreal (scripts/unreal/s15_site_step2.py), the owner approves the pictures"
+  "next_milestone": "S16 furnishing and virtual staging, when the owner chooses; open from S15: LOOK-004 (dashed wires), LOOK-005 (dark plants)"
 }

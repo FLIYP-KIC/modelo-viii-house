@@ -2183,6 +2183,11 @@
       "sha256": "d9d0def841f277cbf4389a94bc9a6162d0fa8425c8e4b41c125ad9cfca753918"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-stills/hill-shadow-day-and-golden-hour.jpg",
+      "bytes": 149253,
+      "sha256": "b7e7a0ed5d528a2511ae9e54dbde537b5c59d31a36a7c033248ce259394facb0"
+    },
+    {
       "path": "evidence/unreal/2026-12-01-s15-stills/lighting-day.json",
       "bytes": 237963,
       "sha256": "3281b03a609ec6b50cda8d767516efd385b987b140fa1a256e17048c5312b62f"
@@ -2214,18 +2219,18 @@
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-day.jpg",
-      "bytes": 421580,
-      "sha256": "22b05955e3ea3cc39a3b9a4b1c00670cb63a9e85397087a468217f7a8db99ead"
+      "bytes": 424170,
+      "sha256": "fb38f6339b6a1f17c74f90fb81b0041cecc1609a31dbe30e00ff8acee7df0441"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-golden-hour.jpg",
-      "bytes": 395912,
-      "sha256": "4f13298871143c8d26881d934056f84d79a5d70ebdefc46441b04af75d4a4ae8"
+      "bytes": 398508,
+      "sha256": "606354b5eec3b3eb675deb9c3dace7050bf86adc35f27a104533eb11fc6f8f69"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-twilight.jpg",
-      "bytes": 279897,
-      "sha256": "cb658e6cbac88c4f39daa14433a4ac7d5c981faf32f57f3897865f5882a3569a"
+      "bytes": 282558,
+      "sha256": "4b3917a711a7d486dd63c137003075de79467ac80fcac1c7105ac2ba17a1f172"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-stills/street-front-day.jpg",
@@ -2241,6 +2246,16 @@
       "path": "evidence/unreal/2026-12-01-s15-stills/street-front-twilight.jpg",
       "bytes": 259755,
       "sha256": "0bb29522f4cfc7ed0c19d310ab3c8d6b01ac332a70ed8acd1153e5498ec49ab1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/twilight-road-under-the-light.jpg",
+      "bytes": 84217,
+      "sha256": "1a1c4c219b51ae7006f5c8dac0657031fa4b9cb1afc2b360de1bc53d2a1cb7fe"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/wires-dashed.jpg",
+      "bytes": 86510,
+      "sha256": "7944023a03cd651460aacfd8e0109d565c8f2640fb750cba993ceab55d207d1e"
     },
     {
       "path": "evidence/unreal/2026-12-01-s15-street/lighting-twilight.json",
@@ -3134,8 +3149,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 19066,
-      "sha256": "b5779ccd627c48643a533df04a282a8336f7e3abaf4ab5b051df2eca9825fed9"
+      "bytes": 19894,
+      "sha256": "f49bfa56a43a2030d4e7b33eb6464c803c6ae3747428ecd1776d9cb0467cf5a9"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -3159,8 +3174,8 @@
     },
     {
       "path": "unreal/site/plants.json",
-      "bytes": 37227,
-      "sha256": "49163d1be291029c439b3d428508a85aade33b48f24d169fe103a3e691e74bbc"
+      "bytes": 37223,
+      "sha256": "3e1e5fa0644d41aa33bdb1db42df439a711e9342ecb9bbcf3a608afae31814dc"
     },
     {
       "path": "unreal/site/site.json",

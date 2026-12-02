@@ -392,6 +392,21 @@
    "git_tree_had_changes": false,
    "note": "S15 step 2: the site (ground, paving and walls, far land and sea) and its four ambientCG textures approved (D045, D046)",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261202T161250Z.zip",
+   "created_utc": "2026-12-02T16:12:50+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 740292681,
+   "sha256": "b8417897f31d3b010ce838209d462fb2c029a0300a74b6cf221f835b3a69bcba",
+   "files": 1741,
+   "tree_sha256": "b22e0a4799693211ede59139d79f98ac939a694ebc155fe76075e145ebe3b36d",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 done: the site approved (D045-D048): ground, far land, 29 neighbours and the existing houses, street details and lights, 165 plants; left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 476eeec",
+   "milestone": true
   }
  ]
 }
