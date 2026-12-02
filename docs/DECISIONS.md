@@ -503,3 +503,13 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **Plants:** five Poly Haven CC0 models, each download asked for first: `jacaranda_tree` (shade tree in some neighbours' yards), `island_tree_02` (dry-forest trees on the empty land), `searsia_lucida` (scrub; shrubs along lot walls), `periwinkle_plant` (front beds), `grass_medium_01` (tufts on the empty land). Placed by script, the same every run, as instances. The owner's lot: periwinkle in the front beds, the lawn as approved, no tree. No palms for now.
   - **Order:** neighbours, then street details, then plants, the same eight views and the owner's approval after each; memory read after each part (the far plants thinned first above about 15 GB). Then step 4.
 - **Why:** the owner asked from the start for the house to sit in a neighbourhood with Puerto Rico's plants (S15 step 1); the defaults keep the editor within the Mac's 16 GB and mark everything not drawn as `proposed`.
+
+## D048 — the S15 site approved: neighbours, street details, plants and the stills (owner, 2026-12-01)
+
+- **Trigger:** S15 steps 3 and 4 ([step 3](sessions/2026-12-01-claude-s15-step3.md), [step 4](sessions/2026-12-01-claude-s15-step4.md)): the three parts of D047's list in Unreal, each with the eight S15 views, then the final stills, the review checklist, speed and memory.
+- **Answers:**
+  1. **The neighbours** ("Approve", after the privacy note on the OpenStreetMap outlines; the mapped outlines kept).
+  2. **The street details** ("Approve"; offered brighter street lights): the 5,000 lm heads kept, lit only at `twilight`.
+  3. **The plants:** the five Poly Haven downloads, each "Yes, download it"; with the editor at 16 GB against D047's 15 GB, "Fewer far plants now" (the scatter halved, 165 plants); then "Approve". After a restart the editor holds 9–12 GB with everything loaded.
+  4. **Step 4's list** ("Approve the list", no summer-afternoon look) and **the site** ("Approve the site", 2026-12-01) on the 24 stills in `day`, `golden-hour` and `twilight` and the checklist (passed with notes).
+- **Why:** plan S15's gate and D047's list. Everything on the site stays `proposed` and "from public maps, not surveyed": the lots' width, the street, the neighbours (copies of this house), the existing houses' outlines, the poles, lights and hydrant, the plants. Speed with the site: as before by day, 13–18 % slower outside at twilight.
