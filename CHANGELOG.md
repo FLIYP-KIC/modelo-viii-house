@@ -4,6 +4,7 @@
 
 - The site step is closed: the Unreal project is backed up (`ModelVIII-20261202T161250Z.zip`, 740 MB, verified) and the claim on its files released.
 - Corrections after the approval: the street lights do light the road at twilight (it was reported that they barely do); the captions of the two street views were swapped on the sheets (the final three are redrawn); the dark shape in the golden-hour aerial was checked against the terrain and is a hill's shadow.
+- The owner asked for both flaws below to be fixed before S16. Their causes are found: the leaves are cut-out pictures whose black background was drawn solid (not modelled leaves, as first reported), and the wires are thinner than a pixel from about 20 m ([session](docs/sessions/2026-12-02-claude-s15-look-fixes.md)).
 - Two flaws seen at full size and put on the backlog: the power lines look dashed (LOOK-004) and the plants look very dark (LOOK-005) ([session](docs/sessions/2026-12-01-claude-s15-step4.md)).
 
 ## 2026-12-01 — S15: the step 3 list (D047) and the neighbours

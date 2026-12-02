@@ -2603,6 +2603,11 @@
       "sha256": "9147534997e92a689768b55c3901b819f8d8226a520126ff50d19cb6035a26bf"
     },
     {
+      "path": "evidence/v3/s15-look-fixes/leaf-textures.jpg",
+      "bytes": 267671,
+      "sha256": "bb4e5e235e9da1642a36d757e357ea67b7b2a98140150456630684d9889b11ba"
+    },
+    {
       "path": "evidence/v3/s15-step2/blender-aerial.jpg",
       "bytes": 111458,
       "sha256": "87d191eb0dd0bca9ef2e812444eb6839b6faef03b950975259b7bb0cf905e522"
