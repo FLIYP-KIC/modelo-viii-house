@@ -2158,6 +2158,91 @@
       "sha256": "2c2ad71f7c8f2a9bb00b207291a90a13a85c4bd6ea6155b2cb4b15f40d486922"
     },
     {
+      "path": "evidence/unreal/2026-12-01-s15-stills/aerial-wide-day.jpg",
+      "bytes": 537798,
+      "sha256": "fbe67cfeccde3b9552d81ee0151200700af08108f24b1694b7de15d871421aa8"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/aerial-wide-golden-hour.jpg",
+      "bytes": 527332,
+      "sha256": "31329c0b6884e9fbd6e9ad04be72be473ae317254ae7d23d2ef6b59a28b03244"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/aerial-wide-twilight.jpg",
+      "bytes": 281001,
+      "sha256": "285e104da03c65cbc99d8d767a3cd53cda84fa4e49485d01ef64fe08c89a5b5b"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/fps-house-day.json",
+      "bytes": 1463,
+      "sha256": "50c1150c16dc249f85a1cbefb3600ca32c3dd7b5651d8b8e6cec290779714d44"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/fps-house-twilight.json",
+      "bytes": 1463,
+      "sha256": "d9d0def841f277cbf4389a94bc9a6162d0fa8425c8e4b41c125ad9cfca753918"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/lighting-day.json",
+      "bytes": 237963,
+      "sha256": "3281b03a609ec6b50cda8d767516efd385b987b140fa1a256e17048c5312b62f"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/lighting-golden-hour.json",
+      "bytes": 237741,
+      "sha256": "20e4bde75d499a4a3b3d550b1523d6077110f6eadea196a3e0c0d3d1443acc70"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/lighting-twilight.json",
+      "bytes": 237668,
+      "sha256": "1a9b6921f8fee5b1725640341cda3c456d143d7b6cc0aabca603e60ef6027711"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s11-views-day.json",
+      "bytes": 2068,
+      "sha256": "ce7dc71bb0e33a06578fec6da40c942a4b93d78b09d334caf6a05734b1d54a8d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s11-views-golden-hour.json",
+      "bytes": 2068,
+      "sha256": "cae383e1e7d4a97b951b2c7f43e24797fc11aa2a6507f40c49943d68b4490332"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s11-views-twilight.json",
+      "bytes": 2068,
+      "sha256": "f542dbed52a0fa47f88ff77d37117e1abb87581741d1f8f869e4fc6308de6d84"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-day.jpg",
+      "bytes": 421580,
+      "sha256": "22b05955e3ea3cc39a3b9a4b1c00670cb63a9e85397087a468217f7a8db99ead"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-golden-hour.jpg",
+      "bytes": 395912,
+      "sha256": "4f13298871143c8d26881d934056f84d79a5d70ebdefc46441b04af75d4a4ae8"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/s15-stills-twilight.jpg",
+      "bytes": 279897,
+      "sha256": "cb658e6cbac88c4f39daa14433a4ac7d5c981faf32f57f3897865f5882a3569a"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/street-front-day.jpg",
+      "bytes": 448901,
+      "sha256": "443195da0a7dd334693f73066ba7d88d40dee325e93ee3d160b814855ef2c950"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/street-front-golden-hour.jpg",
+      "bytes": 472325,
+      "sha256": "1c2824535be79cb27e6c7273d9088225fdadba15ef5c51e8a8816064f57f67fb"
+    },
+    {
+      "path": "evidence/unreal/2026-12-01-s15-stills/street-front-twilight.jpg",
+      "bytes": 259755,
+      "sha256": "0bb29522f4cfc7ed0c19d310ab3c8d6b01ac332a70ed8acd1153e5498ec49ab1"
+    },
+    {
       "path": "evidence/unreal/2026-12-01-s15-street/lighting-twilight.json",
       "bytes": 237668,
       "sha256": "beb6de4285704b5691caf11578965d72f92ab1095d4355b6676c074e0d22af2c"
