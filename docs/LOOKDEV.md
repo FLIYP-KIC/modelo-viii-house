@@ -97,6 +97,8 @@ build. Experiment by hand, then copy the value you like into the file.
 | `M_Arch_Metal` | bare metal and painted metal | adds `Metallic` |
 | `M_Arch_Ceramic` | sanitary ware, plates, fittings | as Opaque without tiles; glossy defaults come from the instance |
 | `M_Arch_Glass` | window and door glass, shower screens, still water | thin translucent, no refraction, lit per pixel; never on Nanite meshes. `apply_mesh_rules.py` finds those meshes by slot name, so a glass-master instance's Blender material must contain the word "glass" or "water" (and no other may); `test_lookdev_data.py` checks this |
+| `M_Plant_Foliage` (S15) | photographed leaves on cards: the plants | cut out by a transparency map (masked, two-sided), with light passing through the leaves; the photos on the model's own UVs, the colour divided by the map so the leaves' edges keep their brightness. A texture set with an `Alpha` file gives its instance all four maps. `staging_place.py` puts the instance on the plant's mesh (plants.json `materials`) |
+| `M_Site_Wire` (S15) | the overhead wires | real thickness up close; widened with distance so a wire stays about a pixel wide. It moves the vertices, so only on meshes drawn without Nanite (`apply_mesh_rules.py` `NO_NANITE`) |
 
 The plan named the last three masters `M_Metal`, `M_Wood` and `M_Ceramic`; they follow `exports/material-map.json`'s
 names instead. The map's `M_Arch_Water` family is an instance of the glass master (`MI_Water_Still`).
@@ -108,6 +110,16 @@ when it compiles; no Substrate nodes are needed. The graphs use stock nodes only
 ## Settings and sensible ranges
 
 Colours are **linear** RGB, as Unreal's colour picker shows them (sRGB 128 is linear 0.216).
+
+**Plants and wires (S15)**
+
+| Setting | Default | Range | Meaning |
+| --- | --- | --- | --- |
+| `Translucency` (foliage) | 0.6 | 0–1 | the light a leaf lets through, as a share of its own colour: 0 a card, 1 very thin |
+| `LeafTint` (foliage) | white | — | multiplies the leaf photo |
+| `MinPixels` (wire) | 1.2 | 0–4 | a wire never draws thinner than this; 0 keeps its real size |
+| `MaxWiden_cm` (wire) | 6 | 0–10 | the most a wire's radius may grow |
+| `WireRadius_cm` (wire) | 0.9 | 0.1–5 | the primaries' modelled radius (`site_street.WIRES`); leave it. One value for all five wires: from afar the telephone line (1.4) draws about 0.5 cm of radius thicker, the neutral (0.8) about 0.1 thinner |
 
 **Mapping**
 

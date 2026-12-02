@@ -344,8 +344,13 @@
     },
     {
       "path": "evidence/lookdev/2026-12-01-s15-plants-downloads.json",
-      "bytes": 23364,
-      "sha256": "a5afa80982360b33b0e845af403e3aaeb8e6e898034fd8623895f9defcb6e3e9"
+      "bytes": 23561,
+      "sha256": "58e8fcb79f21bf574597f76ff3765822d59b85141a9213a508801e8619e84b44"
+    },
+    {
+      "path": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json",
+      "bytes": 4235,
+      "sha256": "1a0f8835c9debc16c0f0c9521a4bc55caabfe9286e876534ea89b6b33dc5d135"
     },
     {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
@@ -2608,6 +2613,16 @@
       "sha256": "bb4e5e235e9da1642a36d757e357ea67b7b2a98140150456630684d9889b11ba"
     },
     {
+      "path": "evidence/v3/s15-look-fixes/scratch-plants-cut-out.jpg",
+      "bytes": 498948,
+      "sha256": "a7463d5bf0171e523b5668729afbd0fed54cb4d9dd60812d5e04e72ce2eb899c"
+    },
+    {
+      "path": "evidence/v3/s15-look-fixes/scratch-wires-real-size-and-widened.jpg",
+      "bytes": 87124,
+      "sha256": "b2e12764413fd3d29b8357596b5749ce86fca1ee16544ad362dfc02073e6b979"
+    },
+    {
       "path": "evidence/v3/s15-step2/blender-aerial.jpg",
       "bytes": 111458,
       "sha256": "87d191eb0dd0bca9ef2e812444eb6839b6faef03b950975259b7bb0cf905e522"
@@ -3044,8 +3059,8 @@
     },
     {
       "path": "exports/site/s15/site-build-record.json",
-      "bytes": 4702,
-      "sha256": "17094e18667824f996e9853484e3eacd5cf799e97e348d34c36dfe0f18a32b2a"
+      "bytes": 5163,
+      "sha256": "5086cd0b9e6e0a4158dff41d0ac5c9eac0f74dc6c88a7267969be5660c71f9a4"
     },
     {
       "path": "exports/site/s15/site_existing.glb",
@@ -3073,9 +3088,14 @@
       "sha256": "19e2ba410d7679a8cfc4520bb388543f4b3b5367eef80f5a62fd756d83919b1e"
     },
     {
-      "path": "exports/site/s15/site_street.glb",
-      "bytes": 244440,
-      "sha256": "4888c64e9aeac3306d9744632c1aa27f091e768091afb079df2265c9d58f5ee7"
+      "path": "exports/site/s15/site_poles.glb",
+      "bytes": 82944,
+      "sha256": "e1c7c58be12de57357bf3db87f19dcef250ab91f0c71d5269e24871c69c48710"
+    },
+    {
+      "path": "exports/site/s15/site_wires.glb",
+      "bytes": 161800,
+      "sha256": "f50ac0778419452c3d7ca305118af2d482440c0f86c36e892fe2945d5601dee4"
     },
     {
       "path": "exports/site/s15/site_works.glb",
@@ -3169,8 +3189,8 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 41329,
-      "sha256": "4b6bc34b2741141173f5866b09e18c2b0eb70b08badca9bd55827699e1fd556d"
+      "bytes": 47345,
+      "sha256": "1552a060f46c2e2f80178a55ba81c071cf365cec9b93e038a6b1c788eeb35754"
     },
     {
       "path": "unreal/lookdev/views.json",
@@ -3179,13 +3199,13 @@
     },
     {
       "path": "unreal/site/plants.json",
-      "bytes": 37223,
-      "sha256": "3e1e5fa0644d41aa33bdb1db42df439a711e9342ecb9bbcf3a608afae31814dc"
+      "bytes": 37341,
+      "sha256": "776d6a7166499a1da082a543508a8b410073fbf6ea686195a719fde1adb9065a"
     },
     {
       "path": "unreal/site/site.json",
-      "bytes": 20383,
-      "sha256": "90ab76a223da3d0a00f27edbce592920fb1258ce9f232960e92987c3fe36105d"
+      "bytes": 21234,
+      "sha256": "69fdd8a1774757120406abcd2286acb1e2b780748288811468d332b519994ec6"
     },
     {
       "path": "unreal/staging/staging.json",

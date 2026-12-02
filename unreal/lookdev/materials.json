@@ -102,9 +102,15 @@
    "files": {"BaseColor": "hessian_380_diff_2k.jpg", "Normal": "hessian_380_nor_dx_2k.png", "ARM": "hessian_380_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
    "covers_m": 0.274, "linear_mean": [0.434, 0.28, 0.147], "arm_roughness_mean": 0.589,
-   "why": "Poly Haven Hessian 380 (S11 staging, D028): the built rug's flat-woven jute"}
+   "why": "Poly Haven Hessian 380 (S11 staging, D028): the built rug's flat-woven jute"},
+  "jacaranda_tree": {"files": {"BaseColor": "textures/jacaranda_tree_leaves_diff_1k.jpg", "Normal": "textures/jacaranda_tree_leaves_nor_gl_1k.jpg", "ARM": "textures/jacaranda_tree_leaves_arm_1k.jpg", "Alpha": "jacaranda_tree_leaves_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "island_tree_02": {"files": {"BaseColor": "textures/island_tree_02_leaves_diff_1k.jpg", "Normal": "textures/island_tree_02_leaves_nor_gl_1k.jpg", "ARM": "textures/island_tree_02_leaves_arm_1k.jpg", "Alpha": "island_tree_02_leaves_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "searsia_lucida": {"files": {"BaseColor": "textures/searsia_lucida_diff_1k.jpg", "Normal": "textures/searsia_lucida_nor_gl_1k.jpg", "ARM": "textures/searsia_lucida_arm_1k.jpg", "Alpha": "searsia_lucida_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "periwinkle_plant": {"files": {"BaseColor": "textures/periwinkle_plant_diff_1k.jpg", "Normal": "textures/periwinkle_plant_nor_gl_1k.jpg", "ARM": "textures/periwinkle_plant_arm_1k.jpg", "Alpha": "periwinkle_plant_opacity_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "grass_medium_01": {"files": {"BaseColor": "textures/grass_medium_01_diff_1k.jpg", "Normal": "textures/grass_medium_01_nor_gl_1k.jpg", "ARM": "textures/grass_medium_01_arm_1k.jpg", "Alpha": "grass_medium_01_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"}
  },
  "default_texture_set": "painted_plaster_wall",
+ "default_foliage_set": "jacaranda_tree",
  "masters": {
   "M_Arch_Opaque": {"kind": "opaque", "tile_grid": true, "metallic": false, "grain": false,
                     "use": "plaster, concrete, stone, tile, roofing, ground"},
@@ -115,7 +121,9 @@
   "M_Arch_Ceramic": {"kind": "opaque", "tile_grid": false, "metallic": false, "grain": false,
                      "use": "glazed porcelain: sanitary ware, plates, fittings"},
   "M_Arch_Glass": {"kind": "glass",
-                   "use": "thin translucent, refraction-free architectural glass and still water; never on Nanite meshes"}
+                   "use": "thin translucent, refraction-free architectural glass and still water; never on Nanite meshes"},
+  "M_Plant_Foliage": {"kind": "foliage", "use": "photographed leaves on cards, cut out by a transparency map, light passing through (S15 plants)"},
+  "M_Site_Wire": {"kind": "wire", "use": "overhead wires: real thickness up close, kept about a pixel wide from afar; only on meshes without Nanite"}
  },
  "parameters": {
   "opaque": {
@@ -164,6 +172,19 @@
     "Specular": {"default": 0.5, "range": [0.3, 1.0], "group": "Glass"}
    },
    "vectors": {"Tint": {"default": [0.85, 0.92, 0.9], "group": "Glass"}}
+  },
+  "foliage": {
+   "scalars": {"Translucency": {"default": 0.6, "range": [0.0, 1.0], "group": "Leaves", "why": "the light a leaf lets through, as a share of its own colour"}},
+   "vectors": {"LeafTint": {"default": [1.0, 1.0, 1.0], "group": "Leaves", "why": "multiplies the leaf photo; 1 = as photographed"}}
+  },
+  "wire": {
+   "scalars": {
+    "Roughness": {"default": 0.55, "range": [0.02, 1.0], "group": "Wire"},
+    "WireRadius_cm": {"default": 0.9, "range": [0.1, 5.0], "group": "Wire", "why": "the modelled radius of the thin wires (site_street.WIRES)"},
+    "MinPixels": {"default": 1.2, "range": [0.0, 4.0], "group": "Wire", "why": "a wire never draws thinner than this many pixels; 0 = its real size"},
+    "MaxWiden_cm": {"default": 6.0, "range": [0.0, 10.0], "group": "Wire", "why": "the most its radius may grow, so far wires do not become ropes"}
+   },
+   "vectors": {"BaseColor": {"default": [0.035, 0.035, 0.035], "group": "Wire"}}
   }
  },
  "instances": [
@@ -330,8 +351,8 @@
   {"name": "MI_Site_Galvanized", "parent": "M_Arch_Metal", "status": "proposed", "base_colour": [0.5, 0.51, 0.52],
    "scalars": {"Metallic": 1.0, "Roughness": 0.55},
    "why": "S15 step 3 part 2 (D047), no Blender material: the street's steel (the poles' crossarms, insulator pins and brackets, the street lights' arms and heads): weathered hot-dip galvanising, a dull light grey metal"},
-  {"name": "MI_Site_Wire", "parent": "M_Arch_Opaque", "status": "proposed", "base_colour": [0.035, 0.035, 0.035],
-   "scalars": {"Roughness": 0.55, "MacroAmount": 0.0},
+  {"name": "MI_Site_Wire", "parent": "M_Site_Wire", "status": "proposed", "base_colour": [0.035, 0.035, 0.035],
+   "scalars": {"Roughness": 0.55},
    "why": "S15 step 3 part 2 (D047), no Blender material: the overhead wires (primaries, neutral, telephone and cable): seen against the sky they read dark, whether bare aluminium or black-jacketed"},
   {"name": "MI_Site_Hydrant", "parent": "M_Arch_Metal", "status": "proposed", "base_colour": [0.8, 0.56, 0.04],
    "scalars": {"Metallic": 0.0, "Roughness": 0.45},
@@ -341,7 +362,17 @@
    "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour (since 2026-11-30 its textured target colour) so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},
   {"name": "MI_Site_Sea", "parent": "M_Arch_Opaque", "status": "proposed",
    "base_colour": [0.02, 0.06, 0.08], "scalars": {"Roughness": 0.08, "MacroAmount": 0.0},
-   "why": "S15 (D046), no Blender material: the Caribbean about 8 km south of the lot, one flat plane at sea level; a dark blue-green with a sharp sky reflection, seen only from far away. A stand-in, not a water shader"}
+   "why": "S15 (D046), no Blender material: the Caribbean about 8 km south of the lot, one flat plane at sea level; a dark blue-green with a sharp sky reflection, seen only from far away. A stand-in, not a water shader"},
+  {"name": "MI_Plant_Jacaranda", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "jacaranda_tree",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of jacaranda_tree (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_IslandTree", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "island_tree_02",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of island_tree_02 (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Searsia", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "searsia_lucida",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of searsia_lucida (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Periwinkle", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "periwinkle_plant",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of periwinkle_plant (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Grass", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "grass_medium_01",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of grass_medium_01 (unreal/site/plants.json models materials)"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

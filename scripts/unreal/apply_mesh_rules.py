@@ -16,6 +16,8 @@ Rules:
   water (since S10: the look-dev glass instance goes on those slots as an actor override): Nanite off, because Nanite
   does not render translucent materials; every other mesh: Nanite on (UNREAL_PROJECT.md). Since S10 the rule works
   both ways, so a mesh wrongly switched off is switched back on;
+- the meshes named in NO_NANITE: Nanite off (S15 LOOK-004: the overhead wires, whose material moves their vertices to
+  keep them about a pixel wide; Nanite would simplify the thin tubes away first);
 - meshes named "... door leaf": collision off by default, because the model's doors are closed (D019,
   provisional). This is set on the mesh, not the actor: imported actors use their mesh's default collision
   (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03). The same door's
@@ -47,6 +49,7 @@ import unreal
 
 REPO = Path(__file__).resolve().parents[2]
 TRANSLUCENT_WORDS = re.compile(r"(?<![a-z])(glass|water)(?![a-z])")  # whole words: not "Roof_waterproofing" (S10)
+NO_NANITE = {"site_wires"}
 DOOR_LEAF = "door_leaf"
 HANDLE = "handle"
 meshes_sub = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
@@ -102,7 +105,8 @@ def state(mesh, no_collision, preserve_area=False):
     return {"collision_complexity": getattr(complexity, "name", str(complexity)),
             "default_collision": getattr(enabled, "name", str(enabled)),
             "nanite": bool(meshes_sub.get_nanite_settings(mesh).get_editor_property("enabled")),
-            "translucent": is_translucent(mesh), "no_collision_by_rule": mesh.get_name() in no_collision,
+            "translucent": is_translucent(mesh), "nanite_off_by_name": mesh.get_name() in NO_NANITE,
+            "no_collision_by_rule": mesh.get_name() in no_collision,
             # read only where asked (--preserve-area), so the house's own runs never depend on this property
             "nanite_area_kept": area_kept(meshes_sub.get_nanite_settings(mesh)) if preserve_area else None}
 
@@ -136,7 +140,9 @@ def breaks(row, collision_off=False, preserve_area=False):
         problems.append("collision not complex-as-simple")
     if row["translucent"] and row["nanite"]:
         problems.append("translucent with Nanite on")
-    if not row["translucent"] and not row["nanite"]:
+    if row["nanite_off_by_name"] and row["nanite"]:
+        problems.append("named in NO_NANITE with Nanite on")
+    if not row["translucent"] and not row["nanite_off_by_name"] and not row["nanite"]:
         problems.append("opaque with Nanite off")
     if row["no_collision_by_rule"] and row["default_collision"] != "NO_COLLISION":
         problems.append("door leaf or its handle with collision")
@@ -162,7 +168,7 @@ def apply_rules(mesh, wants_no_collision, collision_off=False, preserve_area=Fal
             body.set_editor_property("default_instance", instance)
             applied.append("no_collision")
     nanite = meshes_sub.get_nanite_settings(mesh)
-    wants_nanite = not is_translucent(mesh)
+    wants_nanite = not is_translucent(mesh) and mesh.get_name() not in NO_NANITE
     if nanite.get_editor_property("enabled") != wants_nanite:
         nanite.set_editor_property("enabled", wants_nanite)
         meshes_sub.set_nanite_settings(mesh, nanite, True)

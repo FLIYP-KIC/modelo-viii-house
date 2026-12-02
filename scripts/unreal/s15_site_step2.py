@@ -11,7 +11,8 @@ leaves the project as it was when it fails, so the line can be run again after a
 2. staging_place.py --staging unreal/site/site.json: imports the two site models (exports/site/s15, checked against
    their build record) and places them in the sub-level L_House_Site;
 3. staging_place.py --staging unreal/site/plants.json (S15 step 3 part 3, D047): imports the five Poly Haven plants
-   (checked against their download record), draws their leaves opaque and places them in L_House_Plants;
+   (checked against their download record), puts the cut-out leaf materials on them (LOOK-005) and places them in
+   L_House_Plants;
 4. apply_mesh_rules.py --content /Game/House/Site: exact-shape collision ("complex as simple"), so in Play mode the
    ground and paving carry the walker and the ground's outline does not wall in the house, and Nanite on;
 5. apply_mesh_rules.py --content /Game/House/Plants --no-collision --preserve-area: the plants with no collision,

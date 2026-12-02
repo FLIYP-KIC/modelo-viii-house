@@ -47,14 +47,18 @@
   "site_house_copy": {"source": "built"},
   "site_house_copy_mirrored": {"source": "built"},
   "site_existing": {"source": "built"},
-  "site_street": {"source": "built"}
+  "site_poles": {"source": "built"},
+  "site_wires": {"source": "built"}
  },
+ "retired_models": ["site_street"],
+ "retired_why": "LOOK-004 (2026-12-02): site_street became site_poles and site_wires. staging_place.py deletes a retired model's folder under `content` once nothing uses it.",
  "pieces": [
   {"name": "Ground", "model": "site_ground", "location_m": [0, 0, 0], "facing_deg": -90, "why": "the lidar ground around the lot, 440 x 440 m, graded under the new street and its lots; built in house coordinates, so it is placed at the origin unturned"},
   {"name": "Paving and walls", "model": "site_works", "location_m": [0, 0, 0], "facing_deg": -90, "why": "lot lawns, driveways, walks, sidewalks, planting strips, curbs, the street and the block walls; built in house coordinates"},
   {"name": "Far land and sea", "model": "site_far", "location_m": [0, 0, 0], "facing_deg": -90, "component": {"affect_distance_field_lighting": false}, "why": "D046: the land about 9.5 km out on every side, a flat skirt to 200 km and the sea, so no view reaches the end of the ground; built in house coordinates. Kept out of distance-field lighting: a 400 km mesh's distance field is far too coarse to shade the house with"},
   {"name": "Existing houses behind", "model": "site_existing", "location_m": [0, 0, 0], "facing_deg": -90, "why": "D047: the existing houses behind the lot as plain blocks on their OpenStreetMap footprints; built in house coordinates"},
-  {"name": "Street details", "model": "site_street", "location_m": [0, 0, 0], "facing_deg": -90, "why": "D047 part 2: the power poles, their wires, the street lights' heads and a fire hydrant (scripts/site_street.py); built in house coordinates"},
+  {"name": "Street details", "model": "site_poles", "location_m": [0, 0, 0], "facing_deg": -90, "why": "D047 part 2: the power poles, the street lights' heads and a fire hydrant (scripts/site_street.py); built in house coordinates"},
+  {"name": "Street wires", "model": "site_wires", "location_m": [0, 0, 0], "facing_deg": -90, "component": {"cast_shadow": false, "affect_distance_field_lighting": false, "affect_dynamic_indirect_lighting": false, "visible_in_ray_tracing": false}, "why": "D047 part 2, LOOK-004: the overhead wires on their own, because M_Site_Wire widens them with distance. No shadow and no part in the bounced light: a 1.8 cm wire 9 m up hides about a quarter of the sun's disc and the thicker telephone line less than half, so their real shadows are faint, and the moving vertices would redraw the street's shadows every frame"},
   {"name": "House copy, lot -8 this side", "model": "site_house_copy", "location_m": [88.0, 0.0, -2.494], "facing_deg": -90, "materials": {"Neighbour paint": "MI_Plaster_WarmWhite"}, "why": "D047: a copy of this house on a lot of the new street (scripts/site_neighbours.py)"},
   {"name": "House copy, lot -7 this side", "model": "site_house_copy_mirrored", "location_m": [77.0, 0.0, -2.027], "facing_deg": -90, "materials": {"Neighbour paint": "MI_Site_Paint_Sand"}, "why": "D047: a copy of this house on a lot of the new street (scripts/site_neighbours.py)"},
   {"name": "House copy, lot -6 this side", "model": "site_house_copy", "location_m": [66.0, 0.0, -1.574], "facing_deg": -90, "materials": {"Neighbour paint": "MI_Site_Paint_Grey"}, "why": "D047: a copy of this house on a lot of the new street (scripts/site_neighbours.py)"},

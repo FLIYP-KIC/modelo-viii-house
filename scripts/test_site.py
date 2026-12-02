@@ -33,7 +33,7 @@ GRADING = sd.Grading(SITE, TERRAIN)
 MODELS = sd.models(SITE, TERRAIN)
 HOUSE = (0.0, 7.67, 0.0, 15.978)  # the ground slab's footprint (group 01 export record), x0 x1 y0 y1
 COPIES = (sn.COPY, sn.MIRRORED)  # the house's own shape, built where the house stands and placed on other lots
-GROUND_LIKE = {name: mesh for name, mesh in MODELS.items() if name not in COPIES + (sst.STREET,)}  # StreetTests: tubes
+GROUND_LIKE = {name: mesh for name, mesh in MODELS.items() if name not in COPIES + (sst.POLES, sst.WIRES_MODEL)}  # StreetTests: tubes
 COPY_PIECES = [p for p in SITE["pieces"] if p["name"].startswith(sn.PIECE_PREFIX)]
 
 
@@ -565,7 +565,8 @@ def distance_to_segment(p, a, b):
 class StreetTests(unittest.TestCase):
     """S15 step 3 part 2 (D047): poles, wires, street lights and a hydrant (scripts/site_street.py)."""
     POLES = sst.poles(SITE, GRADING)
-    MESH = MODELS[sst.STREET]
+    MESH = MODELS[sst.POLES]
+    WIRES = MODELS[sst.WIRES_MODEL]
 
     def test_shapes_wind_outward(self):
         box = sst.Mesh()
@@ -672,20 +673,48 @@ class StreetTests(unittest.TestCase):
         views = json.loads((ROOT / "unreal/lookdev/views.json").read_text(encoding="utf-8"))
         cameras = [(s["id"], (s["location"][0] / 100, -s["location"][1] / 100, s["location"][2] / 100))
                    for s in views["spots"]["s15"]]
-        for x, y, z in self.MESH["vertices"]:
+        vertices = self.MESH["vertices"] + self.WIRES["vertices"]
+        for x, y, z in vertices:
             self.assertFalse(x0 < x < x1 and y0 < y < y1, f"inside the house at ({x:.2f}, {y:.2f})")
         for spot, camera in cameras:
-            gap = min(math.dist(camera, v) for v in self.MESH["vertices"])
+            gap = min(math.dist(camera, v) for v in vertices)
             self.assertGreater(gap, 1.0, f"the {spot} camera is {gap:.2f} m from the street's details")
 
-    def test_one_model_of_four_materials_placed_at_the_origin(self):
-        self.assertEqual({m for _, m in self.MESH["faces"]}, {sst.POLE, sst.METAL, sst.WIRE, sst.HYDRANT})
-        self.assertTrue(self.MESH["smooth"])
-        pieces = [p for p in SITE["pieces"] if p["model"] == sst.STREET]
-        self.assertEqual(len(pieces), 1)
-        n = len(self.MESH["vertices"])
-        self.assertTrue(all(0 <= i < n for f, _ in self.MESH["faces"] for i in f))
-        self.assertLess(n, 20000, "a light model")
+    def test_two_models_placed_at_the_origin(self):
+        for name, mesh, slots in ((sst.POLES, self.MESH, {sst.POLE, sst.METAL, sst.HYDRANT}),
+                                  (sst.WIRES_MODEL, self.WIRES, {sst.WIRE})):
+            with self.subTest(model=name):
+                self.assertEqual({m for _, m in mesh["faces"]}, slots)
+                self.assertTrue(mesh["smooth"])
+                pieces = [p for p in SITE["pieces"] if p["model"] == name]
+                self.assertEqual([(p["location_m"], p["facing_deg"]) for p in pieces], [([0, 0, 0], -90)])
+                n = len(mesh["vertices"])
+                self.assertTrue(all(0 <= i < n for f, _ in mesh["faces"] for i in f))
+                self.assertLess(n, 20000, "a light model")
+
+    def test_wires_are_a_model_of_their_own_that_widens_with_distance(self):
+        # LOOK-004: M_Site_Wire moves the vertices, so the model is drawn without Nanite, casts no shadow (the wires' real
+        # ones are faint) and holds nothing but the wires.
+        rules = (ROOT / "scripts/unreal/apply_mesh_rules.py").read_text(encoding="utf-8")
+        self.assertIn(f'NO_NANITE = {{"{sst.WIRES_MODEL}"}}', rules)
+        piece = next(p for p in SITE["pieces"] if p["model"] == sst.WIRES_MODEL)
+        self.assertIs(piece["component"]["cast_shadow"], False)
+        lookdev = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encoding="utf-8"))
+        row = next(r for r in lookdev["instances"] if r["name"] == SITE["built"]["materials"][sst.WIRE])
+        self.assertEqual(lookdev["masters"][row["parent"]]["kind"], "wire")
+        radius_cm = lookdev["parameters"]["wire"]["scalars"]["WireRadius_cm"]["default"]
+        self.assertAlmostEqual(radius_cm, sst.WIRE_RADIUS_M["primary top"] * 100)
+        # nothing but the wires' own rings and caps, counted
+        rests = [sst.wire_points(p) for p in self.POLES]
+        rings = sum(len(sst.wire_path([r[name] for r in rests], sag)) * sst.WIRE_SIDES for name, _, sag in sst.WIRES)
+        self.assertEqual(len(self.WIRES["vertices"]), rings + 2 * sst.WIRE_SIDES * len(sst.WIRES), "the rings and two caps each")
+
+    def test_retired_models_are_gone_from_the_build_and_the_list(self):
+        self.assertEqual(SITE["retired_models"], ["site_street"])
+        for name in SITE["retired_models"]:
+            self.assertNotIn(name, SITE["models"])
+            self.assertNotIn(name, MODELS)
+            self.assertFalse((ROOT / f"exports/site/s15/{name}.glb").exists(), name)
 
 
 def boxes_overlap(a, b, gap=0.0):
@@ -704,6 +733,7 @@ class PlantTests(unittest.TestCase):
     DATA = spl.load()
     PIECES = DATA["pieces"]
     LOTS = {(lot.index, lot.across): lot for lot in sd.lots(LAYOUT)}
+    LOOKDEV = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encoding="utf-8"))
 
     def lot_of(self, piece):
         parts = piece["name"].split("lot ")[1].split(",")[0].split()
@@ -718,7 +748,7 @@ class PlantTests(unittest.TestCase):
             self.assertIn(piece["model"], self.DATA["models"])
             self.assertTrue(0.1 <= piece["scale"] <= 2.0 and -180.0 <= piece["facing_deg"] <= 180.0, piece["name"])
 
-    def test_models_are_checked_downloads_drawn_opaque(self):
+    def test_models_are_checked_downloads_with_cut_out_leaves(self):
         record = json.loads((ROOT / self.DATA["polyhaven"]["s15-plants"]["evidence"]).read_text(encoding="utf-8"))
         self.assertTrue(record["all_md5_match"])
         checked = {r["file"] for r in record["files"] if r["md5_match"]}
@@ -729,7 +759,10 @@ class PlantTests(unittest.TestCase):
                 self.assertEqual((spec["source"], spec["batch"]), ("polyhaven", "s15-plants"))
                 self.assertIn(spec["file"], checked)
                 self.assertTrue(any(f.startswith(f"{model}/") and f.endswith(".bin") for f in checked))
-                self.assertTrue(spec["opaque_materials"] and set(spec["opaque_materials"]) <= materials[model])
+                self.assertTrue(spec["materials"] and set(spec["materials"]) <= materials[model])
+                for slot, name in spec["materials"].items():  # LOOK-005: each leaf slot takes this plant's own foliage instance
+                    row = next(r for r in self.LOOKDEV["instances"] if r["name"] == name)
+                    self.assertEqual((row["parent"], row["texture_set"]), ("M_Plant_Foliage", model), slot)
                 self.assertIs(spec["collision"], False, "the walker passes through foliage; no leaf collision is built")
                 self.assertIn(f"{self.DATA['content']}/{model}", sources)
 
@@ -752,11 +785,19 @@ class PlantTests(unittest.TestCase):
                 for got, want in zip(spec["local_extent_m"][0] + spec["local_extent_m"][1], sum(sp.gltf_to_local(low, high), ())):
                     self.assertAlmostEqual(got, want, delta=0.001)
                 blend = {m["name"] for m in gltf["materials"] if m.get("alphaMode") == "BLEND"}
-                self.assertEqual(blend, set(spec["opaque_materials"]), "every BLEND material, and only those")
-                for m in gltf["materials"]:  # a 3-channel JPEG colour: nothing to cut out, so opaque loses nothing
-                    if m["name"] in blend:
-                        image = gltf["images"][gltf["textures"][m["pbrMetallicRoughness"]["baseColorTexture"]["index"]]["source"]]
-                        self.assertTrue(image["uri"].endswith(".jpg"), image["uri"])
+                self.assertEqual(blend, set(spec["materials"]), "every BLEND material, and only those")
+                files = self.LOOKDEV["textures"][model]["files"]
+                for m in (m for m in gltf["materials"] if m["name"] in blend):
+                    # the instance's maps are the ones the model's own material uses, on UV 0 with no factor of its own;
+                    # its colour is a JPEG without transparency, which comes as a map of its own (Alpha)
+                    pbr = m["pbrMetallicRoughness"]
+                    self.assertNotIn("baseColorFactor", pbr)
+                    for role, texture in (("BaseColor", pbr["baseColorTexture"]), ("Normal", m["normalTexture"]),
+                                          ("ARM", pbr["metallicRoughnessTexture"])):
+                        self.assertEqual(texture.get("texCoord", 0), 0)
+                        self.assertNotIn("extensions", texture, "no shift or scale of its own (KHR_texture_transform)")
+                        self.assertEqual(gltf["images"][gltf["textures"][texture["index"]]["source"]]["uri"], files[role])
+                    self.assertTrue(files["BaseColor"].endswith(".jpg"))
 
     def test_the_houses_lot_has_periwinkle_beside_the_walk_and_nothing_else(self):
         own = [p for p in self.PIECES if p["name"].startswith(("Periwinkle, lot 0 this side", "Shrub, lot 0 this side",

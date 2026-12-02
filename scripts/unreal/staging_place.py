@@ -33,12 +33,14 @@ S15 step 3 (D047): a built piece may name its own instance for a slot ("material
 placed many times (the copies of the house on the street's other lots) takes a different paint on each; every slot it
 names must be one of the mesh's, and every instance must exist.
 S15 step 3 part 3 (D047), the plants (--staging unreal/site/plants.json, sub-level L_House_Plants): a piece may carry a
-uniform "scale" (read back like its place and turn), and a Poly Haven model may name imported materials to draw opaque
-("opaque_materials": glTF BLEND leaves whose texture has no alpha; each gets a blend-mode override, saved, and then no
-material of the model may still draw translucent) and may ask for no collision ("collision": false: its mesh is set to
-simple-as-complex with no simple shapes and the NoCollision profile, saved, so its actors are placed without physics
-built from millions of leaf triangles). Both run before any piece is placed, on every run. verify_house.py then needs
---allow "Plants" too.
+uniform "scale" (read back like its place and turn), and a Poly Haven model may name a look-dev instance for a slot of
+its mesh ("materials": {slot: instance}, LOOK-005: the leaves, cut out by their transparency map, where the imported
+material drew them solid; set on the mesh itself, read back and saved, and then no slot may draw translucent) and may
+ask for no collision ("collision": false: its mesh is set to simple-as-complex with no simple shapes and the
+NoCollision profile, saved, so its actors are placed without physics built from millions of leaf triangles). Both run
+before any piece is placed, on every run. verify_house.py then needs --allow "Plants" too.
+"retired_models" (LOOK-004): models this list used to have; once the new pieces are placed and saved, each one's folder
+under <content> is deleted if nothing outside it uses it (left, with a warning, otherwise: run the script again).
 Writes work/staging-place-<mode>-<UTC>.json.
 """
 
@@ -330,16 +332,6 @@ def component_settings(piece, component):
 TRANSLUCENT_MODES = ("BLEND_TRANSLUCENT", "BLEND_ADDITIVE", "BLEND_MODULATE", "BLEND_ALPHA_COMPOSITE", "BLEND_ALPHA_HOLDOUT")
 
 
-def model_materials(data, model):
-    """{name: [material or instance assets]} in a model's own content folder."""
-    folder, found = f"{data['content']}/{model}", {}
-    for path in assets_lib.list_assets(folder, recursive=True, include_folder=False):
-        if str(assets_lib.find_asset_data(path).asset_class_path.asset_name) in ("MaterialInstanceConstant", "Material"):
-            asset = assets_lib.load_asset(path)
-            found.setdefault(asset.get_name(), []).append(asset)
-    return found
-
-
 def drawn_blend(material):
     """The blend mode the material draws with now (UMaterialInterface.GetBlendMode, which a material instance takes
     from its applied overrides), as a name; None where this engine does not expose it to Python."""
@@ -347,45 +339,36 @@ def drawn_blend(material):
     return getattr(getter(), "name", str(getter())) if getter else None
 
 
-def opaque_materials(data, model, spec):
-    """The imported materials a model names under "opaque_materials" (S15 plants), set to draw opaque by a blend-mode
-    override (an instance) or its blend mode (a material) and saved; then no material of the model may draw
-    translucent. [their paths]. Each name must be one material of the model's own folder."""
-    names = spec.get("opaque_materials", [])
-    if not names:
-        return []
-    found = model_materials(data, model)
-    missing = sorted(n for n in names if len(found.get(n, [])) != 1)
+def mesh_materials(model, spec, mesh, instances):
+    """A Poly Haven model's "materials" ({slot: look-dev instance}, S15 plants): set on the mesh, so every actor of it
+    takes them, read back and saved; then no slot of the mesh may draw translucent. {slot: instance name}."""
+    wanted = spec.get("materials", {})
+    if not wanted:
+        return {}
+    slots = [str(s.get_editor_property("material_slot_name")) for s in mesh.get_editor_property("static_materials")]
+    missing = sorted(w for w in wanted if key(w) not in {key(s) for s in slots})
     if missing:
-        raise RuntimeError(f"{model}: opaque_materials {missing} are not one material each in "
-                           f"{data['content']}/{model}; nothing was placed")
-    done = []
-    for name in names:
-        material = found[name][0]
-        if isinstance(material, unreal.MaterialInstanceConstant):
-            overrides = material.get_editor_property("base_property_overrides")
-            changed = not (overrides.get_editor_property("override_blend_mode")
-                           and overrides.get_editor_property("blend_mode") == unreal.BlendMode.BLEND_OPAQUE)
-            if changed:  # the struct comes back as a copy: change it, then set it back
-                overrides.set_editor_property("override_blend_mode", True)
-                overrides.set_editor_property("blend_mode", unreal.BlendMode.BLEND_OPAQUE)
-                material.set_editor_property("base_property_overrides", overrides)
-                unreal.MaterialEditingLibrary.update_material_instance(material)
-        else:
-            changed = material.get_editor_property("blend_mode") != unreal.BlendMode.BLEND_OPAQUE
-            if changed:
-                material.set_editor_property("blend_mode", unreal.BlendMode.BLEND_OPAQUE)
-                unreal.MaterialEditingLibrary.recompile_material(material)
-        if changed:
-            common.save_packages([material.get_outermost()])
-        done.append(material.get_path_name())
-    still = sorted(f"{name} ({mode})" for name, assets in found.items() for a in assets
-                   for mode in [drawn_blend(a)] if mode in TRANSLUCENT_MODES)
+        raise RuntimeError(f"{model}: its mesh has no slot {missing} (it has {slots}); nothing was placed")
+    by_key, changed, done = {key(w): instances[name] for w, name in wanted.items()}, False, {}
+    for index, slot in enumerate(slots):
+        instance = by_key.get(key(slot))
+        if instance is None:
+            continue
+        if mesh.get_material(index) != instance:
+            mesh.set_material(index, instance)
+            changed = True
+        if mesh.get_material(index) != instance:
+            raise RuntimeError(f"{model}: slot '{slot}' did not take {instance.get_name()}; nothing was placed")
+        done[slot] = instance.get_name()
+    if changed and not assets_lib.save_loaded_asset(mesh, False):
+        raise RuntimeError(f"could not save {mesh.get_path_name()}")
+    drawn = {slot: drawn_blend(mesh.get_material(index)) for index, slot in enumerate(slots)}
+    still = sorted(f"{slot} ({mode})" for slot, mode in drawn.items() if mode in TRANSLUCENT_MODES)
     if still:
-        raise RuntimeError(f"{model}: still drawn translucent after the overrides: {still}; nothing was placed")
-    if any(drawn_blend(found[name][0]) is None for name in names):
+        raise RuntimeError(f"{model}: slots still drawn translucent: {still}; nothing was placed")
+    if None in drawn.values():
         unreal.log_warning(f"staging_place: {model}: this engine does not report a material's drawn blend mode to "
-                           "Python; the overrides were set and saved but not read back from the drawn material")
+                           "Python; the slots were set and saved but their blend mode was not read back")
     return done
 
 
@@ -415,6 +398,35 @@ def collision_off(model, spec, mesh):
     return changed
 
 
+def check_lists(data):
+    """What must hold before anything changes: only a Poly Haven model names materials for its mesh's slots (a built
+    one takes them by piece), and a retired model is a plain name that the list no longer has."""
+    wrong = sorted(m for m, spec in data["models"].items() if spec.get("materials") and spec["source"] != "polyhaven")
+    if wrong:
+        raise RuntimeError(f"{wrong}: only a Poly Haven model's slots take instances in \"models\"; nothing was changed")
+    wrong = sorted(m for m in data.get("retired_models", []) if m in data["models"] or not re.fullmatch(r"[a-z0-9_]+", m))
+    if wrong:
+        raise RuntimeError(f"retired_models {wrong} are still models of this list, or no model's name; nothing was changed")
+
+
+def delete_retired(data):
+    """Delete the folders of the list's retired models that nothing outside them uses any more: {model: what was done}."""
+    done = {}
+    for model in data.get("retired_models", []):
+        folder = f"{data['content']}/{model}"
+        if not assets_lib.does_directory_exist(folder):
+            continue
+        assets = assets_lib.list_assets(folder, recursive=True, include_folder=False)
+        users = sorted({str(user) for path in assets for user in assets_lib.find_package_referencers_for_asset(path, False)
+                        if not str(user).startswith(f"{folder}/")})
+        if users:
+            unreal.log_warning(f"staging_place: the retired {folder} is still used by {users}: left as it is, run this again")
+            done[model] = f"left: used by {users}"
+        else:
+            done[model] = f"deleted ({len(assets)} assets)" if assets_lib.delete_directory(folder) else "could not be deleted"
+    return done
+
+
 def save_levels(world, level, persistent):
     common.save_packages([level.get_outermost()])
     if persistent in {p.get_name() for p in unreal.EditorLoadingAndSavingUtils.get_dirty_map_packages()}:
@@ -424,11 +436,12 @@ def save_levels(world, level, persistent):
 
 
 def built_instances(data):
-    """(({slot: look-dev instance}, {instance name: instance} for the pieces' own "materials"), the instances' folder)."""
+    """(({slot: look-dev instance}, {instance name: instance} for the pieces' and models' own "materials"), the
+    instances' and the masters' folders)."""
     lookdev = json.loads(common.repo_path("unreal/lookdev/materials.json", ".json", "unreal").read_text(encoding="utf-8"))
     folder = lookdev["folders"]["instances"]
     names = set(data.get("built", {}).get("materials", {}).values())
-    names.update(n for piece in data["pieces"] for n in piece.get("materials", {}).values())
+    names.update(n for row in [*data["pieces"], *data["models"].values()] for n in row.get("materials", {}).values())
     loaded = {}
     for name in sorted(names):
         path = f"{folder}/{name}.{name}"
@@ -436,12 +449,13 @@ def built_instances(data):
             raise RuntimeError(f"{path} does not exist; run lookdev_build.py first. Nothing was changed")
         loaded[name] = assets_lib.load_asset(path)
     by_slot = {slot: loaded[name] for slot, name in data.get("built", {}).get("materials", {}).items()}
-    return (by_slot, loaded), folder
+    return (by_slot, loaded), (folder, lookdev["folders"]["masters"])
 
 
 def run_place(data, world, persistent, report):
+    check_lists(data)
     plans = {model: plan_model(data, model, spec) for model, spec in data["models"].items()}  # nothing changes yet
-    built, instances_folder = built_instances(data)
+    built, material_folders = built_instances(data)
     pipelines = staging_pipelines(data) if any(p["state"] == "import" for p in plans.values()) else None
     meshes, models = {}, {}
     for model, item in plans.items():
@@ -452,9 +466,9 @@ def run_place(data, world, persistent, report):
         meshes[model] = mesh
         models[model] = {"source": str(item["source"]), "files_checked": item["files_checked"],
                          "imported_now": item["state"] == "import", "mesh": mesh.get_path_name(), **checked}
-        opaque = opaque_materials(data, model, data["models"][model])
-        if opaque:
-            models[model]["opaque_materials"] = opaque
+        slots = mesh_materials(model, data["models"][model], mesh, built[1])
+        if slots:
+            models[model]["materials"] = slots
         if not data["models"][model].get("collision", True):
             models[model]["collision_off_set_now"] = collision_off(model, data["models"][model], mesh)
     old, _ = placed_actors(data)
@@ -476,12 +490,14 @@ def run_place(data, world, persistent, report):
         actors_sub.destroy_actor(actor)
     save_levels(world, level, persistent)
     # An instance's first use on a Nanite mesh switches on its Nanite usage flag and marks it unsaved (S10, and the
-    # two staging fabrics in S11 step 4); save those instances, and only those, as lookdev_assign.py does.
-    dirty = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages() if p.get_name().startswith(f"{instances_folder}/")]
+    # two staging fabrics in S11 step 4), or its master (the wires' model arrives with Nanite on and loses it in
+    # apply_mesh_rules.py); save those instances and masters, and only those, as lookdev_assign.py does.
+    dirty = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages()
+             if p.get_name().startswith(tuple(f"{f}/" for f in material_folders))]
     if dirty:
         common.save_packages(dirty)
     report.update({"removed": len(old), "sublevel_created": created, "models": models, "pieces": pieces, "placed": len(pieces),
-                   "material_packages_saved": sorted(p.get_name() for p in dirty)})
+                   "material_packages_saved": sorted(p.get_name() for p in dirty), "retired": delete_retired(data)})
 
 
 def main():

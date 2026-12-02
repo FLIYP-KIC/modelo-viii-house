@@ -1,7 +1,7 @@
 {
  "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
  "blender": "5.2.3 LTS",
- "site_sha256": "90ab76a223da3d0a00f27edbce592920fb1258ce9f232960e92987c3fe36105d",
+ "site_sha256": "69fdd8a1774757120406abcd2286acb1e2b780748288811468d332b519994ec6",
  "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
  "pieces": [
   {
@@ -173,10 +173,10 @@
    "geometry_sha256": "d55657d6726aef7ca10646ccf2aa49972e9d4cadcdae22733c2e79a6bf96a1fe"
   },
   {
-   "piece": "site_street",
-   "file": "exports/site/s15/site_street.glb",
-   "bytes": 244440,
-   "sha256": "4888c64e9aeac3306d9744632c1aa27f091e768091afb079df2265c9d58f5ee7",
+   "piece": "site_poles",
+   "file": "exports/site/s15/site_poles.glb",
+   "bytes": 82944,
+   "sha256": "e1c7c58be12de57357bf3db87f19dcef250ab91f0c71d5269e24871c69c48710",
    "bounds_m": [
     [
      -66.8268,
@@ -186,18 +186,41 @@
     [
      96.4968,
      -5.1,
-     12.0893
+     12.0803
     ]
    ],
-   "vertices": 4394,
-   "faces": 3007,
+   "vertices": 1904,
+   "faces": 597,
    "materials": [
     "Street hydrant",
     "Street metal",
-    "Street pole",
+    "Street pole"
+   ],
+   "geometry_sha256": "5846288e9439e511105e9d42259bb21df97ae3c5c96edb096a282c40cc72b848"
+  },
+  {
+   "piece": "site_wires",
+   "file": "exports/site/s15/site_wires.glb",
+   "bytes": 161800,
+   "sha256": "f50ac0778419452c3d7ca305118af2d482440c0f86c36e892fe2945d5601dee4",
+   "bounds_m": [
+    [
+     -66.6665,
+     -15.5078,
+     3.2253
+    ],
+    [
+     96.3357,
+     -13.3922,
+     12.0893
+    ]
+   ],
+   "vertices": 2490,
+   "faces": 2410,
+   "materials": [
     "Street wire"
    ],
-   "geometry_sha256": "49b1ca45ccd4f70af1307b20ec4fc606a24ada8861691c4f0700241377743def"
+   "geometry_sha256": "423ef35dce01ca81d914bd68b1fd6185e0039afaf4ab18c08c05a9226a096101"
   }
  ],
  "status": "built",

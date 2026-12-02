@@ -12,7 +12,9 @@ and so by scripts/site_build.py and scripts/test_site.py, in house metres (site_
   `light_fixtures()` and scripts/unreal/lighting_place.py places as it places the house's own fixtures;
 - one fire hydrant in a planting strip on a lot line (`hydrant`), its pumper nozzle toward the street.
 
-All of it is one model, `site_street`, built in place (placed at the origin, unturned). Tubes (poles, arms, wires,
+Two models, both built in place (placed at the origin, unturned): `site_poles` (poles, steel, lights' heads, hydrant)
+and `site_wires` (the wires alone, LOOK-004: their material widens them with distance, so they are drawn without Nanite
+and cast no shadow; until 2026-12-02 both were one model, `site_street`). Tubes (poles, arms, wires,
 the hydrant's barrel) share their ring vertices, so they shade smooth; boxes and caps have their own vertices and shade
 flat. Faces wind counter-clockwise seen from outside.
 
@@ -24,7 +26,7 @@ import sys
 
 import site_detail as sd
 
-STREET = "site_street"
+POLES, WIRES_MODEL = "site_poles", "site_wires"
 POLE, METAL, WIRE, HYDRANT = "Street pole", "Street metal", "Street wire", "Street hydrant"
 PREVIEW = {POLE: (0.62, 0.61, 0.58, 1.0), METAL: (0.55, 0.56, 0.57, 1.0), WIRE: (0.04, 0.04, 0.04, 1.0),
            HYDRANT: (0.80, 0.58, 0.05, 1.0)}
@@ -295,18 +297,22 @@ def build_hydrant(mesh, place):
             mesh.sweep(path, [radius, radius, cap_radius], TUBE_SIDES, HYDRANT, caps=(False, True))
 
 
-def street_mesh(site, grading):
+def poles_mesh(site, grading):
     mesh = Mesh()
-    rows = poles(site, grading)
-    for pole in rows:
+    for pole in poles(site, grading):
         build_pole(mesh, pole)
-    build_wires(mesh, rows)
     build_hydrant(mesh, hydrant_place(site, grading))
     return mesh.mesh()
 
 
+def wires_mesh(site, grading):
+    mesh = Mesh()
+    build_wires(mesh, poles(site, grading))
+    return mesh.mesh()
+
+
 def models(site, grading):
-    return {STREET: street_mesh(site, grading)}
+    return {POLES: poles_mesh(site, grading), WIRES_MODEL: wires_mesh(site, grading)}
 
 
 # --- the lights for lighting.json ------------------------------------------------------------------------------------

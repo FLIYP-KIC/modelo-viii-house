@@ -38,6 +38,8 @@ def master_parameters(master):
     p = MATERIALS["parameters"]
     if spec["kind"] == "glass":
         return {"scalars": dict(p["glass"]["scalars"]), "vectors": dict(p["glass"]["vectors"]), "switches": {}}
+    if spec["kind"] in ("foliage", "wire"):  # S15 LOOK-005 and LOOK-004: the plants' leaves and the overhead wires
+        return {"scalars": dict(p[spec["kind"]]["scalars"]), "vectors": dict(p[spec["kind"]]["vectors"]), "switches": {}}
     scalars, vectors = dict(p["opaque"]["scalars"]), dict(p["opaque"]["vectors"])
     switches = dict(p["opaque"]["switches"])
     if spec["tile_grid"]:
@@ -49,6 +51,10 @@ def master_parameters(master):
     if spec["metallic"]:
         scalars.update(p["metallic"]["scalars"])
     return {"scalars": scalars, "vectors": vectors, "switches": switches}
+
+
+def is_foliage(row, rows):
+    return MATERIALS["masters"][root_master(row["parent"], rows)]["kind"] == "foliage"
 
 
 def root_master(name, rows):
@@ -144,7 +150,7 @@ class LookDevData(unittest.TestCase):
                         if kind == "scalars":
                             low, high = allowed[kind][parameter]["range"]
                             self.assertTrue(low <= value <= high, f"{value} outside {low}-{high}")
-            if row.get("texture_set") or row.get("base_colour"):
+            if (row.get("texture_set") and not is_foliage(row, self.rows)) or row.get("base_colour"):
                 self.assertIn("BaseColor", allowed["vectors"], name)
 
     def test_colours_are_plausible(self):
@@ -168,17 +174,20 @@ class LookDevData(unittest.TestCase):
         # The same rule as lookdev_build.approved_files: a matching MD5 (Poly Haven) or "checked" (ambientCG, no checksum).
         self.assertTrue(DOWNLOADS["all_md5_match"])
         used = {r["texture_set"] for r in self.rows.values() if r.get("texture_set")}
-        used.add(MATERIALS["default_texture_set"])
+        used.update((MATERIALS["default_texture_set"], MATERIALS["default_foliage_set"]))
         used.add(VIEWS["lookdev"]["sky"]["hdri_set"])
         for set_name in used:
             with self.subTest(texture_set=set_name):
                 self.assertIn(set_name, MATERIALS["textures"])
                 texture_set = MATERIALS["textures"][set_name]
-                record = json.loads((ROOT / texture_set.get("evidence", DOWNLOADS_PATH)).read_text(encoding="utf-8"))
-                checked = {Path(r["file"]).name: r["sha256"] for r in record["files"] if r.get("md5_match") or r.get("checked")}
+                self.assertLessEqual(set(texture_set.get("role_sources", {})), set(texture_set["files"]))
                 folder = texture_set.get("unreal_folder", MATERIALS["folders"]["textures"])
                 self.assertIn(f"{folder}/{set_name}", ASSET_SOURCES)
-                for file_name in texture_set["files"].values():
+                for role, relative in texture_set["files"].items():
+                    origin = {**texture_set, **texture_set.get("role_sources", {}).get(role, {})}
+                    record = json.loads((ROOT / origin.get("evidence", DOWNLOADS_PATH)).read_text(encoding="utf-8"))
+                    checked = {Path(r["file"]).name: r["sha256"] for r in record["files"] if r.get("md5_match") or r.get("checked")}
+                    file_name = Path(relative).name
                     self.assertIn(file_name, checked)
                     self.assertRegex(checked[file_name], r"^[0-9a-f]{64}$")
 
@@ -192,6 +201,17 @@ class LookDevData(unittest.TestCase):
                 if row.get("switches", {}).get(f"Use{role}Tex"):
                     with self.subTest(instance=name, role=role):
                         self.assertIn(role, files)
+
+    def test_foliage_instances_have_every_map_and_no_one_else_has_a_transparency_map(self):
+        # lookdev_build.py takes a set with an Alpha map for a plant's leaves: all four maps, the photos as they are.
+        for name, row in self.rows.items():
+            files = MATERIALS["textures"].get(row.get("texture_set"), {}).get("files", {})
+            with self.subTest(instance=name):
+                self.assertEqual(is_foliage(row, self.rows), "Alpha" in files)
+                if "Alpha" in files:
+                    self.assertEqual(set(files), {"BaseColor", "Normal", "ARM", "Alpha"})
+                    self.assertEqual(MATERIALS["textures"][row["texture_set"]]["normal_format"], "opengl", "a glTF's normal map")
+        self.assertIn("Alpha", MATERIALS["textures"][MATERIALS["default_foliage_set"]]["files"])
 
     def test_lookdev_level_has_room_and_spots_are_valid(self):
         wall = VIEWS["lookdev"]["sample_wall"]
