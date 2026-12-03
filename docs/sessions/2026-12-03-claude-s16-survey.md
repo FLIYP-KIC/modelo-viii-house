@@ -124,7 +124,7 @@ check.
 
 The style stays D028's: pale oak, white, black metal, light woven fabric, plants in terracotta.
 
-## Proposed step list (for the owner's approval; D050 when approved)
+## Proposed step list (approved by the owner, "Approve the list", 2026-12-03: D050)
 
 | # | Step | What happens | Owner's choice |
 | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ not change except PR-09.
 
 ## Open questions
 
-- **The owner approves the step list**, or changes it (asked in this session).
+- The step list: approved by the owner with every default ("Approve the list", D050).
 - RFI-018 (closet 19's and the linen closet's sliding doors: clear glass or mirror) stays open; bedroom 1's layout works
   either way.
 - Memory with the upper floor furnished is not measured yet (9.0 GB after a restart with the site, D047's limit 15 GB).
@@ -162,6 +162,5 @@ not change except PR-09.
 
 ## Next action
 
-The owner answers the step list. If approved: D050, then step 2, the staging brief with the scaled room plans, for the
-owner's approval. Unreal stays closed until step 3; before opening it, take the claim in WORK_IN_PROGRESS.md and turn
+Approved (D050). Step 2, the staging brief with the scaled room plans, for the owner's approval. Unreal stays closed until step 3; before opening it, take the claim in WORK_IN_PROGRESS.md and turn
 approval prompts on.

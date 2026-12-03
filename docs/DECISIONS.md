@@ -522,3 +522,15 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Answer:** "Approve the fixes".
 - **What it fixes:** the wires are a model of their own (`site_wires`, no Nanite, no shadow, no part in the bounced light) drawn by `M_Site_Wire`, which widens a wire with distance to about 1.2 pixels (at most 6 cm more radius); the five plants' leaves are cut out by the transparency maps and let light through (`M_Plant_Foliage`, five `MI_Plant_*`, set per mesh slot from plants.json `materials`); `site_street` is retired. The periwinkle keeps Poly Haven's own yellowed leaves. The new materials stay `proposed`, like the rest of the site.
 - **Why:** the 24 stills, at full size, showed continuous wires from the street and the air and lighter, see-through foliage; speed unchanged (26.6–35.6 fps by day, 13.4–23.9 at twilight) and memory unchanged (9.0 GB after a restart). The 24 final stills are retaken and the project is backed up (milestone `ModelVIII-20261203T222742Z.zip`).
+
+## D050 — the S16 step list: furnishing the upper floor, the appliances, the stills (owner: "Approve the list", 2026-12-03)
+
+- **Trigger:** S16 step 1, the read-only survey ([session](sessions/2026-12-03-claude-s16-survey.md)); asked "Do you approve the S16 step list, with its defaults?"
+- **Answer:** "Approve the list", with every default.
+- **What it means:**
+  - **Ground floor:** the S11 staging (D028, D032) stays as approved.
+  - **Upper floor:** the master bedroom with a king bed (76 × 80 in); bedrooms 1–3 as bedrooms with queen beds (60 × 80 in), bedroom 2 with a desk corner; nightstands with lamps, dressers, a lounge chair in the master; towels and bath mats in the three bathrooms. No curtains. Bedside lamps are objects only, not lit (speed, PERF-001).
+  - **Appliances (F-08, PR-09):** better generic models in the Blender master at the drawn places (a 36" French-door refrigerator, the island cooktop, a 30" wall oven with a 30" built-in microwave in the tall cabinet, opened for them, a front-load washer and dryer), in brushed stainless, labelled `staging` (D017). Group 09 follows the update runbook, starting with the no-change test from the S16 worktree.
+  - **Sources:** most pieces built by script (D028's route); a few Poly Haven CC0 accents, each shown and asked for (name, source, size) before download. Fab is not used.
+  - **Order:** step 2, the staging brief with each room drawn to scale (the owner approves it); step 3, the appliances; step 4, the furniture; step 5, placement in Unreal room by room; step 6, the stills, checklist, memory and frame rates, the backup and the staging approval (the plan's gate). Re-rendering the S11 wide still stays optional.
+- **Why:** plan S16 and D025 ("furnishing the whole house stays in S16"); D017 asks for the N.I.C. appliances as generic `staging` models; the free library has no modern bed or appliance, and built pieces are light on the Mac's 16 GB. Everything placed is virtual staging, labelled `staging`, not part of the drawings.

@@ -4,7 +4,8 @@
 
 - S15's pull request (PR #25) was merged into `main` on 2026-12-03, after the look fixes were approved (D049). The status and hand-over notes said it was still a draft; corrected.
 - The street lights: asked again with the right figure (each lights a soft patch of road at twilight, about two and a half times as bright as the road around it), the owner kept them as built ("Keep as built", a note under D048). Nothing changes.
-- S16, furnishing and virtual staging, has started with its survey ([session](docs/sessions/2026-12-03-claude-s16-survey.md)): the four bedrooms upstairs are empty; the free model library has no modern bed or appliance, so most furniture would be built by script; the kitchen and laundry appliances would become better generic models, with the missing oven and microwave added. A six-step list waits for the owner's approval. Nothing in Blender or Unreal changed.
+- S16, furnishing and virtual staging, has started with its survey ([session](docs/sessions/2026-12-03-claude-s16-survey.md)): the four bedrooms upstairs are empty; the free model library has no modern bed or appliance, so most furniture would be built by script; the kitchen and laundry appliances would become better generic models, with the missing oven and microwave added. Nothing in Blender or Unreal changed.
+- The owner approved the S16 step list with every default ("Approve the list", D050): king and queen beds upstairs, a desk corner in bedroom 2, no curtains, unlit bedside lamps, stainless appliances.
 
 ## 2026-12-03 — S15: the wires and plants fixed and approved (D049)
 
