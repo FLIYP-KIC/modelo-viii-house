@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03 — S16 step 2: the staging brief
+
+- The upstairs rooms are drawn to scale with the proposed furniture ([session](docs/sessions/2026-12-03-claude-s16-step2.md), [plans](evidence/v3/s16-step2/)): a king bed in the master facing a dresser with a TV, an armchair by the low window and a rug; queen beds in bedrooms 1–3 with nightstands and unlit lamps; dressers in bedrooms 1 and 3; a desk corner in bedroom 2; towels and mats in the baths; a basket in the laundry.
+- Every bed has at least 0.6 m beside it and at its foot, every main path is at least 0.9 m wide, and no door or sliding closet door is blocked (checked by script, no failures).
+- The appliances are sized for step 3: a 36-inch French-door refrigerator, a 30-inch wall oven with a microwave above it, a 30-inch glass cooktop, a 27-inch front-load washer and dryer.
+- Nothing needs downloading: the pieces are built by script, and the armchair and two vases are already in Unreal. Awaiting the owner's approval.
+
 ## 2026-12-03 — S16 started: the street lights kept; PR #25 merged
 
 - S15's pull request (PR #25) was merged into `main` on 2026-12-03, after the look fixes were approved (D049). The status and hand-over notes said it was still a draft; corrected.

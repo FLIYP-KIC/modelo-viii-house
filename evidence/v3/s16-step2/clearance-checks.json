@@ -1,0 +1,412 @@
+{
+ "what": "S16 step 2 clearance checks of layout-proposal.json against the v3.1 export records (bounds of walls, closet fronts, fixtures, stairs) and the drawn door swings (door-arc-check.json)",
+ "rules": {
+  "bed sides and foot": ">= 0.6 m, side strips measured beyond the nightstands (0.40 m from the head)",
+  "main path": ">= 0.9 m wide, free of furniture, fixtures and door swings",
+  "door swings": "no piece inside any drawn swing",
+  "windows": "pieces taller than a sill within 0.6 m of the glass are listed",
+  "outlets": "receptacles, TV/data outlets and switches with a piece in front (behind <= 0.10 m, beside <= 0.30 m) are listed"
+ },
+ "failures": [],
+ "rooms": {
+  "Master bedroom (12)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {
+    "Master bed": {
+     "side (front, -y)": [
+      0.623,
+      "UF bedroom front | wall"
+     ],
+     "side (rear, +y)": [
+      1.283,
+      "Master bedroom north partition | wall.002"
+     ],
+     "foot": [
+      0.644,
+      "Master armchair"
+     ]
+    }
+   },
+   "windows": [
+    "Master armchair (1.02 m high) is near UF A master front glazing | glass (sill 0.42 m)"
+   ],
+   "outlets": [
+    {
+     "outlet": "E1-071 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-073 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Master bed"
+     ]
+    },
+    {
+     "outlet": "E1-074 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Master dresser"
+     ]
+    },
+    {
+     "outlet": "E1-075 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-103 switch",
+     "z_m": 1.15,
+     "behind_or_beside": [
+      "beside Master dresser"
+     ]
+    },
+    {
+     "outlet": "E2-012 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Master bed"
+     ]
+    },
+    {
+     "outlet": "E2-013 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Master dresser"
+     ]
+    }
+   ],
+   "paths": {
+    "door to the dresser and bed foot (main)": {
+     "box_m": [
+      3.7,
+      2.2,
+      4.6,
+      4.62
+     ],
+     "width_m": 0.9,
+     "needs_m": 0.9,
+     "blocked_by": []
+    }
+   }
+  },
+  "Bedroom 1 (9)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {
+    "Bedroom 1 bed": {
+     "side (left, -x)": [
+      1.166,
+      "Bedroom central partition | wall"
+     ],
+     "side (right, +x)": [
+      0.716,
+      "Bedroom 1 dresser"
+     ],
+     "foot": [
+      0.881,
+      "Closet 8 | bedroom 1 | handle"
+     ]
+    }
+   },
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-060 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 1 bed"
+     ]
+    },
+    {
+     "outlet": "E1-062 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-063 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 1 dresser"
+     ]
+    },
+    {
+     "outlet": "E1-091 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E2-007 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 1 dresser"
+     ]
+    },
+    {
+     "outlet": "E2-009 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    }
+   ],
+   "paths": {
+    "entry to the bed's left side (main)": {
+     "box_m": [
+      3.6,
+      12.8,
+      4.5,
+      15.2
+     ],
+     "width_m": 0.9,
+     "needs_m": 0.9,
+     "blocked_by": []
+    }
+   }
+  },
+  "Bedroom 2 (10)": {
+   "overlaps": [],
+   "door_swings": [
+    "ok: Bedroom 2 desk clears Interior door | Bedroom 2 closet's swing by 0.098 m"
+   ],
+   "beds": {
+    "Bedroom 2 bed": {
+     "side (front, -y)": [
+      1.37,
+      "Bedroom 2 closet back | wall.001"
+     ],
+     "side (rear, +y)": [
+      0.658,
+      "UF rear wall | sill wall"
+     ],
+     "foot": [
+      1.072,
+      "UF left rear side | wall"
+     ]
+    }
+   },
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-059 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-061 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 2 bed"
+     ]
+    },
+    {
+     "outlet": "E1-064 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-092 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E2-006 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E2-008 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 2 bed"
+     ]
+    }
+   ],
+   "paths": {
+    "door to the desk and closet (main)": {
+     "box_m": [
+      1.1,
+      12.1,
+      2.6,
+      13.0
+     ],
+     "width_m": 0.9,
+     "needs_m": 0.9,
+     "blocked_by": []
+    }
+   }
+  },
+  "Bedroom 3 (11)": {
+   "overlaps": [],
+   "door_swings": [
+    "ok: Bedroom 3 nightstand 2 clears Interior door | Bedroom 3's swing by 0.067 m"
+   ],
+   "beds": {
+    "Bedroom 3 bed": {
+     "side (front, -y)": [
+      0.622,
+      "Bedroom 3 wardrobe back | wall"
+     ],
+     "side (rear, +y)": [
+      0.803,
+      "Bedroom 3 dresser"
+     ],
+     "foot": [
+      1.072,
+      "UF left rear side | wall.001"
+     ]
+    }
+   },
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-067 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 3 dresser"
+     ]
+    },
+    {
+     "outlet": "E1-068 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-069 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 3 bed"
+     ]
+    },
+    {
+     "outlet": "E1-070 duplex receptacle",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-099 switch",
+     "z_m": 1.15,
+     "behind_or_beside": [
+      "behind Bedroom 3 nightstand 1"
+     ]
+    },
+    {
+     "outlet": "E2-010 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E2-011 low-voltage outlet",
+     "z_m": 0.34,
+     "behind_or_beside": [
+      "behind Bedroom 3 bed"
+     ]
+    }
+   ],
+   "paths": {
+    "door to the bed's rear side (main)": {
+     "box_m": [
+      1.62,
+      8.86,
+      2.6,
+      10.0
+     ],
+     "width_m": 0.98,
+     "needs_m": 0.9,
+     "blocked_by": []
+    }
+   }
+  },
+  "Master bath (16)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {},
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-072 duplex receptacle",
+     "z_m": 1.0,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-102 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-104 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    }
+   ],
+   "paths": {}
+  },
+  "Shared bath (15)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {},
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-066 duplex receptacle",
+     "z_m": 1.0,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-096 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-097 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    }
+   ],
+   "paths": {}
+  },
+  "Laundry (14)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {},
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-058 dryer outlet",
+     "z_m": 1.0,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-065 duplex receptacle",
+     "z_m": 1.0,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-094 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    }
+   ],
+   "paths": {}
+  },
+  "Half bath (6)": {
+   "overlaps": [],
+   "door_swings": [],
+   "beds": {},
+   "windows": [],
+   "outlets": [
+    {
+     "outlet": "E1-020 duplex receptacle",
+     "z_m": 1.0,
+     "behind_or_beside": []
+    },
+    {
+     "outlet": "E1-051 switch",
+     "z_m": 1.15,
+     "behind_or_beside": []
+    }
+   ],
+   "paths": {}
+  }
+ }
+}

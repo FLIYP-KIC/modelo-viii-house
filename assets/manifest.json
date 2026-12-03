@@ -2798,6 +2798,51 @@
       "sha256": "bd12a1a85925afa6f808698704c470ac2d91790b2af193fe576305e55ae7e42d"
     },
     {
+      "path": "evidence/v3/s16-step2/clearance-checks.json",
+      "bytes": 8051,
+      "sha256": "517b14dfa97b8f6bc2b99af598fed2680fab4197c363f0b55cbf8c70af39072c"
+    },
+    {
+      "path": "evidence/v3/s16-step2/layout-proposal.json",
+      "bytes": 13452,
+      "sha256": "f790e6c30beeecdc93402ea8694c11d2f46af8e62e295866413c974c408ad963"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-appliances.png",
+      "bytes": 69870,
+      "sha256": "c143ca9b9457438bfd4b4bbac96ec05244da7b3d78c9dc97ab00a3c5324e89b0"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-baths-laundry.png",
+      "bytes": 87299,
+      "sha256": "ff459ec106cd54124745d56d1beb71aeb8f1d3cd7445d6cfd81c0f99063bf346"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-bedroom-1.png",
+      "bytes": 75110,
+      "sha256": "dbd10af028c4b3b9599b96b76a81508ac2584dc8b1084263c85ca18b68c1f433"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-bedroom-2.png",
+      "bytes": 73243,
+      "sha256": "4bca1036bf8862b1c8dfc6f7c824cb9ddd874f4f912c12718900218f6f10fe3a"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-bedroom-3.png",
+      "bytes": 71636,
+      "sha256": "ae8a5da0be5cb4b44771fa9b03e487aeecc45db8d44e5d089433f5a471ac27aa"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-master-bedroom.png",
+      "bytes": 98798,
+      "sha256": "5cdce8064df8b6f251e6de9214943e8ee2af144de8fbfca9c193a9d1fdb7d2a1"
+    },
+    {
+      "path": "evidence/v3/s16-step2/s16-upper-floor-overview.png",
+      "bytes": 104755,
+      "sha256": "ed14240a3c7e5577cac389d659a8ebe8bdc4ccde88a3e131f1e88fa385527798"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"
