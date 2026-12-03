@@ -1,0 +1,76 @@
+{
+ "run_at_utc": "2026-12-01T22:55:44+00:00",
+ "mode": "apply",
+ "content": "/Game/House/Plants",
+ "no_collision": true,
+ "preserve_area": true,
+ "level": "/Game/House/Maps/L_House",
+ "applied": {
+  "grass_medium_01_1k": [
+   "nanite_preserve_area"
+  ],
+  "island_tree_02_1k": [
+   "nanite_preserve_area"
+  ],
+  "jacaranda_tree_1k": [
+   "nanite_preserve_area"
+  ],
+  "periwinkle_plant_1k": [
+   "nanite_preserve_area"
+  ],
+  "searsia_lucida_1k": [
+   "nanite_preserve_area"
+  ]
+ },
+ "levels_saved": [
+  "/Game/House/Maps/L_House_Plants"
+ ],
+ "meshes": {
+  "grass_medium_01_1k": {
+   "collision_complexity": "CTF_USE_SIMPLE_AS_COMPLEX",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "nanite_area_kept": true,
+   "breaks": []
+  },
+  "island_tree_02_1k": {
+   "collision_complexity": "CTF_USE_SIMPLE_AS_COMPLEX",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "nanite_area_kept": true,
+   "breaks": []
+  },
+  "jacaranda_tree_1k": {
+   "collision_complexity": "CTF_USE_SIMPLE_AS_COMPLEX",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "nanite_area_kept": true,
+   "breaks": []
+  },
+  "periwinkle_plant_1k": {
+   "collision_complexity": "CTF_USE_SIMPLE_AS_COMPLEX",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "nanite_area_kept": true,
+   "breaks": []
+  },
+  "searsia_lucida_1k": {
+   "collision_complexity": "CTF_USE_SIMPLE_AS_COMPLEX",
+   "default_collision": "NO_COLLISION",
+   "nanite": true,
+   "translucent": false,
+   "no_collision_by_rule": true,
+   "nanite_area_kept": true,
+   "breaks": []
+  }
+ },
+ "meshes_breaking_a_rule": []
+}

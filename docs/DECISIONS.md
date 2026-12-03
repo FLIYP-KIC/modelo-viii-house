@@ -465,3 +465,59 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   3. **The ceiling lights' reach** 15 m → 8 m ("Try the shorter reach", then "Keep the 8 m reach", 2026-11-26): about 30 % faster with every light on (13.9–28.7 fps against 10.5–22.1), every S14 view within 3 % of its brightness.
   4. **The lighting** ("Approve the lighting", 2026-11-26) on the review sheets: every S14 view at the four times of day.
 - **Why:** plan S14's gate; D043's list. A one-stop step is about what a photographer would change; the reach's falloff window changes the light by under 5 % within 3 m of a fixture. Lumen and shadow settings are unchanged; with every light on, the interiors stay slower than with none (PERF-001).
+
+## D045 — the S15 site from the owner's lot on public maps (owner: "Yes, approve the list", 2026-11-27)
+
+- **Trigger:** S15 step 1, the site survey ([session](sessions/2026-11-27-claude-s15-survey.md)), from the owner's map pin; S15 step 2 ([session](sessions/2026-11-27-claude-s15-step2.md)).
+- **Answers:**
+  1. **The facing:** the carport opens onto the new street to the north (the owner, answering "Does your carport open onto the new street to the north?"). `plan_y_bearing_deg` 6 → 188: the front faces about 8° (north), the rear 188°, the carport side (+X) 278° (west), the porch, living and dining side (−X) 98° (east). D029's assumption (front to the south) ends; the looks keep their dates and times (15 February), so the front has no direct sun in them.
+  2. **The step 2 list,** as proposed in the survey record: the site's basis, the facing, the ground, standard paving, block walls, CC0 surface textures asked for one by one, and pictures before step 3.
+- **What it means:**
+  - **Basis:** the ground is the USGS 3DEP 1 m lidar of 2023–25 around the pin (public domain), graded where the new street and its lots go; the existing neighbours come from OpenStreetMap and the lidar. Everything is labelled "from public maps, not surveyed". The street, the neighbours' lots, the walls and the lot sizes are `proposed`. This replaces D012/D017's "illustrative" for the ground, the street and the existing houses (SITE-001).
+  - **Layout** (`unreal/site/site.json`): the property line 10'-0" in front of the carport (A-1, P-1), a 1.15 m sidewalk, a 1.5 m planting strip holding the P-1 meter, valve and cleanout, a 6" curb and an 8 m street; 11 m wide lots (a placeholder) 24.35 m deep, the rear line 13 m behind the pin; the street follows its graded bed's long profile (about 1.4 m up to the east end, 2.6 m down to the west end), each lot flat at its own level, the house's lot at the house's grade.
+  - **Paving:** a broom-finished concrete driveway the carport's width, falling 5 % to the sidewalk, with an apron and a curb cut clear of the meter; the master's indicative walk from the sidewalk to the porch steps.
+  - **Walls:** 1.8 m plastered block walls between the lots from the house's front line back, and at the rear, where they retain the drop to the existing yards; the front left open, as drawn.
+  - **Privacy:** the pin's coordinates stay out of the repository (`.local/site-pin.json`, git-ignored, on the owner's Mac); the heights are committed without them.
+  - **Built:** `scripts/site_detail.py` (pure Python) and `scripts/site_build.py` make two `.glb` models in house coordinates; Unreal places them with the S11 staging placer (`--staging unreal/site/site.json`) in their own sub-level, `L_House_Site`. The house is not touched.
+- **Why:** the owner's lot is known; public 1 m lidar and map data give the real ground, street grid and neighbours, and the drawings fix the front yard. A survey or the developer's lot plan would replace the placeholders.
+
+## D046 — the S15 site's far land and sea from public heights (owner: "Approve, real land", 2026-11-30)
+
+- **Trigger:** S15 step 2 in Unreal ([session](sessions/2026-11-27-claude-s15-step2.md)): the pictures showed the 440 m lidar ground ending 220 m from the lot, with Unreal's dark sky below the horizon past it. Asked "How should I close the ground's edge?" with the choice of real land farther out (one more download from the same USGS service, at most 5 MB) or a plain flat ground to the horizon ([far-land session](sessions/2026-11-30-claude-s15-far-land.md)).
+- **Answers:** "Approve, real land": step 2's ground, paving and walls are approved as pictured, and the edge is closed with real land.
+- **What it means:**
+  - **Data:** `scripts/fetch_site_far.py` took the USGS 3DEP bare-earth heights at 20 m cells over 21.5 × 21.5 km around the pin (one answer of 4.3 MB, compressed; the service's own best source at that cell size, since the 1 m lidar raster is not drawn at 20 m). The sea is the cells without a height that join the square's edge (16 % of it; the highest land on the shore is 1.4 m). Stored as `assets/site/terrain-far.*`, without coordinates.
+  - **Model** (`site_far`, `scripts/site_far.py`): rings of that land out to 9.5 km on every side, starting on the ground's own outer row (no crack), 20 m apart near it and 2 % of their distance farther out; the two surveys' median difference along the joint (−0.15 m) is removed and their local difference fades out over 200 m; a skirt carries the outer edge out to 200 km, its heights averaged along the edge, and sinks land less than 30 m above the sea under it within 2 km; one flat sea plane at sea level under it all. 57,002 vertices; one UV unit is 1 km on it.
+  - **Unreal:** placed with the ground in `L_House_Site` by the same line; `staging_place.py` now sets a piece's own component settings (here, out of distance-field lighting: a 400 km mesh's distance field is far too coarse to shade the house with) and allows float32's rounding on very large bounds. Two `proposed` stand-ins: `MI_Site_FarGround` (the dry ground's colour, so the joint does not show) and `MI_Site_Sea`.
+- **Approved:** the owner answered "Approve" on the Unreal pictures of the far land (2026-11-30, [sheet](../evidence/unreal/2026-11-30-s15-far/s15-far-site-sheet.jpg)).
+- **Why:** the owner asked for public elevation data from the start (S15 step 1); the real land puts the hills of the Cordillera to the north and the Caribbean to the south where they are, and no view from the lot or above it reaches the end of the ground.
+
+## D047 — S15 step 3: neighbours, street details and plants (owner: "Approve the list", 2026-12-01)
+
+- **Trigger:** S15 step 2 and its four textures approved and backed up; asked "Do you approve the step 3 list?" ([session](sessions/2026-12-01-claude-s15-step3.md)).
+- **Answers:** "Approve the list", with every default.
+- **What it means:**
+  - **Houses on the new street:** simplified copies of this house on the 29 other lots (its outer shape, carport opening and glass door, front and rear windows, parapet; no interiors), mirrored on alternate lots, in three or four paint colours. `proposed`: the developer's real models are not known.
+  - **The existing houses behind (Hacienda Isabel):** plain plastered blocks with flat roofs on their OpenStreetMap footprints, two storeys assumed (about 6 m). The survey's map answer (2026-11-27) may now be kept in the project, only as shapes in house metres, without coordinates, credited "© OpenStreetMap contributors" (ODbL); this changes the survey's "no map data committed".
+  - **Street details:** concrete power poles with overhead wires, a cobra-head street light on every second pole (lit only in the `twilight` look), a fire hydrant; script-built, `proposed`.
+  - **Plants:** five Poly Haven CC0 models, each download asked for first: `jacaranda_tree` (shade tree in some neighbours' yards), `island_tree_02` (dry-forest trees on the empty land), `searsia_lucida` (scrub; shrubs along lot walls), `periwinkle_plant` (front beds), `grass_medium_01` (tufts on the empty land). Placed by script, the same every run, as instances. The owner's lot: periwinkle in the front beds, the lawn as approved, no tree. No palms for now.
+  - **Order:** neighbours, then street details, then plants, the same eight views and the owner's approval after each; memory read after each part (the far plants thinned first above about 15 GB). Then step 4.
+- **Why:** the owner asked from the start for the house to sit in a neighbourhood with Puerto Rico's plants (S15 step 1); the defaults keep the editor within the Mac's 16 GB and mark everything not drawn as `proposed`.
+
+## D048 — the S15 site approved: neighbours, street details, plants and the stills (owner, 2026-12-01)
+
+- **Trigger:** S15 steps 3 and 4 ([step 3](sessions/2026-12-01-claude-s15-step3.md), [step 4](sessions/2026-12-01-claude-s15-step4.md)): the three parts of D047's list in Unreal, each with the eight S15 views, then the final stills, the review checklist, speed and memory.
+- **Answers:**
+  1. **The neighbours** ("Approve", after the privacy note on the OpenStreetMap outlines; the mapped outlines kept).
+  2. **The street details** ("Approve"; offered brighter street lights): the 5,000 lm heads kept, lit only at `twilight`.
+  3. **The plants:** the five Poly Haven downloads, each "Yes, download it"; with the editor at 16 GB against D047's 15 GB, "Fewer far plants now" (the scatter halved, 165 plants); then "Approve". After a restart the editor holds 9–12 GB with everything loaded.
+  4. **Step 4's list** ("Approve the list", no summer-afternoon look) and **the site** ("Approve the site", 2026-12-01) on the 24 stills in `day`, `golden-hour` and `twilight` and the checklist (passed with notes).
+- **Why:** plan S15's gate and D047's list. Everything on the site stays `proposed` and "from public maps, not surveyed": the lots' width, the street, the neighbours (copies of this house), the existing houses' outlines, the poles, lights and hydrant, the plants. Speed with the site: as before by day, 13–18 % slower outside at twilight.
+- **Correction (2026-12-02):** answer 2 was given on a wrong figure (the street lights were said not to brighten the road; they do, 56 against about 20 of 255 under the near one), and the dashed wires (LOOK-004) and dark foliage (LOOK-005) were found only after answer 4 ([step 4](sessions/2026-12-01-claude-s15-step4.md)). The owner is told and asked.
+
+## D049 — the S15 look fixes approved: wires a pixel wide, cut-out leaves (owner: "Approve the fixes", 2026-12-03)
+
+- **Trigger:** LOOK-004 (the wires read dashed) and LOOK-005 (the plants read very dark), found after D048. The owner answered "Yes, fix them first" (before S16) and "Yes, download them" (five Poly Haven transparency maps, 1.35 MB); then, on the pictures, speed and memory from the house's Unreal project, "Do you approve both fixes, with the periwinkle kept as Poly Haven made it?" ([session](sessions/2026-12-02-claude-s15-look-fixes.md)).
+- **Answer:** "Approve the fixes".
+- **What it fixes:** the wires are a model of their own (`site_wires`, no Nanite, no shadow, no part in the bounced light) drawn by `M_Site_Wire`, which widens a wire with distance to about 1.2 pixels (at most 6 cm more radius); the five plants' leaves are cut out by the transparency maps and let light through (`M_Plant_Foliage`, five `MI_Plant_*`, set per mesh slot from plants.json `materials`); `site_street` is retired. The periwinkle keeps Poly Haven's own yellowed leaves. The new materials stay `proposed`, like the rest of the site.
+- **Why:** the 24 stills, at full size, showed continuous wires from the street and the air and lighter, see-through foliage; speed unchanged (26.6–35.6 fps by day, 13.4–23.9 at twilight) and memory unchanged (9.0 GB after a restart). The 24 final stills are retaken and the project is backed up (milestone `ModelVIII-20261203T222742Z.zip`).

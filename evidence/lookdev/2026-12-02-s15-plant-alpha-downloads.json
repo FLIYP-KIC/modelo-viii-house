@@ -1,0 +1,124 @@
+{
+ "session": "S15 look fixes (2026-12-02), LOOK-005: the transparency maps of the five S15 plants",
+ "source": "Poly Haven public API (api.polyhaven.com/files/<id>): one 1K PNG per plant, fetched from dl.polyhaven.org only",
+ "licence": "CC0 1.0 (polyhaven.com/license)",
+ "owner_approval": "2026-12-02: 'Yes, download them', shown the five files with their names, source and sizes (1.35 MB in all)",
+ "quarantine_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas/",
+ "files": [
+  {
+   "asset": "jacaranda_tree",
+   "kind": "texture map leaves_alpha (1K PNG)",
+   "file": "jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+   "bytes": 506043,
+   "expected_bytes": 506043,
+   "md5": "740214de7b900e30737009ff4ee2c01a",
+   "expected_md5": "740214de7b900e30737009ff4ee2c01a",
+   "md5_match": true,
+   "sha256": "c708a7e928a2e4d26981b021a22deeefc0ebb0e467f60b53cfa636a7e24d68f7",
+   "png": true,
+   "width_height_depth_colour": [
+    1024,
+    1024,
+    16,
+    6
+   ]
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "texture map leaves_alpha (1K PNG)",
+   "file": "island_tree_02/island_tree_02_leaves_alpha_1k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_alpha_1k.png",
+   "bytes": 57438,
+   "expected_bytes": 57438,
+   "md5": "5ad9fb9a06e70c069bd3d3ba23577375",
+   "expected_md5": "5ad9fb9a06e70c069bd3d3ba23577375",
+   "md5_match": true,
+   "sha256": "f4341f147988dbe6b58d9ca841a8f0e4bcff25bc40d05f9877da82006d489c39",
+   "png": true,
+   "width_height_depth_colour": [
+    1024,
+    1024,
+    16,
+    0
+   ]
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "texture map Alpha (1K PNG)",
+   "file": "searsia_lucida/searsia_lucida_alpha_1k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/searsia_lucida/searsia_lucida_alpha_1k.png",
+   "bytes": 54408,
+   "expected_bytes": 54408,
+   "md5": "dd64ebe2b0c5cabf6b8eb2e11df1c4a0",
+   "expected_md5": "dd64ebe2b0c5cabf6b8eb2e11df1c4a0",
+   "md5_match": true,
+   "sha256": "2306c054f7188aa34fdbfd1be725899159c82730c1a5c14fcc56ef7353107006",
+   "png": true,
+   "width_height_depth_colour": [
+    1024,
+    1024,
+    8,
+    0
+   ]
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "texture map opacity (1K PNG)",
+   "file": "periwinkle_plant/periwinkle_plant_opacity_1k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/periwinkle_plant/periwinkle_plant_opacity_1k.png",
+   "bytes": 86094,
+   "expected_bytes": 86094,
+   "md5": "4386b4cf7a9cc7d79ad1db812b1d8e50",
+   "expected_md5": "4386b4cf7a9cc7d79ad1db812b1d8e50",
+   "md5_match": true,
+   "sha256": "e1dc2746b641606ae2772667c719e2b593b548759a51d86ce093322c22e903de",
+   "png": true,
+   "width_height_depth_colour": [
+    1024,
+    1024,
+    16,
+    0
+   ]
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "texture map Alpha (1K PNG)",
+   "file": "grass_medium_01/grass_medium_01_alpha_1k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_01/grass_medium_01_alpha_1k.png",
+   "bytes": 648718,
+   "expected_bytes": 648718,
+   "md5": "6b5b251ef1ca9a69ab9f49def66d758a",
+   "expected_md5": "6b5b251ef1ca9a69ab9f49def66d758a",
+   "md5_match": true,
+   "sha256": "711a8e49af758d6a6ce1f610db858899a27be19da6d1866bd35c13bc7b8ffeff",
+   "png": true,
+   "width_height_depth_colour": [
+    1024,
+    1024,
+    16,
+    0
+   ]
+  }
+ ],
+ "all_md5_match": true,
+ "total_bytes": 1352701,
+ "scan": {
+  "tool": "python3 -I scripts/scan_quarantine.py",
+  "file_count": 5,
+  "summary": {
+   "executables": 0,
+   "scripts": 0,
+   "binaries": 5,
+   "links_outside": 0,
+   "files_with_hidden_unicode": 0,
+   "files_with_instruction_phrases": 0,
+   "files_with_risky_calls": 0,
+   "files_with_encoded_blobs": 0,
+   "files_with_urls": 0
+  },
+  "note": "the five 'binaries' are the PNG images"
+ },
+ "in_git": "no (D013): Unreal imports them from the quarantine folder after checking each SHA-256 against this record",
+ "note": "White keeps a texel, black cuts it away. Sampled against the colour images: no kept texel is black; 0.2-3.9 % of the cut-away ones hold colour (edges)."
+}

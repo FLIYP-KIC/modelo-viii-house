@@ -1,0 +1,34 @@
+{
+ "source": "USGS 3DEP 1 m lidar DEM (bare earth), public domain",
+ "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage",
+ "raster": {
+  "id": 59748,
+  "name": "PR_PuertoRicoUSVI_D24",
+  "collected": "2023-12-27 to 2025-03-20",
+  "published": "2026-06-24"
+ },
+ "retrieved": "2026-11-27",
+ "crs": "EPSG:32161 (NAD83 Puerto Rico and Virgin Islands, metres), north up; the window's coordinates are not recorded here (.local/site-pin.json on the owner's Mac)",
+ "cell_m": 1.0,
+ "columns": 500,
+ "rows": 500,
+ "resampling": "bilinear, by the USGS service, onto 1 m cells",
+ "vertical_datum_reported": "NAVD 88 (Puerto Rico's own datum is PRVD02); only height differences are used",
+ "encoding": {
+  "png": "16-bit grey, unfiltered rows, row 0 = north",
+  "base_m": 50.0,
+  "metres_per_unit": 0.01
+ },
+ "response_bytes": 1050029,
+ "response_sha256": "a1ae3776c32c160379143347b31ff84c25406b70223d33e6ab96fa3de034f25e",
+ "elevation_range_m": [
+  52.11,
+  93.38
+ ],
+ "pin_from_northwest_m": [
+  250.01,
+  249.74
+ ],
+ "pad_elevation_m": 77.738,
+ "pad_why": "the stored ground at the pin (bilinear between cell centres, as scripts/site_detail.py reads it): the house's grade, -0'-8\" (A-3)"
+}

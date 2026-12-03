@@ -23,7 +23,9 @@ DATA = json.loads((ROOT / "unreal/lighting/lighting.json").read_text(encoding="u
 RECORD = json.loads((ROOT / DATA["export_record"]).read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
 RECORD_GROUP_01 = json.loads((ROOT / "exports/house-v3.1/01-gf-shell/export-record.json").read_text(encoding="utf-8"))
-# Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3.
+# Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3. The site's
+# street lights (S15 step 3 part 2, D047) are lighting.json's site_fixtures; scripts/test_site.py checks their places.
+ROWS = {f["id"]: f for f in lm.all_fixtures(DATA)}
 TEMPLATE_SWITCHES = {"DirectionalLight": "affects_world", "SkyLight": "affects_world", "ExponentialHeightFog": "visible"}
 ASSET_NAME = re.compile(r"^[A-Za-z0-9_]+$")
 
@@ -112,19 +114,27 @@ class DirectionTests(unittest.TestCase):
         self.assertAlmostEqual(lm.sun_rotation_unreal(180, 40, 0.0)[0], -40, places=9)
 
     def test_light_enters_from_the_sun_side_of_the_house(self):
-        # Checked against the plan, not the formula: with the front to the south (bearing 6), a western sun shines in
-        # through the house's left (-X) side, so its light travels along +X; a southern sun shines in through the front
-        # (the house's -Y), so its light travels toward the rear, the house's +Y, which is Unreal -Y.
+        # Checked against the plan, not the formula: with the front to the north (bearing 188, S15 / D045), a western
+        # sun shines in through the house's right (+X, carport) side, so its light travels along -X; a southern sun
+        # shines in through the rear (the house's +Y), so its light travels toward the front, the house's -Y, which is
+        # Unreal +Y.
         bearing = DATA["site"]["plan_y_bearing_deg"]
+        self.assertAlmostEqual(bearing, 188.0, places=6)
         west = lm.forward_from_rotation(*lm.sun_rotation_unreal(270, 30, bearing))
-        self.assertGreater(west[0], 0.85)
+        self.assertLess(west[0], -0.85)
         self.assertLess(west[2], 0)
-        south = lm.forward_from_rotation(*lm.sun_rotation_unreal(186, 30, bearing))
-        self.assertLess(south[1], -0.85)
-        # The default look's afternoon sun (south-west) comes in through the front-left: +X and toward the rear.
+        south = lm.forward_from_rotation(*lm.sun_rotation_unreal(188, 30, bearing))
+        self.assertGreater(south[1], 0.85)
+        # The default look's afternoon sun (south-west) comes in through the rear-right: toward -X and the front.
         plan = lm.look_plan(DATA, RECORD)
         sun = lm.forward_from_rotation(plan["sun_rotation"]["pitch"], plan["sun_rotation"]["yaw"])
-        self.assertTrue(sun[0] > 0 and sun[1] < 0 and sun[2] < 0, sun)
+        self.assertTrue(sun[0] < 0 and sun[1] > 0 and sun[2] < 0, sun)
+
+    def test_orientation_matches_the_site_grid(self):
+        # The rear points along the street grid's bearing turned half round: the carport faces the new street (D045).
+        site = json.loads((ROOT / "unreal/site/site.json").read_text(encoding="utf-8"))
+        self.assertAlmostEqual(DATA["site"]["plan_y_bearing_deg"], (site["layout"]["grid_bearing_deg"] + 180) % 360, places=6)
+        self.assertAlmostEqual(lm.bearing_of_house_direction(0, -1, DATA["site"]["plan_y_bearing_deg"]), 8.0, places=6)
 
     def test_azimuth_wraps_smoothly(self):
         a = lm.forward_from_rotation(*lm.sun_rotation_unreal(359.5, 40, 6.0))
@@ -134,7 +144,7 @@ class DirectionTests(unittest.TestCase):
     def test_site_orientation(self):
         bearing = DATA["site"]["plan_y_bearing_deg"]
         self.assertTrue(0 <= bearing < 360)
-        # The documented reading: front about 186, the living and dining side windows (the house's -X) about 276.
+        # The documented reading (D045): front about 8, the living and dining side windows (the house's -X) about 98.
         self.assertAlmostEqual(lm.bearing_of_house_direction(0, -1, bearing), (bearing + 180) % 360, places=9)
         self.assertAlmostEqual(lm.bearing_of_house_direction(-1, 0, bearing), (bearing + 270) % 360, places=9)
 
@@ -167,7 +177,7 @@ class LightUnitTests(unittest.TestCase):
 
     def test_face_instances_follow_type_and_output(self):
         names = {}
-        for fixture in DATA["fixtures"]:
+        for fixture in lm.all_fixtures(DATA):
             key = (fixture["type"], fixture["lumens"])
             names.setdefault(lm.diffuser_instance_name(DATA, fixture), set()).add(key)
         self.assertTrue(all(len(keys) == 1 for keys in names.values()), "one face instance per type and output")
@@ -212,7 +222,8 @@ class DataTests(unittest.TestCase):
             self.assertTrue(0 < kind["face_below_housing_cm"] <= 1 and 0 < kind["light_below_face_cm"] <= 1, name)
             self.assertGreaterEqual(kind["attenuation_radius_cm"], 500, f"{name}: reaches across its room")
             self.assertTrue(kind["cast_shadows"], f"{name}: without shadows a light passes through walls")
-            self.assertIn("RFI-007", kind["status"], f"{name}: an assumption, not a scheduled fixture")
+            self.assertTrue("RFI-007" in kind["status"] or "D047" in kind["status"],
+                            f"{name}: an assumption (the E-sheets' RFI-007, the street's D047), not a scheduled fixture")
 
 
 class FixtureTests(unittest.TestCase):
@@ -237,8 +248,10 @@ class FixtureTests(unittest.TestCase):
         for name in DATA["looks"]:
             plan = lm.look_plan(DATA, RECORD, name)
             self.assertEqual(plan["fixtures_on"], DATA["looks"][name]["fixtures_on"])
+            self.assertEqual([f["id"] for f in plan["fixtures"]], list(ROWS))
             for fixture in plan["fixtures"]:
-                _, ((x0, y0, z0), (x1, y1, _)) = lm.housing_bounds(RECORD, fixture["id"])
+                row = ROWS[fixture["id"]]
+                _, ((x0, y0, z0), (x1, y1, _)) = lm.fixture_housing(RECORD, row)
                 face, light = fixture["face_location_cm"], fixture["light_location_cm"]
                 self.assertAlmostEqual(face[0], (x0 + x1) * 50, places=6)
                 self.assertAlmostEqual(face[1], -(y0 + y1) * 50, places=6, msg="Y negated for Unreal")
@@ -248,7 +261,38 @@ class FixtureTests(unittest.TestCase):
                 self.assertTrue(all(f <= h for f, h in zip(fixture["face_m"], fixture["housing_m"])), "face fits the housing")
                 self.assertAlmostEqual(fixture["face_luminance_nits"],
                                        fixture["lumens"] / (math.pi * fixture["face_m"][0] * fixture["face_m"][1]), places=2)
-                self.assertEqual(fixture["on"], plan["fixtures_on"])
+                if "on_in_looks" in row:  # a street light: on in the looks it names only, whatever the look's switch
+                    self.assertEqual(fixture["on"], name in row["on_in_looks"], f"{fixture['id']} in {name}")
+                else:
+                    self.assertEqual(fixture["on"], plan["fixtures_on"])
+
+    def test_street_lights(self):
+        site = DATA["site_fixtures"]
+        self.assertTrue(site, "S15 step 3 part 2 (D047): the street lights")
+        ids = [f["id"] for f in site]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertFalse(set(ids) & {f["id"] for f in DATA["fixtures"]})
+        for fixture in site:
+            self.assertTrue(fixture["id"].startswith("S15-SL") and ASSET_NAME.match(fixture["id"].replace("-", "_")))
+            self.assertEqual(fixture["type"], "cobra_head_led")
+            self.assertTrue(1000 <= fixture["lumens"] <= 20000, fixture["id"])
+            self.assertEqual(fixture["on_in_looks"], ["twilight"], "D047: lit only in the twilight look")
+            self.assertTrue(DATA["looks"]["twilight"].get("twilight"))
+            (x0, y0, z0), (x1, y1, z1) = fixture["housing_bounds_m"]
+            self.assertTrue(x0 < x1 and y0 < y1 and z0 < z1, fixture["id"])
+            self.assertLess(y1, 0.0, f"{fixture['id']}: over the street, in front of the house")
+            self.assertTrue(ASSET_NAME.match(lm.diffuser_instance_name(DATA, fixture)), fixture["id"])
+        for name, look in DATA["looks"].items():
+            on = [f["id"] for f in lm.look_plan(DATA, RECORD, name)["fixtures"] if f["id"] in ids and f["on"]]
+            self.assertEqual(on, ids if name == "twilight" else [], name)
+
+    def test_a_misspelt_look_in_on_in_looks_is_refused(self):
+        data = json.loads(json.dumps(DATA))
+        data["site_fixtures"][0]["on_in_looks"] = ["twilght"]
+        with self.assertRaises(ValueError):
+            lm.look_plan(data, RECORD, "day")
+        for fixture in lm.all_fixtures(DATA):
+            self.assertTrue(set(fixture.get("on_in_looks", [])) <= set(DATA["looks"]), fixture["id"])
 
     def test_unknown_look_is_refused(self):
         with self.assertRaises(ValueError):
@@ -290,6 +334,9 @@ class ExposureAreaTests(unittest.TestCase):
                 self.assertEqual(holding, [], fixture["id"])
             else:
                 self.assertTrue(holding, f"{fixture['id']} ({fixture['room']}) is in no inside box")
+        for fixture in DATA["site_fixtures"]:  # the street lights stand outside, under the outside exposure
+            (x0, y0, z0), (x1, y1, _) = fixture["housing_bounds_m"]
+            self.assertEqual(inside_boxes_holding(((x0 + x1) / 2, (y0 + y1) / 2, z0 - 0.3)), [], fixture["id"])
 
     def test_unreal_boxes_negate_y(self):
         for box, plan in zip(DATA["exposure"]["inside"], lm.inside_volume_plan(DATA)):

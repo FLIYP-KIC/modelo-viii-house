@@ -45,6 +45,54 @@
    "unreal_folder": "/Game/House/Textures/ambientCG",
    "covers_m": 1.1, "aspect": 0.5, "linear_mean": [0.482, 0.482, 0.482],
    "why": "ambientCG Concrete 034, the owner's pick for the polished concrete (S13 step 3, D041): smooth trowelled concrete with soft mottling. ambientCG gives its size, 110 x 55 cm (the 2048 x 1024 photo), so it repeats every 1.1 m across and 0.55 m along. No ARM map: a polished floor's roughness is even; the colour map is a neutral grey (linear mean 0.482, measured)"},
+  "Ground109": {
+   "files": {
+    "BaseColor": "Ground109_2K-JPG_Color.jpg",
+    "Normal": "Ground109_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 2.8,
+   "linear_mean": [0.213, 0.162, 0.093],
+   "why": "ambientCG Ground 109, the owner's download for the dry ground (S15, 2026-11-30): beige-brown dry dirt with small pebbles, the bare graded ground around a new subdivision. ambientCG gives its size, about 2.8 x 2.8 m (the 2048 x 2048 photo). No ARM map: the ground's roughness is even; the colour map's linear mean measured (0.213, 0.162, 0.093)"
+  },
+  "Grass007": {
+   "files": {
+    "BaseColor": "Grass007_2K-JPG_Color.jpg",
+    "Normal": "Grass007_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 2.0,
+   "linear_mean": [0.12, 0.216, 0.023],
+   "why": "ambientCG Grass 007, the owner's download for the lawns (S15, 2026-11-30): a yard lawn with weeds and small bare patches, whose variety hides its repeat. ambientCG states no size (a procedural set); 2.0 m across is judged from the photo: its weed rosettes, about 150 px of 2048, are taken as 15-20 cm, its round leaves (about 18 px) as 1.5-2 cm. No ARM map; the colour map's linear mean measured (0.12, 0.216, 0.023)"
+  },
+  "Asphalt020L": {
+   "files": {
+    "BaseColor": "Asphalt020L_2K-JPG_Color.jpg",
+    "Normal": "Asphalt020L_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 4.6,
+   "linear_mean": [0.155, 0.158, 0.145],
+   "why": "ambientCG Asphalt 020 L, the owner's download for the new street (S15, 2026-11-30): clean, smooth, dark grey asphalt with a fine stone mix (about 1-2 cm), a recently paved residential street. ambientCG gives its size, 4.6 x 4.6 m (the 2048 x 2048 photo), so it repeats about twice across the 8 m street and its soft blotches hide the repeat. No ARM map: the street's roughness is even; the colour map's linear mean measured (0.155, 0.158, 0.145)"
+  },
+  "Concrete048": {
+   "files": {
+    "BaseColor": "Concrete048_2K-JPG_Color.jpg",
+    "Normal": "Concrete048_2K-JPG_NormalDX.jpg"
+   },
+   "source_folder": "~/Tools/quarantine/2026-11-30-s15-ambientcg",
+   "evidence": "evidence/lookdev/2026-11-30-s15-texture-downloads.json",
+   "unreal_folder": "/Game/House/Textures/ambientCG",
+   "covers_m": 1.0,
+   "linear_mean": [0.363, 0.314, 0.243],
+   "why": "ambientCG Concrete 048, the owner's download for the site's paving (S15, 2026-12-01): a broom-finished slab, fine brush lines running one way (along V) with a few pinholes; the only broom finish among ambientCG's concretes. ambientCG gives no size: about 1.0 m across is judged from the photo (brush lines about 15 px apart taken as about 7 mm, pinholes 4-6 px as 2-3 mm). No ARM map: the paving's roughness is even; the colour map's linear mean measured (0.363, 0.314, 0.243), a beige concrete"
+  },
   "cotton_jersey": {
    "files": {"BaseColor": "cotton_jersey_diff_2k.jpg", "Normal": "cotton_jersey_nor_dx_2k.png", "ARM": "cotton_jersey_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
@@ -54,9 +102,15 @@
    "files": {"BaseColor": "hessian_380_diff_2k.jpg", "Normal": "hessian_380_nor_dx_2k.png", "ARM": "hessian_380_arm_2k.jpg"},
    "source_folder": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging", "evidence": "evidence/lookdev/2026-11-09-s11-staging-downloads.json",
    "covers_m": 0.274, "linear_mean": [0.434, 0.28, 0.147], "arm_roughness_mean": 0.589,
-   "why": "Poly Haven Hessian 380 (S11 staging, D028): the built rug's flat-woven jute"}
+   "why": "Poly Haven Hessian 380 (S11 staging, D028): the built rug's flat-woven jute"},
+  "jacaranda_tree": {"files": {"BaseColor": "textures/jacaranda_tree_leaves_diff_1k.jpg", "Normal": "textures/jacaranda_tree_leaves_nor_gl_1k.jpg", "ARM": "textures/jacaranda_tree_leaves_arm_1k.jpg", "Alpha": "jacaranda_tree_leaves_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "island_tree_02": {"files": {"BaseColor": "textures/island_tree_02_leaves_diff_1k.jpg", "Normal": "textures/island_tree_02_leaves_nor_gl_1k.jpg", "ARM": "textures/island_tree_02_leaves_arm_1k.jpg", "Alpha": "island_tree_02_leaves_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "searsia_lucida": {"files": {"BaseColor": "textures/searsia_lucida_diff_1k.jpg", "Normal": "textures/searsia_lucida_nor_gl_1k.jpg", "ARM": "textures/searsia_lucida_arm_1k.jpg", "Alpha": "searsia_lucida_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "periwinkle_plant": {"files": {"BaseColor": "textures/periwinkle_plant_diff_1k.jpg", "Normal": "textures/periwinkle_plant_nor_gl_1k.jpg", "ARM": "textures/periwinkle_plant_arm_1k.jpg", "Alpha": "periwinkle_plant_opacity_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"},
+  "grass_medium_01": {"files": {"BaseColor": "textures/grass_medium_01_diff_1k.jpg", "Normal": "textures/grass_medium_01_nor_gl_1k.jpg", "ARM": "textures/grass_medium_01_arm_1k.jpg", "Alpha": "grass_medium_01_alpha_1k.png"}, "normal_format": "opengl", "source_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants", "evidence": "evidence/lookdev/2026-12-01-s15-plants-downloads.json", "role_sources": {"Alpha": {"source_folder": "~/Tools/quarantine/2026-12-02-s15-polyhaven-plant-alphas", "evidence": "evidence/lookdev/2026-12-02-s15-plant-alpha-downloads.json"}}, "why": "S15 LOOK-005: the plant's leaf photographs from its glTF download and its transparency map (a later download)"}
  },
  "default_texture_set": "painted_plaster_wall",
+ "default_foliage_set": "jacaranda_tree",
  "masters": {
   "M_Arch_Opaque": {"kind": "opaque", "tile_grid": true, "metallic": false, "grain": false,
                     "use": "plaster, concrete, stone, tile, roofing, ground"},
@@ -67,7 +121,9 @@
   "M_Arch_Ceramic": {"kind": "opaque", "tile_grid": false, "metallic": false, "grain": false,
                      "use": "glazed porcelain: sanitary ware, plates, fittings"},
   "M_Arch_Glass": {"kind": "glass",
-                   "use": "thin translucent, refraction-free architectural glass and still water; never on Nanite meshes"}
+                   "use": "thin translucent, refraction-free architectural glass and still water; never on Nanite meshes"},
+  "M_Plant_Foliage": {"kind": "foliage", "use": "photographed leaves on cards, cut out by a transparency map, light passing through (S15 plants)"},
+  "M_Site_Wire": {"kind": "wire", "use": "overhead wires: real thickness up close, kept about a pixel wide from afar; only on meshes without Nanite"}
  },
  "parameters": {
   "opaque": {
@@ -116,6 +172,19 @@
     "Specular": {"default": 0.5, "range": [0.3, 1.0], "group": "Glass"}
    },
    "vectors": {"Tint": {"default": [0.85, 0.92, 0.9], "group": "Glass"}}
+  },
+  "foliage": {
+   "scalars": {"Translucency": {"default": 0.6, "range": [0.0, 1.0], "group": "Leaves", "why": "the light a leaf lets through, as a share of its own colour"}},
+   "vectors": {"LeafTint": {"default": [1.0, 1.0, 1.0], "group": "Leaves", "why": "multiplies the leaf photo; 1 = as photographed"}}
+  },
+  "wire": {
+   "scalars": {
+    "Roughness": {"default": 0.55, "range": [0.02, 1.0], "group": "Wire"},
+    "WireRadius_cm": {"default": 0.9, "range": [0.1, 5.0], "group": "Wire", "why": "the modelled radius of the thin wires (site_street.WIRES)"},
+    "MinPixels": {"default": 1.2, "range": [0.0, 4.0], "group": "Wire", "why": "a wire never draws thinner than this many pixels; 0 = its real size"},
+    "MaxWiden_cm": {"default": 6.0, "range": [0.0, 10.0], "group": "Wire", "why": "the most its radius may grow, so far wires do not become ropes"}
+   },
+   "vectors": {"BaseColor": {"default": [0.035, 0.035, 0.035], "group": "Wire"}}
   }
  },
  "instances": [
@@ -253,7 +322,57 @@
    "why": "S11 staging (D028), no Blender material: the built rug's natural flat-woven jute, placed by staging_place.py"},
   {"name": "MI_Staging_Screen", "parent": "M_Arch_Metal", "status": "staging",
    "base_colour": [0.02, 0.02, 0.02], "scalars": {"Metallic": 0.0, "Roughness": 0.06},
-   "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"}
+   "why": "S11 family room (STAGE-001), no Blender material: the built TV's screen, switched off: near-black glass with a sharp reflection (the coated-metal master with Metallic 0, as for dark appliances)"},
+  {"name": "MI_Site_DryGround", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Ground109",
+   "target_colour": [0.24, 0.2, 0.13], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.95, "NormalStrength": 0.8, "TextureContrast": 0.75, "MacroAmount": 0.3, "MacroScale_m": 20.0},
+   "why": "S15 step 2 (D045), no Blender material: the lidar ground around the lot (unreal/site/site.json): Santa Isabel's dry south coast, bare soil and dry grass, a flat stand-in until a CC0 ground texture is chosen (each download asked first). 2026-11-30: the owner's download, ambientCG Ground 109 (dry dirt with pebbles), at its stated 2.8 m; the target colour a little lighter and less saturated than the photo's mean (0.213, 0.162, 0.093), toward the pale graded ground of the satellite picture. Its first pictures showed the 2.8 m repeat as a grid from above: the large-scale variation is at the master's most (0.3 over 20 m) and the photo's contrast at 0.75"},
+  {"name": "MI_Site_Lawn", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Grass007",
+   "target_colour": [0.12, 0.17, 0.025], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.9, "NormalStrength": 0.6, "TextureContrast": 0.85, "MacroAmount": 0.25, "MacroScale_m": 6.0},
+   "why": "S15 step 2 (D045), no Blender material: the lots' lawns and planting strips, a Bermuda-grass green dulled by the dry season; a flat stand-in until grass and a texture come in step 3. 2026-11-30: the owner's download, ambientCG Grass 007 (a lawn with weeds and bare patches), at a judged 2.0 m; large-scale variation 0.25 over 6 m and contrast 0.85 against a visible repeat (the dry ground's first pictures). The target colour is the photo's own hue a little less green (tint 1.0, 0.79, 1.09): a first target (0.12, 0.16, 0.06), the stand-in's greyer green, multiplied the photo's blue by 2.6 and turned its brown stems purple in Unreal"},
+  {"name": "MI_Site_Asphalt", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Asphalt020L",
+   "target_colour": [0.1, 0.1, 0.1], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.85, "NormalStrength": 0.7, "MacroAmount": 0.1, "MacroScale_m": 12.0},
+   "why": "S15 step 2 (D045), no Blender material: the new street, a weathered asphalt grey (about 0.1 albedo). 2026-11-30: the owner's download, ambientCG Asphalt 020 L (clean, smooth, dark grey), at its stated 4.6 m; the target colour keeps the stand-in's grey (tint 0.65, 0.63, 0.69: the photo darker, its hue kept); large-scale variation 0.1 over 12 m, the soft wear of a street a few years old, and the photo's contrast as taken"},
+  {"name": "MI_Site_Concrete", "parent": "M_Arch_Opaque", "status": "proposed", "texture_set": "Concrete048",
+   "target_colour": [0.45, 0.43, 0.38], "switches": {"UseBaseColorTex": true, "UseNormalTex": true, "UseARMTex": false},
+   "scalars": {"Roughness": 0.8, "NormalStrength": 0.8, "TextureContrast": 0.8, "MacroAmount": 0.12, "MacroScale_m": 4.0},
+   "why": "S15 (D045's broom-finished driveway), no Blender material: the site's paving (driveways, walks, sidewalks, aprons and curbs), until 2026-12-01 on the house's MI_Concrete_Exposed. The owner's download, ambientCG Concrete 048 (a broom finish), at a judged 1.0 m; its own instance so the house's approved concrete stays as it is (the master's indicative driveway and walk are not imported, group 10). The target colour is a light concrete grey a touch warmer than the house's (0.45, 0.44, 0.42): toned to that exactly, the beige photo's light streaks turned bluish (tint 1.24, 1.37, 1.56 now, spread 1.26). Contrast 0.8 softens the photo's stains; large-scale variation 0.12 over 4 m against its 1 m repeat. The brush lines run along V, which the site's planar UVs put along house Y: across the sidewalks, along the driveways and walks"},
+  {"name": "MI_Site_Paint_Sand", "parent": "MI_Plaster_WarmWhite", "status": "proposed", "base_colour": [0.62, 0.53, 0.4],
+   "why": "S15 step 3 (D047), no Blender material: one of the four paints of the neighbours' copies of this house and the existing houses behind (site.json neighbours.paints), a sand beige common on Puerto Rico's concrete houses; the house's plaster with only its colour changed"},
+  {"name": "MI_Site_Paint_Grey", "parent": "MI_Plaster_WarmWhite", "status": "proposed", "base_colour": [0.5, 0.51, 0.5],
+   "why": "S15 step 3 (D047), no Blender material: a neighbours' paint (site.json neighbours.paints), a light grey; the house's plaster with only its colour changed"},
+  {"name": "MI_Site_Paint_Yellow", "parent": "MI_Plaster_WarmWhite", "status": "proposed", "base_colour": [0.74, 0.64, 0.4],
+   "why": "S15 step 3 (D047), no Blender material: a neighbours' paint (site.json neighbours.paints), a pale yellow; the house's plaster with only its colour changed"},
+  {"name": "MI_Site_NeighbourGlass", "parent": "M_Arch_Opaque", "status": "proposed", "base_colour": [0.03, 0.035, 0.04],
+   "scalars": {"Roughness": 0.08, "MacroAmount": 0.0},
+   "why": "S15 step 3 (D047), no Blender material: the windows and glass doors of the neighbours' copies of this house. They have no rooms behind them, so the house's clear glass would show empty shells; an opaque dark, glossy glass reads as windows with dim rooms behind, as neighbours' windows do by day, and costs less than 29 houses of translucent glass"},
+  {"name": "MI_Site_Galvanized", "parent": "M_Arch_Metal", "status": "proposed", "base_colour": [0.5, 0.51, 0.52],
+   "scalars": {"Metallic": 1.0, "Roughness": 0.55},
+   "why": "S15 step 3 part 2 (D047), no Blender material: the street's steel (the poles' crossarms, insulator pins and brackets, the street lights' arms and heads): weathered hot-dip galvanising, a dull light grey metal"},
+  {"name": "MI_Site_Wire", "parent": "M_Site_Wire", "status": "proposed", "base_colour": [0.035, 0.035, 0.035],
+   "scalars": {"Roughness": 0.55},
+   "why": "S15 step 3 part 2 (D047), no Blender material: the overhead wires (primaries, neutral, telephone and cable): seen against the sky they read dark, whether bare aluminium or black-jacketed"},
+  {"name": "MI_Site_Hydrant", "parent": "M_Arch_Metal", "status": "proposed", "base_colour": [0.8, 0.56, 0.04],
+   "scalars": {"Metallic": 0.0, "Roughness": 0.45},
+   "why": "S15 step 3 part 2 (D047), no Blender material: the fire hydrant's paint, a yellow, as many hydrants are (proposed: Puerto Rico's own hydrant colours were not found); a paint on iron, so Metallic 0"},
+  {"name": "MI_Site_FarGround", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.24, 0.2, 0.13], "scalars": {"Roughness": 0.95, "MacroAmount": 0.0},
+   "why": "S15 (D046), no Blender material: the far land around the lidar ground, out to 9.5 km and its flat skirt. Starts as MI_Site_DryGround's colour (since 2026-11-30 its textured target colour) so their joint 220 m out does not show; its own instance because that model has 1 UV unit = 1 km (site.json far.uv_m): a texture here would map by world position (WorldAligned)"},
+  {"name": "MI_Site_Sea", "parent": "M_Arch_Opaque", "status": "proposed",
+   "base_colour": [0.02, 0.06, 0.08], "scalars": {"Roughness": 0.08, "MacroAmount": 0.0},
+   "why": "S15 (D046), no Blender material: the Caribbean about 8 km south of the lot, one flat plane at sea level; a dark blue-green with a sharp sky reflection, seen only from far away. A stand-in, not a water shader"},
+  {"name": "MI_Plant_Jacaranda", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "jacaranda_tree",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of jacaranda_tree (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_IslandTree", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "island_tree_02",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of island_tree_02 (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Searsia", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "searsia_lucida",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of searsia_lucida (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Periwinkle", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "periwinkle_plant",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of periwinkle_plant (unreal/site/plants.json models materials)"},
+  {"name": "MI_Plant_Grass", "parent": "M_Plant_Foliage", "status": "proposed", "texture_set": "grass_medium_01",
+   "why": "S15 LOOK-005, no Blender material: the cut-out leaves of grass_medium_01 (unreal/site/plants.json models materials)"}
  ],
  "object_overrides": [
   {"instance": "MI_Metal_Chrome_Kitchen", "group": "09", "blender": "Fixture | Chrome",

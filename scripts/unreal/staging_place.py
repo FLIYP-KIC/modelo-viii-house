@@ -25,6 +25,22 @@ From unreal/staging/staging.json, in this order:
    (IMPORT-001), and makes L_House the current level again.
 
 It never touches the house's imported actors or their sub-levels. verify_house.py needs --allow "Staging" afterwards.
+
+S15 (D045) places the site with the same script: --staging unreal/site/site.json (sub-level L_House_Site, outliner
+folder "Site", label prefix "Site | "; two models built by scripts/run_site_build.py in house coordinates, whose
+bounds come from their build record: "bounds_from_record"); verify_house.py then needs --allow "Site" as well.
+S15 step 3 (D047): a built piece may name its own instance for a slot ("materials": {slot: instance}), so one model
+placed many times (the copies of the house on the street's other lots) takes a different paint on each; every slot it
+names must be one of the mesh's, and every instance must exist.
+S15 step 3 part 3 (D047), the plants (--staging unreal/site/plants.json, sub-level L_House_Plants): a piece may carry a
+uniform "scale" (read back like its place and turn), and a Poly Haven model may name a look-dev instance for a slot of
+its mesh ("materials": {slot: instance}, LOOK-005: the leaves, cut out by their transparency map, where the imported
+material drew them solid; set on the mesh itself, read back and saved, and then no slot may draw translucent) and may
+ask for no collision ("collision": false: its mesh is set to simple-as-complex with no simple shapes and the
+NoCollision profile, saved, so its actors are placed without physics built from millions of leaf triangles). Both run
+before any piece is placed, on every run. verify_house.py then needs --allow "Plants" too.
+"retired_models" (LOOK-004): models this list used to have; once the new pieces are placed and saved, each one's folder
+under <content> is deleted if nothing outside it uses it (left, with a warning, otherwise: run the script again).
 Writes work/staging-place-<mode>-<UTC>.json.
 """
 
@@ -32,6 +48,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import math
 from pathlib import Path
 import re
 import sys
@@ -42,6 +59,10 @@ HERE = Path(__file__).resolve().parent
 OUTLINER_FOLDER = "Staging"
 SOURCE_TAG = "staging_source_sha256"
 BOUNDS_TOLERANCE_CM = 1.0
+SCALE_TOLERANCE = 1e-4
+BOUNDS_RELATIVE = 1e-6  # plus this share of the bound: float32 keeps about 7 digits (the S15 far land reaches 200 km)
+COMPONENT_SETTINGS = {"affect_distance_field_lighting", "affect_dynamic_indirect_lighting", "cast_shadow",
+                      "visible_in_ray_tracing"}
 assets_lib = unreal.EditorAssetLibrary
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 levels_sub = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -84,8 +105,15 @@ def checked_source(data, model, spec):
         record = json.loads(common.repo_path(data["built"]["record"], ".json", "exports").read_text(encoding="utf-8"))
         rows = [r for r in record["pieces"] if r["piece"] == model]
         if record.get("status") != "built" or len(rows) != 1:
-            raise RuntimeError(f"{model}: not in {data['built']['record']}; run scripts/run_staging_build.py")
-        folder, source, extent = common.REPO, common.REPO / rows[0]["file"], pieces_lib.extent(pieces_lib.PIECES[model])
+            raise RuntimeError(f"{model}: not in {data['built']['record']}; run its build (scripts/run_staging_build.py "
+                               "or scripts/run_site_build.py)")
+        # a staging piece's extent comes from its boxes; a site model (S15) is built in house coordinates and its
+        # record carries its bounds
+        if data["built"].get("bounds_from_record"):
+            extent = tuple(map(tuple, rows[0]["bounds_m"]))
+        else:
+            extent = pieces_lib.extent(pieces_lib.PIECES[model])
+        folder, source = common.REPO, common.REPO / rows[0]["file"]
     for row in rows:
         path = folder / row["file"]
         if not path.is_file() or sha256(path) != row["sha256"]:
@@ -168,8 +196,10 @@ def bounds_report(mesh, extent):
     box = mesh.get_bounding_box()
     got = ((box.min.x, box.min.y, box.min.z), (box.max.x, box.max.y, box.max.z))
     drift = max(abs(a - b) for a, b in zip(got[0] + got[1], want[0] + want[1]))
-    if drift > BOUNDS_TOLERANCE_CM:
-        raise RuntimeError(f"{mesh.get_name()}: bounds {got} differ from the model's {want} by {drift:.2f} cm")
+    allowed = BOUNDS_TOLERANCE_CM + BOUNDS_RELATIVE * max(abs(v) for v in want[0] + want[1])
+    if drift > allowed:
+        raise RuntimeError(f"{mesh.get_name()}: bounds {got} differ from the model's {want} by {drift:.2f} cm "
+                           f"(allowed {allowed:.2f})")
     return {"bounds_cm": [list(got[0]), list(got[1])], "bounds_drift_cm": round(drift, 3)}
 
 
@@ -233,26 +263,168 @@ def place(data, piece, mesh, built_materials, new):
     if actor is None:
         raise RuntimeError(f"could not place {piece['name']}")
     new.append(actor)
+    scale = piece_scale(piece)
+    if scale != 1.0:
+        actor.set_actor_scale3d(unreal.Vector(scale, scale, scale))
     return dress(data, piece, actor, location, built_materials)
+
+
+def piece_scale(piece):
+    scale = float(piece.get("scale", 1.0))
+    if not 0.01 <= scale <= 100.0:
+        raise RuntimeError(f"{piece['name']}: scale {scale} is not a size this script places")
+    return scale
 
 
 def dress(data, piece, actor, location, built_materials):
     actor.set_actor_label(f"{data['label_prefix']}{piece['name']}")
-    actor.set_folder_path(OUTLINER_FOLDER)
-    slots = {}
+    actor.set_folder_path(data.get("outliner_folder", OUTLINER_FOLDER))
+    slots, by_slot, by_name = {}, *built_materials
+    overrides = piece.get("materials", {})
     if data["models"][piece["model"]]["source"] == "built":
-        component = actor.static_mesh_component
+        component, used = actor.static_mesh_component, set()
         for index, slot in enumerate(component.get_material_slot_names()):
-            match = next((m for s, m in built_materials.items() if key(s) == key(slot)), None)
+            own = next((s for s in overrides if key(s) == key(slot)), None)
+            match = by_name[overrides[own]] if own else next((m for s, m in by_slot.items() if key(s) == key(slot)), None)
             if match is None:
                 raise RuntimeError(f"{piece['name']}: slot '{slot}' has no look-dev instance in staging.json")
             component.set_material(index, match)
             slots[str(slot)] = match.get_name()
+            used.update({own} - {None})
+        if set(overrides) - used:
+            raise RuntimeError(f"{piece['name']}: its materials name slots the mesh lacks: {sorted(set(overrides) - used)}")
+    elif overrides:
+        raise RuntimeError(f"{piece['name']}: only a built piece's slots take instances by name")
+    settings = component_settings(piece, actor.static_mesh_component)
     got = actor.get_actor_location()
     if max(abs(a - b) for a, b in zip((got.x, got.y, got.z), (location.x, location.y, location.z))) > 0.01:
         raise RuntimeError(f"{piece['name']} did not land where it was placed")
-    return {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
-            "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
+    # its turn too, by the direction it faces (any of a rotator's equal forms gives the same vector)
+    yaw, forward = math.radians(pieces_lib.yaw_unreal(piece["facing_deg"])), actor.get_actor_forward_vector()
+    if max(abs(forward.x - math.cos(yaw)), abs(forward.y - math.sin(yaw)), abs(forward.z)) > 1e-4:
+        raise RuntimeError(f"{piece['name']} did not turn to its facing")
+    scale, got_scale = piece_scale(piece), actor.get_actor_scale3d()
+    if max(abs(v - scale) for v in (got_scale.x, got_scale.y, got_scale.z)) > SCALE_TOLERANCE:
+        raise RuntimeError(f"{piece['name']} did not take its scale {scale}")
+    placed = {"label": actor.get_actor_label(), "model": piece["model"], "location_cm": [round(v, 2) for v in (got.x, got.y, got.z)],
+              "yaw": round(actor.get_actor_rotation().yaw, 3), "materials": slots}
+    if settings:
+        placed["component"] = settings
+    if scale != 1.0:
+        placed["scale"] = scale
+    return placed
+
+
+def component_settings(piece, component):
+    """A piece's own mesh-component settings (site.json "component", the S15 far land): only those in
+    COMPONENT_SETTINGS, each read back."""
+    wanted = piece.get("component", {})
+    unknown = sorted(set(wanted) - COMPONENT_SETTINGS)
+    if unknown:
+        raise RuntimeError(f"{piece['name']}: component settings {unknown} are not ones this script sets")
+    for name, value in wanted.items():
+        component.set_editor_property(name, value)
+        if component.get_editor_property(name) != value:
+            raise RuntimeError(f"{piece['name']}: {name} did not take the value {value}")
+    return dict(wanted)
+
+
+TRANSLUCENT_MODES = ("BLEND_TRANSLUCENT", "BLEND_ADDITIVE", "BLEND_MODULATE", "BLEND_ALPHA_COMPOSITE", "BLEND_ALPHA_HOLDOUT")
+
+
+def drawn_blend(material):
+    """The blend mode the material draws with now (UMaterialInterface.GetBlendMode, which a material instance takes
+    from its applied overrides), as a name; None where this engine does not expose it to Python."""
+    getter = getattr(material, "get_blend_mode", None)
+    return getattr(getter(), "name", str(getter())) if getter else None
+
+
+def mesh_materials(model, spec, mesh, instances):
+    """A Poly Haven model's "materials" ({slot: look-dev instance}, S15 plants): set on the mesh, so every actor of it
+    takes them, read back and saved; then no slot of the mesh may draw translucent. {slot: instance name}."""
+    wanted = spec.get("materials", {})
+    if not wanted:
+        return {}
+    slots = [str(s.get_editor_property("material_slot_name")) for s in mesh.get_editor_property("static_materials")]
+    missing = sorted(w for w in wanted if key(w) not in {key(s) for s in slots})
+    if missing:
+        raise RuntimeError(f"{model}: its mesh has no slot {missing} (it has {slots}); nothing was placed")
+    by_key, changed, done = {key(w): instances[name] for w, name in wanted.items()}, False, {}
+    for index, slot in enumerate(slots):
+        instance = by_key.get(key(slot))
+        if instance is None:
+            continue
+        if mesh.get_material(index) != instance:
+            mesh.set_material(index, instance)
+            changed = True
+        if mesh.get_material(index) != instance:
+            raise RuntimeError(f"{model}: slot '{slot}' did not take {instance.get_name()}; nothing was placed")
+        done[slot] = instance.get_name()
+    if changed and not assets_lib.save_loaded_asset(mesh, False):
+        raise RuntimeError(f"could not save {mesh.get_path_name()}")
+    drawn = {slot: drawn_blend(mesh.get_material(index)) for index, slot in enumerate(slots)}
+    still = sorted(f"{slot} ({mode})" for slot, mode in drawn.items() if mode in TRANSLUCENT_MODES)
+    if still:
+        raise RuntimeError(f"{model}: slots still drawn translucent: {still}; nothing was placed")
+    if None in drawn.values():
+        unreal.log_warning(f"staging_place: {model}: this engine does not report a material's drawn blend mode to "
+                           "Python; the slots were set and saved but their blend mode was not read back")
+    return done
+
+
+def collision_off(model, spec, mesh):
+    """A model with "collision": false (S15 plants): before any of its actors is placed, its mesh gets simple-as-complex
+    collision with no simple shapes (nothing to build from its triangles) and the NoCollision profile, read back and
+    saved. True if it changed. apply_mesh_rules.py --no-collision checks the same afterwards."""
+    if spec.get("collision", True):
+        return False
+    body = mesh.get_editor_property("body_setup")
+    changed = False
+    if body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX:
+        body.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX)
+        changed = True
+    instance = body.get_editor_property("default_instance")
+    if instance.get_editor_property("collision_enabled") != unreal.CollisionEnabled.NO_COLLISION:
+        instance.set_editor_property("collision_profile_name", "NoCollision")
+        instance.set_editor_property("collision_enabled", unreal.CollisionEnabled.NO_COLLISION)
+        body.set_editor_property("default_instance", instance)
+        changed = True
+    back = body.get_editor_property("default_instance").get_editor_property("collision_enabled")
+    if (body.get_editor_property("collision_trace_flag") != unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX
+            or back != unreal.CollisionEnabled.NO_COLLISION):
+        raise RuntimeError(f"{model}: its mesh did not take 'no collision'; nothing was placed")
+    if changed and not assets_lib.save_loaded_asset(mesh, False):
+        raise RuntimeError(f"could not save {mesh.get_path_name()}")
+    return changed
+
+
+def check_lists(data):
+    """What must hold before anything changes: only a Poly Haven model names materials for its mesh's slots (a built
+    one takes them by piece), and a retired model is a plain name that the list no longer has."""
+    wrong = sorted(m for m, spec in data["models"].items() if spec.get("materials") and spec["source"] != "polyhaven")
+    if wrong:
+        raise RuntimeError(f"{wrong}: only a Poly Haven model's slots take instances in \"models\"; nothing was changed")
+    wrong = sorted(m for m in data.get("retired_models", []) if m in data["models"] or not re.fullmatch(r"[a-z0-9_]+", m))
+    if wrong:
+        raise RuntimeError(f"retired_models {wrong} are still models of this list, or no model's name; nothing was changed")
+
+
+def delete_retired(data):
+    """Delete the folders of the list's retired models that nothing outside them uses any more: {model: what was done}."""
+    done = {}
+    for model in data.get("retired_models", []):
+        folder = f"{data['content']}/{model}"
+        if not assets_lib.does_directory_exist(folder):
+            continue
+        assets = assets_lib.list_assets(folder, recursive=True, include_folder=False)
+        users = sorted({str(user) for path in assets for user in assets_lib.find_package_referencers_for_asset(path, False)
+                        if not str(user).startswith(f"{folder}/")})
+        if users:
+            unreal.log_warning(f"staging_place: the retired {folder} is still used by {users}: left as it is, run this again")
+            done[model] = f"left: used by {users}"
+        else:
+            done[model] = f"deleted ({len(assets)} assets)" if assets_lib.delete_directory(folder) else "could not be deleted"
+    return done
 
 
 def save_levels(world, level, persistent):
@@ -264,20 +436,26 @@ def save_levels(world, level, persistent):
 
 
 def built_instances(data):
-    """({slot: look-dev instance}, the instances' folder)."""
+    """(({slot: look-dev instance}, {instance name: instance} for the pieces' and models' own "materials"), the
+    instances' and the masters' folders)."""
     lookdev = json.loads(common.repo_path("unreal/lookdev/materials.json", ".json", "unreal").read_text(encoding="utf-8"))
-    found, folder = {}, lookdev["folders"]["instances"]
-    for slot, name in data["built"]["materials"].items():
+    folder = lookdev["folders"]["instances"]
+    names = set(data.get("built", {}).get("materials", {}).values())
+    names.update(n for row in [*data["pieces"], *data["models"].values()] for n in row.get("materials", {}).values())
+    loaded = {}
+    for name in sorted(names):
         path = f"{folder}/{name}.{name}"
         if not assets_lib.does_asset_exist(path):
             raise RuntimeError(f"{path} does not exist; run lookdev_build.py first. Nothing was changed")
-        found[slot] = assets_lib.load_asset(path)
-    return found, folder
+        loaded[name] = assets_lib.load_asset(path)
+    by_slot = {slot: loaded[name] for slot, name in data.get("built", {}).get("materials", {}).items()}
+    return (by_slot, loaded), (folder, lookdev["folders"]["masters"])
 
 
 def run_place(data, world, persistent, report):
+    check_lists(data)
     plans = {model: plan_model(data, model, spec) for model, spec in data["models"].items()}  # nothing changes yet
-    built, instances_folder = built_instances(data)
+    built, material_folders = built_instances(data)
     pipelines = staging_pipelines(data) if any(p["state"] == "import" for p in plans.values()) else None
     meshes, models = {}, {}
     for model, item in plans.items():
@@ -288,6 +466,11 @@ def run_place(data, world, persistent, report):
         meshes[model] = mesh
         models[model] = {"source": str(item["source"]), "files_checked": item["files_checked"],
                          "imported_now": item["state"] == "import", "mesh": mesh.get_path_name(), **checked}
+        slots = mesh_materials(model, data["models"][model], mesh, built[1])
+        if slots:
+            models[model]["materials"] = slots
+        if not data["models"][model].get("collision", True):
+            models[model]["collision_off_set_now"] = collision_off(model, data["models"][model], mesh)
     old, _ = placed_actors(data)
     level, created = staging_level(world, data["sublevel"])
     new, pieces = [], []
@@ -307,12 +490,14 @@ def run_place(data, world, persistent, report):
         actors_sub.destroy_actor(actor)
     save_levels(world, level, persistent)
     # An instance's first use on a Nanite mesh switches on its Nanite usage flag and marks it unsaved (S10, and the
-    # two staging fabrics in S11 step 4); save those instances, and only those, as lookdev_assign.py does.
-    dirty = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages() if p.get_name().startswith(f"{instances_folder}/")]
+    # two staging fabrics in S11 step 4), or its master (the wires' model arrives with Nanite on and loses it in
+    # apply_mesh_rules.py); save those instances and masters, and only those, as lookdev_assign.py does.
+    dirty = [p for p in unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages()
+             if p.get_name().startswith(tuple(f"{f}/" for f in material_folders))]
     if dirty:
         common.save_packages(dirty)
     report.update({"removed": len(old), "sublevel_created": created, "models": models, "pieces": pieces, "placed": len(pieces),
-                   "material_packages_saved": sorted(p.get_name() for p in dirty)})
+                   "material_packages_saved": sorted(p.get_name() for p in dirty), "retired": delete_retired(data)})
 
 
 def main():

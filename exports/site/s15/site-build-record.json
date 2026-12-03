@@ -1,0 +1,232 @@
+{
+ "scope": "S15 site (D045): built by script from unreal/site/site.json and the committed lidar heights, never in the house master",
+ "blender": "5.2.3 LTS",
+ "site_sha256": "69fdd8a1774757120406abcd2286acb1e2b780748288811468d332b519994ec6",
+ "terrain_record_sha256": "74e32464e78e472d2b3368763b00d7a0e00515d96207fc2d0ab5cb66748fbf02",
+ "pieces": [
+  {
+   "piece": "site_ground",
+   "file": "exports/site/s15/site_ground.glb",
+   "bytes": 2414124,
+   "sha256": "bd9abd1e273498634129338b55e8fa226ea0d703f41d51a228efd412fadc3c1d",
+   "bounds_m": [
+    [
+     -216.165,
+     -211.7,
+     -25.7967
+    ],
+    [
+     223.835,
+     228.3,
+     13.4904
+    ]
+   ],
+   "vertices": 54014,
+   "faces": 53550,
+   "materials": [
+    "Site ground"
+   ],
+   "geometry_sha256": "a84d7c925305f18f3615530264717ef6c5779858d906bf619ebe284407c1995f"
+  },
+  {
+   "piece": "site_works",
+   "file": "exports/site/s15/site_works.glb",
+   "bytes": 338932,
+   "sha256": "5def35d4678a4f2ef8e6f6a0466d217c49eddaf86868adf0817cc9ba06f8b88b",
+   "bounds_m": [
+    [
+     -77.665,
+     -41.22,
+     -8.9955
+    ],
+    [
+     112.335,
+     21.52,
+     2.845
+    ]
+   ],
+   "vertices": 9570,
+   "faces": 2392,
+   "materials": [
+    "Site asphalt",
+    "Site concrete",
+    "Site lawn",
+    "Site wall"
+   ],
+   "geometry_sha256": "d98ae7a5eb606cf0ad67009264185a8c8989a731079635eff6d3e673d39f08cb"
+  },
+  {
+   "piece": "site_far",
+   "file": "exports/site/s15/site_far.glb",
+   "bytes": 2503396,
+   "sha256": "c0fbde1e2e2d1f83fa26bafaef2809d907316eea514e2b8a78899cb1934edd7d",
+   "bounds_m": [
+    [
+     -199996.165,
+     -199991.7,
+     -81.0945
+    ],
+    [
+     200003.835,
+     200008.3,
+     566.5857
+    ]
+   ],
+   "vertices": 57002,
+   "faces": 111871,
+   "materials": [
+    "Site far ground",
+    "Site sea"
+   ],
+   "geometry_sha256": "b4c96c14a2ed154aa11eb510756848c3c9c87a3680bdf0053e3073c434170c48"
+  },
+  {
+   "piece": "site_house_copy",
+   "file": "exports/site/s15/site_house_copy.glb",
+   "bytes": 1335452,
+   "sha256": "48443b131d8597b300088e7dfc86147ee82d6e630bd74e68d605cfea67ec19bc",
+   "bounds_m": [
+    [
+     -0.046,
+     -0.152,
+     -0.201
+    ],
+    [
+     7.671,
+     15.978,
+     5.944
+    ]
+   ],
+   "vertices": 10626,
+   "faces": 9736,
+   "materials": [
+    "Neighbour concrete",
+    "Neighbour floor concrete",
+    "Neighbour floor tile",
+    "Neighbour frame",
+    "Neighbour glass",
+    "Neighbour metal",
+    "Neighbour paint",
+    "Neighbour roof",
+    "Neighbour tile"
+   ],
+   "geometry_sha256": "cddceb5378a892a5305adf1c08f3612f8a918649ba71fb55ea2a73b99a432970"
+  },
+  {
+   "piece": "site_house_copy_mirrored",
+   "file": "exports/site/s15/site_house_copy_mirrored.glb",
+   "bytes": 1335484,
+   "sha256": "19e2ba410d7679a8cfc4520bb388543f4b3b5367eef80f5a62fd756d83919b1e",
+   "bounds_m": [
+    [
+     -0.001,
+     -0.152,
+     -0.201
+    ],
+    [
+     7.716,
+     15.978,
+     5.944
+    ]
+   ],
+   "vertices": 10626,
+   "faces": 9736,
+   "materials": [
+    "Neighbour concrete",
+    "Neighbour floor concrete",
+    "Neighbour floor tile",
+    "Neighbour frame",
+    "Neighbour glass",
+    "Neighbour metal",
+    "Neighbour paint",
+    "Neighbour roof",
+    "Neighbour tile"
+   ],
+   "geometry_sha256": "17697c84886fa4c4b046c1bdba3dc945c4381edb529b8bad87a2bb863a182498"
+  },
+  {
+   "piece": "site_existing",
+   "file": "exports/site/s15/site_existing.glb",
+   "bytes": 74592,
+   "sha256": "f53355753256d380bc19f8ca27dede0bbe26fa3d8f58ff6cbb78ca08b8f18b45",
+   "bounds_m": [
+    [
+     -206.4,
+     -4.7,
+     -6.3498
+    ],
+    [
+     77.1,
+     162.6,
+     12.2616
+    ]
+   ],
+   "vertices": 790,
+   "faces": 448,
+   "materials": [
+    "Neighbour paint 1",
+    "Neighbour paint 2",
+    "Neighbour paint 3",
+    "Neighbour paint 4",
+    "Neighbour roof"
+   ],
+   "geometry_sha256": "d55657d6726aef7ca10646ccf2aa49972e9d4cadcdae22733c2e79a6bf96a1fe"
+  },
+  {
+   "piece": "site_poles",
+   "file": "exports/site/s15/site_poles.glb",
+   "bytes": 82944,
+   "sha256": "e1c7c58be12de57357bf3db87f19dcef250ab91f0c71d5269e24871c69c48710",
+   "bounds_m": [
+    [
+     -66.8268,
+     -15.65,
+     -3.1819
+    ],
+    [
+     96.4968,
+     -5.1,
+     12.0803
+    ]
+   ],
+   "vertices": 1904,
+   "faces": 597,
+   "materials": [
+    "Street hydrant",
+    "Street metal",
+    "Street pole"
+   ],
+   "geometry_sha256": "5846288e9439e511105e9d42259bb21df97ae3c5c96edb096a282c40cc72b848"
+  },
+  {
+   "piece": "site_wires",
+   "file": "exports/site/s15/site_wires.glb",
+   "bytes": 161800,
+   "sha256": "f50ac0778419452c3d7ca305118af2d482440c0f86c36e892fe2945d5601dee4",
+   "bounds_m": [
+    [
+     -66.6665,
+     -15.5078,
+     3.2253
+    ],
+    [
+     96.3357,
+     -13.3922,
+     12.0893
+    ]
+   ],
+   "vertices": 2490,
+   "faces": 2410,
+   "materials": [
+    "Street wire"
+   ],
+   "geometry_sha256": "423ef35dce01ca81d914bd68b1fd6185e0039afaf4ab18c08c05a9226a096101"
+  }
+ ],
+ "status": "built",
+ "far_record_sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488",
+ "neighbours_sha256": {
+  "shell": "053e081c58ee86b5ff2ef6801fd760e17c40448e3ae13ec6d061df663efe4a06",
+  "existing": "c2fc51ca34c29b0e190650d89e42ae2745fbe9ce334dacb80639ee8f0c4f2f03"
+ }
+}

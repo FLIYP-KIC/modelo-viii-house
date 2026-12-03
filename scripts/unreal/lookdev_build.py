@@ -10,7 +10,7 @@ From unreal/lookdev/materials.json it:
    stone has no ARM). A texture already imported is reused unless --reimport-textures.
    Colour maps stay sRGB; normal maps are set to "Normalmap" compression (DirectX, as downloaded); ARM maps (R = AO,
    G = roughness, B = metallic) are linear "Masks"; the .hdr becomes a cube texture (Interchange's default for .hdr);
-2. rebuilds the five master materials (lookdev_graph.py) and the look-dev sky material, and stops on any error found
+2. rebuilds the master materials (lookdev_graph.py; S15 added the plants' foliage and the wires) and the sky material, and stops on any error found
    while translating a graph. The Metal shaders then compile in the background: their errors, if any, appear later in
    the Output Log, so "passed" here does not yet prove the shaders compiled;
 3. creates or updates one material instance per row of the file, clearing its values and setting them again, so the
@@ -39,6 +39,13 @@ ROLES = {  # role: (sRGB, compression, sampler type)
     "Normal": (False, unreal.TextureCompressionSettings.TC_NORMALMAP, unreal.MaterialSamplerType.SAMPLERTYPE_NORMAL),
     "ARM": (False, unreal.TextureCompressionSettings.TC_MASKS, unreal.MaterialSamplerType.SAMPLERTYPE_MASKS),
 }
+# a plant's leaves: the colour photo undecoded, because it is divided by the transparency map first (build_foliage)
+FOLIAGE_ROLES = {**ROLES, "Alpha": (False, unreal.TextureCompressionSettings.TC_MASKS, unreal.MaterialSamplerType.SAMPLERTYPE_MASKS),
+                 "BaseColor": (False, unreal.TextureCompressionSettings.TC_DEFAULT, unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR)}
+
+
+def roles_of(texture_set):
+    return FOLIAGE_ROLES if "Alpha" in texture_set["files"] else ROLES
 
 
 def load_module(name):
@@ -85,22 +92,26 @@ def import_textures(common, data, force):
     """Returns ({set: {role: texture}}, report rows)."""
     records, found, rows = {}, {}, []
     for set_name, texture_set in data["textures"].items():
-        folder = Path(texture_set.get("source_folder", data["texture_source_folder"])).expanduser()
-        evidence = texture_set.get("evidence", EVIDENCE)
-        if evidence not in records:
-            records[evidence] = approved_files(common, evidence)
-        approved = records[evidence]
         destination = f"{texture_set.get('unreal_folder', data['folders']['textures'])}/{set_name}"
-        for role, file_name in texture_set["files"].items():
-            source = folder / set_name / file_name
+        for role, relative in texture_set["files"].items():
+            # a role may come from a later download of its own (the plants' transparency maps, S15 LOOK-005)
+            origin = {**texture_set, **texture_set.get("role_sources", {}).get(role, {})}
+            folder = Path(origin.get("source_folder", data["texture_source_folder"])).expanduser()
+            evidence = origin.get("evidence", EVIDENCE)
+            if evidence not in records:
+                records[evidence] = approved_files(common, evidence)
+            approved, file_name = records[evidence], Path(relative).name
+            source = folder / set_name / relative
             if file_name not in approved:
                 raise RuntimeError(f"{file_name} is not in {evidence}: register and check it before use (TOOLING_SECURITY.md)")
             if not source.is_file() or sha256(source) != approved[file_name]:
                 raise RuntimeError(f"{source} is missing or differs from the checked download ({evidence})")
             texture, imported = import_texture(source, destination, f"T_{set_name}_{role}", force)
-            if role in ROLES:
-                srgb, compression, _ = ROLES[role]
-                for prop, value in (("srgb", srgb), ("compression_settings", compression), ("virtual_texture_streaming", False)):
+            if role in roles_of(texture_set):
+                srgb, compression, _ = roles_of(texture_set)[role]
+                flip = role == "Normal" and texture_set.get("normal_format") == "opengl"  # a glTF's normal map: green up
+                for prop, value in (("srgb", srgb), ("compression_settings", compression), ("virtual_texture_streaming", False),
+                                    ("flip_green_channel", flip)):
                     if texture.get_editor_property(prop) != value:
                         texture.set_editor_property(prop, value)
                 assets_lib.save_loaded_asset(texture)
@@ -128,11 +139,17 @@ def create(name, folder, asset_class, factory):
 def build_masters(graph, data, textures):
     defaults = textures[data["default_texture_set"]]
     sources = {role: (defaults[role], ROLES[role][2]) for role in ROLES}
+    leaves = textures[data["default_foliage_set"]]
+    leaf_sources = {role: (leaves[role], FOLIAGE_ROLES[role][2]) for role in FOLIAGE_ROLES}
     masters, report = {}, {}
     for name, spec in data["masters"].items():
         material = create(name, data["folders"]["masters"], unreal.Material, unreal.MaterialFactoryNew())
         if spec["kind"] == "glass":
             errors = graph.rebuild(material, graph.build_glass, data["parameters"])
+        elif spec["kind"] == "foliage":
+            errors = graph.rebuild(material, graph.build_foliage, data["parameters"], leaf_sources)
+        elif spec["kind"] == "wire":
+            errors = graph.rebuild(material, graph.build_wire, data["parameters"])
         else:
             errors = graph.rebuild(material, graph.build_opaque, spec, data["parameters"], sources)
         masters[name] = material
@@ -152,6 +169,8 @@ def instance_values(row, data, textures):
     texture_set = row.get("texture_set")
     if texture_set:
         spec = data["textures"][texture_set]
+        if "Alpha" in spec["files"]:  # a plant's leaves (M_Plant_Foliage): the photos as they are, on the model's own UVs
+            return row.get("switches", {}), scalars, vectors, {f"{role}Tex": textures[texture_set][role] for role in FOLIAGE_ROLES}
         maps = {f"{role}Tex": textures[texture_set][role] for role in ROLES if role in textures[texture_set]}
         lacking = [role for role in ROLES if row.get("switches", {}).get(f"Use{role}Tex") and role not in textures[texture_set]]
         if lacking:

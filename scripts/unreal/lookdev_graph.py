@@ -18,6 +18,7 @@ import unreal
 
 mel = unreal.MaterialEditingLibrary
 HASH = (12.9898, 78.233)  # the usual sine hash, for one random value per tile
+FOLIAGE_CLIP = 0.25  # a texel under this share of leaf is cut away; low, so thin leaflets survive the smaller mips
 
 
 class Graph:
@@ -242,6 +243,69 @@ def build_glass(material, params):
     g.out(sc["Opacity"], unreal.MaterialProperty.MP_OPACITY)
     g.out(sc["Roughness"], unreal.MaterialProperty.MP_ROUGHNESS)
     g.out(sc["Specular"], unreal.MaterialProperty.MP_SPECULAR)
+
+
+def use_on_nanite(material):
+    """Set the material's Nanite usage now, or its first use on a Nanite mesh sets it and leaves the master unsaved."""
+    mel.set_material_usage(material, unreal.MaterialUsage.MATUSAGE_NANITE)
+    if not mel.has_material_usage(material, unreal.MaterialUsage.MATUSAGE_NANITE):
+        raise RuntimeError(f"{material.get_name()}: its Nanite usage did not stay set")
+
+
+def build_foliage(material, params, textures):
+    """M_Plant_Foliage (S15, LOOK-005): photographed leaves on cards, cut out by their transparency map (masked, two-sided),
+    with light passing through them ("Two Sided Foliage"; Substrate converts it). The photo is darkened toward a black
+    background along the leaves' edges, in display (sRGB) values, not in light: measured on the five plants, dividing
+    light by the map leaves the edges at 0.2-0.5 of the leaf's own brightness (the grass 0.78 over all), dividing the
+    display values and then converting leaves 0.78-0.97 (the periwinkle's few edge texels 0.35). So the photo comes in
+    undecoded (lookdev_build: not sRGB, whose mips then lose the same share as the map's), is divided by the map and
+    then decoded. textures: {role: (texture, sampler)}. UV 0 as the glTF has it."""
+    material.set_editor_property("blend_mode", unreal.BlendMode.BLEND_MASKED)
+    material.set_editor_property("shading_model", unreal.MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE)
+    material.set_editor_property("two_sided", True)
+    material.set_editor_property("opacity_mask_clip_value", FOLIAGE_CLIP)
+    use_on_nanite(material)
+    g = Graph(material)
+    spec = params["foliage"]
+    sc = {name: g.scalar(name, s) for name, s in spec["scalars"].items()}
+    tint = g.vector("LeafTint", spec["vectors"]["LeafTint"])
+    uv = g.node(unreal.MaterialExpressionTextureCoordinate, coordinate_index=0)
+    photo = g.texture("BaseColorTex", *textures["BaseColor"], uv)
+    alpha = g.texture("AlphaTex", *textures["Alpha"], uv)
+    arm = g.texture("ARMTex", *textures["ARM"], uv)
+    normal = g.texture("NormalTex", *textures["Normal"], uv)
+    shown = g.unary(unreal.MaterialExpressionSaturate, g.div((photo, "RGB"), g.max((alpha, "R"), FOLIAGE_CLIP)))
+    light = g.node(unreal.MaterialExpressionPower, const_exponent=2.4)  # the sRGB curve without its short straight start
+    g.link(g.div(g.add(shown, 0.055), 1.055), light, "Base")
+    leaf = g.unary(unreal.MaterialExpressionSaturate, g.mul(light, tint))
+    g.out(leaf, unreal.MaterialProperty.MP_BASE_COLOR)
+    g.out(g.mul(leaf, sc["Translucency"]), unreal.MaterialProperty.MP_SUBSURFACE_COLOR)
+    g.out((alpha, "R"), unreal.MaterialProperty.MP_OPACITY_MASK)
+    g.out((arm, "G"), unreal.MaterialProperty.MP_ROUGHNESS)
+    g.out((arm, "R"), unreal.MaterialProperty.MP_AMBIENT_OCCLUSION)
+    g.out((normal, "RGB"), unreal.MaterialProperty.MP_NORMAL)
+
+
+def build_wire(material, params):
+    """M_Site_Wire (S15, LOOK-004): a round wire that never draws thinner than about MinPixels. Its vertices move out along
+    their normals by what the wire lacks: at distance d a pixel is 2 d tan(half field of view) / view width across, so the
+    radius wanted is MinPixels d tan / width; up close that is under WireRadius_cm and nothing moves. For meshes without
+    Nanite (apply_mesh_rules.NO_NANITE), whose simplification would flatten thin tubes."""
+    material.set_editor_property("max_world_position_offset_displacement", params["wire"]["scalars"]["MaxWiden_cm"]["range"][1])
+    g = Graph(material)
+    spec = params["wire"]
+    sc = {name: g.scalar(name, s) for name, s in spec["scalars"].items()}
+    g.out(g.vector("BaseColor", spec["vectors"]["BaseColor"]), unreal.MaterialProperty.MP_BASE_COLOR)
+    g.out(sc["Roughness"], unreal.MaterialProperty.MP_ROUGHNESS)
+    position = g.unary(unreal.MaterialExpressionTruncateLWC, g.node(
+        unreal.MaterialExpressionWorldPosition, world_position_shader_offset=unreal.WorldPositionIncludedOffsets.WPT_EXCLUDE_ALL_SHADER_OFFSETS))
+    camera = g.unary(unreal.MaterialExpressionTruncateLWC, g.node(unreal.MaterialExpressionCameraPositionWS))
+    views = unreal.MaterialExposedViewProperty
+    half_view = g.mask(g.node(unreal.MaterialExpressionViewProperty, property=views.MEVP_TAN_HALF_FIELD_OF_VIEW), "R")
+    width = g.mask(g.node(unreal.MaterialExpressionViewProperty, property=views.MEVP_VIEW_SIZE), "R")
+    wanted = g.mul(sc["MinPixels"], g.div(g.mul(g.binary(unreal.MaterialExpressionDistance, camera, position), half_view), width))
+    widen = g.min(g.max(g.sub(wanted, sc["WireRadius_cm"]), 0.0), sc["MaxWiden_cm"])
+    g.out(g.mul(g.node(unreal.MaterialExpressionVertexNormalWS), widen), unreal.MaterialProperty.MP_WORLD_POSITION_OFFSET)
 
 
 def build_sky(material, cube):

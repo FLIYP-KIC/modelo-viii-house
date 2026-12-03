@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "purpose": "S15 step 1, the read-only site survey: what public data says about the owner's lot. A survey record, not a design: nothing here is placed in Blender or Unreal.",
+ "status": "from public maps, not surveyed",
+ "date": "2026-11-27",
+ "location": {
+  "given_by": "the owner, 2026-11-27: a map pin for the house (Google Maps) and a satellite screenshot",
+  "kept_out_of_the_repository": "The pin's exact coordinates and the data window are not written here until the owner decides (open question). Every distance below is measured from the pin. lighting.json keeps the neighbourhood's rounded position (D029).",
+  "place": "barrio Jauca 2, Santa Isabel: the strip of a new subdivision on the north edge of Urbanizacion Hacienda Isabel, about 240 m west of PR-153",
+  "pin_offset_from_d029_point_m": "about 300 m south-south-west of the rounded D029 point; the sun moves by under 0.01 degree"
+ },
+ "sources": {
+  "elevation": {
+   "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage",
+   "licence": "USGS 3DEP, public domain",
+   "retrieved": "2026-11-27",
+   "window": "500 x 500 m centred on the pin, EPSG:32161 (NAD83 Puerto Rico and Virgin Islands, metres), 1 m cells, bilinear resampling by the USGS service, float32 TIFF; kept in the session scratchpad, not committed",
+   "rasters": [
+    {"id": 59748, "name": "PR_PuertoRicoUSVI_D24", "collected": "2023-12-27 to 2025-03-20", "published": "2026-06-24", "response_bytes": 1050029, "response_sha256": "a1ae3776c32c160379143347b31ff84c25406b70223d33e6ab96fa3de034f25e"},
+    {"id": 27397, "name": "PR_PRVI_A_2018", "collected": "2018-05-13 to 2018-06-08", "published": "2020-04-28", "response_bytes": 1050029, "response_sha256": "0d9446f71d6ec168e9f2681e5b25ac730bbaade39befba4878b391231203898d"}
+   ],
+   "not_used": "PR_PRVI_H_2018 (id 24797): the service returned a truncated image twice",
+   "vertical_datum": "reported as NAVD 88; Puerto Rico's own datum is PRVD02. Only height differences are used, so the datum does not matter here."
+  },
+  "streets_and_buildings": {
+   "service": "OpenStreetMap through the Overpass API (overpass-api.de), ways within 350 m of the pin",
+   "licence": "(c) OpenStreetMap contributors, ODbL: credit it on any picture that shows it",
+   "retrieved": "2026-11-27",
+   "found": "59 buildings (the existing Hacienda Isabel houses; nothing yet in the new subdivision), 11 residential streets (Calle Rancho Luna named), PR-153 (Carretera Santa Isabel - Coamo), 2 dirt tracks"
+  },
+  "owner_screenshot": "Google Maps satellite view supplied by the owner (Imagery 2026 Airbus, CNES, Maxar): a dirt road along the graded strip north of the pin, a site hut about 75 m east and stacked construction materials 130-200 m east, the existing houses' rear walls south of the pin. Used only to read the layout; not copied into the repository."
+ },
+ "ground": {
+  "pin_elevation_m": {"2023_25": 77.76, "2018": 76.96},
+  "grid_bearing_deg": {
+   "value": 8.0,
+   "uncertainty_deg": 1.5,
+   "from": "OpenStreetMap street centreline 97.0 (so 7.0), OpenStreetMap building edges 9.3, lidar lot walls of the existing top row about 7.5 (read on the hillshade)",
+   "meaning": "lot lines run 8 degrees east of north; streets run 98 / 278 degrees"
+  },
+  "section_along_the_lot_axis_2023_25": {
+   "axis": "bearing 8 degrees through the pin; + toward the new street (north), - toward the existing houses (south)",
+   "points_m": [[40, 79.51], [34, 78.69], [30, 77.75], [26, 77.62], [22, 77.29], [18, 77.43], [14, 77.53], [10, 77.67], [6, 77.69], [2, 77.75], [0, 77.76], [-2, 77.72], [-4, 77.64], [-6, 77.17], [-8, 76.66], [-12, 76.85], [-14, 76.58], [-16, 75.94], [-20, 75.86], [-30, 75.63], [-40, 75.59]],
+   "reading": "+30 to +12 m: the graded street bed, lowest at +22 to +24 m (77.3 m), likely the new street's line; +12 to -4 m: a flat pad (77.6-77.8 m) holding the pin; -4 to -16 m: a 1.8 m fall over an old berm to the existing back yards (75.6-75.9 m); about -15 m: the existing lots' rear walls"
+  },
+  "along_the_strip_2023_25": "at the pin's line the ground rises from 76.5 m (60 m west) to 78.0 m (60 m east): about 1.3 %, some 0.15 m across an 11 m lot",
+  "change_2018_to_2025": "within 60 m of the pin, -5.5 to +5.3 m (mean -0.4 m): the hillside north of the pin was cut down by about 2.1-2.3 m at +20 to +32 m and the pad filled by about 0.8 m at the pin; the existing houses' yards did not change",
+  "corner_lot": "No cross street: the graded strip runs unbroken about 90 m east and west of the pin. An interior lot (answers RFI-005's site question: the house has neighbours on both sides)."
+ },
+ "existing_neighbourhood": {
+  "top_row_behind_the_lot": "lots about 16.7 m wide and 42 m deep, fronting south onto their street; houses two storeys (owner's screenshot), footprints in OpenStreetMap",
+  "their_street": "about 13 m between the house rows' front slopes, centreline about 63 m south of the pin",
+  "heights": "not measured: the bare-earth lidar removes buildings. The lidar point cloud would give them (a separate download, not taken)."
+ },
+ "house_on_the_lot_if_the_front_faces_the_new_street": {
+  "plan_y_bearing_deg": 188.0,
+  "sides": {"front (-Y)": 8.0, "rear (+Y)": 188.0, "right (+X, carport side)": 278.0, "left (-X, porch and living side)": 98.0},
+  "front_in_direct_sun_mid_month": {"Jan": "never", "Feb": "never", "Mar": "06:50-07:40", "Apr": "early morning and late afternoon", "May": "most of the day", "Jun": "all day", "Jul": "all day", "Aug": "morning and late afternoon", "Sep": "06:30-08:30", "Oct": "never", "Nov": "never", "Dec": "never"},
+  "on_the_looks_date_15_february": "the front never has direct sun; morning sun on the rear and the left (porch) side, afternoon sun on the rear and the right (carport) side",
+  "sun_tool": "scripts/lighting_math.py solar_position and bearing_of_house_direction"
+ },
+ "proposed_layout": {
+  "picture": "proposed-layout.jpg",
+  "values": {"new_street_centre_m": 20, "street_pavement_m": 8, "kerb_to_property_line_m": 3, "property_line_from_house_front_m": 4.7, "house_front_from_pin_m": 8.3, "rear_line_from_pin_m": -14.5, "lot_width_m": 11, "lot_depth_m": 27.5},
+  "why": "The meter and valve (P-1) are 4.7 m in front of the carport at the sidewalk, which fixes the front property line; the rear line is put where the existing rear walls are; the lot width is a placeholder (house 7.67 m plus about 1.7 m each side). Everything here is to confirm with the owner."
+ }
+}

@@ -345,7 +345,8 @@
    "git_head": "8912bf7a6d87bbaf482f81f8c9d3ad88ac548571",
    "git_tree_had_changes": false,
    "note": "S13 step 3: the exterior looks and the five outdoor lights (D041), Concrete 034 imported; the looks stay proposed until step 4",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-01T15:51:25+00:00"
   },
   {
    "name": "ModelVIII-20261118T164307Z.zip",
@@ -375,6 +376,51 @@
    "git_head": "26e30487ffec8679c8695db4f3aebbdeef964fbf",
    "git_tree_had_changes": false,
    "note": "S14 done: lighting approved (D043, D044): morning, golden-hour, twilight looks, inside/outside exposure, ceiling lights' reach 8 m; F-60 reimported",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261201T155111Z.zip",
+   "created_utc": "2026-12-01T15:51:11+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 576439611,
+   "sha256": "f7d74fd4fe6923c49507007b73ed34804f3c09b2972541383999ca00670f7f90",
+   "files": 1652,
+   "tree_sha256": "c42a9b41a74bcf7d97d4e6ab8d01f3e7e95d01b139ae52293423704bfc6f2ffa",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 step 2: the site (ground, paving and walls, far land and sea) and its four ambientCG textures approved (D045, D046)",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261202T161250Z.zip",
+   "created_utc": "2026-12-02T16:12:50+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 740292681,
+   "sha256": "b8417897f31d3b010ce838209d462fb2c029a0300a74b6cf221f835b3a69bcba",
+   "files": 1741,
+   "tree_sha256": "b22e0a4799693211ede59139d79f98ac939a694ebc155fe76075e145ebe3b36d",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 done: the site approved (D045-D048): ground, far land, 29 neighbours and the existing houses, street details and lights, 165 plants; left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 476eeec",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261203T222742Z.zip",
+   "created_utc": "2026-12-03T22:27:42+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 749429114,
+   "sha256": "f9cf80cf69648c4700025a109b3cb3eea20712f5d54b091de02d5537f10418ef",
+   "files": 1769,
+   "tree_sha256": "30eabbeb29cab18769cf962bc4f329c72c9fcdbf5791862a0ee6f6c75186ddbd",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 done with LOOK-004 and LOOK-005 fixed (D049): wires that stay a pixel wide (M_Site_Wire, site_poles and site_wires), cut-out leaves (M_Plant_Foliage, five MI_Plant_*); left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 2f7ed73",
    "milestone": true
   }
  ]

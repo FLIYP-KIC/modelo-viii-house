@@ -1,0 +1,1170 @@
+{
+ "run_at_utc": "2026-11-30T18:40:51+00:00",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "materials_file": "unreal/lookdev/materials.json",
+ "textures": [
+  {
+   "set": "painted_plaster_wall",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_BaseColor.T_painted_plaster_wall_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be"
+  },
+  {
+   "set": "painted_plaster_wall",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_Normal.T_painted_plaster_wall_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "148d654923ae5a5c4f9c248fabc74e06898578e583b5671d6ffb4ee159b897fd"
+  },
+  {
+   "set": "painted_plaster_wall",
+   "role": "ARM",
+   "asset": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_ARM.T_painted_plaster_wall_ARM",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "8d6a2e391e87130aabb1dc6fea23e6ebcc80aca6559a0aa82e57b75729055be5"
+  },
+  {
+   "set": "concrete_wall_008",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/PolyHaven/concrete_wall_008/T_concrete_wall_008_BaseColor.T_concrete_wall_008_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "a3eb7b24c5cf6f113ec9b3be8ab1715360ef3cbf4b1699979414e44341f54846"
+  },
+  {
+   "set": "concrete_wall_008",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/PolyHaven/concrete_wall_008/T_concrete_wall_008_Normal.T_concrete_wall_008_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "137d69eeddfbab832bfa7250899d89d7d2a90ab81080181fadb26786d11f5469"
+  },
+  {
+   "set": "concrete_wall_008",
+   "role": "ARM",
+   "asset": "/Game/House/Textures/PolyHaven/concrete_wall_008/T_concrete_wall_008_ARM.T_concrete_wall_008_ARM",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "98e5e8f447e2ce92bb0349cb0c8265ca0b67c6fe6f6a1be31c4be8e986aa47c7"
+  },
+  {
+   "set": "oak_veneer_01",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_BaseColor.T_oak_veneer_01_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4"
+  },
+  {
+   "set": "oak_veneer_01",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_Normal.T_oak_veneer_01_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "25e7eb16aaa9739ea7ee0becb6d342d52526c2a3e121029bb350db3a91596d59"
+  },
+  {
+   "set": "oak_veneer_01",
+   "role": "ARM",
+   "asset": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_ARM.T_oak_veneer_01_ARM",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "c1a3453f517fe566ca01f431c72b0ab29120ffce33922f88f3b1100a720b17ce"
+  },
+  {
+   "set": "kloofendal_48d_partly_cloudy_puresky",
+   "role": "HDRI",
+   "asset": "/Game/House/Textures/PolyHaven/kloofendal_48d_partly_cloudy_puresky/T_kloofendal_48d_partly_cloudy_puresky_HDRI.T_kloofendal_48d_partly_cloudy_puresky_HDRI",
+   "class": "TextureCube",
+   "imported_now": false,
+   "source_sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+  },
+  {
+   "set": "Marble021",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/ambientCG/Marble021/T_Marble021_BaseColor.T_Marble021_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "8eae10b9fa829a88458a076cff1235da48aa2aaf3ab043535cce59ec5bce1fbf"
+  },
+  {
+   "set": "Marble021",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/ambientCG/Marble021/T_Marble021_Normal.T_Marble021_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "efb9069ea8a1e0f0513eeac77796c4480d5a31bcf0c56f0bd7e00f11e6fb3aa9"
+  },
+  {
+   "set": "Concrete034",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_BaseColor.T_Concrete034_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "fa27982687596d7aa080db1e9b88c30f48a3c32eb3e50b27a2ea27c431e4cde9"
+  },
+  {
+   "set": "Concrete034",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_Normal.T_Concrete034_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "9161603c65b2056e2bdf2c28042a801e84e73a60574f086221b6c8f984971f8e"
+  },
+  {
+   "set": "Ground109",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/ambientCG/Ground109/T_Ground109_BaseColor.T_Ground109_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "0d96216c34be43b166151172e2b884849ec9b3fc24b221a0179a27c4dc876d0b"
+  },
+  {
+   "set": "Ground109",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/ambientCG/Ground109/T_Ground109_Normal.T_Ground109_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "2009eb840999d02f64cd8fb09482219b8d3d7195ee147a6b7c6399a2edc9ed75"
+  },
+  {
+   "set": "Grass007",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/ambientCG/Grass007/T_Grass007_BaseColor.T_Grass007_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "eaec45cd8b1295309fb90dfd714a2155620317ea158c02c5ac7a231a22f72f1c"
+  },
+  {
+   "set": "Grass007",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/ambientCG/Grass007/T_Grass007_Normal.T_Grass007_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "35d214f4140f4adc5a3a50d7c1d687954b39a9fdd3e03baf4956608428978c25"
+  },
+  {
+   "set": "cotton_jersey",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_BaseColor.T_cotton_jersey_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "ddaedb1e9d7d903eac532f7f8722fbb397a9efb0da82801b97002bada416d2d0"
+  },
+  {
+   "set": "cotton_jersey",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_Normal.T_cotton_jersey_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "94bc415b56a532ddbb5646036cd3d15e7d4ab6fb81211c4b615e693f0508caaa"
+  },
+  {
+   "set": "cotton_jersey",
+   "role": "ARM",
+   "asset": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_ARM.T_cotton_jersey_ARM",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "27aa148d26c30789148c8e977a0b711da8a591e1915b38ebcb8e549e26b3fa18"
+  },
+  {
+   "set": "hessian_380",
+   "role": "BaseColor",
+   "asset": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_BaseColor.T_hessian_380_BaseColor",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "14a21d84cdd20cb3c64457b070d1ce220496e25652de063709ceed2ab453ee09"
+  },
+  {
+   "set": "hessian_380",
+   "role": "Normal",
+   "asset": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_Normal.T_hessian_380_Normal",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "eccc5090ada6a15a633d46eb32b60324cbc0af7d98e79cae2ccca8be640ed91b"
+  },
+  {
+   "set": "hessian_380",
+   "role": "ARM",
+   "asset": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_ARM.T_hessian_380_ARM",
+   "class": "Texture2D",
+   "imported_now": false,
+   "source_sha256": "f37593fcc2e247b360aa8f6244618ca95c87d6b8caf3a6de5a97a5b1fa742b19"
+  }
+ ],
+ "masters": {
+  "M_Arch_Opaque": {
+   "asset": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "expressions": 134,
+   "errors": []
+  },
+  "M_Arch_Wood": {
+   "asset": "/Game/House/Materials/Masters/M_Arch_Wood.M_Arch_Wood",
+   "expressions": 95,
+   "errors": []
+  },
+  "M_Arch_Metal": {
+   "asset": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "expressions": 82,
+   "errors": []
+  },
+  "M_Arch_Ceramic": {
+   "asset": "/Game/House/Materials/Masters/M_Arch_Ceramic.M_Arch_Ceramic",
+   "expressions": 81,
+   "errors": []
+  },
+  "M_Arch_Glass": {
+   "asset": "/Game/House/Materials/Masters/M_Arch_Glass.M_Arch_Glass",
+   "expressions": 4,
+   "errors": []
+  },
+  "M_LookDev_SkyBackdrop": {
+   "asset": "/Game/House/Materials/LookDev/M_LookDev_SkyBackdrop.M_LookDev_SkyBackdrop",
+   "errors": []
+  }
+ },
+ "instances": [
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Plaster_WarmWhite.MI_Plaster_WarmWhite",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Warm white plaster",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": false,
+    "UseNormalTex": true,
+    "UseARMTex": true
+   },
+   "scalars": {
+    "TextureScale_m": 2.0,
+    "Roughness": 0.9,
+    "ARMRoughnessMean": 0.92,
+    "RoughnessContrast": 1.0,
+    "NormalStrength": 0.35,
+    "AOStrength": 0.5,
+    "MacroAmount": 0.04,
+    "MacroScale_m": 3.0
+   },
+   "vectors": {
+    "TextureMean": [
+     0.407,
+     0.366,
+     0.35
+    ],
+    "BaseColor": [
+     0.78,
+     0.76,
+     0.72
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_BaseColor.T_painted_plaster_wall_BaseColor",
+    "NormalTex": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_Normal.T_painted_plaster_wall_Normal",
+    "ARMTex": "/Game/House/Textures/PolyHaven/painted_plaster_wall/T_painted_plaster_wall_ARM.T_painted_plaster_wall_ARM"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Concrete_Exposed.MI_Concrete_Exposed",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Concrete",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": false
+   },
+   "scalars": {
+    "Roughness": 0.75,
+    "NormalStrength": 0.6,
+    "TextureContrast": 0.8,
+    "MacroAmount": 0.06,
+    "MacroScale_m": 3.0,
+    "TextureScale_m": 1.1,
+    "TextureAspect": 0.5
+   },
+   "vectors": {
+    "TextureMean": [
+     0.482,
+     0.482,
+     0.482
+    ],
+    "BaseTint": [
+     0.9336,
+     0.9129,
+     0.8714
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_BaseColor.T_Concrete034_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_Normal.T_Concrete034_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_FacadeTile_Proposed.MI_FacadeTile_Proposed",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Facade tile - provisional finish",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": false,
+    "TileGrid": true
+   },
+   "scalars": {
+    "Roughness": 0.5,
+    "NormalStrength": 0.2,
+    "TextureContrast": 0.6,
+    "TileSizeU_cm": 120.0,
+    "TileSizeV_cm": 60.0,
+    "GroutWidth_mm": 2.0,
+    "TileTintVariation": 0.03,
+    "GroutRoughness": 0.9,
+    "MacroAmount": 0.03,
+    "TextureScale_m": 1.1,
+    "TextureAspect": 0.5
+   },
+   "vectors": {
+    "GroutColor": [
+     0.42,
+     0.42,
+     0.41
+    ],
+    "TextureMean": [
+     0.482,
+     0.482,
+     0.482
+    ],
+    "BaseTint": [
+     1.1411,
+     1.1411,
+     1.0996
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_BaseColor.T_Concrete034_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_Normal.T_Concrete034_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Roof_Waterproofing.MI_Roof_Waterproofing",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Roof waterproofing",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": false,
+    "UseNormalTex": true,
+    "UseARMTex": false
+   },
+   "scalars": {
+    "Roughness": 0.85,
+    "NormalStrength": 0.3,
+    "MacroAmount": 0.05,
+    "MacroScale_m": 4.0,
+    "TextureScale_m": 1.1,
+    "TextureAspect": 0.5
+   },
+   "vectors": {
+    "TextureMean": [
+     0.482,
+     0.482,
+     0.482
+    ],
+    "BaseColor": [
+     0.8,
+     0.8,
+     0.78
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_BaseColor.T_Concrete034_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_Normal.T_Concrete034_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Ground_Illustrative.MI_Ground_Illustrative",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Neutral display ground",
+   "status": "proposed",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.95,
+    "MacroAmount": 0.1,
+    "MacroScale_m": 6.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.22,
+     0.21,
+     0.19
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Light limestone floor",
+   "status": "approved",
+   "switches": {
+    "TileGrid": true
+   },
+   "scalars": {
+    "Roughness": 0.35,
+    "TileSizeU_cm": 60.0,
+    "TileSizeV_cm": 60.0,
+    "GroutWidth_mm": 3.0,
+    "TileTintVariation": 0.03,
+    "GroutRoughness": 0.9,
+    "MacroAmount": 0.02
+   },
+   "vectors": {
+    "GroutColor": [
+     0.42,
+     0.4,
+     0.37
+    ],
+    "BaseColor": [
+     0.6,
+     0.56,
+     0.5
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Worktop_Stone.MI_Worktop_Stone",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Pale stone worktop",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true
+   },
+   "scalars": {
+    "WorldAligned": 1.0,
+    "Roughness": 0.22,
+    "NormalStrength": 0.3,
+    "MacroAmount": 0.03,
+    "MacroScale_m": 1.0,
+    "TextureScale_m": 1.2
+   },
+   "vectors": {
+    "TextureMean": [
+     0.902,
+     0.891,
+     0.876
+    ],
+    "BaseTint": [
+     0.8869,
+     0.8866,
+     0.879
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Marble021/T_Marble021_BaseColor.T_Marble021_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Marble021/T_Marble021_Normal.T_Marble021_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Tile_KitchenBacksplash.MI_Tile_KitchenBacksplash",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Kitchen backsplash tile",
+   "status": "approved",
+   "switches": {
+    "TileGrid": true
+   },
+   "scalars": {
+    "Roughness": 0.12,
+    "TileSizeU_cm": 30.0,
+    "TileSizeV_cm": 7.5,
+    "GroutWidth_mm": 2.0,
+    "TileOffsetU_cm": 2.52,
+    "TileOffsetV_cm": -1.56,
+    "TileTintVariation": 0.03,
+    "GroutRoughness": 0.9,
+    "MacroAmount": 0.02
+   },
+   "vectors": {
+    "GroutColor": [
+     0.55,
+     0.53,
+     0.5
+    ],
+    "BaseColor": [
+     0.72,
+     0.7,
+     0.66
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Wood_PaleOak.MI_Wood_PaleOak",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Wood.M_Arch_Wood",
+   "blender": "Interior pale oak",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": true
+   },
+   "scalars": {
+    "TextureScale_m": 1.83,
+    "Roughness": 0.5,
+    "ARMRoughnessMean": 0.53,
+    "RoughnessContrast": 0.6,
+    "NormalStrength": 0.45,
+    "AOStrength": 0.5,
+    "GrainRotate90": 0.0,
+    "TextureContrast": 0.5
+   },
+   "vectors": {
+    "TextureMean": [
+     0.359,
+     0.21,
+     0.097
+    ],
+    "BaseTint": [
+     1.4485,
+     1.7619,
+     2.1649
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_BaseColor.T_oak_veneer_01_BaseColor",
+    "NormalTex": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_Normal.T_oak_veneer_01_Normal",
+    "ARMTex": "/Game/House/Textures/PolyHaven/oak_veneer_01/T_oak_veneer_01_ARM.T_oak_veneer_01_ARM"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Aluminium_DarkBronze.MI_Aluminium_DarkBronze",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": "Dark bronze aluminum",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Metallic": 0.0,
+    "Roughness": 0.4
+   },
+   "vectors": {
+    "BaseColor": [
+     0.045,
+     0.032,
+     0.022
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": "Fixture | Chrome",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Metallic": 1.0,
+    "Roughness": 0.05
+   },
+   "vectors": {
+    "BaseColor": [
+     0.55,
+     0.556,
+     0.554
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_ApplianceDark.MI_Metal_ApplianceDark",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": "Appliance dark metal",
+   "status": "proposed",
+   "switches": {},
+   "scalars": {
+    "Metallic": 0.0,
+    "Roughness": 0.4
+   },
+   "vectors": {
+    "BaseColor": [
+     0.05,
+     0.05,
+     0.05
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_BrushedChrome.MI_Metal_BrushedChrome",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": "Tour | Brushed chrome",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Metallic": 1.0,
+    "Roughness": 0.25
+   },
+   "vectors": {
+    "BaseColor": [
+     0.55,
+     0.556,
+     0.554
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_CabinetHardware.MI_Metal_CabinetHardware",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": "Cabinet hardware",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Metallic": 1.0,
+    "Roughness": 0.3
+   },
+   "vectors": {
+    "BaseColor": [
+     0.56,
+     0.57,
+     0.58
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Porcelain_White.MI_Porcelain_White",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Ceramic.M_Arch_Ceramic",
+   "blender": "White porcelain",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.06
+   },
+   "vectors": {
+    "BaseColor": [
+     0.8,
+     0.8,
+     0.78
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Glass_Clear.MI_Glass_Clear",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Glass.M_Arch_Glass",
+   "blender": "Clear blue-green architectural glass",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Opacity": 0.12,
+    "Roughness": 0.02,
+    "Specular": 0.5
+   },
+   "vectors": {
+    "Tint": [
+     0.85,
+     0.93,
+     0.92
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Water_Still.MI_Water_Still",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Glass.M_Arch_Glass",
+   "blender": "Fixture | Water",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Opacity": 0.25,
+    "Roughness": 0.0,
+    "Specular": 0.5
+   },
+   "vectors": {
+    "Tint": [
+     0.9,
+     0.95,
+     0.95
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Tile_BathWall.MI_Tile_BathWall",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Bathroom wall tile",
+   "status": "approved",
+   "switches": {
+    "TileGrid": true
+   },
+   "scalars": {
+    "WorldAligned": 1.0,
+    "Roughness": 0.15,
+    "TileSizeU_cm": 60.0,
+    "TileSizeV_cm": 40.0,
+    "GroutWidth_mm": 2.0,
+    "TileOffsetU_cm": 22.24,
+    "TileOffsetV_cm": 17.872,
+    "TileTintVariation": 0.02,
+    "GroutRoughness": 0.9,
+    "MacroAmount": 0.02
+   },
+   "vectors": {
+    "GroutColor": [
+     0.62,
+     0.6,
+     0.57
+    ],
+    "BaseColor": [
+     0.8,
+     0.79,
+     0.76
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Concrete_Polished.MI_Concrete_Polished",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Polished concrete floor",
+   "status": "approved",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": false
+   },
+   "scalars": {
+    "Roughness": 0.28,
+    "NormalStrength": 0.25,
+    "TextureContrast": 1.0,
+    "MacroAmount": 0.08,
+    "MacroScale_m": 3.0,
+    "TextureScale_m": 1.1,
+    "TextureAspect": 0.5
+   },
+   "vectors": {
+    "TextureMean": [
+     0.482,
+     0.482,
+     0.482
+    ],
+    "BaseTint": [
+     0.8714,
+     0.8506,
+     0.8091
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_BaseColor.T_Concrete034_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Concrete034/T_Concrete034_Normal.T_Concrete034_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_WireShelving.MI_Metal_WireShelving",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": "Wire shelving",
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.45
+   },
+   "vectors": {
+    "BaseColor": [
+     0.8,
+     0.8,
+     0.78
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_Chrome_Kitchen.MI_Metal_Chrome_Kitchen",
+   "parent": "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.35
+   },
+   "vectors": {
+    "BaseColor": [
+     0.56,
+     0.57,
+     0.58
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic_ShowerMosaic.MI_FloorTile_Ceramic_ShowerMosaic",
+   "parent": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "WorldAligned": 1.0,
+    "Roughness": 0.45,
+    "TileSizeU_cm": 5.0,
+    "TileSizeV_cm": 5.0,
+    "GroutWidth_mm": 2.0,
+    "TileOffsetU_cm": 3.0867,
+    "TileOffsetV_cm": 0.72,
+    "TileTintVariation": 0.05
+   },
+   "vectors": {},
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic_StairPiece.MI_FloorTile_Ceramic_StairPiece",
+   "parent": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic",
+   "blender": null,
+   "status": "approved",
+   "switches": {
+    "TileGrid": false
+   },
+   "scalars": {},
+   "vectors": {},
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Metal_Chrome_Mirror.MI_Metal_Chrome_Mirror",
+   "parent": "/Game/House/Materials/Instances/MI_Metal_Chrome.MI_Metal_Chrome",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Metallic": 1.0,
+    "Roughness": 0.08
+   },
+   "vectors": {
+    "BaseColor": [
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Plaster_WarmWhite_Ceiling.MI_Plaster_WarmWhite_Ceiling",
+   "parent": "/Game/House/Materials/Instances/MI_Plaster_WarmWhite.MI_Plaster_WarmWhite",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "NormalStrength": 0.15
+   },
+   "vectors": {},
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Glass_Tinted_GarageDoor.MI_Glass_Tinted_GarageDoor",
+   "parent": "/Game/House/Materials/Instances/MI_Glass_Clear.MI_Glass_Clear",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Opacity": 0.55,
+    "Roughness": 0.03
+   },
+   "vectors": {
+    "Tint": [
+     0.06,
+     0.07,
+     0.07
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Aluminium_Black_GarageDoor.MI_Aluminium_Black_GarageDoor",
+   "parent": "/Game/House/Materials/Instances/MI_Aluminium_DarkBronze.MI_Aluminium_DarkBronze",
+   "blender": null,
+   "status": "approved",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.45
+   },
+   "vectors": {
+    "BaseColor": [
+     0.025,
+     0.025,
+     0.025
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Staging_Linen.MI_Staging_Linen",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "staging",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": true
+   },
+   "scalars": {
+    "Roughness": 0.85,
+    "ARMRoughnessMean": 0.802,
+    "RoughnessContrast": 1.0,
+    "NormalStrength": 0.8,
+    "AOStrength": 0.6,
+    "TextureScale_m": 0.264
+   },
+   "vectors": {
+    "TextureMean": [
+     0.541,
+     0.405,
+     0.337
+    ],
+    "BaseTint": [
+     1.1091,
+     1.4074,
+     1.543
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_BaseColor.T_cotton_jersey_BaseColor",
+    "NormalTex": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_Normal.T_cotton_jersey_Normal",
+    "ARMTex": "/Game/House/Textures/PolyHaven/cotton_jersey/T_cotton_jersey_ARM.T_cotton_jersey_ARM"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Staging_Jute.MI_Staging_Jute",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "staging",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": true
+   },
+   "scalars": {
+    "Roughness": 0.9,
+    "ARMRoughnessMean": 0.589,
+    "RoughnessContrast": 1.0,
+    "NormalStrength": 1.0,
+    "AOStrength": 0.8,
+    "TextureScale_m": 0.274
+   },
+   "vectors": {
+    "TextureMean": [
+     0.434,
+     0.28,
+     0.147
+    ],
+    "BaseTint": [
+     0.9217,
+     1.0714,
+     1.2245
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_BaseColor.T_hessian_380_BaseColor",
+    "NormalTex": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_Normal.T_hessian_380_Normal",
+    "ARMTex": "/Game/House/Textures/PolyHaven/hessian_380/T_hessian_380_ARM.T_hessian_380_ARM"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Staging_Screen.MI_Staging_Screen",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": null,
+   "status": "staging",
+   "switches": {},
+   "scalars": {
+    "Metallic": 0.0,
+    "Roughness": 0.06
+   },
+   "vectors": {
+    "BaseColor": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Site_DryGround.MI_Site_DryGround",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "proposed",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": false
+   },
+   "scalars": {
+    "Roughness": 0.95,
+    "NormalStrength": 0.8,
+    "TextureContrast": 0.75,
+    "MacroAmount": 0.3,
+    "MacroScale_m": 20.0,
+    "TextureScale_m": 2.8
+   },
+   "vectors": {
+    "TextureMean": [
+     0.213,
+     0.162,
+     0.093
+    ],
+    "BaseTint": [
+     1.1268,
+     1.2346,
+     1.3978
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Ground109/T_Ground109_BaseColor.T_Ground109_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Ground109/T_Ground109_Normal.T_Ground109_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Site_Lawn.MI_Site_Lawn",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "proposed",
+   "switches": {
+    "UseBaseColorTex": true,
+    "UseNormalTex": true,
+    "UseARMTex": false
+   },
+   "scalars": {
+    "Roughness": 0.9,
+    "NormalStrength": 0.6,
+    "TextureContrast": 0.85,
+    "MacroAmount": 0.25,
+    "MacroScale_m": 6.0,
+    "TextureScale_m": 2.0
+   },
+   "vectors": {
+    "TextureMean": [
+     0.12,
+     0.216,
+     0.023
+    ],
+    "BaseTint": [
+     1.0,
+     0.787,
+     1.087
+    ]
+   },
+   "textures": {
+    "BaseColorTex": "/Game/House/Textures/ambientCG/Grass007/T_Grass007_BaseColor.T_Grass007_BaseColor",
+    "NormalTex": "/Game/House/Textures/ambientCG/Grass007/T_Grass007_Normal.T_Grass007_Normal"
+   }
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Site_Asphalt.MI_Site_Asphalt",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "proposed",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.85,
+    "MacroAmount": 0.1,
+    "MacroScale_m": 6.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.1,
+     0.1,
+     0.1
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Site_FarGround.MI_Site_FarGround",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "proposed",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.95,
+    "MacroAmount": 0.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.24,
+     0.2,
+     0.13
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/Instances/MI_Site_Sea.MI_Site_Sea",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "proposed",
+   "switches": {},
+   "scalars": {
+    "Roughness": 0.08,
+    "MacroAmount": 0.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.02,
+     0.06,
+     0.08
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/LookDev/MI_LookDev_Grey18.MI_LookDev_Grey18",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Opaque.M_Arch_Opaque",
+   "blender": null,
+   "status": "look-dev helper",
+   "switches": {},
+   "scalars": {
+    "Roughness": 1.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.18,
+     0.18,
+     0.18
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/LookDev/MI_LookDev_ChromeBall.MI_LookDev_ChromeBall",
+   "parent": "/Game/House/Materials/Masters/M_Arch_Metal.M_Arch_Metal",
+   "blender": null,
+   "status": "look-dev helper",
+   "switches": {},
+   "scalars": {
+    "Metallic": 1.0,
+    "Roughness": 0.02
+   },
+   "vectors": {
+    "BaseColor": [
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "textures": {}
+  },
+  {
+   "asset": "/Game/House/Materials/LookDev/MI_LookDev_FloorTile.MI_LookDev_FloorTile",
+   "parent": "/Game/House/Materials/Instances/MI_FloorTile_Ceramic.MI_FloorTile_Ceramic",
+   "blender": null,
+   "status": "look-dev helper",
+   "switches": {},
+   "scalars": {
+    "UVToMetres": 6.0
+   },
+   "vectors": {},
+   "textures": {}
+  }
+ ],
+ "status": "passed"
+}

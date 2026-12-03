@@ -1,0 +1,587 @@
+{
+ "session": "S15 step 3 part 3 (2026-12-01), the plants (D047)",
+ "source": "Poly Haven public API (api.polyhaven.com/files/<id>): 1K glTF models (the .gltf, its .bin and its 1K JPEG textures), fetched from dl.polyhaven.org only",
+ "licence": "CC0 1.0 (polyhaven.com/license)",
+ "owner_approval": "2026-12-01, one download at a time, each asked for with its name, source and size: 'Yes, download it' for Jacaranda Tree (215 MB), Island Tree 02 (46 MB), Searsia Lucida (20 MB), Periwinkle Plant (3 MB) and Grass Medium 01 (3 MB); the step 3 list naming them was approved earlier ('Approve the list', D047)",
+ "quarantine_folder": "~/Tools/quarantine/2026-12-01-s15-polyhaven-plants/",
+ "files": [
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf",
+   "file": "jacaranda_tree/jacaranda_tree_1k.gltf",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/jacaranda_tree/jacaranda_tree_1k.gltf",
+   "bytes": 9526,
+   "expected_bytes": 9526,
+   "md5": "8fed93ff7cbdaac0f5c199ef1fd0f694",
+   "expected_md5": "8fed93ff7cbdaac0f5c199ef1fd0f694",
+   "md5_match": true,
+   "sha256": "ba4aa8ab4c3e3741ce3699604d6ec1607cd6b126ae2d32abbcc0d98e8edb3be4"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/jacaranda_tree.bin",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/jacaranda_tree/jacaranda_tree.bin",
+   "bytes": 208307808,
+   "expected_bytes": 208307808,
+   "md5": "ae25eacd5e67ea2e9bbbaa2854b6ed99",
+   "expected_md5": "ae25eacd5e67ea2e9bbbaa2854b6ed99",
+   "md5_match": true,
+   "sha256": "4310d1e25db8ac63d6d345afc8154a1df7e85b301dfad228be66d85d6c52bbfc"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_branches_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_arm_1k.jpg",
+   "bytes": 484806,
+   "expected_bytes": 484806,
+   "md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+   "expected_md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+   "md5_match": true,
+   "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_branches_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_diff_1k.jpg",
+   "bytes": 531544,
+   "expected_bytes": 531544,
+   "md5": "e5bacbfd3e7ce397bdd34b0bac6669ca",
+   "expected_md5": "e5bacbfd3e7ce397bdd34b0bac6669ca",
+   "md5_match": true,
+   "sha256": "5a4fe735f0c346cec83b6b444a0169fc14d2b31bbb7b26e26b1b6c726b6e06f6"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_branches_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_nor_gl_1k.jpg",
+   "bytes": 819101,
+   "expected_bytes": 819101,
+   "md5": "789084affb01f4a22290a848558f5e12",
+   "expected_md5": "789084affb01f4a22290a848558f5e12",
+   "md5_match": true,
+   "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_leaves_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_arm_1k.jpg",
+   "bytes": 332762,
+   "expected_bytes": 332762,
+   "md5": "fabee050680fd173032acf003ef61191",
+   "expected_md5": "fabee050680fd173032acf003ef61191",
+   "md5_match": true,
+   "sha256": "577eab0a07279fb4afd24522e85e0f188058c88db4b35eb0b330005b0d745b7a"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_leaves_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_diff_1k.jpg",
+   "bytes": 533896,
+   "expected_bytes": 533896,
+   "md5": "8ae91737f39567629768a255817d80be",
+   "expected_md5": "8ae91737f39567629768a255817d80be",
+   "md5_match": true,
+   "sha256": "6fe80c1f514ef690cccefb90b7e559fbd1aa9c8935fdc02523cc8ab83c22f7c2"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_leaves_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_nor_gl_1k.jpg",
+   "bytes": 700843,
+   "expected_bytes": 700843,
+   "md5": "7cbd82c0dd4b8c8a4ab314338f50404d",
+   "expected_md5": "7cbd82c0dd4b8c8a4ab314338f50404d",
+   "md5_match": true,
+   "sha256": "61520be2529ffe8e3d93d4361892134833bb4657117e121749089769067914c1"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_trunk_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_arm_1k.jpg",
+   "bytes": 895975,
+   "expected_bytes": 895975,
+   "md5": "7232b4514e9412725a6a8e65a69f4ed4",
+   "expected_md5": "7232b4514e9412725a6a8e65a69f4ed4",
+   "md5_match": true,
+   "sha256": "4a12e238cf3b8ba860626e99bf128e56ab41642fa4c2502a77df41a338689b78"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_trunk_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_diff_1k.jpg",
+   "bytes": 896938,
+   "expected_bytes": 896938,
+   "md5": "c3edc2e76157023e7a5c35cd13867498",
+   "expected_md5": "c3edc2e76157023e7a5c35cd13867498",
+   "md5_match": true,
+   "sha256": "e5582fba664a9255252d1ee8088f75ad557f07360aa7f4513f2b2f1577e90be9"
+  },
+  {
+   "asset": "jacaranda_tree",
+   "kind": "gltf include",
+   "file": "jacaranda_tree/textures/jacaranda_tree_trunk_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_nor_gl_1k.jpg",
+   "bytes": 1096100,
+   "expected_bytes": 1096100,
+   "md5": "af34d3a054b498f153e4793f7520a630",
+   "expected_md5": "af34d3a054b498f153e4793f7520a630",
+   "md5_match": true,
+   "sha256": "b2ad4e5daf8ec3fb87ba6c5f38e6a6924c9a6adebec20389f503e42da5d04587"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf",
+   "file": "island_tree_02/island_tree_02_1k.gltf",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/island_tree_02/island_tree_02_1k.gltf",
+   "bytes": 8545,
+   "expected_bytes": 8545,
+   "md5": "825057164e987894cbfc6c462977fa71",
+   "expected_md5": "825057164e987894cbfc6c462977fa71",
+   "md5_match": true,
+   "sha256": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/island_tree_02.bin",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/island_tree_02/island_tree_02.bin",
+   "bytes": 40686576,
+   "expected_bytes": 40686576,
+   "md5": "7fa9d6ee752b670cabb65053a5c6395b",
+   "expected_md5": "7fa9d6ee752b670cabb65053a5c6395b",
+   "md5_match": true,
+   "sha256": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_arm_1k.jpg",
+   "bytes": 688305,
+   "expected_bytes": 688305,
+   "md5": "e487f91bcb37a2a1109ef6234f1db27e",
+   "expected_md5": "e487f91bcb37a2a1109ef6234f1db27e",
+   "md5_match": true,
+   "sha256": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_branches_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_arm_1k.jpg",
+   "bytes": 484806,
+   "expected_bytes": 484806,
+   "md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+   "expected_md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+   "md5_match": true,
+   "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_branches_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_diff_1k.jpg",
+   "bytes": 528304,
+   "expected_bytes": 528304,
+   "md5": "7792907fe2b2b748c129a2384192a579",
+   "expected_md5": "7792907fe2b2b748c129a2384192a579",
+   "md5_match": true,
+   "sha256": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_branches_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_nor_gl_1k.jpg",
+   "bytes": 819101,
+   "expected_bytes": 819101,
+   "md5": "789084affb01f4a22290a848558f5e12",
+   "expected_md5": "789084affb01f4a22290a848558f5e12",
+   "md5_match": true,
+   "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_diff_1k.jpg",
+   "bytes": 738738,
+   "expected_bytes": 738738,
+   "md5": "b7435527d9628527ce47d89fc1468e9a",
+   "expected_md5": "b7435527d9628527ce47d89fc1468e9a",
+   "md5_match": true,
+   "sha256": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_leaves_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_arm_1k.jpg",
+   "bytes": 489476,
+   "expected_bytes": 489476,
+   "md5": "27b06c4a53ff115ed7d51ee94e417257",
+   "expected_md5": "27b06c4a53ff115ed7d51ee94e417257",
+   "md5_match": true,
+   "sha256": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_diff_1k.jpg",
+   "bytes": 191886,
+   "expected_bytes": 191886,
+   "md5": "1356cbb5a5dd1318f9f2a01eddbf03e1",
+   "expected_md5": "1356cbb5a5dd1318f9f2a01eddbf03e1",
+   "md5_match": true,
+   "sha256": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_nor_gl_1k.jpg",
+   "bytes": 379443,
+   "expected_bytes": 379443,
+   "md5": "a08ffb98b5ffb7dfa682e05a1639c642",
+   "expected_md5": "a08ffb98b5ffb7dfa682e05a1639c642",
+   "md5_match": true,
+   "sha256": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8"
+  },
+  {
+   "asset": "island_tree_02",
+   "kind": "gltf include",
+   "file": "island_tree_02/textures/island_tree_02_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_nor_gl_1k.jpg",
+   "bytes": 1157226,
+   "expected_bytes": 1157226,
+   "md5": "d8b8bc86de9934a743fc9b0a5470e695",
+   "expected_md5": "d8b8bc86de9934a743fc9b0a5470e695",
+   "md5_match": true,
+   "sha256": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec"
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "gltf",
+   "file": "searsia_lucida/searsia_lucida_1k.gltf",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/searsia_lucida/searsia_lucida_1k.gltf",
+   "bytes": 31443,
+   "expected_bytes": 31443,
+   "md5": "befd961f4f139131eda7dfca952e8d78",
+   "expected_md5": "befd961f4f139131eda7dfca952e8d78",
+   "md5_match": true,
+   "sha256": "ebdc8d776c058b9a6f9a04c57ca0540368531febd3bfa007d2e2d8af8d368f67"
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "gltf include",
+   "file": "searsia_lucida/searsia_lucida.bin",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/searsia_lucida/searsia_lucida.bin",
+   "bytes": 17913396,
+   "expected_bytes": 17913396,
+   "md5": "aa4c42ee903a3ac22d53386d82480e6d",
+   "expected_md5": "aa4c42ee903a3ac22d53386d82480e6d",
+   "md5_match": true,
+   "sha256": "e0be13cac215725de1f8438d96e1010049d655512a0608c36eabe2ba5abff851"
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "gltf include",
+   "file": "searsia_lucida/textures/searsia_lucida_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/searsia_lucida/searsia_lucida_arm_1k.jpg",
+   "bytes": 580075,
+   "expected_bytes": 580075,
+   "md5": "979fb34427cc5b5580ce89feaff65ef9",
+   "expected_md5": "979fb34427cc5b5580ce89feaff65ef9",
+   "md5_match": true,
+   "sha256": "f7bf2359e932d3633ac99a5f9e6a507eda439b64937eb6774585da3d0fb6d3d7"
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "gltf include",
+   "file": "searsia_lucida/textures/searsia_lucida_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/searsia_lucida/searsia_lucida_diff_1k.jpg",
+   "bytes": 498655,
+   "expected_bytes": 498655,
+   "md5": "d41a7089a41122ddc4edc96288105ecd",
+   "expected_md5": "d41a7089a41122ddc4edc96288105ecd",
+   "md5_match": true,
+   "sha256": "5d99ed106c6629d91cf5d29f067c1fd10ff4894df40634abb6c4694c59d3c764"
+  },
+  {
+   "asset": "searsia_lucida",
+   "kind": "gltf include",
+   "file": "searsia_lucida/textures/searsia_lucida_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/searsia_lucida/searsia_lucida_nor_gl_1k.jpg",
+   "bytes": 793264,
+   "expected_bytes": 793264,
+   "md5": "a1e95f7d4cb702b8c6ddfedaafbadcc5",
+   "expected_md5": "a1e95f7d4cb702b8c6ddfedaafbadcc5",
+   "md5_match": true,
+   "sha256": "d28556973d1cbf96c5327341be7a71da66ac63ed97b31f22162376a9f95b0041"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "gltf",
+   "file": "periwinkle_plant/periwinkle_plant_1k.gltf",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/periwinkle_plant/periwinkle_plant_1k.gltf",
+   "bytes": 15189,
+   "expected_bytes": 15189,
+   "md5": "7a736c4dc3906ea9dbed2baacf6c0b7d",
+   "expected_md5": "7a736c4dc3906ea9dbed2baacf6c0b7d",
+   "md5_match": true,
+   "sha256": "df781eea76123fc6eee97e6e8d466743e3a5fb08e1a2c3f5025a57e090d2cc55"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "gltf include",
+   "file": "periwinkle_plant/periwinkle_plant.bin",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/periwinkle_plant/periwinkle_plant.bin",
+   "bytes": 1859752,
+   "expected_bytes": 1859752,
+   "md5": "dd2ff3280b0d69c3b03fed2753a6ee84",
+   "expected_md5": "dd2ff3280b0d69c3b03fed2753a6ee84",
+   "md5_match": true,
+   "sha256": "f039855d84d59f764838285c2b041a5cf255d103afc856e219a62482826d9655"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "gltf include",
+   "file": "periwinkle_plant/textures/periwinkle_plant_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_arm_1k.jpg",
+   "bytes": 281673,
+   "expected_bytes": 281673,
+   "md5": "3c9e09319e49893167ea0ab009b09526",
+   "expected_md5": "3c9e09319e49893167ea0ab009b09526",
+   "md5_match": true,
+   "sha256": "d964e2e1118c2ca88c137b45590f48d83d3471fef48e913cbd57bf7122bbe4a3"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "gltf include",
+   "file": "periwinkle_plant/textures/periwinkle_plant_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_diff_1k.jpg",
+   "bytes": 349879,
+   "expected_bytes": 349879,
+   "md5": "32b2cba340cf12c976f0fb4c26cc5721",
+   "expected_md5": "32b2cba340cf12c976f0fb4c26cc5721",
+   "md5_match": true,
+   "sha256": "32d61084e6c07fa3ca8e03b35b347a12717f971efc90e8fe1185931ee2298c56"
+  },
+  {
+   "asset": "periwinkle_plant",
+   "kind": "gltf include",
+   "file": "periwinkle_plant/textures/periwinkle_plant_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_nor_gl_1k.jpg",
+   "bytes": 418428,
+   "expected_bytes": 418428,
+   "md5": "10e7ee6a4ccf292564237c2b31a5a4be",
+   "expected_md5": "10e7ee6a4ccf292564237c2b31a5a4be",
+   "md5_match": true,
+   "sha256": "36d2464e7500f741500228b955c1fb0f26d954e869bd26f93dd25c0fafc5087d"
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "gltf",
+   "file": "grass_medium_01/grass_medium_01_1k.gltf",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf",
+   "bytes": 27110,
+   "expected_bytes": 27110,
+   "md5": "28dd8247f3faa749bf87a0b84be01e7e",
+   "expected_md5": "28dd8247f3faa749bf87a0b84be01e7e",
+   "md5_match": true,
+   "sha256": "3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85"
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "gltf include",
+   "file": "grass_medium_01/grass_medium_01.bin",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_medium_01/grass_medium_01.bin",
+   "bytes": 1006632,
+   "expected_bytes": 1006632,
+   "md5": "e0527a0561c2dae5b7b5c1b478d8c6bf",
+   "expected_md5": "e0527a0561c2dae5b7b5c1b478d8c6bf",
+   "md5_match": true,
+   "sha256": "f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f"
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "gltf include",
+   "file": "grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_arm_1k.jpg",
+   "bytes": 679518,
+   "expected_bytes": 679518,
+   "md5": "37ed2730a507b681af2e9f9f7ef3ae5e",
+   "expected_md5": "37ed2730a507b681af2e9f9f7ef3ae5e",
+   "md5_match": true,
+   "sha256": "9a3a30f72bc02f4398967c5b08f2d20cce30bd423a2613b42a727034296fa3ae"
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "gltf include",
+   "file": "grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_diff_1k.jpg",
+   "bytes": 395673,
+   "expected_bytes": 395673,
+   "md5": "6b18ed50d776fd20c1304d9994bd764e",
+   "expected_md5": "6b18ed50d776fd20c1304d9994bd764e",
+   "md5_match": true,
+   "sha256": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050"
+  },
+  {
+   "asset": "grass_medium_01",
+   "kind": "gltf include",
+   "file": "grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_nor_gl_1k.jpg",
+   "bytes": 956166,
+   "expected_bytes": 956166,
+   "md5": "fcf43dd1253f56e4c361079f34155c37",
+   "expected_md5": "fcf43dd1253f56e4c361079f34155c37",
+   "md5_match": true,
+   "sha256": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e"
+  }
+ ],
+ "all_md5_match": true,
+ "total_bytes": 286588558,
+ "gltf_checks": [
+  {
+   "asset": "jacaranda_tree",
+   "file": "jacaranda_tree/jacaranda_tree_1k.gltf",
+   "uris": [
+    "jacaranda_tree.bin",
+    "textures/jacaranda_tree_branches_nor_gl_1k.jpg",
+    "textures/jacaranda_tree_branches_diff_1k.jpg",
+    "textures/jacaranda_tree_branches_arm_1k.jpg",
+    "textures/jacaranda_tree_trunk_nor_gl_1k.jpg",
+    "textures/jacaranda_tree_trunk_diff_1k.jpg",
+    "textures/jacaranda_tree_trunk_arm_1k.jpg",
+    "textures/jacaranda_tree_leaves_nor_gl_1k.jpg",
+    "textures/jacaranda_tree_leaves_diff_1k.jpg",
+    "textures/jacaranda_tree_leaves_arm_1k.jpg"
+   ],
+   "all_listed_own_files": true,
+   "extensions_used": [
+    "KHR_materials_specular",
+    "KHR_materials_ior"
+   ],
+   "meshes": 1,
+   "nodes": 1,
+   "materials": [
+    "jacaranda_tree_branches",
+    "jacaranda_tree_trunk",
+    "jacaranda_tree_leaves"
+   ]
+  },
+  {
+   "asset": "island_tree_02",
+   "file": "island_tree_02/island_tree_02_1k.gltf",
+   "uris": [
+    "island_tree_02.bin",
+    "textures/island_tree_02_nor_gl_1k.jpg",
+    "textures/island_tree_02_diff_1k.jpg",
+    "textures/island_tree_02_arm_1k.jpg",
+    "textures/island_tree_02_leaves_nor_gl_1k.jpg",
+    "textures/island_tree_02_leaves_diff_1k.jpg",
+    "textures/island_tree_02_leaves_arm_1k.jpg",
+    "textures/island_tree_02_branches_nor_gl_1k.jpg",
+    "textures/island_tree_02_branches_diff_1k.jpg",
+    "textures/island_tree_02_branches_arm_1k.jpg"
+   ],
+   "all_listed_own_files": true,
+   "extensions_used": [
+    "KHR_materials_specular",
+    "KHR_materials_ior",
+    "KHR_texture_transform"
+   ],
+   "meshes": 1,
+   "nodes": 1,
+   "materials": [
+    "island_tree_02",
+    "island_tree_02_leaves",
+    "island_tree_02_branches"
+   ]
+  },
+  {
+   "asset": "searsia_lucida",
+   "file": "searsia_lucida/searsia_lucida_1k.gltf",
+   "uris": [
+    "searsia_lucida.bin",
+    "textures/searsia_lucida_nor_gl_1k.jpg",
+    "textures/searsia_lucida_diff_1k.jpg",
+    "textures/searsia_lucida_arm_1k.jpg",
+    "textures/searsia_lucida_diff_1k.jpg",
+    "textures/searsia_lucida_diff_1k.jpg"
+   ],
+   "all_listed_own_files": true,
+   "extensions_used": [],
+   "meshes": 7,
+   "nodes": 7,
+   "materials": [
+    "searsia_lucida",
+    "searsia_lucida_leaves",
+    "searsia_lucida_twigs"
+   ]
+  },
+  {
+   "asset": "periwinkle_plant",
+   "file": "periwinkle_plant/periwinkle_plant_1k.gltf",
+   "uris": [
+    "periwinkle_plant.bin",
+    "textures/periwinkle_plant_nor_gl_1k.jpg",
+    "textures/periwinkle_plant_diff_1k.jpg",
+    "textures/periwinkle_plant_arm_1k.jpg"
+   ],
+   "all_listed_own_files": true,
+   "extensions_used": [],
+   "meshes": 6,
+   "nodes": 6,
+   "materials": [
+    "periwinkle_plant"
+   ]
+  },
+  {
+   "asset": "grass_medium_01",
+   "file": "grass_medium_01/grass_medium_01_1k.gltf",
+   "uris": [
+    "grass_medium_01.bin",
+    "textures/grass_medium_01_nor_gl_1k.jpg",
+    "textures/grass_medium_01_diff_1k.jpg",
+    "textures/grass_medium_01_arm_1k.jpg"
+   ],
+   "all_listed_own_files": true,
+   "extensions_used": [],
+   "meshes": 17,
+   "nodes": 17,
+   "materials": [
+    "grass_medium_01"
+   ]
+  }
+ ],
+ "scan": {
+  "tool": "python3 -I scripts/scan_quarantine.py",
+  "file_count": 37,
+  "summary": {
+   "executables": 0,
+   "scripts": 0,
+   "binaries": 32,
+   "links_outside": 0,
+   "files_with_hidden_unicode": 0,
+   "files_with_instruction_phrases": 0,
+   "files_with_risky_calls": 0,
+   "files_with_encoded_blobs": 0,
+   "files_with_urls": 0
+  },
+  "note": "the 32 'binaries' are the five .bin buffers and the JPEG textures; nothing executable, no script, no link leaving the folder, no hidden Unicode, no instruction-like text, no URL"
+ },
+ "in_git": "no: the downloads stay in the quarantine folder (D013); Unreal imports them from there after checking each file's SHA-256 against this record (scripts/unreal/staging_place.py)",
+ "note": "Every leaf, twig and grass material is alphaMode BLEND although its base colour is a 3-channel JPEG (no alpha). Corrected 2026-12-02 (LOOK-005): the leaves are photographs on cut-out cards, not modelled; their transparency maps are separate downloads (2026-12-02-s15-plant-alpha-downloads.json) and unreal/site/plants.json gives those slots a masked foliage material. Until then they were drawn opaque, black background and all. The Jacaranda Tree holds about 3.86 million triangles (Poly Haven's list says 312,356) and is 24 x 19 m; it is scaled to a yard tree. Searsia Lucida, Periwinkle Plant and Grass Medium 01 each hold several plants side by side, imported as one mesh each."
+}

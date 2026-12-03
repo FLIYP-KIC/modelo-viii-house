@@ -53,7 +53,7 @@ Each row says where the fix lands: S06 (Blender v3 corrections), S15 (site) or S
 | RFI-002 | Stair risers 15 × 6⅞" against 8'-6" | 15 equal risers to 8'-6" (GF-41 ok) |
 | RFI-003 | Front glazing heads and the roof/slab junction | v2 geometry |
 | RFI-004 | Area table m² conversion | Not used for geometry |
-| RFI-005 | Side facades exist only as corner options | v2 side facades: every opening measured matches A-1; which A-3 option they follow is not yet checked |
+| RFI-005 | Side facades exist only as corner options | v2 side facades: every opening measured matches A-1; which A-3 option they follow is not yet checked. S15 step 1 (2026-11-27): the owner's lot is an interior lot (no cross street within about 90 m), so neighbours stand on both sides; whether the developer builds the side windows there is still open |
 | RFI-011 | Door counts: A-1 draws ten type-6 doors where A-6 lists nine; door 5 (2'-10") is scheduled but not located on A-1 | Doors as drawn on A-1 |
 
 ## Not checked in part a (moved to S05b)
