@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — S16 started: the street lights kept; PR #25 merged
+
+- S15's pull request (PR #25) was merged into `main` on 2026-12-03, after the look fixes were approved (D049). The status and hand-over notes said it was still a draft; corrected.
+- The street lights: asked again with the right figure (each lights a soft patch of road at twilight, about two and a half times as bright as the road around it), the owner kept them as built ("Keep as built", a note under D048). Nothing changes.
+- S16, furnishing and virtual staging, has started with its survey ([session](docs/sessions/2026-12-03-claude-s16-survey.md)).
+
 ## 2026-12-03 — S15: the wires and plants fixed and approved (D049)
 
 - The power lines now read as continuous lines from the street and from the air: they are a model of their own whose material keeps them about a pixel wide in the distance (LOOK-004).
