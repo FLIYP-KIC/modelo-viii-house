@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03 — S15: the wires and plants fixed and approved (D049)
+
+- The power lines now read as continuous lines from the street and from the air: they are a model of their own whose material keeps them about a pixel wide in the distance (LOOK-004).
+- The plants' leaves are cut out by Poly Haven's transparency maps and let light through: the trees and shrubs are lighter green instead of almost black (LOOK-005). The periwinkle along the walk shows Poly Haven's own yellowed leaves; the owner kept them.
+- Ran in the house's Unreal project (house check 19/19); speed and memory unchanged. The owner approved both fixes ("Approve the fixes", D049).
+- The 24 final stills are taken again in day, golden hour and twilight ([session](docs/sessions/2026-12-02-claude-s15-look-fixes.md)), and the project is backed up (`ModelVIII-20261203T222742Z.zip`, 749 MB, verified).
+
 ## 2026-12-02 — S15 done: the backup, and corrections
 
 - The site step is closed: the Unreal project is backed up (`ModelVIII-20261202T161250Z.zip`, 740 MB, verified) and the claim on its files released.

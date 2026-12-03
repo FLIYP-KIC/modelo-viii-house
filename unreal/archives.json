@@ -407,6 +407,21 @@
    "git_tree_had_changes": false,
    "note": "S15 done: the site approved (D045-D048): ground, far land, 29 neighbours and the existing houses, street details and lights, 165 plants; left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 476eeec",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261203T222742Z.zip",
+   "created_utc": "2026-12-03T22:27:42+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 749429114,
+   "sha256": "f9cf80cf69648c4700025a109b3cb3eea20712f5d54b091de02d5537f10418ef",
+   "files": 1769,
+   "tree_sha256": "30eabbeb29cab18769cf962bc4f329c72c9fcdbf5791862a0ee6f6c75186ddbd",
+   "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
+   "git_tree_had_changes": false,
+   "note": "S15 done with LOOK-004 and LOOK-005 fixed (D049): wires that stay a pixel wide (M_Site_Wire, site_poles and site_wires), cut-out leaves (M_Plant_Foliage, five MI_Plant_*); left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 2f7ed73",
+   "milestone": true
   }
  ]
 }

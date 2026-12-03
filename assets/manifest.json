@@ -2308,6 +2308,111 @@
       "sha256": "345b17e83216ad4314fbff7a35d3b8012ab38bfa796a6f3c43ed8b8d162298a3"
     },
     {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/aerial-wide-day.jpg",
+      "bytes": 289163,
+      "sha256": "35d7611239b9ad14e002438561888e8d0615c5fd009f8b73045fb95aea12ffb9"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/aerial-wide-golden-hour.jpg",
+      "bytes": 274728,
+      "sha256": "93ce602086540b0951c3142fba935b798289d3ba490e5e8e53fc404089e1cadc"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/aerial-wide-twilight.jpg",
+      "bytes": 135631,
+      "sha256": "c7e3d03e98c6dcd972e366a9dcd93a4043c21e78ef9b4c26d75b3e73d604b198"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/fps-house-day.json",
+      "bytes": 1465,
+      "sha256": "74887f6f3d156d9f5843013803811441a7960b59a1069a09ad7fa08f133437b5"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/fps-house-twilight.json",
+      "bytes": 1463,
+      "sha256": "c926cabf382651c93aac381b37902caad93385537381bd7da870fb87b1feb2e8"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/lighting-day.json",
+      "bytes": 237963,
+      "sha256": "c5e352e5f428524c4fedc01996bb8a271fd02e57ec00390004a17ac24b9c73a1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/lighting-golden-hour.json",
+      "bytes": 237741,
+      "sha256": "d0fe8b5d9d2f4cbe668c5787f8bb6ade1f215a2500a6f7fae5944cba16964707"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/lighting-twilight.json",
+      "bytes": 237668,
+      "sha256": "bae6e5b317c7ed466b084b02c6dee9783442d3fb0a4c1315112296403ad73e58"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/periwinkle-before-after.jpg",
+      "bytes": 80262,
+      "sha256": "e8ad5a026050637212007128f187171658af68a2fc2b6ed019435a2be9abbbf1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s11-views-day.json",
+      "bytes": 2068,
+      "sha256": "6c8884f9f5fbeaffeb1fcd68f96473ef2d6bf9b98224184e9ee60bf1694af309"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s11-views-golden-hour.json",
+      "bytes": 2068,
+      "sha256": "cb69eaffed06b9a20230bc2b40af77f63653436b252a2aa61d8fbd027120e604"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s11-views-twilight.json",
+      "bytes": 2068,
+      "sha256": "6bb026b4b4155ca367e1f11e7586d560538cf06576e924278256ba7829531700"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s15-stills-day.jpg",
+      "bytes": 430378,
+      "sha256": "f4a4367e8ccdf2b0f06e48089d67159758a790c3af50c6560fe7832c84cc628f"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s15-stills-golden-hour.jpg",
+      "bytes": 402338,
+      "sha256": "4fe9e573d6d45210cc1c8de428b2aa1791c03bb977e983dbdaf2d3e228655f02"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/s15-stills-twilight.jpg",
+      "bytes": 286408,
+      "sha256": "b4b0d408ea2c6ca7d54d5724d880e132b2e85ef0e802bc7037d60cc3bf1fa0e4"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/street-front-day.jpg",
+      "bytes": 230445,
+      "sha256": "559845d3b00cd7e95fe5e6bb7fba5f61372debc1925d4e5ddbf0a20928636aba"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/street-front-golden-hour.jpg",
+      "bytes": 243438,
+      "sha256": "00836764a86aa52edd3b9c76a0bd91f170a339dfc62eed056dbadb05974198a7"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/street-front-twilight.jpg",
+      "bytes": 127574,
+      "sha256": "d73d1a5b4630f03c2ff37e838adee926c69a77b1c915ce716efac6d0f0efa167"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/tree-before-after.jpg",
+      "bytes": 94454,
+      "sha256": "3c78eb6f739bd15c34562675c7927493f27f54910ee0c781c2d04fd90d404f91"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/wires-aerial-before-after.jpg",
+      "bytes": 67057,
+      "sha256": "228936b62d9b8532aa1506709963785b122c58d6b6857dac3df6b9b00d2d03a2"
+    },
+    {
+      "path": "evidence/unreal/2026-12-03-s15-look-fixes/wires-street-before-after.jpg",
+      "bytes": 74247,
+      "sha256": "9795e9dbb3c082deffa50ba21293ae28edde7d55eeade8169024967b255d07d1"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -3174,8 +3279,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 19894,
-      "sha256": "f49bfa56a43a2030d4e7b33eb6464c803c6ae3747428ecd1776d9cb0467cf5a9"
+      "bytes": 20757,
+      "sha256": "0df50126d8f4c2a52933cd81f566f95ece3d16c788e5fc509aae631afb7794b1"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
