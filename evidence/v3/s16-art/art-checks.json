@@ -1,0 +1,345 @@
+{
+ "decision": "D051",
+ "rules": {
+  "free_wall_centre_m": 1.5,
+  "above_furniture_gap_m": [
+   0.18,
+   0.3
+  ],
+  "ac_head_gap_m": 0.15,
+  "opening_gap_m": 0.1,
+  "device_gap_m": 0.05,
+  "in_front_depth_m": 0.6,
+  "ceiling_gap_m": 0.3
+ },
+ "slots": [
+  {
+   "n": 1,
+   "room": "Living room (2)",
+   "frame_m": [
+    0.8,
+    0.788
+   ],
+   "image_m": [
+    0.6,
+    0.588
+   ],
+   "span_along_m": [
+    2.317,
+    3.117
+   ],
+   "bottom_above_floor_m": 1.106,
+   "top_above_floor_m": 1.894,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": null,
+   "nearest_device": [
+    0.65,
+    "E1-016",
+    "duplex receptacle"
+   ],
+   "in_front": [
+    {
+     "name": "Coffee table",
+     "top_m": 0.49,
+     "from_wall_m": 0.477
+    }
+   ],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.536,
+   "failures": []
+  },
+  {
+   "n": 2,
+   "room": "Dining room (3)",
+   "frame_m": [
+    0.489,
+    0.61
+   ],
+   "image_m": [
+    0.359,
+    0.48
+   ],
+   "span_along_m": [
+    14.365,
+    14.854
+   ],
+   "bottom_above_floor_m": 1.195,
+   "top_above_floor_m": 1.805,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": [
+    0.164,
+    "Door 2 | rear four-panel glazing | jamb.001"
+   ],
+   "nearest_device": [
+    0.132,
+    "E1-044",
+    "switch"
+   ],
+   "in_front": [],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.625,
+   "failures": []
+  },
+  {
+   "n": 3,
+   "room": "Family room (4)",
+   "frame_m": [
+    0.8,
+    0.56
+   ],
+   "image_m": [
+    0.64,
+    0.4
+   ],
+   "span_along_m": [
+    4.47,
+    5.27
+   ],
+   "bottom_above_floor_m": 1.22,
+   "top_above_floor_m": 1.78,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": [
+    0.154,
+    "GF D rear window | jamb.001"
+   ],
+   "nearest_device": [
+    0.764,
+    "E1-004",
+    "duplex receptacle"
+   ],
+   "in_front": [
+    {
+     "name": "Family sofa",
+     "top_m": 0.8,
+     "from_wall_m": 0.436
+    }
+   ],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.65,
+   "failures": []
+  },
+  {
+   "n": 4,
+   "room": "Hall (18)",
+   "frame_m": [
+    0.7,
+    0.8
+   ],
+   "image_m": [
+    0.5,
+    0.6
+   ],
+   "span_along_m": [
+    7.65,
+    8.35
+   ],
+   "bottom_above_floor_m": 1.1,
+   "top_above_floor_m": 1.9,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": null,
+   "nearest_device": [
+    1.629,
+    "E1-095",
+    "switch"
+   ],
+   "in_front": [],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.531,
+   "failures": []
+  },
+  {
+   "n": 5,
+   "room": "Master bedroom (12)",
+   "frame_m": [
+    0.96,
+    0.6
+   ],
+   "image_m": [
+    0.8,
+    0.44
+   ],
+   "span_along_m": [
+    1.92,
+    2.88
+   ],
+   "bottom_above_floor_m": 1.2,
+   "top_above_floor_m": 1.8,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": [
+    1.056,
+    "UF C master side window | jamb"
+   ],
+   "nearest_device": [
+    0.744,
+    "E1-073",
+    "duplex receptacle"
+   ],
+   "ac_head": {
+    "name": "M1-012",
+    "underside_m": 1.979,
+    "gap_m": 0.179
+   },
+   "in_front": [
+    {
+     "name": "Master bed",
+     "top_m": 1.0,
+     "from_wall_m": 0.0
+    }
+   ],
+   "hang_rule": "above the master bed: 0.20 m over its top (1.00 m)",
+   "below_ceiling_m": 0.631,
+   "failures": []
+  },
+  {
+   "n": 6,
+   "room": "Master bedroom (12)",
+   "frame_m": [
+    0.7,
+    0.688
+   ],
+   "image_m": [
+    0.52,
+    0.508
+   ],
+   "span_along_m": [
+    5.9,
+    6.6
+   ],
+   "bottom_above_floor_m": 1.156,
+   "top_above_floor_m": 1.844,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": [
+    0.922,
+    "UF A master front glazing | jamb.001"
+   ],
+   "nearest_device": [
+    0.735,
+    "E1-075",
+    "duplex receptacle"
+   ],
+   "in_front": [],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.587,
+   "failures": []
+  },
+  {
+   "n": 7,
+   "room": "Bedroom 1 (9)",
+   "frame_m": [
+    0.611,
+    0.82
+   ],
+   "image_m": [
+    0.451,
+    0.66
+   ],
+   "span_along_m": [
+    14.575,
+    15.186
+   ],
+   "bottom_above_floor_m": 1.09,
+   "top_above_floor_m": 1.91,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": null,
+   "nearest_device": [
+    0.634,
+    "E1-062",
+    "duplex receptacle"
+   ],
+   "in_front": [],
+   "hang_rule": "free wall: centre 1.50 m above the floor",
+   "below_ceiling_m": 0.521,
+   "failures": []
+  },
+  {
+   "n": 8,
+   "room": "Bedroom 2 (10)",
+   "frame_m": [
+    0.86,
+    0.578
+   ],
+   "image_m": [
+    0.7,
+    0.418
+   ],
+   "span_along_m": [
+    13.77,
+    14.63
+   ],
+   "bottom_above_floor_m": 1.2,
+   "top_above_floor_m": 1.778,
+   "centre_above_floor_m": 1.489,
+   "wall_behind": true,
+   "nearest_opening": null,
+   "nearest_device": [
+    0.744,
+    "E1-061",
+    "duplex receptacle"
+   ],
+   "ac_head": {
+    "name": "M1-009",
+    "underside_m": 1.979,
+    "gap_m": 0.201
+   },
+   "in_front": [
+    {
+     "name": "Bedroom 2 bed",
+     "top_m": 1.0,
+     "from_wall_m": 0.0
+    }
+   ],
+   "hang_rule": "above the bedroom 2 bed: 0.20 m over its top (1.00 m)",
+   "below_ceiling_m": 0.653,
+   "failures": []
+  },
+  {
+   "n": 9,
+   "room": "Bedroom 3 (11)",
+   "frame_m": [
+    0.78,
+    0.6
+   ],
+   "image_m": [
+    0.62,
+    0.44
+   ],
+   "span_along_m": [
+    7.6,
+    8.38
+   ],
+   "bottom_above_floor_m": 1.2,
+   "top_above_floor_m": 1.8,
+   "centre_above_floor_m": 1.5,
+   "wall_behind": true,
+   "nearest_opening": null,
+   "nearest_device": [
+    0.744,
+    "E1-069",
+    "duplex receptacle"
+   ],
+   "ac_head": {
+    "name": "M1-011",
+    "underside_m": 1.979,
+    "gap_m": 0.179
+   },
+   "in_front": [
+    {
+     "name": "Bedroom 3 bed",
+     "top_m": 1.0,
+     "from_wall_m": 0.0
+    }
+   ],
+   "hang_rule": "above the bedroom 3 bed: 0.20 m over its top (1.00 m)",
+   "below_ceiling_m": 0.631,
+   "failures": []
+  }
+ ],
+ "failures": []
+}

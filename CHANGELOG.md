@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — S16: the wall art's paintings and places, for approval
+
+- Nine public-domain paintings chosen from Wikimedia Commons (seven by Francisco Oller, two by José Campeche), each placed on a wall and checked by script: hanging heights, A/C heads, windows, doors, switches, outlets and the furniture in front (0 failures). Two plans and nine wall views to scale in `evidence/v3/s16-art/`. Nothing downloaded yet; the owner approves the paintings, their places and the download ([session](docs/sessions/2026-12-04-claude-s16-art.md)).
+
 ## 2026-12-04 — S16: the staging brief approved, wall art added (D051)
 
 - The owner approved the staging brief and asked for wall art: Puerto Rican paintings by Francisco Oller and José Campeche (public domain), in the bedrooms, the living, dining and family rooms and the upstairs hall, in thin black or pale-oak frames with white mats. The paintings and their places are next, for the owner's approval.
