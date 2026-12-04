@@ -534,3 +534,19 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **Sources:** most pieces built by script (D028's route); a few Poly Haven CC0 accents, each shown and asked for (name, source, size) before download. Fab is not used.
   - **Order:** step 2, the staging brief with each room drawn to scale (the owner approves it); step 3, the appliances; step 4, the furniture; step 5, placement in Unreal room by room; step 6, the stills, checklist, memory and frame rates, the backup and the staging approval (the plan's gate). Re-rendering the S11 wide still stays optional.
 - **Why:** plan S16 and D025 ("furnishing the whole house stays in S16"); D017 asks for the N.I.C. appliances as generic `staging` models; the free library has no modern bed or appliance, and built pieces are light on the Mac's 16 GB. Everything placed is virtual staging, labelled `staging`, not part of the drawings.
+
+## D051 — the S16 staging brief approved, with wall art added: Puerto Rican paintings (owner, 2026-12-04)
+
+- **Trigger:** S16 step 2, the staging brief with seven plans to scale ([session](sessions/2026-12-03-claude-s16-step2.md)); asked "Do you approve the staging brief?"
+- **Answer:** "I approve this brief and want to add wall art pieces". Asked which rooms and what kind of art: **"Bedrooms, ground floor, hall"** and **"Puerto Rican paintings"**.
+- **What it means:**
+  - **The brief stands as written**, with its positions (`evidence/v3/s16-step2/layout-proposal.json`) and its four defaults: no kitchen hood (E-1's box E1-023 only), the outlet rule (one free receptacle in every room; beds and dressers stand in front of the rest), bedroom 1's bed under the rear window pair, a TV only in the master.
+  - **Wall art is added:**
+    - The bedrooms: one piece in each, above the bed, and two in the master. Bedroom 1's piece hangs on its entry (left) wall, because its bed is under the windows.
+    - The living, dining and family rooms: one piece each. The approved ground-floor staging (D028, D032) changes only by the art, and those rooms are re-shot in step 6.
+    - The upstairs hall: one piece.
+  - **The art:** public-domain paintings by Francisco Oller (1833–1917) and José Campeche (1751–1809).
+    - The images come from museum open-access collections or Wikimedia Commons, and each download is asked for first (name, source, size).
+    - Frames are thin black metal or pale oak with a white mat, in the approved style. Every piece is labelled `staging`.
+  - **Next:** the selected paintings and their places (wall, size, height) are drawn and shown to the owner for approval, as an addition to step 2. Then step 3, the appliances.
+- **Why:** the owner's request. The two painters are Puerto Rico's classic masters, and their work fits a house the owner has set in a real Santa Isabel neighbourhood among Puerto Rico's plants (S15, D045–D046). Their paintings are long out of copyright, so no licence question arises.

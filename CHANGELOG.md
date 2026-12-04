@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — S16: the staging brief approved, wall art added (D051)
+
+- The owner approved the staging brief and asked for wall art: Puerto Rican paintings by Francisco Oller and José Campeche (public domain), in the bedrooms, the living, dining and family rooms and the upstairs hall, in thin black or pale-oak frames with white mats. The paintings and their places are next, for the owner's approval.
+
 ## 2026-12-03 — S16 step 2: the staging brief
 
 - The upstairs rooms are drawn to scale with the proposed furniture ([session](docs/sessions/2026-12-03-claude-s16-step2.md), [plans](evidence/v3/s16-step2/)): a king bed in the master facing a dresser with a TV, an armchair by the low window and a rug; queen beds in bedrooms 1–3 with nightstands and unlit lamps; dressers in bedrooms 1 and 3; a desk corner in bedroom 2; towels and mats in the baths; a basket in the laundry.
