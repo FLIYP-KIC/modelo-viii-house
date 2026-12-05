@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-24T15:02:02+00:00",
+  "checked_at_utc": "2026-12-05T15:40:58+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.blend",
-  "input_sha256": "438a6d8d8196d851392caf7ff15e9e18cb721fc2557c82298553dce144fa1c6e",
+  "input_sha256": "36ae67fc8e50d28a1dc4007c75e7e6242024a5b0b8dd1a5b54a94c3a207eed45",
   "spec": "evidence/v3/room-expectations.json",
   "tolerance_m": 0.01,
   "scope": "Read-only comparison with drawing dimension strings and element presence; see the spec's not_checked list",
@@ -1559,9 +1559,18 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": ">= 1",
-      "actual": 0,
-      "matches": [],
-      "status": "missing"
+      "actual": 8,
+      "matches": [
+        "Built-in microwave",
+        "Built-in microwave | controls",
+        "Built-in microwave | door",
+        "Built-in microwave | handle",
+        "Wall oven",
+        "Wall oven | control panel",
+        "Wall oven | door",
+        "Wall oven | handle"
+      ],
+      "status": "ok"
     },
     {
       "id": "PR-10",
@@ -2480,7 +2489,7 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "4'-1\"",
-      "note": "Refrigerator is N.I.C., shown as staging at the drawn position (D017)",
+      "note": "Refrigerator is N.I.C., shown as staging at the drawn position (D017). Measured to the cabinet over the space since S16 step 3: the 0.91 m refrigerator stands centred in the 3'-2\" space, 28 mm in from its start (D051)",
       "expected_m": 1.2446,
       "actual_m": 1.2456,
       "actual_ft_in": "4'-1\"",
@@ -2494,7 +2503,7 @@
       "sheet": "A-5",
       "pdf_page": 6,
       "expected": "3'-2\"",
-      "note": "N.I.C. staging (D017); the space, not the appliance, is the drawing's",
+      "note": "N.I.C. staging (D017); the space, not the appliance, is the drawing's. Measured on the cabinet over the space since S16 step 3, when a 0.91 m refrigerator replaced the space-wide placeholder (D051)",
       "expected_m": 0.9652,
       "actual_m": 0.965,
       "actual_ft_in": "3'-2\"",
@@ -2628,8 +2637,9 @@
       "pdf_page": 6,
       "expected": ">= 1",
       "note": "D026 (S11): one handles object per cabinet",
-      "actual": 10,
+      "actual": 11,
       "matches": [
+        "Fridge | handles",
         "GF powder vanity | handles",
         "Kitchen island | handles",
         "Kitchen right base | handles",
@@ -4043,8 +4053,7 @@
     }
   ],
   "summary": {
-    "ok": 286,
-    "missing": 1,
+    "ok": 287,
     "wrong": 1
   },
   "not_checked": [

@@ -37,6 +37,8 @@ jobs:
         run: python3 scripts/test_interior_detail.py -v
       - name: Test the S13 exterior geometry
         run: python3 scripts/test_exterior_detail.py -v
+      - name: Test the S16 appliance geometry
+        run: python3 scripts/test_appliance_detail.py -v
       - name: Test the S11 staging pieces and layout
         run: python3 scripts/test_staging.py -v
       - name: Test the S11 lighting data and sun maths

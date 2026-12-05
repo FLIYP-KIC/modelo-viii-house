@@ -550,6 +550,7 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
     - Frames are thin black metal or pale oak with a white mat, in the approved style. Every piece is labelled `staging`.
   - **Next:** the selected paintings and their places (wall, size, height) are drawn and shown to the owner for approval, as an addition to step 2. Then step 3, the appliances.
 - **Why:** the owner's request. The two painters are Puerto Rico's classic masters, and their work fits a house the owner has set in a real Santa Isabel neighbourhood among Puerto Rico's plants (S15, D045–D046). Their paintings are long out of copyright, so no licence question arises.
+- **Correction in step 3 (2026-12-05, [session](sessions/2026-12-05-claude-s16-step3.md)):** the brief's heights for the wall oven (0.66–1.40 m) and the microwave (1.45–1.93 m) did not match A-5 elevation 2, which draws them in the tall cabinet's panel between its bottom drawer (to 0.44 m) and its upper doors (from 1.63 m). The model follows the drawing: the oven 0.44–1.16 m, the microwave 1.16–1.62 m. The brief's microwave would have run 0.30 m into the upper doors. Reported to the owner; no other position in the brief changed.
 
 ## D052 — the nine paintings and their places approved, and downloaded (owner: "Approve and download", 2026-12-05)
 

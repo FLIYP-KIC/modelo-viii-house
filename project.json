@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S16 furnishing and virtual staging: the wall art approved and downloaded (D052, 2026-12-05); the two round painted plates kept round in round mat windows (D053); next, step 3, the appliances"
+  "next_milestone": "S16 furnishing and virtual staging: the wall art approved and downloaded (D052); the round plates kept round (D053); step 3's appliances built in the Blender master (2026-12-05, PR-09 ok); next, group 09's reimport in Unreal, then step 4"
 }

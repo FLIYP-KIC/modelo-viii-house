@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — S16 step 3: the appliances in the Blender master
+
+- Generic staging models of the refrigerator (36" French-door, brushed stainless), the wall oven and microwave (black glass, stainless frames) in the tall cabinet, a black-glass cooktop on the island and a white front-load washer and dryer replace v2's placeholders, all labelled `staging` ([session](docs/sessions/2026-12-05-claude-s16-step3.md), [views](evidence/v3/s16-step3/s16-appliances.png)).
+- The tall cabinet's plain panel is opened for the oven and microwave. Their heights follow A-5 elevation 2 (oven 0.44–1.16 m, microwave 1.16–1.62 m) rather than the brief's, which did not fit the cabinet (a note under D051).
+- Room audits: 287 ok, 1 wrong (ST-02) of 288; the oven and microwave check (PR-09) passes at last. Master audit 25/25. Group 09 is to be reimported in Unreal.
+
 ## 2026-12-05 — S16: the two round painted plates kept round (D053)
 
 - The owner chose to keep *Hacienda Esmeralda at Santa Isabel* and *Monte de los Cabros* as they are: round plates behind a round window in the white mat, in their square pale-oak frames ([plates](evidence/v3/s16-art/s16-art-plates.png)). Nothing is replaced or downloaded. Next is step 3, the appliances.

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-05-uf-openings",
-  "exported_at_utc": "2026-11-24T15:02:11+00:00",
+  "exported_at_utc": "2026-12-05T15:41:03+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "3dcb5b16f7145786643651c99ba376d9600ba79ab66af3e9a2c47556e9d0796a",
+  "input_sha256": "0816939039649568b69e9165f0e252c7448a20e9587b2914a213c3cb08169a30",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/05-uf-openings/export-spec.json",
   "drawing_reference": "A-2; A-6 door and window schedules (PDF 7)",
@@ -2665,7 +2665,7 @@
   "fbx": {
     "path": "exports/house-v3.1/05-uf-openings/Modelo-VIII-v3.1-05-uf-openings.fbx",
     "bytes": 448284,
-    "sha256": "e135a5a7afa40da317b47ed00b846496014678f7e615d4f5a008d1b5095dc1bb"
+    "sha256": "30e205a26cd506e582cb1ffbd35d1d9c951488a6c19cd4bbc2bcc57c25ed188c"
   },
   "fbx_contents": {
     "fbx_version": 7400,

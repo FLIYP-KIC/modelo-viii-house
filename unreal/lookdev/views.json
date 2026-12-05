@@ -166,6 +166,13 @@
    {"id": "rear-over-wall", "name": "S15 step 2: the back yard and the rear wall from a neighbour's upper floor behind", "location": [384, -3000, 450], "rotation": [-10, 90, 0]},
    {"id": "aerial-front", "name": "S15 step 2: the lot from above the street", "location": [384, 4000, 2500], "rotation": [-32, -90, 0]},
    {"id": "aerial-wide", "name": "S15 step 2: the new street and its lots, the hills behind", "location": [-6000, 6000, 6000], "rotation": [-34, -43, 0]}
+  ],
+  "s16": [
+   {"id": "appliance-wall", "name": "S16 step 3: the kitchen's right run, the refrigerator and the tall cabinet with the wall oven and microwave", "location": [555, -955, 135], "rotation": [-10, -36, 0]},
+   {"id": "oven-microwave", "name": "S16 step 3: the wall oven and microwave in the tall cabinet, close", "location": [615, -975, 120], "rotation": [-12, -36, 0]},
+   {"id": "refrigerator-side", "name": "S16 step 3: the refrigerator's side and doors from the family room", "location": [620, -1260, 130], "rotation": [-12, 62, 0]},
+   {"id": "cooktop", "name": "S16 step 3: the island cooktop from the aisle", "location": [510, -985, 175], "rotation": [-43, -90, 0]},
+   {"id": "laundry", "name": "S16 step 3: the washer and dryer under the wire shelf", "location": [645, -1186, 430], "rotation": [-45, 83, 0]}
   ]
  }
 }

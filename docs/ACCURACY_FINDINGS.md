@@ -38,7 +38,7 @@ Each row says where the fix lands: S06 (Blender v3 corrections), S15 (site) or S
 | F-05 | PR-06 | Bedroom 2 entry door (type 6) | missing | Door 6 drawn at the hall (A-1) | 2'-8" opening, no leaf or frame | S06: add the door, 2'-6" leaf per the A-6 type 6 |
 | F-06 | PR-07 | Master WC door (type 7) | missing | Door 7 at the master WC (A-1; A-6 lists two type-7 doors) | No door | S06: add the door, 2'-0" leaf per A-6 type 7 |
 | F-07 | PR-08 | Water heater P-8 (laundry) | missing | P-1 | None | S06: place it per P-1, `per P-1` label |
-| F-08 | PR-09 | Microwave and convection oven (N.I.C.) | missing | A-5 kitchen elevations | None | S06 tall cabinet housing (if drawn on A-5) + S16 appliance models as staging (D017) |
+| F-08 | PR-09 | Microwave and convection oven (N.I.C.) | missing | A-5 kitchen elevations | None | S06 tall cabinet housing (if drawn on A-5) + S16 appliance models as staging (D017). **Modelled in S16 step 3 (2026-12-05, D051): PR-09 ok** |
 | F-09 | PR-10, PR-11, PR-12 | Hose bibs, water meter and valve box, roof vent pipes | missing | P-1 | None | S06: collection `13 Plumbing - visible`, positions per P-1 (±5 cm) |
 | F-10 | PR-13 | Solar water heater (roof) | missing | P-1 connection only; RFI-010 | None | S06: proposed position per the RFI-010 default, labelled proposed |
 | F-11 | PR-14 | Roof drains and splash blocks | missing | A-2 (drains at both side parapets, 18" × 18" splash blocks at grade) | Simplified roof finish only | S06: drains, leaders and splash blocks per A-2 |
@@ -73,7 +73,7 @@ These need more drawing reading than plan dimensions. They were listed in the sp
 python3 scripts/run_room_audit.py --model <revision.blend> --output work/room-audit-<rev>.json
 ```
 
-S06 runs this against v3 and must show F-01…F-07, F-09…F-21 resolved, or blocked by an RFI. F-08's appliance models arrive in S16. No `ok` row may regress.
+S06 runs this against v3 and must show F-01…F-07, F-09…F-21 resolved, or blocked by an RFI. F-08's appliance models arrive in S16 (built in S16 step 3, 2026-12-05: PR-09 ok, 287 ok and 1 wrong, ST-02, of 288 on v3 and v3.1). No `ok` row may regress.
 
 ## Part b (S05b): detail sheets and engineer-sheet positions
 

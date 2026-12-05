@@ -65,6 +65,7 @@ class Cabinets(unittest.TestCase):
                 run = spec.run or (low[1 - a], high[1 - a])
                 bottom = rd.KICK_HEIGHT if spec.kick else low[2]
                 covered = sum((f.run[1] - f.run[0]) * (f.z[1] - f.z[0]) for f in spec.fronts)
+                covered += sum((u[1] - u[0]) * (z[1] - z[0]) for u, z in spec.openings)
                 self.assertAlmostEqual(covered, (run[1] - run[0]) * (high[2] - bottom), delta=0.001)  # within the 0.4 mm offsets
 
     def test_fronts_sit_flush_with_the_front_plane_and_the_body_behind_them(self):
@@ -129,6 +130,18 @@ class Cabinets(unittest.TestCase):
         forward = [b for b in kicks if b[1][1] > 9.422 - 1e-9]
         self.assertEqual(len(forward), 1)
         self.assertAlmostEqual(forward[0][0][0], 6.882 + rd.KICK_SETBACK, delta=1e-9)  # the drawn run end, 6.882
+
+    def test_the_tall_cabinet_is_open_where_elevation_2_draws_the_oven_and_microwave(self):
+        spec = next(c for c in rd.CABINETS if c.name == "Kitchen tall cabinet | appliance housing")
+        self.assertEqual(spec.openings, (((9.906, 10.668), (0.442, 1.626)),))
+        carcass, handles = rd.cabinet_boxes(spec, *V3_BOUNDS[spec.name])
+        opening = ((6.882, 9.906 + MM, 0.442 + MM), (6.882 + rd.FRONT - MM, 10.668 - MM, 1.626 - MM))
+        self.assertFalse(any(boxes_meet(b, opening) for b in carcass + handles), "something fills the opening")
+
+    def test_an_opening_over_a_front_is_refused(self):
+        bad = rd.Cabinet("test", "+y", None, False, (rd.Front((0.0, 1.0), (0.0, 0.5)),), openings=(((0.5, 1.0), (0.4, 1.0)),))
+        with self.assertRaises(ValueError):
+            rd.cabinet_boxes(bad, (0.0, 0.0, 0.0), (1.0, 0.6, 1.0))
 
     def test_overlapping_fronts_are_refused(self):
         bad = rd.Cabinet("test", "+y", None, False, (rd.Front((0.0, 0.6), (0.0, 1.0)), rd.Front((0.5, 1.0), (0.0, 1.0))))

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "export_id": "house-v3.1-09-fixtures",
-  "exported_at_utc": "2026-11-24T15:02:14+00:00",
+  "exported_at_utc": "2026-12-05T15:41:06+00:00",
   "blender_version": "5.2.3 LTS",
   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
-  "input_sha256": "3dcb5b16f7145786643651c99ba376d9600ba79ab66af3e9a2c47556e9d0796a",
+  "input_sha256": "0816939039649568b69e9165f0e252c7448a20e9587b2914a213c3cb08169a30",
   "scene": "Modelo VIII - Architectural Model",
   "spec": "exports/house-v3.1/09-fixtures/export-spec.json",
   "drawing_reference": "A-1/A-2; A-5 kitchen and bathroom plans and elevations (PDF 6)",
@@ -49,7 +49,7 @@
     {
       "name": "selection_not_empty",
       "passed": true,
-      "actual": 108
+      "actual": 126
     },
     {
       "name": "skipped_objects_have_no_exported_children",
@@ -90,8 +90,8 @@
     {
       "name": "fbx_model_set_matches_export",
       "passed": true,
-      "actual": 108,
-      "expected": 108
+      "actual": 126,
+      "expected": 126
     },
     {
       "name": "fbx_geometry_names_equal_object_names",
@@ -115,11 +115,11 @@
       "name": "reimport_bounds_within_1mm",
       "passed": true,
       "actual": {
-        "compared": 104,
+        "compared": 122,
         "over_tolerance_m": {}
       },
       "expected": {
-        "compared": 104,
+        "compared": 122,
         "over_tolerance_m": {}
       }
     },
@@ -131,6 +131,114 @@
   ],
   "skipped_hidden": [],
   "objects": [
+    {
+      "name": "Built-in microwave",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Built-in microwave",
+      "bounds_m": [
+        [
+          6.876,
+          9.9075,
+          1.1615
+        ],
+        [
+          6.901,
+          10.6665,
+          1.6245
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7e09eb3cec86929d2df3fbf9720941c1ec091ca701469fd21d597a8508434479"
+      }
+    },
+    {
+      "name": "Built-in microwave | controls",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Built-in microwave | controls",
+      "bounds_m": [
+        [
+          6.87,
+          9.9175,
+          1.1895
+        ],
+        [
+          6.876,
+          10.022,
+          1.5965
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "7a5e2ba23b2f04e5290fdf8bc26ae5b99c2c3beac5647e7644be504ff41559eb"
+      }
+    },
+    {
+      "name": "Built-in microwave | door",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Built-in microwave | door",
+      "bounds_m": [
+        [
+          6.862,
+          10.032,
+          1.1895
+        ],
+        [
+          6.876,
+          10.6565,
+          1.5965
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "e60e31a17b9c4413649e79ea97f7989289c897b06eda74eddc3c4c12f49bfba1"
+      }
+    },
+    {
+      "name": "Built-in microwave | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Built-in microwave | handle",
+      "bounds_m": [
+        [
+          6.822,
+          10.043,
+          1.2315
+        ],
+        [
+          6.862,
+          10.061,
+          1.5545
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "cb142654e3c68ebd558ff2255957db82d211fc7cb10af6559c7569f43063db2e"
+      }
+    },
     {
       "name": "Closet hanger rod | bedroom 1 closet",
       "type": "MESH",
@@ -358,20 +466,101 @@
       "mesh": "Dryer",
       "bounds_m": [
         [
-          6.673088,
-          10.393003,
-          2.5908
+          6.702621,
+          10.4126,
+          2.59842
         ],
         [
-          7.418155,
-          11.036469,
-          3.45948
+          7.388621,
+          11.1726,
+          3.58842
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "ea2fcb86f3b4bda2af41835af24268f59370f35cb6f3e11022466d2272b4d66e"
+        "sha256": "638db717e83696f99be108f72748f4cc1da8f75de48a6bf4178b8a6cfc41ede5"
+      }
+    },
+    {
+      "name": "Dryer | control panel",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Dryer | control panel",
+      "bounds_m": [
+        [
+          6.712621,
+          11.1726,
+          3.47342
+        ],
+        [
+          7.378621,
+          11.1786,
+          3.57642
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "1f4e7d73759e5a49d1d14c8046249db2966ddc81a064674e695b9effdcd3e8d6"
+      }
+    },
+    {
+      "name": "Dryer | door ring",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Dryer | door ring",
+      "bounds_m": [
+        [
+          6.805621,
+          11.1726,
+          2.808
+        ],
+        [
+          7.285621,
+          11.2226,
+          3.288
+        ]
+      ],
+      "geometry": {
+        "vertices": 384,
+        "faces": 288,
+        "sha256": "cb7d7437b0cd2ea9985b9c3eb49f826244c2a991571ce593bddcefc72c0f33e1"
+      }
+    },
+    {
+      "name": "Dryer | knob",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Dryer | knob",
+      "bounds_m": [
+        [
+          7.253621,
+          11.1786,
+          3.49292
+        ],
+        [
+          7.317621,
+          11.2066,
+          3.55692
+        ]
+      ],
+      "geometry": {
+        "vertices": 64,
+        "faces": 92,
+        "sha256": "6da76a4e14f64eac4f90ca563638476a198985c05145787eb7266539cb524c45"
       }
     },
     {
@@ -380,25 +569,133 @@
       "parent": null,
       "converted_from_curve": false,
       "materials": [
-        "Appliance dark metal"
+        "Cabinet hardware"
       ],
       "mesh": "Fridge",
       "bounds_m": [
         [
-          6.882384,
-          10.668,
+          6.875,
+          10.6955,
           0.0
         ],
         [
-          7.484533,
-          11.633,
-          1.81
+          7.4845,
+          11.6055,
+          1.78
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "f109f25e444b3121aa3c2e89562e350acd7a9ddff3b935d29bb75ada4bac6119"
+        "sha256": "3d85788a3d42bff375c4c012f2081cb8dec9fb5c1f9295411892d6829c9b60c7"
+      }
+    },
+    {
+      "name": "Fridge | doors",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Fridge | doors",
+      "bounds_m": [
+        [
+          6.802,
+          10.6955,
+          0.5315
+        ],
+        [
+          6.875,
+          11.6055,
+          1.78
+        ]
+      ],
+      "geometry": {
+        "vertices": 112,
+        "faces": 108,
+        "sha256": "953e5e93d213c5fcf47bc2425db3f96fe859514fc3ab2922e286b2d6e30f2a69"
+      }
+    },
+    {
+      "name": "Fridge | freezer drawer",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Fridge | freezer drawer",
+      "bounds_m": [
+        [
+          6.802,
+          10.6955,
+          0.1
+        ],
+        [
+          6.875,
+          11.6055,
+          0.5285
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "42edd6c8d709f84bfb4fc60edeefc059052a1e6c903cf8d6987b3478fac5e19c"
+      }
+    },
+    {
+      "name": "Fridge | handles",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Fridge | handles",
+      "bounds_m": [
+        [
+          6.747,
+          10.7955,
+          0.461
+        ],
+        [
+          6.802,
+          11.5055,
+          1.52
+        ]
+      ],
+      "geometry": {
+        "vertices": 72,
+        "faces": 54,
+        "sha256": "a5c3e08d1eb932d12d7883dda2a704aeb52a891235ad1462a29f2e9e7dbe464b"
+      }
+    },
+    {
+      "name": "Fridge | toe grille",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Fridge | toe grille",
+      "bounds_m": [
+        [
+          6.871,
+          10.7155,
+          0.012
+        ],
+        [
+          6.875,
+          11.5855,
+          0.092
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "707b50bb9220c15fc933b0daed2371905c2774bb3cb727b0a60449e29ea38162"
       }
     },
     {
@@ -933,19 +1230,19 @@
       "bounds_m": [
         [
           4.722368,
-          10.440416,
-          0.920496
+          10.465508,
+          0.9144
         ],
         [
           5.484368,
-          11.023601,
-          0.935736
+          10.998508,
+          0.9204
         ]
       ],
       "geometry": {
         "vertices": 96,
         "faces": 98,
-        "sha256": "dade5b87733c2ad13a792abb825bbe7561db46145fcab5301004ae08d1183c33"
+        "sha256": "0713842bf0983460e86eba9e6481b4581b8de568786bb946a777cec102e4d232"
       }
     },
     {
@@ -959,20 +1256,20 @@
       "mesh": "Kitchen cooktop v2 | burner",
       "bounds_m": [
         [
-          4.826,
-          10.522713,
-          0.93726
+          4.8059,
+          10.4995,
+          0.9204
         ],
         [
-          4.954016,
-          10.650728,
-          0.94488
+          5.0059,
+          10.6995,
+          0.9209
         ]
       ],
       "geometry": {
-        "vertices": 96,
-        "faces": 50,
-        "sha256": "8af62057caee783251482f646253e2b158c14061116fae86f3cd04cd643b3b2b"
+        "vertices": 320,
+        "faces": 240,
+        "sha256": "35569aae5b4eb3125940fc50e1760ecb1ed15c0ae6d1811b3ddaeae28be7baa4"
       }
     },
     {
@@ -986,20 +1283,20 @@
       "mesh": "Kitchen cooktop v2 | burner.001",
       "bounds_m": [
         [
-          4.826,
-          10.813289,
-          0.93726
+          4.8259,
+          10.7845,
+          0.9204
         ],
         [
-          4.954016,
-          10.941304,
-          0.94488
+          4.9859,
+          10.9445,
+          0.9209
         ]
       ],
       "geometry": {
-        "vertices": 96,
-        "faces": 50,
-        "sha256": "67261e78e74d5ac0ec7a53502327edb887d8d4a69ae785b34d66ad7bbc02cd83"
+        "vertices": 320,
+        "faces": 240,
+        "sha256": "04d629e79ffafe36ab5e43a27425a79e48da9472e62008afd1a06673d514679c"
       }
     },
     {
@@ -1013,20 +1310,20 @@
       "mesh": "Kitchen cooktop v2 | burner.002",
       "bounds_m": [
         [
-          5.25272,
-          10.522713,
-          0.93726
+          5.2209,
+          10.5195,
+          0.9204
         ],
         [
-          5.380735,
-          10.650728,
-          0.94488
+          5.3809,
+          10.6795,
+          0.9209
         ]
       ],
       "geometry": {
-        "vertices": 96,
-        "faces": 50,
-        "sha256": "5b949611d72431ac36407edc6196145468175d4ddec5ad2f5c89d39966ab3de1"
+        "vertices": 320,
+        "faces": 240,
+        "sha256": "88014aa252548114b973939daa71a63f4c140ea840de0e3b934525de66868bb0"
       }
     },
     {
@@ -1040,20 +1337,20 @@
       "mesh": "Kitchen cooktop v2 | burner.003",
       "bounds_m": [
         [
-          5.25272,
-          10.813289,
-          0.93726
+          5.2009,
+          10.7645,
+          0.9204
         ],
         [
-          5.380735,
-          10.941304,
-          0.94488
+          5.4009,
+          10.9645,
+          0.9209
         ]
       ],
       "geometry": {
-        "vertices": 96,
-        "faces": 50,
-        "sha256": "a60a2899c59f9cfaece555c820aa38c16d9f031a63296d963a1039e0a7cff779"
+        "vertices": 320,
+        "faces": 240,
+        "sha256": "8e565bc8fd9d0b3a17c222adf8a03c92ad59c5afdd1dff041032dc7b9a905bef"
       }
     },
     {
@@ -1403,9 +1700,9 @@
         ]
       ],
       "geometry": {
-        "vertices": 336,
-        "faces": 324,
-        "sha256": "535be78854d47223a8139122bff857e43ad1ecfd3bc9adce483837f414f5f205"
+        "vertices": 280,
+        "faces": 270,
+        "sha256": "346e73d51677001a9cf8a402cbaac6bd7924621f87ec814c494bd65e4784fcaf"
       }
     },
     {
@@ -1608,20 +1905,20 @@
       "mesh": "Laundry circular door",
       "bounds_m": [
         [
-          6.028605,
-          11.039326,
-          2.843784
+          6.057821,
+          11.1726,
+          2.873
         ],
         [
-          6.437037,
-          11.057613,
-          3.252216
+          6.407821,
+          11.2076,
+          3.223
         ]
       ],
       "geometry": {
-        "vertices": 48,
-        "faces": 26,
-        "sha256": "6862d277715fc44a4953d064369f8eaa59469bde54eacf6b370fb6b656b281d7"
+        "vertices": 96,
+        "faces": 140,
+        "sha256": "0833f39f72b94c294cd4dbc771f8438222f48b43ea4ed91f2604f37660e04b97"
       }
     },
     {
@@ -1635,20 +1932,20 @@
       "mesh": "Laundry circular door.001",
       "bounds_m": [
         [
-          6.841405,
-          11.039326,
-          2.843784
+          6.870621,
+          11.1726,
+          2.873
         ],
         [
-          7.249837,
-          11.057613,
-          3.252216
+          7.220621,
+          11.2076,
+          3.223
         ]
       ],
       "geometry": {
-        "vertices": 48,
-        "faces": 26,
-        "sha256": "a2f122d9015188fed1668ef54a5c0adff7034752e5374661c8cc50a5abcb2b5a"
+        "vertices": 96,
+        "faces": 140,
+        "sha256": "9a7ed6b748a4c9e48aa8687d73ee97acf110106308fc5bd98cbbeb8247b329d6"
       }
     },
     {
@@ -2942,6 +3239,114 @@
       }
     },
     {
+      "name": "Wall oven",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Wall oven",
+      "bounds_m": [
+        [
+          6.876,
+          9.9075,
+          0.4435
+        ],
+        [
+          6.901,
+          10.6665,
+          1.1585
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "11403e75ff8e100c1c92e6289783a6d6d72827528a62ab985c7ca52026ca7be3"
+      }
+    },
+    {
+      "name": "Wall oven | control panel",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Wall oven | control panel",
+      "bounds_m": [
+        [
+          6.868,
+          9.9155,
+          1.012
+        ],
+        [
+          6.876,
+          10.6585,
+          1.1485
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "2bf3a374f9862cdb9745f3d7542b873a912c77df34d39ac242e19b6881e4377a"
+      }
+    },
+    {
+      "name": "Wall oven | door",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Wall oven | door",
+      "bounds_m": [
+        [
+          6.856,
+          9.9155,
+          0.4535
+        ],
+        [
+          6.876,
+          10.6585,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "vertices": 56,
+        "faces": 54,
+        "sha256": "8c131e2390b5a749085c19ddbe5cdb6d5a61a010360dbb437bed676f769c61ef"
+      }
+    },
+    {
+      "name": "Wall oven | handle",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Cabinet hardware"
+      ],
+      "mesh": "Wall oven | handle",
+      "bounds_m": [
+        [
+          6.811,
+          9.9775,
+          0.956
+        ],
+        [
+          6.856,
+          10.5965,
+          0.974
+        ]
+      ],
+      "geometry": {
+        "vertices": 24,
+        "faces": 18,
+        "sha256": "5389de3f877af64e11cf66e4839b3f87e61bf84b8ba4a519bf35df9ad6672f8b"
+      }
+    },
+    {
       "name": "Washing machine",
       "type": "MESH",
       "parent": null,
@@ -2952,27 +3357,108 @@
       "mesh": "Washing machine",
       "bounds_m": [
         [
-          5.860288,
-          10.393003,
-          2.5908
+          5.889821,
+          10.4126,
+          2.59842
         ],
         [
-          6.605355,
-          11.036469,
-          3.45948
+          6.575821,
+          11.1726,
+          3.58842
         ]
       ],
       "geometry": {
         "vertices": 56,
         "faces": 54,
-        "sha256": "9a929c9645c502d4433d7361e8d7db6ed67c3b7e14333e72ceb1ac37105a9759"
+        "sha256": "f3d1f1b97d3c5a1ef0902d5e92f2b8c8cebab77582e98c41df7037e6dc08b832"
+      }
+    },
+    {
+      "name": "Washing machine | control panel",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Appliance dark metal"
+      ],
+      "mesh": "Washing machine | control panel",
+      "bounds_m": [
+        [
+          5.899821,
+          11.1726,
+          3.47342
+        ],
+        [
+          6.565821,
+          11.1786,
+          3.57642
+        ]
+      ],
+      "geometry": {
+        "vertices": 8,
+        "faces": 6,
+        "sha256": "f609102903238aab3a984da7c8b2927068a67d9a0cb3d703807c9d3ccb6ad27b"
+      }
+    },
+    {
+      "name": "Washing machine | door ring",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Washing machine | door ring",
+      "bounds_m": [
+        [
+          5.992821,
+          11.1726,
+          2.808
+        ],
+        [
+          6.472821,
+          11.2226,
+          3.288
+        ]
+      ],
+      "geometry": {
+        "vertices": 384,
+        "faces": 288,
+        "sha256": "7e1aca3621eb73a7b7e26cb5aa9485c0aea6dd7dc4d36bb6a9ea85e0788b46cb"
+      }
+    },
+    {
+      "name": "Washing machine | knob",
+      "type": "MESH",
+      "parent": null,
+      "converted_from_curve": false,
+      "materials": [
+        "Fixture | Chrome"
+      ],
+      "mesh": "Washing machine | knob",
+      "bounds_m": [
+        [
+          6.440821,
+          11.1786,
+          3.49292
+        ],
+        [
+          6.504821,
+          11.2066,
+          3.55692
+        ]
+      ],
+      "geometry": {
+        "vertices": 64,
+        "faces": 92,
+        "sha256": "9a05a2925fc814df7a9a18451d17fa8dba98f3fa9e8de5e4218d76392018dc9e"
       }
     }
   ],
   "fbx": {
     "path": "exports/house-v3.1/09-fixtures/Modelo-VIII-v3.1-09-fixtures.fbx",
-    "bytes": 682796,
-    "sha256": "973e34f40472b22ccff3499e0ec28b116e1abfe12f05feaa4d61b8167ae14562"
+    "bytes": 806716,
+    "sha256": "3bff8d4a0031e3074e688f3592c90bddc8f3db889a08987966c711b097a1874e"
   },
   "fbx_contents": {
     "fbx_version": 7400,
@@ -2986,6 +3472,10 @@
       "CoordAxisSign": 1
     },
     "model_names": [
+      "Built-in microwave",
+      "Built-in microwave | controls",
+      "Built-in microwave | door",
+      "Built-in microwave | handle",
       "Closet hanger rod | bedroom 1 closet",
       "Closet hanger rod | bedroom 2 walk-in closet",
       "Closet hanger rod | bedroom 3 walk-in closet",
@@ -2995,7 +3485,14 @@
       "Closet shelf | bedroom 3 walk-in closet",
       "Closet shelf | master walk-in closet",
       "Dryer",
+      "Dryer | control panel",
+      "Dryer | door ring",
+      "Dryer | knob",
       "Fridge",
+      "Fridge | doors",
+      "Fridge | freezer drawer",
+      "Fridge | handles",
+      "Fridge | toe grille",
       "GF powder lavatory v2",
       "GF powder lavatory v2 | faucet",
       "GF powder toilet v2",
@@ -3093,9 +3590,20 @@
       "UF shared vanity v2 | handles",
       "UF shared vanity v2 | tap",
       "UF shared vanity v2 | top",
-      "Washing machine"
+      "Wall oven",
+      "Wall oven | control panel",
+      "Wall oven | door",
+      "Wall oven | handle",
+      "Washing machine",
+      "Washing machine | control panel",
+      "Washing machine | door ring",
+      "Washing machine | knob"
     ],
     "geometry_names": [
+      "Built-in microwave",
+      "Built-in microwave | controls",
+      "Built-in microwave | door",
+      "Built-in microwave | handle",
       "Closet hanger rod | bedroom 1 closet",
       "Closet hanger rod | bedroom 2 walk-in closet",
       "Closet hanger rod | bedroom 3 walk-in closet",
@@ -3105,7 +3613,14 @@
       "Closet shelf | bedroom 3 walk-in closet",
       "Closet shelf | master walk-in closet",
       "Dryer",
+      "Dryer | control panel",
+      "Dryer | door ring",
+      "Dryer | knob",
       "Fridge",
+      "Fridge | doors",
+      "Fridge | freezer drawer",
+      "Fridge | handles",
+      "Fridge | toe grille",
       "GF powder lavatory v2",
       "GF powder lavatory v2 | faucet",
       "GF powder toilet v2 | bowl",
@@ -3199,7 +3714,14 @@
       "UF shared vanity v2 | handles",
       "UF shared vanity v2 | tap",
       "UF shared vanity v2 | top",
-      "Washing machine"
+      "Wall oven",
+      "Wall oven | control panel",
+      "Wall oven | door",
+      "Wall oven | handle",
+      "Washing machine",
+      "Washing machine | control panel",
+      "Washing machine | door ring",
+      "Washing machine | knob"
     ],
     "scale_reference_extent_cm": null
   },
