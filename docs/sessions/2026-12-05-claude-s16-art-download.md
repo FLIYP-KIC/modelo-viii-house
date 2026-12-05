@@ -103,12 +103,12 @@ next, each download asked for first).
 
 ## Open questions
 
-- **The owner's choice for paintings 1 and 6:** keep the round plates in round mat windows, or replace them.
+- **The owner's choice for paintings 1 and 6:** answered on 2026-12-05, "Keep them round" (D053). Both stay, in round windows in the white mat.
 - RFI-018 stays open (closet 19's sliding doors); nothing here depends on it.
 
 ## Next action
 
-The owner chooses how paintings 1 and 6 are shown. Then step 3, the appliances in the Blender master (group 09):
+The owner kept paintings 1 and 6 round (D053). Next is step 3, the appliances in the Blender master (group 09):
 the room and master audits, the export, and in Unreal the no-change test (`import_house.py --reimport --only 10`)
 from this worktree before group 09's reimport. Before opening Unreal, take the claim in WORK_IN_PROGRESS.md and turn
 on approval prompts. Step 4 builds the frames and writes the textures from the quarantine files after checking their

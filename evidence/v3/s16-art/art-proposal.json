@@ -1,6 +1,6 @@
 {
- "status": "approved by the owner (D052, 2026-12-05); the nine images downloaded and checked (art-downloads.json); paintings 1 and 6 are round ceramic plates: their framing awaits the owner's choice",
- "decision": "D051",
+ "status": "approved by the owner (D052, 2026-12-05); the nine images downloaded and checked (art-downloads.json); paintings 1 and 6 are round ceramic plates, kept round in round mat windows (D053, 2026-12-05)",
+ "decision": "D051, D052, D053",
  "coordinates": "house metres, +X left to right on A-1, +Y front to rear; location_m is the frame's centre; facing_deg counter-clockwise from +X (staging.json)",
  "source": "Wikimedia Commons; downloaded 2026-12-05 after approval (art-downloads.json)",
  "art": [
@@ -37,7 +37,8 @@
     "mat_m": 0.08,
     "border_m": 0.02,
     "depth_m": 0.03,
-    "mat_colour": "white"
+    "mat_colour": "white",
+    "mat_window": "round: an ellipse fitted to the plate just inside its rim (D053)"
    },
    "location_m": [
     2.717,
@@ -262,7 +263,8 @@
     "mat_m": 0.07,
     "border_m": 0.02,
     "depth_m": 0.03,
-    "mat_colour": "white"
+    "mat_colour": "white",
+    "mat_window": "round: an ellipse fitted to the plate just inside its rim (D053)"
    },
    "location_m": [
     6.25,

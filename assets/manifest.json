@@ -2804,13 +2804,13 @@
     },
     {
       "path": "evidence/v3/s16-art/art-downloads.json",
-      "bytes": 7831,
-      "sha256": "89786300b08a0a5398b3a16e4274a5b473ed4248d1946a7c0128a2a3c5a69388"
+      "bytes": 7819,
+      "sha256": "52431d7f8e038a63ce7f4fef315ee1c039e43eb0b6a9be7db0ea0bf87bc789e8"
     },
     {
       "path": "evidence/v3/s16-art/art-proposal.json",
-      "bytes": 10486,
-      "sha256": "480387cb3a644c0f4d82c8e98a681e3a7bce017f7e2d7c1f967c49c381537bc1"
+      "bytes": 10681,
+      "sha256": "ef6a8b46ef2d1a987d910fe011cdabacdf357b64ba58fde04df0ba998a58272f"
     },
     {
       "path": "evidence/v3/s16-art/s16-art-framed.png",

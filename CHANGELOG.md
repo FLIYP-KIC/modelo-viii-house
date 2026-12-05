@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — S16: the two round painted plates kept round (D053)
+
+- The owner chose to keep *Hacienda Esmeralda at Santa Isabel* and *Monte de los Cabros* as they are: round plates behind a round window in the white mat, in their square pale-oak frames ([plates](evidence/v3/s16-art/s16-art-plates.png)). Nothing is replaced or downloaded. Next is step 3, the appliances.
+
 ## 2026-12-05 — S16: the wall art approved and downloaded (D052)
 
 - The owner approved the nine paintings, their places and the download. The nine images (10.9 MB) are downloaded from Wikimedia Commons into a quarantine folder outside the repository. Every file matches its Commons size and SHA-1, opens as a JPEG and passes the project's scan ([session](docs/sessions/2026-12-05-claude-s16-art-download.md), [record](evidence/v3/s16-art/art-downloads.json)).

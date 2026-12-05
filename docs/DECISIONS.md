@@ -561,3 +561,14 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **A museum visitor's photo is cropped to the painting where needed**, and the crop is recorded (*L'Étudiant*: slivers of its frame at the lower corners).
 - **Found on download:** *Hacienda Esmeralda at Santa Isabel* (1) and *Monte de los Cabros* (6) are Oller's oil paintings on round ceramic plates. Their photos show the glaze's shine and a dark ring from the raised rim. A rectangle cannot be cropped from them without losing much of the picture. How to frame them, or whether to replace them, goes back to the owner ([session](sessions/2026-12-05-claude-s16-art-download.md)).
 - **Why:** the owner's approval. The download was asked for first, as D051 and AGENTS.md require.
+
+## D053 — the two round painted plates are kept round, in round windows in the white mat (owner: "Keep them round", 2026-12-05)
+
+- **Trigger:** on download, paintings 1 (*Hacienda Esmeralda at Santa Isabel*, living room) and 6 (*Monte de los Cabros*, master bedroom) turned out to be Oller's oil paintings on round ceramic plates (D052, [session](sessions/2026-12-05-claude-s16-art-download.md)). Asked "How should the two round plate paintings be shown?", with "Keep them round" or "Replace both".
+- **Answer:** "Keep them round".
+- **What it means:**
+  - Both paintings stay, in D052's places and square pale-oak frames. The white mat has a round window instead of a rectangular one, as the museum mounts them ([plates](../evidence/v3/s16-art/s16-art-plates.png)).
+  - Step 4 fits an ellipse to each plate, because the photos are slightly oblique. The window sits just inside the rim and keeps *Monte de los Cabros*'s signature whole.
+  - The glaze's shine and the rim's dark ring stay. They are in the photos, and removing them would mean repainting the pictures.
+  - Nothing is replaced or downloaded.
+- **Why:** the owner's choice. The living room keeps the one painting of Santa Isabel itself.
