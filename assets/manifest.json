@@ -2803,14 +2803,29 @@
       "sha256": "3cb63f8abae56b0332b7171acaf6e46346398bab0c4d35ac908398ecbba50679"
     },
     {
+      "path": "evidence/v3/s16-art/art-downloads.json",
+      "bytes": 7831,
+      "sha256": "89786300b08a0a5398b3a16e4274a5b473ed4248d1946a7c0128a2a3c5a69388"
+    },
+    {
       "path": "evidence/v3/s16-art/art-proposal.json",
-      "bytes": 10360,
-      "sha256": "b4af999ffa8523b614de3f2c97154007f3b4cde6165b5eafd13b5357a0defbdd"
+      "bytes": 10486,
+      "sha256": "480387cb3a644c0f4d82c8e98a681e3a7bce017f7e2d7c1f967c49c381537bc1"
+    },
+    {
+      "path": "evidence/v3/s16-art/s16-art-framed.png",
+      "bytes": 902492,
+      "sha256": "2d5e442593d0dfc07fc380d4126788f5fe79897ac908210f831719a5da74efe9"
     },
     {
       "path": "evidence/v3/s16-art/s16-art-plans.png",
       "bytes": 157985,
       "sha256": "e1d65ef1f7af5f70d3d296a02932a15858ef184d52900dc789ee288a9aef3517"
+    },
+    {
+      "path": "evidence/v3/s16-art/s16-art-plates.png",
+      "bytes": 574826,
+      "sha256": "da9b523e5ff06827cae79257ea5a18ca82be2f2dcb8c78787fde7812968fb0d0"
     },
     {
       "path": "evidence/v3/s16-art/s16-art-walls.png",

@@ -550,3 +550,14 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
     - Frames are thin black metal or pale oak with a white mat, in the approved style. Every piece is labelled `staging`.
   - **Next:** the selected paintings and their places (wall, size, height) are drawn and shown to the owner for approval, as an addition to step 2. Then step 3, the appliances.
 - **Why:** the owner's request. The two painters are Puerto Rico's classic masters, and their work fits a house the owner has set in a real Santa Isabel neighbourhood among Puerto Rico's plants (S15, D045–D046). Their paintings are long out of copyright, so no licence question arises.
+
+## D052 — the nine paintings and their places approved, and downloaded (owner: "Approve and download", 2026-12-05)
+
+- **Trigger:** the wall art's proposal: nine public-domain paintings by Oller and Campeche from Wikimedia Commons, each placed and checked ([session](sessions/2026-12-04-claude-s16-art.md), `evidence/v3/s16-art/art-proposal.json`); asked "Approve these nine paintings and their places, and download them?" with the files, their source (`upload.wikimedia.org`) and their sizes (10.9 MB in all).
+- **Answer:** "Approve and download".
+- **What it means:**
+  - **The paintings, frames and places stand as proposed.** Step 4 copies them into `staging.json`; every piece is labelled `staging`.
+  - **The nine files are downloaded** into `~/Tools/quarantine/2026-12-04-s16-wall-art/`, outside the repository. Each file's size and SHA-1 match the Commons record ([record](../evidence/v3/s16-art/art-downloads.json)). They are read only with `python3 -I`.
+  - **A museum visitor's photo is cropped to the painting where needed**, and the crop is recorded (*L'Étudiant*: slivers of its frame at the lower corners).
+- **Found on download:** *Hacienda Esmeralda at Santa Isabel* (1) and *Monte de los Cabros* (6) are Oller's oil paintings on round ceramic plates. Their photos show the glaze's shine and a dark ring from the raised rim. A rectangle cannot be cropped from them without losing much of the picture. How to frame them, or whether to replace them, goes back to the owner ([session](sessions/2026-12-05-claude-s16-art-download.md)).
+- **Why:** the owner's approval. The download was asked for first, as D051 and AGENTS.md require.

@@ -1,0 +1,232 @@
+{
+ "decision": "D052 (owner: 'Approve and download', 2026-12-05)",
+ "source": "Wikimedia Commons (upload.wikimedia.org)",
+ "user_agent": "ModelVIII-staging-research/1.0 (personal architectural visualisation)",
+ "folder": "~/Tools/quarantine/2026-12-04-s16-wall-art/ (outside the repository; read only with python3 -I)",
+ "total_bytes": 10865874,
+ "sha1_failures": [],
+ "files": [
+  {
+   "n": 1,
+   "file": "art01-hacienda-esmeralda.jpg",
+   "commons_file": "File:Hacienda Esmeralda at Santa Isabel by Francisco Oller y Cestero, 1886-1888, oil on ceramic.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Hacienda_Esmeralda_at_Santa_Isabel_by_Francisco_Oller_y_Cestero%2C_1886-1888%2C_oil_on_ceramic.jpg",
+   "bytes": 323578,
+   "sha1": "078c05172fb0b449c34d71b38bdee42763586994",
+   "sha256": "0739a951d0b8e330146abb890e4f92394f87077229ff784d2d29af282adfe271",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1528,
+     1498
+    ],
+    "icc_profile": false
+   },
+   "plate_circle_px": {
+    "centre": [
+     762.5,
+     731.5
+    ],
+    "radius": 684.0,
+    "note": "bounding-box fit; the plate is photographed slightly obliquely"
+   },
+   "check": "a museum visitor's photo of a round painted plate in a round mount; glaze shine and a dark ring from the raised rim; shown in a round mat window (owner's choice pending)",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 2,
+   "file": "art02-dama-a-caballo.jpg",
+   "commons_file": "File:José Campeche - Dama a caballo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jos%C3%A9_Campeche_-_Dama_a_caballo.jpg",
+   "bytes": 465647,
+   "sha1": "6d2c42664f7e3a0fbf41d9210650acfb99d4d634",
+   "sha256": "de83b2aacbac1fc4bd938023c9931881d0b6c3d98a7df8ad0fa73222acf9b722",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1000,
+     1337
+    ],
+    "icc_profile": false
+   },
+   "check": "clean museum image; centre-cropped to the frame's opening (under 1 px)",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 3,
+   "file": "art03-escuela-maestro-cordero.jpg",
+   "commons_file": "File:La escuela del Maestro Cordero by Francisco Oller.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/La_escuela_del_Maestro_Cordero_by_Francisco_Oller.jpg",
+   "bytes": 2193158,
+   "sha1": "a1f26cc94ac3e15ef17e24b441a6e7745b522ad6",
+   "sha256": "79c767011d9faeeddc62b54673e8bb1fbf00fa6387e5c702853ec31eaefbac10",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     4000,
+     2498
+    ],
+    "icc_profile": false
+   },
+   "check": "good at full size (canvas texture visible); the blog source is not a problem",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 4,
+   "file": "art04-l-etudiant.jpg",
+   "commons_file": "File:Francisco Oller - L'Étudiant (1874).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Francisco_Oller_-_L%27%C3%89tudiant_%281874%29.jpg",
+   "bytes": 713496,
+   "sha1": "d12cee7823f4c748084926fe07dd864ac302b2f2",
+   "sha256": "4b5a4b71f3836ea3af2034c64ac3c96a953f78aa56b342cbc4515e13cb105f5b",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     2093,
+     2510
+    ],
+    "icc_profile": true
+   },
+   "check": "a museum visitor's photo, slightly turned: slivers of the gilt and black frame at the lower corners; cropped 40 px left and right, 12 px top, 30 px bottom, then to the frame's opening",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 5,
+   "file": "art05-hacienda-aurora.jpg",
+   "commons_file": "File:Francisco Oller - Hacienda Aurora.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Francisco_Oller_-_Hacienda_Aurora.jpg",
+   "bytes": 366616,
+   "sha1": "83183a2db44354bcd9e8a77108b7486f7d50d3b7",
+   "sha256": "d320f0ed404e1b8015d2f0bdc4da61b4d19984b4101896b83fba9d7c38034096",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1456,
+     800
+    ],
+    "icc_profile": false
+   },
+   "check": "clean",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 6,
+   "file": "art06-monte-de-los-cabros.jpg",
+   "commons_file": "File:Monte de los Cabros (Goat Mountain) by Francisco Oller y Cestero, 1886-1888, oil on ceramic.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Monte_de_los_Cabros_%28Goat_Mountain%29_by_Francisco_Oller_y_Cestero%2C_1886-1888%2C_oil_on_ceramic.jpg",
+   "bytes": 409427,
+   "sha1": "854cef6c7faed447c95a44d15d70500f10dc7d5a",
+   "sha256": "4d64841fbed1bae50be8a5a88e2831a0b70954ce53ee0e7dd34b181ad547cc8e",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1698,
+     1659
+    ],
+    "icc_profile": false
+   },
+   "plate_circle_px": {
+    "centre": [
+     856.0,
+     810.0
+    ],
+    "radius": 771.0,
+    "note": "bounding-box fit; the plate is photographed slightly obliquely"
+   },
+   "check": "as 1: a round painted plate, glaze shine and a dark ring from the rim; the signature sits on the rim (owner's choice pending)",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 7,
+   "file": "art07-hijas-del-gobernador.jpg",
+   "commons_file": "File:Campeche, José - The Daughters of Governor Ramón de Castro - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Campeche%2C_Jos%C3%A9_-_The_Daughters_of_Governor_Ram%C3%B3n_de_Castro_-_Google_Art_Project.jpg",
+   "bytes": 5552496,
+   "sha1": "dbf89cebb827375173e4e4416c909cd169374a22",
+   "sha256": "6f16e59bdc5bbbed9025cd0cfd3e33221570ea96644f0fbb21b1e551bdca5094",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     5330,
+     7801
+    ],
+    "icc_profile": false
+   },
+   "check": "clean (Google Art Project, 41.6 MP); reduced for the texture in step 4",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 8,
+   "file": "art08-hacienda-la-fortuna.jpg",
+   "commons_file": "File:Hacienda La Fortuna Francisco Oller 1885 Brooklyn Museum.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hacienda_La_Fortuna_Francisco_Oller_1885_Brooklyn_Museum.jpg",
+   "bytes": 287543,
+   "sha1": "243e5ac1c2f65e59a6e70014adbeb8d7f38176f1",
+   "sha256": "f23fd006f34b3282c1a67189d71ea0647ba61a93fdca4dc1232fece65eedb85a",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1536,
+     918
+    ],
+    "icc_profile": false
+   },
+   "check": "clean",
+   "bytes_after_jpeg_end": 0
+  },
+  {
+   "n": 9,
+   "file": "art09-ceiba-de-ponce.jpg",
+   "commons_file": "File:Francisco Oller - La ceiba de Ponce.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Francisco_Oller_-_La_ceiba_de_Ponce.jpg",
+   "bytes": 553913,
+   "sha1": "87d4e6f42c8c4d2158f43ea66f6716d04f316d97",
+   "sha256": "168542715220426ad6aa14d9a4429897def64414ea450d182fdee37dba282c31",
+   "sha1_matches_commons": true,
+   "image": {
+    "format": "JPEG",
+    "mode": "RGB",
+    "px": [
+     1410,
+     1000
+    ],
+    "icc_profile": false
+   },
+   "check": "clean",
+   "bytes_after_jpeg_end": 0
+  }
+ ],
+ "scan": {
+  "tool": "python3 -I scripts/scan_quarantine.py",
+  "file_count": 9,
+  "summary": {
+   "executables": 0,
+   "scripts": 0,
+   "binaries": 9,
+   "links_outside": 0,
+   "files_with_hidden_unicode": 0,
+   "files_with_instruction_phrases": 0,
+   "files_with_risky_calls": 0,
+   "files_with_encoded_blobs": 0,
+   "files_with_urls": 0
+  },
+  "note": "the nine 'binaries' are the JPEG images (each opened and verified with Pillow under python3 -I); no bytes follow any image's end marker"
+ },
+ "in_git": "no: Unreal imports them (or their crops) from the quarantine folder in step 4 after checking each SHA-256 against this record"
+}

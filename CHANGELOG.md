@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-05 — S16: the wall art approved and downloaded (D052)
+
+- The owner approved the nine paintings, their places and the download. The nine images (10.9 MB) are downloaded from Wikimedia Commons into a quarantine folder outside the repository. Every file matches its Commons size and SHA-1, opens as a JPEG and passes the project's scan ([session](docs/sessions/2026-12-05-claude-s16-art-download.md), [record](evidence/v3/s16-art/art-downloads.json)).
+- Wikimedia Commons is registered as an asset source (per file, public domain or CC0 only), and the nine images are in the asset register.
+- *L'Étudiant*, a visitor's photo, is cropped to remove slivers of its frame.
+- Two of the paintings, *Hacienda Esmeralda at Santa Isabel* and *Monte de los Cabros*, turned out to be painted on round ceramic plates, with the glaze's shine in the photos. A preview shows them in round mat windows ([framed preview](evidence/v3/s16-art/s16-art-framed.png), [plates](evidence/v3/s16-art/s16-art-plates.png)); the owner chooses whether to keep them so or replace them.
+
 ## 2026-12-04 — S16: the wall art's paintings and places, for approval
 
 - Nine public-domain paintings chosen from Wikimedia Commons (seven by Francisco Oller, two by José Campeche), each placed on a wall and checked by script: hanging heights, A/C heads, windows, doors, switches, outlets and the furniture in front (0 failures). Two plans and nine wall views to scale in `evidence/v3/s16-art/`. Nothing downloaded yet; the owner approves the paintings, their places and the download ([session](docs/sessions/2026-12-04-claude-s16-art.md)).

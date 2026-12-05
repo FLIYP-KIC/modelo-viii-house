@@ -1,8 +1,8 @@
 {
- "status": "proposed: awaiting the owner's approval of the paintings and their places (D051)",
+ "status": "approved by the owner (D052, 2026-12-05); the nine images downloaded and checked (art-downloads.json); paintings 1 and 6 are round ceramic plates: their framing awaits the owner's choice",
  "decision": "D051",
  "coordinates": "house metres, +X left to right on A-1, +Y front to rear; location_m is the frame's centre; facing_deg counter-clockwise from +X (staging.json)",
- "source": "Wikimedia Commons (metadata only; nothing downloaded yet)",
+ "source": "Wikimedia Commons; downloaded 2026-12-05 after approval (art-downloads.json)",
  "art": [
   {
    "n": 1,
