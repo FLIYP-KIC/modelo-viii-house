@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S16 furnishing and virtual staging done: the owner approved the staging (D057, 2026-12-06) after the final stills in day and day-lights-on, the review checklist, memory (11 GB) and frame rates; milestone backup ModelVIII-20261206T184919Z.zip; PR #26 a draft until the owner asks to merge it. Next: phase 4, S17's interactive walkthrough (TOUR-001) and S18's shot list; LOOK-006 and PERF-001 first if the owner chooses"
+  "next_milestone": "S16 furnishing and virtual staging done: the owner approved the staging (D057, 2026-12-06) after the final stills in day and day-lights-on, the review checklist, memory (11 GB) and frame rates; milestone backup ModelVIII-20261206T184919Z.zip; PR #26 merged into main on 2026-12-06 at the owner's request. Next: phase 4, S17's interactive walkthrough (TOUR-001) and S18's shot list; LOOK-006 and PERF-001 first if the owner chooses"
 }
