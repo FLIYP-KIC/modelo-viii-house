@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — S17 step 1: the walkthrough survey
+
+- S17 (the interactive walkthrough, TOUR-001) has started with a read-only survey ([session](docs/sessions/2026-12-06-claude-s17-survey.md)), which also keeps the S17 start prompt for reuse.
+- Found: the template character is too wide for Door 7 (68 cm against 63.1 cm), the project's default game mode is Third Person, the outside is shut by the solid Doors 1–3 (D019), and the staged furniture probably has no collision (to confirm in Unreal).
+- Proposed a six-step list with defaults for the owner's approval. Nothing changed in Blender or Unreal.
+
 ## 2026-12-06 — S16 step 6: the final stills and the staging approval (D057); S16 done
 
 - Final stills of the 14 furnished views (`unreal/lookdev/views.json`'s new `s16-stills` set) in daylight and with the room lights on, each checked offline and looked at full size against the review checklist: [daylight, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg) ([session](docs/sessions/2026-12-06-claude-s16-step6.md)).
