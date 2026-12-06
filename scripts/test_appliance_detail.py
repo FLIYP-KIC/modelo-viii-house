@@ -11,6 +11,7 @@ from pathlib import Path
 import unittest
 
 import appliance_detail as ad
+from mesh_rules_data import no_nanite_meshes
 import room_detail as rd
 
 MM = 0.0005
@@ -159,6 +160,17 @@ class Kitchen(unittest.TestCase):
             low, high = ad.BEFORE[name]
             self.assertLess(abs(x - (low[0] + high[0]) / 2), 0.03, name)
             self.assertLess(abs(y - (low[1] + high[1]) / 2), 0.03, name)
+
+    def test_unreal_draws_the_cooktop_without_nanite(self):
+        # The rings stand 0.5 mm proud of the glass. In step 3's Unreal pictures they showed only once the glass, too,
+        # was drawn without Nanite (D054). The mesh asset names are read from the last Unreal house check, so a
+        # renamed object or asset fails here rather than drawing with Nanite again.
+        check = json.loads((ROOT / "exports/house-v3.1/unreal-import-check.json").read_text(encoding="utf-8"))
+        objects = {row["name"]: row for row in check["objects"]["09"]}
+        for name in ("Kitchen cooktop v2", *ad.ZONES):
+            with self.subTest(name=name):
+                (mesh,) = objects[name]["static_meshes"]
+                self.assertIn(mesh.rsplit(".", 1)[1], no_nanite_meshes())
 
     def test_the_kitchen_appliances_match_the_approved_plan(self):
         """x and y within 1 cm of the step 2 brief; the oven's and the microwave's heights follow A-5 instead."""

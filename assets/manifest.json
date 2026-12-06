@@ -2413,6 +2413,56 @@
       "sha256": "9795e9dbb3c082deffa50ba21293ae28edde7d55eeade8169024967b255d07d1"
     },
     {
+      "path": "evidence/unreal/2026-12-05-s16-step3/lookdev-assign-check-20261205T205818Z.json",
+      "bytes": 2843,
+      "sha256": "d0ab4fabdda00c9bb6c185a54c9feea5b535a39d9e5f9b3f3ee7b2084fe78abf"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s11-views-s16-final.json",
+      "bytes": 2458,
+      "sha256": "2c5009f1e64c65a0cce87e1725a8d1b2620201be50eff60e87f3ce2a1fa26891"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s11-views-s16-first-pass.json",
+      "bytes": 2458,
+      "sha256": "ca12c8513edc994809ff6100451a06a430bed89e5c27e6d8a7fcd6c8845a9834"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s11-views-s16-nanite-off-test.json",
+      "bytes": 2490,
+      "sha256": "9e2aae997163384b0570b8f7b875449d6af98c5b2e20dd29c7bb791ce7cb89fb"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg",
+      "bytes": 138712,
+      "sha256": "68b474a3b8ea03d37460b94c79a18fe7388ddd5b9ec7729646f89ba238b9d51c"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg",
+      "bytes": 487710,
+      "sha256": "3df6bf1fe8f42f4d276aa85741c4289e7892b01ddc817f06c9f3e33afb5bc5f3"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/s16-step3-first-pass.jpg",
+      "bytes": 388378,
+      "sha256": "cc0355a901106aad77000880f7a73944a2931bd07ddcb22e702f0beb64cd06e9"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/unreal-house-reimport-20261205T201023Z.json",
+      "bytes": 1274,
+      "sha256": "1704fb601b0ea03cc7c89af0e5424091f0f48cabfe659ab577b22960c9c866f7"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/unreal-house-reimport-20261205T201504Z.json",
+      "bytes": 1754,
+      "sha256": "a6df1ca2fc268b98fec6e598a7f55be08dd3d66411324081688189eb36dcc15d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-05-s16-step3/verify-final.json",
+      "bytes": 392656,
+      "sha256": "37e6e737fae1b992c13576d0095b27fd931e19f560562df2962e5cc078b7cd18"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -3139,8 +3189,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 384031,
-      "sha256": "2b76e4f325cdf76cb8e3a3898ad405994ee8f5ee583537236087e0a17950ef76"
+      "bytes": 392656,
+      "sha256": "37e6e737fae1b992c13576d0095b27fd931e19f560562df2962e5cc078b7cd18"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -3174,8 +3224,8 @@
     },
     {
       "path": "exports/material-map.json",
-      "bytes": 6792,
-      "sha256": "a4a72f851f15160f72f76fc22268b447e9fa3817d65f3a03fdfa7eb8c8b1aca4"
+      "bytes": 6906,
+      "sha256": "6f2141d9ce3455b031f8ba602943c2f2bc4ebea90afb8ef61f0ad8eb6b41d4e1"
     },
     {
       "path": "exports/pipe001-powder-room/Modelo-VIII-v2-powder-room.fbx",
@@ -3379,13 +3429,13 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 47676,
-      "sha256": "f2b5d45ff53e62f6f3dad6bd17a017a25542b7d3520261289c708d3c530c8dcd"
+      "bytes": 50134,
+      "sha256": "988199fd7b9ac588abf836a47fb538f5ea96f0bdc201a7f057e9b3bd97c21067"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 23216,
-      "sha256": "6663845e7f1ca8ad469b07f9b71bce622bf9f5d26352c1464396df4f206df1d9"
+      "bytes": 23221,
+      "sha256": "933e06d77c115739e5a449e6024d36fdb0f336c4360581c78eab0f504c493e49"
     },
     {
       "path": "unreal/site/plants.json",

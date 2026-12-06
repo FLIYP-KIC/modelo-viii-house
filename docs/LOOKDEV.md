@@ -36,7 +36,8 @@ add a room variant only where a room really differs (How to dress a room, below)
 | Furniture | `staging` pieces in their own sub-level, checked CC0 models or built pieces | Staging (below), D025, D028, D032 |
 | Renders | Movie Render Queue, 1920 × 1080, stills 64 passes, clips 16 per frame | D031 |
 
-Still `proposed`: `MI_Ground_Illustrative` (S15) and `MI_Metal_ApplianceDark` (S16).
+Still `proposed`: `MI_Ground_Illustrative` (S15) and `MI_Metal_ApplianceDark` (S16: its meter socket, condensers and solar
+heater are still to be seen; the appliances' two variants below are `approved`, D054).
 
 **Noted at the approval, for later rooms and sessions** (checklist results in the
 [step 7 session](sessions/2026-11-11-claude-s11-step7.md)):
@@ -66,7 +67,7 @@ Each later room's look approval runs the same checklist ([phase 3](build-plan/ph
 | Piece | Where | Made by |
 | --- | --- | --- |
 | Master materials (5) | `/Game/House/Materials/Masters` | `scripts/unreal/lookdev_build.py`, graphs in `lookdev_graph.py` |
-| House instances (20, one per Blender material), room variants (1) and staging instances (2) | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
+| House instances (20, one per Blender material), room variants (9), site and plant instances (18, S15) and staging instances (3), as of S16 step 3 | `/Game/House/Materials/Instances` | the same, from [unreal/lookdev/materials.json](../unreal/lookdev/materials.json) |
 | Look-dev helpers (sky material, grey card, chrome ball, look-dev floor) | `/Game/House/Materials/LookDev` | the same |
 | Textures | `/Game/House/Textures/PolyHaven/<asset>`, `/Game/House/Textures/ambientCG/<asset>` | imported by `lookdev_build.py` from the checked downloads |
 | Review level | `/Game/House/Maps/L_LookDev` | `scripts/unreal/lookdev_level.py`, layout in [unreal/lookdev/views.json](../unreal/lookdev/views.json) |
@@ -205,6 +206,8 @@ Room variants (child instances with no Blender material; `object_overrides` in `
 | `MI_Plaster_WarmWhite_Ceiling` | `MI_Plaster_WarmWhite` | the upper floor slab and the roof slab, the ceilings (S12 step 3) | normal 0.15 instead of 0.35 |
 | `MI_Glass_Tinted_GarageDoor` | `MI_Glass_Clear` | the garage door's glass (S13 step 3) | dark grey tint 0.06/0.07/0.07, opacity 0.55, roughness 0.03 |
 | `MI_Aluminium_Black_GarageDoor` | `MI_Aluminium_DarkBronze` | the garage door's frame (S13 step 3) | black paint 0.025, roughness 0.45 |
+| `MI_Metal_ApplianceDark_BlackGlass` | `MI_Metal_ApplianceDark` | the appliances' black glass: the oven's and microwave's doors and controls, the cooktop, the washer's and dryer's windows and control strips (S16 step 3, D054) | near-black 0.02, Metallic 0, roughness 0.05 |
+| `MI_Metal_CabinetHardware_Appliance` | `MI_Metal_CabinetHardware` | the refrigerator, and the oven's and microwave's frames and handles (S16 step 3, D054) | satin stainless 0.56/0.57/0.58, roughness 0.5: below 0.4 Lumen traces the reflections, and the refrigerator's large doors showed the trace's grain |
 
 Staging instances (`staging`, no Blender material; put on the built staging pieces by `staging_place.py`, below):
 

@@ -573,3 +573,15 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - The glaze's shine and the rim's dark ring stay. They are in the photos, and removing them would mean repainting the pictures.
   - Nothing is replaced or downloaded.
 - **Why:** the owner's choice. The living room keeps the one painting of Santa Isabel itself.
+
+## D054 — the appliances approved in Unreal, after three look fixes (owner: "Yes, fix them", then "Approve", 2026-12-05)
+
+- **Trigger:** S16 step 3's first Unreal pictures of the appliances ([first pass](../evidence/unreal/2026-12-05-s16-step3/s16-step3-first-pass.jpg), [session](sessions/2026-12-05-claude-s16-step3.md)) showed three faults: the cooktop's four cooking rings did not draw, the black glass read as grey paint, and the refrigerator's steel was grainy with green patches. Asked whether to fix them: **"Yes, fix them"**. After the fixes ([final pictures](../evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg)), asked "Approve the appliances as they look now?": **"Approve"**.
+- **What it means:**
+  - **Two finishes, for the appliances only** (room variants by `object_overrides`, LOOKDEV.md), both now `approved`:
+    - `MI_Metal_ApplianceDark_BlackGlass` (near-black, roughness 0.05): the oven's and microwave's doors and controls, the cooktop, the washer's and dryer's windows and control strips.
+    - `MI_Metal_CabinetHardware_Appliance` (satin stainless, roughness 0.5): the refrigerator, and the oven's and microwave's frames and handles. Lumen traces reflections only below roughness 0.4 by default, and at 0.3 the refrigerator's large flat doors showed its grain.
+    - The kitchen's cabinet handles keep `MI_Metal_CabinetHardware`. The meter socket, condensers, solar heater and the refrigerator's toe grille keep `MI_Metal_ApplianceDark`, which stays `proposed` until those are seen.
+  - **The cooktop's glass and its four rings are drawn without Nanite** (`apply_mesh_rules.py`, `NO_NANITE`). The rings stand 0.5 mm above the glass. With the glass drawn by Nanite they did not show, with or without Nanite on the rings, and they did with Nanite off everywhere ([diagnosis](../evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg)). This is probably Nanite rounding positions, by up to millimetres on these metre-scale meshes, as S12's shower floors and S13's slab slit found.
+  - **Accepted as they are:** the black glass reflects the room and the garden strongly, as real black glass does; a trace of grain remains low on the refrigerator's side in the close-up.
+- **Why:** the owner's approval on the pictures. Each fix touches only the appliances, so no approved room look changes (D034, D039, D041).

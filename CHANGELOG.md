@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — S16 step 3: the appliances in Unreal, approved (D054)
+
+- Group 09 is reimported in Unreal (18 meshes added, none removed) after the no-change test; house check 19/19 ([session](docs/sessions/2026-12-05-claude-s16-step3.md)).
+- Three faults in the first pictures are fixed, for the appliances only: a glossy black-glass finish for the oven, microwave, cooktop and laundry glass; a satin steel for the refrigerator, whose grain came from Lumen's traced reflections; and the cooktop drawn without Nanite, which hid its four rings 0.5 mm above the glass ([diagnosis](evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg)).
+- The owner approved the final pictures ([sheet](evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg), D054). A new CI test file checks the reader of the mesh rules' name list.
+
 ## 2026-12-05 — S16 step 3: the appliances in the Blender master
 
 - Generic staging models of the refrigerator (36" French-door, brushed stainless), the wall oven and microwave (black glass, stainless frames) in the tall cabinet, a black-glass cooktop on the island and a white front-load washer and dryer replace v2's placeholders, all labelled `staging` ([session](docs/sessions/2026-12-05-claude-s16-step3.md), [views](evidence/v3/s16-step3/s16-appliances.png)).

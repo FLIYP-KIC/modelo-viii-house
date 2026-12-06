@@ -17,7 +17,10 @@ Rules:
   does not render translucent materials; every other mesh: Nanite on (UNREAL_PROJECT.md). Since S10 the rule works
   both ways, so a mesh wrongly switched off is switched back on;
 - the meshes named in NO_NANITE: Nanite off (S15 LOOK-004: the overhead wires, whose material moves their vertices to
-  keep them about a pixel wide; Nanite would simplify the thin tubes away first);
+  keep them about a pixel wide; Nanite would simplify the thin tubes away first. S16 step 3: the island cooktop's glass
+  and its four zone rings, 0.5 mm proud of the glass: with the glass drawn by Nanite the rings did not show, with or
+  without Nanite on the rings themselves, and they did with r.Nanite 0; probably Nanite's rounding of positions, which
+  on these metre-scale meshes reaches millimetres, as S12's shower floors and S13's slab slit found);
 - meshes named "... door leaf": collision off by default, because the model's doors are closed (D019,
   provisional). This is set on the mesh, not the actor: imported actors use their mesh's default collision
   (bUseDefaultCollision), so a per-actor setting is overridden when the game starts (found in S03). The same door's
@@ -49,7 +52,11 @@ import unreal
 
 REPO = Path(__file__).resolve().parents[2]
 TRANSLUCENT_WORDS = re.compile(r"(?<![a-z])(glass|water)(?![a-z])")  # whole words: not "Roof_waterproofing" (S10)
-NO_NANITE = {"site_wires"}
+NO_NANITE = {
+    "site_wires",
+    "Kitchen_cooktop_v2", "Kitchen_cooktop_v2___burner", "Kitchen_cooktop_v2___burner_001",
+    "Kitchen_cooktop_v2___burner_002", "Kitchen_cooktop_v2___burner_003",
+}
 DOOR_LEAF = "door_leaf"
 HANDLE = "handle"
 meshes_sub = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)

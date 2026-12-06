@@ -1,0 +1,83 @@
+{
+ "started_at_utc": "2026-12-05T20:56:08+00:00",
+ "spots_set": "s16",
+ "modes": [
+  "lit",
+  "basecolor"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 10.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261205T205608Z",
+ "finished_at_utc": "2026-12-05T20:56:54+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S16 step 3: the kitchen's right run, the refrigerator and the tall cabinet with the wall oven and microwave",
+   "mode": "lit",
+   "file": "work/s11-views-20261205T205608Z/appliance-wall-lit.png",
+   "bytes": 2952480
+  },
+  {
+   "spot": "S16 step 3: the kitchen's right run, the refrigerator and the tall cabinet with the wall oven and microwave",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261205T205608Z/appliance-wall-basecolor.png",
+   "bytes": 1438915
+  },
+  {
+   "spot": "S16 step 3: the wall oven and microwave in the tall cabinet, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261205T205608Z/oven-microwave-lit.png",
+   "bytes": 2989360
+  },
+  {
+   "spot": "S16 step 3: the wall oven and microwave in the tall cabinet, close",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261205T205608Z/oven-microwave-basecolor.png",
+   "bytes": 852883
+  },
+  {
+   "spot": "S16 step 3: the refrigerator's side and doors from the family room",
+   "mode": "lit",
+   "file": "work/s11-views-20261205T205608Z/refrigerator-side-lit.png",
+   "bytes": 2905446
+  },
+  {
+   "spot": "S16 step 3: the refrigerator's side and doors from the family room",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261205T205608Z/refrigerator-side-basecolor.png",
+   "bytes": 1048678
+  },
+  {
+   "spot": "S16 step 3: the island cooktop from the aisle",
+   "mode": "lit",
+   "file": "work/s11-views-20261205T205608Z/cooktop-lit.png",
+   "bytes": 2833802
+  },
+  {
+   "spot": "S16 step 3: the island cooktop from the aisle",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261205T205608Z/cooktop-basecolor.png",
+   "bytes": 2020449
+  },
+  {
+   "spot": "S16 step 3: the washer and dryer under the wire shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261205T205608Z/laundry-lit.png",
+   "bytes": 2176993
+  },
+  {
+   "spot": "S16 step 3: the washer and dryer under the wire shelf",
+   "mode": "basecolor",
+   "file": "work/s11-views-20261205T205608Z/laundry-basecolor.png",
+   "bytes": 95751
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 10
+}
