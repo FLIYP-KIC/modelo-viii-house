@@ -231,7 +231,7 @@ class LookDevData(unittest.TestCase):
                     self.assertRegex(spot.get("id", ""), r"^[a-z0-9-]+$")
                     x, y, z = spot["location"]
                     self.assertTrue(0 < x < 767 and -1598 < y < 0 and 0 < z < 259.08, "spots are inside the ground floor")
-        for group in ("doors", "s12", "s16"):  # DOOR-001's, S12's and S16's pictures, on both floors
+        for group in ("doors", "s12", "s16", "s16-step5"):  # DOOR-001's, S12's and S16's pictures, on both floors
             ids = [spot.get("id", "") for spot in VIEWS["spots"][group]]
             self.assertEqual(len(ids), len(set(ids)), f"{group} spot ids name the pictures, so they must be unique")
             for spot in VIEWS["spots"][group]:

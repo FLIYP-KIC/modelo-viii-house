@@ -173,6 +173,30 @@
    {"id": "refrigerator-side", "name": "S16 step 3: the refrigerator's side and doors from the family room", "location": [620, -1260, 130], "rotation": [-12, 62, 0]},
    {"id": "cooktop", "name": "S16 step 3: the island cooktop from the aisle", "location": [510, -985, 175], "rotation": [-43, -90, 0]},
    {"id": "laundry", "name": "S16 step 3: the washer and dryer under the wire shelf", "location": [645, -1186, 430], "rotation": [-45, 83, 0]}
+  ],
+  "s16-step5": [
+   {"id": "master-bed", "name": "S16 step 5: the master bedroom's king bed, nightstands and lamps, the rug; paintings 5 (above the bed) and 6 (the round plate)", "location": [350, -430, 435], "rotation": [-11, 34, 0]},
+   {"id": "master-dresser", "name": "S16 step 5: the master bedroom's low dresser with the 55-inch TV, and S11's armchair by the window", "location": [650, -260, 440], "rotation": [-16, 176, 0]},
+   {"id": "bedroom1-bed", "name": "S16 step 5: bedroom 1's queen bed, nightstands and lamps under the rear windows; painting 7 on the entry wall", "location": [690, -1285, 435], "rotation": [-16, -129, 0]},
+   {"id": "bedroom1-dresser", "name": "S16 step 5: bedroom 1's dresser with S11's vase", "location": [400, -1290, 435], "rotation": [-19, -23, 0]},
+   {"id": "bedroom2-bed", "name": "S16 step 5: bedroom 2's queen bed, nightstands and lamps; painting 8 above the bed", "location": [50, -1490, 435], "rotation": [-14, 18, 0]},
+   {"id": "bedroom2-desk", "name": "S16 step 5: bedroom 2's desk, desk chair and desk lamp", "location": [230, -1535, 440], "rotation": [-18, 119, 0]},
+   {"id": "bedroom3-bed", "name": "S16 step 5: bedroom 3's queen bed, nightstands and lamps; painting 9 above the bed", "location": [50, -700, 435], "rotation": [-14, -25, 0]},
+   {"id": "bedroom3-dresser", "name": "S16 step 5: bedroom 3's dresser with S11's vase, from beside the bed", "location": [280, -730, 440], "rotation": [-18, -127, 0]},
+   {"id": "master-wc", "name": "S16 step 5: the master bath's toilet room (behind the WC door): the shower mat and the hook rail with two towels", "location": [180, -268, 435], "rotation": [-36, 47, 0]},
+   {"id": "master-vanity", "name": "S16 step 5: the master bath's vanity with the folded towels, and the vanity mat", "location": [285, -445, 445], "rotation": [-44, 135, 0]},
+   {"id": "shared-bath", "name": "S16 step 5: the shared bath: towels on the vanity, the shower mat, the hook rail with two towels", "location": [475, -900, 440], "rotation": [-32, -20, 0]},
+   {"id": "laundry-basket", "name": "S16 step 5: the laundry basket of towels on the wire shelf", "location": [550, -1175, 455], "rotation": [-13, 99, 0]},
+   {"id": "half-bath", "name": "S16 step 5: the half bath's hand towel on its black ring", "location": [320, -745, 155], "rotation": [-23, 168, 0]},
+   {"id": "art1-living", "name": "S16 step 5: painting 1, Hacienda Esmeralda (Oller), the round plate, living room", "location": [272, -960, 145], "rotation": [-2, 90, 0]},
+   {"id": "art2-dining", "name": "S16 step 5: painting 2, Dama a caballo (Campeche), dining room", "location": [140, -1420, 150], "rotation": [-1, -12, 0]},
+   {"id": "art3-family", "name": "S16 step 5: painting 3, La escuela del Maestro Cordero (Oller), family room", "location": [490, -1280, 150], "rotation": [-1, -91, 0]},
+   {"id": "art4-hall", "name": "S16 step 5: painting 4, L'Etudiant (Oller), upstairs hall", "location": [430, -1040, 440], "rotation": [-9, 107, 0]},
+   {"id": "art5-master", "name": "S16 step 5: painting 5, Hacienda Aurora (Oller), above the master bed, close", "location": [530, -240, 430], "rotation": [-5, 0, 0]},
+   {"id": "art6-master", "name": "S16 step 5: painting 6, Monte de los Cabros (Oller), the round plate, master bedroom, close", "location": [625, -270, 425], "rotation": [-6, 90, 0]},
+   {"id": "art7-bedroom1", "name": "S16 step 5: painting 7, Las hijas del gobernador (Campeche), bedroom 1, close", "location": [540, -1460, 430], "rotation": [-9, -171, 0]},
+   {"id": "art8-bedroom2", "name": "S16 step 5: painting 8, Hacienda La Fortuna (Oller), bedroom 2, close", "location": [130, -1420, 435], "rotation": [-7, 0, 0]},
+   {"id": "art9-bedroom3", "name": "S16 step 5: painting 9, La ceiba de Ponce (Oller), bedroom 3, close", "location": [130, -799, 435], "rotation": [-7, 0, 0]}
   ]
  }
 }
