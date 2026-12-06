@@ -5,6 +5,7 @@
 - Group 09 is reimported in Unreal (18 meshes added, none removed) after the no-change test; house check 19/19 ([session](docs/sessions/2026-12-05-claude-s16-step3.md)).
 - Three faults in the first pictures are fixed, for the appliances only: a glossy black-glass finish for the oven, microwave, cooktop and laundry glass; a satin steel for the refrigerator, whose grain came from Lumen's traced reflections; and the cooktop drawn without Nanite, which hid its four rings 0.5 mm above the glass ([diagnosis](evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg)).
 - The owner approved the final pictures ([sheet](evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg), D054). A new CI test file checks the reader of the mesh rules' name list.
+- Unreal backed up with the editor closed (`ModelVIII-20261206T010753Z.zip`, verified; one older archive pruned to the Trash); the claims are released.
 
 ## 2026-12-05 — S16 step 3: the appliances in the Blender master
 

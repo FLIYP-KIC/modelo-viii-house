@@ -391,7 +391,8 @@
    "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
    "git_tree_had_changes": false,
    "note": "S15 step 2: the site (ground, paving and walls, far land and sea) and its four ambientCG textures approved (D045, D046)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-06T01:08:41+00:00"
   },
   {
    "name": "ModelVIII-20261202T161250Z.zip",
@@ -422,6 +423,21 @@
    "git_tree_had_changes": false,
    "note": "S15 done with LOOK-004 and LOOK-005 fixed (D049): wires that stay a pixel wide (M_Site_Wire, site_poles and site_wires), cut-out leaves (M_Plant_Foliage, five MI_Plant_*); left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 2f7ed73",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261206T010753Z.zip",
+   "created_utc": "2026-12-06T01:07:53+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 749866481,
+   "sha256": "f9e95202fd4bfd22da917c45a47402048729fccd619a896d69a8ab35961eb981",
+   "files": 1789,
+   "tree_sha256": "df2d8b4ab208e07dc7e766d61a200260d91a2229c5e6925048297956cdcc4e3c",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 step 3: the appliances in Unreal (group 09 reimported, D051), two appliance finish variants and the cooktop without Nanite (D054)",
+   "milestone": false
   }
  ]
 }
