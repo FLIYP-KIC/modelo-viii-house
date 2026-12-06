@@ -1,0 +1,106 @@
+{
+ "started_at_utc": "2026-12-06T17:04:55+00:00",
+ "spots_set": "s16-stills",
+ "modes": [
+  "lit"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 30.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261206T170455Z",
+ "finished_at_utc": "2026-12-06T17:06:43+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S16 step 6 still: the living room from the dining end: the sofa, coffee table, rug, armchair and side table, with painting 1 on the far wall",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/living-lit.png",
+   "bytes": 2675798
+  },
+  {
+   "spot": "S16 step 6 still: the dining room: the table and four chairs, the tall plant and painting 2",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/dining-lit.png",
+   "bytes": 2853429
+  },
+  {
+   "spot": "S16 step 6 still: the kitchen, wide from the family room (as s11's kitchen-wide)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/kitchen-lit.png",
+   "bytes": 2876470
+  },
+  {
+   "spot": "S16 step 6 still: the family room, from the TV wall's kitchen end to the sofa and the bar shelf (as family-tv-corner)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/family-room-lit.png",
+   "bytes": 2924874
+  },
+  {
+   "spot": "S16 step 6 still: the half bath from its back corner by the door: the toilet, the basin on its vanity and the hand towel on its black ring (the first daylight still faced the towel wall)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/half-bath-lit.png",
+   "bytes": 2378333
+  },
+  {
+   "spot": "S16 step 6 still: the master bedroom's king bed, nightstands and lamps, the rug; paintings 5 and 6 (as step 5's master-bed)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/master-bedroom-lit.png",
+   "bytes": 2536968
+  },
+  {
+   "spot": "S16 step 6 still: the master bedroom's low dresser with the 55-inch TV, and S11's armchair by the window (as step 5's)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/master-dresser-lit.png",
+   "bytes": 2466593
+  },
+  {
+   "spot": "S16 step 6 still: the master bath's vanity with the folded towels and the vanity mat, from the room's corner by its door (step 5's spot, tilted less)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/master-bath-lit.png",
+   "bytes": 2352476
+  },
+  {
+   "spot": "S16 step 6 still: bedroom 1's queen bed, nightstands and lamps under the rear windows; painting 7 (as step 5's bedroom1-bed)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/bedroom1-lit.png",
+   "bytes": 2371905
+  },
+  {
+   "spot": "S16 step 6 still: bedroom 2's queen bed, nightstands and lamps; painting 8 above the bed (as step 5's bedroom2-bed)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/bedroom2-lit.png",
+   "bytes": 2378706
+  },
+  {
+   "spot": "S16 step 6 still: bedroom 3's queen bed, nightstands and lamps; painting 9 above the bed (as step 5's bedroom3-bed)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/bedroom3-lit.png",
+   "bytes": 2429520
+  },
+  {
+   "spot": "S16 step 6 still: the shared bath from its door: the toilet, the shower's glass and mat, the hook rail with two towels, the vanity's towels at the left edge; turned to keep the mirror out of the frame (it shows a green blur, D008)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/shared-bath-lit.png",
+   "bytes": 2111997
+  },
+  {
+   "spot": "S16 step 6 still: the laundry from its rear corner, high enough to see the towels in the basket: the washer and dryer, the wire shelf with the basket, the tub's edge",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/laundry-lit.png",
+   "bytes": 2276237
+  },
+  {
+   "spot": "S16 step 6 still: the upstairs hall with painting 4 (as step 5's art4-hall)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T170455Z/upstairs-hall-lit.png",
+   "bytes": 2190077
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 14
+}

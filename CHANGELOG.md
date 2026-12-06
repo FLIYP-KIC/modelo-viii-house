@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 — S16 step 6: the final stills and the staging approval (D057); S16 done
+
+- Final stills of the 14 furnished views (`unreal/lookdev/views.json`'s new `s16-stills` set) in daylight and with the room lights on, each checked offline and looked at full size against the review checklist: [daylight, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg) ([session](docs/sessions/2026-12-06-claude-s16-step6.md)).
+- Memory 8.9 GB after loading, 11 GB after the stills (limit 15 GB). Speed in daylight 25.3–33.2 fps (4–7 % below S15's); with the lights on 13.6–24.5 fps, as S15's twilight (PERF-001 open).
+- `docs/ASSET_SOURCES.md` registers step 4's 28 built pieces. New backlog item LOOK-006 (the bath vanities' handle tint) and a clue for LOOK-003 (the faint band is fixed to the picture frame).
+- The owner approved the staging ("Approve", D057), S16's gate; no twilight stills (the bedside lamps are not lit, D050). Milestone backup `ModelVIII-20261206T184919Z.zip` (verified) with Unreal closed; the claim is released. PR #26 stays a draft.
+
 ## 2026-12-06 — S16 step 5: the upper floor's furniture and the wall art in Unreal, approved (D056)
 
 - One line the owner ran, `scripts/unreal/s16_step5.py`, imported the nine paintings' textures, placed all 78 staging pieces (S16's 49 new: beds, nightstands and lamps, dressers, the TV, bedroom 2's desk, the rug, towels and mats, the laundry basket, the nine framed paintings) and passed the look-dev check (735/736) and the house check (19/19) ([session](docs/sessions/2026-12-06-claude-s16-step5.md)).

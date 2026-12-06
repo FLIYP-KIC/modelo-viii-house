@@ -453,6 +453,21 @@
    "git_tree_had_changes": false,
    "note": "S16 step 5: the upper floor's furniture and the nine paintings placed in Unreal and approved (D056)",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261206T184919Z.zip",
+   "created_utc": "2026-12-06T18:49:19+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759302133,
+   "sha256": "7f7ba65a170470833d3a7c3e59d162f5fdaf662842e39874f72b252db0dffcf0",
+   "files": 1898,
+   "tree_sha256": "e14df77372eadf91372c8da8a8f4b8b82b1e625fa0ea22ed61d615600ab59d34",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 done: the staging approved (D057), final stills in day and day-lights-on",
+   "milestone": true
   }
  ]
 }

@@ -1,0 +1,68 @@
+{
+ "started_at_utc": "2026-12-06T17:09:54+00:00",
+ "spots_set": "house",
+ "mode": "play window",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "warmup_s": 3.0,
+ "measure_s": 5.0,
+ "finished_at_utc": "2026-12-06T17:10:33+00:00",
+ "status": "passed",
+ "settings": {
+  "r.ScreenPercentage": 0.0,
+  "t.MaxFPS": 0.0,
+  "r.VSync": 0,
+  "sg.ResolutionQuality": 0,
+  "sg.GlobalIlluminationQuality": 3,
+  "sg.ReflectionQuality": 3,
+  "sg.ShadowQuality": 3,
+  "sg.PostProcessQuality": 3,
+  "sg.TextureQuality": 3,
+  "sg.EffectsQuality": 3,
+  "r.Lumen.HardwareRayTracing": 0,
+  "r.DynamicGlobalIlluminationMethod": 1,
+  "r.ReflectionMethod": 1,
+  "r.AntiAliasingMethod": 4
+ },
+ "viewport_px": [
+  1920,
+  954
+ ],
+ "spots": [
+  {
+   "spot": "front, street view",
+   "frames": 127,
+   "seconds": 5.027,
+   "mean_fps": 25.3,
+   "median_fps": 26.1,
+   "slowest_5pct_mean_ms": 51.2,
+   "worst_ms": 55.6
+  },
+  {
+   "spot": "front, raised three-quarter",
+   "frames": 136,
+   "seconds": 5.0,
+   "mean_fps": 27.2,
+   "median_fps": 28.0,
+   "slowest_5pct_mean_ms": 45.4,
+   "worst_ms": 46.1
+  },
+  {
+   "spot": "ground floor, living toward kitchen",
+   "frames": 134,
+   "seconds": 5.007,
+   "mean_fps": 26.8,
+   "median_fps": 27.4,
+   "slowest_5pct_mean_ms": 45.7,
+   "worst_ms": 48.8
+  },
+  {
+   "spot": "upper floor, hall",
+   "frames": 167,
+   "seconds": 5.027,
+   "mean_fps": 33.2,
+   "median_fps": 34.1,
+   "slowest_5pct_mean_ms": 38.1,
+   "worst_ms": 40.3
+  }
+ ]
+}

@@ -2518,6 +2518,56 @@
       "sha256": "bb17b5e79e9c124a03517e9b3e050261d9c5104c95d6c79f60d12b5f96ad2a27"
     },
     {
+      "path": "evidence/unreal/2026-12-06-s16-step6/fps-house-day-lights-on.json",
+      "bytes": 1463,
+      "sha256": "260985b43bcc57bcc65166cdf272b7d2cc72b2da57d8fe93774fa18f36674964"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/fps-house-day.json",
+      "bytes": 1463,
+      "sha256": "61b27300a29f540d9209853f1ff2114e326b999837bbad504411da5d43bc8e12"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/lighting-place-day-lights-on.json",
+      "bytes": 237751,
+      "sha256": "383a078c4ffd07dafb107c14e8f19bbe5a653034e0dec89433e7f2a8b1c44c42"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/lighting-place-day.json",
+      "bytes": 237963,
+      "sha256": "cb5c0c9b61387961f0ee12b987c72bf1b4662d2df9b75cb812c9f19a3fdc5543"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s11-views-s16-stills-day-lights-on.json",
+      "bytes": 4062,
+      "sha256": "d262266c3627870e9f2d2e2d9b63a4f2b80718059985b5fa4d4e84e7e76d1bca"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s11-views-s16-stills-day.json",
+      "bytes": 4062,
+      "sha256": "f9beb436b80dc96634998270a5b4532dfa5b3e13e4dcf93452dfda015810ab52"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg",
+      "bytes": 257895,
+      "sha256": "71abbeb63d081eb420a638566c17a9b929722d0e3babaeab74234223c9e77403"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg",
+      "bytes": 257250,
+      "sha256": "2d6f37a09d6748bdd7534e6f9b8788348f5dd69fb10d66787ea43c601155e285"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg",
+      "bytes": 329338,
+      "sha256": "7f31c07f05650a653e59ddd2183cd47e64623b91edc691a04680296d426bf9d8"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg",
+      "bytes": 328813,
+      "sha256": "18c5dacc3c3bc496d2b541e70997234c44a4aeb9bfac5d889738426cca7a0044"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -3634,8 +3684,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 22231,
-      "sha256": "ff6a57e23bd5e71eae54cda52834246e890bbcfd9cd90ffdc259eae071a5d4cb"
+      "bytes": 22904,
+      "sha256": "0f5ec5772a08e13193ce3bfb0305bebfb7cbd6344015fa8289f4f779c1666c26"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
