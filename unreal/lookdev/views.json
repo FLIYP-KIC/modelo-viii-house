@@ -186,7 +186,7 @@
    {"id": "master-wc", "name": "S16 step 5: the master bath's toilet room (behind the WC door): the shower mat and the hook rail with two towels", "location": [180, -268, 435], "rotation": [-36, 47, 0]},
    {"id": "master-vanity", "name": "S16 step 5: the master bath's vanity with the folded towels, and the vanity mat", "location": [285, -445, 445], "rotation": [-44, 135, 0]},
    {"id": "shared-bath", "name": "S16 step 5: the shared bath: towels on the vanity, the shower mat, the hook rail with two towels", "location": [475, -900, 440], "rotation": [-32, -20, 0]},
-   {"id": "laundry-basket", "name": "S16 step 5: the laundry basket of towels on the wire shelf", "location": [550, -1175, 455], "rotation": [-13, 99, 0]},
+   {"id": "laundry-basket", "name": "S16 step 5: the laundry basket of towels on the wire shelf, from high enough to see the towels over its rim", "location": [545, -1170, 485], "rotation": [-25, 97, 0]},
    {"id": "half-bath", "name": "S16 step 5: the half bath's hand towel on its black ring", "location": [320, -745, 155], "rotation": [-23, 168, 0]},
    {"id": "art1-living", "name": "S16 step 5: painting 1, Hacienda Esmeralda (Oller), the round plate, living room", "location": [272, -960, 145], "rotation": [-2, 90, 0]},
    {"id": "art2-dining", "name": "S16 step 5: painting 2, Dama a caballo (Campeche), dining room", "location": [140, -1420, 150], "rotation": [-1, -12, 0]},
@@ -197,6 +197,9 @@
    {"id": "art7-bedroom1", "name": "S16 step 5: painting 7, Las hijas del gobernador (Campeche), bedroom 1, close", "location": [540, -1460, 430], "rotation": [-9, -171, 0]},
    {"id": "art8-bedroom2", "name": "S16 step 5: painting 8, Hacienda La Fortuna (Oller), bedroom 2, close", "location": [130, -1420, 435], "rotation": [-7, 0, 0]},
    {"id": "art9-bedroom3", "name": "S16 step 5: painting 9, La ceiba de Ponce (Oller), bedroom 3, close", "location": [130, -799, 435], "rotation": [-7, 0, 0]}
+  ],
+  "s16-step5-laundry": [
+   {"id": "laundry-basket", "name": "S16 step 5 retake: the laundry basket of towels on the wire shelf, from high enough to see the towels over its rim (the first spot, 30 cm lower, was level with the rim)", "location": [545, -1170, 485], "rotation": [-25, 97, 0]}
   ]
  }
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — S16 step 5: the upper floor's furniture and the wall art in Unreal, approved (D056)
+
+- One line the owner ran, `scripts/unreal/s16_step5.py`, imported the nine paintings' textures, placed all 78 staging pieces (S16's 49 new: beds, nightstands and lamps, dressers, the TV, bedroom 2's desk, the rug, towels and mats, the laundry basket, the nine framed paintings) and passed the look-dev check (735/736) and the house check (19/19) ([session](docs/sessions/2026-12-06-claude-s16-step5.md)).
+- 22 pictures of every furnished room and the nine paintings, Lit and World Normal: [bedrooms](evidence/unreal/2026-12-06-s16-step5/s16-step5-bedrooms.jpg), [paintings](evidence/unreal/2026-12-06-s16-step5/s16-step5-paintings.jpg), [baths and laundry](evidence/unreal/2026-12-06-s16-step5/s16-step5-baths.jpg). Every painting and its mat draws, with no Nanite fault; the laundry picture was retaken higher to show the towels in the basket.
+- The owner approved the pictures ("Approve", D056). Next: step 6, the stills and the staging approval.
+
 ## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art approved (D055)
 
 - The owner approved the furniture and the nine paintings as previewed ("Approve", D055). The new staging materials are listed in LOOKDEV.md. Next: step 5, the pieces into Unreal.

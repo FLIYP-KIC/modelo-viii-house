@@ -2463,6 +2463,61 @@
       "sha256": "37e6e737fae1b992c13576d0095b27fd931e19f560562df2962e5cc078b7cd18"
     },
     {
+      "path": "evidence/unreal/2026-12-06-s16-step5/lookdev-assign-check-20261206T134149Z.json",
+      "bytes": 2843,
+      "sha256": "8848b0de989928ee1079321b6b28800348defdf7d27597d83b1f858fe6aab75a"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/lookdev-build-materials-20261206T134149Z.json",
+      "bytes": 57037,
+      "sha256": "bf1a0cdf98f13b187b5a84645efbed8537ca10a47e1228f58ca8ebf16640b681"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s11-views-s16-step5-first-pass.json",
+      "bytes": 9724,
+      "sha256": "2d4343c293fae1301a57c180e78908ee22961f01123083a2d1037133ad535f75"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s11-views-s16-step5-laundry-retake.json",
+      "bytes": 1085,
+      "sha256": "aff2bee224c9c5dbb12930282a7c7e9a672806489f988bbd8a9b03450b79071f"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s16-step5-baths.jpg",
+      "bytes": 152711,
+      "sha256": "1d2e11e0735c4b5499c1807d59206505e6724780e3a8c29704fe68e32fbc57e7"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s16-step5-bedrooms.jpg",
+      "bytes": 313330,
+      "sha256": "646083a362b54e1f0e82d2dddb5db4985adaf6663c76b1cce44710ec174dffda"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s16-step5-laundry-retake.jpg",
+      "bytes": 62365,
+      "sha256": "b724111d1b53fc744c03baeae930116f94beaeb7ec68797a5a187511bbbe75bd"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s16-step5-paintings-normal.jpg",
+      "bytes": 306045,
+      "sha256": "e5f43310315e24aed303b18f54d0d93d577fb1c9ff66dbb64411a0e64c8ec850"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/s16-step5-paintings.jpg",
+      "bytes": 290352,
+      "sha256": "64377aa2434f2a33b3695c3912fca3fcc0df09b3658ea92c1b981e0391d1d072"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/staging-place-20261206T134157Z.json",
+      "bytes": 40266,
+      "sha256": "bd285c06579af76ff7b93d06443d7edc95e6db7c9022a028e245de7072a61b30"
+    },
+    {
+      "path": "evidence/unreal/2026-12-06-s16-step5/verify-final.json",
+      "bytes": 392657,
+      "sha256": "bb17b5e79e9c124a03517e9b3e050261d9c5104c95d6c79f60d12b5f96ad2a27"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -3209,8 +3264,8 @@
     },
     {
       "path": "exports/house-v3.1/unreal-import-check.json",
-      "bytes": 392656,
-      "sha256": "37e6e737fae1b992c13576d0095b27fd931e19f560562df2962e5cc078b7cd18"
+      "bytes": 392657,
+      "sha256": "bb17b5e79e9c124a03517e9b3e050261d9c5104c95d6c79f60d12b5f96ad2a27"
     },
     {
       "path": "exports/house-v3.1/unreal-import-report.json",
@@ -3599,8 +3654,8 @@
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 27077,
-      "sha256": "c7ae634112937e4454484bbbcca345975878d9c364d2d20222dd787f34e658dd"
+      "bytes": 27421,
+      "sha256": "58eae49d01e5d9f1bc70b76c54df818b7f99a267b9dc860f5faaa4ccdcd9787f"
     },
     {
       "path": "unreal/site/plants.json",

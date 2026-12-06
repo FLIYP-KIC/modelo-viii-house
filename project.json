@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-12-04",
+  "status_updated": "2026-12-06",
   "current_revision": "v3.1",
   "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S16 furnishing and virtual staging: step 3's appliances done and approved in Unreal (D054); step 4's furniture and nine paintings built by script and placed in staging.json, tested offline and approved (D055, 2026-12-05); next, step 5: the pieces into Unreal"
+  "next_milestone": "S16 furnishing and virtual staging: step 3's appliances done and approved in Unreal (D054); step 4's furniture and nine paintings built by script and placed in staging.json, tested offline and approved (D055, 2026-12-05); step 5, the pieces and the nine paintings in Unreal, done and approved (D056, 2026-12-06); next, step 6: the stills, checklist, frame rates and the staging approval"
 }

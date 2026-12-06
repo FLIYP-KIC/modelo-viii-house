@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-05T20:58:26+00:00",
+ "checked_at_utc": "2026-12-06T13:41:57+00:00",
  "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
  "persistent_level": "/Game/House/Maps/L_House",
  "groups_file": "exports/house-v3.1/groups.json",
@@ -17767,6 +17767,6 @@
    }
   ]
  },
- "level_actor_count": 1051,
- "mesh_actor_count": 987
+ "level_actor_count": 1100,
+ "mesh_actor_count": 1036
 }
