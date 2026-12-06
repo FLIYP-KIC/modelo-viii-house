@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art approved (D055)
+
+- The owner approved the furniture and the nine paintings as previewed ("Approve", D055). The new staging materials are listed in LOOKDEV.md. Next: step 5, the pieces into Unreal.
+
 ## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art, built and placed (offline)
 
 - 28 staging pieces built by script into `exports/staging/s16/`: king and queen beds, nightstands with unlit lamps, dressers, a 55-inch TV, bedroom 2's desk, chair and lamp, the master's jute rug, bath mats, towels, a laundry basket, and the nine framed paintings (D052), the two round plates in round mat windows (D053) ([session](docs/sessions/2026-12-05-claude-s16-step4.md)). S11's armchair and two vases are reused; nothing was downloaded.

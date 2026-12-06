@@ -216,6 +216,9 @@ Staging instances (`staging`, no Blender material; put on the built staging piec
 | `MI_Staging_Linen` | the built sofa's light woven upholstery | Poly Haven Cotton Jersey, 0.60/0.57/0.52, roughness 0.85 |
 | `MI_Staging_Jute` | the built rug's flat-woven jute | Poly Haven Hessian 380, 0.40/0.30/0.18, roughness 0.9 |
 | `MI_Staging_Screen` | the built TV's screen, switched off (family room, STAGE-001) | near-black 0.02, Metallic 0, roughness 0.06 |
+| `MI_Staging_Cotton` | S16's white bedding, towels, bath mats and lamp shades (D051) | Poly Haven Cotton Jersey, 0.75/0.74/0.71, texture contrast 0.6, roughness 0.85 |
+| `MI_Staging_MatBoard` | the paintings' white mat board (D051, D053) | 0.80/0.79/0.76, roughness 0.9, no texture |
+| `MI_Staging_Art01`…`09` | the nine paintings (D052): each its own photo, untinted, filling its board once (`art_textures.py`, textures in `/Game/House/Textures/Art`) | roughness 0.55; 0.35 for the two glazed plates (1, 6) |
 
 The reasons for each value are in `materials.json` (`why`).
 
