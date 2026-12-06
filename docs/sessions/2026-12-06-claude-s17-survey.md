@@ -13,7 +13,12 @@
   the worktree `.claude/worktrees/modelo-viii-s08-export-22a6ad`.
 - Files/claims owned: none. No binary was edited, so no claim was taken.
 
-## The S17 start prompt
+## Changes
+
+- Wrote the S17 start prompt (below) and this survey. Updated STATUS.md, HANDOFF.md, CHANGELOG.md, BACKLOG.md
+  (TOUR-001 in progress) and the build-plan tracker (S17 in progress). No script, model or Unreal content changed.
+
+### The S17 start prompt
 
 > Start S17, the interactive walkthrough (TOUR-001), in docs/build-plan/phase-4-cinematic.md. Read AGENTS.md, README.md,
 > docs/STATUS.md, docs/HANDOFF.md, docs/DECISIONS.md and docs/BACKLOG.md first; S14 (lighting) and S16 (staging) are
@@ -102,18 +107,26 @@ Defaults are in bold; each is an owner choice.
 6. **Evidence and close.** A short screen capture of the walk, TOUR-001 marked done, a milestone backup and the owner's
    approval.
 
-## Checks
+## Evidence
 
-- `python3 scripts/check_project.py`: see the commit's CI and the result recorded in the final report.
+- The First Person pack's Blueprints, listed in the main checkout's `unreal/ModelVIII/Content/FirstPerson/Blueprints/`.
+- `unreal/ModelVIII/Config/DefaultEngine.ini` (the Third Person defaults), `scripts/unreal/apply_mesh_rules.py`,
+  `scripts/unreal/staging_place.py`, `unreal/staging/staging.json` (no `collision` flag), the S03 session (Door 7, the
+  capsules) and `evidence/v3/room-audit-v3.1.json` (the room list).
+
+## Validation
+
+- `python3 scripts/check_project.py`: PASS (repository files, asset hashes, Python syntax, document links). The first CI
+  run failed the PR continuity check because this record lacked its required section headings; fixed in the next commit.
 - Not run: Blender, Unreal, any Play session. Every Unreal-side fact above marked "unknown" or "inferred" waits for
   step 2.
 
-## Uncertainty and limitations
+## Open questions
 
 - The furniture's missing collision is inferred from the scripts, not seen in Unreal.
 - Door clear widths other than Door 7's were not measured for this survey; step 4's sweep measures them all.
 - DRAW-002 (the stair's drawn riser count) and RFI-011 (the laundry door's size) stay open.
 
-## Next step
+## Next action
 
 The owner approves the step list (or changes a default). Then step 2, which needs Unreal and a claim.
