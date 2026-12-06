@@ -438,6 +438,21 @@
    "git_tree_had_changes": false,
    "note": "S16 step 3: the appliances in Unreal (group 09 reimported, D051), two appliance finish variants and the cooktop without Nanite (D054)",
    "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261206T162252Z.zip",
+   "created_utc": "2026-12-06T16:22:52+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759302128,
+   "sha256": "dc19e91ca05369cf7403d19f8c7079c15e4b27344db100f50e099208f42e1055",
+   "files": 1898,
+   "tree_sha256": "07cbe2a530e31f6bb4e2f39400ab7b87d71169f4272b4c08f08a523b4207cc62",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 step 5: the upper floor's furniture and the nine paintings placed in Unreal and approved (D056)",
+   "milestone": false
   }
  ]
 }
