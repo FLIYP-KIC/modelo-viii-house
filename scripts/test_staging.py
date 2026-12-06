@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Offline checks of the S11 staging (D028; the family room, STAGE-001): the built pieces (scripts/staging_pieces.py),
-their exported .glb files, and the layout in unreal/staging/staging.json against the house's export records. Run in CI:
+"""Offline checks of the staging (S11 D028, the family room, STAGE-001; S16 D050-D053): the built pieces
+(scripts/staging_pieces.py), their exported .glb files, and the whole layout in unreal/staging/staging.json against the
+house's export records. S16's own checks (the brief's sizes and clearances, the paintings, the walls) are in
+scripts/test_staging_s16.py. Run in CI:
 
     python3 scripts/test_staging.py -v
 
-The layout checks work on plan boxes: each piece's local extent turned to its facing and moved to its location, as an
-axis-aligned box (conservative for the angled armchair). A piece must not meet any house object it shares height
-with, any other piece (the rug lies under furniture, and a piece may stand on the piece or record object it names in
-"on"), or the swing of a hinged door. A tile base is checked as its real strips along the walls (room_detail.TILE_BASE),
-not its record's bounding box, which spans a whole room. A piece on a shelf ("surface") must stand on that shelf, inside
-its plan, and fit under the shelf above. Unreal-side results (imports, placement, pictures) are in the session's reports.
+The layout checks work on solids: each piece's local extent turned to its facing and moved to its location (a turned
+rectangle in plan, compared by separating axes, so the angled armchairs are exact) between its lowest and highest
+point. A piece must not meet any house object it shares height with, any other piece (a rug lies under furniture, and a
+piece may stand on the piece or record object it names in "on"), or the swing of a hinged door. A tile base is checked
+as its real strips along the walls (room_detail.TILE_BASE on the ground floor, interior_detail.TILE_BASE upstairs), and a
+shower's wall tile as its boxes (interior_detail.WALL_TILE), not their records' bounding boxes, which span a whole
+room. A piece on a shelf ("surface") must stand on that shelf, inside its plan, and fit under the shelf above.
+Unreal-side results (imports, placement, pictures) are in the session's reports.
 """
 
 import hashlib
@@ -19,6 +23,7 @@ from pathlib import Path
 import struct
 import unittest
 
+import interior_detail
 import room_detail
 import staging_pieces as sp
 
@@ -28,12 +33,15 @@ MATERIALS = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encodi
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
 ASSET_SOURCES = (ROOT / "docs/ASSET_SOURCES.md").read_text(encoding="utf-8")
 EPS = 1e-4
-# Hinged doors that open into the staged rooms: their leaves sweep these plan boxes (front door 1 opens in from the
-# porch; powder-room door 7, in the half bath's right wall, opens into the bath, hinged at its rear wall: F-31; carport
-# door 3 opens in toward the rear, hinged by the storage closet's wall: F-35).
+# Hinged ground-floor doors that open into the S11 rooms: their leaves sweep these plan boxes (front door 1 opens in
+# from the porch; powder-room door 7, in the half bath's right wall, opens into the bath, hinged at its rear wall: F-31;
+# carport door 3 opens in toward the rear, hinged by the storage closet's wall: F-35). The upper floor's come from the
+# drawn swings (door_swings()).
 DOOR_SWINGS = {"Door 1 | main entrance": (0.18, 6.04, 1.24, 7.00), "Door 7 | powder room": (2.80, 6.93, 3.56, 7.62),
                "Door 3 | carport entrance": (3.56, 6.19, 4.52, 7.14)}
-UNDERLAY = {"rug"}
+DOOR_ARCS = "evidence/unreal/2026-11-12-door-001/door-arc-check.json"
+GF_DOOR_HEIGHT = 2.4384    # the ground floor's ceiling: a leaf sweeps no higher
+UNDERLAY = {"rug", "rug_bedroom"}
 
 
 def records():
@@ -61,13 +69,51 @@ def tile_base_strips(name, bounds):
     return strips
 
 
+def band_strips(name, bounds):
+    """The boxes of one tile base drawn by interior_detail (S12): a plan quad per wall-face segment, from the face to
+    TILE_BASE_PROUD in front of it (room_detail.band_footprints), at its record's heights."""
+    _, polylines = interior_detail.TILE_BASE[name]
+    strips = []
+    for points, closed in polylines:
+        for quad in room_detail.band_footprints(points, closed, room_detail.TILE_BASE_PROUD):
+            xs, ys = [p[0] for p in quad], [p[1] for p in quad]
+            strips.append(((min(xs), min(ys), bounds[0][2]), (max(xs), max(ys), bounds[1][2])))
+    return strips
+
+
 def house_boxes():
-    """(name, box) of every house object; a tile base as its strips."""
+    """(name, box) of every house object; a tile base as its strips, a shower's wall tile as its boxes."""
     for name, (low, high) in HOUSE.items():
         if name in room_detail.TILE_BASE:
             yield from ((name, strip) for strip in tile_base_strips(name, (low, high)))
+        elif name in interior_detail.TILE_BASE:
+            yield from ((name, strip) for strip in band_strips(name, (low, high)))
+        elif name in interior_detail.WALL_TILE:
+            yield from ((name, box) for box in interior_detail.WALL_TILE[name])
         else:
             yield name, (tuple(low), tuple(high))
+
+
+def door_swings():
+    """(door, ((x0, y0, z0), (x1, y1, z1))) each hinged door's leaf sweeps: S11's ground-floor boxes, and upstairs the
+    square of the leaf's width on its swing side of the frame, from the hinge (door-arc-check.json: hinge_m along the
+    wall, the sign of drawn_hinge_across_cm the side; the width and height from the leaf's export record)."""
+    for door, (x0, y0, x1, y1) in DOOR_SWINGS.items():
+        yield door, ((x0, y0, sp.FLOOR_Z), (x1, y1, GF_DOOR_HEIGHT))
+    for row in json.loads((ROOT / DOOR_ARCS).read_text(encoding="utf-8"))["doors"]:
+        if row.get("floor") != "UF" or row.get("hinge_m") is None:
+            continue
+        (fx0, fy0), (fx1, fy1) = row["frame_m"]
+        leaf_low, leaf_high = HOUSE[f"{row['door']} | door leaf"]
+        width = max(leaf_high[0] - leaf_low[0], leaf_high[1] - leaf_low[1])
+        along_x = fx1 - fx0 > fy1 - fy0
+        lo, hi = (fx0, fx1) if along_x else (fy0, fy1)
+        span = (row["hinge_m"], row["hinge_m"] + width) if abs(row["hinge_m"] - lo) < abs(row["hinge_m"] - hi) \
+            else (row["hinge_m"] - width, row["hinge_m"])
+        a_lo, a_hi = (fy0, fy1) if along_x else (fx0, fx1)
+        swing = (a_hi, a_hi + width) if row["drawn_hinge_across_cm"] > 0 else (a_lo - width, a_lo)
+        x, y = (span, swing) if along_x else (swing, span)
+        yield row["door"], ((x[0], y[0], sp.UPPER_FLOOR_Z), (x[1], y[1], leaf_high[2]))
 
 
 def local_extent(model):
@@ -87,6 +133,42 @@ def piece_box(piece):
 
 def meet(a, b):
     return all(a[0][i] < b[1][i] - EPS and b[0][i] < a[1][i] - EPS for i in range(3))
+
+
+def plan_corners(extent, location, facing_deg):
+    """The four plan corners of a local extent turned to facing_deg and moved to location, counter-clockwise."""
+    (lx0, ly0, _), (lx1, ly1, _) = extent
+    a = math.radians(sp.plan_rotation(facing_deg))
+    c, s = math.cos(a), math.sin(a)
+    return [(x * c - y * s + location[0], x * s + y * c + location[1]) for x, y in ((lx0, ly0), (lx1, ly0), (lx1, ly1), (lx0, ly1))]
+
+
+def piece_solid(piece):
+    """(plan corners, z0, z1) a piece occupies: its rectangle turned to its facing, exact for any angle."""
+    low, high = local_extent(piece["model"])
+    z = piece["location_m"][2]
+    return plan_corners((low, high), piece["location_m"], piece["facing_deg"]), z + low[2], z + high[2]
+
+
+def box_solid(box):
+    (x0, y0, z0), (x1, y1, z1) = box
+    return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], z0, z1
+
+
+def plans_overlap(a, b):
+    """Two convex plan polygons overlap by more than EPS (no separating axis among their edges' normals)."""
+    for polygon in (a, b):
+        for (x0, y0), (x1, y1) in zip(polygon, polygon[1:] + polygon[:1]):
+            length = math.hypot(x1 - x0, y1 - y0)
+            nx, ny = (y0 - y1) / length, (x1 - x0) / length
+            pa, pb = [x * nx + y * ny for x, y in a], [x * nx + y * ny for x, y in b]
+            if min(pa) >= max(pb) - EPS or min(pb) >= max(pa) - EPS:
+                return False
+    return True
+
+
+def solids_meet(a, b):
+    return a[1] < b[2] - EPS and b[1] < a[2] - EPS and plans_overlap(a[0], b[0])
 
 
 def quaternion_turn(q, v):
@@ -142,7 +224,7 @@ class BuiltPieces(unittest.TestCase):
              "counter_stool": (0.40, 0.40, 0.65), "rug": (2.00, 2.20, 0.008), "tv": (1.45, 0.24, 0.90)}
 
     def test_sizes_and_floor_origin(self):
-        for name, parts in sp.PIECES.items():
+        for name, parts in sp.SETS["s11"].items():
             with self.subTest(piece=name):
                 low, high = sp.extent(parts)
                 for got, want in zip((h - lo for lo, h in zip(low, high)), self.SIZES[name]):
@@ -163,20 +245,24 @@ class BuiltPieces(unittest.TestCase):
                 with self.subTest(piece=name, part=part.name):
                     sizes = [h - lo for lo, h in zip(part.low, part.high)]
                     self.assertTrue(all(s > 0 for s in sizes))
-                    self.assertLess(2 * part.bevel, min(sizes) + 1e-9, "a bevel wider than half the box would invert it")
+                    self.assertLess(2 * getattr(part, "bevel", 0.0), min(sizes) + 1e-9,
+                                    "a bevel wider than half the box would invert it")
                     self.assertIn(part.material, STAGING["built"]["materials"])
 
     def test_exports_match_their_record(self):
-        record = json.loads((ROOT / STAGING["built"]["record"]).read_text(encoding="utf-8"))
-        self.assertEqual(record["status"], "built")
-        self.assertEqual({p["piece"] for p in record["pieces"]}, set(sp.PIECES))
-        for piece in record["pieces"]:
-            with self.subTest(piece=piece["piece"]):
-                data = (ROOT / piece["file"]).read_bytes()
-                self.assertEqual(hashlib.sha256(data).hexdigest(), piece["sha256"])
-                low, high = sp.extent(sp.PIECES[piece["piece"]])
-                for got, want in zip(piece["bounds_m"][0] + piece["bounds_m"][1], low + high):
-                    self.assertAlmostEqual(got, want, delta=0.0006)
+        self.assertEqual(STAGING["built"]["records"], [sp.BUILDS[name]["record"] for name in sp.SETS])
+        for set_name, pieces in sp.SETS.items():
+            record = json.loads((ROOT / sp.BUILDS[set_name]["record"]).read_text(encoding="utf-8"))
+            self.assertEqual(record["status"], "built")
+            self.assertEqual({p["piece"] for p in record["pieces"]}, set(pieces))
+            for piece in record["pieces"]:
+                with self.subTest(set=set_name, piece=piece["piece"]):
+                    self.assertTrue(piece["file"].startswith(sp.BUILDS[set_name]["output"] + "/"))
+                    data = (ROOT / piece["file"]).read_bytes()
+                    self.assertEqual(hashlib.sha256(data).hexdigest(), piece["sha256"])
+                    low, high = sp.extent(pieces[piece["piece"]])
+                    for got, want in zip(piece["bounds_m"][0] + piece["bounds_m"][1], low + high):
+                        self.assertAlmostEqual(got, want, delta=0.0006)
 
 
 class Placement(unittest.TestCase):
@@ -302,11 +388,14 @@ class Layout(unittest.TestCase):
                 self.assertIn(f"{STAGING['content']}/{model}", ASSET_SOURCES)
 
     def test_floor_pieces_stand_on_the_floor_and_others_on_their_support(self):
+        # A wall piece's wall is checked in test_staging_s16.py; which floor a room is on, there too.
         for piece in self.pieces:
             with self.subTest(piece=piece["name"]):
                 low, high = piece_box(piece)
+                if piece["on"] == "wall":
+                    continue
                 if piece["on"] == "floor":
-                    self.assertAlmostEqual(piece["location_m"][2], sp.FLOOR_Z)
+                    self.assertTrue(any(abs(piece["location_m"][2] - top) < 1e-9 for top in sp.FLOOR_TOPS.values()))
                     continue
                 if "surface" in piece:
                     self.check_on_surface(piece, low, high)
@@ -343,22 +432,32 @@ class Layout(unittest.TestCase):
 
     def test_tile_base_strips_fill_their_records(self):
         """The strips of each tile base span exactly its exported bounds, so the path matches the built object."""
-        for name in room_detail.TILE_BASE:
+        for name in [*room_detail.TILE_BASE, *interior_detail.TILE_BASE]:
             with self.subTest(tile_base=name):
                 low, high = HOUSE[name]
-                strips = tile_base_strips(name, (low, high))
+                strips = (tile_base_strips if name in room_detail.TILE_BASE else band_strips)(name, (low, high))
                 for i in range(2):
                     self.assertAlmostEqual(min(s[0][i] for s in strips), low[i], delta=0.001)
                     self.assertAlmostEqual(max(s[1][i] for s in strips), high[i], delta=0.001)
 
+    def test_wall_tile_boxes_fill_their_records(self):
+        for name, boxes in interior_detail.WALL_TILE.items():
+            with self.subTest(wall_tile=name):
+                low, high = HOUSE[name]
+                for i in range(3):
+                    self.assertAlmostEqual(min(b[0][i] for b in boxes), low[i], delta=0.001)
+                    self.assertAlmostEqual(max(b[1][i] for b in boxes), high[i], delta=0.001)
+
     def test_no_piece_meets_the_house(self):
+        boxes = list(house_boxes())
         for piece in self.pieces:
-            box = piece_box(piece)
-            for name, (low, high) in house_boxes():
-                if name == piece["on"] or high[2] <= sp.FLOOR_Z + EPS:
-                    continue  # its support, and the floor itself
+            solid, base = piece_solid(piece), piece["location_m"][2]
+            for name, (low, high) in boxes:
+                if name == piece["on"] or high[2] <= base + EPS or low[2] >= solid[2] - EPS:
+                    continue  # its support, the floor under its origin (a download may dip a few mm into it), and
+                    # whatever it shares no height with
                 with self.subTest(piece=piece["name"], house=name):
-                    self.assertFalse(meet(box, (low, high)))
+                    self.assertFalse(plans_overlap(solid[0], box_solid((low, high))[0]))
 
     def test_no_piece_meets_another(self):
         for i, a in enumerate(self.pieces):
@@ -366,14 +465,15 @@ class Layout(unittest.TestCase):
                 if {a["model"], b["model"]} & UNDERLAY or a["on"] == b["name"] or b["on"] == a["name"]:
                     continue
                 with self.subTest(a=a["name"], b=b["name"]):
-                    self.assertFalse(meet(piece_box(a), piece_box(b)))
+                    self.assertFalse(solids_meet(piece_solid(a), piece_solid(b)))
 
     def test_door_swings_stay_clear(self):
+        swings = list(door_swings())
+        self.assertGreaterEqual(len(swings), 14, "S11's three and the upper floor's eleven hinged doors")
         for piece in self.pieces:
-            x0, y0, x1, y1 = sp.footprint(local_extent(piece["model"]), piece["location_m"], piece["facing_deg"])
-            for door, (dx0, dy0, dx1, dy1) in DOOR_SWINGS.items():
+            for door, box in swings:
                 with self.subTest(piece=piece["name"], door=door):
-                    self.assertFalse(x0 < dx1 and dx0 < x1 and y0 < dy1 and dy0 < y1)
+                    self.assertFalse(solids_meet(piece_solid(piece), box_solid(box)))
 
 
 if __name__ == "__main__":

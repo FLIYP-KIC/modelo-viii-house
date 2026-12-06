@@ -1,44 +1,42 @@
-"""S11 staging (D028; the family room, STAGE-001): the pieces built by script where no suitable CC0 model exists, and the
-placement maths shared by the Blender build, the Unreal placement and the offline tests. Pure Python.
+"""Staging pieces built by script where no suitable CC0 model exists (S11 D028, the family room, STAGE-001; S16 D050-D053,
+the bedrooms, baths, laundry and wall art), and the placement maths shared by the Blender build, the Unreal placement
+and the offline tests. Pure Python.
 
-- scripts/staging_build.py (run in Blender by scripts/run_staging_build.py) turns PIECES into meshes and exports one
-  .glb per piece to exports/staging/s11/.
+- The parts and their materials are in staging_parts.py; S11's pieces are below, S16's furniture in
+  staging_furniture.py and its framed paintings in staging_art.py. SETS keeps each session's pieces apart, so each set
+  has its own build and record: rebuilding one never changes the other's .glb files already in Unreal.
+- scripts/staging_build.py (run in Blender by scripts/run_staging_build.py --set s11|s16) turns a set into meshes and
+  exports one .glb per piece to exports/staging/<set>/.
 - scripts/unreal/staging_place.py imports those and the Poly Haven models and places them from
   unreal/staging/staging.json, with location_unreal() and yaw_unreal() below.
-- scripts/test_staging.py checks the pieces and the layout against the house's export records.
+- scripts/test_staging.py and scripts/test_staging_s16.py check the pieces and the layout against the house's export
+  records.
 
 Local axes of every staging model, as in Blender: metres, +X across the piece, +Y away from its front (a seat's back is
-at +Y), +Z up, the origin on the floor under the piece. Blender's glTF export writes (x, z, -y) and Unreal's glTF
-import reads (X, Y, Z) as (X, Z, Y) (GLTFCore ConversionUtilities.h ConvertVec3), so a model arrives in Unreal with
-local (x, -y, z) x 100: the same Y flip as the house's FBX groups. A Poly Haven glTF's own front is its +Z, which is
-this frame's -Y, so it needs no correction.
+at +Y), +Z up, the origin on the floor under the piece (a wall piece: on the wall, at the bottom of its back). Blender's
+glTF export writes (x, z, -y) and Unreal's glTF import reads (X, Y, Z) as (X, Z, Y) (GLTFCore ConversionUtilities.h
+ConvertVec3), so a model arrives in Unreal with local (x, -y, z) x 100: the same Y flip as the house's FBX groups. A
+Poly Haven glTF's own front is its +Z, which is this frame's -Y, so it needs no correction.
 
 `facing_deg` in staging.json is the direction a piece's front looks in plan, in degrees counter-clockwise from the
 house's +X (0 = towards +X, 90 = towards the rear, -90 = towards the street).
 """
-from dataclasses import dataclass
 import math
+from pathlib import Path
+import sys
+
+_HERE = str(Path(__file__).resolve().parent)
+if _HERE not in sys.path:  # staging_place.py loads this file by path inside Unreal; its siblings must import too
+    sys.path.append(_HERE)
+
+import staging_art  # noqa: E402
+import staging_furniture  # noqa: E402
+from staging_parts import (  # noqa: E402,F401  (re-exported: the build, the placement and the tests use them here)
+    ART_PREFIX, COTTON, FABRIC, JUTE, MAT_BOARD, METAL, OAK, SCREEN, Part, Prism, art_material, extent, legs, prism_mesh)
 
 FLOOR_Z = 0.00762          # top of the ground-floor tile (group 01 export record, "Ground floor finish")
-
-
-@dataclass(frozen=True)
-class Part:
-    """One box of a built piece: local corners (low, high), its Blender material name, and its bevel width (m)."""
-    name: str
-    material: str
-    low: tuple
-    high: tuple
-    bevel: float = 0.0
-
-
-FABRIC, OAK, METAL, JUTE, SCREEN = \
-    "Staging fabric", "Staging oak", "Staging metal", "Staging jute", "Staging screen"
-
-
-def legs(material, xs, ys, z, size, bevel=0.002):
-    return tuple(Part(f"leg {i + 1}", material, (x - size / 2, y - size / 2, z[0]), (x + size / 2, y + size / 2, z[1]), bevel)
-                 for i, (x, y) in enumerate((x, y) for y in ys for x in xs))
+UPPER_FLOOR_Z = 2.59842    # top of the upper-floor tile (group 05 export record, "Upper floor finish": slab 2.5908 + 7.62 mm)
+FLOOR_TOPS = {"GF": FLOOR_Z, "UF": UPPER_FLOOR_Z}
 
 
 def sofa():
@@ -102,8 +100,17 @@ def tv():
             Part("panel", SCREEN, (-0.725, -0.015, 0.08), (0.725, 0.015, 0.90), 0.003))
 
 
-PIECES = {"sofa": sofa(), "dining_table": dining_table(), "dining_chair": dining_chair(),
-          "counter_stool": counter_stool(), "rug": rug(), "tv": tv()}
+S11_PIECES = {"sofa": sofa(), "dining_table": dining_table(), "dining_chair": dining_chair(),
+              "counter_stool": counter_stool(), "rug": rug(), "tv": tv()}
+if set(staging_furniture.PIECES) & set(staging_art.PIECES):
+    raise RuntimeError(f"a painting and a piece share a name: {set(staging_furniture.PIECES) & set(staging_art.PIECES)}")
+SETS = {"s11": S11_PIECES, "s16": {**staging_furniture.PIECES, **staging_art.PIECES}}
+BUILDS = {name: {"output": f"exports/staging/{name}", "record": f"exports/staging/{name}/staging-build-record.json"}
+          for name in SETS}
+PIECES = {name: parts for pieces in SETS.values() for name, parts in pieces.items()}
+if len(PIECES) != sum(len(pieces) for pieces in SETS.values()):
+    raise RuntimeError("two staging sets name the same piece")
+WALL_PIECES = staging_furniture.WALL_PIECES | set(staging_art.PIECES)
 
 
 def download_batch(data, spec):
@@ -113,11 +120,6 @@ def download_batch(data, spec):
         raise RuntimeError(f"{spec.get('file')}: its download batch {spec.get('batch')!r} is not in staging.json's "
                            "\"polyhaven\" list; nothing was changed")
     return batch
-
-
-def extent(parts):
-    """Local (low, high) of a built piece's boxes."""
-    return (tuple(min(p.low[i] for p in parts) for i in range(3)), tuple(max(p.high[i] for p in parts) for i in range(3)))
 
 
 def gltf_to_local(low, high):

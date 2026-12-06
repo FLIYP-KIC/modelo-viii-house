@@ -1,0 +1,713 @@
+{
+ "scope": "S16 staging (D050-D053): the bedrooms', baths' and laundry's pieces and the nine framed paintings, built by script, never in the house master",
+ "set": "s16",
+ "blender": "5.2.3 LTS",
+ "pieces": [
+  {
+   "piece": "bed_king",
+   "file": "exports/staging/s16/bed_king.glb",
+   "bytes": 63372,
+   "sha256": "b9682a1326e2419f0f8dd2dc8f2ae0ba36501972a16d5a91bb2ea946505d32de",
+   "bounds_m": [
+    [
+     -1.015,
+     -1.09,
+     0.0
+    ],
+    [
+     1.015,
+     1.09,
+     1.0
+    ]
+   ],
+   "boxes": 10,
+   "vertices": 960,
+   "faces": 980,
+   "materials": [
+    "Staging cotton",
+    "Staging fabric",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "bed_queen",
+   "file": "exports/staging/s16/bed_queen.glb",
+   "bytes": 62768,
+   "sha256": "891959c574ce873f3f8ccf51b48d3db85d42d3f15d50441d5a4c545253772d02",
+   "bounds_m": [
+    [
+     -0.815,
+     -1.09,
+     0.0
+    ],
+    [
+     0.815,
+     1.09,
+     1.0
+    ]
+   ],
+   "boxes": 10,
+   "vertices": 960,
+   "faces": 980,
+   "materials": [
+    "Staging cotton",
+    "Staging fabric",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "nightstand_wide",
+   "file": "exports/staging/s16/nightstand_wide.glb",
+   "bytes": 56176,
+   "sha256": "83ec899b1c605bab2edb471f3289ac15a08f07aee8134491556a04cfcdb6afb1",
+   "bounds_m": [
+    [
+     -0.25,
+     -0.2,
+     0.0
+    ],
+    [
+     0.25,
+     0.2,
+     0.55
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 864,
+   "faces": 882,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "nightstand",
+   "file": "exports/staging/s16/nightstand.glb",
+   "bytes": 56196,
+   "sha256": "9df80d76f54609e63f081eb2b9bfdfbbdf4444319ce3f186645893942c2c30a7",
+   "bounds_m": [
+    [
+     -0.225,
+     -0.2,
+     0.0
+    ],
+    [
+     0.225,
+     0.2,
+     0.55
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 864,
+   "faces": 882,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "dresser_low",
+   "file": "exports/staging/s16/dresser_low.glb",
+   "bytes": 103776,
+   "sha256": "50a3e691fbbe044a8ce5951b52c9c01239b49f9ba08ae18db7db0fee8b689c31",
+   "bounds_m": [
+    [
+     -0.75,
+     -0.25,
+     0.0
+    ],
+    [
+     0.75,
+     0.25,
+     0.75
+    ]
+   ],
+   "boxes": 17,
+   "vertices": 1632,
+   "faces": 1666,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "dresser",
+   "file": "exports/staging/s16/dresser.glb",
+   "bytes": 103172,
+   "sha256": "f16ed3655ce6f6ae2521d380f0fc4fd267c5941dc3b7bd5c08de76f734346bf0",
+   "bounds_m": [
+    [
+     -0.6,
+     -0.225,
+     0.0
+    ],
+    [
+     0.6,
+     0.225,
+     0.8
+    ]
+   ],
+   "boxes": 17,
+   "vertices": 1632,
+   "faces": 1666,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "table_lamp",
+   "file": "exports/staging/s16/table_lamp.glb",
+   "bytes": 24492,
+   "sha256": "20844cd32ee21db8f35a0ba542fc775cea1216a95be490ece80e28e8170fcfd1",
+   "bounds_m": [
+    [
+     -0.15,
+     -0.15,
+     0.0
+    ],
+    [
+     0.15,
+     0.15,
+     0.55
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 288,
+   "faces": 244,
+   "materials": [
+    "Staging cotton",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "desk",
+   "file": "exports/staging/s16/desk.glb",
+   "bytes": 39308,
+   "sha256": "32382d603fb57011e086290a4d4981f2729ec9f993aa80ca14314bbacabd6f9b",
+   "bounds_m": [
+    [
+     -0.45,
+     -0.25,
+     0.0
+    ],
+    [
+     0.45,
+     0.25,
+     0.75
+    ]
+   ],
+   "boxes": 6,
+   "vertices": 576,
+   "faces": 588,
+   "materials": [
+    "Staging metal",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "desk_chair",
+   "file": "exports/staging/s16/desk_chair.glb",
+   "bytes": 37872,
+   "sha256": "cc6321db86f33d5664aac70cefbe226b63fbbc676f3c03a2bb35c8a807ad9194",
+   "bounds_m": [
+    [
+     -0.25,
+     -0.26,
+     0.0
+    ],
+    [
+     0.25,
+     0.26,
+     0.85
+    ]
+   ],
+   "boxes": 6,
+   "vertices": 576,
+   "faces": 588,
+   "materials": [
+    "Staging fabric",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "desk_lamp",
+   "file": "exports/staging/s16/desk_lamp.glb",
+   "bytes": 27900,
+   "sha256": "5d7513a8237893f423a6295dc62870b89f2d87d3e60bec8a54a8844bc53360af",
+   "bounds_m": [
+    [
+     -0.1,
+     -0.1,
+     0.0
+    ],
+    [
+     0.1,
+     0.1,
+     0.45
+    ]
+   ],
+   "boxes": 4,
+   "vertices": 384,
+   "faces": 358,
+   "materials": [
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "tv_55",
+   "file": "exports/staging/s16/tv_55.glb",
+   "bytes": 19940,
+   "sha256": "cb66771ae8926346a58777ddc49527567fb5198bc45a34501f485177dfb463c2",
+   "bounds_m": [
+    [
+     -0.615,
+     -0.125,
+     0.0
+    ],
+    [
+     0.615,
+     0.125,
+     0.75
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 288,
+   "faces": 294,
+   "materials": [
+    "Staging metal",
+    "Staging screen"
+   ]
+  },
+  {
+   "piece": "rug_bedroom",
+   "file": "exports/staging/s16/rug_bedroom.glb",
+   "bytes": 7432,
+   "sha256": "43c00ece439b5464376c5c3e678f3abd7056ec16c06de34d5aff117991fbef0e",
+   "bounds_m": [
+    [
+     -1.5,
+     -1.15,
+     0.0
+    ],
+    [
+     1.5,
+     1.15,
+     0.01
+    ]
+   ],
+   "boxes": 1,
+   "vertices": 96,
+   "faces": 98,
+   "materials": [
+    "Staging jute"
+   ]
+  },
+  {
+   "piece": "bath_mat_shower",
+   "file": "exports/staging/s16/bath_mat_shower.glb",
+   "bytes": 7164,
+   "sha256": "031d272970cea50d249c79ec79d10e5d73fc9eb1d8e1ca6ab07e88a6666dbf18",
+   "bounds_m": [
+    [
+     -0.375,
+     -0.25,
+     0.0
+    ],
+    [
+     0.375,
+     0.25,
+     0.01
+    ]
+   ],
+   "boxes": 1,
+   "vertices": 96,
+   "faces": 98,
+   "materials": [
+    "Staging cotton"
+   ]
+  },
+  {
+   "piece": "bath_mat_vanity",
+   "file": "exports/staging/s16/bath_mat_vanity.glb",
+   "bytes": 7188,
+   "sha256": "320b1c829cc03c4234c1881fb6ee0c7c9280d64615c755e87133d589ad787bd1",
+   "bounds_m": [
+    [
+     -0.25,
+     -0.35,
+     0.0
+    ],
+    [
+     0.25,
+     0.35,
+     0.01
+    ]
+   ],
+   "boxes": 1,
+   "vertices": 96,
+   "faces": 98,
+   "materials": [
+    "Staging cotton"
+   ]
+  },
+  {
+   "piece": "bath_mat_small",
+   "file": "exports/staging/s16/bath_mat_small.glb",
+   "bytes": 7188,
+   "sha256": "2fef330c74d9c27e560c40daa7e704891c0277a8e9b29b159ac55c989e00959d",
+   "bounds_m": [
+    [
+     -0.3,
+     -0.25,
+     0.0
+    ],
+    [
+     0.3,
+     0.25,
+     0.01
+    ]
+   ],
+   "boxes": 1,
+   "vertices": 96,
+   "faces": 98,
+   "materials": [
+    "Staging cotton"
+   ]
+  },
+  {
+   "piece": "towel_stack",
+   "file": "exports/staging/s16/towel_stack.glb",
+   "bytes": 18692,
+   "sha256": "5c9e108f8efeb624b32a07e70931c5d00ee4c46289fa981fef14e9c4621e1936",
+   "bounds_m": [
+    [
+     -0.15,
+     -0.125,
+     0.0
+    ],
+    [
+     0.15,
+     0.125,
+     0.1
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 288,
+   "faces": 294,
+   "materials": [
+    "Staging cotton"
+   ]
+  },
+  {
+   "piece": "towel_hooks",
+   "file": "exports/staging/s16/towel_hooks.glb",
+   "bytes": 31984,
+   "sha256": "0e50ca7a6978033cdb720c5dafec8a1afff13b071c7dfb7f76f0d2b7dddb2a2f",
+   "bounds_m": [
+    [
+     -0.3,
+     -0.08,
+     0.0
+    ],
+    [
+     0.3,
+     0.0,
+     0.7
+    ]
+   ],
+   "boxes": 5,
+   "vertices": 480,
+   "faces": 490,
+   "materials": [
+    "Staging cotton",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "hand_towel_ring",
+   "file": "exports/staging/s16/hand_towel_ring.glb",
+   "bytes": 28776,
+   "sha256": "0036a3c675a9c9a0f1c90ff5c6222b8417e3e9d74ce8f2e8f712611ebe06ef93",
+   "bounds_m": [
+    [
+     -0.1,
+     -0.05,
+     0.0
+    ],
+    [
+     0.1,
+     0.0,
+     0.35
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 384,
+   "faces": 388,
+   "materials": [
+    "Staging cotton",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "laundry_basket",
+   "file": "exports/staging/s16/laundry_basket.glb",
+   "bytes": 10424,
+   "sha256": "f9cd733db48f4021d1c3818b29718f9243fbd9697095090c9954ae84ed678c94",
+   "bounds_m": [
+    [
+     -0.225,
+     -0.15,
+     0.0
+    ],
+    [
+     0.225,
+     0.15,
+     0.25
+    ]
+   ],
+   "boxes": 3,
+   "vertices": 120,
+   "faces": 120,
+   "materials": [
+    "Staging cotton",
+    "Staging jute"
+   ]
+  },
+  {
+   "piece": "art01_hacienda_esmeralda",
+   "file": "exports/staging/s16/art01_hacienda_esmeralda.glb",
+   "bytes": 57860,
+   "sha256": "3469d86f3645d28f20723fc362ca5a3223bf71037c7a6137576569e0c09cb3aa",
+   "bounds_m": [
+    [
+     -0.4,
+     -0.03,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.788
+    ]
+   ],
+   "boxes": 6,
+   "vertices": 792,
+   "faces": 798,
+   "materials": [
+    "Staging art 1",
+    "Staging mat board",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "art02_dama_a_caballo",
+   "file": "exports/staging/s16/art02_dama_a_caballo.glb",
+   "bytes": 32280,
+   "sha256": "e505cef7e19450419d0a5a27ac19f3cd7a444f8edf46351f5ade352fe908cd02",
+   "bounds_m": [
+    [
+     -0.2445,
+     -0.03,
+     0.0
+    ],
+    [
+     0.2445,
+     0.0,
+     0.61
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 2",
+    "Staging mat board",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "art03_escuela_maestro_cordero",
+   "file": "exports/staging/s16/art03_escuela_maestro_cordero.glb",
+   "bytes": 30252,
+   "sha256": "3584d8208aeb73ce4d4e06f9f6544cd5023e74ea8f66321392a24ba58f3a5263",
+   "bounds_m": [
+    [
+     -0.4,
+     -0.03,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.56
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 3",
+    "Staging mat board",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "art04_l_etudiant",
+   "file": "exports/staging/s16/art04_l_etudiant.glb",
+   "bytes": 32140,
+   "sha256": "403ff5c598d088ce65cdfee574b1f1931039008e1495ecb58d099930242acf1a",
+   "bounds_m": [
+    [
+     -0.35,
+     -0.03,
+     0.0
+    ],
+    [
+     0.35,
+     0.0,
+     0.8
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 4",
+    "Staging mat board",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "art05_hacienda_aurora",
+   "file": "exports/staging/s16/art05_hacienda_aurora.glb",
+   "bytes": 30520,
+   "sha256": "874e00f0d4e7544953f00a12fa93ce4ce57424eba903679940cf558a5ba7011a",
+   "bounds_m": [
+    [
+     -0.48,
+     -0.03,
+     0.0
+    ],
+    [
+     0.48,
+     0.0,
+     0.6
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 5",
+    "Staging mat board",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "art06_monte_de_los_cabros",
+   "file": "exports/staging/s16/art06_monte_de_los_cabros.glb",
+   "bytes": 57796,
+   "sha256": "226dd50c8c1a288086d1a7364481566ae3e1517627c87a2f0653f63eab0803b4",
+   "bounds_m": [
+    [
+     -0.35,
+     -0.03,
+     0.0
+    ],
+    [
+     0.35,
+     0.0,
+     0.688
+    ]
+   ],
+   "boxes": 6,
+   "vertices": 792,
+   "faces": 798,
+   "materials": [
+    "Staging art 6",
+    "Staging mat board",
+    "Staging oak"
+   ]
+  },
+  {
+   "piece": "art07_hijas_del_gobernador",
+   "file": "exports/staging/s16/art07_hijas_del_gobernador.glb",
+   "bytes": 31588,
+   "sha256": "967e0dfb124a38be8a634b9fd9569cc1a3e6e0a437bf37a11394b73b8e390240",
+   "bounds_m": [
+    [
+     -0.3055,
+     -0.03,
+     0.0
+    ],
+    [
+     0.3055,
+     0.0,
+     0.82
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 7",
+    "Staging mat board",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "art08_hacienda_la_fortuna",
+   "file": "exports/staging/s16/art08_hacienda_la_fortuna.glb",
+   "bytes": 31712,
+   "sha256": "ce6ffae53c224cd7660df7a0338f45b41fc7ea64ff37cd3de1d2f3b4a4bf604c",
+   "bounds_m": [
+    [
+     -0.43,
+     -0.03,
+     0.0
+    ],
+    [
+     0.43,
+     0.0,
+     0.578
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 8",
+    "Staging mat board",
+    "Staging metal"
+   ]
+  },
+  {
+   "piece": "art09_ceiba_de_ponce",
+   "file": "exports/staging/s16/art09_ceiba_de_ponce.glb",
+   "bytes": 31292,
+   "sha256": "b91bc6822bbcaf69352f5961dd2c8fb91f7444e45de26168fb360045b69c8c7c",
+   "bounds_m": [
+    [
+     -0.39,
+     -0.03,
+     0.0
+    ],
+    [
+     0.39,
+     0.0,
+     0.6
+    ]
+   ],
+   "boxes": 9,
+   "vertices": 424,
+   "faces": 422,
+   "materials": [
+    "Staging art 9",
+    "Staging mat board",
+    "Staging metal"
+   ]
+  }
+ ],
+ "status": "built"
+}

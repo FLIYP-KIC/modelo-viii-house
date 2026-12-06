@@ -2863,6 +2863,11 @@
       "sha256": "ef6a8b46ef2d1a987d910fe011cdabacdf357b64ba58fde04df0ba998a58272f"
     },
     {
+      "path": "evidence/v3/s16-art/art-textures.json",
+      "bytes": 6964,
+      "sha256": "9eff5bb08403833dbafd7b9c65b05e4cfdec73e51972fee801600002735f1bbe"
+    },
+    {
       "path": "evidence/v3/s16-art/s16-art-framed.png",
       "bytes": 902492,
       "sha256": "2d5e442593d0dfc07fc380d4126788f5fe79897ac908210f831719a5da74efe9"
@@ -2931,6 +2936,21 @@
       "path": "evidence/v3/s16-step3/s16-appliances.png",
       "bytes": 1639227,
       "sha256": "fcb1fc74f8a443c5ce1eb2caa64ab53f206e16711b778cfdaf57dd13346d8cca"
+    },
+    {
+      "path": "evidence/v3/s16-step4/s16-step4-baths-laundry.jpg",
+      "bytes": 150308,
+      "sha256": "ec7aa8db178c88b0623257c5cd578fac5fb0ad34797cffc725fe1eeff511704e"
+    },
+    {
+      "path": "evidence/v3/s16-step4/s16-step4-bedrooms.jpg",
+      "bytes": 269444,
+      "sha256": "9268a76f2c15a313ea255bee50505a201ba82c356a8fbbe11ab35cfe84e10f7b"
+    },
+    {
+      "path": "evidence/v3/s16-step4/s16-step4-paintings.jpg",
+      "bytes": 120974,
+      "sha256": "eb9b904a2d69950f61c9238dd1138fadafe963917114ad2c5f456b1f1a563f76"
     },
     {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
@@ -3378,6 +3398,151 @@
       "sha256": "218a0bc273db47e675a88405b2b1ee83a1a46862b3717a2cd9f8f4e212e017b3"
     },
     {
+      "path": "exports/staging/s16/art01_hacienda_esmeralda.glb",
+      "bytes": 57860,
+      "sha256": "3469d86f3645d28f20723fc362ca5a3223bf71037c7a6137576569e0c09cb3aa"
+    },
+    {
+      "path": "exports/staging/s16/art02_dama_a_caballo.glb",
+      "bytes": 32280,
+      "sha256": "e505cef7e19450419d0a5a27ac19f3cd7a444f8edf46351f5ade352fe908cd02"
+    },
+    {
+      "path": "exports/staging/s16/art03_escuela_maestro_cordero.glb",
+      "bytes": 30252,
+      "sha256": "3584d8208aeb73ce4d4e06f9f6544cd5023e74ea8f66321392a24ba58f3a5263"
+    },
+    {
+      "path": "exports/staging/s16/art04_l_etudiant.glb",
+      "bytes": 32140,
+      "sha256": "403ff5c598d088ce65cdfee574b1f1931039008e1495ecb58d099930242acf1a"
+    },
+    {
+      "path": "exports/staging/s16/art05_hacienda_aurora.glb",
+      "bytes": 30520,
+      "sha256": "874e00f0d4e7544953f00a12fa93ce4ce57424eba903679940cf558a5ba7011a"
+    },
+    {
+      "path": "exports/staging/s16/art06_monte_de_los_cabros.glb",
+      "bytes": 57796,
+      "sha256": "226dd50c8c1a288086d1a7364481566ae3e1517627c87a2f0653f63eab0803b4"
+    },
+    {
+      "path": "exports/staging/s16/art07_hijas_del_gobernador.glb",
+      "bytes": 31588,
+      "sha256": "967e0dfb124a38be8a634b9fd9569cc1a3e6e0a437bf37a11394b73b8e390240"
+    },
+    {
+      "path": "exports/staging/s16/art08_hacienda_la_fortuna.glb",
+      "bytes": 31712,
+      "sha256": "ce6ffae53c224cd7660df7a0338f45b41fc7ea64ff37cd3de1d2f3b4a4bf604c"
+    },
+    {
+      "path": "exports/staging/s16/art09_ceiba_de_ponce.glb",
+      "bytes": 31292,
+      "sha256": "b91bc6822bbcaf69352f5961dd2c8fb91f7444e45de26168fb360045b69c8c7c"
+    },
+    {
+      "path": "exports/staging/s16/bath_mat_shower.glb",
+      "bytes": 7164,
+      "sha256": "031d272970cea50d249c79ec79d10e5d73fc9eb1d8e1ca6ab07e88a6666dbf18"
+    },
+    {
+      "path": "exports/staging/s16/bath_mat_small.glb",
+      "bytes": 7188,
+      "sha256": "2fef330c74d9c27e560c40daa7e704891c0277a8e9b29b159ac55c989e00959d"
+    },
+    {
+      "path": "exports/staging/s16/bath_mat_vanity.glb",
+      "bytes": 7188,
+      "sha256": "320b1c829cc03c4234c1881fb6ee0c7c9280d64615c755e87133d589ad787bd1"
+    },
+    {
+      "path": "exports/staging/s16/bed_king.glb",
+      "bytes": 63372,
+      "sha256": "b9682a1326e2419f0f8dd2dc8f2ae0ba36501972a16d5a91bb2ea946505d32de"
+    },
+    {
+      "path": "exports/staging/s16/bed_queen.glb",
+      "bytes": 62768,
+      "sha256": "891959c574ce873f3f8ccf51b48d3db85d42d3f15d50441d5a4c545253772d02"
+    },
+    {
+      "path": "exports/staging/s16/desk.glb",
+      "bytes": 39308,
+      "sha256": "32382d603fb57011e086290a4d4981f2729ec9f993aa80ca14314bbacabd6f9b"
+    },
+    {
+      "path": "exports/staging/s16/desk_chair.glb",
+      "bytes": 37872,
+      "sha256": "cc6321db86f33d5664aac70cefbe226b63fbbc676f3c03a2bb35c8a807ad9194"
+    },
+    {
+      "path": "exports/staging/s16/desk_lamp.glb",
+      "bytes": 27900,
+      "sha256": "5d7513a8237893f423a6295dc62870b89f2d87d3e60bec8a54a8844bc53360af"
+    },
+    {
+      "path": "exports/staging/s16/dresser.glb",
+      "bytes": 103172,
+      "sha256": "f16ed3655ce6f6ae2521d380f0fc4fd267c5941dc3b7bd5c08de76f734346bf0"
+    },
+    {
+      "path": "exports/staging/s16/dresser_low.glb",
+      "bytes": 103776,
+      "sha256": "50a3e691fbbe044a8ce5951b52c9c01239b49f9ba08ae18db7db0fee8b689c31"
+    },
+    {
+      "path": "exports/staging/s16/hand_towel_ring.glb",
+      "bytes": 28776,
+      "sha256": "0036a3c675a9c9a0f1c90ff5c6222b8417e3e9d74ce8f2e8f712611ebe06ef93"
+    },
+    {
+      "path": "exports/staging/s16/laundry_basket.glb",
+      "bytes": 10424,
+      "sha256": "f9cd733db48f4021d1c3818b29718f9243fbd9697095090c9954ae84ed678c94"
+    },
+    {
+      "path": "exports/staging/s16/nightstand.glb",
+      "bytes": 56196,
+      "sha256": "9df80d76f54609e63f081eb2b9bfdfbbdf4444319ce3f186645893942c2c30a7"
+    },
+    {
+      "path": "exports/staging/s16/nightstand_wide.glb",
+      "bytes": 56176,
+      "sha256": "83ec899b1c605bab2edb471f3289ac15a08f07aee8134491556a04cfcdb6afb1"
+    },
+    {
+      "path": "exports/staging/s16/rug_bedroom.glb",
+      "bytes": 7432,
+      "sha256": "43c00ece439b5464376c5c3e678f3abd7056ec16c06de34d5aff117991fbef0e"
+    },
+    {
+      "path": "exports/staging/s16/staging-build-record.json",
+      "bytes": 12173,
+      "sha256": "b4fa5738a85d7369b31d8b34a6728d6aba592958d95f6a2e95324dc44e364788"
+    },
+    {
+      "path": "exports/staging/s16/table_lamp.glb",
+      "bytes": 24492,
+      "sha256": "20844cd32ee21db8f35a0ba542fc775cea1216a95be490ece80e28e8170fcfd1"
+    },
+    {
+      "path": "exports/staging/s16/towel_hooks.glb",
+      "bytes": 31984,
+      "sha256": "0e50ca7a6978033cdb720c5dafec8a1afff13b071c7dfb7f76f0d2b7dddb2a2f"
+    },
+    {
+      "path": "exports/staging/s16/towel_stack.glb",
+      "bytes": 18692,
+      "sha256": "5c9e108f8efeb624b32a07e70931c5d00ee4c46289fa981fef14e9c4621e1936"
+    },
+    {
+      "path": "exports/staging/s16/tv_55.glb",
+      "bytes": 19940,
+      "sha256": "cb66771ae8926346a58777ddc49527567fb5198bc45a34501f485177dfb463c2"
+    },
+    {
       "path": "unreal/ModelVIII/Config/DefaultEditor.ini",
       "bytes": 244,
       "sha256": "df3879def817b111e4f5b4ab6865f34e1de2776af182648e9303131a252be062"
@@ -3429,13 +3594,13 @@
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 50134,
-      "sha256": "988199fd7b9ac588abf836a47fb538f5ea96f0bdc201a7f057e9b3bd97c21067"
+      "bytes": 58954,
+      "sha256": "63f3938809584e76390b0c99f257a73b04af682d19d3560c23e0f1dcaa4869e6"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 23221,
-      "sha256": "933e06d77c115739e5a449e6024d36fdb0f336c4360581c78eab0f504c493e49"
+      "bytes": 23233,
+      "sha256": "6de223f3e8a173a131271457056f850a0d0a581e7fdf631c5f19536501c9aff6"
     },
     {
       "path": "unreal/site/plants.json",
@@ -3449,8 +3614,8 @@
     },
     {
       "path": "unreal/staging/staging.json",
-      "bytes": 11213,
-      "sha256": "59c52ae32a67317f04dae4fbebc392c642a0fddd7df637e7fb4ba0f72c2dfad1"
+      "bytes": 25079,
+      "sha256": "a6b9f3ab83893d033a3e41c888a65fc29fa2894f09c0cc5d5709b1803d7d2632"
     }
   ]
 }

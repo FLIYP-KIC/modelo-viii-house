@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art, built and placed (offline)
+
+- 28 staging pieces built by script into `exports/staging/s16/`: king and queen beds, nightstands with unlit lamps, dressers, a 55-inch TV, bedroom 2's desk, chair and lamp, the master's jute rug, bath mats, towels, a laundry basket, and the nine framed paintings (D052), the two round plates in round mat windows (D053) ([session](docs/sessions/2026-12-05-claude-s16-step4.md)). S11's armchair and two vases are reused; nothing was downloaded.
+- 49 pieces placed in `unreal/staging/staging.json`, labelled `staging`, from the approved brief (D051): upstairs on the 2.598 m tile top, pieces against a wall about 2.2 cm out to clear the tile base.
+- The paintings' textures are written by `scripts/art_textures.py` from the checked downloads, outside Git: *L'Étudiant*'s old frame trimmed; the two plates straightened by fitting an ellipse to their rim. Their materials are in `unreal/lookdev/materials.json`.
+- New offline tests (`scripts/test_staging_s16.py`, in CI) and wider S11 tests: sizes against the brief and the 1 m cube, every piece on its floor or support, no piece in the house, another piece or a door swing, 0.6 m beside the beds, 0.9 m paths, paintings on their wall faces. Previews: [bedrooms](evidence/v3/s16-step4/s16-step4-bedrooms.jpg), [baths and laundry](evidence/v3/s16-step4/s16-step4-baths-laundry.jpg), [paintings](evidence/v3/s16-step4/s16-step4-paintings.jpg). Unreal is step 5.
+
 ## 2026-12-05 — S16 step 3: the appliances in Unreal, approved (D054)
 
 - Group 09 is reimported in Unreal (18 meshes added, none removed) after the no-change test; house check 19/19 ([session](docs/sessions/2026-12-05-claude-s16-step3.md)).
