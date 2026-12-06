@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-11-18",
+  "status_updated": "2026-12-06",
   "current_revision": "v3.1",
   "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S16 furnishing and virtual staging, when the owner chooses; open from S15: LOOK-004 (dashed wires), LOOK-005 (dark plants)"
+  "next_milestone": "S16 furnishing and virtual staging done: the owner approved the staging (D057, 2026-12-06) after the final stills in day and day-lights-on, the review checklist, memory (11 GB) and frame rates; milestone backup ModelVIII-20261206T184919Z.zip; PR #26 merged into main on 2026-12-06 at the owner's request. Next: phase 4, S17's interactive walkthrough (TOUR-001) and S18's shot list; LOOK-006 and PERF-001 first if the owner chooses"
 }

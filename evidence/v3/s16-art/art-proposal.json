@@ -1,0 +1,415 @@
+{
+ "status": "approved by the owner (D052, 2026-12-05); the nine images downloaded and checked (art-downloads.json); paintings 1 and 6 are round ceramic plates, kept round in round mat windows (D053, 2026-12-05)",
+ "decision": "D051, D052, D053",
+ "coordinates": "house metres, +X left to right on A-1, +Y front to rear; location_m is the frame's centre; facing_deg counter-clockwise from +X (staging.json)",
+ "source": "Wikimedia Commons; downloaded 2026-12-05 after approval (art-downloads.json)",
+ "art": [
+  {
+   "n": 1,
+   "name": "Art 1: Hacienda Esmeralda at Santa Isabel",
+   "room": "Living room (2)",
+   "where": "the powder room's back wall, facing the armchair, above the TV/data outlet",
+   "painting": {
+    "title": "Hacienda Esmeralda at Santa Isabel",
+    "artist": "Francisco Oller",
+    "date": "1886-1888",
+    "medium": "oil on ceramic",
+    "holder": "Museo de Arte de Ponce",
+    "licence": "CC0 (museum photo; the painting is public domain)"
+   },
+   "commons_file": "File:Hacienda Esmeralda at Santa Isabel by Francisco Oller y Cestero, 1886-1888, oil on ceramic.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Hacienda_Esmeralda_at_Santa_Isabel_by_Francisco_Oller_y_Cestero,_1886-1888,_oil_on_ceramic.jpg",
+   "original_px": [
+    1528,
+    1498
+   ],
+   "original_bytes": 323578,
+   "frame": {
+    "finish": "pale oak",
+    "outer_m": [
+     0.8,
+     0.788
+    ],
+    "image_m": [
+     0.6,
+     0.588
+    ],
+    "mat_m": 0.08,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white",
+    "mat_window": "round: an ellipse fitted to the plate just inside its rim (D053)"
+   },
+   "location_m": [
+    2.717,
+    7.737,
+    1.508
+   ],
+   "facing_deg": 90,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 2,
+   "name": "Art 2: Dama a caballo (Lady on horseback)",
+   "room": "Dining room (3)",
+   "where": "the short wall beside the rear doors, next to the light switches",
+   "painting": {
+    "title": "Dama a caballo (Lady on horseback)",
+    "artist": "José Campeche",
+    "date": "1785",
+    "medium": "oil",
+    "holder": "Museo de Arte de Ponce",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:José Campeche - Dama a caballo.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:José_Campeche_-_Dama_a_caballo.jpg",
+   "original_px": [
+    1000,
+    1337
+   ],
+   "original_bytes": 465647,
+   "frame": {
+    "finish": "pale oak",
+    "outer_m": [
+     0.489,
+     0.61
+    ],
+    "image_m": [
+     0.359,
+     0.48
+    ],
+    "mat_m": 0.05,
+    "border_m": 0.015,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    3.389,
+    14.61,
+    1.508
+   ],
+   "facing_deg": 180,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 3,
+   "name": "Art 3: La escuela del Maestro Cordero",
+   "room": "Family room (4)",
+   "where": "the rear wall between the left window and the bar shelf",
+   "painting": {
+    "title": "La escuela del Maestro Cordero",
+    "artist": "Francisco Oller",
+    "date": "1890-1892",
+    "medium": "oil on canvas",
+    "holder": "not given on the Commons page (its source is a blog copy)",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:La escuela del Maestro Cordero by Francisco Oller.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:La_escuela_del_Maestro_Cordero_by_Francisco_Oller.jpg",
+   "original_px": [
+    4000,
+    2498
+   ],
+   "original_bytes": 2193158,
+   "frame": {
+    "finish": "pale oak",
+    "outer_m": [
+     0.8,
+     0.56
+    ],
+    "image_m": [
+     0.64,
+     0.4
+    ],
+    "mat_m": 0.06,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    4.87,
+    14.971,
+    1.508
+   ],
+   "facing_deg": -90,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 4,
+   "name": "Art 4: L'Étudiant (The Student)",
+   "room": "Hall (18)",
+   "where": "the hall wall facing the top of the stairs",
+   "painting": {
+    "title": "L'Étudiant (The Student)",
+    "artist": "Francisco Oller",
+    "date": "1874",
+    "medium": "oil on canvas",
+    "holder": "not given on the Commons page",
+    "licence": "CC0 (museum photo; the painting is public domain)"
+   },
+   "commons_file": "File:Francisco Oller - L'Étudiant (1874).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Francisco_Oller_-_L'Étudiant_(1874).jpg",
+   "original_px": [
+    2093,
+    2510
+   ],
+   "original_bytes": 713496,
+   "frame": {
+    "finish": "thin black metal",
+    "outer_m": [
+     0.7,
+     0.8
+    ],
+    "image_m": [
+     0.5,
+     0.6
+    ],
+    "mat_m": 0.08,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    3.571,
+    8.0,
+    4.098
+   ],
+   "facing_deg": 0,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 5,
+   "name": "Art 5: Hacienda Aurora",
+   "room": "Master bedroom (12)",
+   "where": "above the bed, under the A/C head",
+   "painting": {
+    "title": "Hacienda Aurora",
+    "artist": "Francisco Oller",
+    "date": "1898-1899",
+    "medium": "oil on canvas",
+    "holder": "not given on the Commons page",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:Francisco Oller - Hacienda Aurora.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Francisco_Oller_-_Hacienda_Aurora.jpg",
+   "original_px": [
+    1456,
+    800
+   ],
+   "original_bytes": 366616,
+   "frame": {
+    "finish": "pale oak",
+    "outer_m": [
+     0.96,
+     0.6
+    ],
+    "image_m": [
+     0.8,
+     0.44
+    ],
+    "mat_m": 0.06,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    7.503,
+    2.4,
+    4.098
+   ],
+   "facing_deg": 180,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "above the master bed: 0.20 m over its top (1.00 m)"
+  },
+  {
+   "n": 6,
+   "name": "Art 6: Monte de los Cabros (Goat Mountain)",
+   "room": "Master bedroom (12)",
+   "where": "the front wall between window A and the corner, beside the bed",
+   "painting": {
+    "title": "Monte de los Cabros (Goat Mountain)",
+    "artist": "Francisco Oller",
+    "date": "1886-1888",
+    "medium": "oil on ceramic",
+    "holder": "Museo de Arte de Ponce",
+    "licence": "CC0 (museum photo; the painting is public domain)"
+   },
+   "commons_file": "File:Monte de los Cabros (Goat Mountain) by Francisco Oller y Cestero, 1886-1888, oil on ceramic.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Monte_de_los_Cabros_(Goat_Mountain)_by_Francisco_Oller_y_Cestero,_1886-1888,_oil_on_ceramic.jpg",
+   "original_px": [
+    1698,
+    1659
+   ],
+   "original_bytes": 409427,
+   "frame": {
+    "finish": "pale oak",
+    "outer_m": [
+     0.7,
+     0.688
+    ],
+    "image_m": [
+     0.52,
+     0.508
+    ],
+    "mat_m": 0.07,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white",
+    "mat_window": "round: an ellipse fitted to the plate just inside its rim (D053)"
+   },
+   "location_m": [
+    6.25,
+    0.777,
+    4.098
+   ],
+   "facing_deg": 90,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 7,
+   "name": "Art 7: Las hijas del gobernador Don Ramón de Castro",
+   "room": "Bedroom 1 (9)",
+   "where": "the entry (left) wall, between the A/C head and the rear corner",
+   "painting": {
+    "title": "Las hijas del gobernador Don Ramón de Castro",
+    "artist": "José Campeche",
+    "date": "1797",
+    "medium": "oil",
+    "holder": "Museo de Arte de Puerto Rico",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:Campeche, José - The Daughters of Governor Ramón de Castro - Google Art Project.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Campeche,_José_-_The_Daughters_of_Governor_Ramón_de_Castro_-_Google_Art_Project.jpg",
+   "original_px": [
+    5330,
+    7801
+   ],
+   "original_bytes": 5552496,
+   "frame": {
+    "finish": "thin black metal",
+    "outer_m": [
+     0.611,
+     0.82
+    ],
+    "image_m": [
+     0.451,
+     0.66
+    ],
+    "mat_m": 0.06,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    3.571,
+    14.88,
+    4.098
+   ],
+   "facing_deg": 0,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "free wall: centre 1.50 m above the floor"
+  },
+  {
+   "n": 8,
+   "name": "Art 8: Hacienda La Fortuna",
+   "room": "Bedroom 2 (10)",
+   "where": "above the bed, under the A/C head",
+   "painting": {
+    "title": "Hacienda La Fortuna",
+    "artist": "Francisco Oller",
+    "date": "1885",
+    "medium": "oil on canvas",
+    "holder": "Brooklyn Museum",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:Hacienda La Fortuna Francisco Oller 1885 Brooklyn Museum.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Hacienda_La_Fortuna_Francisco_Oller_1885_Brooklyn_Museum.jpg",
+   "original_px": [
+    1536,
+    918
+   ],
+   "original_bytes": 287543,
+   "frame": {
+    "finish": "thin black metal",
+    "outer_m": [
+     0.86,
+     0.578
+    ],
+    "image_m": [
+     0.7,
+     0.418
+    ],
+    "mat_m": 0.06,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    3.389,
+    14.2,
+    4.087
+   ],
+   "facing_deg": 180,
+   "on": "wall",
+   "centre_above_floor_m": 1.489,
+   "hang_rule": "above the bedroom 2 bed: 0.20 m over its top (1.00 m)"
+  },
+  {
+   "n": 9,
+   "name": "Art 9: La ceiba de Ponce",
+   "room": "Bedroom 3 (11)",
+   "where": "above the bed, under the A/C head",
+   "painting": {
+    "title": "La ceiba de Ponce",
+    "artist": "Francisco Oller",
+    "date": "1887-1888",
+    "medium": "oil on canvas",
+    "holder": "not given on the Commons page",
+    "licence": "Public domain"
+   },
+   "commons_file": "File:Francisco Oller - La ceiba de Ponce.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Francisco_Oller_-_La_ceiba_de_Ponce.jpg",
+   "original_px": [
+    1410,
+    1000
+   ],
+   "original_bytes": 553913,
+   "frame": {
+    "finish": "thin black metal",
+    "outer_m": [
+     0.78,
+     0.6
+    ],
+    "image_m": [
+     0.62,
+     0.44
+    ],
+    "mat_m": 0.06,
+    "border_m": 0.02,
+    "depth_m": 0.03,
+    "mat_colour": "white"
+   },
+   "location_m": [
+    3.389,
+    7.99,
+    4.098
+   ],
+   "facing_deg": 180,
+   "on": "wall",
+   "centre_above_floor_m": 1.5,
+   "hang_rule": "above the bedroom 3 bed: 0.20 m over its top (1.00 m)"
+  }
+ ]
+}

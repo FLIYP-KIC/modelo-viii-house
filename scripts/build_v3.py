@@ -5,7 +5,7 @@ stair review of 2026-11-04; F-27...F-31: the S11 reference area; F-32...F-39: th
 doors measured against A-1's swings; F-42...F-49: the S12 interior survey and step 2, interior_detail.py; F-50...F-59: the S13
 exterior survey and step 2, exterior_detail.py), the owner's design
 answers (D022: the carport's glass garage door; D026: the S11 kitchen joinery and backsplash, room_detail.py; D037:
-the S12 interior detail; D040: the S13 exterior detail), places
+the S12 interior detail; D040: the S13 exterior detail; D051: the S16 appliances, appliance_detail.py), places
 the engineer-sheet elements of
 evidence/v3/element-positions.json (place_elements.py), rebuilds the
 clipped review scenes, optionally renders the floor previews, and saves a new file.
@@ -29,6 +29,7 @@ import place_elements  # noqa: E402  (module beside this script, found once ROOT
 import room_detail  # noqa: E402  (pure geometry of the S11 reference room, tested by test_room_detail.py)
 import interior_detail as idt  # noqa: E402  (pure geometry of the S12 interiors, tested by test_interior_detail.py)
 import exterior_detail as edt  # noqa: E402  (pure geometry of the S13 exterior, tested by test_exterior_detail.py)
+import appliance_detail as adt  # noqa: E402  (pure geometry of the S16 appliances, tested by test_appliance_detail.py)
 FT = 0.3048
 SCENE = "Modelo VIII - Architectural Model"
 AXES = {"x": 0, "y": 1, "z": 2}
@@ -1139,6 +1140,116 @@ def fix_exteriors():
         step()
 
 
+# --- S16 step 3 (D050, D051): the N.I.C. appliances as generic staging models (D017); the geometry is
+# appliance_detail.py's. Runs last, after the engineer elements were placed against v2's placeholders: the reshaped
+# refrigerator, washer and dryer are deeper than those, so fix_appliances checks that no placed element meets a part.
+STAGING_LABEL = "staging: generic N.I.C. appliance (D017), S16 step 3 (D051)"
+
+
+def solids_mesh(name, inverse, solids):
+    """One mesh of solids (two vertex loops each, world metres), capped at both ends, in the local space given by
+    `inverse`. Caps of more than four corners are triangulated, as add_prism's are."""
+    bm = bmesh.new()
+    caps = []
+    for solid in solids:
+        ends = [[bm.verts.new(inverse @ Vector(p)) for p in loop] for loop in solid]
+        caps += [bm.faces.new(ends[0]), bm.faces.new(ends[1][::-1])]
+        for i in range(len(ends[0])):
+            j = (i + 1) % len(ends[0])
+            bm.faces.new((ends[0][j], ends[0][i], ends[1][i], ends[1][j]))
+    bmesh.ops.triangulate(bm, faces=[c for c in caps if len(c.verts) > 4], quad_method="BEAUTY", ngon_method="EAR_CLIP")
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name)
+    bm.to_mesh(mesh)
+    bm.free()
+    return mesh
+
+
+def set_solids(fix, name, solids, action):
+    """Replace an object's mesh with solids, keeping its name, transform, materials and modifiers (as set_boxes)."""
+    o = obj(name)
+    before = snapshot(o)
+    old = o.data
+    mesh = solids_mesh(old.name + " s16", o.matrix_world.inverted(), solids)
+    for material in old.materials:
+        mesh.materials.append(material)
+    o.data = mesh
+    if old.users == 0:
+        data_name = old.name
+        bpy.data.meshes.remove(old)
+        mesh.name = data_name
+    log(fix, o, action, before)
+    return o
+
+
+def add_solids(fix, name, solids, material, collection):
+    """A new object made of solids, with its origin at the centre of their bounds."""
+    low, high = (Vector(v) for v in adt.bounds(solids))
+    middle = (low + high) / 2
+    mesh = solids_mesh(name, Matrix.Translation(-middle), solids)
+    mesh.materials.append(bpy.data.materials[material])
+    o = bpy.data.objects.new(name, mesh)
+    require_name(o, name)
+    o.matrix_world = Matrix.Translation(middle)  # not .location: matrix_world would stay stale until a depsgraph update
+    bpy.data.collections[collection].objects.link(o)
+    log(fix, o, "added", None)
+    return o
+
+
+def fix_appliances():
+    """D051: the refrigerator, the wall oven and the microwave in the tall cabinet's opening, the island cooktop, and the
+    washer and dryer. v2's appliance objects are reshaped under their names (the refrigerator's case turns stainless);
+    the other parts are new objects."""
+    template = next(m for m in obj(adt.TALL).modifiers if m.type == "BEVEL")
+    for name, value, found in (("the cabinets' bevel", room_detail.EASE, template.width),
+                               ("the upper floor finish's top", adt.UF_TOP, world_bounds(obj("Upper floor finish"))[1].z),
+                               ("the island's stone top", adt.ISLAND_TOP, world_bounds(obj("Kitchen island stone top"))[1].z),
+                               ("the tall cabinet's front", adt.CABINET_FRONT, world_bounds(obj(adt.TALL))[0].x),
+                               ("the laundry wall's face", adt.WALL_FACE, world_bounds(obj("Laundry bathroom partition | wall"))[1].y)):
+        if abs(found - value) > 1e-4:
+            raise RuntimeError(f"{name} is {found:.5f} m, not {value} m as appliance_detail.py assumes")
+    for part in adt.parts():
+        if part.name in adt.BEFORE:
+            o = obj(part.name)
+            found = world_bounds(o)
+            if any(abs(a - b) > 1e-3 for a, b in zip((*found[0], *found[1]), (*adt.BEFORE[part.name][0], *adt.BEFORE[part.name][1]))):
+                raise RuntimeError(f"{part.name} is {snapshot(o)}, not where appliance_detail.py expects it")
+            if len(o.data.materials) != 1 or o.data.users > 1 or o.material_slots[0].link != "DATA":
+                raise RuntimeError(f"{part.name}: expected one material slot, linked to its own mesh")
+            bevelled = any(m.type == "BEVEL" for m in o.modifiers)
+            if part.bevel and not bevelled:
+                raise RuntimeError(f"{part.name}: no bevel to ease; its modifiers are {[m.type for m in o.modifiers]}")
+            if bevelled and not part.bevel and len(part.solids) > 1:
+                raise RuntimeError(f"{part.name}: a bevel would round the seams between its {len(part.solids)} solids")
+            set_solids("D051", part.name, part.solids, f"reshaped as the S16 staging model ({len(part.solids)} solids)")
+            if o.data.materials[0].name != part.material:
+                set_material("D051", part.name, part.material)
+            if part.bevel:
+                ease_bevel(part.name)
+        else:
+            o = add_solids("D051", part.name, part.solids, part.material, FIXTURES)
+            if part.bevel:
+                bevel = o.modifiers.new(template.name, "BEVEL")
+                for prop in ("width", "segments", "limit_method", "angle_limit", "harden_normals", "offset_type", "affect",
+                             "miter_outer", "use_clamp_overlap"):
+                    setattr(bevel, prop, getattr(template, prop))
+        o["staging"] = STAGING_LABEL
+    clear_of_elements([obj(part.name) for part in adt.parts()])
+
+
+def clear_of_elements(parts):
+    """Raise if a placed engineer-sheet element (S06b) overlaps an appliance part by more than 1 mm on every axis."""
+    ids = {row["id"] for row in json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))["elements"]}
+    elements = [(e, world_bounds(e)) for e in scene.objects if e.type == "MESH" and e.name.split(" | ")[0] in ids]
+    if not elements:
+        raise RuntimeError("no placed engineer elements found to check the appliances against")
+    for o in parts:
+        low, high = world_bounds(o)
+        for e, (e_low, e_high) in elements:
+            if all(min(high[i], e_high[i]) - max(low[i], e_low[i]) > 1e-3 for i in range(3)):
+                raise RuntimeError(f"{o.name} meets the placed element {e.name}")
+
+
 # --- F-07, F-09...F-13: engineer-sheet elements at their tabulated positions (S06b)
 def fix_engineer_elements():
     table = json.loads((ROOT / "evidence/v3/element-positions.json").read_text(encoding="utf-8"))
@@ -1232,7 +1343,7 @@ record = {
     "blender_version": bpy.app.version_string,
     "input_model": source.relative_to(ROOT).as_posix(),
     "output_model": args.output,
-    "scope": "Plans S06a, S06b, S09, S11, S12 and S13 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-59, the owner's carport garage door (D022), S11 kitchen joinery (D026), S12 interior detail (D037) and S13 exterior detail (D040), and the engineer-sheet elements F-07 and F-09...F-13",
+    "scope": "Plans S06a, S06b, S09, S11, S12, S13 and S16 and the 2026-11-04 stair review: architectural corrections F-01...F-06 and F-14...F-59, the owner's carport garage door (D022), S11 kitchen joinery (D026), S12 interior detail (D037), S13 exterior detail (D040) and the S16 appliances (D051), and the engineer-sheet elements F-07 and F-09...F-13",
     "status": "failed",
 }
 try:
@@ -1240,7 +1351,8 @@ try:
                  fix_master_wc, fix_powder_door, fix_master_partition, fix_bedroom_3_doors, fix_master_bedroom_door,
                  fix_door_hands, fix_master_wardrobe_door, fix_laundry_door, fix_kitchen, fix_fixture_offsets, fix_mirror_and_shelf, fix_window_g,
                  fix_parapets, fix_front_edge, fix_porch_canopy, fix_stair_closet_wall, fix_engineer_elements,
-                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room, fix_interiors, fix_exteriors):  # these last: element placement casts rays
+                 fix_garage_door, fix_stair_guard, fix_door_heads, fix_reference_room, fix_interiors, fix_exteriors,
+                 fix_appliances):  # these last: element placement casts rays
         step()
     record["review_scenes"] = [rebuild_review("ground"), rebuild_review("upper")]
     scene["model_revision"] = "v3"

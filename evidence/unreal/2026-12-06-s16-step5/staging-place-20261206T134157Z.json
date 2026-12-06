@@ -1,0 +1,1971 @@
+{
+ "run_at_utc": "2026-12-06T13:41:49+00:00",
+ "mode": "place",
+ "staging_file": "unreal/staging/staging.json",
+ "sublevel": "/Game/House/Maps/L_House_Staging",
+ "removed": 29,
+ "sublevel_created": false,
+ "models": {
+  "modern_arm_chair_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/modern_arm_chair_01/modern_arm_chair_01_2k.gltf",
+   "files_checked": 8,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "bounds_cm": [
+    [
+     -40.68087387084961,
+     -57.54517364501953,
+     0.03815953806042671
+    ],
+    [
+     41.35356903076172,
+     41.11099624633789,
+     102.3233642578125
+    ]
+   ],
+   "bounds_drift_cm": 0.046
+  },
+  "side_table_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/side_table_01/side_table_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/side_table_01/side_table_01_2k/StaticMeshes/side_table_01_2k.side_table_01_2k",
+   "bounds_cm": [
+    [
+     -27.500003814697266,
+     -22.5,
+     -0.23564721643924713
+    ],
+    [
+     27.500003814697266,
+     22.5,
+     54.83058166503906
+    ]
+   ],
+   "bounds_drift_cm": 0.036
+  },
+  "coffee_table_round_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/coffee_table_round_01/coffee_table_round_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/coffee_table_round_01/coffee_table_round_01_2k/StaticMeshes/coffee_table_round_01_2k.coffee_table_round_01_2k",
+   "bounds_cm": [
+    [
+     -65.06505584716797,
+     -65.06507873535156,
+     -0.13774335384368896
+    ],
+    [
+     65.0650405883789,
+     65.06507873535156,
+     48.963199615478516
+    ]
+   ],
+   "bounds_drift_cm": 0.038
+  },
+  "potted_plant_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_01/potted_plant_01_2k.gltf",
+   "files_checked": 8,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/potted_plant_01/potted_plant_01_2k/StaticMeshes/potted_plant_01_2k.potted_plant_01_2k",
+   "bounds_cm": [
+    [
+     -33.8367919921875,
+     -36.36787796020508,
+     -1.3706624507904053
+    ],
+    [
+     24.901918411254883,
+     26.988601684570312,
+     133.64573669433594
+    ]
+   ],
+   "bounds_drift_cm": 0.046
+  },
+  "potted_plant_02": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_02/potted_plant_02_2k.gltf",
+   "files_checked": 8,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/potted_plant_02/potted_plant_02_2k/StaticMeshes/potted_plant_02_2k.potted_plant_02_2k",
+   "bounds_cm": [
+    [
+     -39.6660041809082,
+     -42.03125762939453,
+     0.005296462681144476
+    ],
+    [
+     30.44969940185547,
+     23.7073974609375,
+     84.1231689453125
+    ]
+   ],
+   "bounds_drift_cm": 0.05
+  },
+  "ceramic_vase_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/ceramic_vase_01/ceramic_vase_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "bounds_cm": [
+    [
+     -10.181723594665527,
+     -10.181842803955078,
+     0.1208987906575203
+    ],
+    [
+     10.181723594665527,
+     10.181790351867676,
+     40.147727966308594
+    ]
+   ],
+   "bounds_drift_cm": 0.048
+  },
+  "potted_plant_04": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/potted_plant_04/potted_plant_04_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "bounds_cm": [
+    [
+     -8.394315719604492,
+     -8.394315719604492,
+     0.03753884881734848
+    ],
+    [
+     8.394316673278809,
+     10.080826759338379,
+     26.783306121826172
+    ]
+   ],
+   "bounds_drift_cm": 0.038
+  },
+  "wooden_bowl_01": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/wooden_bowl_01/wooden_bowl_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "bounds_cm": [
+    [
+     -15.684805870056152,
+     -15.391572952270508,
+     0.05474991723895073
+    ],
+    [
+     15.623357772827148,
+     15.522665023803711,
+     9.424005508422852
+    ]
+   ],
+   "bounds_drift_cm": 0.045
+  },
+  "wooden_cutting_board": {
+   "source": "~/Tools/quarantine/2026-11-09-s11-polyhaven-staging/wooden_cutting_board/wooden_cutting_board_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "bounds_cm": [
+    [
+     -22.42254638671875,
+     -12.329595565795898,
+     0.007586209569126368
+    ],
+    [
+     22.566415786743164,
+     12.335657119750977,
+     4.132890224456787
+    ]
+   ],
+   "bounds_drift_cm": 0.036
+  },
+  "modern_wooden_cabinet": {
+   "source": "~/Tools/quarantine/2026-11-11-s11-family-room/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/modern_wooden_cabinet/modern_wooden_cabinet_2k/StaticMeshes/modern_wooden_cabinet_2k.modern_wooden_cabinet_2k",
+   "bounds_cm": [
+    [
+     -122.00001525878906,
+     -27.000001907348633,
+     0.0016823410987854004
+    ],
+    [
+     122.00003051757812,
+     25.0,
+     68.01593017578125
+    ]
+   ],
+   "bounds_drift_cm": 0.016
+  },
+  "modern_coffee_table_01": {
+   "source": "~/Tools/quarantine/2026-11-11-s11-family-room/modern_coffee_table_01/modern_coffee_table_01_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/modern_coffee_table_01/modern_coffee_table_01_2k/StaticMeshes/modern_coffee_table_01_2k.modern_coffee_table_01_2k",
+   "bounds_cm": [
+    [
+     -29.999988555908203,
+     -60.06690216064453,
+     -0.0115126371383667
+    ],
+    [
+     30.00001335144043,
+     60.1161003112793,
+     38.988487243652344
+    ]
+   ],
+   "bounds_drift_cm": 0.033
+  },
+  "drawer_cabinet": {
+   "source": "~/Tools/quarantine/2026-11-11-s11-family-room/drawer_cabinet/drawer_cabinet_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/drawer_cabinet/drawer_cabinet_2k/StaticMeshes/drawer_cabinet_2k.drawer_cabinet_2k",
+   "bounds_cm": [
+    [
+     -57.05390548706055,
+     -24.765323638916016,
+     0.0
+    ],
+    [
+     57.05388259887695,
+     24.043148040771484,
+     188.12539672851562
+    ]
+   ],
+   "bounds_drift_cm": 0.046
+  },
+  "wine_bottles_01": {
+   "source": "~/Tools/quarantine/2026-11-11-s11-family-room/wine_bottles_01/wine_bottles_01_2k.gltf",
+   "files_checked": 14,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/wine_bottles_01/wine_bottles_01_2k/StaticMeshes/wine_bottles_01_2k.wine_bottles_01_2k",
+   "bounds_cm": [
+    [
+     -3.603217124938965,
+     -4.027033805847168,
+     -5.820766091346741e-08
+    ],
+    [
+     64.02925109863281,
+     4.0292558670043945,
+     33.13671875
+    ]
+   ],
+   "bounds_drift_cm": 0.037
+  },
+  "ceramic_vase_04": {
+   "source": "~/Tools/quarantine/2026-11-11-s11-family-room/ceramic_vase_04/ceramic_vase_04_2k.gltf",
+   "files_checked": 5,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "bounds_cm": [
+    [
+     -9.056074142456055,
+     -9.055996894836426,
+     0.05259597674012184
+    ],
+    [
+     9.056079864501953,
+     9.055991172790527,
+     34.24701690673828
+    ]
+   ],
+   "bounds_drift_cm": 0.047
+  },
+  "sofa": {
+   "source": "<repo>/exports/staging/s11/sofa.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "bounds_cm": [
+    [
+     -104.99999237060547,
+     -45.0,
+     0.0
+    ],
+    [
+     104.99999237060547,
+     45.0,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dining_table": {
+   "source": "<repo>/exports/staging/s11/dining_table.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/dining_table/dining_table/StaticMeshes/dining_table.dining_table",
+   "bounds_cm": [
+    [
+     -80.0,
+     -45.0,
+     0.0
+    ],
+    [
+     80.0,
+     45.0,
+     75.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dining_chair": {
+   "source": "<repo>/exports/staging/s11/dining_chair.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "bounds_cm": [
+    [
+     -22.5,
+     -20.0,
+     0.0
+    ],
+    [
+     22.5,
+     25.0,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "counter_stool": {
+   "source": "<repo>/exports/staging/s11/counter_stool.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "bounds_cm": [
+    [
+     -20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     20.0,
+     65.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "rug": {
+   "source": "<repo>/exports/staging/s11/rug.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "bounds_cm": [
+    [
+     -100.0,
+     -110.0,
+     0.0
+    ],
+    [
+     100.0,
+     110.0,
+     0.800000011920929
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "tv": {
+   "source": "<repo>/exports/staging/s11/tv.glb",
+   "files_checked": 1,
+   "imported_now": false,
+   "mesh": "/Game/House/Staging/tv/tv/StaticMeshes/tv.tv",
+   "bounds_cm": [
+    [
+     -72.5,
+     -12.0,
+     0.0
+    ],
+    [
+     72.5,
+     12.0,
+     90.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "bed_king": {
+   "source": "<repo>/exports/staging/s16/bed_king.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/bed_king/bed_king/StaticMeshes/bed_king.bed_king",
+   "bounds_cm": [
+    [
+     -101.5,
+     -109.0,
+     0.0
+    ],
+    [
+     101.5,
+     109.0,
+     100.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "bed_queen": {
+   "source": "<repo>/exports/staging/s16/bed_queen.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "bounds_cm": [
+    [
+     -81.5,
+     -109.0,
+     0.0
+    ],
+    [
+     81.5,
+     109.0,
+     100.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "nightstand_wide": {
+   "source": "<repo>/exports/staging/s16/nightstand_wide.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "bounds_cm": [
+    [
+     -25.0,
+     -20.0,
+     0.0
+    ],
+    [
+     25.0,
+     20.0,
+     55.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "nightstand": {
+   "source": "<repo>/exports/staging/s16/nightstand.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "bounds_cm": [
+    [
+     -22.5,
+     -20.0,
+     0.0
+    ],
+    [
+     22.5,
+     20.0,
+     55.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dresser_low": {
+   "source": "<repo>/exports/staging/s16/dresser_low.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/dresser_low/dresser_low/StaticMeshes/dresser_low.dresser_low",
+   "bounds_cm": [
+    [
+     -75.0,
+     -25.0,
+     0.0
+    ],
+    [
+     75.0,
+     25.0,
+     75.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "dresser": {
+   "source": "<repo>/exports/staging/s16/dresser.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "bounds_cm": [
+    [
+     -60.000003814697266,
+     -22.5,
+     0.0
+    ],
+    [
+     60.000003814697266,
+     22.5,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "table_lamp": {
+   "source": "<repo>/exports/staging/s16/table_lamp.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "bounds_cm": [
+    [
+     -15.000000953674316,
+     -15.000000953674316,
+     0.0
+    ],
+    [
+     15.000000953674316,
+     15.000000953674316,
+     55.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "desk": {
+   "source": "<repo>/exports/staging/s16/desk.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/desk/desk/StaticMeshes/desk.desk",
+   "bounds_cm": [
+    [
+     -45.0,
+     -25.0,
+     0.0
+    ],
+    [
+     45.0,
+     25.0,
+     75.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "desk_chair": {
+   "source": "<repo>/exports/staging/s16/desk_chair.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/desk_chair/desk_chair/StaticMeshes/desk_chair.desk_chair",
+   "bounds_cm": [
+    [
+     -25.0,
+     -26.0,
+     0.0
+    ],
+    [
+     25.0,
+     26.0,
+     85.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "desk_lamp": {
+   "source": "<repo>/exports/staging/s16/desk_lamp.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/desk_lamp/desk_lamp/StaticMeshes/desk_lamp.desk_lamp",
+   "bounds_cm": [
+    [
+     -10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     10.0,
+     45.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "tv_55": {
+   "source": "<repo>/exports/staging/s16/tv_55.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/tv_55/tv_55/StaticMeshes/tv_55.tv_55",
+   "bounds_cm": [
+    [
+     -61.5,
+     -12.5,
+     0.0
+    ],
+    [
+     61.5,
+     12.5,
+     75.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "rug_bedroom": {
+   "source": "<repo>/exports/staging/s16/rug_bedroom.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/rug_bedroom/rug_bedroom/StaticMeshes/rug_bedroom.rug_bedroom",
+   "bounds_cm": [
+    [
+     -150.0,
+     -115.0,
+     0.0
+    ],
+    [
+     150.0,
+     115.0,
+     1.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "bath_mat_shower": {
+   "source": "<repo>/exports/staging/s16/bath_mat_shower.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/bath_mat_shower/bath_mat_shower/StaticMeshes/bath_mat_shower.bath_mat_shower",
+   "bounds_cm": [
+    [
+     -37.5,
+     -25.0,
+     0.0
+    ],
+    [
+     37.5,
+     25.0,
+     1.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "bath_mat_vanity": {
+   "source": "<repo>/exports/staging/s16/bath_mat_vanity.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/bath_mat_vanity/bath_mat_vanity/StaticMeshes/bath_mat_vanity.bath_mat_vanity",
+   "bounds_cm": [
+    [
+     -25.0,
+     -35.0,
+     0.0
+    ],
+    [
+     25.0,
+     35.0,
+     1.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "bath_mat_small": {
+   "source": "<repo>/exports/staging/s16/bath_mat_small.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/bath_mat_small/bath_mat_small/StaticMeshes/bath_mat_small.bath_mat_small",
+   "bounds_cm": [
+    [
+     -30.000001907348633,
+     -25.0,
+     0.0
+    ],
+    [
+     30.000001907348633,
+     25.0,
+     1.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "towel_stack": {
+   "source": "<repo>/exports/staging/s16/towel_stack.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "bounds_cm": [
+    [
+     -15.000000953674316,
+     -12.5,
+     0.0
+    ],
+    [
+     15.000000953674316,
+     12.5,
+     10.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "towel_hooks": {
+   "source": "<repo>/exports/staging/s16/towel_hooks.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "bounds_cm": [
+    [
+     -30.000001907348633,
+     0.0,
+     0.0
+    ],
+    [
+     30.000001907348633,
+     8.0,
+     70.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "hand_towel_ring": {
+   "source": "<repo>/exports/staging/s16/hand_towel_ring.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/hand_towel_ring/hand_towel_ring/StaticMeshes/hand_towel_ring.hand_towel_ring",
+   "bounds_cm": [
+    [
+     -10.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     5.0,
+     35.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "laundry_basket": {
+   "source": "<repo>/exports/staging/s16/laundry_basket.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/laundry_basket/laundry_basket/StaticMeshes/laundry_basket.laundry_basket",
+   "bounds_cm": [
+    [
+     -22.5,
+     -15.000000953674316,
+     0.0
+    ],
+    [
+     22.5,
+     15.000000953674316,
+     25.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art01_hacienda_esmeralda": {
+   "source": "<repo>/exports/staging/s16/art01_hacienda_esmeralda.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art01_hacienda_esmeralda/art01_hacienda_esmeralda/StaticMeshes/art01_hacienda_esmeralda.art01_hacienda_esmeralda",
+   "bounds_cm": [
+    [
+     -40.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     3.0,
+     78.79999542236328
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art02_dama_a_caballo": {
+   "source": "<repo>/exports/staging/s16/art02_dama_a_caballo.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art02_dama_a_caballo/art02_dama_a_caballo/StaticMeshes/art02_dama_a_caballo.art02_dama_a_caballo",
+   "bounds_cm": [
+    [
+     -24.44999885559082,
+     0.0,
+     0.0
+    ],
+    [
+     24.44999885559082,
+     3.0,
+     61.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art03_escuela_maestro_cordero": {
+   "source": "<repo>/exports/staging/s16/art03_escuela_maestro_cordero.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art03_escuela_maestro_cordero/art03_escuela_maestro_cordero/StaticMeshes/art03_escuela_maestro_cordero.art03_escuela_maestro_cordero",
+   "bounds_cm": [
+    [
+     -40.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     3.0,
+     56.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art04_l_etudiant": {
+   "source": "<repo>/exports/staging/s16/art04_l_etudiant.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art04_l_etudiant/art04_l_etudiant/StaticMeshes/art04_l_etudiant.art04_l_etudiant",
+   "bounds_cm": [
+    [
+     -35.0,
+     0.0,
+     0.0
+    ],
+    [
+     35.0,
+     3.0,
+     80.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art05_hacienda_aurora": {
+   "source": "<repo>/exports/staging/s16/art05_hacienda_aurora.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art05_hacienda_aurora/art05_hacienda_aurora/StaticMeshes/art05_hacienda_aurora.art05_hacienda_aurora",
+   "bounds_cm": [
+    [
+     -48.0,
+     0.0,
+     0.0
+    ],
+    [
+     48.0,
+     3.0,
+     60.000003814697266
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art06_monte_de_los_cabros": {
+   "source": "<repo>/exports/staging/s16/art06_monte_de_los_cabros.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art06_monte_de_los_cabros/art06_monte_de_los_cabros/StaticMeshes/art06_monte_de_los_cabros.art06_monte_de_los_cabros",
+   "bounds_cm": [
+    [
+     -35.0,
+     0.0,
+     0.0
+    ],
+    [
+     35.0,
+     3.0,
+     68.80000305175781
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art07_hijas_del_gobernador": {
+   "source": "<repo>/exports/staging/s16/art07_hijas_del_gobernador.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art07_hijas_del_gobernador/art07_hijas_del_gobernador/StaticMeshes/art07_hijas_del_gobernador.art07_hijas_del_gobernador",
+   "bounds_cm": [
+    [
+     -30.549999237060547,
+     0.0,
+     0.0
+    ],
+    [
+     30.549999237060547,
+     3.0,
+     82.0
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art08_hacienda_la_fortuna": {
+   "source": "<repo>/exports/staging/s16/art08_hacienda_la_fortuna.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art08_hacienda_la_fortuna/art08_hacienda_la_fortuna/StaticMeshes/art08_hacienda_la_fortuna.art08_hacienda_la_fortuna",
+   "bounds_cm": [
+    [
+     -43.0,
+     0.0,
+     0.0
+    ],
+    [
+     43.0,
+     3.0,
+     57.79999923706055
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  },
+  "art09_ceiba_de_ponce": {
+   "source": "<repo>/exports/staging/s16/art09_ceiba_de_ponce.glb",
+   "files_checked": 1,
+   "imported_now": true,
+   "mesh": "/Game/House/Staging/art09_ceiba_de_ponce/art09_ceiba_de_ponce/StaticMeshes/art09_ceiba_de_ponce.art09_ceiba_de_ponce",
+   "bounds_cm": [
+    [
+     -39.0,
+     0.0,
+     0.0
+    ],
+    [
+     39.0,
+     3.0,
+     60.000003814697266
+    ]
+   ],
+   "bounds_drift_cm": 0.0
+  }
+ },
+ "pieces": [
+  {
+   "label": "Staging | Rug",
+   "model": "rug",
+   "location_cm": [
+    185.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_jute": "MI_Staging_Jute"
+   }
+  },
+  {
+   "label": "Staging | Sofa",
+   "model": "sofa",
+   "location_cm": [
+    62.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Coffee table",
+   "model": "coffee_table_round_01",
+   "location_cm": [
+    200.0,
+    -885.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Succulent",
+   "model": "potted_plant_04",
+   "location_cm": [
+    220.0,
+    -872.0,
+    49.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Side table",
+   "model": "side_table_01",
+   "location_cm": [
+    45.0,
+    -1020.5,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Armchair",
+   "model": "modern_arm_chair_01",
+   "location_cm": [
+    240.0,
+    -1055.0,
+    0.76
+   ],
+   "yaw": 13.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Leafy plant",
+   "model": "potted_plant_02",
+   "location_cm": [
+    58.0,
+    -1095.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Dining table",
+   "model": "dining_table",
+   "location_cm": [
+    178.0,
+    -1315.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 1",
+   "model": "dining_chair",
+   "location_cm": [
+    105.0,
+    -1275.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 2",
+   "model": "dining_chair",
+   "location_cm": [
+    105.0,
+    -1355.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 3",
+   "model": "dining_chair",
+   "location_cm": [
+    251.0,
+    -1275.0,
+    0.76
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Dining chair 4",
+   "model": "dining_chair",
+   "location_cm": [
+    251.0,
+    -1355.0,
+    0.76
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak"
+   }
+  },
+  {
+   "label": "Staging | Vase",
+   "model": "ceramic_vase_01",
+   "location_cm": [
+    178.0,
+    -1315.0,
+    75.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Tall plant",
+   "model": "potted_plant_01",
+   "location_cm": [
+    55.0,
+    -1462.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Counter stool 1",
+   "model": "counter_stool",
+   "location_cm": [
+    480.0,
+    -1143.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Counter stool 2",
+   "model": "counter_stool",
+   "location_cm": [
+    542.0,
+    -1143.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Wooden bowl",
+   "model": "wooden_bowl_01",
+   "location_cm": [
+    568.0,
+    -1117.0,
+    91.44
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Cutting board",
+   "model": "wooden_cutting_board",
+   "location_cm": [
+    662.0,
+    -908.0,
+    91.44
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Family rug",
+   "model": "rug",
+   "location_cm": [
+    565.0,
+    -1345.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_jute": "MI_Staging_Jute"
+   }
+  },
+  {
+   "label": "Staging | Family sofa",
+   "model": "sofa",
+   "location_cm": [
+    440.0,
+    -1350.0,
+    0.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Family coffee table",
+   "model": "modern_coffee_table_01",
+   "location_cm": [
+    555.0,
+    -1340.0,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Family succulent",
+   "model": "potted_plant_04",
+   "location_cm": [
+    555.0,
+    -1372.0,
+    39.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | TV console",
+   "model": "modern_wooden_cabinet",
+   "location_cm": [
+    722.5,
+    -1330.0,
+    0.76
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | TV",
+   "model": "tv",
+   "location_cm": [
+    723.5,
+    -1330.0,
+    68.76
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_screen": "MI_Staging_Screen"
+   }
+  },
+  {
+   "label": "Staging | Console vase",
+   "model": "ceramic_vase_04",
+   "location_cm": [
+    723.5,
+    -1427.0,
+    68.76
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Bar shelf",
+   "model": "drawer_cabinet",
+   "location_cm": [
+    600.0,
+    -1471.2,
+    0.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Bar cutting board",
+   "model": "wooden_cutting_board",
+   "location_cm": [
+    600.0,
+    -1470.0,
+    113.76
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Bar bowl",
+   "model": "wooden_bowl_01",
+   "location_cm": [
+    622.0,
+    -1471.0,
+    145.86
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Wine bottles",
+   "model": "wine_bottles_01",
+   "location_cm": [
+    569.8,
+    -1470.0,
+    176.26
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Master bed",
+   "model": "bed_king",
+   "location_cm": [
+    640.64,
+    -240.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_cotton": "MI_Staging_Cotton",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Master nightstand 1",
+   "model": "nightstand_wide",
+   "location_cm": [
+    729.64,
+    -113.5,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Master lamp 1",
+   "model": "table_lamp",
+   "location_cm": [
+    729.64,
+    -113.5,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Master nightstand 2",
+   "model": "nightstand_wide",
+   "location_cm": [
+    729.64,
+    -366.5,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Master lamp 2",
+   "model": "table_lamp",
+   "location_cm": [
+    729.64,
+    -366.5,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Master rug",
+   "model": "rug_bedroom",
+   "location_cm": [
+    595.0,
+    -240.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_jute": "MI_Staging_Jute"
+   }
+  },
+  {
+   "label": "Staging | Master dresser",
+   "model": "dresser_low",
+   "location_cm": [
+    342.16,
+    -262.0,
+    259.84
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Master TV",
+   "model": "tv_55",
+   "location_cm": [
+    342.16,
+    -262.0,
+    334.84
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_screen": "MI_Staging_Screen"
+   }
+  },
+  {
+   "label": "Staging | Master armchair",
+   "model": "modern_arm_chair_01",
+   "location_cm": [
+    413.28,
+    -143.8,
+    259.84
+   ],
+   "yaw": -120.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Bedroom 1 bed",
+   "model": "bed_queen",
+   "location_cm": [
+    553.7,
+    -1456.08,
+    259.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_cotton": "MI_Staging_Cotton",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 nightstand 1",
+   "model": "nightstand",
+   "location_cm": [
+    449.7,
+    -1545.08,
+    259.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 lamp 1",
+   "model": "table_lamp",
+   "location_cm": [
+    449.7,
+    -1545.08,
+    314.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 nightstand 2",
+   "model": "nightstand",
+   "location_cm": [
+    657.7,
+    -1545.08,
+    259.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 lamp 2",
+   "model": "table_lamp",
+   "location_cm": [
+    657.7,
+    -1545.08,
+    314.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 dresser",
+   "model": "dresser",
+   "location_cm": [
+    727.14,
+    -1420.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 1 vase",
+   "model": "ceramic_vase_04",
+   "location_cm": [
+    727.84,
+    -1455.0,
+    339.84
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Bedroom 2 bed",
+   "model": "bed_queen",
+   "location_cm": [
+    229.16,
+    -1420.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_cotton": "MI_Staging_Cotton",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 nightstand 1",
+   "model": "nightstand",
+   "location_cm": [
+    318.16,
+    -1316.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 lamp 1",
+   "model": "table_lamp",
+   "location_cm": [
+    318.16,
+    -1316.0,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 nightstand 2",
+   "model": "nightstand",
+   "location_cm": [
+    318.16,
+    -1524.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 lamp 2",
+   "model": "table_lamp",
+   "location_cm": [
+    318.16,
+    -1524.0,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 desk",
+   "model": "desk",
+   "location_cm": [
+    62.44,
+    -1228.72,
+    259.84
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 desk chair",
+   "model": "desk_chair",
+   "location_cm": [
+    64.24,
+    -1288.2,
+    259.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_fabric": "MI_Staging_Linen",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 2 desk lamp",
+   "model": "desk_lamp",
+   "location_cm": [
+    34.24,
+    -1222.22,
+    334.84
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 bed",
+   "model": "bed_queen",
+   "location_cm": [
+    229.16,
+    -799.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_cotton": "MI_Staging_Cotton",
+    "Staging_fabric": "MI_Staging_Linen"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 nightstand 1",
+   "model": "nightstand",
+   "location_cm": [
+    318.16,
+    -695.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 lamp 1",
+   "model": "table_lamp",
+   "location_cm": [
+    318.16,
+    -695.0,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 nightstand 2",
+   "model": "nightstand",
+   "location_cm": [
+    318.16,
+    -903.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 lamp 2",
+   "model": "table_lamp",
+   "location_cm": [
+    318.16,
+    -903.0,
+    314.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 dresser",
+   "model": "dresser",
+   "location_cm": [
+    95.0,
+    -981.14,
+    259.84
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_metal": "MI_Metal_ApplianceDark"
+   }
+  },
+  {
+   "label": "Staging | Bedroom 3 vase",
+   "model": "ceramic_vase_01",
+   "location_cm": [
+    55.0,
+    -981.84,
+    339.84
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "label": "Staging | Master shower mat",
+   "model": "bath_mat_shower",
+   "location_cm": [
+    262.0,
+    -148.0,
+    259.84
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Master vanity mat",
+   "model": "bath_mat_vanity",
+   "location_cm": [
+    236.0,
+    -338.0,
+    259.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Master towels (vanity)",
+   "model": "towel_stack",
+   "location_cm": [
+    170.0,
+    -381.0,
+    335.28
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Master towel hooks",
+   "model": "towel_hooks",
+   "location_cm": [
+    304.8,
+    -175.0,
+    359.84
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Shared shower mat",
+   "model": "bath_mat_small",
+   "location_cm": [
+    638.0,
+    -922.0,
+    259.84
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Shared towels (vanity)",
+   "model": "towel_stack",
+   "location_cm": [
+    550.0,
+    -1005.0,
+    335.28
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Shared towel hooks",
+   "model": "towel_hooks",
+   "location_cm": [
+    620.0,
+    -876.2,
+    359.84
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Laundry basket",
+   "model": "laundry_basket",
+   "location_cm": [
+    530.0,
+    -1054.0,
+    413.48
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_jute": "MI_Staging_Jute",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Half bath hand towel",
+   "model": "hand_towel_ring",
+   "location_cm": [
+    203.0,
+    -720.0,
+    85.76
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_cotton": "MI_Staging_Cotton"
+   }
+  },
+  {
+   "label": "Staging | Art 1",
+   "model": "art01_hacienda_esmeralda",
+   "location_cm": [
+    271.7,
+    -772.16,
+    111.4
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_1": "MI_Staging_Art01"
+   }
+  },
+  {
+   "label": "Staging | Art 2",
+   "model": "art02_dama_a_caballo",
+   "location_cm": [
+    340.36,
+    -1461.0,
+    120.3
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_2": "MI_Staging_Art02"
+   }
+  },
+  {
+   "label": "Staging | Art 3",
+   "model": "art03_escuela_maestro_cordero",
+   "location_cm": [
+    487.0,
+    -1498.6,
+    122.8
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_3": "MI_Staging_Art03"
+   }
+  },
+  {
+   "label": "Staging | Art 4",
+   "model": "art04_l_etudiant",
+   "location_cm": [
+    355.6,
+    -800.0,
+    369.8
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_4": "MI_Staging_Art04"
+   }
+  },
+  {
+   "label": "Staging | Art 5",
+   "model": "art05_hacienda_aurora",
+   "location_cm": [
+    751.84,
+    -240.0,
+    379.8
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_5": "MI_Staging_Art05"
+   }
+  },
+  {
+   "label": "Staging | Art 6",
+   "model": "art06_monte_de_los_cabros",
+   "location_cm": [
+    625.0,
+    -76.2,
+    375.4
+   ],
+   "yaw": 180.0,
+   "materials": {
+    "Staging_oak": "MI_Wood_PaleOak",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_6": "MI_Staging_Art06"
+   }
+  },
+  {
+   "label": "Staging | Art 7",
+   "model": "art07_hijas_del_gobernador",
+   "location_cm": [
+    355.6,
+    -1488.0,
+    368.8
+   ],
+   "yaw": -90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_7": "MI_Staging_Art07"
+   }
+  },
+  {
+   "label": "Staging | Art 8",
+   "model": "art08_hacienda_la_fortuna",
+   "location_cm": [
+    340.36,
+    -1420.0,
+    379.8
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_8": "MI_Staging_Art08"
+   }
+  },
+  {
+   "label": "Staging | Art 9",
+   "model": "art09_ceiba_de_ponce",
+   "location_cm": [
+    340.36,
+    -799.0,
+    379.8
+   ],
+   "yaw": 90.0,
+   "materials": {
+    "Staging_metal": "MI_Metal_ApplianceDark",
+    "Staging_mat_board": "MI_Staging_MatBoard",
+    "Staging_art_9": "MI_Staging_Art09"
+   }
+  }
+ ],
+ "placed": 78,
+ "material_packages_saved": [
+  "/Game/House/Materials/Instances/MI_Staging_Art01",
+  "/Game/House/Materials/Instances/MI_Staging_Art02",
+  "/Game/House/Materials/Instances/MI_Staging_Art03",
+  "/Game/House/Materials/Instances/MI_Staging_Art04",
+  "/Game/House/Materials/Instances/MI_Staging_Art05",
+  "/Game/House/Materials/Instances/MI_Staging_Art06",
+  "/Game/House/Materials/Instances/MI_Staging_Art07",
+  "/Game/House/Materials/Instances/MI_Staging_Art08",
+  "/Game/House/Materials/Instances/MI_Staging_Art09",
+  "/Game/House/Materials/Instances/MI_Staging_Cotton",
+  "/Game/House/Materials/Instances/MI_Staging_MatBoard"
+ ],
+ "retired": {},
+ "status": "passed"
+}

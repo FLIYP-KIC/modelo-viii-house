@@ -13,6 +13,8 @@ in CI. Model metres: +x left to right on A-1, +y front (carport) to rear, +z up.
   each run are scaled from the elevations (3/8" = 1'-0"); see the S11 session record.
 - D026 backsplash (A-5 elevation 1): a 4" stone band on the worktop, then 1'-8" of linear tile up to the wall cabinets.
 - D027 (F-30): the sink base's body is cut away under the two sink bowls, which went down through its top.
+- S16 (D051): the tall cabinet's middle panel, where A-5 elevation 2 draws the microwave and convection oven (N.I.C.),
+  is left open; appliance_detail.py's oven and microwave fill it.
 """
 from dataclasses import dataclass
 import math
@@ -55,12 +57,14 @@ class Front:
 @dataclass(frozen=True)
 class Cabinet:
     """`facing` is the side the fronts face ("+y", "-y", "+x", "-x"). `run` is the fronted stretch along the cabinet; the
-    rest is blind (behind a cabinet across the corner) and is filled flush. None: the whole cabinet is fronted."""
+    rest is blind (behind a cabinet across the corner) and is filled flush. None: the whole cabinet is fronted.
+    `openings` are (run, z) stretches of the front left open for built-in appliances: no front, the body behind."""
     name: str
     facing: str
     run: tuple | None
     kick: bool
     fronts: tuple
+    openings: tuple = ()
 
 
 def drawers(run, cuts):
@@ -82,13 +86,13 @@ CABINETS = (
     )),
     # Elevation 2: the right base's door has a pull along its top.
     Cabinet("Kitchen right base", "-x", None, True, (Front((9.422, 9.906), (K, B), ("pull", "top")),)),
-    # Elevation 2, tall cabinet: a drawer, the microwave and convection oven (N.I.C.: one plain panel until S16), two doors.
+    # Elevation 2, tall cabinet: a drawer, the convection oven with the microwave above it (N.I.C.: a plain panel until
+    # S16; now an opening that appliance_detail.py's staging models fill, D051), two doors.
     Cabinet("Kitchen tall cabinet | appliance housing", "-x", None, True, (
         Front((9.906, 10.668), (K, 0.442), ("pull", "top")),
-        Front((9.906, 10.668), (0.442, 1.626)),
         Front((9.906, 10.287), (1.626, WALL_TOP), ("pull", "bottom")),
         Front((10.287, 10.668), (1.626, WALL_TOP), ("pull", "bottom")),
-    )),
+    ), openings=(((9.906, 10.668), (0.442, 1.626)),)),
     Cabinet("Kitchen wall cabinet | over refrigerator", "-x", None, False, (
         Front((10.668, 11.633), (1.829, WALL_TOP), ("pull", "bottom")),)),
     Cabinet("Kitchen wall cabinets | right wall", "-x", None, False, (
@@ -131,13 +135,14 @@ def box(normal_axis, n, u, z):
 
 
 def check_fronts(spec, run, low_z, high_z):
-    """Fronts lie inside the fronted run and the cabinet's height, and no two overlap."""
-    for front in spec.fronts:
+    """Fronts and openings lie inside the fronted run and the cabinet's height, and no two overlap."""
+    fronts = spec.fronts + tuple(Front(*opening) for opening in spec.openings)
+    for front in fronts:
         inside = run[0] - SNAP <= front.run[0] < front.run[1] <= run[1] + SNAP and low_z - SNAP <= front.z[0] < front.z[1] <= high_z + SNAP
         if not inside:
             raise ValueError(f"{spec.name}: front {front.run} x {front.z} is outside {run} x {(low_z, high_z)}")
-    for i, a in enumerate(spec.fronts):
-        for b in spec.fronts[i + 1:]:
+    for i, a in enumerate(fronts):
+        for b in fronts[i + 1:]:
             if min(a.run[1], b.run[1]) - max(a.run[0], b.run[0]) > TOL and min(a.z[1], b.z[1]) - max(a.z[0], b.z[0]) > TOL:
                 raise ValueError(f"{spec.name}: fronts {a.run} x {a.z} and {b.run} x {b.z} overlap")
 

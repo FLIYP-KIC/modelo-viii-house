@@ -37,8 +37,14 @@ jobs:
         run: python3 scripts/test_interior_detail.py -v
       - name: Test the S13 exterior geometry
         run: python3 scripts/test_exterior_detail.py -v
+      - name: Test the S16 appliance geometry
+        run: python3 scripts/test_appliance_detail.py -v
+      - name: Test the Unreal mesh rules' name lists, read without Unreal
+        run: python3 scripts/test_mesh_rules_data.py -v
       - name: Test the S11 staging pieces and layout
         run: python3 scripts/test_staging.py -v
+      - name: Test the S16 furnishing (brief, clearances, wall art, textures record)
+        run: python3 scripts/test_staging_s16.py -v
       - name: Test the S11 lighting data and sun maths
         run: python3 scripts/test_lighting.py -v
       - name: Test the S11 render shots, camera clearance and frame checks

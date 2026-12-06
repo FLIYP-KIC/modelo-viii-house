@@ -3032,11 +3032,11 @@
      "max"
     ],
     "to": [
-     "Fridge",
+     "Kitchen wall cabinet | over refrigerator",
      "min"
     ]
    },
-   "note": "Refrigerator is N.I.C., shown as staging at the drawn position (D017)"
+   "note": "Refrigerator is N.I.C., shown as staging at the drawn position (D017). Measured to the cabinet over the space since S16 step 3: the 0.91 m refrigerator stands centred in the 3'-2\" space, 28 mm in from its start (D051)"
   },
   {
    "id": "K-12",
@@ -3048,9 +3048,9 @@
    "measure": {
     "type": "extent",
     "axis": "y",
-    "object": "Fridge"
+    "object": "Kitchen wall cabinet | over refrigerator"
    },
-   "note": "N.I.C. staging (D017); the space, not the appliance, is the drawing's"
+   "note": "N.I.C. staging (D017); the space, not the appliance, is the drawing's. Measured on the cabinet over the space since S16 step 3, when a 0.91 m refrigerator replaced the space-wide placeholder (D051)"
   },
   {
    "id": "K-13",

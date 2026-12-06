@@ -514,6 +514,7 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   4. **Step 4's list** ("Approve the list", no summer-afternoon look) and **the site** ("Approve the site", 2026-12-01) on the 24 stills in `day`, `golden-hour` and `twilight` and the checklist (passed with notes).
 - **Why:** plan S15's gate and D047's list. Everything on the site stays `proposed` and "from public maps, not surveyed": the lots' width, the street, the neighbours (copies of this house), the existing houses' outlines, the poles, lights and hydrant, the plants. Speed with the site: as before by day, 13–18 % slower outside at twilight.
 - **Correction (2026-12-02):** answer 2 was given on a wrong figure (the street lights were said not to brighten the road; they do, 56 against about 20 of 255 under the near one), and the dashed wires (LOOK-004) and dark foliage (LOOK-005) were found only after answer 4 ([step 4](sessions/2026-12-01-claude-s15-step4.md)). The owner is told and asked.
+- **Answer 2 asked again (2026-12-03, at S16's start; [session](sessions/2026-12-03-claude-s16-survey.md)):** shown the crop of the road under the near light at twilight and told the right figure (a soft patch about two and a half times as bright as the road around it), the owner was asked to keep the street lights or change them (dimmer, brighter or off). Answer: **"Keep as built"**. The three 5,000 lm cobra heads stay as they are, lit only in `twilight`; `lighting.json` `site_fixtures` is unchanged and nothing changes in Unreal.
 
 ## D049 — the S15 look fixes approved: wires a pixel wide, cut-out leaves (owner: "Approve the fixes", 2026-12-03)
 
@@ -521,3 +522,84 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Answer:** "Approve the fixes".
 - **What it fixes:** the wires are a model of their own (`site_wires`, no Nanite, no shadow, no part in the bounced light) drawn by `M_Site_Wire`, which widens a wire with distance to about 1.2 pixels (at most 6 cm more radius); the five plants' leaves are cut out by the transparency maps and let light through (`M_Plant_Foliage`, five `MI_Plant_*`, set per mesh slot from plants.json `materials`); `site_street` is retired. The periwinkle keeps Poly Haven's own yellowed leaves. The new materials stay `proposed`, like the rest of the site.
 - **Why:** the 24 stills, at full size, showed continuous wires from the street and the air and lighter, see-through foliage; speed unchanged (26.6–35.6 fps by day, 13.4–23.9 at twilight) and memory unchanged (9.0 GB after a restart). The 24 final stills are retaken and the project is backed up (milestone `ModelVIII-20261203T222742Z.zip`).
+
+## D050 — the S16 step list: furnishing the upper floor, the appliances, the stills (owner: "Approve the list", 2026-12-03)
+
+- **Trigger:** S16 step 1, the read-only survey ([session](sessions/2026-12-03-claude-s16-survey.md)); asked "Do you approve the S16 step list, with its defaults?"
+- **Answer:** "Approve the list", with every default.
+- **What it means:**
+  - **Ground floor:** the S11 staging (D028, D032) stays as approved.
+  - **Upper floor:** the master bedroom with a king bed (76 × 80 in); bedrooms 1–3 as bedrooms with queen beds (60 × 80 in), bedroom 2 with a desk corner; nightstands with lamps, dressers, a lounge chair in the master; towels and bath mats in the three bathrooms. No curtains. Bedside lamps are objects only, not lit (speed, PERF-001).
+  - **Appliances (F-08, PR-09):** better generic models in the Blender master at the drawn places (a 36" French-door refrigerator, the island cooktop, a 30" wall oven with a 30" built-in microwave in the tall cabinet, opened for them, a front-load washer and dryer), in brushed stainless, labelled `staging` (D017). Group 09 follows the update runbook, starting with the no-change test from the S16 worktree.
+  - **Sources:** most pieces built by script (D028's route); a few Poly Haven CC0 accents, each shown and asked for (name, source, size) before download. Fab is not used.
+  - **Order:** step 2, the staging brief with each room drawn to scale (the owner approves it); step 3, the appliances; step 4, the furniture; step 5, placement in Unreal room by room; step 6, the stills, checklist, memory and frame rates, the backup and the staging approval (the plan's gate). Re-rendering the S11 wide still stays optional.
+- **Why:** plan S16 and D025 ("furnishing the whole house stays in S16"); D017 asks for the N.I.C. appliances as generic `staging` models; the free library has no modern bed or appliance, and built pieces are light on the Mac's 16 GB. Everything placed is virtual staging, labelled `staging`, not part of the drawings.
+
+## D051 — the S16 staging brief approved, with wall art added: Puerto Rican paintings (owner, 2026-12-04)
+
+- **Trigger:** S16 step 2, the staging brief with seven plans to scale ([session](sessions/2026-12-03-claude-s16-step2.md)); asked "Do you approve the staging brief?"
+- **Answer:** "I approve this brief and want to add wall art pieces". Asked which rooms and what kind of art: **"Bedrooms, ground floor, hall"** and **"Puerto Rican paintings"**.
+- **What it means:**
+  - **The brief stands as written**, with its positions (`evidence/v3/s16-step2/layout-proposal.json`) and its four defaults: no kitchen hood (E-1's box E1-023 only), the outlet rule (one free receptacle in every room; beds and dressers stand in front of the rest), bedroom 1's bed under the rear window pair, a TV only in the master.
+  - **Wall art is added:**
+    - The bedrooms: one piece in each, above the bed, and two in the master. Bedroom 1's piece hangs on its entry (left) wall, because its bed is under the windows.
+    - The living, dining and family rooms: one piece each. The approved ground-floor staging (D028, D032) changes only by the art, and those rooms are re-shot in step 6.
+    - The upstairs hall: one piece.
+  - **The art:** public-domain paintings by Francisco Oller (1833–1917) and José Campeche (1751–1809).
+    - The images come from museum open-access collections or Wikimedia Commons, and each download is asked for first (name, source, size).
+    - Frames are thin black metal or pale oak with a white mat, in the approved style. Every piece is labelled `staging`.
+  - **Next:** the selected paintings and their places (wall, size, height) are drawn and shown to the owner for approval, as an addition to step 2. Then step 3, the appliances.
+- **Why:** the owner's request. The two painters are Puerto Rico's classic masters, and their work fits a house the owner has set in a real Santa Isabel neighbourhood among Puerto Rico's plants (S15, D045–D046). Their paintings are long out of copyright, so no licence question arises.
+- **Correction in step 3 (2026-12-05, [session](sessions/2026-12-05-claude-s16-step3.md)):** the brief's heights for the wall oven (0.66–1.40 m) and the microwave (1.45–1.93 m) did not match A-5 elevation 2, which draws them in the tall cabinet's panel between its bottom drawer (to 0.44 m) and its upper doors (from 1.63 m). The model follows the drawing: the oven 0.44–1.16 m, the microwave 1.16–1.62 m. The brief's microwave would have run 0.30 m into the upper doors. Reported to the owner; no other position in the brief changed.
+
+## D052 — the nine paintings and their places approved, and downloaded (owner: "Approve and download", 2026-12-05)
+
+- **Trigger:** the wall art's proposal: nine public-domain paintings by Oller and Campeche from Wikimedia Commons, each placed and checked ([session](sessions/2026-12-04-claude-s16-art.md), `evidence/v3/s16-art/art-proposal.json`); asked "Approve these nine paintings and their places, and download them?" with the files, their source (`upload.wikimedia.org`) and their sizes (10.9 MB in all).
+- **Answer:** "Approve and download".
+- **What it means:**
+  - **The paintings, frames and places stand as proposed.** Step 4 copies them into `staging.json`; every piece is labelled `staging`.
+  - **The nine files are downloaded** into `~/Tools/quarantine/2026-12-04-s16-wall-art/`, outside the repository. Each file's size and SHA-1 match the Commons record ([record](../evidence/v3/s16-art/art-downloads.json)). They are read only with `python3 -I`.
+  - **A museum visitor's photo is cropped to the painting where needed**, and the crop is recorded (*L'Étudiant*: slivers of its frame at the lower corners).
+- **Found on download:** *Hacienda Esmeralda at Santa Isabel* (1) and *Monte de los Cabros* (6) are Oller's oil paintings on round ceramic plates. Their photos show the glaze's shine and a dark ring from the raised rim. A rectangle cannot be cropped from them without losing much of the picture. How to frame them, or whether to replace them, goes back to the owner ([session](sessions/2026-12-05-claude-s16-art-download.md)).
+- **Why:** the owner's approval. The download was asked for first, as D051 and AGENTS.md require.
+
+## D053 — the two round painted plates are kept round, in round windows in the white mat (owner: "Keep them round", 2026-12-05)
+
+- **Trigger:** on download, paintings 1 (*Hacienda Esmeralda at Santa Isabel*, living room) and 6 (*Monte de los Cabros*, master bedroom) turned out to be Oller's oil paintings on round ceramic plates (D052, [session](sessions/2026-12-05-claude-s16-art-download.md)). Asked "How should the two round plate paintings be shown?", with "Keep them round" or "Replace both".
+- **Answer:** "Keep them round".
+- **What it means:**
+  - Both paintings stay, in D052's places and square pale-oak frames. The white mat has a round window instead of a rectangular one, as the museum mounts them ([plates](../evidence/v3/s16-art/s16-art-plates.png)).
+  - Step 4 fits an ellipse to each plate, because the photos are slightly oblique. The window sits just inside the rim and keeps *Monte de los Cabros*'s signature whole.
+  - The glaze's shine and the rim's dark ring stay. They are in the photos, and removing them would mean repainting the pictures.
+  - Nothing is replaced or downloaded.
+- **Why:** the owner's choice. The living room keeps the one painting of Santa Isabel itself.
+
+## D054 — the appliances approved in Unreal, after three look fixes (owner: "Yes, fix them", then "Approve", 2026-12-05)
+
+- **Trigger:** S16 step 3's first Unreal pictures of the appliances ([first pass](../evidence/unreal/2026-12-05-s16-step3/s16-step3-first-pass.jpg), [session](sessions/2026-12-05-claude-s16-step3.md)) showed three faults: the cooktop's four cooking rings did not draw, the black glass read as grey paint, and the refrigerator's steel was grainy with green patches. Asked whether to fix them: **"Yes, fix them"**. After the fixes ([final pictures](../evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg)), asked "Approve the appliances as they look now?": **"Approve"**.
+- **What it means:**
+  - **Two finishes, for the appliances only** (room variants by `object_overrides`, LOOKDEV.md), both now `approved`:
+    - `MI_Metal_ApplianceDark_BlackGlass` (near-black, roughness 0.05): the oven's and microwave's doors and controls, the cooktop, the washer's and dryer's windows and control strips.
+    - `MI_Metal_CabinetHardware_Appliance` (satin stainless, roughness 0.5): the refrigerator, and the oven's and microwave's frames and handles. Lumen traces reflections only below roughness 0.4 by default, and at 0.3 the refrigerator's large flat doors showed its grain.
+    - The kitchen's cabinet handles keep `MI_Metal_CabinetHardware`. The meter socket, condensers, solar heater and the refrigerator's toe grille keep `MI_Metal_ApplianceDark`, which stays `proposed` until those are seen.
+  - **The cooktop's glass and its four rings are drawn without Nanite** (`apply_mesh_rules.py`, `NO_NANITE`). The rings stand 0.5 mm above the glass. With the glass drawn by Nanite they did not show, with or without Nanite on the rings, and they did with Nanite off everywhere ([diagnosis](../evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg)). This is probably Nanite rounding positions, by up to millimetres on these metre-scale meshes, as S12's shower floors and S13's slab slit found.
+  - **Accepted as they are:** the black glass reflects the room and the garden strongly, as real black glass does; a trace of grain remains low on the refrigerator's side in the close-up.
+- **Why:** the owner's approval on the pictures. Each fix touches only the appliances, so no approved room look changes (D034, D039, D041).
+
+## D055 — the upper floor's furniture and the wall art approved as previewed (owner: "Approve", 2026-12-05)
+
+- **Trigger:** S16 step 4 built the furniture and the nine framed paintings by script and placed them from the approved brief (D051–D053); three preview sheets of every furnished room were shown ([bedrooms](../evidence/v3/s16-step4/s16-step4-bedrooms.jpg), [baths and laundry](../evidence/v3/s16-step4/s16-step4-baths-laundry.jpg), [paintings](../evidence/v3/s16-step4/s16-step4-paintings.jpg); [session](sessions/2026-12-05-claude-s16-step4.md)). Asked "Do you approve the furniture and paintings as shown in the previews?": **"Approve"**.
+- **What it means:** the 28 built pieces (`exports/staging/s16/`) and the 49 positions in `unreal/staging/staging.json` are approved as they stand, including the one change from the brief: pieces against a wall stand about 2.2 cm out, clear of the tile base. The paintings' textures (`evidence/v3/s16-art/art-textures.json`) are approved with them. The previews are flat Blender colours, so the materials (`MI_Staging_Cotton`, `MI_Staging_MatBoard`, `MI_Staging_Art01`…`09`, all `staging`) are judged on step 5's Unreal pictures.
+- **Why:** the owner's approval on the previews. Next is step 5: the pieces into Unreal.
+
+## D056 — the upper floor's furniture and the wall art approved in Unreal (owner: "Approve", 2026-12-06)
+
+- **Trigger:** S16 step 5 put step 4's 28 built pieces and 49 positions (D055) into Unreal and took 22 pictures, Lit and World Normal: the eight bedroom views, the nine paintings, the baths and the laundry ([bedrooms](../evidence/unreal/2026-12-06-s16-step5/s16-step5-bedrooms.jpg), [paintings](../evidence/unreal/2026-12-06-s16-step5/s16-step5-paintings.jpg), [baths and laundry](../evidence/unreal/2026-12-06-s16-step5/s16-step5-baths.jpg); [session](sessions/2026-12-06-claude-s16-step5.md)). The laundry picture was retaken 30 cm higher, because the first camera stood level with the basket's rim and hid the towels ([first pass and retake](../evidence/unreal/2026-12-06-s16-step5/s16-step5-laundry-retake.jpg)). Asked "Do you approve step 5's pictures in Unreal?": **"Approve"**.
+- **What it means:** the pieces stand in `L_House_Staging` as `staging.json` places them (78 pieces: S11's 29 and S16's 49), and their materials are approved as they look in Unreal: `MI_Staging_Cotton`, `MI_Staging_MatBoard` and `MI_Staging_Art01`…`09` (the nine textures in `/Game/House/Textures/Art`). They keep the `staging` label (D017), as S11's staging instances did: furnishing, not the house's design. The dark ring across the two round plates (paintings 1 and 6) is the plate's raised rim in the museum photos (D053), not a fault. No piece needed Nanite off: each mat's window shows its painting, 1 mm behind it.
+- **Why:** the owner's approval on the pictures. Nothing in the house changed (house check 19/19). Next is step 6.
+
+## D057 — the staging approved: S16's gate (owner: "Approve", 2026-12-06)
+
+- **Trigger:** S16 step 6 took the final stills of the 14 furnished views (the master bedroom twice) in `day` and `day-lights-on` and looked at all 28 full size against the visual review checklist; measured memory and frame rates in both lightings ([daylight, ground floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg); [session](sessions/2026-12-06-claude-s16-step6.md)). Asked whether twilight stills were needed, the owner was told they were left out of the approved list because the bedside lamps are not lit (D050), and chose "Approve" over "Twilight first".
+- **What it means:** the staging is approved: S11's pieces (D025, D028, D032) and S16's (D050–D056), 78 in all, in `L_House_Staging`, labelled `staging` (D017): furnishing for the pictures and the tour, not the house's design. The checklist passes with notes: the bath vanities' handle tint (LOOK-006, a house finish), a noisy patch on the shared bath's shower head, small glints on the master bedroom's window frames with the lights on, and the faint band (LOOK-003, now known to be fixed to the frame). Memory 8.9 GB after loading, 11 GB after the stills and speed tests (D047's limit 15 GB). Speed in daylight 25.3, 27.2, 26.8, 33.2 fps (4–7 % below S15's); with the lights on 22.8, 24.5, 13.6, 17.5 fps (S15's twilight within 3 %; PERF-001 stays open).
+- **Why:** the plan's S16 gate is the owner's approval of the staging. Nothing in the house changed in step 6 (house check 19/19 from step 5 stands). S16 is done once the milestone backup is taken; the PR stays a draft until the owner asks to merge it. The owner asked the same day ("Yes, merge it"), and PR #26 was merged into `main` with a merge commit.

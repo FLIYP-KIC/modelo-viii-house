@@ -19,6 +19,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from mesh_rules_data import no_nanite_meshes  # noqa: E402
 import site_detail as sd  # noqa: E402
 import site_far as sf  # noqa: E402
 import site_neighbours as sn  # noqa: E402
@@ -695,8 +696,7 @@ class StreetTests(unittest.TestCase):
     def test_wires_are_a_model_of_their_own_that_widens_with_distance(self):
         # LOOK-004: M_Site_Wire moves the vertices, so the model is drawn without Nanite, casts no shadow (the wires' real
         # ones are faint) and holds nothing but the wires.
-        rules = (ROOT / "scripts/unreal/apply_mesh_rules.py").read_text(encoding="utf-8")
-        self.assertIn(f'NO_NANITE = {{"{sst.WIRES_MODEL}"}}', rules)
+        self.assertIn(sst.WIRES_MODEL, no_nanite_meshes())
         piece = next(p for p in SITE["pieces"] if p["model"] == sst.WIRES_MODEL)
         self.assertIs(piece["component"]["cast_shadow"], False)
         lookdev = json.loads((ROOT / "unreal/lookdev/materials.json").read_text(encoding="utf-8"))

@@ -1,0 +1,679 @@
+{
+ "what": "S16 step 2: the proposed staging of the upper floor, the baths and the laundry, and the appliances (plan positions in house metres; z is set in step 4 from the floor and the 'on' piece)",
+ "conventions": "house metres (Blender), +X left to right on A-1, +Y front to rear; a piece's footprint is w across its front by d front to back; facing_deg is where its front looks, counter-clockwise from +X (staging.json's convention)",
+ "status": "proposed: awaiting the owner's approval of the S16 brief (D050 step 2)",
+ "rooms": {
+  "Master bedroom (12)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Master bed",
+     "kind": "bed",
+     "cx": 6.428,
+     "cy": 2.4,
+     "w": 2.03,
+     "d": 2.18,
+     "h": 1.0,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Master nightstand 1",
+     "kind": "case",
+     "cx": 7.318,
+     "cy": 1.135,
+     "w": 0.5,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Master lamp 1",
+     "kind": "lamp",
+     "cx": 7.318,
+     "cy": 1.135,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Master nightstand 1",
+     "note": ""
+    },
+    {
+     "name": "Master nightstand 2",
+     "kind": "case",
+     "cx": 7.318,
+     "cy": 3.665,
+     "w": 0.5,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Master lamp 2",
+     "kind": "lamp",
+     "cx": 7.318,
+     "cy": 3.665,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Master nightstand 2",
+     "note": ""
+    },
+    {
+     "name": "Master rug",
+     "kind": "rug",
+     "cx": 5.95,
+     "cy": 2.4,
+     "w": 3.0,
+     "d": 2.3,
+     "h": 0.01,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": "under the lower two thirds of the bed"
+    },
+    {
+     "name": "Master dresser",
+     "kind": "case",
+     "cx": 3.4,
+     "cy": 2.62,
+     "w": 1.5,
+     "d": 0.5,
+     "h": 0.75,
+     "facing_deg": 0,
+     "source": "built by script",
+     "on": "floor",
+     "note": "low, the TV on it facing the bed"
+    },
+    {
+     "name": "Master TV",
+     "kind": "tv",
+     "cx": 3.4,
+     "cy": 2.62,
+     "w": 1.23,
+     "d": 0.25,
+     "h": 0.75,
+     "facing_deg": 0,
+     "source": "built by script (the S11 TV at 55 in)",
+     "on": "Master dresser",
+     "note": ""
+    },
+    {
+     "name": "Master armchair",
+     "kind": "chair",
+     "cx": 4.06,
+     "cy": 1.4,
+     "w": 0.82,
+     "d": 0.99,
+     "h": 1.02,
+     "facing_deg": 30,
+     "source": "reused (in Unreal since S11): modern_arm_chair_01",
+     "on": "floor",
+     "note": "by window A, turned towards the bed"
+    }
+   ]
+  },
+  "Bedroom 1 (9)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Bedroom 1 bed",
+     "kind": "bed",
+     "cx": 5.537,
+     "cy": 14.583,
+     "w": 1.63,
+     "d": 2.18,
+     "h": 1.0,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 1 nightstand 1",
+     "kind": "case",
+     "cx": 4.497,
+     "cy": 15.473,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 1 lamp 1",
+     "kind": "lamp",
+     "cx": 4.497,
+     "cy": 15.473,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "Bedroom 1 nightstand 1",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 1 nightstand 2",
+     "kind": "case",
+     "cx": 6.577,
+     "cy": 15.473,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 1 lamp 2",
+     "kind": "lamp",
+     "cx": 6.577,
+     "cy": 15.473,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "Bedroom 1 nightstand 2",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 1 dresser",
+     "kind": "case",
+     "cx": 7.293,
+     "cy": 14.2,
+     "w": 1.2,
+     "d": 0.45,
+     "h": 0.8,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": "on the right wall at the TV/data outlet"
+    },
+    {
+     "name": "Bedroom 1 vase",
+     "kind": "vase",
+     "cx": 7.3,
+     "cy": 14.55,
+     "w": 0.18,
+     "d": 0.18,
+     "h": 0.34,
+     "facing_deg": 180,
+     "source": "reused (in Unreal since S11): ceramic_vase_04",
+     "on": "Bedroom 1 dresser",
+     "note": ""
+    }
+   ]
+  },
+  "Bedroom 2 (10)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Bedroom 2 bed",
+     "kind": "bed",
+     "cx": 2.314,
+     "cy": 14.2,
+     "w": 1.63,
+     "d": 2.18,
+     "h": 1.0,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 nightstand 1",
+     "kind": "case",
+     "cx": 3.204,
+     "cy": 13.16,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 lamp 1",
+     "kind": "lamp",
+     "cx": 3.204,
+     "cy": 13.16,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Bedroom 2 nightstand 1",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 nightstand 2",
+     "kind": "case",
+     "cx": 3.204,
+     "cy": 15.24,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 lamp 2",
+     "kind": "lamp",
+     "cx": 3.204,
+     "cy": 15.24,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Bedroom 2 nightstand 2",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 desk",
+     "kind": "case",
+     "cx": 0.602,
+     "cy": 12.265,
+     "w": 0.9,
+     "d": 0.5,
+     "h": 0.75,
+     "facing_deg": 90,
+     "source": "built by script",
+     "on": "floor",
+     "note": "home-office corner beside window D"
+    },
+    {
+     "name": "Bedroom 2 desk chair",
+     "kind": "chair",
+     "cx": 0.62,
+     "cy": 12.86,
+     "w": 0.5,
+     "d": 0.52,
+     "h": 0.85,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 2 desk lamp",
+     "kind": "lamp",
+     "cx": 0.32,
+     "cy": 12.2,
+     "w": 0.2,
+     "d": 0.2,
+     "h": 0.45,
+     "facing_deg": 90,
+     "source": "built by script",
+     "on": "Bedroom 2 desk",
+     "note": ""
+    }
+   ]
+  },
+  "Bedroom 3 (11)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Bedroom 3 bed",
+     "kind": "bed",
+     "cx": 2.314,
+     "cy": 7.99,
+     "w": 1.63,
+     "d": 2.18,
+     "h": 1.0,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 3 nightstand 1",
+     "kind": "case",
+     "cx": 3.204,
+     "cy": 6.95,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 3 lamp 1",
+     "kind": "lamp",
+     "cx": 3.204,
+     "cy": 6.95,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Bedroom 3 nightstand 1",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 3 nightstand 2",
+     "kind": "case",
+     "cx": 3.204,
+     "cy": 9.03,
+     "w": 0.45,
+     "d": 0.4,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 3 lamp 2",
+     "kind": "lamp",
+     "cx": 3.204,
+     "cy": 9.03,
+     "w": 0.3,
+     "d": 0.3,
+     "h": 0.55,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "Bedroom 3 nightstand 2",
+     "note": ""
+    },
+    {
+     "name": "Bedroom 3 dresser",
+     "kind": "case",
+     "cx": 0.95,
+     "cy": 9.833,
+     "w": 1.2,
+     "d": 0.45,
+     "h": 0.8,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "floor",
+     "note": "on the rear wall at receptacle E1-067"
+    },
+    {
+     "name": "Bedroom 3 vase",
+     "kind": "vase",
+     "cx": 0.55,
+     "cy": 9.84,
+     "w": 0.2,
+     "d": 0.2,
+     "h": 0.4,
+     "facing_deg": -90,
+     "source": "reused (in Unreal since S11): ceramic_vase_01",
+     "on": "Bedroom 3 dresser",
+     "note": ""
+    }
+   ]
+  },
+  "Master bath (16)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Master shower mat",
+     "kind": "mat",
+     "cx": 2.62,
+     "cy": 1.48,
+     "w": 0.75,
+     "d": 0.5,
+     "h": 0.01,
+     "facing_deg": 90,
+     "source": "built by script",
+     "on": "floor",
+     "note": "at the shower's opening"
+    },
+    {
+     "name": "Master vanity mat",
+     "kind": "mat",
+     "cx": 2.36,
+     "cy": 3.38,
+     "w": 0.5,
+     "d": 0.7,
+     "h": 0.01,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "floor",
+     "note": "in front of the vanity, clear of the door"
+    },
+    {
+     "name": "Master towels (vanity)",
+     "kind": "towel",
+     "cx": 1.7,
+     "cy": 3.81,
+     "w": 0.3,
+     "d": 0.25,
+     "h": 0.1,
+     "facing_deg": 0,
+     "source": "built by script",
+     "on": "Primary vanity v2",
+     "note": "a folded stack between the basins"
+    },
+    {
+     "name": "Master towel hooks",
+     "kind": "towel",
+     "cx": 3.0,
+     "cy": 1.75,
+     "w": 0.6,
+     "d": 0.08,
+     "h": 0.7,
+     "facing_deg": 180,
+     "source": "built by script",
+     "on": "wall",
+     "note": "two towels on hooks on the partition beside the shower, hung 1.0-1.7 m"
+    }
+   ]
+  },
+  "Shared bath (15)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Shared shower mat",
+     "kind": "mat",
+     "cx": 6.38,
+     "cy": 9.22,
+     "w": 0.6,
+     "d": 0.5,
+     "h": 0.01,
+     "facing_deg": 0,
+     "source": "built by script",
+     "on": "floor",
+     "note": "at the shower's opening"
+    },
+    {
+     "name": "Shared towels (vanity)",
+     "kind": "towel",
+     "cx": 5.5,
+     "cy": 10.05,
+     "w": 0.3,
+     "d": 0.25,
+     "h": 0.1,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "UF shared vanity v2",
+     "note": ""
+    },
+    {
+     "name": "Shared towel hooks",
+     "kind": "towel",
+     "cx": 6.2,
+     "cy": 8.8,
+     "w": 0.6,
+     "d": 0.08,
+     "h": 0.7,
+     "facing_deg": 90,
+     "source": "built by script",
+     "on": "wall",
+     "note": "two towels on hooks on the stair wall beside the shower"
+    }
+   ]
+  },
+  "Laundry (14)": {
+   "floor": "UF",
+   "floor_z_m": 2.598,
+   "pieces": [
+    {
+     "name": "Laundry basket",
+     "kind": "basket",
+     "cx": 5.3,
+     "cy": 10.54,
+     "w": 0.45,
+     "d": 0.3,
+     "h": 0.25,
+     "facing_deg": -90,
+     "source": "built by script",
+     "on": "Laundry wire shelf",
+     "note": ""
+    }
+   ]
+  },
+  "Half bath (6)": {
+   "floor": "GF",
+   "floor_z_m": 0.00762,
+   "pieces": [
+    {
+     "name": "Half bath hand towel",
+     "kind": "towel",
+     "cx": 2.055,
+     "cy": 7.2,
+     "w": 0.2,
+     "d": 0.05,
+     "h": 0.35,
+     "facing_deg": 0,
+     "source": "built by script",
+     "on": "wall",
+     "note": "on a ring on the left wall beside the WC (the right wall holds a receptacle and the switch); no mat (the door sweeps the floor)"
+    }
+   ]
+  }
+ },
+ "appliances": [
+  {
+   "name": "Refrigerator",
+   "replaces": "Fridge",
+   "x": [
+    6.8,
+    7.485
+   ],
+   "y": [
+    10.695,
+    11.605
+   ],
+   "z": [
+    0.0,
+    1.78
+   ],
+   "spec": "36 in French-door, counter depth, brushed stainless; doors stand 8 cm proud of the cabinets"
+  },
+  {
+   "name": "Wall oven",
+   "replaces": "Kitchen tall cabinet (appliance panel)",
+   "x": [
+    6.86,
+    7.518
+   ],
+   "y": [
+    9.906,
+    10.668
+   ],
+   "z": [
+    0.66,
+    1.4
+   ],
+   "spec": "30 in single wall oven, black glass door, stainless frame"
+  },
+  {
+   "name": "Built-in microwave",
+   "replaces": "Kitchen tall cabinet (appliance panel)",
+   "x": [
+    6.86,
+    7.518
+   ],
+   "y": [
+    9.906,
+    10.668
+   ],
+   "z": [
+    1.45,
+    1.93
+   ],
+   "spec": "30 in built-in microwave with trim kit, above the oven"
+  },
+  {
+   "name": "Cooktop",
+   "replaces": "Kitchen cooktop v2",
+   "x": [
+    4.722,
+    5.484
+   ],
+   "y": [
+    10.466,
+    10.999
+   ],
+   "z": [
+    0.914,
+    0.92
+   ],
+   "spec": "30 in electric glass cooktop, flush (E-1: 50 A range outlet E1-040 at the island)"
+  },
+  {
+   "name": "Washer",
+   "replaces": "Washing machine",
+   "x": [
+    5.89,
+    6.576
+   ],
+   "y": [
+    10.393,
+    11.193
+   ],
+   "z": [
+    2.598,
+    3.588
+   ],
+   "spec": "27 in front-load washer, white with a chrome-ring door"
+  },
+  {
+   "name": "Dryer",
+   "replaces": "Dryer",
+   "x": [
+    6.703,
+    7.389
+   ],
+   "y": [
+    10.393,
+    11.193
+   ],
+   "z": [
+    2.598,
+    3.588
+   ],
+   "spec": "27 in front-load dryer to match, on dryer outlet E1-058"
+  }
+ ]
+}

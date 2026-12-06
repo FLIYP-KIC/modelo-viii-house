@@ -391,7 +391,8 @@
    "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
    "git_tree_had_changes": false,
    "note": "S15 step 2: the site (ground, paving and walls, far land and sea) and its four ambientCG textures approved (D045, D046)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-06T01:08:41+00:00"
   },
   {
    "name": "ModelVIII-20261202T161250Z.zip",
@@ -421,6 +422,51 @@
    "git_head": "33fee7742b3cbdf014739b128eb85801e16c03b8",
    "git_tree_had_changes": false,
    "note": "S15 done with LOOK-004 and LOOK-005 fixed (D049): wires that stay a pixel wide (M_Site_Wire, site_poles and site_wires), cut-out leaves (M_Plant_Foliage, five MI_Plant_*); left in the day look; scripts and data from branch agent/claude-s15-site-2026-11-27 at 2f7ed73",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261206T010753Z.zip",
+   "created_utc": "2026-12-06T01:07:53+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 749866481,
+   "sha256": "f9e95202fd4bfd22da917c45a47402048729fccd619a896d69a8ab35961eb981",
+   "files": 1789,
+   "tree_sha256": "df2d8b4ab208e07dc7e766d61a200260d91a2229c5e6925048297956cdcc4e3c",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 step 3: the appliances in Unreal (group 09 reimported, D051), two appliance finish variants and the cooktop without Nanite (D054)",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261206T162252Z.zip",
+   "created_utc": "2026-12-06T16:22:52+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759302128,
+   "sha256": "dc19e91ca05369cf7403d19f8c7079c15e4b27344db100f50e099208f42e1055",
+   "files": 1898,
+   "tree_sha256": "07cbe2a530e31f6bb4e2f39400ab7b87d71169f4272b4c08f08a523b4207cc62",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 step 5: the upper floor's furniture and the nine paintings placed in Unreal and approved (D056)",
+   "milestone": false
+  },
+  {
+   "name": "ModelVIII-20261206T184919Z.zip",
+   "created_utc": "2026-12-06T18:49:19+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759302133,
+   "sha256": "7f7ba65a170470833d3a7c3e59d162f5fdaf662842e39874f72b252db0dffcf0",
+   "files": 1898,
+   "tree_sha256": "e14df77372eadf91372c8da8a8f4b8b82b1e625fa0ea22ed61d615600ab59d34",
+   "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
+   "git_tree_had_changes": false,
+   "note": "S16 done: the staging approved (D057), final stills in day and day-lights-on",
    "milestone": true
   }
  ]

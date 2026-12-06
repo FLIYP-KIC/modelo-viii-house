@@ -226,7 +226,7 @@
  "status": "built",
  "far_record_sha256": "3b8378ae2f9b69f0ca8157549c16a75255077aaba3d89cf60ca91c4c31dd7488",
  "neighbours_sha256": {
-  "shell": "053e081c58ee86b5ff2ef6801fd760e17c40448e3ae13ec6d061df663efe4a06",
+  "shell": "5e688933f2c50512b12471ccba7640faaec7bf757cc6b2e983070992e5e5a2d3",
   "existing": "c2fc51ca34c29b0e190650d89e42ae2745fbe9ce334dacb80639ee8f0c4f2f03"
  }
 }

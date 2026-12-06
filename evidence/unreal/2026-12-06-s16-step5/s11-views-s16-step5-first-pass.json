@@ -1,0 +1,287 @@
+{
+ "started_at_utc": "2026-12-06T13:45:54+00:00",
+ "spots_set": "s16-step5",
+ "modes": [
+  "lit",
+  "normal"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "warmup_s": 5.0,
+ "first_warmup_s": 30.0,
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "level": "/Game/House/Maps/L_House",
+ "folder": "work/s11-views-20261206T134554Z",
+ "finished_at_utc": "2026-12-06T13:49:21+00:00",
+ "status": "passed",
+ "pictures": [
+  {
+   "spot": "S16 step 5: the master bedroom's king bed, nightstands and lamps, the rug; paintings 5 (above the bed) and 6 (the round plate)",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/master-bed-lit.png",
+   "bytes": 2515680
+  },
+  {
+   "spot": "S16 step 5: the master bedroom's king bed, nightstands and lamps, the rug; paintings 5 (above the bed) and 6 (the round plate)",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/master-bed-normal.png",
+   "bytes": 2000821
+  },
+  {
+   "spot": "S16 step 5: the master bedroom's low dresser with the 55-inch TV, and S11's armchair by the window",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/master-dresser-lit.png",
+   "bytes": 2462215
+  },
+  {
+   "spot": "S16 step 5: the master bedroom's low dresser with the 55-inch TV, and S11's armchair by the window",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/master-dresser-normal.png",
+   "bytes": 1593285
+  },
+  {
+   "spot": "S16 step 5: bedroom 1's queen bed, nightstands and lamps under the rear windows; painting 7 on the entry wall",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom1-bed-lit.png",
+   "bytes": 2365424
+  },
+  {
+   "spot": "S16 step 5: bedroom 1's queen bed, nightstands and lamps under the rear windows; painting 7 on the entry wall",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom1-bed-normal.png",
+   "bytes": 2344997
+  },
+  {
+   "spot": "S16 step 5: bedroom 1's dresser with S11's vase",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom1-dresser-lit.png",
+   "bytes": 2419235
+  },
+  {
+   "spot": "S16 step 5: bedroom 1's dresser with S11's vase",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom1-dresser-normal.png",
+   "bytes": 2210286
+  },
+  {
+   "spot": "S16 step 5: bedroom 2's queen bed, nightstands and lamps; painting 8 above the bed",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom2-bed-lit.png",
+   "bytes": 2383222
+  },
+  {
+   "spot": "S16 step 5: bedroom 2's queen bed, nightstands and lamps; painting 8 above the bed",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom2-bed-normal.png",
+   "bytes": 2421594
+  },
+  {
+   "spot": "S16 step 5: bedroom 2's desk, desk chair and desk lamp",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom2-desk-lit.png",
+   "bytes": 2332159
+  },
+  {
+   "spot": "S16 step 5: bedroom 2's desk, desk chair and desk lamp",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom2-desk-normal.png",
+   "bytes": 2445487
+  },
+  {
+   "spot": "S16 step 5: bedroom 3's queen bed, nightstands and lamps; painting 9 above the bed",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom3-bed-lit.png",
+   "bytes": 2420933
+  },
+  {
+   "spot": "S16 step 5: bedroom 3's queen bed, nightstands and lamps; painting 9 above the bed",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom3-bed-normal.png",
+   "bytes": 2591617
+  },
+  {
+   "spot": "S16 step 5: bedroom 3's dresser with S11's vase, from beside the bed",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/bedroom3-dresser-lit.png",
+   "bytes": 2252047
+  },
+  {
+   "spot": "S16 step 5: bedroom 3's dresser with S11's vase, from beside the bed",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/bedroom3-dresser-normal.png",
+   "bytes": 2460196
+  },
+  {
+   "spot": "S16 step 5: the master bath's toilet room (behind the WC door): the shower mat and the hook rail with two towels",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/master-wc-lit.png",
+   "bytes": 2101439
+  },
+  {
+   "spot": "S16 step 5: the master bath's toilet room (behind the WC door): the shower mat and the hook rail with two towels",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/master-wc-normal.png",
+   "bytes": 1800382
+  },
+  {
+   "spot": "S16 step 5: the master bath's vanity with the folded towels, and the vanity mat",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/master-vanity-lit.png",
+   "bytes": 2331146
+  },
+  {
+   "spot": "S16 step 5: the master bath's vanity with the folded towels, and the vanity mat",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/master-vanity-normal.png",
+   "bytes": 2277993
+  },
+  {
+   "spot": "S16 step 5: the shared bath: towels on the vanity, the shower mat, the hook rail with two towels",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/shared-bath-lit.png",
+   "bytes": 2157382
+  },
+  {
+   "spot": "S16 step 5: the shared bath: towels on the vanity, the shower mat, the hook rail with two towels",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/shared-bath-normal.png",
+   "bytes": 2247260
+  },
+  {
+   "spot": "S16 step 5: the laundry basket of towels on the wire shelf",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/laundry-basket-lit.png",
+   "bytes": 2169991
+  },
+  {
+   "spot": "S16 step 5: the laundry basket of towels on the wire shelf",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/laundry-basket-normal.png",
+   "bytes": 2884287
+  },
+  {
+   "spot": "S16 step 5: the half bath's hand towel on its black ring",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/half-bath-lit.png",
+   "bytes": 2178465
+  },
+  {
+   "spot": "S16 step 5: the half bath's hand towel on its black ring",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/half-bath-normal.png",
+   "bytes": 2535356
+  },
+  {
+   "spot": "S16 step 5: painting 1, Hacienda Esmeralda (Oller), the round plate, living room",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art1-living-lit.png",
+   "bytes": 2270002
+  },
+  {
+   "spot": "S16 step 5: painting 1, Hacienda Esmeralda (Oller), the round plate, living room",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art1-living-normal.png",
+   "bytes": 2213320
+  },
+  {
+   "spot": "S16 step 5: painting 2, Dama a caballo (Campeche), dining room",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art2-dining-lit.png",
+   "bytes": 2516735
+  },
+  {
+   "spot": "S16 step 5: painting 2, Dama a caballo (Campeche), dining room",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art2-dining-normal.png",
+   "bytes": 1954130
+  },
+  {
+   "spot": "S16 step 5: painting 3, La escuela del Maestro Cordero (Oller), family room",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art3-family-lit.png",
+   "bytes": 2530868
+  },
+  {
+   "spot": "S16 step 5: painting 3, La escuela del Maestro Cordero (Oller), family room",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art3-family-normal.png",
+   "bytes": 2080938
+  },
+  {
+   "spot": "S16 step 5: painting 4, L'Etudiant (Oller), upstairs hall",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art4-hall-lit.png",
+   "bytes": 2190545
+  },
+  {
+   "spot": "S16 step 5: painting 4, L'Etudiant (Oller), upstairs hall",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art4-hall-normal.png",
+   "bytes": 2452494
+  },
+  {
+   "spot": "S16 step 5: painting 5, Hacienda Aurora (Oller), above the master bed, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art5-master-lit.png",
+   "bytes": 2181426
+  },
+  {
+   "spot": "S16 step 5: painting 5, Hacienda Aurora (Oller), above the master bed, close",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art5-master-normal.png",
+   "bytes": 2410129
+  },
+  {
+   "spot": "S16 step 5: painting 6, Monte de los Cabros (Oller), the round plate, master bedroom, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art6-master-lit.png",
+   "bytes": 2091582
+  },
+  {
+   "spot": "S16 step 5: painting 6, Monte de los Cabros (Oller), the round plate, master bedroom, close",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art6-master-normal.png",
+   "bytes": 2548038
+  },
+  {
+   "spot": "S16 step 5: painting 7, Las hijas del gobernador (Campeche), bedroom 1, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art7-bedroom1-lit.png",
+   "bytes": 1913518
+  },
+  {
+   "spot": "S16 step 5: painting 7, Las hijas del gobernador (Campeche), bedroom 1, close",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art7-bedroom1-normal.png",
+   "bytes": 2481397
+  },
+  {
+   "spot": "S16 step 5: painting 8, Hacienda La Fortuna (Oller), bedroom 2, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art8-bedroom2-lit.png",
+   "bytes": 2091132
+  },
+  {
+   "spot": "S16 step 5: painting 8, Hacienda La Fortuna (Oller), bedroom 2, close",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art8-bedroom2-normal.png",
+   "bytes": 2523099
+  },
+  {
+   "spot": "S16 step 5: painting 9, La ceiba de Ponce (Oller), bedroom 3, close",
+   "mode": "lit",
+   "file": "work/s11-views-20261206T134554Z/art9-bedroom3-lit.png",
+   "bytes": 2330109
+  },
+  {
+   "spot": "S16 step 5: painting 9, La ceiba de Ponce (Oller), bedroom 3, close",
+   "mode": "normal",
+   "file": "work/s11-views-20261206T134554Z/art9-bedroom3-normal.png",
+   "bytes": 2412043
+  }
+ ],
+ "throttle_in_background_before": true,
+ "expected": 44
+}

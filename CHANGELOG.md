@@ -1,5 +1,76 @@
 # Changelog
 
+## 2026-12-06 — S16 step 6: the final stills and the staging approval (D057); S16 done
+
+- Final stills of the 14 furnished views (`unreal/lookdev/views.json`'s new `s16-stills` set) in daylight and with the room lights on, each checked offline and looked at full size against the review checklist: [daylight, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg) ([session](docs/sessions/2026-12-06-claude-s16-step6.md)).
+- Memory 8.9 GB after loading, 11 GB after the stills (limit 15 GB). Speed in daylight 25.3–33.2 fps (4–7 % below S15's); with the lights on 13.6–24.5 fps, as S15's twilight (PERF-001 open).
+- `docs/ASSET_SOURCES.md` registers step 4's 28 built pieces. New backlog item LOOK-006 (the bath vanities' handle tint) and a clue for LOOK-003 (the faint band is fixed to the picture frame).
+- The owner approved the staging ("Approve", D057), S16's gate; no twilight stills (the bedside lamps are not lit, D050). Milestone backup `ModelVIII-20261206T184919Z.zip` (verified) with Unreal closed; the claim is released.
+- The owner asked to merge PR #26 ("Yes, merge it"); it is merged into `main` with a merge commit.
+
+## 2026-12-06 — S16 step 5: the upper floor's furniture and the wall art in Unreal, approved (D056)
+
+- One line the owner ran, `scripts/unreal/s16_step5.py`, imported the nine paintings' textures, placed all 78 staging pieces (S16's 49 new: beds, nightstands and lamps, dressers, the TV, bedroom 2's desk, the rug, towels and mats, the laundry basket, the nine framed paintings) and passed the look-dev check (735/736) and the house check (19/19) ([session](docs/sessions/2026-12-06-claude-s16-step5.md)).
+- 22 pictures of every furnished room and the nine paintings, Lit and World Normal: [bedrooms](evidence/unreal/2026-12-06-s16-step5/s16-step5-bedrooms.jpg), [paintings](evidence/unreal/2026-12-06-s16-step5/s16-step5-paintings.jpg), [baths and laundry](evidence/unreal/2026-12-06-s16-step5/s16-step5-baths.jpg). Every painting and its mat draws, with no Nanite fault; the laundry picture was retaken higher to show the towels in the basket.
+- The owner approved the pictures ("Approve", D056). Unreal backed up with the editor closed (`ModelVIII-20261206T162252Z.zip`, verified); the claim is released. Next: step 6, the stills and the staging approval.
+
+## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art approved (D055)
+
+- The owner approved the furniture and the nine paintings as previewed ("Approve", D055). The new staging materials are listed in LOOKDEV.md. Next: step 5, the pieces into Unreal.
+
+## 2026-12-05 — S16 step 4: the upper floor's furniture and the wall art, built and placed (offline)
+
+- 28 staging pieces built by script into `exports/staging/s16/`: king and queen beds, nightstands with unlit lamps, dressers, a 55-inch TV, bedroom 2's desk, chair and lamp, the master's jute rug, bath mats, towels, a laundry basket, and the nine framed paintings (D052), the two round plates in round mat windows (D053) ([session](docs/sessions/2026-12-05-claude-s16-step4.md)). S11's armchair and two vases are reused; nothing was downloaded.
+- 49 pieces placed in `unreal/staging/staging.json`, labelled `staging`, from the approved brief (D051): upstairs on the 2.598 m tile top, pieces against a wall about 2.2 cm out to clear the tile base.
+- The paintings' textures are written by `scripts/art_textures.py` from the checked downloads, outside Git: *L'Étudiant*'s old frame trimmed; the two plates straightened by fitting an ellipse to their rim. Their materials are in `unreal/lookdev/materials.json`.
+- New offline tests (`scripts/test_staging_s16.py`, in CI) and wider S11 tests: sizes against the brief and the 1 m cube, every piece on its floor or support, no piece in the house, another piece or a door swing, 0.6 m beside the beds, 0.9 m paths, paintings on their wall faces. Previews: [bedrooms](evidence/v3/s16-step4/s16-step4-bedrooms.jpg), [baths and laundry](evidence/v3/s16-step4/s16-step4-baths-laundry.jpg), [paintings](evidence/v3/s16-step4/s16-step4-paintings.jpg). Unreal is step 5.
+
+## 2026-12-05 — S16 step 3: the appliances in Unreal, approved (D054)
+
+- Group 09 is reimported in Unreal (18 meshes added, none removed) after the no-change test; house check 19/19 ([session](docs/sessions/2026-12-05-claude-s16-step3.md)).
+- Three faults in the first pictures are fixed, for the appliances only: a glossy black-glass finish for the oven, microwave, cooktop and laundry glass; a satin steel for the refrigerator, whose grain came from Lumen's traced reflections; and the cooktop drawn without Nanite, which hid its four rings 0.5 mm above the glass ([diagnosis](evidence/unreal/2026-12-05-s16-step3/s16-step3-cooktop-nanite.jpg)).
+- The owner approved the final pictures ([sheet](evidence/unreal/2026-12-05-s16-step3/s16-step3-final.jpg), D054). A new CI test file checks the reader of the mesh rules' name list.
+- Unreal backed up with the editor closed (`ModelVIII-20261206T010753Z.zip`, verified; one older archive pruned to the Trash); the claims are released.
+
+## 2026-12-05 — S16 step 3: the appliances in the Blender master
+
+- Generic staging models of the refrigerator (36" French-door, brushed stainless), the wall oven and microwave (black glass, stainless frames) in the tall cabinet, a black-glass cooktop on the island and a white front-load washer and dryer replace v2's placeholders, all labelled `staging` ([session](docs/sessions/2026-12-05-claude-s16-step3.md), [views](evidence/v3/s16-step3/s16-appliances.png)).
+- The tall cabinet's plain panel is opened for the oven and microwave. Their heights follow A-5 elevation 2 (oven 0.44–1.16 m, microwave 1.16–1.62 m) rather than the brief's, which did not fit the cabinet (a note under D051).
+- Room audits: 287 ok, 1 wrong (ST-02) of 288; the oven and microwave check (PR-09) passes at last. Master audit 25/25. Group 09 is to be reimported in Unreal.
+
+## 2026-12-05 — S16: the two round painted plates kept round (D053)
+
+- The owner chose to keep *Hacienda Esmeralda at Santa Isabel* and *Monte de los Cabros* as they are: round plates behind a round window in the white mat, in their square pale-oak frames ([plates](evidence/v3/s16-art/s16-art-plates.png)). Nothing is replaced or downloaded. Next is step 3, the appliances.
+
+## 2026-12-05 — S16: the wall art approved and downloaded (D052)
+
+- The owner approved the nine paintings, their places and the download. The nine images (10.9 MB) are downloaded from Wikimedia Commons into a quarantine folder outside the repository. Every file matches its Commons size and SHA-1, opens as a JPEG and passes the project's scan ([session](docs/sessions/2026-12-05-claude-s16-art-download.md), [record](evidence/v3/s16-art/art-downloads.json)).
+- Wikimedia Commons is registered as an asset source (per file, public domain or CC0 only), and the nine images are in the asset register.
+- *L'Étudiant*, a visitor's photo, is cropped to remove slivers of its frame.
+- Two of the paintings, *Hacienda Esmeralda at Santa Isabel* and *Monte de los Cabros*, turned out to be painted on round ceramic plates, with the glaze's shine in the photos. A preview shows them in round mat windows ([framed preview](evidence/v3/s16-art/s16-art-framed.png), [plates](evidence/v3/s16-art/s16-art-plates.png)); the owner chooses whether to keep them so or replace them.
+
+## 2026-12-04 — S16: the wall art's paintings and places, for approval
+
+- Nine public-domain paintings chosen from Wikimedia Commons (seven by Francisco Oller, two by José Campeche), each placed on a wall and checked by script: hanging heights, A/C heads, windows, doors, switches, outlets and the furniture in front (0 failures). Two plans and nine wall views to scale in `evidence/v3/s16-art/`. Nothing downloaded yet; the owner approves the paintings, their places and the download ([session](docs/sessions/2026-12-04-claude-s16-art.md)).
+
+## 2026-12-04 — S16: the staging brief approved, wall art added (D051)
+
+- The owner approved the staging brief and asked for wall art: Puerto Rican paintings by Francisco Oller and José Campeche (public domain), in the bedrooms, the living, dining and family rooms and the upstairs hall, in thin black or pale-oak frames with white mats. The paintings and their places are next, for the owner's approval.
+
+## 2026-12-03 — S16 step 2: the staging brief
+
+- The upstairs rooms are drawn to scale with the proposed furniture ([session](docs/sessions/2026-12-03-claude-s16-step2.md), [plans](evidence/v3/s16-step2/)): a king bed in the master facing a dresser with a TV, an armchair by the low window and a rug; queen beds in bedrooms 1–3 with nightstands and unlit lamps; dressers in bedrooms 1 and 3; a desk corner in bedroom 2; towels and mats in the baths; a basket in the laundry.
+- Every bed has at least 0.6 m beside it and at its foot, every main path is at least 0.9 m wide, and no door or sliding closet door is blocked (checked by script, no failures).
+- The appliances are sized for step 3: a 36-inch French-door refrigerator, a 30-inch wall oven with a microwave above it, a 30-inch glass cooktop, a 27-inch front-load washer and dryer.
+- Nothing needs downloading: the pieces are built by script, and the armchair and two vases are already in Unreal. Awaiting the owner's approval.
+
+## 2026-12-03 — S16 started: the street lights kept; PR #25 merged
+
+- S15's pull request (PR #25) was merged into `main` on 2026-12-03, after the look fixes were approved (D049). The status and hand-over notes said it was still a draft; corrected.
+- The street lights: asked again with the right figure (each lights a soft patch of road at twilight, about two and a half times as bright as the road around it), the owner kept them as built ("Keep as built", a note under D048). Nothing changes.
+- S16, furnishing and virtual staging, has started with its survey ([session](docs/sessions/2026-12-03-claude-s16-survey.md)): the four bedrooms upstairs are empty; the free model library has no modern bed or appliance, so most furniture would be built by script; the kitchen and laundry appliances would become better generic models, with the missing oven and microwave added. Nothing in Blender or Unreal changed.
+- The owner approved the S16 step list with every default ("Approve the list", D050): king and queen beds upstairs, a desk corner in bedroom 2, no curtains, unlit bedside lamps, stainless appliances.
+
 ## 2026-12-03 — S15: the wires and plants fixed and approved (D049)
 
 - The power lines now read as continuous lines from the street and from the air: they are a model of their own whose material keeps them about a pixel wide in the distance (LOOK-004).

@@ -88,13 +88,13 @@
       "blender": "Fixture | Chrome",
       "unreal_family": "M_Arch_Metal",
       "unreal_instance": "MI_Metal_Chrome",
-      "used_on": "taps, hose bibs, cleanouts, roof drains and vents, mirror, wire shelf"
+      "used_on": "taps, hose bibs, cleanouts, roof drains and vents, mirror, wire shelf, washer and dryer door rings and knobs (S16); the kitchen sink and cooktop zone rings take the satin kitchen variant (object_overrides)"
     },
     {
       "blender": "Appliance dark metal",
       "unreal_family": "M_Arch_Metal",
       "unreal_instance": "MI_Metal_ApplianceDark",
-      "used_on": "fridge, meter socket, condensing units, solar heater"
+      "used_on": "the S16 appliances' black glass (wall oven and microwave doors and controls, island cooktop, washer and dryer windows and panels; D051), which takes the black glass variant (object_overrides); the refrigerator's toe grille, meter socket, condensing units, solar heater"
     },
     {
       "blender": "Tour | Brushed chrome",
@@ -106,13 +106,13 @@
       "blender": "Cabinet hardware",
       "unreal_family": "M_Arch_Metal",
       "unreal_instance": "MI_Metal_CabinetHardware",
-      "used_on": "kitchen bar handles and pulls (S11, D026)"
+      "used_on": "kitchen bar handles and pulls (S11, D026); the S16 appliances' stainless (refrigerator, wall oven and microwave frames and handles; D051), which takes the satin appliance variant (object_overrides)"
     },
     {
       "blender": "White porcelain",
       "unreal_family": "M_Arch_Ceramic",
       "unreal_instance": "MI_Porcelain_White",
-      "used_on": "sanitary ware, light fixtures, switch and outlet plates, A/C heads"
+      "used_on": "sanitary ware, light fixtures, switch and outlet plates, A/C heads, washer and dryer cases (S16, D051)"
     },
     {
       "blender": "Clear blue-green architectural glass",

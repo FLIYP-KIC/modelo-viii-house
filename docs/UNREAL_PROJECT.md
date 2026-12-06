@@ -33,7 +33,7 @@ Updated 2026-11-09 (plan S02; content layout and materials updated in S10; stagi
 | Anti-aliasing | TSR (`r.AntiAliasingMethod` 4, engine default) | engine | the plan asks to test TAA against it; that is a lighting-stage test (S09) |
 | Auto exposure | manual in `L_House` since S11 step 5 (EV100 11, D030), from the unbound volume in `L_House_Lighting`; the engine default elsewhere | `lighting_place.py` (S11) | turning it off project-wide would render every level without a post-process volume white. `L_LookDev` has its own volume with manual exposure (S10). The whole house's exposure, per area if needed, is S14's |
 | World units | centimetres | engine | Blender metres × 100, Y negated on import (PIPE-001, S07b) |
-| Nanite | per mesh: off for translucent materials and for slots named glass or water, on for every other mesh | `apply_mesh_rules.py` (S08; both ways since S10, D023) | not a project switch |
+| Nanite | per mesh: off for translucent materials, for slots named glass or water and for the meshes named in `NO_NANITE` (the overhead wires, S15; the cooktop's glass and rings, whose 0.5 mm relief Nanite hid, S16 step 3, D054), on for every other mesh | `apply_mesh_rules.py` (S08; both ways since S10, D023) | not a project switch |
 | Startup and default maps | `/Game/ThirdPerson/Lvl_ThirdPerson` | DefaultEngine.ini | switch to the house level once it exists (S08) |
 | Android file server | off (`bEnablePlugin=False`, empty `SecurityToken`) | DefaultEngine.ini | set in S02: no Android target, and an empty token stops Unreal writing a fresh one into the committed config. An empty token means no authentication, so if the plugin is ever turned on, set a token locally and never commit it |
 

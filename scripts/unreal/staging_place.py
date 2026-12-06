@@ -6,10 +6,10 @@
 
 From unreal/staging/staging.json, in this order:
 1. Checks, before anything changes: every file of every model against its record (a Poly Haven model's .gltf, .bin and
-   textures against the record of the download batch it names, a built piece's .glb against its build record,
-   SHA-256), so nothing else enters the project; that each model is either not imported yet or was imported from
-   these very files (the source's SHA-256 is kept in the mesh's metadata tag); and that the look-dev instances the
-   built pieces need exist.
+   textures against the record of the download batch it names; a built piece's .glb against its set's build record,
+   one per set in staging.json's "built" "records" since S16; SHA-256), so nothing else enters the project; that
+   each model is either not imported yet or was imported from these very files (the source's SHA-256 is kept in the
+   mesh's metadata tag); and that the look-dev instances the built pieces need exist.
 2. Imports each missing model into <content>/<model> through a copy of Interchange's glTF assets pipeline with
    "Combine Static Meshes: All", every mesh forced to a static mesh, no animations and no import offset (made on first
    use, its settings checked on every run), so a model of several parts becomes one mesh with its parts in place
@@ -91,6 +91,12 @@ def sha256(path):
     return digest.hexdigest()
 
 
+def built_records(data):
+    """The build records of the built pieces: staging.json lists one per set ("records", S16), site.json one ("record")."""
+    built = data["built"]
+    return list(built["records"]) if "records" in built else [built["record"]]
+
+
 def checked_source(data, model, spec):
     """(file to import, its local extent in house metres, files checked) after checking every file against its record."""
     if spec["source"] == "polyhaven":
@@ -102,11 +108,17 @@ def checked_source(data, model, spec):
             raise RuntimeError(f"{model}: its files are not all checked downloads in {batch['evidence']}")
         source, extent = folder / spec["file"], tuple(map(tuple, spec["local_extent_m"]))
     else:
-        record = json.loads(common.repo_path(data["built"]["record"], ".json", "exports").read_text(encoding="utf-8"))
-        rows = [r for r in record["pieces"] if r["piece"] == model]
-        if record.get("status") != "built" or len(rows) != 1:
-            raise RuntimeError(f"{model}: not in {data['built']['record']}; run its build (scripts/run_staging_build.py "
-                               "or scripts/run_site_build.py)")
+        records = built_records(data)
+        rows = []
+        for name in records:
+            record = json.loads(common.repo_path(name, ".json", "exports").read_text(encoding="utf-8"))
+            if record.get("status") != "built":
+                raise RuntimeError(f"{name}: its build did not finish; run it again (scripts/run_staging_build.py "
+                                   "--set s11|s16, or scripts/run_site_build.py)")
+            rows += [r for r in record["pieces"] if r["piece"] == model]
+        if len(rows) != 1:
+            raise RuntimeError(f"{model}: not once in {records}; run its build (scripts/run_staging_build.py "
+                               "--set s11|s16, or scripts/run_site_build.py)")
         # a staging piece's extent comes from its boxes; a site model (S15) is built in house coordinates and its
         # record carries its bounds
         if data["built"].get("bounds_from_record"):

@@ -1,0 +1,110 @@
+{
+ "run_at_utc": "2026-12-06T13:41:49+00:00",
+ "mode": "check",
+ "groups_file": "exports/house-v3.1/groups.json",
+ "materials_file": "unreal/lookdev/materials.json",
+ "floor_fallbacks": {
+  "Ground floor finish": {
+   "actor": "/Game/House/Maps/L_House_01_GF_Shell.L_House_01_GF_Shell:PersistentLevel.Ground_floor_finish_0",
+   "before": true,
+   "actual": true,
+   "expected": true,
+   "changed": false,
+   "passed": true
+  },
+  "Upper floor finish": {
+   "actor": "/Game/House/Maps/L_House_02_UF_Shell.L_House_02_UF_Shell:PersistentLevel.Upper_floor_finish",
+   "before": true,
+   "actual": true,
+   "expected": true,
+   "changed": false,
+   "passed": true
+  },
+  "Ground slab | footprint A-1": {
+   "actor": "/Game/House/Maps/L_House_01_GF_Shell.L_House_01_GF_Shell:PersistentLevel.Ground_slab___footprint_A-1_0",
+   "before": true,
+   "actual": true,
+   "expected": true,
+   "changed": false,
+   "passed": true
+  },
+  "Upper floor slab | 6 in": {
+   "actor": "/Game/House/Maps/L_House_02_UF_Shell.L_House_02_UF_Shell:PersistentLevel.Upper_floor_slab___6_in",
+   "before": true,
+   "actual": true,
+   "expected": true,
+   "changed": false,
+   "passed": true
+  },
+  "Roof slab | 5 in nominal": {
+   "actor": "/Game/House/Maps/L_House_03_Roof.L_House_03_Roof:PersistentLevel.Roof_slab___5_in_nominal",
+   "before": true,
+   "actual": true,
+   "expected": true,
+   "changed": false,
+   "passed": true
+  }
+ },
+ "slots": 736,
+ "slots_with_an_instance": 735,
+ "per_instance": {
+  "MI_Plaster_WarmWhite": 137,
+  "MI_Concrete_Polished": 2,
+  "MI_FloorTile_Ceramic": 24,
+  "MI_Concrete_Exposed": 14,
+  "MI_Metal_BrushedChrome": 1,
+  "MI_Plaster_WarmWhite_Ceiling": 2,
+  "MI_FacadeTile_Proposed": 2,
+  "MI_Roof_Waterproofing": 1,
+  "MI_Glass_Clear": 37,
+  "MI_Aluminium_DarkBronze": 147,
+  "MI_Wood_PaleOak": 75,
+  "MI_Aluminium_Black_GarageDoor": 1,
+  "MI_Glass_Tinted_GarageDoor": 1,
+  "MI_FloorTile_Ceramic_StairPiece": 15,
+  "MI_Metal_CabinetHardware_Appliance": 8,
+  "MI_Metal_ApplianceDark_BlackGlass": 9,
+  "MI_Metal_WireShelving": 11,
+  "MI_Porcelain_White": 159,
+  "MI_Metal_Chrome": 44,
+  "MI_Metal_ApplianceDark": 10,
+  "MI_Water_Still": 3,
+  "MI_Metal_CabinetHardware": 10,
+  "MI_Worktop_Stone": 8,
+  "MI_Tile_KitchenBacksplash": 2,
+  "MI_Metal_Chrome_Kitchen": 7,
+  "MI_FloorTile_Ceramic_ShowerMosaic": 2,
+  "MI_Tile_BathWall": 2,
+  "MI_Metal_Chrome_Mirror": 1
+ },
+ "per_group": {
+  "01": 36,
+  "02": 48,
+  "03": 16,
+  "04": 72,
+  "05": 94,
+  "06": 15,
+  "07": 114,
+  "08": 38,
+  "09": 123,
+  "10": 2,
+  "12": 29,
+  "13": 44,
+  "14": 93,
+  "15": 12
+ },
+ "without_instance": [
+  {
+   "group": "01",
+   "object": "SCALE_REF_1m_cube",
+   "slot": 0,
+   "reason": "expected: scale reference"
+  }
+ ],
+ "other_overrides_found": [],
+ "changed": 0,
+ "material_packages_unsaved": [],
+ "changed_slots": [],
+ "mismatched": [],
+ "status": "passed"
+}
