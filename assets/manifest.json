@@ -2648,6 +2648,21 @@
       "sha256": "68bb860d10ff5d4001b701daa7482a3f6817576a3fdcf11dd57d9ee803d00c41"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-every-5s.jpg",
+      "bytes": 372264,
+      "sha256": "cbe2c3c9c47d3d466a1294db5119e39911c575df5a238fe5f7860e4fbcee4cf2"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-proxy-640x318.mp4",
+      "bytes": 7766010,
+      "sha256": "0001cd9895cf3fcfbc73db3729e1fcd0340acfc49f9b7e25df37b9d197c9cb78"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-proxy-report.json",
+      "bytes": 1362,
+      "sha256": "3f2e7cd21a98dc2a69830b1d047b9425a63f5b7e0159bd4117b80cd53c2c5b66"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"

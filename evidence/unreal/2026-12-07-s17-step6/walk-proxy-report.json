@@ -1,0 +1,85 @@
+{
+  "bitrate_bps" : 800000,
+  "bytes" : 7766010,
+  "checks" : {
+    "duration_s" : {
+      "decoded" : 80.117000000000004,
+      "passed" : true,
+      "wanted" : 80.117000000000004
+    },
+    "frame_times" : {
+      "increasing" : true,
+      "passed" : true,
+      "worst_difference_s" : 0
+    },
+    "frames" : {
+      "decoded" : 3773,
+      "passed" : true,
+      "written" : 3773
+    },
+    "mean_colour" : {
+      "frames_sampled" : 38,
+      "passed" : true,
+      "worst_difference_of_255" : 1
+    },
+    "sheet" : {
+      "frames" : 17,
+      "passed" : true
+    },
+    "size_px" : {
+      "decoded" : [
+        640,
+        318
+      ],
+      "passed" : true,
+      "wanted" : [
+        640,
+        318
+      ]
+    }
+  },
+  "codec" : "H.264 High, BT.709, Lanczos scaling",
+  "crop_px_from_top_left" : [
+    8,
+    62,
+    1896,
+    940
+  ],
+  "encode_seconds" : 8,
+  "file" : "walk-proxy-640x318.mp4",
+  "sheet" : "walk-every-5s.jpg",
+  "sheet_seconds" : [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80
+  ],
+  "size_px" : [
+    640,
+    318
+  ],
+  "source" : "Screen Recording 2026-12-07 at 4.02.50 PM.mov",
+  "source_colour_tags" : [
+    "ITU_R_709_2",
+    "ITU_R_709_2",
+    "ITU_R_709_2"
+  ],
+  "source_px" : [
+    1920,
+    1080
+  ],
+  "status" : "passed"
+}

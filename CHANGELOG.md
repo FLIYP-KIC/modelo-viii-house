@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S17 step 6: the walk on film
+
+- The owner recorded the walk in Play (80 s). The full recording is kept privately in iCloud Drive; a small copy cut to the game view only (no menu bar or Dock) and a frame-every-5-seconds sheet are in `evidence/unreal/2026-12-07-s17-step6/` ([session](docs/sessions/2026-12-07-claude-s17-step6.md)).
+- New `scripts/crop_clip.swift` makes that copy with built-in macOS frameworks and checks every frame's time and colour against what it wrote.
+
 ## 2026-12-07 — S17 step 5: the owner walked the house
 
 - A route of 18 stops through every reachable room, with what to check at each ([session](docs/sessions/2026-12-07-claude-s17-step5.md)).
