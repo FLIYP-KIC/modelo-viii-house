@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — S17 step 5 started: the owner walks the house
+
+- A route of 18 stops through every reachable room, with what to check at each ([session](docs/sessions/2026-12-07-claude-s17-step5.md)).
+
 ## 2026-12-07 — S17 step 4 done: where can the walker go?
 
 - After the coffee table moved (placed in Unreal, furniture collision still all good), the walker reaches every room but one closet and the upper floor from the front door; maps in `evidence/unreal/2026-12-07-s17-step4/after-d059/`.
