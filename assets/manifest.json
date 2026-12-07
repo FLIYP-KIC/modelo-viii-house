@@ -2568,6 +2568,11 @@
       "sha256": "18c5dacc3c3bc496d2b541e70997234c44a4aeb9bfac5d889738426cca7a0044"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-inspect-20261207T145229Z.json",
+      "bytes": 43502,
+      "sha256": "8e8634481cd69f145926978e0b6b5f24a88b056a689beda1b21a032f08791032"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
