@@ -1,6 +1,8 @@
 # Changelog
 
-## 2026-12-07 — S17 step 4 written: where can the walker go?
+## 2026-12-07 — S17 step 4 done: where can the walker go?
+
+- After the coffee table moved (placed in Unreal, furniture collision still all good), the walker reaches every room but one closet and the upper floor from the front door; maps in `evidence/unreal/2026-12-07-s17-step4/after-d059/`.
 
 - New read-only `scripts/unreal/walkthrough_sweep.py` maps every spot on both floors where the walker can stand, floods out from the front door to see what it can reach, and tests every doorway; `scripts/walkthrough_map.py` draws the result as a plan per floor ([session](docs/sessions/2026-12-07-claude-s17-step4.md)).
 - The owner moved the living room's coffee table 25 cm back (D059) so the walk can leave the front hall; Bedroom 3's nightstand stays, its walk-in closet off the walk.

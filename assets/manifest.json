@@ -2608,6 +2608,31 @@
       "sha256": "87fd385ccd82cde8b039313a4bd84dda713041041d53b39bd97348af0d5b407e"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/staging-place-place-20261207T194143Z.json",
+      "bytes": 43401,
+      "sha256": "c4031bb870099f6c7cb52c756f6a9bb244f920e90557fcdca900592ca5b24427"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-collision-check-20261207T194149Z.json",
+      "bytes": 42925,
+      "sha256": "f7c1c7a0a53d7946894d944e40741ddc26bf6a36364af607f0db8649d5a03487"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-GF.png",
+      "bytes": 48337,
+      "sha256": "c18bfe38495b7348f047cd5bbcdd0351795259823a0b967545a00d0b3ef826fd"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-UF.png",
+      "bytes": 76552,
+      "sha256": "e38f3ffaa6b712fae3e50560b8e4725cbc4e2bb384557d06d3de591e8a1b3e3a"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-sweep-20261207T194156Z.json",
+      "bytes": 542718,
+      "sha256": "0147362ac83154cec8f5fc95f11c37f7cbb0e378b3cca798d66635862b9f6977"
+    },
+    {
       "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-map-GF.png",
       "bytes": 51853,
       "sha256": "d1bb7833ae82469b2d337574e4d6a2b24c40db4b91438c07ede544535977894d"
