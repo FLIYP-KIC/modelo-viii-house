@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S17 step 2 begins: the list approved (D058), a read-only inspection script
+
+- The owner approved the S17 step list with every default (D058).
+- New `scripts/unreal/walkthrough_setup.py --inspect` reads, without changing anything, which game mode and character Play uses in the house level, the character's size, speed and camera, the PlayerStart and the furniture's collision ([session](docs/sessions/2026-12-07-claude-s17-step2.md)).
+
 ## 2026-12-06 — S17 step 1: the walkthrough survey
 
 - S17 (the interactive walkthrough, TOUR-001) has started with a read-only survey ([session](docs/sessions/2026-12-06-claude-s17-survey.md)), which also keeps the S17 start prompt for reuse.
