@@ -3,6 +3,7 @@
 ## 2026-12-07 — S17 step 4 written: where can the walker go?
 
 - New read-only `scripts/unreal/walkthrough_sweep.py` maps every spot on both floors where the walker can stand, floods out from the front door to see what it can reach, and tests every doorway; `scripts/walkthrough_map.py` draws the result as a plan per floor ([session](docs/sessions/2026-12-07-claude-s17-step4.md)).
+- First runs in Unreal (read-only, changed nothing): the house and its stair form one walkable area, but the front hall is closed off by the living room's sofa and round coffee table (gaps of about 28 and 48 cm against a 56 cm walker), a staging finding for the owner. A sweep fault (a spot exactly on a rug's border or a pocket door's floor rail read as a wall) is fixed; the sweep now also judges every door from the house's main area when the start is closed off, and measures each door's clear width.
 
 ## 2026-12-07 — S17 step 3: furniture that blocks the walker
 

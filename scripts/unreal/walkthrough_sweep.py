@@ -8,7 +8,9 @@ It changes and saves nothing, and checks at the end that nothing became unsaved.
    down finds the surface the walker would stand on (ground floor band 200 cm to -30 cm; upper floor band 460 cm to
    200 cm, so the stair's treads fall in one band or the other). Only what blocks the walker counts: a component with
    collision on whose response to the Pawn channel is Block, by simple collision (as the walker's own sweeps). A rug
-   (no simple shapes) is walked over; a box-collided table is not.
+   (no simple shapes) is walked over; a box-collided table is not. A trace that meets the side of something low (a
+   spot exactly on a rug's border, a pocket door's floor rail) looks beneath it: the walker steps over anything no
+   higher than its step.
 2. On that surface the walker's capsule (radius 28 cm, top 178 cm above the surface: 2 cm float + 176 cm) is tested
    for overlap, raised so its bottom is 25 cm up: anything lower is a step the walker climbs (its step height), and
    the flood fill below allows at most 25 cm between neighbouring spots. A surface hit more than 30 cm above the floor
@@ -19,7 +21,10 @@ It changes and saves nothing, and checks at the end that nothing became unsaved.
 4. A flood fill from the PlayerStart (1 m inside Door 1) over free spots, 8 neighbours on either floor's band (one
    grid for both, so the stair joins them), at most 25 cm up or down. A door "passes" only if its whole centre line,
    60 cm either side, is reached; a door whose other side is outside (Door 4 opens to the carport) reads "only one side
-   reached". A progress bar shows while it runs; Cancel stops it, changing nothing.
+   reached". A progress bar shows while it runs; Cancel stops it, changing nothing. If the PlayerStart's area is
+   closed off from the house's largest connected area, the report says what closes it in and also judges the doors
+   and rooms from that main area ("doors_main_area", "rooms_main_area"), so one run still covers every door. Each
+   door's narrowest clear width along its wall (30, 100 and 170 cm up) is measured, with what bounds it.
 Doors come from DOOR-001's door check (evidence/unreal/2026-11-12-door-001/door-check-after.json, 16 doors); rooms from
 the drawings' element positions (evidence/v3/element-positions.json): a room's probe is the centre of its drawn
 outlets, switches and fixtures, so it is approximate; the report gives the distance from it to the nearest reached spot,
@@ -63,6 +68,9 @@ OBJECT_TYPES = [getattr(unreal.ObjectTypeQuery, name, None) or getattr(unreal.Ob
                 for name, n in (("ECC_WORLD_STATIC", 1), ("ECC_WORLD_DYNAMIC", 2), ("ECC_PHYSICS_BODY", 4),
                                 ("ECC_VEHICLE", 5), ("ECC_DESTRUCTIBLE", 6))]
 MAX_RETRACES = 8
+CLEAR_HEIGHTS_CM, CLEAR_REACH_CM = (30.0, 100.0, 170.0), 100.0  # where a door's clear width is measured
+EDGE_BLOCKERS_SHOWN = 8
+MAIN_AREA_CANDIDATES = 4
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 
 
@@ -94,17 +102,36 @@ class Probe:
         return self.blocks[key]
 
     def trace(self, x, y, top, bottom, ignore):
+        return self.line(unreal.Vector(x, y, top), unreal.Vector(x, y, bottom), ignore)
+
+    def line(self, start, end, ignore):
+        """The first hit of a simple-collision line trace from start to end (Unreal cm), or None."""
         hit = unreal.SystemLibrary.line_trace_single_for_objects(
-            self.world, unreal.Vector(x, y, top), unreal.Vector(x, y, bottom), OBJECT_TYPES, False,
-            self.ignore + ignore, unreal.DrawDebugTrace.NONE, True)
+            self.world, start, end, OBJECT_TYPES, False, self.ignore + ignore, unreal.DrawDebugTrace.NONE, True)
         if hit is None:
             return None
         # GameplayStatics.BreakHitResult is the struct's native break: Python hides it and to_tuple() calls it, its
         # outputs in order (blocking hit, initial overlap, time, distance, location, impact point, normal, impact
         # normal, physical material, actor, component, ...)
         parts = hit.to_tuple()
-        return {"z": parts[5].z, "normal_z": parts[7].z, "started_inside": bool(parts[1]), "actor": parts[9],
-                "component": parts[10]}
+        return {"z": parts[5].z, "point": parts[5], "normal_z": parts[7].z, "started_inside": bool(parts[1]),
+                "actor": parts[9], "component": parts[10]}
+
+    def first_blocker(self, start, end):
+        """(distance cm, label) of the first thing along start-end that blocks the walker, or (None, None)."""
+        ignore = []
+        for _ in range(MAX_RETRACES):
+            hit = self.line(start, end, ignore)
+            if hit is None:
+                return None, None
+            if hit["actor"] is None:
+                return None, "unresolved"
+            if self.blocks_pawn(hit["component"]):
+                distance = 0.0 if hit["started_inside"] else math.dist(
+                    (start.x, start.y, start.z), (hit["point"].x, hit["point"].y, hit["point"].z))
+                return distance, hit["actor"].get_actor_label()
+            ignore.append(hit["actor"])
+        return None, None
 
     def overlap(self, x, y, z, radius):
         """Labels of what blocks the raised capsule standing on z; empty when the walker fits."""
@@ -118,9 +145,12 @@ class Probe:
         """(state, z, blockers): free, blocked, steep, none or unresolved, at house-metre x, y in this band."""
         top, bottom, floor = BANDS[band][:3]
         ux, uy, ignore = x * 100.0, -y * 100.0, []
+        low_edge = None  # (z, label): a steep surface near the floor, such as a rug's border or a door's floor rail
         for _ in range(MAX_RETRACES):
             hit = self.trace(ux, uy, top, bottom, ignore)
             if hit is None:
+                if low_edge is not None:
+                    return "steep", low_edge[0], [low_edge[1]]
                 return "none", None, []
             if hit["actor"] is None:
                 return "unresolved", None, []
@@ -132,7 +162,16 @@ class Probe:
                 if high:
                     top = z - 1.0  # under a fixture or a sloping soffit: look again just below it
                     continue
-                return "steep", z, [hit["actor"].get_actor_label()]
+                if low_edge is None:
+                    # the trace met the side of something low (a spot exactly on a rug's border, a pocket door's
+                    # floor rail): look beneath it; the walker steps over it if it is no higher than a step, and
+                    # the capsule test below still counts it if it rises into the capsule
+                    low_edge = (z, hit["actor"].get_actor_label())
+                    ignore.append(hit["actor"])
+                    continue
+                return "steep", low_edge[0], [low_edge[1]]
+            if low_edge is not None and low_edge[0] - z > STEP_CM:
+                return "steep", low_edge[0], [low_edge[1]]
             blockers = self.overlap(ux, uy, z, RADIUS_CM)
             if not blockers:
                 return "free", z, []
@@ -252,6 +291,70 @@ def flood(start, spots, door_index):
     return reached
 
 
+def areas(spots, door_index):
+    """The connected areas of free spots, as the flood joins them, largest first."""
+    seen, found = set(), []
+    for key, value in spots.items():
+        if value[0] == "free" and key not in seen:
+            area = flood(key, spots, door_index)
+            seen |= area
+            found.append(area)
+    return sorted(found, key=len, reverse=True)
+
+
+def edge_blockers(area, spots, door_index):
+    """What closes an area in: the first blocker of each non-free spot beside it at about the same height (not the
+    other floor's band above or below), each spot counted once, most frequent first."""
+    edge = {}
+    for key in area:
+        z = spots[key][1]
+        for other in neighbours(key, spots, door_index):
+            if other in spots and other not in area and spots[other][2]:
+                other_z = spots[other][1]
+                if other_z is not None and abs(other_z - z) <= STEP_CM:
+                    edge[other] = spots[other][2][0]
+    tally = {}
+    for label in edge.values():
+        tally[label] = tally.get(label, 0) + 1
+    return [{"blocker": label, "spots": n} for label, n in
+            sorted(tally.items(), key=lambda kv: -kv[1])[:EDGE_BLOCKERS_SHOWN]]
+
+
+def rooms_reached(area, places, doors):
+    return sum(row["result"] == "reached" for row in room_rows(area, places, doors))
+
+
+def main_area(found, places, doors):
+    """The house's main area: of the largest few areas, the one that reaches the most rooms (the yard outside or a
+    table top can be large too), then the largest. Also a short list of the candidates for the report."""
+    candidates = [(rooms_reached(area, places, doors), len(area), area) for area in found[:MAIN_AREA_CANDIDATES]]
+    best = max(candidates, key=lambda c: (c[0], c[1]))
+    return best[2], [{"spots": size, "rooms_reached": rooms} for rooms, size, _ in candidates]
+
+
+def clear_width(probe, door):
+    """The door's narrowest clear width (cm) along its wall, at three heights above its floor, and what bounds it,
+    measured from the middle of its frame (0 on a side where the middle is inside something); None if no height has
+    something within a metre on both sides."""
+    (cx, cy), (nx, ny), band = door_line(door)
+    tx, ty = ny, nx  # along the wall
+    base = BANDS[band][2]
+    narrowest = None
+    for height in CLEAR_HEIGHTS_CM:
+        start = unreal.Vector(cx * 100.0, -cy * 100.0, base + height)
+        sides = [probe.first_blocker(start, unreal.Vector((cx + sign * tx * CLEAR_REACH_CM / 100.0) * 100.0,
+                                                          -(cy + sign * ty * CLEAR_REACH_CM / 100.0) * 100.0,
+                                                          base + height))
+                 for sign in (1, -1)]
+        if any(distance is None for distance, _ in sides):
+            continue  # nothing within a metre on one side at this height
+        width = sides[0][0] + sides[1][0]
+        if narrowest is None or width < narrowest[0]:
+            narrowest = (width, {"width_cm": round(width, 1), "at_height_cm": height,
+                                 "bounded_by": [sides[0][1], sides[1][1]]})
+    return None if narrowest is None else narrowest[1]
+
+
 def start_key(cells, xy):
     free = [k for k, v in cells.items() if k[0] == "GF" and v[0] == "free"
             and abs(v[1] - BANDS["GF"][2]) <= STEP_CM]
@@ -263,7 +366,7 @@ def start_key(cells, xy):
     return key
 
 
-def door_rows(probe, doors, spots, reached):
+def door_rows(probe, doors, spots, reached, clears):
     rows = []
     for i, door in enumerate(doors):
         (cx, cy), _, band = door_line(door)
@@ -284,9 +387,10 @@ def door_rows(probe, doors, spots, reached):
             verdict = ("BLOCKED (both sides reached by other ways)" if sides == 2 else
                        "only one side reached" if sides == 1 else "neither side reached")
         rows.append({"door": door["door"], "floor": band, "middle_m": [round(cx, 3), round(cy, 3)],
-                     "middle": middle[0], "blocked_by": middle[2],
+                     "middle": middle[0], "blocked_by": middle[2], "clear": clears[i],
                      "stuck_at_cm": None if first_gap is None else first_gap * DOOR_STEP_CM,
-                     "stuck_by": [] if first_gap is None else spots[("door", i, first_gap)][2], "side_minus_reached": side_a in reached,
+                     "stuck_by": [] if first_gap is None else spots[("door", i, first_gap)][2],
+                     "side_minus_reached": side_a in reached,
                      "side_plus_reached": side_b in reached, "roomy_at_33cm": roomy, "result": verdict})
     return rows
 
@@ -304,13 +408,15 @@ def room_rows(reached, places, doors):
         mine = [xy for k, xy in spots if k[0] == floor or (k[0] == "door" and doors[k[1]]["floor"] == floor)]
         nearest = min((math.dist(probe, xy) for xy in mine), default=None)
         rows.append({"floor": floor, "room": room, "probe_m": [round(probe[0], 2), round(probe[1], 2)],
-                     "drawn_elements": len(points), "nearest_reached_m": round(nearest, 2) if nearest is not None else None,
+                     "drawn_elements": len(points),
+                     "nearest_reached_m": round(nearest, 2) if nearest is not None else None,
                      "result": "reached" if nearest is not None and nearest <= ROOM_OK_M else "see the map"})
     return rows
 
 
-def map_rows(cells, reached):
-    """Per floor: a character per spot, the surface height (cm) and the first thing that blocks it (an index into
+def map_rows(cells, reached, main):
+    """Per floor: a character per spot (R reached from the PlayerStart; M in the house's main area, not reached),
+    the surface height (cm) and the first thing that blocks it (an index into
     "labels"), so a blocked line on the map can be traced to the object that makes it."""
     marks = {"free": "o", "blocked": "#", "steep": "^", "none": " ", "unresolved": "?"}
     labels, label_index, out = [], {}, {}
@@ -328,7 +434,7 @@ def map_rows(cells, reached):
                     if label_index[blockers[0]] == len(labels):
                         labels.append(blockers[0])
                 by_row.append(label_index[blockers[0]] if blockers else -1)
-                mark = "R" if (band, ix, iy) in reached else marks[state]
+                mark = "R" if (band, ix, iy) in reached else "M" if (band, ix, iy) in main else marks[state]
                 if mark == "o" and z is not None and abs(z - BANDS[band][2]) > STEP_CM:
                     mark = "t"  # free, but on top of something (a table, a counter) or on a stair tread
                 row += mark
@@ -366,17 +472,31 @@ def sweep():
             door_states, places = door_spots(probe, doors, task)
         spots = {**cells, **door_states}
         door_index = join_doors(cells, places)
-        reached = flood(start_key(cells, start_xy), spots, door_index)
+        start = start_key(cells, start_xy)
+        reached = flood(start, spots, door_index)
+        main, candidates = main_area(areas(spots, door_index), places, doors)
+        clears = [clear_width(probe, door) for door in doors]
         upper = [k for k in reached if k[0] == "UF" and abs(spots[k][1] - BANDS["UF"][2]) <= STEP_CM]
         highest = max(spots[k][1] for k in reached)
         report["start_m"] = [round(v, 3) for v in start_xy]
-        report["doors"] = door_rows(probe, doors, spots, reached)
+        report["doors"] = door_rows(probe, doors, spots, reached, clears)
         report["rooms"] = room_rows(reached, places, doors)
+        # the largest connected area: if the PlayerStart is closed off from it, the doors and rooms are also
+        # judged from it, so one run still shows every door, and "start_area_closed_by" says what closes the start in
+        report["start_in_main_area"] = start in main
+        report["main_area_spots"] = len(main)
+        report["largest_areas"] = candidates
+        if start not in main:
+            report["start_area_closed_by"] = edge_blockers(reached, spots, door_index)
+            report["doors_main_area"] = door_rows(probe, doors, spots, main, clears)
+            report["rooms_main_area"] = room_rows(main, places, doors)
         report["upper_floor_reached"], report["highest_reached_cm"] = bool(upper), round(highest, 1)
+        report["upper_floor_in_main_area"] = any(k[0] == "UF" and abs(spots[k][1] - BANDS["UF"][2]) <= STEP_CM
+                                                 for k in main)
         report["counts"] = {state: sum(1 for v in cells.values() if v[0] == state)
                             for state in ("free", "blocked", "steep", "none", "unresolved")}
         report["counts"]["reached"] = len(reached)
-        report["map"] = map_rows(cells, reached)
+        report["map"] = map_rows(cells, reached, set() if start in main else main)
         tally = {}
         for state, _, blockers in cells.values():
             for label in blockers[:1]:
@@ -390,12 +510,18 @@ def sweep():
         report["newly_unsaved"] = sorted(set(after) - set(before))
         output = common.write_report("walkthrough", "sweep", report)
         unreal.log(f"walkthrough_sweep: report {output}")
-    doors_ok = sum(r["result"].startswith(("passes", "solid")) for r in report["doors"])
-    rooms_ok = sum(r["result"] == "reached" for r in report["rooms"])
+    unsaved = str(report["newly_unsaved"])
+    if not report["start_in_main_area"]:
+        closed_by = ", ".join(b["blocker"] for b in report["start_area_closed_by"][:3])
+        unreal.log_warning(f"walkthrough_sweep: the PlayerStart is closed off ({len(reached)} spots) from the house's "
+                           f"main area ({len(main)} spots), mostly by {closed_by}; doors and rooms are also judged "
+                           f"from the main area")
+    doors_ok = sum(r["result"].startswith(("passes", "solid")) for r in report.get("doors_main_area", report["doors"]))
+    rooms_ok = sum(r["result"] == "reached" for r in report.get("rooms_main_area", report["rooms"]))
     unreal.log(f"walkthrough_sweep: {doors_ok} of {len(report['doors'])} doors as expected; {rooms_ok} of "
                f"{len(report['rooms'])} rooms reached within {ROOM_OK_M:g} m of their probe; upper floor "
                f"{'reached' if report['upper_floor_reached'] else 'NOT reached'}; {report['seconds']} s; "
-               f"{'changed nothing' if report['changed_nothing'] else 'WARNING: newly unsaved ' + str(report['newly_unsaved'])}")
+               f"{'changed nothing' if report['changed_nothing'] else 'WARNING: newly unsaved ' + unsaved}")
 
 
 def main():
