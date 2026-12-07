@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S17 is done: the owner approved the walkthrough (D060); TOUR-001 is done.** Milestone backup `ModelVIII-20261207T203726Z.zip`; the Unreal claim is released; PR #27 stays a draft until the owner asks to merge. Next: S18, the shot list and storyboard.
+Updated: 2026-12-07. **S18, the shot list and storyboard, has started: step 1, the read-only survey, is written ([session](sessions/2026-12-07-claude-s18-survey.md)) on `agent/claude-s18-storyboard-2026-12-07`.** It found what S18 must produce (CINEMATIC_PLAN.md, a storyboard frame per shot, the frame rate and the stills list for D010), what it can build on (S11's Movie Render Queue route and shot data, the five approved looks, the approved view sets, the 60 s original score), the views worth showing (the front and porch at twilight, the open-plan ground floor, the family room and the master bedroom by day), the open issues that could show on camera (LOOK-003, LOOK-006, the unlit bedside lamps, the scale cube), a first 16-shot, 91 s list, and a five-step list that awaits the owner's approval. Nothing changed in Unreal or Blender.
+
+Earlier, 2026-12-07. **S17 is done: the owner approved the walkthrough (D060); TOUR-001 is done.** Milestone backup `ModelVIII-20261207T203726Z.zip`; the Unreal claim is released; PR #27 stays a draft until the owner asks to merge. Next: S18, the shot list and storyboard.
 
 Earlier, 2026-12-07. **S17 step 6: the owner recorded the walk (80 s); the full recording is in iCloud Drive (SHA-256 matched) and a game-view-only proxy (the menu bar and Dock cut out) with a contact sheet is in evidence, checked frame by frame by the new `scripts/crop_clip.swift`** ([session](sessions/2026-12-07-claude-s17-step6.md)). Waiting on the owner's approval and Unreal closed for the milestone backup; then TOUR-001 is done and the claim released.
 

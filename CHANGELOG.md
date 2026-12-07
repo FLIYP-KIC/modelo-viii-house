@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — S18 started: the shot list and storyboard survey
+
+- Step 1, a read-only survey for the final film ([session](docs/sessions/2026-12-07-claude-s18-survey.md)): what the plan asks for, what can be reused (the S11 render route, the approved looks and views, the original score), which rooms and views are worth filming, the open issues that could show on camera, a first 16-shot, 91-second shot list and a five-step plan for the owner to approve. Nothing in the house or in Unreal changed.
+
 ## 2026-12-07 — S17 done: the walkthrough approved
 
 - The owner approved the walkthrough (D060): Play in the house level walks every room at eye height, through the doors and up the stairs, stopped by the furniture. TOUR-001 is done.
