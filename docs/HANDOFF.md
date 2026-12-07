@@ -1,6 +1,6 @@
 # Handoff to the next agent
 
-Updated 2026-12-07. **S17 step 5, the owner's Play walk, has started** ([session](sessions/2026-12-07-claude-s17-step5.md), its 18-stop route table); step 4 is done ([session](sessions/2026-12-07-claude-s17-step4.md)). Unreal changed in steps 3–4: back it up with Unreal closed (`archive_unreal.py`, `--prune`) before the claim is released. **Next action:** record the owner's walk results in the step 5 table; fix anything found on collision only (D058); then step 6.
+Updated 2026-12-07. **S17 step 5 is done: the owner walked the house in Play along the 18-stop route: "All fine"** ([session](sessions/2026-12-07-claude-s17-step5.md)). Unreal changed in steps 3–4: back it up with Unreal closed (`archive_unreal.py`, `--prune`) before the claim is released. **Next action:** step 6 (D058), after the owner says go: a short capture of the walk, TOUR-001 done, the milestone backup and the owner's approval.
 
 Earlier, 2026-12-07. **S17 step 3 is done** ([session](sessions/2026-12-07-claude-s17-step3.md)): `walkthrough_collision.py --apply` boxed 20 meshes (35 pieces), all read back exact; the walker's step is 25 cm. `walkthrough_collision.py --check` re-reads it any time; rerun `--apply` after any staging reimport. **Next action:** step 4, a read-only script that sweeps the walker's capsule (r 28 cm, half-height 88 cm) through every doorway and up the stairs and writes a room/door table; review it before the owner runs it. Claim held on the Unreal project.
 

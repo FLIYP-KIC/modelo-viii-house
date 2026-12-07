@@ -1,8 +1,9 @@
 # Changelog
 
-## 2026-12-07 — S17 step 5 started: the owner walks the house
+## 2026-12-07 — S17 step 5: the owner walked the house
 
 - A route of 18 stops through every reachable room, with what to check at each ([session](docs/sessions/2026-12-07-claude-s17-step5.md)).
+- Walked in Play by the owner: "All fine" — every room, door and the stair, the close spots included.
 
 ## 2026-12-07 — S17 step 4 done: where can the walker go?
 

@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-07. **S17 step 5 has started: the owner walks the house in Play along an 18-stop route** ([session](sessions/2026-12-07-claude-s17-step5.md)). Earlier the same day **step 4 was done**: after the living room's coffee table moved 25 cm back (D059), the walker can reach the whole house and the upper floor from the front hall ([session](sessions/2026-12-07-claude-s17-step4.md), [ground floor map](../evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-GF.png)). Unreal stays claimed.
+Updated: 2026-12-07. **S17 step 5 is done: the owner walked the whole house in Play, 18 stops including the close spots the sweep found: "All fine"** ([session](sessions/2026-12-07-claude-s17-step5.md)). Before it, **step 4**: after the living room's coffee table moved 25 cm back (D059), the walker can reach the whole house and the upper floor from the front hall ([session](sessions/2026-12-07-claude-s17-step4.md), [ground floor map](../evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-GF.png)). Next: step 6, the capture and approval. Unreal stays claimed.
 
 Earlier, 2026-12-07. **S17 step 3 is done: the 35 floor-standing staged pieces (20 meshes) now block the walker with one box each, verified by read-back (20 of 20, sizes exact); rugs, mats, wall and tabletop items stay without; the walker's step is 25 cm** ([session](sessions/2026-12-07-claude-s17-step3.md)). Next: step 4, the reachability sweep. Unreal stays claimed.
 
