@@ -98,7 +98,7 @@ Judged on the approved pictures (S15's final stills in golden hour and twilight,
 
 ## A first shot list (for the step 2 plan to refine)
 
-Sixteen shots and an end card, about 91 s at 24 fps (2,184 frames). Lenses on the full-frame filmback; moves slow and
+Sixteen shots and an end card, about 91 s at 30 fps (2,730 frames; the owner's choice, below). Lenses on the full-frame filmback; moves slow and
 eased, within the S11 limits except where noted. Positions start from the approved view sets and are refined and
 checked in step 2.
 
@@ -129,8 +129,8 @@ Defaults are in bold; each is an owner choice.
 
 1. **This survey** (done).
 2. **The written plan, offline.** `docs/CINEMATIC_PLAN.md` and a shot data file (`unreal/cinematics/s18_shots.json`,
-   in the S11 file's form, with a look per shot): the total length (**about 90 s**), the frame rate (**24 fps**,
-   matching the S11 clip and the old video, with a fifth fewer frames to render than 30), every shot from the first
+   in the S11 file's form, with a look per shot): the total length (**about 90 s**), the frame rate (**30 fps**, the owner's choice on
+   2026-12-07; the survey's first default was 24), every shot from the first
    list above with its lens, move, duration, look and key light, the transitions (**cuts inside a scene, a one-second
    dissolve where the time of day changes, a fade in and out**), the music (**the original synthesized score
    lengthened to the film by a new repository script in the same style; no download**), the title cards (**an opening
@@ -184,6 +184,12 @@ they are and keep them small in frame.
 - LOOK-003 and LOOK-006 stay open; DRAW-002 and RFI-016 (the stair) stay open.
 
 ## Next action
+
+**The owner's first answer (2026-12-07):** "Can we do 30 frames a second": yes. The frame rate default is now
+30 fps. It means a quarter more frames to render than 24 (2,730 against 2,184 for 91 s); at S11's measured 2.9 s a
+frame (inside, `day`) the final render grows from about 1.8 to about 2.2 hours, more for the lights-on and twilight
+shots (unmeasured). The storyboard frames, the music and the camera speed limits do not change. The rest of the list
+awaits the owner's approval.
 
 The owner approves the step list (or changes a default). Then step 2, the written plan, offline. No claim is held;
 Unreal stays closed.
