@@ -2593,6 +2593,21 @@
       "sha256": "0853c72c9260a926e442bec8cc886dde2526f6623c65f3dbb727e43b09b3c513"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-apply-20261207T184345Z.json",
+      "bytes": 792,
+      "sha256": "1356dc10bcd9aca31e91245737abe8cadd5d8cb61be64d47b693667fb3998284"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-collision-apply-20261207T184407Z.json",
+      "bytes": 52601,
+      "sha256": "fbe61296fe323456ef5608c22015da0c9ef81a7d8cb8f6fe8f6c8745986dc7b5"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-collision-check-20261207T184355Z.json",
+      "bytes": 39866,
+      "sha256": "87fd385ccd82cde8b039313a4bd84dda713041041d53b39bd97348af0d5b407e"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
