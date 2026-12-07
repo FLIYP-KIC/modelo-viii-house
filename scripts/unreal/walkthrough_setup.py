@@ -29,7 +29,8 @@ used in this project. A value Unreal does not expose, or one item that cannot be
    BP_Walker's package) and its class defaults:
    capsule radius 28 cm (56 cm wide: Door 7 is 63.1 cm) and half-height 88 cm (a 176 cm person); walking speed
    140 cm/s; no jump (JumpMaxCount 0 and jump speed 0: Space would lift the walker about 90 cm, onto counters); the body ("Mesh")
-   lowered to the capsule's foot (--mesh-z, default -88 cm); the arms ("FirstPersonMesh") hidden in game.
+   lowered in the capsule (--mesh-z, default -93.5 cm, measured to put the eyes at 162 cm); the arms
+   ("FirstPersonMesh") hidden in game.
    The eye height is not a number here: the template's camera rides the arms' head socket (inferred from its turn in
    the inspection), so the body's height sets it. --measure reads it in Play; --apply --mesh-z <value> corrects it.
 3. Makes or reuses /Game/House/Walkthrough/GM_Walkthrough, a child of the First Person game mode (its controller and
@@ -77,7 +78,7 @@ FP_GAME_MODE = "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode"
 CAPSULE_RADIUS_CM, CAPSULE_HALF_HEIGHT_CM = 28.0, 88.0
 WALK_SPEED_CM_S = 140.0
 JUMP_MAX_COUNT = 0
-DEFAULT_MESH_Z_CM = -88.0  # the body's feet at the capsule's foot, as the template's -96 for its 96 cm half-height
+DEFAULT_MESH_Z_CM = -93.5  # measured in Play 2026-12-07: -88 (feet at the capsule's foot) gave eyes at 167.5 cm
 TARGET_EYE_CM = 162.0
 GROUND_FLOOR_TOP_CM = 0.762  # tile top, staging.json's "purpose"
 TOLERANCE = 0.01

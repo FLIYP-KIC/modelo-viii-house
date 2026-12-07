@@ -1,0 +1,35 @@
+{
+ "run_at_utc": "2026-12-07T17:29:55+00:00",
+ "mode": "measure",
+ "game_mode": "/Game/House/Walkthrough/GM_Walkthrough.GM_Walkthrough_C",
+ "pawn_class": "/Game/House/Walkthrough/BP_Walker.BP_Walker_C",
+ "capsule_radius_cm": 28.0,
+ "capsule_half_height_cm": 88.0,
+ "max_walk_speed": 140.0,
+ "jump_max_count": 0,
+ "arms_hidden_in_game": true,
+ "arms_attached_to": {
+  "parent": "CharacterMesh0",
+  "socket": "None"
+ },
+ "camera_attached_to": {
+  "parent": "FirstPersonMesh",
+  "socket": "head"
+ },
+ "pawn_location_cm": [
+  70.0,
+  -700.0,
+  90.912
+ ],
+ "camera_location_cm": [
+  56.544,
+  -700.0,
+  168.281
+ ],
+ "capsule_foot_z_cm": 2.912,
+ "eye_above_capsule_foot_cm": 165.369,
+ "on_ground_floor": true,
+ "eye_above_ground_floor_cm": 167.519,
+ "mesh_z_cm": -88.0,
+ "mesh_z_for_target_eye_cm": -93.5
+}

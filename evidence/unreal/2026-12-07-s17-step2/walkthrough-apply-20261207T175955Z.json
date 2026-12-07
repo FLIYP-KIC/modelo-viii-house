@@ -1,0 +1,26 @@
+{
+ "run_at_utc": "2026-12-07T17:59:55+00:00",
+ "mode": "apply",
+ "level": "/Game/House/Maps/L_House",
+ "mesh_z_cm": -93.5,
+ "finished": true,
+ "override_before": "/Game/House/Walkthrough/GM_Walkthrough.GM_Walkthrough_C",
+ "walker": {
+  "capsule_radius_cm": 28.0,
+  "capsule_half_height_cm": 88.0,
+  "max_walk_speed": 140.0,
+  "jump_z_velocity": 0.0,
+  "jump_max_count": 0,
+  "mesh_relative_location": [
+   -20.0,
+   -0.0,
+   -93.5
+  ],
+  "arms_hidden_in_game": true,
+  "arms_template": "/Game/House/Walkthrough/BP_Walker.BP_Walker_C:FirstPersonMesh_GEN_VARIABLE"
+ },
+ "game_mode_pawn": "/Game/House/Walkthrough/BP_Walker.BP_Walker_C",
+ "level_game_mode_override": "/Game/House/Walkthrough/GM_Walkthrough.GM_Walkthrough_C",
+ "created": [],
+ "unsaved_after": []
+}

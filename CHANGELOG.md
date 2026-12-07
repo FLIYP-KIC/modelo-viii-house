@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 — S17 step 2: the walkthrough character, built and measured
+
+- New in Unreal: `BP_Walker`, a first-person walker 56 cm wide (it passes the half bath's 63.1 cm door), walking at 1.4 m/s with no jump and no arms on screen, and `GM_Walkthrough`, which Play uses in the house level only.
+- Its eyes measure 162.0 cm above the ground floor in Play ([session](docs/sessions/2026-12-07-claude-s17-step2.md)). `walkthrough_setup.py` now defaults to that body height.
+- Furniture does not block it yet; that is step 3.
+
 ## 2026-12-07 — S17 step 2 begins: the list approved (D058), a read-only inspection script
 
 - The owner approved the S17 step list with every default (D058).

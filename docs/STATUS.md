@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S17 step 2 has started: the owner approved the step list with every default ("Approve the list", D058).** A read-only inspection pass, `scripts/unreal/walkthrough_setup.py --inspect`, reads what Play uses in L_House before anything is built ([session](sessions/2026-12-07-claude-s17-step2.md)); the Unreal project is claimed.
+Updated: 2026-12-07. **S17 step 2 is done: the walkthrough character is built and measured in Play.** `BP_Walker` (56 cm wide, so it fits Door 7's 63.1 cm; 1.4 m/s; no jump; arms hidden) is spawned by `GM_Walkthrough`, set on L_House only; its eyes measure 162.0 cm above the ground floor at the PlayerStart, and its camera rides the arms' `head` bone (verified). Furniture still blocks nothing (step 3 next). Unreal stays claimed ([session](sessions/2026-12-07-claude-s17-step2.md)).
+
+Earlier, 2026-12-07. **S17 step 2 started: the owner approved the step list with every default ("Approve the list", D058).** A read-only inspection pass, `scripts/unreal/walkthrough_setup.py --inspect`, reads what Play uses in L_House before anything is built ([session](sessions/2026-12-07-claude-s17-step2.md)); the Unreal project is claimed.
 
 Earlier, 2026-12-06. **S17, the interactive walkthrough (TOUR-001), has started: step 1, the read-only survey, is written ([session](sessions/2026-12-06-claude-s17-survey.md)) on `agent/claude-s17-walkthrough-2026-12-06`.** It found the pawn too wide for Door 7 (34 cm radius against a 63.1 cm opening), the project's default game mode set to Third Person, and the staged furniture probably without collision; it proposes a six-step list (a 28 cm, 162 cm-eye, 1.4 m/s walker; box collision on furniture; an automatic reachability sweep; the owner's Play walk; a capture) that awaits the owner's approval. Nothing changed in Unreal or Blender.
 

@@ -2568,9 +2568,29 @@
       "sha256": "18c5dacc3c3bc496d2b541e70997234c44a4aeb9bfac5d889738426cca7a0044"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-apply-20261207T153853Z.json",
+      "bytes": 793,
+      "sha256": "714b9efb0fb99fa1e34ae4aa3c339d0e2af119bd00788f7a2c48d983c646bac1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-apply-20261207T175955Z.json",
+      "bytes": 762,
+      "sha256": "9bdda18f235a851d71441b4acd48e664a7873b71b82dfe774f62a89bf3c5d2bd"
+    },
+    {
       "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-inspect-20261207T145229Z.json",
       "bytes": 43502,
       "sha256": "8e8634481cd69f145926978e0b6b5f24a88b056a689beda1b21a032f08791032"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-measure-20261207T172955Z.json",
+      "bytes": 801,
+      "sha256": "920d0659b7efa7465392999ec71d643f0edd0fca4f8f015d93ab56d4ccceed3e"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-measure-20261207T180132Z.json",
+      "bytes": 801,
+      "sha256": "0853c72c9260a926e442bec8cc886dde2526f6623c65f3dbb727e43b09b3c513"
     },
     {
       "path": "evidence/v1/model-checks-initial.json",
