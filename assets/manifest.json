@@ -2608,6 +2608,21 @@
       "sha256": "87fd385ccd82cde8b039313a4bd84dda713041041d53b39bd97348af0d5b407e"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-map-GF.png",
+      "bytes": 51853,
+      "sha256": "d1bb7833ae82469b2d337574e4d6a2b24c40db4b91438c07ede544535977894d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-map-UF.png",
+      "bytes": 80450,
+      "sha256": "987bc66c7ebfcfd7754c41dbeeea686e8c8be5dde0a4a8af541ea8647dc0b39d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-sweep-20261207T192239Z.json",
+      "bytes": 556041,
+      "sha256": "68bb860d10ff5d4001b701daa7482a3f6817576a3fdcf11dd57d9ee803d00c41"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"

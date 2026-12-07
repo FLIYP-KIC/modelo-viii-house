@@ -51,7 +51,7 @@ def draw(report, band, out):
         ax.plot(x, y, marker="+", markersize=6, color="black")
         ax.annotate(room["room"], (x, y), xytext=(3, -8), textcoords="offset points", fontsize=5.5)
     extra = "; light green: the main area, closed off from the start" if "doors_main_area" in report else ""
-    ax.set_title(f"{FLOOR_NAMES[band]}: where the walker reached (green{extra}) — run {report['run_at_utc']}",
+    ax.set_title(f"{FLOOR_NAMES[band]}: where the walker reached (green{extra})\nrun {report['run_at_utc']}",
                  fontsize=8)
     ax.set_xlabel("x (m)", fontsize=7)
     ax.set_ylabel("y (m), front at the bottom", fontsize=7)
