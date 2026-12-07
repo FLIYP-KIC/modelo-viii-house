@@ -58,8 +58,10 @@ DOOR_REACH_CM, DOOR_STEP_CM, DOOR_JOIN_CM = 80.0, 5.0, 7.5
 SIDE_CM = 60.0
 ROOM_OK_M = 1.0
 QUERY_ON = ("QUERY_ONLY", "QUERY_AND_PHYSICS", "QUERY_AND_PROBE")
-# WorldStatic, WorldDynamic, PhysicsBody, Vehicle, Destructible (not Pawn)
-OBJECT_TYPES = [getattr(unreal.ObjectTypeQuery, f"OBJECT_TYPE_QUERY{n}") for n in (1, 2, 4, 5, 6)]
+# WorldStatic, WorldDynamic, PhysicsBody, Vehicle, Destructible (not Pawn); UE 5.8 names them by channel
+OBJECT_TYPES = [getattr(unreal.ObjectTypeQuery, name, None) or getattr(unreal.ObjectTypeQuery, f"OBJECT_TYPE_QUERY{n}")
+                for name, n in (("ECC_WORLD_STATIC", 1), ("ECC_WORLD_DYNAMIC", 2), ("ECC_PHYSICS_BODY", 4),
+                                ("ECC_VEHICLE", 5), ("ECC_DESTRUCTIBLE", 6))]
 MAX_RETRACES = 8
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 
@@ -97,7 +99,10 @@ class Probe:
             self.ignore + ignore, unreal.DrawDebugTrace.NONE, True)
         if hit is None:
             return None
-        parts = unreal.GameplayStatics.break_hit_result(hit)
+        # GameplayStatics.BreakHitResult is the struct's native break: Python hides it and to_tuple() calls it, its
+        # outputs in order (blocking hit, initial overlap, time, distance, location, impact point, normal, impact
+        # normal, physical material, actor, component, ...)
+        parts = hit.to_tuple()
         return {"z": parts[5].z, "normal_z": parts[7].z, "started_inside": bool(parts[1]), "actor": parts[9],
                 "component": parts[10]}
 
