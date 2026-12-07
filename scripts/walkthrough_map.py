@@ -19,8 +19,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import ListedColormap  # noqa: E402
 
-CODES = {" ": 0, "#": 1, "^": 1, "?": 1, "o": 2, "t": 2, "R": 3}
-COLOURS = ListedColormap(["#ffffff", "#5b5b5b", "#e3e8d8", "#3f9b4f"])
+CODES = {" ": 0, "#": 1, "^": 1, "?": 1, "o": 2, "t": 4, "R": 3}
+COLOURS = ListedColormap(["#ffffff", "#5b5b5b", "#e3e8d8", "#3f9b4f", "#f3efe2"])
 DOOR_COLOURS = {"passes": "#1f5fbf", "passes, tight": "#d98a00", "solid by design": "#7a3db8"}
 FLOOR_NAMES = {"GF": "Ground floor", "UF": "Upper floor"}
 
@@ -33,7 +33,7 @@ def draw(report, band, out):
     width, height = len(rows[0]), len(rows)
     extent = (x0 - cell / 2, x0 + (width - 0.5) * cell, y0 - cell / 2, y0 + (height - 0.5) * cell)
     fig, ax = plt.subplots(figsize=(7, 7 * height / width + 1.2), dpi=150)
-    ax.imshow(grid, cmap=COLOURS, vmin=0, vmax=3, origin="lower", extent=extent, interpolation="nearest")
+    ax.imshow(grid, cmap=COLOURS, vmin=0, vmax=4, origin="lower", extent=extent, interpolation="nearest")
     for door in report["doors"]:
         if door["floor"] != band:
             continue
@@ -72,7 +72,8 @@ def main():
     out = args.out or args.report.parent
     out.mkdir(parents=True, exist_ok=True)
     for band in report["map"]:
-        print(draw(report, band, out))
+        if band != "labels":
+            print(draw(report, band, out))
 
 
 if __name__ == "__main__":

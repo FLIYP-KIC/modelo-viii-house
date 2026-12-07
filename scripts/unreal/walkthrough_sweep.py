@@ -310,23 +310,34 @@ def room_rows(reached, places, doors):
 
 
 def map_rows(cells, reached):
+    """Per floor: a character per spot, the surface height (cm) and the first thing that blocks it (an index into
+    "labels"), so a blocked line on the map can be traced to the object that makes it."""
     marks = {"free": "o", "blocked": "#", "steep": "^", "none": " ", "unresolved": "?"}
-    out = {}
+    labels, label_index, out = [], {}, {}
     for band in BANDS:
         keys = [k for k in cells if k[0] == band]
         ix0, iy0 = min(k[1] for k in keys), min(k[2] for k in keys)
-        rows = []
+        rows, z_rows, by_rows = [], [], []
         for iy in range(iy0, max(k[2] for k in keys) + 1):
-            row = ""
+            row, z_row, by_row = "", [], []
             for ix in range(ix0, max(k[1] for k in keys) + 1):
-                state, z, _ = cells[(band, ix, iy)]
+                state, z, blockers = cells[(band, ix, iy)]
+                z_row.append(None if z is None else round(z))
+                if blockers:
+                    label_index.setdefault(blockers[0], len(labels))
+                    if label_index[blockers[0]] == len(labels):
+                        labels.append(blockers[0])
+                by_row.append(label_index[blockers[0]] if blockers else -1)
                 mark = "R" if (band, ix, iy) in reached else marks[state]
                 if mark == "o" and z is not None and abs(z - BANDS[band][2]) > STEP_CM:
                     mark = "t"  # free, but on top of something (a table, a counter) or on a stair tread
                 row += mark
             rows.append(row)
+            z_rows.append(z_row)
+            by_rows.append(by_row)
         out[band] = {"origin_m": [round(v, 3) for v in cell_xy((band, ix0, iy0))], "cell_m": CELL_CM / 100.0,
-                     "rows_by_y": rows, "floor_cm": BANDS[band][2]}
+                     "rows_by_y": rows, "floor_cm": BANDS[band][2], "z_cm_rows": z_rows, "blocked_by_rows": by_rows}
+    out["labels"] = labels
     return out
 
 
@@ -366,6 +377,11 @@ def sweep():
                             for state in ("free", "blocked", "steep", "none", "unresolved")}
         report["counts"]["reached"] = len(reached)
         report["map"] = map_rows(cells, reached)
+        tally = {}
+        for state, _, blockers in cells.values():
+            for label in blockers[:1]:
+                tally[label] = tally.get(label, 0) + 1
+        report["blocked_spots_by_first_blocker"] = dict(sorted(tally.items(), key=lambda kv: -kv[1]))
         report["finished"] = True
     finally:
         after = dirty_packages()
