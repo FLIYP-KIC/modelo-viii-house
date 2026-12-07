@@ -620,3 +620,21 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Trigger:** S17 step 4's reachability sweep ([session](sessions/2026-12-07-claude-s17-step4.md), [ground floor map](../evidence/unreal/2026-12-07-s17-step4/walkthrough-map-GF.png)): the front hall, where the walk starts, is closed in: the 130 cm round coffee table stood 28 cm from the sofa and its near edge 48 cm from the powder room's back wall, and the walker is 56 cm wide. Bedroom 3's nightstand 1 stands in front of the right half of its walk-in closet's door, leaving about 37 cm. Asked what should happen to each: **"Move it 25 cm back"** (the recommended option) and, for the nightstand, **"Leave it"**.
 - **What it means:** in `unreal/staging/staging.json` the coffee table moves from y 8.85 to 9.10 m (x unchanged), and the succulent on it with it (y 8.72 to 8.97 m); its near edge then stands about 73 cm from the powder room's wall (about 70 cm at *Hacienda Esmeralda*), still on the rug and in front of the sofa. This changes S11's approved staging (D025, D057) by this one move. Bedroom 3's nightstand 1 and its lamp stay: the walk-in closet (13) of bedroom 3 is off the walk, and the Play walk need not enter it.
 - **Why:** the walk must be able to leave the front hall; the nightstand is the owner's choice of furnishing over reaching that closet.
+
+## D060 — the walkthrough approved: S17 done, TOUR-001 done (owner: "Approve, Unreal closed", 2026-12-07)
+
+- **Trigger:** S17 step 6 ([session](sessions/2026-12-07-claude-s17-step6.md)): the owner's 80 s capture of the walk,
+  shown as a game-view proxy and a frame sheet ([proxy](../evidence/unreal/2026-12-07-s17-step6/walk-proxy-640x318.mp4),
+  [sheet](../evidence/unreal/2026-12-07-s17-step6/walk-every-5s.jpg)); asked "Approve the walkthrough (S17) as done, and
+  quit Unreal (Don't Save)?"
+- **Answer:** "Approve, Unreal closed".
+- **What it means:** the in-editor walkthrough is done (D010: no packaged app): Play in `L_House` starts at the
+  PlayerStart 1 m inside Door 1 with `BP_Walker` (56 cm wide, eyes at 162 cm, 1.4 m/s, no jump, 25 cm step) under
+  `GM_Walkthrough`; the 35 floor-standing staged pieces block it (D058); the living room's coffee table stands 25 cm
+  further back (D059). The walker reaches every room on the room list but three, none of them a fault: bedroom 3's
+  walk-in closet (behind nightstand 1, the owner's choice, D059), the storage closet (entered from the carport through
+  Door 4, outside the walk while Doors 1–3 stay solid, D019) and "Closet (19)", the plumbing riser. The owner's Play walk
+  found every stop fine (step 5). TOUR-001 is done. The milestone backup is `ModelVIII-20261207T203726Z.zip`.
+- **Why:** the plan's S17 exit is TOUR-001 done; the approval list (D058) ends with the owner's approval. The PR stays a
+  draft until the owner asks to merge it.
+

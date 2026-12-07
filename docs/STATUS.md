@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S17 step 6 under way: the owner recorded the walk (80 s); the full recording is in iCloud Drive (SHA-256 matched) and a game-view-only proxy (the menu bar and Dock cut out) with a contact sheet is in evidence, checked frame by frame by the new `scripts/crop_clip.swift`** ([session](sessions/2026-12-07-claude-s17-step6.md)). Waiting on the owner's approval and Unreal closed for the milestone backup; then TOUR-001 is done and the claim released.
+Updated: 2026-12-07. **S17 is done: the owner approved the walkthrough (D060); TOUR-001 is done.** Milestone backup `ModelVIII-20261207T203726Z.zip`; the Unreal claim is released; PR #27 stays a draft until the owner asks to merge. Next: S18, the shot list and storyboard.
+
+Earlier, 2026-12-07. **S17 step 6: the owner recorded the walk (80 s); the full recording is in iCloud Drive (SHA-256 matched) and a game-view-only proxy (the menu bar and Dock cut out) with a contact sheet is in evidence, checked frame by frame by the new `scripts/crop_clip.swift`** ([session](sessions/2026-12-07-claude-s17-step6.md)). Waiting on the owner's approval and Unreal closed for the milestone backup; then TOUR-001 is done and the claim released.
 
 Earlier, 2026-12-07. **S17 step 5 is done: the owner walked the whole house in Play, 18 stops including the close spots the sweep found: "All fine"** ([session](sessions/2026-12-07-claude-s17-step5.md)). Before it, **step 4**: after the living room's coffee table moved 25 cm back (D059), the walker can reach the whole house and the upper floor from the front hall ([session](sessions/2026-12-07-claude-s17-step4.md), [ground floor map](../evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-GF.png)). Next: step 6, the capture and approval. Unreal stays claimed.
 

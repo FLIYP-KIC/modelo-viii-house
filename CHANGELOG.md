@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S17 done: the walkthrough approved
+
+- The owner approved the walkthrough (D060): Play in the house level walks every room at eye height, through the doors and up the stairs, stopped by the furniture. TOUR-001 is done.
+- Milestone backup `ModelVIII-20261207T203726Z.zip` in iCloud Drive (verified); one older backup moved to the Trash under the keep-three rule.
+
 ## 2026-12-07 — S17 step 6: the walk on film
 
 - The owner recorded the walk in Play (80 s). The full recording is kept privately in iCloud Drive; a small copy cut to the game view only (no menu bar or Dock) and a frame-every-5-seconds sheet are in `evidence/unreal/2026-12-07-s17-step6/` ([session](docs/sessions/2026-12-07-claude-s17-step6.md)).

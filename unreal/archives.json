@@ -437,7 +437,8 @@
    "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
    "git_tree_had_changes": false,
    "note": "S16 step 3: the appliances in Unreal (group 09 reimported, D051), two appliance finish variants and the cooktop without Nanite (D054)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-07T20:37:55+00:00"
   },
   {
    "name": "ModelVIII-20261206T162252Z.zip",
@@ -467,6 +468,21 @@
    "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
    "git_tree_had_changes": false,
    "note": "S16 done: the staging approved (D057), final stills in day and day-lights-on",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261207T203726Z.zip",
+   "created_utc": "2026-12-07T20:37:26+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759326788,
+   "sha256": "a2299d007a1f667923c07aa46b666b7137384b3e6688c0fb5f03a262e07d9263",
+   "files": 1900,
+   "tree_sha256": "d3e8b45ba388e438f2f3f9b3780ff7adffcdbdd4ddf980bc315977ba6a8c9c55",
+   "git_head": "a0f56ba65f9d1710edc8c10b36dc299e96b9fc69",
+   "git_tree_had_changes": false,
+   "note": "S17 done: walkthrough (BP_Walker, GM_Walkthrough, furniture collision, D059 coffee table)",
    "milestone": true
   }
  ]
