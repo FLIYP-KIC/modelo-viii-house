@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S17 step 3 is done: the 35 floor-standing staged pieces (20 meshes) now block the walker with one box each, verified by read-back (20 of 20, sizes exact); rugs, mats, wall and tabletop items stay without; the walker's step is 25 cm** ([session](sessions/2026-12-07-claude-s17-step3.md)). Next: step 4, the reachability sweep. Unreal stays claimed.
+Updated: 2026-12-07. **S17 step 4's read-only reachability sweep is written and reviewed, awaiting the owner's run** (`scripts/unreal/walkthrough_sweep.py`, map by `scripts/walkthrough_map.py`; [session](sessions/2026-12-07-claude-s17-step4.md)).
+
+Earlier, 2026-12-07. **S17 step 3 is done: the 35 floor-standing staged pieces (20 meshes) now block the walker with one box each, verified by read-back (20 of 20, sizes exact); rugs, mats, wall and tabletop items stay without; the walker's step is 25 cm** ([session](sessions/2026-12-07-claude-s17-step3.md)). Next: step 4, the reachability sweep. Unreal stays claimed.
 
 Earlier, 2026-12-07. **S17 step 2 is done: the walkthrough character is built and measured in Play.** `BP_Walker` (56 cm wide, so it fits Door 7's 63.1 cm; 1.4 m/s; no jump; arms hidden) is spawned by `GM_Walkthrough`, set on L_House only; its eyes measure 162.0 cm above the ground floor at the PlayerStart, and its camera rides the arms' `head` bone (verified). Furniture still blocks nothing (step 3 next). Unreal stays claimed ([session](sessions/2026-12-07-claude-s17-step2.md)).
 

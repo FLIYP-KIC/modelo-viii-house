@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — S17 step 4 written: where can the walker go?
+
+- New read-only `scripts/unreal/walkthrough_sweep.py` maps every spot on both floors where the walker can stand, floods out from the front door to see what it can reach, and tests every doorway; `scripts/walkthrough_map.py` draws the result as a plan per floor ([session](docs/sessions/2026-12-07-claude-s17-step4.md)).
+
 ## 2026-12-07 — S17 step 3: furniture that blocks the walker
 
 - New `scripts/unreal/walkthrough_collision.py` gives the 35 floor-standing staged pieces (beds, sofas, tables, chairs, cabinets, the two floor plants) a collision box, so the walker stops at them; rugs, mats and everything on furniture or walls stay without ([session](docs/sessions/2026-12-07-claude-s17-step3.md)).
