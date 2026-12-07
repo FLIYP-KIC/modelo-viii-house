@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S17 step 3 written: furniture that blocks the walker
+
+- New `scripts/unreal/walkthrough_collision.py` gives the 35 floor-standing staged pieces (beds, sofas, tables, chairs, cabinets, the two floor plants) a collision box, so the walker stops at them; rugs, mats and everything on furniture or walls stay without ([session](docs/sessions/2026-12-07-claude-s17-step3.md)).
+- The walker's step height drops to 25 cm so it cannot climb onto the low coffee table; the stairs still work.
+
 ## 2026-12-07 — S17 step 2: the walkthrough character, built and measured
 
 - New in Unreal: `BP_Walker`, a first-person walker 56 cm wide (it passes the half bath's 63.1 cm door), walking at 1.4 m/s with no jump and no arms on screen, and `GM_Walkthrough`, which Play uses in the house level only.

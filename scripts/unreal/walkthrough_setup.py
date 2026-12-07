@@ -28,7 +28,8 @@ used in this project. A value Unreal does not expose, or one item that cannot be
    component templates (SubobjectDataSubsystem, as the Blueprint editor does; refused if a template is not in
    BP_Walker's package) and its class defaults:
    capsule radius 28 cm (56 cm wide: Door 7 is 63.1 cm) and half-height 88 cm (a 176 cm person); walking speed
-   140 cm/s; no jump (JumpMaxCount 0 and jump speed 0: Space would lift the walker about 90 cm, onto counters); the body ("Mesh")
+   140 cm/s; a step height of 25 cm (S17 step 3: the template's 45 cm would climb the 39 cm coffee table once furniture
+   blocks; the stair's risers are 17.3 cm); no jump (JumpMaxCount 0 and jump speed 0: Space would lift the walker about 90 cm, onto counters); the body ("Mesh")
    lowered in the capsule (--mesh-z, default -93.5 cm, measured to put the eyes at 162 cm); the arms
    ("FirstPersonMesh") hidden in game.
    The eye height is not a number here: the template's camera rides the arms' head socket (inferred from its turn in
@@ -77,6 +78,7 @@ FP_CHARACTER = "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter"
 FP_GAME_MODE = "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode"
 CAPSULE_RADIUS_CM, CAPSULE_HALF_HEIGHT_CM = 28.0, 88.0
 WALK_SPEED_CM_S = 140.0
+MAX_STEP_HEIGHT_CM = 25.0
 JUMP_MAX_COUNT = 0
 DEFAULT_MESH_Z_CM = -93.5  # measured in Play 2026-12-07: -88 (feet at the capsule's foot) gave eyes at 167.5 cm
 TARGET_EYE_CM = 162.0
@@ -415,6 +417,7 @@ def set_walker(bp, mesh_z):
     movement = editable(bp, "CharacterMovement")
     movement.set_editor_property("max_walk_speed", WALK_SPEED_CM_S)
     movement.set_editor_property("jump_z_velocity", 0.0)
+    movement.set_editor_property("max_step_height", MAX_STEP_HEIGHT_CM)
     mesh = editable(bp, "Mesh")
     place = mesh.get_editor_property("relative_location")
     mesh.set_editor_property("relative_location", unreal.Vector(place.x, place.y, mesh_z))
@@ -428,12 +431,14 @@ def set_walker(bp, mesh_z):
             "capsule_half_height_cm": capsule.get_unscaled_capsule_half_height(),
             "max_walk_speed": movement.get_editor_property("max_walk_speed"),
             "jump_z_velocity": movement.get_editor_property("jump_z_velocity"),
+            "max_step_height_cm": movement.get_editor_property("max_step_height"),
             "jump_max_count": cdo.get_editor_property("jump_max_count"),
             "mesh_relative_location": plain(cdo.get_editor_property("mesh").get_editor_property("relative_location")),
             "arms_hidden_in_game": editable(bp, "FirstPersonMesh").get_editor_property("hidden_in_game"),
             "arms_template": editable(bp, "FirstPersonMesh").get_path_name()}
     wanted = {"capsule_radius_cm": CAPSULE_RADIUS_CM, "capsule_half_height_cm": CAPSULE_HALF_HEIGHT_CM,
-              "max_walk_speed": WALK_SPEED_CM_S, "jump_z_velocity": 0.0, "jump_max_count": JUMP_MAX_COUNT}
+              "max_walk_speed": WALK_SPEED_CM_S, "jump_z_velocity": 0.0, "jump_max_count": JUMP_MAX_COUNT,
+              "max_step_height_cm": MAX_STEP_HEIGHT_CM}
     wrong = [k for k, v in wanted.items() if not close(back[k], v)]
     if not close(back["mesh_relative_location"][2], mesh_z):
         wrong.append("mesh_relative_location")
@@ -518,7 +523,8 @@ def apply(mesh_z):
         unreal.log(f"walkthrough_setup (apply): report {output}")
     walker = report["walker"]
     unreal.log(f"walkthrough_setup (apply): BP_Walker r {walker['capsule_radius_cm']} cm, half-height "
-               f"{walker['capsule_half_height_cm']} cm, {walker['max_walk_speed']} cm/s, jumps {walker['jump_max_count']}, "
+               f"{walker['capsule_half_height_cm']} cm, {walker['max_walk_speed']} cm/s, step {walker['max_step_height_cm']} cm, "
+               f"jumps {walker['jump_max_count']}, "
                f"body z {mesh_z} cm, arms hidden; L_House override {report['level_game_mode_override']}; saved")
 
 
@@ -609,6 +615,7 @@ def measure():
               "pawn_class": pawn.get_class().get_path_name(),
               "capsule_radius_cm": capsule.get_scaled_capsule_radius(), "capsule_half_height_cm": half,
               "max_walk_speed": pawn.get_editor_property("character_movement").get_editor_property("max_walk_speed"),
+              "max_step_height_cm": pawn.get_editor_property("character_movement").get_editor_property("max_step_height"),
               "jump_max_count": pawn.get_editor_property("jump_max_count"),
               "arms_hidden_in_game": arms.get_editor_property("hidden_in_game"),
               "arms_attached_to": attachment(arms), "camera_attached_to": attachment(lens),

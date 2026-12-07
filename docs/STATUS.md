@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S17 step 2 is done: the walkthrough character is built and measured in Play.** `BP_Walker` (56 cm wide, so it fits Door 7's 63.1 cm; 1.4 m/s; no jump; arms hidden) is spawned by `GM_Walkthrough`, set on L_House only; its eyes measure 162.0 cm above the ground floor at the PlayerStart, and its camera rides the arms' `head` bone (verified). Furniture still blocks nothing (step 3 next). Unreal stays claimed ([session](sessions/2026-12-07-claude-s17-step2.md)).
+Updated: 2026-12-07. **S17 step 3 is written, not yet run: box collision on the 35 floor-standing pieces (20 meshes), none on rugs, mats, wall or tabletop items, and a 25 cm step for the walker** (`scripts/unreal/walkthrough_collision.py`, reviewed; [session](sessions/2026-12-07-claude-s17-step3.md)).
+
+Earlier, 2026-12-07. **S17 step 2 is done: the walkthrough character is built and measured in Play.** `BP_Walker` (56 cm wide, so it fits Door 7's 63.1 cm; 1.4 m/s; no jump; arms hidden) is spawned by `GM_Walkthrough`, set on L_House only; its eyes measure 162.0 cm above the ground floor at the PlayerStart, and its camera rides the arms' `head` bone (verified). Furniture still blocks nothing (step 3 next). Unreal stays claimed ([session](sessions/2026-12-07-claude-s17-step2.md)).
 
 Earlier, 2026-12-07. **S17 step 2 started: the owner approved the step list with every default ("Approve the list", D058).** A read-only inspection pass, `scripts/unreal/walkthrough_setup.py --inspect`, reads what Play uses in L_House before anything is built ([session](sessions/2026-12-07-claude-s17-step2.md)); the Unreal project is claimed.
 
