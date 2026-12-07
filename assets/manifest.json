@@ -2568,6 +2568,101 @@
       "sha256": "18c5dacc3c3bc496d2b541e70997234c44a4aeb9bfac5d889738426cca7a0044"
     },
     {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-apply-20261207T153853Z.json",
+      "bytes": 793,
+      "sha256": "714b9efb0fb99fa1e34ae4aa3c339d0e2af119bd00788f7a2c48d983c646bac1"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-apply-20261207T175955Z.json",
+      "bytes": 762,
+      "sha256": "9bdda18f235a851d71441b4acd48e664a7873b71b82dfe774f62a89bf3c5d2bd"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-inspect-20261207T145229Z.json",
+      "bytes": 43502,
+      "sha256": "8e8634481cd69f145926978e0b6b5f24a88b056a689beda1b21a032f08791032"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-measure-20261207T172955Z.json",
+      "bytes": 801,
+      "sha256": "920d0659b7efa7465392999ec71d643f0edd0fca4f8f015d93ab56d4ccceed3e"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step2/walkthrough-measure-20261207T180132Z.json",
+      "bytes": 801,
+      "sha256": "0853c72c9260a926e442bec8cc886dde2526f6623c65f3dbb727e43b09b3c513"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-apply-20261207T184345Z.json",
+      "bytes": 792,
+      "sha256": "1356dc10bcd9aca31e91245737abe8cadd5d8cb61be64d47b693667fb3998284"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-collision-apply-20261207T184407Z.json",
+      "bytes": 52601,
+      "sha256": "fbe61296fe323456ef5608c22015da0c9ef81a7d8cb8f6fe8f6c8745986dc7b5"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step3/walkthrough-collision-check-20261207T184355Z.json",
+      "bytes": 39866,
+      "sha256": "87fd385ccd82cde8b039313a4bd84dda713041041d53b39bd97348af0d5b407e"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/staging-place-place-20261207T194143Z.json",
+      "bytes": 43401,
+      "sha256": "c4031bb870099f6c7cb52c756f6a9bb244f920e90557fcdca900592ca5b24427"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-collision-check-20261207T194149Z.json",
+      "bytes": 42925,
+      "sha256": "f7c1c7a0a53d7946894d944e40741ddc26bf6a36364af607f0db8649d5a03487"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-GF.png",
+      "bytes": 48337,
+      "sha256": "c18bfe38495b7348f047cd5bbcdd0351795259823a0b967545a00d0b3ef826fd"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-map-UF.png",
+      "bytes": 76552,
+      "sha256": "e38f3ffaa6b712fae3e50560b8e4725cbc4e2bb384557d06d3de591e8a1b3e3a"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/after-d059/walkthrough-sweep-20261207T194156Z.json",
+      "bytes": 542718,
+      "sha256": "0147362ac83154cec8f5fc95f11c37f7cbb0e378b3cca798d66635862b9f6977"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-map-GF.png",
+      "bytes": 51853,
+      "sha256": "d1bb7833ae82469b2d337574e4d6a2b24c40db4b91438c07ede544535977894d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-map-UF.png",
+      "bytes": 80450,
+      "sha256": "987bc66c7ebfcfd7754c41dbeeea686e8c8be5dde0a4a8af541ea8647dc0b39d"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step4/walkthrough-sweep-20261207T192239Z.json",
+      "bytes": 556041,
+      "sha256": "68bb860d10ff5d4001b701daa7482a3f6817576a3fdcf11dd57d9ee803d00c41"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-every-5s.jpg",
+      "bytes": 372264,
+      "sha256": "cbe2c3c9c47d3d466a1294db5119e39911c575df5a238fe5f7860e4fbcee4cf2"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-proxy-640x318.mp4",
+      "bytes": 7766010,
+      "sha256": "0001cd9895cf3fcfbc73db3729e1fcd0340acfc49f9b7e25df37b9d197c9cb78"
+    },
+    {
+      "path": "evidence/unreal/2026-12-07-s17-step6/walk-proxy-report.json",
+      "bytes": 1362,
+      "sha256": "3f2e7cd21a98dc2a69830b1d047b9425a63f5b7e0159bd4117b80cd53c2c5b66"
+    },
+    {
       "path": "evidence/v1/model-checks-initial.json",
       "bytes": 868,
       "sha256": "493fb60da6844d05c0b59ac2eae7b0dd5b763e51306679cfafc0bd7dc2117f73"
@@ -3684,8 +3779,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 22904,
-      "sha256": "0f5ec5772a08e13193ce3bfb0305bebfb7cbd6344015fa8289f4f779c1666c26"
+      "bytes": 23636,
+      "sha256": "fe4f65695199c5c85d88901e462c5f8704dda238aa280bda3563f7223a3cf0c0"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -3719,8 +3814,8 @@
     },
     {
       "path": "unreal/staging/staging.json",
-      "bytes": 25079,
-      "sha256": "a6b9f3ab83893d033a3e41c888a65fc29fa2894f09c0cc5d5709b1803d7d2632"
+      "bytes": 25187,
+      "sha256": "c1cced3c8013338de5238e4b1a46e665b38fd1ae2f66203736ae7a495990c978"
     }
   ]
 }

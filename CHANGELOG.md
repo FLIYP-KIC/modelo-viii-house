@@ -1,5 +1,52 @@
 # Changelog
 
+## 2026-12-07 — S17 done: the walkthrough approved
+
+- The owner approved the walkthrough (D060): Play in the house level walks every room at eye height, through the doors and up the stairs, stopped by the furniture. TOUR-001 is done.
+- Milestone backup `ModelVIII-20261207T203726Z.zip` in iCloud Drive (verified); one older backup moved to the Trash under the keep-three rule.
+
+## 2026-12-07 — S17 step 6: the walk on film
+
+- The owner recorded the walk in Play (80 s). The full recording is kept privately in iCloud Drive; a small copy cut to the game view only (no menu bar or Dock) and a frame-every-5-seconds sheet are in `evidence/unreal/2026-12-07-s17-step6/` ([session](docs/sessions/2026-12-07-claude-s17-step6.md)).
+- New `scripts/crop_clip.swift` makes that copy with built-in macOS frameworks and checks every frame's time and colour against what it wrote.
+
+## 2026-12-07 — S17 step 5: the owner walked the house
+
+- A route of 18 stops through every reachable room, with what to check at each ([session](docs/sessions/2026-12-07-claude-s17-step5.md)).
+- Walked in Play by the owner: "All fine" — every room, door and the stair, the close spots included.
+
+## 2026-12-07 — S17 step 4 done: where can the walker go?
+
+- After the coffee table moved (placed in Unreal, furniture collision still all good), the walker reaches every room but one closet and the upper floor from the front door; maps in `evidence/unreal/2026-12-07-s17-step4/after-d059/`.
+
+- New read-only `scripts/unreal/walkthrough_sweep.py` maps every spot on both floors where the walker can stand, floods out from the front door to see what it can reach, and tests every doorway; `scripts/walkthrough_map.py` draws the result as a plan per floor ([session](docs/sessions/2026-12-07-claude-s17-step4.md)).
+- The owner moved the living room's coffee table 25 cm back (D059) so the walk can leave the front hall; Bedroom 3's nightstand stays, its walk-in closet off the walk.
+- The fourth run is the result: 19 of 20 rooms and 12 of 16 doors as expected; the front hall is closed in by the living room's coffee table and Bedroom 3's walk-in closet door by a nightstand, both for the owner to decide; maps and report in `evidence/unreal/2026-12-07-s17-step4/`.
+- First runs in Unreal (read-only, changed nothing): the house and its stair form one walkable area, but the front hall is closed off by the living room's sofa and round coffee table (gaps of about 28 and 48 cm against a 56 cm walker), a staging finding for the owner. A sweep fault (a spot exactly on a rug's border or a pocket door's floor rail read as a wall) is fixed; the sweep now also judges every door from the house's main area when the start is closed off, and measures each door's clear width.
+
+## 2026-12-07 — S17 step 3: furniture that blocks the walker
+
+- New `scripts/unreal/walkthrough_collision.py` gives the 35 floor-standing staged pieces (beds, sofas, tables, chairs, cabinets, the two floor plants) a collision box, so the walker stops at them; rugs, mats and everything on furniture or walls stay without ([session](docs/sessions/2026-12-07-claude-s17-step3.md)).
+- The walker's step height drops to 25 cm so it cannot climb onto the low coffee table; the stairs still work.
+- Run in Unreal and verified: all 20 furniture meshes have one box exactly their size; nothing else changed.
+
+## 2026-12-07 — S17 step 2: the walkthrough character, built and measured
+
+- New in Unreal: `BP_Walker`, a first-person walker 56 cm wide (it passes the half bath's 63.1 cm door), walking at 1.4 m/s with no jump and no arms on screen, and `GM_Walkthrough`, which Play uses in the house level only.
+- Its eyes measure 162.0 cm above the ground floor in Play ([session](docs/sessions/2026-12-07-claude-s17-step2.md)). `walkthrough_setup.py` now defaults to that body height.
+- Furniture does not block it yet; that is step 3.
+
+## 2026-12-07 — S17 step 2 begins: the list approved (D058), a read-only inspection script
+
+- The owner approved the S17 step list with every default (D058).
+- New `scripts/unreal/walkthrough_setup.py --inspect` reads, without changing anything, which game mode and character Play uses in the house level, the character's size, speed and camera, the PlayerStart and the furniture's collision ([session](docs/sessions/2026-12-07-claude-s17-step2.md)).
+
+## 2026-12-06 — S17 step 1: the walkthrough survey
+
+- S17 (the interactive walkthrough, TOUR-001) has started with a read-only survey ([session](docs/sessions/2026-12-06-claude-s17-survey.md)), which also keeps the S17 start prompt for reuse.
+- Found: the template character is too wide for Door 7 (68 cm against 63.1 cm), the project's default game mode is Third Person, the outside is shut by the solid Doors 1–3 (D019), and the staged furniture probably has no collision (to confirm in Unreal).
+- Proposed a six-step list with defaults for the owner's approval. Nothing changed in Blender or Unreal.
+
 ## 2026-12-06 — S16 step 6: the final stills and the staging approval (D057); S16 done
 
 - Final stills of the 14 furnished views (`unreal/lookdev/views.json`'s new `s16-stills` set) in daylight and with the room lights on, each checked offline and looked at full size against the review checklist: [daylight, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg) ([session](docs/sessions/2026-12-06-claude-s16-step6.md)).

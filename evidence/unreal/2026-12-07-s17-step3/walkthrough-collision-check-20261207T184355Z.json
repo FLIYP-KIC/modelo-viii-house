@@ -1,0 +1,1558 @@
+{
+ "run_at_utc": "2026-12-07T18:43:55+00:00",
+ "mode": "check",
+ "meshes": [
+  {
+   "mesh": "/Game/House/Staging/art01_hacienda_esmeralda/art01_hacienda_esmeralda/StaticMeshes/art01_hacienda_esmeralda.art01_hacienda_esmeralda",
+   "box": false,
+   "pieces": [
+    "Art 1"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     80.0,
+     3.0,
+     78.8
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art02_dama_a_caballo/art02_dama_a_caballo/StaticMeshes/art02_dama_a_caballo.art02_dama_a_caballo",
+   "box": false,
+   "pieces": [
+    "Art 2"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     48.9,
+     3.0,
+     61.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art03_escuela_maestro_cordero/art03_escuela_maestro_cordero/StaticMeshes/art03_escuela_maestro_cordero.art03_escuela_maestro_cordero",
+   "box": false,
+   "pieces": [
+    "Art 3"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     80.0,
+     3.0,
+     56.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art04_l_etudiant/art04_l_etudiant/StaticMeshes/art04_l_etudiant.art04_l_etudiant",
+   "box": false,
+   "pieces": [
+    "Art 4"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     70.0,
+     3.0,
+     80.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art05_hacienda_aurora/art05_hacienda_aurora/StaticMeshes/art05_hacienda_aurora.art05_hacienda_aurora",
+   "box": false,
+   "pieces": [
+    "Art 5"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     96.0,
+     3.0,
+     60.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art06_monte_de_los_cabros/art06_monte_de_los_cabros/StaticMeshes/art06_monte_de_los_cabros.art06_monte_de_los_cabros",
+   "box": false,
+   "pieces": [
+    "Art 6"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     70.0,
+     3.0,
+     68.8
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art07_hijas_del_gobernador/art07_hijas_del_gobernador/StaticMeshes/art07_hijas_del_gobernador.art07_hijas_del_gobernador",
+   "box": false,
+   "pieces": [
+    "Art 7"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     61.1,
+     3.0,
+     82.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art08_hacienda_la_fortuna/art08_hacienda_la_fortuna/StaticMeshes/art08_hacienda_la_fortuna.art08_hacienda_la_fortuna",
+   "box": false,
+   "pieces": [
+    "Art 8"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     86.0,
+     3.0,
+     57.8
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/art09_ceiba_de_ponce/art09_ceiba_de_ponce/StaticMeshes/art09_ceiba_de_ponce.art09_ceiba_de_ponce",
+   "box": false,
+   "pieces": [
+    "Art 9"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     78.0,
+     3.0,
+     60.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/bath_mat_shower/bath_mat_shower/StaticMeshes/bath_mat_shower.bath_mat_shower",
+   "box": false,
+   "pieces": [
+    "Master shower mat"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     75.0,
+     50.0,
+     1.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/bath_mat_small/bath_mat_small/StaticMeshes/bath_mat_small.bath_mat_small",
+   "box": false,
+   "pieces": [
+    "Shared shower mat"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     60.0,
+     50.0,
+     1.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/bath_mat_vanity/bath_mat_vanity/StaticMeshes/bath_mat_vanity.bath_mat_vanity",
+   "box": false,
+   "pieces": [
+    "Master vanity mat"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     50.0,
+     70.0,
+     1.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/bed_king/bed_king/StaticMeshes/bed_king.bed_king",
+   "box": true,
+   "pieces": [
+    "Master bed"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     203.0,
+     218.0,
+     100.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "box": true,
+   "pieces": [
+    "Bedroom 1 bed",
+    "Bedroom 2 bed",
+    "Bedroom 3 bed"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     163.0,
+     218.0,
+     100.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "box": false,
+   "pieces": [
+    "Vase",
+    "Bedroom 3 vase"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     20.36,
+     20.36,
+     40.03
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "box": false,
+   "pieces": [
+    "Console vase",
+    "Bedroom 1 vase"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     18.11,
+     18.11,
+     34.19
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/coffee_table_round_01/coffee_table_round_01_2k/StaticMeshes/coffee_table_round_01_2k.coffee_table_round_01_2k",
+   "box": true,
+   "pieces": [
+    "Coffee table"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     130.13,
+     130.13,
+     49.1
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "box": true,
+   "pieces": [
+    "Counter stool 1",
+    "Counter stool 2"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     40.0,
+     40.0,
+     65.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/desk/desk/StaticMeshes/desk.desk",
+   "box": true,
+   "pieces": [
+    "Bedroom 2 desk"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     90.0,
+     50.0,
+     75.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/desk_chair/desk_chair/StaticMeshes/desk_chair.desk_chair",
+   "box": true,
+   "pieces": [
+    "Bedroom 2 desk chair"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     50.0,
+     52.0,
+     85.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/desk_lamp/desk_lamp/StaticMeshes/desk_lamp.desk_lamp",
+   "box": false,
+   "pieces": [
+    "Bedroom 2 desk lamp"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     20.0,
+     20.0,
+     45.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "box": true,
+   "pieces": [
+    "Dining chair 1",
+    "Dining chair 2",
+    "Dining chair 3",
+    "Dining chair 4"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     45.0,
+     45.0,
+     80.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/dining_table/dining_table/StaticMeshes/dining_table.dining_table",
+   "box": true,
+   "pieces": [
+    "Dining table"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     160.0,
+     90.0,
+     75.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/drawer_cabinet/drawer_cabinet_2k/StaticMeshes/drawer_cabinet_2k.drawer_cabinet_2k",
+   "box": true,
+   "pieces": [
+    "Bar shelf"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     114.11,
+     48.81,
+     188.13
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "box": true,
+   "pieces": [
+    "Bedroom 1 dresser",
+    "Bedroom 3 dresser"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     120.0,
+     45.0,
+     80.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/dresser_low/dresser_low/StaticMeshes/dresser_low.dresser_low",
+   "box": true,
+   "pieces": [
+    "Master dresser"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     150.0,
+     50.0,
+     75.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/hand_towel_ring/hand_towel_ring/StaticMeshes/hand_towel_ring.hand_towel_ring",
+   "box": false,
+   "pieces": [
+    "Half bath hand towel"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     20.0,
+     5.0,
+     35.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/laundry_basket/laundry_basket/StaticMeshes/laundry_basket.laundry_basket",
+   "box": false,
+   "pieces": [
+    "Laundry basket"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     45.0,
+     30.0,
+     25.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "box": true,
+   "pieces": [
+    "Armchair",
+    "Master armchair"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     82.03,
+     98.66,
+     102.29
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/modern_coffee_table_01/modern_coffee_table_01_2k/StaticMeshes/modern_coffee_table_01_2k.modern_coffee_table_01_2k",
+   "box": true,
+   "pieces": [
+    "Family coffee table"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     60.0,
+     120.18,
+     39.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/modern_wooden_cabinet/modern_wooden_cabinet_2k/StaticMeshes/modern_wooden_cabinet_2k.modern_wooden_cabinet_2k",
+   "box": true,
+   "pieces": [
+    "TV console"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     244.0,
+     52.0,
+     68.01
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "box": true,
+   "pieces": [
+    "Bedroom 1 nightstand 1",
+    "Bedroom 1 nightstand 2",
+    "Bedroom 2 nightstand 1",
+    "Bedroom 2 nightstand 2",
+    "Bedroom 3 nightstand 1",
+    "Bedroom 3 nightstand 2"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     45.0,
+     40.0,
+     55.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "box": true,
+   "pieces": [
+    "Master nightstand 1",
+    "Master nightstand 2"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     50.0,
+     40.0,
+     55.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/potted_plant_01/potted_plant_01_2k/StaticMeshes/potted_plant_01_2k.potted_plant_01_2k",
+   "box": true,
+   "pieces": [
+    "Tall plant"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     58.74,
+     63.36,
+     135.02
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/potted_plant_02/potted_plant_02_2k/StaticMeshes/potted_plant_02_2k.potted_plant_02_2k",
+   "box": true,
+   "pieces": [
+    "Leafy plant"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     70.12,
+     65.74,
+     84.12
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "box": false,
+   "pieces": [
+    "Succulent",
+    "Family succulent"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     16.79,
+     18.48,
+     26.75
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "box": false,
+   "pieces": [
+    "Rug",
+    "Family rug"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     200.0,
+     220.0,
+     0.8
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/rug_bedroom/rug_bedroom/StaticMeshes/rug_bedroom.rug_bedroom",
+   "box": false,
+   "pieces": [
+    "Master rug"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     300.0,
+     230.0,
+     1.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/side_table_01/side_table_01_2k/StaticMeshes/side_table_01_2k.side_table_01_2k",
+   "box": true,
+   "pieces": [
+    "Side table"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     55.0,
+     45.0,
+     55.07
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "box": true,
+   "pieces": [
+    "Sofa",
+    "Family sofa"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     210.0,
+     90.0,
+     80.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "box": false,
+   "pieces": [
+    "Master lamp 1",
+    "Master lamp 2",
+    "Bedroom 1 lamp 1",
+    "Bedroom 1 lamp 2",
+    "Bedroom 2 lamp 1",
+    "Bedroom 2 lamp 2",
+    "Bedroom 3 lamp 1",
+    "Bedroom 3 lamp 2"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     30.0,
+     30.0,
+     55.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "box": false,
+   "pieces": [
+    "Master towel hooks",
+    "Shared towel hooks"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     60.0,
+     8.0,
+     70.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "box": false,
+   "pieces": [
+    "Master towels (vanity)",
+    "Shared towels (vanity)"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     30.0,
+     25.0,
+     10.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/tv/tv/StaticMeshes/tv.tv",
+   "box": false,
+   "pieces": [
+    "TV"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     145.0,
+     24.0,
+     90.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/tv_55/tv_55/StaticMeshes/tv_55.tv_55",
+   "box": false,
+   "pieces": [
+    "Master TV"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     123.0,
+     25.0,
+     75.0
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/wine_bottles_01/wine_bottles_01_2k/StaticMeshes/wine_bottles_01_2k.wine_bottles_01_2k",
+   "box": false,
+   "pieces": [
+    "Wine bottles"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     67.63,
+     8.06,
+     33.14
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "box": false,
+   "pieces": [
+    "Wooden bowl",
+    "Bar bowl"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     31.31,
+     30.91,
+     9.37
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  },
+  {
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "box": false,
+   "pieces": [
+    "Cutting board",
+    "Bar cutting board"
+   ],
+   "after": {
+    "simple_shapes": 0,
+    "boxes": [],
+    "mesh_size_cm": [
+     44.99,
+     24.67,
+     4.13
+    ],
+    "complexity": "CTF_USE_DEFAULT"
+   }
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Rug",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Sofa",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Coffee table",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/coffee_table_round_01/coffee_table_round_01_2k/StaticMeshes/coffee_table_round_01_2k.coffee_table_round_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Succulent",
+   "room": "Living room (2)",
+   "on": "Coffee table",
+   "box": false,
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Side table",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/side_table_01/side_table_01_2k/StaticMeshes/side_table_01_2k.side_table_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Armchair",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Leafy plant",
+   "room": "Living room (2)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/potted_plant_02/potted_plant_02_2k/StaticMeshes/potted_plant_02_2k.potted_plant_02_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Dining table",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dining_table/dining_table/StaticMeshes/dining_table.dining_table",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Dining chair 1",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Dining chair 2",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Dining chair 3",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Dining chair 4",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Vase",
+   "room": "Dining room (3)",
+   "on": "Dining table",
+   "box": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Tall plant",
+   "room": "Dining room (3)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/potted_plant_01/potted_plant_01_2k/StaticMeshes/potted_plant_01_2k.potted_plant_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Counter stool 1",
+   "room": "Kitchen (5)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Counter stool 2",
+   "room": "Kitchen (5)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Wooden bowl",
+   "room": "Kitchen (5)",
+   "on": "Kitchen island stone top",
+   "box": false,
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Cutting board",
+   "room": "Kitchen (5)",
+   "on": "Kitchen sink base stone top",
+   "box": false,
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Family rug",
+   "room": "Family room (4)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Family sofa",
+   "room": "Family room (4)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Family coffee table",
+   "room": "Family room (4)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/modern_coffee_table_01/modern_coffee_table_01_2k/StaticMeshes/modern_coffee_table_01_2k.modern_coffee_table_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Family succulent",
+   "room": "Family room (4)",
+   "on": "Family coffee table",
+   "box": false,
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "TV console",
+   "room": "Family room (4)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/modern_wooden_cabinet/modern_wooden_cabinet_2k/StaticMeshes/modern_wooden_cabinet_2k.modern_wooden_cabinet_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "TV",
+   "room": "Family room (4)",
+   "on": "TV console",
+   "box": false,
+   "mesh": "/Game/House/Staging/tv/tv/StaticMeshes/tv.tv",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Console vase",
+   "room": "Family room (4)",
+   "on": "TV console",
+   "box": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bar shelf",
+   "room": "Family room (4)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/drawer_cabinet/drawer_cabinet_2k/StaticMeshes/drawer_cabinet_2k.drawer_cabinet_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bar cutting board",
+   "room": "Family room (4)",
+   "on": "Bar shelf",
+   "box": false,
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bar bowl",
+   "room": "Family room (4)",
+   "on": "Bar shelf",
+   "box": false,
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Wine bottles",
+   "room": "Family room (4)",
+   "on": "Bar shelf",
+   "box": false,
+   "mesh": "/Game/House/Staging/wine_bottles_01/wine_bottles_01_2k/StaticMeshes/wine_bottles_01_2k.wine_bottles_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master bed",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/bed_king/bed_king/StaticMeshes/bed_king.bed_king",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master nightstand 1",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master lamp 1",
+   "room": "Master bedroom (12)",
+   "on": "Master nightstand 1",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master nightstand 2",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master lamp 2",
+   "room": "Master bedroom (12)",
+   "on": "Master nightstand 2",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master rug",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/rug_bedroom/rug_bedroom/StaticMeshes/rug_bedroom.rug_bedroom",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master dresser",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dresser_low/dresser_low/StaticMeshes/dresser_low.dresser_low",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master TV",
+   "room": "Master bedroom (12)",
+   "on": "Master dresser",
+   "box": false,
+   "mesh": "/Game/House/Staging/tv_55/tv_55/StaticMeshes/tv_55.tv_55",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master armchair",
+   "room": "Master bedroom (12)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 bed",
+   "room": "Bedroom 1 (9)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 nightstand 1",
+   "room": "Bedroom 1 (9)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 lamp 1",
+   "room": "Bedroom 1 (9)",
+   "on": "Bedroom 1 nightstand 1",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 nightstand 2",
+   "room": "Bedroom 1 (9)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 lamp 2",
+   "room": "Bedroom 1 (9)",
+   "on": "Bedroom 1 nightstand 2",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 dresser",
+   "room": "Bedroom 1 (9)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 1 vase",
+   "room": "Bedroom 1 (9)",
+   "on": "Bedroom 1 dresser",
+   "box": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 bed",
+   "room": "Bedroom 2 (10)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 nightstand 1",
+   "room": "Bedroom 2 (10)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 lamp 1",
+   "room": "Bedroom 2 (10)",
+   "on": "Bedroom 2 nightstand 1",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 nightstand 2",
+   "room": "Bedroom 2 (10)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 lamp 2",
+   "room": "Bedroom 2 (10)",
+   "on": "Bedroom 2 nightstand 2",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 desk",
+   "room": "Bedroom 2 (10)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/desk/desk/StaticMeshes/desk.desk",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 desk chair",
+   "room": "Bedroom 2 (10)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/desk_chair/desk_chair/StaticMeshes/desk_chair.desk_chair",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 2 desk lamp",
+   "room": "Bedroom 2 (10)",
+   "on": "Bedroom 2 desk",
+   "box": false,
+   "mesh": "/Game/House/Staging/desk_lamp/desk_lamp/StaticMeshes/desk_lamp.desk_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 bed",
+   "room": "Bedroom 3 (11)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 nightstand 1",
+   "room": "Bedroom 3 (11)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 lamp 1",
+   "room": "Bedroom 3 (11)",
+   "on": "Bedroom 3 nightstand 1",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 nightstand 2",
+   "room": "Bedroom 3 (11)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 lamp 2",
+   "room": "Bedroom 3 (11)",
+   "on": "Bedroom 3 nightstand 2",
+   "box": false,
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 dresser",
+   "room": "Bedroom 3 (11)",
+   "on": "floor",
+   "box": true,
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Bedroom 3 vase",
+   "room": "Bedroom 3 (11)",
+   "on": "Bedroom 3 dresser",
+   "box": false,
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master shower mat",
+   "room": "Master bath (16)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/bath_mat_shower/bath_mat_shower/StaticMeshes/bath_mat_shower.bath_mat_shower",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master vanity mat",
+   "room": "Master bath (16)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/bath_mat_vanity/bath_mat_vanity/StaticMeshes/bath_mat_vanity.bath_mat_vanity",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master towels (vanity)",
+   "room": "Master bath (16)",
+   "on": "Primary vanity v2 | worktop",
+   "box": false,
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Master towel hooks",
+   "room": "Master bath (16)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Shared shower mat",
+   "room": "Shared bath (15)",
+   "on": "floor",
+   "box": false,
+   "mesh": "/Game/House/Staging/bath_mat_small/bath_mat_small/StaticMeshes/bath_mat_small.bath_mat_small",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Shared towels (vanity)",
+   "room": "Shared bath (15)",
+   "on": "UF shared vanity v2 | top",
+   "box": false,
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Shared towel hooks",
+   "room": "Shared bath (15)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Laundry basket",
+   "room": "Laundry (14)",
+   "on": "Laundry wire shelf",
+   "box": false,
+   "mesh": "/Game/House/Staging/laundry_basket/laundry_basket/StaticMeshes/laundry_basket.laundry_basket",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Half bath hand towel",
+   "room": "Half bath (6)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/hand_towel_ring/hand_towel_ring/StaticMeshes/hand_towel_ring.hand_towel_ring",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 1",
+   "room": "Living room (2)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art01_hacienda_esmeralda/art01_hacienda_esmeralda/StaticMeshes/art01_hacienda_esmeralda.art01_hacienda_esmeralda",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 2",
+   "room": "Dining room (3)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art02_dama_a_caballo/art02_dama_a_caballo/StaticMeshes/art02_dama_a_caballo.art02_dama_a_caballo",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 3",
+   "room": "Family room (4)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art03_escuela_maestro_cordero/art03_escuela_maestro_cordero/StaticMeshes/art03_escuela_maestro_cordero.art03_escuela_maestro_cordero",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 4",
+   "room": "Hall (18)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art04_l_etudiant/art04_l_etudiant/StaticMeshes/art04_l_etudiant.art04_l_etudiant",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 5",
+   "room": "Master bedroom (12)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art05_hacienda_aurora/art05_hacienda_aurora/StaticMeshes/art05_hacienda_aurora.art05_hacienda_aurora",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 6",
+   "room": "Master bedroom (12)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art06_monte_de_los_cabros/art06_monte_de_los_cabros/StaticMeshes/art06_monte_de_los_cabros.art06_monte_de_los_cabros",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 7",
+   "room": "Bedroom 1 (9)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art07_hijas_del_gobernador/art07_hijas_del_gobernador/StaticMeshes/art07_hijas_del_gobernador.art07_hijas_del_gobernador",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 8",
+   "room": "Bedroom 2 (10)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art08_hacienda_la_fortuna/art08_hacienda_la_fortuna/StaticMeshes/art08_hacienda_la_fortuna.art08_hacienda_la_fortuna",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  },
+  {
+   "name": "Art 9",
+   "room": "Bedroom 3 (11)",
+   "on": "wall",
+   "box": false,
+   "mesh": "/Game/House/Staging/art09_ceiba_de_ponce/art09_ceiba_de_ponce/StaticMeshes/art09_ceiba_de_ponce.art09_ceiba_de_ponce",
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll"
+  }
+ ],
+ "all_good": false,
+ "summary": "35 of 78 pieces should block (20 meshes); 0 of 20 meshes have their one fitting box"
+}

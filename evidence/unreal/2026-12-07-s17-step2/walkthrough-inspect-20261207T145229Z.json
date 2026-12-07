@@ -1,0 +1,1481 @@
+{
+ "run_at_utc": "2026-12-07T14:52:28+00:00",
+ "mode": "inspect",
+ "level": "/Game/House/Maps/L_House",
+ "finished": true,
+ "play": {
+  "level_game_mode_override": null,
+  "level_override_raw": null,
+  "project_default_game_mode": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C",
+  "project_default_raw": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C",
+  "game_mode_play_uses": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C",
+  "pawn_play_spawns": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C"
+ },
+ "blueprints": {
+  "/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerCameraManager'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerCameraManager'",
+   "camera_manager": {
+    "view_pitch_min": -70.0,
+    "view_pitch_max": 80.0,
+    "default_fov": 90.0
+   }
+  },
+  "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.Character'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.Character'",
+   "capsule_radius_cm": 33.99907684326172,
+   "capsule_half_height_cm": 96.0,
+   "character": {
+    "base_eye_height": 64.0,
+    "crouched_eye_height": 32.0,
+    "use_controller_rotation_yaw": true
+   },
+   "movement": {
+    "max_walk_speed": 600.0,
+    "max_walk_speed_crouched": 300.0,
+    "max_acceleration": 2048.0,
+    "braking_deceleration_walking": 2048.0,
+    "ground_friction": 8.0,
+    "max_step_height": 45.0,
+    "walkable_floor_angle": 44.76508331298828,
+    "jump_z_velocity": 420.0,
+    "gravity_scale": 1.0,
+    "can_walk_off_ledges": true,
+    "orient_rotation_to_movement": false
+   },
+   "components": [
+    {
+     "name": "CapsuleComponent",
+     "class": "CapsuleComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": true,
+     "owner_no_see": false,
+     "only_owner_see": false,
+     "cast_shadow": false
+    },
+    {
+     "name": "ArrowComponent",
+     "class": "ArrowComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": true,
+     "owner_no_see": false,
+     "only_owner_see": false,
+     "cast_shadow": false
+    },
+    {
+     "name": "FirstPersonCamera",
+     "class": "CameraComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      2.794,
+      5.881,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": -0.0,
+      "yaw": 90.0,
+      "roll": -90.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "field_of_view": 90.0,
+     "use_pawn_control_rotation": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      -20.0,
+      -0.0,
+      -96.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": -90.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "owner_no_see": true,
+     "only_owner_see": false,
+     "cast_shadow": true
+    },
+    {
+     "name": "FirstPersonMesh",
+     "class": "SkeletalMeshComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "owner_no_see": false,
+     "only_owner_see": true,
+     "cast_shadow": false
+    },
+    {
+     "name": "FirstPersonCamera",
+     "class": "CameraComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      2.794,
+      5.881,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": -0.0,
+      "yaw": 90.0,
+      "roll": -90.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "field_of_view": 90.0,
+     "use_pawn_control_rotation": true
+    },
+    {
+     "name": "CharacterMovement",
+     "class": "CharacterMovementComponent",
+     "inherited": true,
+     "attach_socket": null
+    }
+   ]
+  },
+  "/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.GameModeBase'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.GameModeBase'",
+   "game_mode": {
+    "default_pawn_class": "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C",
+    "player_controller_class": "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController_C",
+    "hud_class": "/Script/Engine.HUD"
+   }
+  },
+  "/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerController'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerController'",
+   "controller": {
+    "player_camera_manager_class": "/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager.BP_FirstPersonCameraManager_C"
+   }
+  },
+  "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.Character'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.Character'",
+   "capsule_radius_cm": 35.0,
+   "capsule_half_height_cm": 90.0,
+   "character": {
+    "base_eye_height": 64.0,
+    "crouched_eye_height": 32.0,
+    "use_controller_rotation_yaw": false
+   },
+   "movement": {
+    "max_walk_speed": 600.0,
+    "max_walk_speed_crouched": 300.0,
+    "max_acceleration": 1500.0,
+    "braking_deceleration_walking": 2000.0,
+    "ground_friction": 8.0,
+    "max_step_height": 45.0,
+    "walkable_floor_angle": 44.76508331298828,
+    "jump_z_velocity": 500.0,
+    "gravity_scale": 1.0,
+    "can_walk_off_ledges": true,
+    "orient_rotation_to_movement": true
+   },
+   "components": [
+    {
+     "name": "CapsuleComponent",
+     "class": "CapsuleComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": true,
+     "owner_no_see": false,
+     "only_owner_see": false,
+     "cast_shadow": false
+    },
+    {
+     "name": "ArrowComponent",
+     "class": "ArrowComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": true,
+     "owner_no_see": false,
+     "only_owner_see": false,
+     "cast_shadow": false
+    },
+    {
+     "name": "FollowCamera",
+     "class": "CameraComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "field_of_view": 90.0,
+     "use_pawn_control_rotation": false
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "inherited": true,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      -89.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 270.0,
+      "roll": -0.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "owner_no_see": false,
+     "only_owner_see": false,
+     "cast_shadow": true
+    },
+    {
+     "name": "CameraBoom",
+     "class": "SpringArmComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      8.492
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": false
+    },
+    {
+     "name": "FollowCamera",
+     "class": "CameraComponent",
+     "inherited": false,
+     "attach_socket": "None",
+     "relative_location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "relative_rotation": {
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0
+     },
+     "visible": true,
+     "hidden_in_game": false,
+     "field_of_view": 90.0,
+     "use_pawn_control_rotation": false
+    },
+    {
+     "name": "CharacterMovement",
+     "class": "CharacterMovementComponent",
+     "inherited": true,
+     "attach_socket": null
+    }
+   ]
+  },
+  "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.GameModeBase'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.GameModeBase'",
+   "game_mode": {
+    "default_pawn_class": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C",
+    "player_controller_class": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C",
+    "hud_class": "/Script/Engine.HUD"
+   }
+  },
+  "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController": {
+   "parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerController'",
+   "native_parent_class": "/Script/CoreUObject.Class'/Script/Engine.PlayerController'",
+   "controller": {
+    "player_camera_manager_class": null
+   }
+  }
+ },
+ "player_starts": [
+  {
+   "label": "PlayerStart",
+   "level": "/Game/House/Maps/L_House",
+   "location_cm": [
+    70.0,
+    -700.0,
+    110.0
+   ],
+   "rotation": {
+    "pitch": 0.0,
+    "yaw": 0.0,
+    "roll": 0.0
+   }
+  }
+ ],
+ "staged_furniture": [
+  {
+   "label": "Staging | Armchair",
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "size_cm": [
+    102.124714877538,
+    114.58135307045995,
+    102.28520471975207
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 1",
+   "mesh": "/Game/House/Staging/art01_hacienda_esmeralda/art01_hacienda_esmeralda/StaticMeshes/art01_hacienda_esmeralda.art01_hacienda_esmeralda",
+   "size_cm": [
+    80.0,
+    3.0,
+    78.79999542236328
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 2",
+   "mesh": "/Game/House/Staging/art02_dama_a_caballo/art02_dama_a_caballo/StaticMeshes/art02_dama_a_caballo.art02_dama_a_caballo",
+   "size_cm": [
+    3.0000000047969024,
+    48.89999771147586,
+    61.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 3",
+   "mesh": "/Game/House/Staging/art03_escuela_maestro_cordero/art03_escuela_maestro_cordero/StaticMeshes/art03_escuela_maestro_cordero.art03_escuela_maestro_cordero",
+   "size_cm": [
+    80.0,
+    3.0,
+    56.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 4",
+   "mesh": "/Game/House/Staging/art04_l_etudiant/art04_l_etudiant/StaticMeshes/art04_l_etudiant.art04_l_etudiant",
+   "size_cm": [
+    3.0000000068667987,
+    70.00000000029422,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 5",
+   "mesh": "/Game/House/Staging/art05_hacienda_aurora/art05_hacienda_aurora/StaticMeshes/art05_hacienda_aurora.art05_hacienda_aurora",
+   "size_cm": [
+    3.000000009417363,
+    96.00000000029428,
+    60.000003814697266
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 6",
+   "mesh": "/Game/House/Staging/art06_monte_de_los_cabros/art06_monte_de_los_cabros/StaticMeshes/art06_monte_de_los_cabros.art06_monte_de_los_cabros",
+   "size_cm": [
+    70.0,
+    3.0,
+    68.80000305175781
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 7",
+   "mesh": "/Game/House/Staging/art07_hijas_del_gobernador/art07_hijas_del_gobernador/StaticMeshes/art07_hijas_del_gobernador.art07_hijas_del_gobernador",
+   "size_cm": [
+    3.0000000059937975,
+    61.099998474415315,
+    82.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 8",
+   "mesh": "/Game/House/Staging/art08_hacienda_la_fortuna/art08_hacienda_la_fortuna/StaticMeshes/art08_hacienda_la_fortuna.art08_hacienda_la_fortuna",
+   "size_cm": [
+    3.000000008436359,
+    86.00000000029422,
+    57.79999923706055
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Art 9",
+   "mesh": "/Game/House/Staging/art09_ceiba_de_ponce/art09_ceiba_de_ponce/StaticMeshes/art09_ceiba_de_ponce.art09_ceiba_de_ponce",
+   "size_cm": [
+    3.000000007651579,
+    78.00000000029422,
+    60.000003814697266
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bar bowl",
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "size_cm": [
+    31.3081636428833,
+    30.91423797607422,
+    9.3692555911839
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bar cutting board",
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "size_cm": [
+    44.988962173461914,
+    24.665252685546875,
+    4.125304014887661
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bar shelf",
+   "mesh": "/Game/House/Staging/drawer_cabinet/drawer_cabinet_2k/StaticMeshes/drawer_cabinet_2k.drawer_cabinet_2k",
+   "size_cm": [
+    114.1077880859375,
+    48.8084716796875,
+    188.12539672851562
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 bed",
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "size_cm": [
+    163.0,
+    218.0,
+    100.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 dresser",
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "size_cm": [
+    45.00000001177159,
+    120.00000763380876,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 lamp 1",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.000001907348633,
+    30.000001907348633,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 lamp 2",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.000001907348633,
+    30.000001907348633,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 nightstand 1",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    45.0,
+    40.0,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 nightstand 2",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    45.0,
+    40.0,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 1 vase",
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "size_cm": [
+    18.11198806940365,
+    18.112154008734706,
+    34.19442092999816
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 bed",
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "size_cm": [
+    218.00000001598988,
+    163.0000000213854,
+    100.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 desk",
+   "mesh": "/Game/House/Staging/desk/desk/StaticMeshes/desk.desk",
+   "size_cm": [
+    90.0,
+    50.0,
+    75.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 desk chair",
+   "mesh": "/Game/House/Staging/desk_chair/desk_chair/StaticMeshes/desk_chair.desk_chair",
+   "size_cm": [
+    50.0,
+    52.0,
+    85.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 desk lamp",
+   "mesh": "/Game/House/Staging/desk_lamp/desk_lamp/StaticMeshes/desk_lamp.desk_lamp",
+   "size_cm": [
+    20.0,
+    20.0,
+    45.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 lamp 1",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.000001910291758,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 lamp 2",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.000001910291758,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 nightstand 1",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    40.000000004414346,
+    45.000000003924015,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 2 nightstand 2",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    40.000000004414346,
+    45.000000003924015,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 bed",
+   "mesh": "/Game/House/Staging/bed_queen/bed_queen/StaticMeshes/bed_queen.bed_queen",
+   "size_cm": [
+    218.00000001598988,
+    163.00000002138518,
+    100.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 dresser",
+   "mesh": "/Game/House/Staging/dresser/dresser/StaticMeshes/dresser.dresser",
+   "size_cm": [
+    120.00000762939453,
+    45.0,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 lamp 1",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.00000191029153,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 lamp 2",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.00000191029153,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 nightstand 1",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    40.000000004414346,
+    45.00000000392379,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 nightstand 2",
+   "mesh": "/Game/House/Staging/nightstand/nightstand/StaticMeshes/nightstand.nightstand",
+   "size_cm": [
+    40.000000004414346,
+    45.00000000392379,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Bedroom 3 vase",
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "size_cm": [
+    20.363447189331048,
+    20.363633155822754,
+    40.02682917565107
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Coffee table",
+   "mesh": "/Game/House/Staging/coffee_table_round_01/coffee_table_round_01_2k/StaticMeshes/coffee_table_round_01_2k.coffee_table_round_01_2k",
+   "size_cm": [
+    130.13015748346857,
+    130.13009644831232,
+    49.100942969322205
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Console vase",
+   "mesh": "/Game/House/Staging/ceramic_vase_04/ceramic_vase_04_2k/StaticMeshes/ceramic_vase_04_2k.ceramic_vase_04_2k",
+   "size_cm": [
+    18.11198806940365,
+    18.112154008734706,
+    34.19442092999816
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Counter stool 1",
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "size_cm": [
+    40.0,
+    40.0,
+    65.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Counter stool 2",
+   "mesh": "/Game/House/Staging/counter_stool/counter_stool/StaticMeshes/counter_stool.counter_stool",
+   "size_cm": [
+    40.0,
+    40.0,
+    65.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Cutting board",
+   "mesh": "/Game/House/Staging/wooden_cutting_board/wooden_cutting_board_2k/StaticMeshes/wooden_cutting_board_2k.wooden_cutting_board_2k",
+   "size_cm": [
+    44.988962173461914,
+    24.665252685546875,
+    4.125304014887661
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Dining chair 1",
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "size_cm": [
+    45.00000000441439,
+    45.00000000441423,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Dining chair 2",
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "size_cm": [
+    45.00000000441439,
+    45.00000000441423,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Dining chair 3",
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "size_cm": [
+    45.0000000044144,
+    45.00000000441423,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Dining chair 4",
+   "mesh": "/Game/House/Staging/dining_chair/dining_chair/StaticMeshes/dining_chair.dining_chair",
+   "size_cm": [
+    45.0000000044144,
+    45.00000000441423,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Dining table",
+   "mesh": "/Game/House/Staging/dining_table/dining_table/StaticMeshes/dining_table.dining_table",
+   "size_cm": [
+    90.0000000156956,
+    160.00000000882892,
+    75.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Family coffee table",
+   "mesh": "/Game/House/Staging/modern_coffee_table_01/modern_coffee_table_01_2k/StaticMeshes/modern_coffee_table_01_2k.modern_coffee_table_01_2k",
+   "size_cm": [
+    60.00000190734863,
+    120.18300247192383,
+    38.99999988079071
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Family rug",
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "size_cm": [
+    220.0000000196194,
+    200.0000000215814,
+    0.800000011920929
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Family sofa",
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "size_cm": [
+    90.0000000206004,
+    209.99998475003986,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Family succulent",
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "size_cm": [
+    16.7886323928833,
+    18.47514247894287,
+    26.745767273008823
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Half bath hand towel",
+   "mesh": "/Game/House/Staging/hand_towel_ring/hand_towel_ring/StaticMeshes/hand_towel_ring.hand_towel_ring",
+   "size_cm": [
+    5.000000001961951,
+    20.000000000490445,
+    35.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Laundry basket",
+   "mesh": "/Game/House/Staging/laundry_basket/laundry_basket/StaticMeshes/laundry_basket.laundry_basket",
+   "size_cm": [
+    45.0,
+    30.000001907348633,
+    25.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Leafy plant",
+   "mesh": "/Game/House/Staging/potted_plant_02/potted_plant_02_2k/StaticMeshes/potted_plant_02_2k.potted_plant_02_2k",
+   "size_cm": [
+    70.11570358276367,
+    65.73865509033203,
+    84.11787248263136
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master TV",
+   "mesh": "/Game/House/Staging/tv_55/tv_55/StaticMeshes/tv_55.tv_55",
+   "size_cm": [
+    25.000000012065925,
+    123.00000000245245,
+    75.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master armchair",
+   "mesh": "/Game/House/Staging/modern_arm_chair_01/modern_arm_chair_01_2k/StaticMeshes/modern_arm_chair_01_2k.modern_arm_chair_01_2k",
+   "size_cm": [
+    126.45597081494975,
+    120.37199648000433,
+    102.28520471975207
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master bed",
+   "mesh": "/Game/House/Staging/bed_king/bed_king/StaticMeshes/bed_king.bed_king",
+   "size_cm": [
+    218.00000001991384,
+    203.00000002138518,
+    100.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master dresser",
+   "mesh": "/Game/House/Staging/dresser_low/dresser_low/StaticMeshes/dresser_low.dresser_low",
+   "size_cm": [
+    50.0000000147146,
+    150.0000000049049,
+    75.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master lamp 1",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.000001910291545,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master lamp 2",
+   "mesh": "/Game/House/Staging/table_lamp/table_lamp/StaticMeshes/table_lamp.table_lamp",
+   "size_cm": [
+    30.00000191029153,
+    30.00000191029153,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master nightstand 1",
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "size_cm": [
+    40.000000004904905,
+    50.0000000039239,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master nightstand 2",
+   "mesh": "/Game/House/Staging/nightstand_wide/nightstand_wide/StaticMeshes/nightstand_wide.nightstand_wide",
+   "size_cm": [
+    40.000000004904905,
+    50.0000000039239,
+    55.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master rug",
+   "mesh": "/Game/House/Staging/rug_bedroom/rug_bedroom/StaticMeshes/rug_bedroom.rug_bedroom",
+   "size_cm": [
+    230.0000000294292,
+    300.0000000225624,
+    1.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master shower mat",
+   "mesh": "/Game/House/Staging/bath_mat_shower/bath_mat_shower/StaticMeshes/bath_mat_shower.bath_mat_shower",
+   "size_cm": [
+    75.0,
+    50.0,
+    1.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master towel hooks",
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "size_cm": [
+    8.000000005885795,
+    60.000003815482046,
+    70.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master towels (vanity)",
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "size_cm": [
+    25.000000002942897,
+    30.000001909801085,
+    10.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Master vanity mat",
+   "mesh": "/Game/House/Staging/bath_mat_vanity/bath_mat_vanity/StaticMeshes/bath_mat_vanity.bath_mat_vanity",
+   "size_cm": [
+    70.00000000490488,
+    50.0000000068668,
+    1.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Rug",
+   "mesh": "/Game/House/Staging/rug/rug/StaticMeshes/rug.rug",
+   "size_cm": [
+    200.0,
+    220.0,
+    0.800000011920929
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Shared shower mat",
+   "mesh": "/Game/House/Staging/bath_mat_small/bath_mat_small/StaticMeshes/bath_mat_small.bath_mat_small",
+   "size_cm": [
+    50.000000005885795,
+    60.00000381960217,
+    1.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Shared towel hooks",
+   "mesh": "/Game/House/Staging/towel_hooks/towel_hooks/StaticMeshes/towel_hooks.towel_hooks",
+   "size_cm": [
+    60.000003814697266,
+    8.0,
+    70.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Shared towels (vanity)",
+   "mesh": "/Game/House/Staging/towel_stack/towel_stack/StaticMeshes/towel_stack.towel_stack",
+   "size_cm": [
+    30.000001907348633,
+    25.0,
+    10.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Side table",
+   "mesh": "/Game/House/Staging/side_table_01/side_table_01_2k/StaticMeshes/side_table_01_2k.side_table_01_2k",
+   "size_cm": [
+    45.00000000539535,
+    55.00000763380888,
+    55.06622888147831
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Sofa",
+   "mesh": "/Game/House/Staging/sofa/sofa/StaticMeshes/sofa.sofa",
+   "size_cm": [
+    90.00000002060045,
+    209.99998475003963,
+    80.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Succulent",
+   "mesh": "/Game/House/Staging/potted_plant_04/potted_plant_04_2k/StaticMeshes/potted_plant_04_2k.potted_plant_04_2k",
+   "size_cm": [
+    16.7886323928833,
+    18.47514247894287,
+    26.745767273008823
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | TV",
+   "mesh": "/Game/House/Staging/tv/tv/StaticMeshes/tv.tv",
+   "size_cm": [
+    24.000000014224042,
+    145.00000000235423,
+    90.0
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | TV console",
+   "mesh": "/Game/House/Staging/modern_wooden_cabinet/modern_wooden_cabinet_2k/StaticMeshes/modern_wooden_cabinet_2k.modern_wooden_cabinet_2k",
+   "size_cm": [
+    52.00000193128449,
+    244.0000457814681,
+    68.01424783468246
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Tall plant",
+   "mesh": "/Game/House/Staging/potted_plant_01/potted_plant_01_2k/StaticMeshes/potted_plant_01_2k.potted_plant_01_2k",
+   "size_cm": [
+    58.738710403442376,
+    63.35647964477539,
+    135.01639914512634
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Vase",
+   "mesh": "/Game/House/Staging/ceramic_vase_01/ceramic_vase_01_2k/StaticMeshes/ceramic_vase_01_2k.ceramic_vase_01_2k",
+   "size_cm": [
+    20.363447189331055,
+    20.363633155822754,
+    40.02682917565107
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Wine bottles",
+   "mesh": "/Game/House/Staging/wine_bottles_01/wine_bottles_01_2k/StaticMeshes/wine_bottles_01_2k.wine_bottles_01_2k",
+   "size_cm": [
+    67.63246822357178,
+    8.056289672851562,
+    33.13671880820766
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  },
+  {
+   "label": "Staging | Wooden bowl",
+   "mesh": "/Game/House/Staging/wooden_bowl_01/wooden_bowl_01_2k/StaticMeshes/wooden_bowl_01_2k.wooden_bowl_01_2k",
+   "size_cm": [
+    31.3081636428833,
+    30.91423797607422,
+    9.3692555911839
+   ],
+   "component_collision": "QUERY_AND_PHYSICS",
+   "component_profile": "BlockAll",
+   "collision_complexity": "CTF_USE_DEFAULT",
+   "simple_shapes": 0,
+   "mesh_collision": "QUERY_AND_PHYSICS"
+  }
+ ],
+ "unsaved_before": [],
+ "newly_unsaved": [],
+ "changed_nothing": true,
+ "unreadable_entries": 0,
+ "summary": "game mode /Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C (level override None); pawn /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C; capsule r 35.0 cm, half-height 90.0 cm; walk speed 600.0 cm/s; 1 PlayerStart(s); 78 staged pieces, 0 with collision shapes on their mesh"
+}

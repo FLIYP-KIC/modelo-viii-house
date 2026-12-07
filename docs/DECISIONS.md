@@ -603,3 +603,38 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Trigger:** S16 step 6 took the final stills of the 14 furnished views (the master bedroom twice) in `day` and `day-lights-on` and looked at all 28 full size against the visual review checklist; measured memory and frame rates in both lightings ([daylight, ground floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-ground.jpg), [upper floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-upper.jpg), [lights on, ground floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-ground.jpg), [upper floor](../evidence/unreal/2026-12-06-s16-step6/s16-step6-day-lights-on-upper.jpg); [session](sessions/2026-12-06-claude-s16-step6.md)). Asked whether twilight stills were needed, the owner was told they were left out of the approved list because the bedside lamps are not lit (D050), and chose "Approve" over "Twilight first".
 - **What it means:** the staging is approved: S11's pieces (D025, D028, D032) and S16's (D050–D056), 78 in all, in `L_House_Staging`, labelled `staging` (D017): furnishing for the pictures and the tour, not the house's design. The checklist passes with notes: the bath vanities' handle tint (LOOK-006, a house finish), a noisy patch on the shared bath's shower head, small glints on the master bedroom's window frames with the lights on, and the faint band (LOOK-003, now known to be fixed to the frame). Memory 8.9 GB after loading, 11 GB after the stills and speed tests (D047's limit 15 GB). Speed in daylight 25.3, 27.2, 26.8, 33.2 fps (4–7 % below S15's); with the lights on 22.8, 24.5, 13.6, 17.5 fps (S15's twilight within 3 %; PERF-001 stays open).
 - **Why:** the plan's S16 gate is the owner's approval of the staging. Nothing in the house changed in step 6 (house check 19/19 from step 5 stands). S16 is done once the milestone backup is taken; the PR stays a draft until the owner asks to merge it. The owner asked the same day ("Yes, merge it"), and PR #26 was merged into `main` with a merge commit.
+
+## D058 — the S17 step list: the walkthrough character, furniture collision, a reachability sweep, the owner's walk (owner: "Approve the list", 2026-12-07)
+
+- **Trigger:** S17 step 1, the read-only survey ([session](sessions/2026-12-06-claude-s17-survey.md)); asked "Approve the S17 step list with its defaults?"
+- **Answer:** "Approve the list", with every default.
+- **What it means:**
+  - **Walker:** a `BP_Walker`, a child of the First Person character, with a 28 cm capsule radius (56 cm wide, so it passes Door 7's 63.1 cm), eyes at 162 cm, walking at 1.4 m/s with no run key, the arms hidden; a `GM_Walkthrough` game mode set on `L_House` only (the project's defaults stay as they are). The PlayerStart stays 1 m inside Door 1; Doors 1–3 and the glass closet doors stay solid (D019), so the walk is inside the house.
+  - **Furniture:** simple box collision on the large staged pieces (beds, sofas, tables, cabinets, the island stools); rugs, paintings, towels and small items get none.
+  - **Order:** step 2, the walker, made by script and checked by read-back (a read-only inspection of what Play uses today comes first); step 3, the furniture's collision; step 4, a read-only capsule sweep of every room, doorway and the stairs; step 5, the owner's Play walk with a room/result table; step 6, a short capture, TOUR-001 done, a milestone backup and the owner's approval.
+  - Fixes go on collision primitives only; anything in the architecture goes to Blender through UPDATE_RUNBOOK.md. No packaged app (D010).
+- **Why:** plan S17 (TOUR-001, A-6). The First Person capsule (34 cm radius) cannot pass Door 7; furniture probably has no collision today (inferred); the project's default game mode is the Third Person one.
+
+## D059 — the living room's coffee table moves 25 cm back; Bedroom 3's nightstand 1 stays (owner, 2026-12-07)
+
+- **Trigger:** S17 step 4's reachability sweep ([session](sessions/2026-12-07-claude-s17-step4.md), [ground floor map](../evidence/unreal/2026-12-07-s17-step4/walkthrough-map-GF.png)): the front hall, where the walk starts, is closed in: the 130 cm round coffee table stood 28 cm from the sofa and its near edge 48 cm from the powder room's back wall, and the walker is 56 cm wide. Bedroom 3's nightstand 1 stands in front of the right half of its walk-in closet's door, leaving about 37 cm. Asked what should happen to each: **"Move it 25 cm back"** (the recommended option) and, for the nightstand, **"Leave it"**.
+- **What it means:** in `unreal/staging/staging.json` the coffee table moves from y 8.85 to 9.10 m (x unchanged), and the succulent on it with it (y 8.72 to 8.97 m); its near edge then stands about 73 cm from the powder room's wall (about 70 cm at *Hacienda Esmeralda*), still on the rug and in front of the sofa. This changes S11's approved staging (D025, D057) by this one move. Bedroom 3's nightstand 1 and its lamp stay: the walk-in closet (13) of bedroom 3 is off the walk, and the Play walk need not enter it.
+- **Why:** the walk must be able to leave the front hall; the nightstand is the owner's choice of furnishing over reaching that closet.
+
+## D060 — the walkthrough approved: S17 done, TOUR-001 done (owner: "Approve, Unreal closed", 2026-12-07)
+
+- **Trigger:** S17 step 6 ([session](sessions/2026-12-07-claude-s17-step6.md)): the owner's 80 s capture of the walk,
+  shown as a game-view proxy and a frame sheet ([proxy](../evidence/unreal/2026-12-07-s17-step6/walk-proxy-640x318.mp4),
+  [sheet](../evidence/unreal/2026-12-07-s17-step6/walk-every-5s.jpg)); asked "Approve the walkthrough (S17) as done, and
+  quit Unreal (Don't Save)?"
+- **Answer:** "Approve, Unreal closed".
+- **What it means:** the in-editor walkthrough is done (D010: no packaged app): Play in `L_House` starts at the
+  PlayerStart 1 m inside Door 1 with `BP_Walker` (56 cm wide, eyes at 162 cm, 1.4 m/s, no jump, 25 cm step) under
+  `GM_Walkthrough`; the 35 floor-standing staged pieces block it (D058); the living room's coffee table stands 25 cm
+  further back (D059). The walker reaches every room on the room list but three, none of them a fault: bedroom 3's
+  walk-in closet (behind nightstand 1, the owner's choice, D059), the storage closet (entered from the carport through
+  Door 4, outside the walk while Doors 1–3 stay solid, D019) and "Closet (19)", the plumbing riser. The owner's Play walk
+  found every stop fine (step 5). TOUR-001 is done. The milestone backup is `ModelVIII-20261207T203726Z.zip`.
+- **Why:** the plan's S17 exit is TOUR-001 done; the approval list (D058) ends with the owner's approval. The PR stays a
+  draft until the owner asks to merge it.
+
