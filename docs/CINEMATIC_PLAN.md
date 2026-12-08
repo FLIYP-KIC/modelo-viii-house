@@ -87,7 +87,7 @@ travels or turns to its right, so the picture slides left.
 | 1 | 0–8 | the new street from the air | 24 mm | 14 m in and 8 m down | the place, the street and the hills; the title over it | low sun from the west-south-west, long shadows |
 | 2 | 8–14 | the front from across the street | 28 mm | 2.0 m in | the house in its street | the front in open shade under a warm sky |
 | 3 | 14–20 | the walk to the porch | 20 mm | 1.1 m along the walk, turning right 7° (D063) | arrival, toward Door 1 | warm sky; the porch light on, the hall lit |
-| 4 | 20–27 | living room from the front hall | 20 mm | 1.3 m in, turning right 18°, at 1.65 m (D063) | the open plan to the dining room and rear glass | the low sun raking through the rear glass; lights on |
+| 4 | 20–27 | living room from the front hall | 20 mm | 2.1 m in past the lounge chair, turning right 22°, at 1.7 m (D063) | the open plan to the dining room and rear glass | the low sun raking through the rear glass; lights on |
 | 5 | 27–33 | dining room and the rear glass | 24 mm | 1.1 m sideways, right | the table against the warm glass and the lawn | the late sky behind the table; lights on |
 | 6 | 33–39 | kitchen, wide from the family room | 20 mm | 0.8 m arc, right | the island, worktops and appliances | warm window light on the marble and oak |
 | 7 | 39–44 | the island's marble and the wooden bowl | 50 mm | 0.2 m in | a close finish detail, as the approved S11 still | warm light across the worktop |
