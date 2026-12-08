@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-07. **S18 storyboard rendered: all 14 shots' first and last frames at golden hour (29 frames), checked; four framing changes are offered to the owner** ([sheets](../evidence/v3/s18-step3/), [session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal claim stays until the backup.
+Updated: 2026-12-07. **S18 storyboard rendered: all 14 shots' first and last frames at golden hour (29 frames), checked; four framing changes are offered to the owner** ([sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal claim stays until the backup.
 
 Earlier, 2026-12-07. **S18 step 3 has started: the script that places the film's 14 cameras in Unreal and renders each shot's first and last frame is written, tested offline and reviewed; the owner runs it next** ([session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal project is claimed until the backup.
 

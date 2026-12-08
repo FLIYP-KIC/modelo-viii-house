@@ -2,7 +2,7 @@
 
 ## 2026-12-07 — S18 step 3: the film's cameras for Unreal
 
-- The storyboard is rendered: the first and last frame of all 14 shots at golden hour, 29 frames in 70 seconds ([sheets](evidence/v3/s18-step3/)).
+- The storyboard is rendered: the first and last frame of all 14 shots at golden hour, 29 frames in 70 seconds ([sheets](evidence/v3/s18-step3/s18-storyboard-1.jpg)).
 - `scripts/unreal/render_s18.py` places the 14 shots as cine cameras and level sequences (steady moves; the closing aerial eases out), checks them, and renders each shot's first and last frame at 960 × 540 for the storyboard ([session](docs/sessions/2026-12-07-claude-s18-step3.md)).
 - The bedside lamps are lit as their own step after the storyboard.
 
