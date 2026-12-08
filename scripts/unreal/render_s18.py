@@ -322,8 +322,9 @@ def check_middle(checks, label, name, channel, sequence, shot, fps, part, index)
     location, rotation = film.pose_at(shot, middle, fps)
     want = location[index] if part == "location" else rotation[index]
     try:
-        span = unreal.SequencerScriptingRange(has_start_value=True, has_end_value=True, inclusive_start=middle,
-                                              exclusive_end=middle + 1)
+        # The sequence's own range maker: a SequencerScriptingRange built in Python keeps its default internal rate
+        # (60000/s, not settable from Python), so frame 119 would be read as 119/60000 s, the start of the shot.
+        span = sequence.make_range(middle, 1)
         got = float(list(channel.evaluate_keys(span, sequence.get_display_rate()))[0])
     except Exception as error:
         checks.append({"name": f"{label}: {name} at frame {middle}", "status": "skipped", "expected": round(want, 3),
