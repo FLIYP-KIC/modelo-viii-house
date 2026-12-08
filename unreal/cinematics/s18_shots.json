@@ -75,7 +75,7 @@
    "room": "living room, from the front hall", "purpose": "the open plan to the dining room and the rear glass",
    "seconds": 7,
    "start": {"location_cm": [290, -820, 165], "rotation_deg": [-4, -100, 0]},
-   "end": {"location_cm": [290, -950, 165], "rotation_deg": [-4, -82, 0]},
+   "end": {"location_cm": [305, -950, 165], "rotation_deg": [-1, -78, 0]},
    "focal_length_mm": 20, "aperture_f": 8, "focus": "none",
    "key_light": "the low sun raking in from the west-south-west through the rear glass; the house lights on, warm"},
   {"id": "s05-dining", "number": 5, "sequence": "LS_S18_05_Dining", "kind": "move", "zone": "inside-GF", "look": "golden-hour", "transition_in": "cut", "easing": "linear",

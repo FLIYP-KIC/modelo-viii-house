@@ -669,7 +669,7 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Trigger:** S18 step 3, the storyboard frames ([sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)); asked "Approve the storyboard, or fix the four weaker frames first?" The owner answered: "Fix the four frames".
 - **What it means:** four cameras move; the shot list, lengths, look, order and flow rules (D062) are unchanged.
   - **Shot 3, porch walk:** ends 0.7 m earlier and turns 7° right instead of 2°, so the side wall no longer fills the left of the last frame.
-  - **Shot 4, living:** 0.1 m higher (1.65 m), looking 1–2° less down, ending 0.2 m earlier, so the lounge chair's back stays out of the bottom-left corner.
+  - **Shot 4, living:** 0.1 m higher (1.65 m), ending 0.2 m earlier, 0.15 m to the right and nearly level (1° down), turning 22° right instead of 18°, so the lounge chair's back stays out of the bottom-left corner (the first try, higher and 4° down, still showed it).
   - **Shot 9, stair:** tilts up 22° instead of 34° while rising 0.12 m and moving 0.2 m in, ending on the landing window instead of a blank corner.
   - **Shot 13, rear:** 1.7 m higher (8.3 m above the ground) and looking 7° more down, so the yard shows over the rear wall instead of the wall filling the bottom third.
 - **Checked:** the offline check passes (every frame clear, within its zone's height, speed and turn; one screen direction). The four shots are rendered again in Unreal for the owner before the storyboard is approved.

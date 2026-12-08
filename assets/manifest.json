@@ -3154,8 +3154,8 @@
     },
     {
       "path": "evidence/v3/s18-step2/s18-shots-GF.png",
-      "bytes": 83744,
-      "sha256": "9a2c01cc06b817e62ca8116e702e2cfed58bef637b9e618d0ce979fad08b3a3f"
+      "bytes": 84133,
+      "sha256": "1a3df80fce2cfc3e537ab6baf09980c84d0812a3f2a5979b1054078b95d4b1b9"
     },
     {
       "path": "evidence/v3/s18-step2/s18-shots-UF.png",
@@ -3164,8 +3164,8 @@
     },
     {
       "path": "evidence/v3/s18-step2/s18-shots-check.json",
-      "bytes": 8932,
-      "sha256": "81fc3c8f72e22e574e35974ebe45c3aa2a69f6f1a1edc206aec7f18df0368d1e"
+      "bytes": 8941,
+      "sha256": "720230921043d86e2271c0177cf4cd16e29d4455ae57749ca0ad81ca3e1fa30d"
     },
     {
       "path": "evidence/v3/s18-step2/s18-shots-site.png",
@@ -3825,7 +3825,7 @@
     {
       "path": "unreal/cinematics/s18_shots.json",
       "bytes": 16400,
-      "sha256": "e5f797cbc28d71479bf2fb0368e813a4f154cde1a9c703ee4db5cd1be9912d68"
+      "sha256": "821aac2d7ddd476c592e59ce2388b3e67daf6d6640cc1511a4b6f5542e8c305e"
     },
     {
       "path": "unreal/lighting/lighting.json",
