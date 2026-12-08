@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — S18: four shots reframed
+
+- At the owner's request, the porch walk, living room, stair and rear-yard shots are reframed so their last frames are cleaner (D063).
+
 ## 2026-12-07 — S18 step 3: the film's cameras for Unreal
 
 - The storyboard is rendered: the first and last frame of all 14 shots at golden hour, 29 frames in 70 seconds ([sheets](evidence/v3/s18-step3/s18-storyboard-1.jpg)).

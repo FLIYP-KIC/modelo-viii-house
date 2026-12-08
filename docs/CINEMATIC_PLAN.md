@@ -86,17 +86,17 @@ travels or turns to its right, so the picture slides left.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 0–8 | the new street from the air | 24 mm | 14 m in and 8 m down | the place, the street and the hills; the title over it | low sun from the west-south-west, long shadows |
 | 2 | 8–14 | the front from across the street | 28 mm | 2.0 m in | the house in its street | the front in open shade under a warm sky |
-| 3 | 14–20 | the walk to the porch | 20 mm | 1.8 m along the walk | arrival, toward Door 1 | warm sky; the porch light on, the hall lit |
-| 4 | 20–27 | living room from the front hall | 20 mm | 1.5 m in, turning right 18° | the open plan to the dining room and rear glass | the low sun raking through the rear glass; lights on |
+| 3 | 14–20 | the walk to the porch | 20 mm | 1.1 m along the walk, turning right 7° (D063) | arrival, toward Door 1 | warm sky; the porch light on, the hall lit |
+| 4 | 20–27 | living room from the front hall | 20 mm | 1.3 m in, turning right 18°, at 1.65 m (D063) | the open plan to the dining room and rear glass | the low sun raking through the rear glass; lights on |
 | 5 | 27–33 | dining room and the rear glass | 24 mm | 1.1 m sideways, right | the table against the warm glass and the lawn | the late sky behind the table; lights on |
 | 6 | 33–39 | kitchen, wide from the family room | 20 mm | 0.8 m arc, right | the island, worktops and appliances | warm window light on the marble and oak |
 | 7 | 39–44 | the island's marble and the wooden bowl | 50 mm | 0.2 m in | a close finish detail, as the approved S11 still | warm light across the worktop |
 | 8 | 44–49 | family room | 24 mm | 0.6 m in, turning right 10° | the sofa, the bar shelf and painting 3 | warm window light; lights on |
-| 9 | 49–54 | the stair from the hall | 20 mm | a tilt up of 34° | the way upstairs | the hall lights and the landing |
+| 9 | 49–54 | the stair from the hall | 20 mm | a tilt up of 22° rising 0.1 m, to the landing window (D063) | the way upstairs | the hall lights and the landing |
 | 10 | 54–61 | master bedroom | 20 mm | 0.6 m in, turning right 8° | the king bed and paintings 5 and 6 | late sun at the window; ceiling light and bedside lamps on |
 | 11 | 61–66 | master bath, wide | 20 mm | a pan right of 20° | the double vanity and towels; the mirror kept out of frame | warm window light; the bath light on |
 | 12 | 66–71 | bedroom 1 | 24 mm | 0.4 m in | the queen bed under the rear windows, painting 7 | warm rear windows; ceiling light and bedside lamps on |
-| 13 | 71–78 | the rear yard, over the wall | 28 mm | 1.5 m in, from 6.6 m up | the rear yard and terrace in the late sun, the dining room lit | the low sun from the west across the rear |
+| 13 | 71–78 | the rear yard, over the wall | 28 mm | 1.5 m in, from 8.3 m up, over the wall (D063) | the rear yard and terrace in the late sun, the dining room lit | the low sun from the west across the rear |
 | 14 | 78–86 | the house from the air, from the sun's side | 24 mm | 9 m back and 11 m up, settling to rest | the sunlit house, the street and the hills | the sun behind the camera, full on the west and rear sides |
 
 Shot ids in the data file: s01-aerial, s02-front, s03-walk, s04-living, s05-dining, s06-kitchen, s07-detail,

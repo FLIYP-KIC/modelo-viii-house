@@ -73,18 +73,18 @@
    ],
    "fov_deg": 84.0,
    "flow": {
-    "push_m": 1.824,
-    "truck_m": 0.047,
+    "push_m": 1.117,
+    "truck_m": 0.045,
     "rise_m": 0.0,
-    "pan_deg": 2.0,
+    "pan_deg": 7.0,
     "tilt_deg": 0.0,
-    "lateral": null
+    "lateral": "right"
    },
-   "path_m": 1.8248,
-   "turn_deg": 2.0,
+   "path_m": 1.118,
+   "turn_deg": 7.0,
    "seconds": 5.9667,
-   "max_speed_m_s": 0.3058,
-   "max_turn_deg_s": 0.3352,
+   "max_speed_m_s": 0.1874,
+   "max_turn_deg_s": 1.1732,
    "problems": [],
    "ok": true
   },
@@ -97,22 +97,22 @@
    "clearance_m": 0.448,
    "nearest": "staging Art 1",
    "height_m": [
-    1.542,
-    1.542
+    1.642,
+    1.642
    ],
    "fov_deg": 84.0,
    "flow": {
-    "push_m": 1.477,
-    "truck_m": 0.26,
+    "push_m": 1.28,
+    "truck_m": 0.226,
     "rise_m": 0.0,
     "pan_deg": 18.0,
-    "tilt_deg": -1.0,
+    "tilt_deg": 0.0,
     "lateral": "right"
    },
-   "path_m": 1.5,
+   "path_m": 1.3,
    "turn_deg": 18.0,
    "seconds": 6.9667,
-   "max_speed_m_s": 0.2153,
+   "max_speed_m_s": 0.1866,
    "max_turn_deg_s": 2.5837,
    "problems": [],
    "ok": true
@@ -239,26 +239,26 @@
    "zone": "inside-GF",
    "look": "golden-hour",
    "frames": 150,
-   "clearance_m": 0.481,
-   "nearest": "01 Living room nib",
+   "clearance_m": 0.37,
+   "nearest": "08 Tile base | stair",
    "height_m": [
     1.592,
-    1.592
+    1.712
    ],
    "fov_deg": 84.0,
    "flow": {
-    "push_m": 0.0,
-    "truck_m": 0.0,
-    "rise_m": 0.0,
+    "push_m": 0.199,
+    "truck_m": -0.021,
+    "rise_m": 0.12,
     "pan_deg": 0.0,
-    "tilt_deg": 34.0,
+    "tilt_deg": 22.0,
     "lateral": null
    },
-   "path_m": 0.0,
-   "turn_deg": 34.0,
+   "path_m": 0.2332,
+   "turn_deg": 22.0,
    "seconds": 4.9667,
-   "max_speed_m_s": 0.0,
-   "max_turn_deg_s": 6.8456,
+   "max_speed_m_s": 0.047,
+   "max_turn_deg_s": 4.4295,
    "problems": [],
    "ok": true
   },
@@ -355,11 +355,11 @@
    "zone": "raised",
    "look": "golden-hour",
    "frames": 210,
-   "clearance_m": 11.329,
+   "clearance_m": 11.575,
    "nearest": "existing house 15",
    "height_m": [
-    6.602,
-    6.691
+    8.302,
+    8.391
    ],
    "fov_deg": 65.5,
    "flow": {
