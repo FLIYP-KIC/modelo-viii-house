@@ -3153,6 +3153,26 @@
       "sha256": "eb9b904a2d69950f61c9238dd1138fadafe963917114ad2c5f456b1f1a563f76"
     },
     {
+      "path": "evidence/v3/s18-step2/s18-shots-GF.png",
+      "bytes": 78837,
+      "sha256": "38c8e31828344d80922f5ee73799b3a01358730d1082c26aeabb0648e6c66914"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-UF.png",
+      "bytes": 56758,
+      "sha256": "5a95114c195e62021f4e88328a868675e55037e8e05de44ec9ae156baafc6e8f"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-check.json",
+      "bytes": 7279,
+      "sha256": "9c4d02148d570047138fbb7bb0ecf1f2a0728747fd21669067b2a431bd37d3c2"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-site.png",
+      "bytes": 63364,
+      "sha256": "4b7d05afffb8285f10e200e4faded768b00b31d0f58779abf53baa6e6eba3510"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"
@@ -3786,6 +3806,11 @@
       "path": "unreal/cinematics/s11_renders.json",
       "bytes": 4874,
       "sha256": "00894bfc4bc8fee95ecd4e696de1939db70c8866b90291f10fdebb065cdf2191"
+    },
+    {
+      "path": "unreal/cinematics/s18_shots.json",
+      "bytes": 14890,
+      "sha256": "64a33c7355ddf0bd1e98bf99ee4d3cfccd9fbf3b71082016081802a7266e0097"
     },
     {
       "path": "unreal/lighting/lighting.json",

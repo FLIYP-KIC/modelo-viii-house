@@ -49,6 +49,8 @@ jobs:
         run: python3 scripts/test_lighting.py -v
       - name: Test the S11 render shots, camera clearance and frame checks
         run: python3 scripts/test_render_s11.py -v
+      - name: Test the S18 film's shots (clearance, heights, speeds, timing)
+        run: python3 scripts/test_cinematic_s18.py -v
       - name: Test the S15 site (lidar heights, grading, fit to the house, build record)
         run: python3 scripts/test_site.py -v
       - name: Verify PR handoff updates

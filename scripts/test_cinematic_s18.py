@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""Offline checks of the S18 film's shots (D061): unreal/cinematics/s18_shots.json, checked by scripts/cinematic_shots.py.
+Run in CI:
+
+    python3 scripts/test_cinematic_s18.py -v
+
+Every camera place of every frame is checked against its zone: inside the house's walls and clear of every exported
+object and staged piece, or outside at standing height above the site's ground and clear of the house, the neighbours'
+copies and the existing houses; speeds and turns within the zone's limits; the film's rules (D061) and timing.
+"""
+
+import ast
+import json
+import math
+from pathlib import Path
+import tempfile
+import unittest
+
+import cinematic_shots as cs
+import make_score as ms
+import render_shots as rs
+
+DATA = cs.load()
+LOOKS = cs.lighting(DATA)["looks"]
+SHOTS = {shot["id"]: shot for shot in DATA["shots"]}
+
+
+class DataTests(unittest.TestCase):
+    def test_data_is_valid(self):
+        self.assertEqual(cs.validate(DATA, LOOKS), [])
+
+    def test_the_owners_choices(self):
+        self.assertEqual(DATA["frame_rate"], 30)  # D061
+        self.assertEqual(DATA["resolution_px"], [1920, 1080])  # D010
+        self.assertEqual(DATA["storyboard_px"], [960, 540])
+        self.assertEqual(DATA["decision"], "D061")
+
+    def test_the_arc_golden_hour_day_twilight(self):
+        order = []
+        for shot in DATA["shots"]:
+            if not order or order[-1] != shot["look"]:
+                order.append(shot["look"])
+        self.assertEqual(order, ["golden-hour", "day", "twilight"])
+
+    def test_upper_floor_only_with_the_lights_off(self):
+        for shot in DATA["shots"]:
+            if shot["zone"] == "inside-UF":
+                self.assertFalse(LOOKS[shot["look"]]["fixtures_on"], shot["id"])
+
+    def test_unreal_paths_differ_from_s11(self):
+        s11 = rs.load(cs.ROOT / "unreal/cinematics/s11_renders.json")
+        self.assertEqual(DATA["map"], s11["map"])
+        self.assertNotEqual(DATA["content"], s11["content"])
+        self.assertTrue(DATA["output_folder"].startswith("work/"))
+        names = {shot["sequence"] for shot in s11["shots"]}
+        self.assertFalse(names & {shot["sequence"] for shot in DATA["shots"]})
+
+    def test_end_card_carries_the_honesty_labels(self):
+        card = next(c for c in DATA["cards"] if c["id"] == "end")
+        text = " ".join(card["lines"]).lower()
+        for words in ("virtual staging", "finishes proposed", "not surveyed", "not construction documents",
+                      "oller", "campeche", "public domain"):
+            self.assertIn(words, text)
+
+    def test_the_plan_page_names_every_shot(self):
+        page = (cs.ROOT / "docs/CINEMATIC_PLAN.md").read_text(encoding="utf-8")
+        for shot in DATA["shots"]:
+            self.assertIn(shot["id"], page)
+        for line in next(c for c in DATA["cards"] if c["id"] == "end")["lines"]:
+            self.assertIn(line, page)
+
+    def test_stills_list(self):
+        self.assertEqual(len(DATA["stills"]["exterior"]), 4)  # D061
+        self.assertEqual(len(DATA["stills"]["rooms"]), 7)
+
+
+class ValidationTests(unittest.TestCase):
+    def changed(self, edit):
+        data = json.loads(json.dumps(DATA))
+        edit(data)
+        return cs.validate(data, LOOKS)
+
+    def test_catches_bad_data(self):
+        self.assertTrue(self.changed(lambda d: d.update(frame_rate=60)))
+        self.assertTrue(self.changed(lambda d: d.update(storyboard_px=[960, 600])))
+        self.assertTrue(self.changed(lambda d: d.update(output_folder="renders")))
+        self.assertTrue(self.changed(lambda d: d["shots"][0].update(transition_in="cut")))  # no opening fade
+        self.assertTrue(self.changed(lambda d: d["shots"][3].update(transition_in="cut")))  # the look changes there
+        self.assertTrue(self.changed(lambda d: d["shots"][4].update(transition_in="dissolve")))  # same look
+        self.assertTrue(self.changed(lambda d: d["shots"][2].update(look="golden-hour-lights-off")))
+        self.assertTrue(self.changed(lambda d: d["shots"][2].update(zone="garden")))
+        self.assertTrue(self.changed(lambda d: d["shots"][2].update(number=7)))
+        self.assertTrue(self.changed(lambda d: d["shots"][5].update(seconds=6.01)))  # not whole frames at 30 fps
+        self.assertTrue(self.changed(lambda d: d["zones"]["outside"].pop("max_speed_m_s")))
+        self.assertTrue(self.changed(lambda d: d["stills"]["rooms"].append("s99-nowhere")))
+        self.assertTrue(self.changed(lambda d: d["cards"][0].update(over_shot="s99-nowhere")))
+        self.assertTrue(self.changed(lambda d: d["presets"].pop("storyboard")))
+        self.assertTrue(self.changed(lambda d: d.pop("zones")))
+        self.assertTrue(self.changed(lambda d: d["zones"]["inside-UF"].pop("floor")))  # not silently outside
+        self.assertTrue(self.changed(lambda d: d["zones"]["inside-UF"].update(floor="GF")))
+        self.assertTrue(self.changed(lambda d: d["zones"]["outside"].update(floor="GF")))
+        self.assertTrue(self.changed(lambda d: d["zones"]["outside"].update(min_height_m=3.0)))  # above its max
+        self.assertTrue(self.changed(lambda d: d["zones"]["outside"].update(max_speed_m_s=True)))
+        self.assertTrue(self.changed(lambda d: d["cards"][1].update(after_shot="s02-front")))  # not the last shot
+        self.assertTrue(self.changed(lambda d: d["cards"][0].update(seconds=6.0)))  # the title outlasts its shot
+
+    def test_upper_floor_with_lights_on_is_refused(self):
+        # only the lights rule: the same looks, but "day" with its fixtures on
+        looks = json.loads(json.dumps(LOOKS))
+        looks["day"]["fixtures_on"] = True
+        problems = cs.validate(DATA, looks)
+        self.assertTrue(problems)
+        self.assertTrue(all("upper floor" in p for p in problems), problems)
+
+
+class ShotTests(unittest.TestCase):
+    """Every shot clear, at its height, slow and steady (cinematic_shots.check_shot)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.scene = cs.Scene()
+        cls.results = {shot["id"]: cs.check_shot(cls.scene, DATA, shot) for shot in DATA["shots"]}
+
+    def test_scene_was_read(self):
+        self.assertGreater(len(self.scene.house), 600)
+        self.assertGreater(len(self.scene.staging), 70)
+        self.assertEqual(sum(name.startswith("copy lot") for name, _ in self.scene.neighbours), 29)
+        self.assertGreater(sum(name.startswith("existing") for name, _ in self.scene.neighbours), 40)
+
+    def test_every_shot(self):
+        for shot_id, result in self.results.items():
+            with self.subTest(shot=shot_id):
+                self.assertEqual(result["problems"], [])
+
+    def test_a_camera_in_a_wall_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s04-living"]))
+        shot["start"]["location_cm"] = [290, -620, 155]  # the front wall of the living room, about y 6.0 m
+        self.assertFalse(cs.check_shot(self.scene, DATA, shot)["ok"])
+
+    def test_a_fast_camera_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s04-living"]))
+        shot["seconds"] = 2
+        self.assertIn("top speed", " ".join(cs.check_shot(self.scene, DATA, shot)["problems"]))
+
+    def test_a_low_street_camera_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s02-front"]))
+        for pose in (shot["start"], shot["end"]):
+            pose["location_cm"][2] = 20
+        self.assertIn("height", " ".join(cs.check_shot(self.scene, DATA, shot)["problems"]))
+
+    def test_a_camera_in_the_furniture_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s06-kitchen"]))
+        (low, high) = next(box for name, box in self.scene.staging if name == "staging Bar shelf")
+        x, y, z = ((a + b) / 2 for a, b in zip(low, high))
+        for pose in (shot["start"], shot["end"]):
+            pose["location_cm"] = [x * 100, -y * 100, z * 100]  # house metres to Unreal centimetres
+        self.assertIn("staging Bar shelf", " ".join(cs.check_shot(self.scene, DATA, shot)["problems"]))
+
+    def test_a_fast_turn_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s11-master-bath"]))
+        shot["end"]["rotation_deg"][1] += 160
+        self.assertIn("top turn", " ".join(cs.check_shot(self.scene, DATA, shot)["problems"]))
+
+    def test_a_camera_outside_the_upper_floor_is_caught(self):
+        shot = json.loads(json.dumps(SHOTS["s10-master"]))
+        shot["start"]["location_cm"][1] = 900  # 9 m in front of the house (Unreal y is negated)
+        self.assertIn("outline", " ".join(cs.check_shot(self.scene, DATA, shot)["problems"]))
+
+    def test_plan_drawings_are_made(self):
+        try:
+            import matplotlib  # noqa: F401  (drawing only; CI may not have it)
+        except ImportError:
+            self.skipTest("matplotlib is not installed")
+        with tempfile.TemporaryDirectory() as folder:
+            written = cs.draw_plans(DATA, self.scene, Path(folder))
+            self.assertEqual(len(written), 3)
+            for path in written:
+                self.assertGreater(Path(path).stat().st_size, 10_000)
+
+    def test_the_neighbours_are_where_their_pieces_are(self):
+        # a copy's box must surround its site.json piece's origin (the house's own origin moved onto the lot)
+        site = json.loads((cs.ROOT / "unreal/site/site.json").read_text(encoding="utf-8"))
+        boxes = [box for name, box in self.scene.neighbours if name.startswith("copy lot")]
+        for piece in (p for p in site["pieces"] if p["model"].startswith("site_house_copy")):
+            x, y, _ = piece["location_m"]
+            self.assertTrue(any(b[0][0] - 0.1 <= x <= b[1][0] + 0.1 and b[0][1] - 0.2 <= y <= b[1][1] + 0.2 for b in boxes),
+                            piece["name"])
+
+
+class TimingTests(unittest.TestCase):
+    def test_running_time_about_ninety_seconds(self):
+        t = cs.timeline(DATA)
+        self.assertTrue(85 <= t["total_s"] <= 95, t["total_s"])  # D010: about 90 s
+        self.assertEqual(t["frames"], round(t["total_s"] * 30))
+        dissolves = sum(shot["transition_in"] == "dissolve" for shot in DATA["shots"])
+        card = next(c for c in DATA["cards"] if "after_shot" in c)["seconds"]
+        self.assertAlmostEqual(t["total_s"], sum(s["seconds"] for s in DATA["shots"]) + card - dissolves * DATA["dissolve_s"])
+
+    def test_shots_follow_each_other(self):
+        rows = cs.timeline(DATA)["rows"]
+        for previous, row, shot in zip(rows, rows[1:], DATA["shots"][1:]):
+            overlap = DATA["dissolve_s"] if shot["transition_in"] == "dissolve" else 0.0
+            self.assertAlmostEqual(row["start_s"], previous["end_s"] - overlap)
+
+    def test_title_fits_its_shot(self):
+        title = next(c for c in DATA["cards"] if c["id"] == "title")
+        self.assertLessEqual(title["from_s"] + title["seconds"], SHOTS[title["over_shot"]]["seconds"] - 1)
+
+    def test_every_shot_is_four_to_eight_seconds(self):
+        for shot in DATA["shots"]:
+            self.assertTrue(4 <= shot["seconds"] <= 8, shot["id"])
+            self.assertEqual(rs.frame_count(shot, 30), shot["seconds"] * 30)
+
+
+class LensTests(unittest.TestCase):
+    def test_restrained_lenses(self):
+        # the realism brief: restrained wide lenses; 20 mm is the widest (84 degrees across)
+        for shot in DATA["shots"]:
+            self.assertIn(shot["focal_length_mm"], (20, 24, 28, 50), shot["id"])
+        self.assertAlmostEqual(rs.horizontal_fov_deg(20, DATA["filmback_mm"][0]), 84.0, delta=0.1)
+
+    def test_detail_shot_looks_at_the_bowl(self):
+        shot = SHOTS["s07-detail"]
+        s11 = rs.load(cs.ROOT / "unreal/cinematics/s11_renders.json")
+        bowl = next(s for s in s11["shots"] if s["id"] == "close")["look_at_cm"]
+        for pose in (shot["start"], shot["end"]):
+            self.assertEqual(pose["look_at_cm"], bowl)
+            self.assertTrue(100 <= math.dist(pose["location_cm"], bowl) <= 150)
+
+
+class ScoreTests(unittest.TestCase):
+    """scripts/make_score.py: the v2 score's music, as long as the film (D061)."""
+
+    def test_same_chords_as_the_v2_script(self):
+        source = (cs.ROOT / "archive/session-scripts/tour/create_music.py").read_text(encoding="utf-8")
+        line = next(l for l in source.splitlines() if l.startswith("chords="))
+        v2 = [(root, tuple(intervals)) for root, intervals in ast.literal_eval(line.split("=", 1)[1])]
+        self.assertEqual(v2, list(ms.V2_CHORDS))
+        self.assertIn("beat=60/72", source)
+
+    def test_progression_fills_the_film_and_ends_a_to_d(self):
+        chords = ms.progression(91.0)
+        self.assertEqual(len(chords), 27)  # 27 bars of 10/3 s end 1 s before 91 s
+        self.assertEqual(chords[:18], list(ms.V2_CHORDS))
+        self.assertEqual(chords[-2:], [(45, ms.MAJOR), (50, ms.MAJOR)])
+        with self.assertRaises(ValueError):
+            ms.progression(5.0)
+
+    def test_a_short_render_is_quiet_and_fades(self):
+        left, right, scale, bars = ms.render(12.0)
+        self.assertEqual((len(left), bars), (12 * ms.RATE, 3))
+        peak = max(max(map(abs, left)), max(map(abs, right))) * scale
+        self.assertAlmostEqual(peak, ms.PEAK, places=6)
+        self.assertEqual((left[0], right[0]), (0.0, 0.0))  # fades in from silence
+        self.assertLess(abs(left[-1] * scale), 1e-3)  # and out to it
+
+
+if __name__ == "__main__":
+    unittest.main()

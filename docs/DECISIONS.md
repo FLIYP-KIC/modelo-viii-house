@@ -638,3 +638,16 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Why:** the plan's S17 exit is TOUR-001 done; the approval list (D058) ends with the owner's approval. The PR stays a
   draft until the owner asks to merge it.
 
+
+## D061 — the S18 step list: the written plan, storyboard frames from the real cameras, 30 fps (owner: "Approve the list", 2026-12-07)
+
+- **Trigger:** S18 step 1, the read-only survey ([session](sessions/2026-12-07-claude-s18-survey.md)); asked "Do you approve the S18 step list with its defaults?" The owner first asked "Can we do 30 frames a second" (yes: a quarter more frames to render, about 2.2 hours for the final film at S11's inside speed instead of 1.8), then, asked about the rest, answered "Approve the list".
+- **What it means:**
+  - **Film:** about 90 s at 1080p, **30 fps** (this settles D010's open frame rate), music only. The first shot list (16 shots and an end card) is the starting point: golden hour outside to open, the rooms by day, twilight outside to close; bedrooms only by day (the bedside lamps are not lit, D050); no mirror in frame; no camera close to a neighbour.
+  - **Transitions:** cuts inside a scene, a one-second dissolve where the time of day changes, a fade in and out.
+  - **Music:** the original synthesized score lengthened to the film by a new repository script in the same style; no download.
+  - **Titles:** an opening title, then an end card with the honesty labels (virtual staging; proposed finishes; site from public maps, neighbours illustrative; a visualization, not construction documents) and the paintings' credit (Francisco Oller and José Campeche, public domain).
+  - **Stills (D010's default confirmed for the plan):** four exterior views and seven rooms (living, dining, kitchen, family room, master bedroom, bedroom 1, master bath).
+  - **Order:** step 2, `docs/CINEMATIC_PLAN.md` and `unreal/cinematics/s18_shots.json` with an offline, tested check of every camera path and plan drawings, read by the owner (no Unreal); step 3, the cine cameras placed in Unreal by the S11 route generalised (code-reviewed first), each shot's first and last frame drawn at 960 × 540 with the draft preset, one look at a time, the scale cube hidden, LOOK-003 measured on one frame and render time noted per look, backed up after; step 4, the storyboard sheets and the lengthened score for review, changed shots redone; step 5, the owner's storyboard approval (the plan's gate).
+  - **LOOK-006** (the vanity handles) is fixed before S19's renders, as its own small job with before/after pictures.
+- **Why:** plan S18; the survey's ranking of the approved views; 30 fps for slightly smoother slow moves, at the cost of render time only.

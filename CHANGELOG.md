@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — S18 step 2: the film's written plan
+
+- The owner approved the S18 step list at 30 frames a second (D061).
+- `docs/CINEMATIC_PLAN.md`: a 91-second film of 15 slow shots, from golden hour outside, through the rooms by day, to twilight outside, with an opening title and an end card carrying the honesty labels and the paintings' credit ([session](docs/sessions/2026-12-07-claude-s18-step2.md)).
+- The shots are data (`unreal/cinematics/s18_shots.json`) checked offline frame by frame by `scripts/cinematic_shots.py`: every camera clear of the walls, furniture and neighbouring houses, at a natural height and slow enough; plan drawings show every camera's path. Tested in CI.
+- `scripts/make_score.py` makes the v2 video's original score 91 seconds long, with no download.
+
 ## 2026-12-07 — S18 started: the shot list and storyboard survey
 
 - Step 1, a read-only survey for the final film ([session](docs/sessions/2026-12-07-claude-s18-survey.md)): what the plan asks for, what can be reused (the S11 render route, the approved looks and views, the original score), which rooms and views are worth filming, the open issues that could show on camera, a first 16-shot, 91-second shot list and a five-step plan for the owner to approve. Nothing in the house or in Unreal changed.

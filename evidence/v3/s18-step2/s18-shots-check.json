@@ -1,0 +1,408 @@
+{
+ "data_problems": [],
+ "shots": [
+  {
+   "id": "s01-aerial",
+   "number": 1,
+   "zone": "aerial",
+   "look": "golden-hour",
+   "frames": 210,
+   "clearance_m": 21.029,
+   "nearest": "copy lot 0 across",
+   "height_m": [
+    24.364,
+    27.931
+   ],
+   "fov_deg": 73.7,
+   "path_m": 16.1245,
+   "turn_deg": 0.9629,
+   "seconds": 6.9667,
+   "max_speed_m_s": 3.4718,
+   "max_turn_deg_s": 0.2073,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s02-front",
+   "number": 2,
+   "zone": "outside",
+   "look": "golden-hour",
+   "frames": 180,
+   "clearance_m": 3.048,
+   "nearest": "copy lot 0 across",
+   "height_m": [
+    1.753,
+    1.753
+   ],
+   "fov_deg": 65.5,
+   "path_m": 2.0,
+   "turn_deg": 0.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.5028,
+   "max_turn_deg_s": 0.0,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s03-walk",
+   "number": 3,
+   "zone": "outside",
+   "look": "golden-hour",
+   "frames": 180,
+   "clearance_m": 1.969,
+   "nearest": "13 P1-003 | cleanout flush with floor or grade, 3 in | Exterior",
+   "height_m": [
+    1.753,
+    1.753
+   ],
+   "fov_deg": 84.0,
+   "path_m": 1.8,
+   "turn_deg": 2.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.4525,
+   "max_turn_deg_s": 0.5028,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s04-living",
+   "number": 4,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 210,
+   "clearance_m": 0.448,
+   "nearest": "staging Art 1",
+   "height_m": [
+    1.542,
+    1.542
+   ],
+   "fov_deg": 84.0,
+   "path_m": 1.5,
+   "turn_deg": 18.0,
+   "seconds": 6.9667,
+   "max_speed_m_s": 0.323,
+   "max_turn_deg_s": 3.8756,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s05-dining",
+   "number": 5,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 180,
+   "clearance_m": 0.456,
+   "nearest": "15 M1-002 | A/C wall-mounted air handler | Dining room (3)",
+   "height_m": [
+    1.592,
+    1.592
+   ],
+   "fov_deg": 73.7,
+   "path_m": 1.0966,
+   "turn_deg": 6.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.2757,
+   "max_turn_deg_s": 1.5084,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s06-kitchen",
+   "number": 6,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 180,
+   "clearance_m": 0.272,
+   "nearest": "staging Bar shelf",
+   "height_m": [
+    1.592,
+    1.592
+   ],
+   "fov_deg": 84.0,
+   "path_m": 0.8246,
+   "turn_deg": 14.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.2073,
+   "max_turn_deg_s": 3.5195,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s07-detail",
+   "number": 7,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 120,
+   "clearance_m": 0.656,
+   "nearest": "staging Family sofa",
+   "height_m": [
+    1.182,
+    1.212
+   ],
+   "fov_deg": 39.6,
+   "path_m": 0.1892,
+   "turn_deg": 0.315,
+   "seconds": 3.9667,
+   "max_speed_m_s": 0.0715,
+   "max_turn_deg_s": 0.1191,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s08-family",
+   "number": 8,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 150,
+   "clearance_m": 0.395,
+   "nearest": "09 Fridge | doors",
+   "height_m": [
+    1.542,
+    1.542
+   ],
+   "fov_deg": 73.7,
+   "path_m": 0.6325,
+   "turn_deg": 10.0,
+   "seconds": 4.9667,
+   "max_speed_m_s": 0.191,
+   "max_turn_deg_s": 3.0201,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s09-stair",
+   "number": 9,
+   "zone": "inside-GF",
+   "look": "day",
+   "frames": 150,
+   "clearance_m": 0.481,
+   "nearest": "01 Living room nib",
+   "height_m": [
+    1.592,
+    1.592
+   ],
+   "fov_deg": 84.0,
+   "path_m": 0.0,
+   "turn_deg": 34.0,
+   "seconds": 4.9667,
+   "max_speed_m_s": 0.0,
+   "max_turn_deg_s": 10.2684,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s10-master",
+   "number": 10,
+   "zone": "inside-UF",
+   "look": "day",
+   "frames": 210,
+   "clearance_m": 0.223,
+   "nearest": "07 Master bedroom north partition | wall",
+   "height_m": [
+    1.602,
+    1.602
+   ],
+   "fov_deg": 84.0,
+   "path_m": 0.6046,
+   "turn_deg": 8.0,
+   "seconds": 6.9667,
+   "max_speed_m_s": 0.1302,
+   "max_turn_deg_s": 1.7225,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s11-master-bath",
+   "number": 11,
+   "zone": "inside-UF",
+   "look": "day",
+   "frames": 150,
+   "clearance_m": 0.234,
+   "nearest": "07 Interior door | Master bath | door leaf",
+   "height_m": [
+    1.702,
+    1.702
+   ],
+   "fov_deg": 84.0,
+   "path_m": 0.0,
+   "turn_deg": 20.0,
+   "seconds": 4.9667,
+   "max_speed_m_s": 0.0,
+   "max_turn_deg_s": 6.0402,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s12-bedroom1",
+   "number": 12,
+   "zone": "inside-UF",
+   "look": "day",
+   "frames": 150,
+   "clearance_m": 0.315,
+   "nearest": "07 Closet 8 | bedroom 1 | mullion.002",
+   "height_m": [
+    1.602,
+    1.602
+   ],
+   "fov_deg": 73.7,
+   "path_m": 0.4482,
+   "turn_deg": 0.0,
+   "seconds": 4.9667,
+   "max_speed_m_s": 0.1354,
+   "max_turn_deg_s": 0.0,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s13-rear",
+   "number": 13,
+   "zone": "raised",
+   "look": "twilight",
+   "frames": 180,
+   "clearance_m": 11.329,
+   "nearest": "existing house 15",
+   "height_m": [
+    6.602,
+    6.691
+   ],
+   "fov_deg": 65.5,
+   "path_m": 1.5,
+   "turn_deg": 1.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.3771,
+   "max_turn_deg_s": 0.2514,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s14-porch",
+   "number": 14,
+   "zone": "outside",
+   "look": "twilight",
+   "frames": 180,
+   "clearance_m": 1.154,
+   "nearest": "02 Upper floor slab | 6 in",
+   "height_m": [
+    1.753,
+    1.753
+   ],
+   "fov_deg": 84.0,
+   "path_m": 1.4,
+   "turn_deg": 4.0,
+   "seconds": 5.9667,
+   "max_speed_m_s": 0.352,
+   "max_turn_deg_s": 1.0056,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s15-front-dusk",
+   "number": 15,
+   "zone": "outside",
+   "look": "twilight",
+   "frames": 210,
+   "clearance_m": 2.548,
+   "nearest": "copy lot 0 across",
+   "height_m": [
+    1.753,
+    1.753
+   ],
+   "fov_deg": 65.5,
+   "path_m": 2.5,
+   "turn_deg": 0.0,
+   "seconds": 6.9667,
+   "max_speed_m_s": 0.5383,
+   "max_turn_deg_s": 0.0,
+   "problems": [],
+   "ok": true
+  }
+ ],
+ "timeline": {
+  "rows": [
+   {
+    "id": "s01-aerial",
+    "start_s": 0.0,
+    "end_s": 7.0
+   },
+   {
+    "id": "s02-front",
+    "start_s": 7.0,
+    "end_s": 13.0
+   },
+   {
+    "id": "s03-walk",
+    "start_s": 13.0,
+    "end_s": 19.0
+   },
+   {
+    "id": "s04-living",
+    "start_s": 18.0,
+    "end_s": 25.0
+   },
+   {
+    "id": "s05-dining",
+    "start_s": 25.0,
+    "end_s": 31.0
+   },
+   {
+    "id": "s06-kitchen",
+    "start_s": 31.0,
+    "end_s": 37.0
+   },
+   {
+    "id": "s07-detail",
+    "start_s": 37.0,
+    "end_s": 41.0
+   },
+   {
+    "id": "s08-family",
+    "start_s": 41.0,
+    "end_s": 46.0
+   },
+   {
+    "id": "s09-stair",
+    "start_s": 46.0,
+    "end_s": 51.0
+   },
+   {
+    "id": "s10-master",
+    "start_s": 51.0,
+    "end_s": 58.0
+   },
+   {
+    "id": "s11-master-bath",
+    "start_s": 58.0,
+    "end_s": 63.0
+   },
+   {
+    "id": "s12-bedroom1",
+    "start_s": 63.0,
+    "end_s": 68.0
+   },
+   {
+    "id": "s13-rear",
+    "start_s": 67.0,
+    "end_s": 73.0
+   },
+   {
+    "id": "s14-porch",
+    "start_s": 73.0,
+    "end_s": 79.0
+   },
+   {
+    "id": "s15-front-dusk",
+    "start_s": 79.0,
+    "end_s": 86.0
+   },
+   {
+    "id": "card end",
+    "start_s": 86.0,
+    "end_s": 91.0
+   }
+  ],
+  "total_s": 91.0,
+  "frames": 2730,
+  "shot_frames": 2640
+ },
+ "ok": true
+}
