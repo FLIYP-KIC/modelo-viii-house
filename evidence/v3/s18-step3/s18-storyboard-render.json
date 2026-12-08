@@ -185,5 +185,26 @@
  "scale_cube_hidden": "SCALE_REF_1m_cube",
  "exposure_offset": 0.0,
  "trial_run": "work/render-s18-render-storyboard-20261208T031652Z.json: s14-aerial-out alone, 3/3 frames, 24.5 s (first job 18.7 s with Unreal's warm-up)",
- "check_before_render": "418/418 checks passed (work/render-s18-check-20261208T031615Z.json), including the closing aerial's middle frame evaluated by Unreal at the planned position"
+ "check_before_render": "418/418 checks passed (work/render-s18-check-20261208T031615Z.json), including the closing aerial's middle frame evaluated by Unreal at the planned position",
+ "frames_used": {
+  "s14-aerial-out": "20261208T031814Z-storyboard",
+  "s01-aerial": "20261208T031814Z-storyboard",
+  "s02-front": "20261208T031814Z-storyboard",
+  "s03-walk": "20261208T161255Z-storyboard",
+  "s04-living": "20261208T162812Z-storyboard",
+  "s05-dining": "20261208T031814Z-storyboard",
+  "s06-kitchen": "20261208T031814Z-storyboard",
+  "s07-detail": "20261208T031814Z-storyboard",
+  "s08-family": "20261208T031814Z-storyboard",
+  "s09-stair": "20261208T161255Z-storyboard",
+  "s10-master": "20261208T031814Z-storyboard",
+  "s11-master-bath": "20261208T031814Z-storyboard",
+  "s12-bedroom1": "20261208T031814Z-storyboard",
+  "s13-rear": "20261208T161255Z-storyboard"
+ },
+ "reframed_runs": [
+  "work/render-s18-render-storyboard for 20261208T161255Z: s03, s04, s09, s13, 8/8 frames",
+  "20261208T162520Z: s04, 2/2 (the chair still showed)",
+  "20261208T162812Z: s04, 2/2 (clean)"
+ ]
 }
