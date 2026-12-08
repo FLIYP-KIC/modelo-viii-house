@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-07. **S18 step 3 has started: the script that places the film's 14 cameras in Unreal and renders each shot's first and last frame is written, tested offline and reviewed; the owner runs it next** ([session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal project is claimed until the backup.
+Updated: 2026-12-07. **S18 storyboard rendered: all 14 shots' first and last frames at golden hour (29 frames), checked; four framing changes are offered to the owner** ([sheets](../evidence/v3/s18-step3/), [session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal claim stays until the backup.
+
+Earlier, 2026-12-07. **S18 step 3 has started: the script that places the film's 14 cameras in Unreal and renders each shot's first and last frame is written, tested offline and reviewed; the owner runs it next** ([session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal project is claimed until the backup.
 
 Earlier, 2026-12-07. **S18 step 2 revised (D062): at the owner's request the whole film is at golden hour, inside too, and flows like a high-end listing film: 14 steady moves cut on motion, all drifting the same way across the screen, opening and closing from the air** ([plan](CINEMATIC_PLAN.md), [session](sessions/2026-12-07-claude-s18-step2.md)). Claude read luxury-home film makers' guides (it cannot play videos) and turned their advice into checked rules in `scripts/cinematic_shots.py`; all 14 shots pass. The bedside lamps are to be lit for the film in step 3. Next: the owner reads the revised plan, then step 3.
 

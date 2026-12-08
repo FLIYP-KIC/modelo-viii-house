@@ -3173,6 +3173,21 @@
       "sha256": "4994c82e2bc9c33abe348e8cdffc2e6bf55261182157963453598aeac9755919"
     },
     {
+      "path": "evidence/v3/s18-step3/s18-storyboard-1.jpg",
+      "bytes": 272829,
+      "sha256": "48798412d77cb4592198a5915a5c60ec59c9e98f3f2db73f1200bf8ae62febe6"
+    },
+    {
+      "path": "evidence/v3/s18-step3/s18-storyboard-2.jpg",
+      "bytes": 249735,
+      "sha256": "dec180f3668861c41be084860bdb7f775d3a844b4dde858abe974a9f87878b8d"
+    },
+    {
+      "path": "evidence/v3/s18-step3/s18-storyboard-render.json",
+      "bytes": 3397,
+      "sha256": "12df3429592b6dfd253e227bd4fcaaf40464618fe66b70dfc9b11eaf3c6bdc7e"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

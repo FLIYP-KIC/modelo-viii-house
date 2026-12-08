@@ -1,0 +1,189 @@
+{
+ "source_report": "render-s18-render-storyboard-20261208T031924Z.json",
+ "frames_folder": "work/s18-renders/20261208T031814Z-storyboard (not committed)",
+ "status": "passed",
+ "seconds_total": 70.0,
+ "frames": 29,
+ "job_seconds": {
+  "s01-aerial": [
+   2.2,
+   2.2
+  ],
+  "s02-front": [
+   2.7,
+   2.6
+  ],
+  "s03-walk": [
+   2.2,
+   2.2
+  ],
+  "s04-living": [
+   2.4,
+   2.3
+  ],
+  "s05-dining": [
+   2.6,
+   2.5
+  ],
+  "s06-kitchen": [
+   2.2,
+   2.3
+  ],
+  "s07-detail": [
+   2.2,
+   2.2
+  ],
+  "s08-family": [
+   2.1,
+   2.2
+  ],
+  "s09-stair": [
+   2.1,
+   2.1
+  ],
+  "s10-master": [
+   2.1,
+   2.1
+  ],
+  "s11-master-bath": [
+   1.9,
+   1.9
+  ],
+  "s12-bedroom1": [
+   2.1,
+   2.1
+  ],
+  "s13-rear": [
+   2.8,
+   2.6
+  ],
+  "s14-aerial-out": [
+   2.2,
+   2.1,
+   2.1
+  ]
+ },
+ "files": {
+  "s01-aerial": {
+   "s01-aerial-first": [
+    "s01-aerial-first.0000.png"
+   ],
+   "s01-aerial-last": [
+    "s01-aerial-last.0239.png"
+   ]
+  },
+  "s02-front": {
+   "s02-front-first": [
+    "s02-front-first.0000.png"
+   ],
+   "s02-front-last": [
+    "s02-front-last.0179.png"
+   ]
+  },
+  "s03-walk": {
+   "s03-walk-first": [
+    "s03-walk-first.0000.png"
+   ],
+   "s03-walk-last": [
+    "s03-walk-last.0179.png"
+   ]
+  },
+  "s04-living": {
+   "s04-living-first": [
+    "s04-living-first.0000.png"
+   ],
+   "s04-living-last": [
+    "s04-living-last.0209.png"
+   ]
+  },
+  "s05-dining": {
+   "s05-dining-first": [
+    "s05-dining-first.0000.png"
+   ],
+   "s05-dining-last": [
+    "s05-dining-last.0179.png"
+   ]
+  },
+  "s06-kitchen": {
+   "s06-kitchen-first": [
+    "s06-kitchen-first.0000.png"
+   ],
+   "s06-kitchen-last": [
+    "s06-kitchen-last.0179.png"
+   ]
+  },
+  "s07-detail": {
+   "s07-detail-first": [
+    "s07-detail-first.0000.png"
+   ],
+   "s07-detail-last": [
+    "s07-detail-last.0149.png"
+   ]
+  },
+  "s08-family": {
+   "s08-family-first": [
+    "s08-family-first.0000.png"
+   ],
+   "s08-family-last": [
+    "s08-family-last.0149.png"
+   ]
+  },
+  "s09-stair": {
+   "s09-stair-first": [
+    "s09-stair-first.0000.png"
+   ],
+   "s09-stair-last": [
+    "s09-stair-last.0149.png"
+   ]
+  },
+  "s10-master": {
+   "s10-master-first": [
+    "s10-master-first.0000.png"
+   ],
+   "s10-master-last": [
+    "s10-master-last.0209.png"
+   ]
+  },
+  "s11-master-bath": {
+   "s11-master-bath-first": [
+    "s11-master-bath-first.0000.png"
+   ],
+   "s11-master-bath-last": [
+    "s11-master-bath-last.0149.png"
+   ]
+  },
+  "s12-bedroom1": {
+   "s12-bedroom1-first": [
+    "s12-bedroom1-first.0000.png"
+   ],
+   "s12-bedroom1-last": [
+    "s12-bedroom1-last.0149.png"
+   ]
+  },
+  "s13-rear": {
+   "s13-rear-first": [
+    "s13-rear-first.0000.png"
+   ],
+   "s13-rear-last": [
+    "s13-rear-last.0209.png"
+   ]
+  },
+  "s14-aerial-out": {
+   "s14-aerial-out-first": [
+    "s14-aerial-out-first.0000.png"
+   ],
+   "s14-aerial-out-mid": [
+    "s14-aerial-out-mid.0119.png"
+   ],
+   "s14-aerial-out-last": [
+    "s14-aerial-out-last.0239.png"
+   ]
+  }
+ },
+ "preset": "storyboard",
+ "look": "golden-hour",
+ "scale_cube_hidden": "SCALE_REF_1m_cube",
+ "exposure_offset": 0.0,
+ "trial_run": "work/render-s18-render-storyboard-20261208T031652Z.json: s14-aerial-out alone, 3/3 frames, 24.5 s (first job 18.7 s with Unreal's warm-up)",
+ "check_before_render": "418/418 checks passed (work/render-s18-check-20261208T031615Z.json), including the closing aerial's middle frame evaluated by Unreal at the planned position"
+}
