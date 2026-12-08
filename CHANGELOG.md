@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S18 step 3: the film's cameras for Unreal
+
+- `scripts/unreal/render_s18.py` places the 14 shots as cine cameras and level sequences (steady moves; the closing aerial eases out), checks them, and renders each shot's first and last frame at 960 × 540 for the storyboard ([session](docs/sessions/2026-12-07-claude-s18-step3.md)).
+- The bedside lamps are lit as their own step after the storyboard.
+
 ## 2026-12-07 — S18 step 2 revised: one golden hour, one smooth flow
 
 - At the owner's request the whole film is at golden hour, inside too, with every light on and the bedside lamps to be lit (D062).

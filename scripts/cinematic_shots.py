@@ -21,6 +21,7 @@ Speeds and turns are sampled four times a frame. The film's running time counts 
 import argparse
 import json
 import math
+import re
 from pathlib import Path
 import sys
 
@@ -42,7 +43,7 @@ MIN_TRUCK_M, MIN_PAN_DEG = 0.2, 3.0  # below these a shot has no sideways screen
 MIN_PATH_M, MIN_TURN_DEG = 0.15, 8.0  # every shot visibly moves
 TOP_KEYS = ("map", "sublevel", "content", "label_prefix", "lighting_file", "frame_rate", "resolution_px", "storyboard_px",
             "filmback_mm", "output_folder", "zones", "shots", "cards", "presets", "stills", "dissolve_s",
-            "lateral_direction", "bedside_lamps_lit")
+            "lateral_direction", "bedside_lamps_lit", "outliner_folder", "sun_label", "scale_cube")
 ZONE_KEYS = {"min_clearance_m", "min_height_m", "max_height_m", "max_speed_m_s", "max_turn_deg_s"}
 
 
@@ -237,14 +238,71 @@ def eased(t: float, easing: str) -> float:
     return t if easing == "linear" else 1.0 - (1.0 - t) ** 2
 
 
+def key_span_seconds(shot: dict, fps: int) -> float:
+    """Seconds from the first key to the last: the last rendered frame sits on the end pose, so (frames - 1) / fps."""
+    first, last = rs.key_frames(shot, fps)
+    return (last - first) / fps
+
+
 def key_tangents(start_value: float, end_value: float, seconds: float, easing: str) -> tuple:
-    """(leave tangent of the first key, arrive tangent of the last key) in value per second, for step 3's sequence
-    keys: linear keys need none (both None); ease-out is a cubic pair with tangents 2 and 0 in normalised time, so
-    2 (end - start) / seconds and 0 in value per second. (Unreal's channel tangents are per second of the sequence's
-    tick resolution; the exporter converts if its API asks for per-frame values.)"""
+    """(leave tangent of the first key, arrive tangent of the last key) in value per second over a key span of
+    `seconds` (key_span_seconds): linear keys need none (both None); ease-out is a cubic pair with tangents 2 and 0 in
+    normalised time, so 2 (end - start) / seconds and 0."""
     if easing == "linear":
         return None, None
     return 2.0 * (end_value - start_value) / seconds, 0.0
+
+
+def per_tick(tangent_per_second: float, ticks_per_second: float) -> float:
+    """A sequence channel stores a cubic key's tangent in value per tick of the sequence's tick resolution: UE 5.8
+    MovieSceneCurveChannelImpl.cpp builds the Bezier as P1 = P0 + tangent x DX / 3 with DX the key gap in ticks
+    (FCubicBezierInterpolation), and the scripting key's SetLeaveTangent stores the number as given."""
+    return tangent_per_second / ticks_per_second
+
+
+def storyboard_jobs(shot: dict, fps: int) -> list:
+    """(job name, frame) of a shot's storyboard: its first and last frame, each rendered as its own one-frame job so
+    each gets its own warm-up, and for an eased shot its middle frame too (on a key the curve's shape cannot show;
+    halfway through an ease-out the camera is three quarters of the way, not half). Files are named
+    "<job>.<4 digits>.png"."""
+    first, last = rs.key_frames(shot, fps)
+    jobs = [(f"{shot['id']}-first", first), (f"{shot['id']}-last", last)]
+    if shot["easing"] != "linear":
+        jobs.insert(1, (f"{shot['id']}-mid", (first + last) // 2))
+    return jobs
+
+
+def check_storyboard_frames(folder: Path, shot: dict, fps: int, size) -> dict:
+    """The shot's storyboard frames in its folder: one "<job>.<4 digits>.png" per job (Movie Render Queue's frame
+    number under a custom playback range is not relied on: it is recorded), PNG, the storyboard size, 8-bit; nothing
+    else."""
+    folder = Path(folder)
+    jobs = storyboard_jobs(shot, fps)
+    found = sorted(p.name for p in folder.glob("*.png")) if folder.is_dir() else []
+    pattern = re.compile(r"^(.+)\.(\d{%d})\.png$" % rs.FRAME_DIGITS)
+    per_job = {job: [] for job, _ in jobs}
+    extra, wrong = [], []
+    for name in found:
+        match = pattern.match(name)
+        if match and match.group(1) in per_job:
+            per_job[match.group(1)].append(name)
+        else:
+            extra.append(name)
+    for job, names in per_job.items():
+        if len(names) > 1:
+            extra.extend(names[1:])
+        for name in names[:1]:
+            try:
+                info = rs.png_info(folder / name)
+            except ValueError as error:
+                wrong.append(f"{name}: {error}")
+                continue
+            if [info["width"], info["height"]] != list(size) or info["bit_depth"] != 8:
+                wrong.append(f"{name}: {info['width']}x{info['height']}, {info['bit_depth']}-bit")
+    missing = [job for job, names in per_job.items() if not names]
+    return {"expected": len(jobs), "found": len(found), "files": {job: names[:1] for job, names in per_job.items()},
+            "missing": missing, "extra": sorted(extra), "wrong": wrong,
+            "ok": not missing and not extra and not wrong}
 
 
 def pose_at(shot: dict, frame: float, fps: int) -> tuple:

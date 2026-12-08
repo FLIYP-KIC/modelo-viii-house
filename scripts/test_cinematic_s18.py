@@ -13,12 +13,14 @@ import ast
 import json
 import math
 from pathlib import Path
+import re
 import tempfile
 import unittest
 
 import cinematic_shots as cs
 import make_score as ms
 import render_shots as rs
+from test_render_s11 import write_png
 
 DATA = cs.load()
 LOOKS = cs.lighting(DATA)["looks"]
@@ -190,6 +192,108 @@ class FlowTests(unittest.TestCase):
         shot = {"start": {"location_cm": [0, 0, 0], "rotation_deg": [-60, 0, 0]},
                 "end": {"location_cm": [0, 0, 300], "rotation_deg": [-60, 0, 0]}}
         self.assertEqual((cs.flow(shot)["push_m"], cs.flow(shot)["rise_m"]), (0.0, 3.0))
+
+
+class StoryboardTests(unittest.TestCase):
+    """Step 3: what scripts/unreal/render_s18.py takes from this module, checked here without Unreal."""
+
+    SCRIPT = cs.ROOT / "scripts/unreal/render_s18.py"
+
+    def test_labels_and_folder_differ_from_s11(self):
+        s11 = rs.load(cs.ROOT / "unreal/cinematics/s11_renders.json")
+        self.assertEqual(DATA["sublevel"], s11["sublevel"])  # same sub-level, so the labels must not overlap
+        self.assertFalse(DATA["label_prefix"].startswith(s11["label_prefix"]))
+        self.assertFalse(s11["label_prefix"].startswith(DATA["label_prefix"]))
+        self.assertNotEqual(DATA["outliner_folder"], s11["outliner_folder"])
+
+    def test_key_span_is_first_to_last_frame(self):
+        fps = DATA["frame_rate"]
+        for shot in DATA["shots"]:
+            self.assertAlmostEqual(cs.key_span_seconds(shot, fps), (rs.frame_count(shot, fps) - 1) / fps)
+
+    def test_ease_out_keys_in_ticks_match_the_curve(self):
+        """Unreal's Bezier between two keys a tick gap DX apart: P1 = P0 + leave x DX / 3, P2 = P3 - arrive x DX / 3."""
+        fps, ticks = DATA["frame_rate"], 24000.0
+        closing = SHOTS["s14-aerial-out"]
+        first, last = rs.key_frames(closing, fps)
+        a, b = closing["start"]["location_cm"][2], closing["end"]["location_cm"][2]
+        leave, arrive = cs.key_tangents(a, b, cs.key_span_seconds(closing, fps), closing["easing"])
+        leave, arrive = cs.per_tick(leave, ticks), cs.per_tick(arrive, ticks)
+        dx = (last - first) / fps * ticks
+        p0, p1, p2, p3 = a, a + leave * dx / 3, b - arrive * dx / 3, b
+        for frame in range(first, last + 1, 17):
+            t = (frame - first) / (last - first)
+            bezier = (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * p1 + 3 * (1 - t) * t ** 2 * p2 + t ** 3 * p3
+            self.assertAlmostEqual(bezier, a + (b - a) * cs.eased(t, "ease-out"), places=6)
+        self.assertEqual(cs.per_tick(300.0, 24000.0), 0.0125)
+
+    def test_jobs_per_shot(self):
+        fps = DATA["frame_rate"]
+        jobs = [job for shot in DATA["shots"] for job in cs.storyboard_jobs(shot, fps)]
+        eased = [shot for shot in DATA["shots"] if shot["easing"] != "linear"]
+        self.assertEqual(len(jobs), 2 * len(DATA["shots"]) + len(eased))
+        self.assertEqual(len({name for name, _ in jobs}), len(jobs))
+        front = SHOTS["s02-front"]
+        self.assertEqual(cs.storyboard_jobs(front, fps), [("s02-front-first", 0),
+                                                          ("s02-front-last", rs.frame_count(front, fps) - 1)])
+        closing = SHOTS["s14-aerial-out"]
+        first, last = rs.key_frames(closing, fps)
+        self.assertEqual([name for name, _ in cs.storyboard_jobs(closing, fps)],
+                         ["s14-aerial-out-first", "s14-aerial-out-mid", "s14-aerial-out-last"])
+        middle = cs.storyboard_jobs(closing, fps)[1][1]
+        # halfway through the ease-out the camera has done three quarters of its travel, not half
+        travelled = math.dist(cs.pose_at(closing, first, fps)[0], cs.pose_at(closing, middle, fps)[0])
+        whole = math.dist(closing["start"]["location_cm"], closing["end"]["location_cm"])
+        self.assertAlmostEqual(travelled / whole, cs.eased((middle - first) / (last - first), "ease-out"))
+        self.assertGreater(travelled / whole, 0.7)
+
+    def test_storyboard_frames_are_checked(self):
+        fps, size = DATA["frame_rate"], DATA["storyboard_px"]
+        self.assertEqual(size, [960, 540])
+        shot = SHOTS["s02-front"]
+        names = [rs.frame_name(job, frame) for job, frame in cs.storyboard_jobs(shot, fps)]
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            absent = cs.check_storyboard_frames(folder / "absent", shot, fps, size)
+            self.assertEqual(absent["missing"], ["s02-front-first", "s02-front-last"])
+            for name in names:
+                write_png(folder / name, *size)
+            result = cs.check_storyboard_frames(folder, shot, fps, size)
+            self.assertTrue(result["ok"], result)
+            self.assertEqual((result["expected"], result["found"]), (2, 2))
+            self.assertEqual(result["files"]["s02-front-last"], [names[1]])
+            # Movie Render Queue's number under a custom range is not assumed: a last frame written as .0000 passes
+            (folder / names[1]).unlink()
+            write_png(folder / "s02-front-last.0000.png", *size)
+            self.assertTrue(cs.check_storyboard_frames(folder, shot, fps, size)["ok"])
+            write_png(folder / "s02-front-last.0000.png", 1920, 1080)
+            write_png(folder / "s02-front.0001.png", *size)
+            write_png(folder / "s02-front-first.0001.png", *size)  # two frames from one job
+            (folder / names[0]).write_bytes(b"not a png")
+            result = cs.check_storyboard_frames(folder, shot, fps, size)
+            self.assertFalse(result["ok"])
+            self.assertEqual(result["extra"], ["s02-front-first.0001.png", "s02-front.0001.png"])
+            self.assertEqual(len(result["wrong"]), 2)
+            write_png(folder / "s02-front-last.0000.png", *size, depth=16)
+            self.assertIn("16-bit", " ".join(cs.check_storyboard_frames(folder, shot, fps, size)["wrong"]))
+
+    def test_render_script_uses_what_exists(self):
+        """Every film.* and shots_lib.* name the Unreal script calls is defined, and its file names match the check."""
+        source = self.SCRIPT.read_text(encoding="utf-8")
+        used = {}
+        for node in ast.walk(ast.parse(source)):
+            if isinstance(node, ast.Attribute) and isinstance(node.value, ast.Name) and node.value.id in ("film", "shots_lib"):
+                used.setdefault(node.value.id, set()).add(node.attr)
+        for name in used["film"]:
+            self.assertTrue(hasattr(cs, name), f"cinematic_shots.{name}")
+        for name in used["shots_lib"]:
+            self.assertTrue(hasattr(rs, name), f"render_shots.{name}")
+        self.assertIn('FILE_NAME_FORMAT = "{job_name}.{frame_number}"', source)
+        self.assertEqual(rs.frame_name("s02-front-first", 0), "s02-front-first.0000.png")
+        keys = set(re.findall(r'data\["(\w+)"\]', source)) | set(re.findall(r"data\['(\w+)'\]", source))
+        self.assertTrue({"label_prefix", "outliner_folder", "sun_label", "scale_cube", "storyboard_px"} <= keys)
+        for key in keys:  # every key the Unreal script reads is required by the offline check
+            self.assertIn(key, cs.TOP_KEYS)
 
 
 class ShotTests(unittest.TestCase):
