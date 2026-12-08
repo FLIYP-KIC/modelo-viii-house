@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-08. **Four storyboard shots reframed at the owner's request (D063): the porch walk, living room, stair and rear yard; they are rendered again next** ([session](sessions/2026-12-07-claude-s18-step3.md)).
+Updated: 2026-12-08. **S18 is done: the owner approved the storyboard of 14 golden-hour shots (D064); the Unreal project is backed up and the claim released.** Before the final film (S19): the bedside lamps (LOOK-007) and the bath handles (LOOK-006).
+
+Earlier, 2026-12-08. **Four storyboard shots reframed at the owner's request (D063): the porch walk, living room, stair and rear yard; they are rendered again next** ([session](sessions/2026-12-07-claude-s18-step3.md)).
 
 Earlier, 2026-12-07. **S18 storyboard rendered: all 14 shots' first and last frames at golden hour (29 frames), checked; four framing changes are offered to the owner** ([sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)). The Unreal claim stays until the backup.
 

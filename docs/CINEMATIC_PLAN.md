@@ -211,7 +211,7 @@ python3 scripts/test_cinematic_s18.py -v
 
 | Item | What | When |
 | --- | --- | --- |
-| Bedside lamps | lit for the film (D062); not yet done in Unreal. The light alone barely shows at EV 10; the shade must glow (a material) | after the storyboard frames, as its own step with before-and-after pictures; before S19 |
+| Bedside lamps | lit for the film (D062); not yet done in Unreal. The light alone barely shows at EV 10; the shade must glow (a material) | LOOK-007: after the storyboard (approved, D064), as its own step with before-and-after pictures; before S19 |
 | Golden hour inside | the look was approved on stills; how each room reads in the low sun is first seen in the storyboard frames | step 3 |
 | LOOK-006 | a yellow-green fringe on the bath vanities' bar handles; shot 11 keeps them small in frame | fixed before S19 (D061) |
 | LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures; unknown in Movie Render Queue frames | measured in one storyboard frame (step 3); if it shows, fixed before S19 |

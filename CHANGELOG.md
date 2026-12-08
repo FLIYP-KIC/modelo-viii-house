@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — S18 done: the storyboard approved
+
+- The owner approved the storyboard (D064). The Unreal project is backed up as a milestone; the bedside lamps are LOOK-007, before the final film.
+
 ## 2026-12-08 — S18: four shots reframed
 
 - At the owner's request, the porch walk, living room, stair and rear-yard shots are reframed so their last frames are cleaner (D063).

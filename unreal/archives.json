@@ -453,7 +453,8 @@
    "git_head": "cb68ba5e9c9f816db91028460dc45941d01cae22",
    "git_tree_had_changes": false,
    "note": "S16 step 5: the upper floor's furniture and the nine paintings placed in Unreal and approved (D056)",
-   "milestone": false
+   "milestone": false,
+   "pruned_utc": "2026-12-08T16:36:32+00:00"
   },
   {
    "name": "ModelVIII-20261206T184919Z.zip",
@@ -483,6 +484,21 @@
    "git_head": "a0f56ba65f9d1710edc8c10b36dc299e96b9fc69",
    "git_tree_had_changes": false,
    "note": "S17 done: walkthrough (BP_Walker, GM_Walkthrough, furniture collision, D059 coffee table)",
+   "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261208T163559Z.zip",
+   "created_utc": "2026-12-08T16:35:59+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759375544,
+   "sha256": "b85b1787ba960e812d97bd03dbf8802203d156257cfeab1fe7ceb0d879c8fe4a",
+   "files": 1914,
+   "tree_sha256": "c00b2c73e25203176ed0a223138e885a70e30a6c0e048dd9b803e7c32fe1d9bc",
+   "git_head": "956195bb66c485f10dfeb6281de75734bff59c23",
+   "git_tree_had_changes": false,
+   "note": "S18 storyboard approved (D064): 14 Film cameras and level sequences in L_House_Cinematics, golden-hour look placed",
    "milestone": true
   }
  ]

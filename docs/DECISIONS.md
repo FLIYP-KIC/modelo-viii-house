@@ -673,3 +673,10 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **Shot 9, stair:** tilts up 22° instead of 34° while rising 0.12 m and moving 0.2 m in, ending on the landing window instead of a blank corner.
   - **Shot 13, rear:** 1.7 m higher (8.3 m above the ground) and looking 7° more down, so the yard shows over the rear wall instead of the wall filling the bottom third.
 - **Checked:** the offline check passes (every frame clear, within its zone's height, speed and turn; one screen direction). The four shots are rendered again in Unreal for the owner before the storyboard is approved.
+
+## D064 — the S18 storyboard approved: S18 done (owner: "Approve, Unreal closed", 2026-12-08)
+
+- **Trigger:** the storyboard with the four reframed shots (D063; [sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)); asked "Approve the storyboard?" The owner answered: "Approve, Unreal closed".
+- **What it means:** the 14 shots in `unreal/cinematics/s18_shots.json` (D061–D063) are the film's shots; S19 renders them at full size without moving a camera unless the owner asks. S18's gate (storyboard approval) is met. The Unreal project was backed up as a milestone (`ModelVIII-20261208T163559Z.zip`) and the claim released.
+- **Before S19:** the bedside lamps (LOOK-007, D062's request, moved after the storyboard in step 3), LOOK-006 (the bath handles' fringe), and LOOK-003 rechecked at full size in S19's first frames.
+
