@@ -94,25 +94,25 @@
    "zone": "inside-GF",
    "look": "golden-hour",
    "frames": 210,
-   "clearance_m": 0.354,
+   "clearance_m": 0.406,
    "nearest": "01 Living room nib",
    "height_m": [
-    1.642,
-    1.642
+    1.692,
+    1.692
    ],
    "fov_deg": 84.0,
    "flow": {
-    "push_m": 1.254,
-    "truck_m": 0.373,
+    "push_m": 2.042,
+    "truck_m": 0.512,
     "rise_m": 0.0,
     "pan_deg": 22.0,
-    "tilt_deg": 3.0,
+    "tilt_deg": 1.0,
     "lateral": "right"
    },
-   "path_m": 1.3086,
+   "path_m": 2.1054,
    "turn_deg": 22.0,
    "seconds": 6.9667,
-   "max_speed_m_s": 0.1878,
+   "max_speed_m_s": 0.3022,
    "max_turn_deg_s": 3.1579,
    "problems": [],
    "ok": true
