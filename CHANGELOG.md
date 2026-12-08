@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — S18 step 2 revised: one golden hour, one smooth flow
+
+- At the owner's request the whole film is at golden hour, inside too, with every light on and the bedside lamps to be lit (D062).
+- After reading how luxury-home films are made, every shot now moves at a steady speed through the cuts, all sideways moves go the same way, and the film closes with an aerial rising away from the sunlit house. The checker tests all of it ([plan](docs/CINEMATIC_PLAN.md)).
+
 ## 2026-12-07 — S18 step 2: the film's written plan
 
 - The owner approved the S18 step list at 30 frames a second (D061).

@@ -36,8 +36,13 @@ GROUPS = ROOT / "exports/house-v3.1/groups.json"
 INSIDE_FLOORS = {"GF": ("01 ", sp.FLOOR_Z), "UF": ("02 ", sp.UPPER_FLOOR_Z)}
 TRANSITIONS = ("cut", "dissolve", "fade-in")
 SAMPLES_PER_FRAME = 4
+EASINGS = ("linear", "ease-out")
+LATERAL = ("right", "left")
+MIN_TRUCK_M, MIN_PAN_DEG = 0.2, 3.0  # below these a shot has no sideways screen direction
+MIN_PATH_M, MIN_TURN_DEG = 0.15, 8.0  # every shot visibly moves
 TOP_KEYS = ("map", "sublevel", "content", "label_prefix", "lighting_file", "frame_rate", "resolution_px", "storyboard_px",
-            "filmback_mm", "output_folder", "zones", "shots", "cards", "presets", "stills", "dissolve_s")
+            "filmback_mm", "output_folder", "zones", "shots", "cards", "presets", "stills", "dissolve_s",
+            "lateral_direction", "bedside_lamps_lit")
 ZONE_KEYS = {"min_clearance_m", "min_height_m", "max_height_m", "max_speed_m_s", "max_turn_deg_s"}
 
 
@@ -79,7 +84,15 @@ def validate(data: dict, looks: dict) -> list:
                 problems.append(f"zone {name}: an inside zone needs floor {sorted(INSIDE_FLOORS)}, matching its name")
         elif "floor" in zone:
             problems.append(f"zone {name}: only inside zones have a floor")
-    problems += validate_shots(data, looks)
+    direction_ok = data["lateral_direction"] in LATERAL
+    if not direction_ok:
+        problems.append(f"lateral_direction must be one of {LATERAL}")
+    if not isinstance(data["bedside_lamps_lit"], bool):
+        problems.append("bedside_lamps_lit must be true or false")
+    shot_problems = validate_shots(data, looks)
+    problems += shot_problems
+    if direction_ok and not shot_problems:  # the flow reads the poses, so they must be sound first
+        problems += check_flow(data)
     for name in ("storyboard", "final"):
         for kind in rs.KINDS:
             preset = data["presets"].get(name, {}).get(kind, {})
@@ -125,8 +138,10 @@ def validate_shots(data: dict, looks: dict) -> list:
         look = looks.get(shot.get("look"))
         if look is None or shot.get("look") == "golden-hour-lights-off":
             problems.append(f"{label}: look must be one of lighting.json's looks for pictures")
-        elif data["zones"].get(shot.get("zone"), {}).get("floor") == "UF" and look["fixtures_on"]:
-            problems.append(f"{label}: the upper floor is filmed only with the lights off (bedside lamps unlit, D050)")
+        elif (data["zones"].get(shot.get("zone"), {}).get("floor") == "UF" and look["fixtures_on"]
+              and not data["bedside_lamps_lit"]):
+            problems.append(f"{label}: an upper-floor shot with the lights on needs the bedside lamps lit "
+                            "(D050 left them unlit; bedside_lamps_lit)")
         transition = shot.get("transition_in")
         if transition not in TRANSITIONS:
             problems.append(f"{label}: transition_in must be one of {TRANSITIONS}")
@@ -210,6 +225,106 @@ class Scene:
         return sd.ground_z(self.grading, x, y)
 
 
+# ---------------------------------------------------------------- motion and flow
+
+def eased(t: float, easing: str) -> float:
+    """How far along a shot is at time fraction t. "linear" moves at one speed from first frame to last, so the
+    camera is already moving at every cut (D062); "ease-out" starts at twice the average speed and settles to rest,
+    for the last shot only: in Unreal a cubic key pair with tangents 2 and 0 (a Hermite curve), which is
+    1 - (1 - t)^2 exactly. (S11's flat-tangent smoothstep starts and stops at rest, which stops the film at every
+    cut.)"""
+    t = min(max(t, 0.0), 1.0)
+    return t if easing == "linear" else 1.0 - (1.0 - t) ** 2
+
+
+def key_tangents(start_value: float, end_value: float, seconds: float, easing: str) -> tuple:
+    """(leave tangent of the first key, arrive tangent of the last key) in value per second, for step 3's sequence
+    keys: linear keys need none (both None); ease-out is a cubic pair with tangents 2 and 0 in normalised time, so
+    2 (end - start) / seconds and 0 in value per second. (Unreal's channel tangents are per second of the sequence's
+    tick resolution; the exporter converts if its API asks for per-frame values.)"""
+    if easing == "linear":
+        return None, None
+    return 2.0 * (end_value - start_value) / seconds, 0.0
+
+
+def pose_at(shot: dict, frame: float, fps: int) -> tuple:
+    """(location_cm, rotation_deg) at a frame, as the level sequence will evaluate it with the shot's easing."""
+    first, last = rs.key_frames(shot, fps)
+    s = eased((frame - first) / (last - first), shot["easing"])
+    a, b = rs.pose_rotation(shot["start"]), rs.pose_rotation(shot["end"])
+    location = [p + (q - p) * s for p, q in zip(shot["start"]["location_cm"], shot["end"]["location_cm"])]
+    return location, [p + (q - p) * s for p, q in zip(a, b)]
+
+
+def camera_points_cm(shot: dict, fps: int) -> list:
+    first, last = rs.key_frames(shot, fps)
+    return [pose_at(shot, frame, fps)[0] for frame in range(first, last + 1)]
+
+
+def motion_profile(shot: dict, fps: int, steps_per_frame: int = SAMPLES_PER_FRAME) -> dict:
+    """Path length, total turn, and the fastest move and turn, sampled finer than the frames."""
+    first, last = rs.key_frames(shot, fps)
+    dt = 1.0 / (fps * steps_per_frame)
+    poses = [pose_at(shot, first + i / steps_per_frame, fps) for i in range((last - first) * steps_per_frame + 1)]
+    speeds = [math.dist(l0, l1) / 100.0 / dt for (l0, _), (l1, _) in zip(poses, poses[1:])]
+    turns = [max(abs(b - a) for a, b in zip(r0, r1)) / dt for (_, r0), (_, r1) in zip(poses, poses[1:])]
+    return {"path_m": round(math.dist(poses[0][0], poses[-1][0]) / 100.0, 4),
+            "turn_deg": round(max(abs(b - a) for a, b in zip(poses[0][1], poses[-1][1])), 4),
+            "seconds": round((last - first) / fps, 4),
+            "max_speed_m_s": round(max(speeds), 4), "max_turn_deg_s": round(max(turns), 4)}
+
+
+def flow(shot: dict) -> dict:
+    """The shot's move in the camera's own terms, from its start pose: push (level travel the way it faces, +),
+    truck (level travel to its right, +), rise (up +) in metres; pan (turning right +) and tilt (up +) in degrees; and
+    its sideways screen direction: "right" when the camera travels (or, with no travel, turns) to its right, so the
+    picture slides left. Push is measured level, so a camera tilted down that rises is not pulling back. An arc (travel
+    one way, turning the other to hold a subject) takes its travel's direction, as the background does on screen. The
+    start pose stands for the shot: the moves are short and slow. Angles are the keyed numbers (validate_shot refuses
+    a turn over 180 degrees, so no wrap). Unreal is left-handed: yaw grows from +X toward +Y, which is to the right;
+    the right vector is (-sin yaw, cos yaw)."""
+    (p0, y0, _), (p1, y1, _) = rs.pose_rotation(shot["start"]), rs.pose_rotation(shot["end"])
+    d = [(b - a) / 100.0 for a, b in zip(shot["start"]["location_cm"], shot["end"]["location_cm"])]
+    yaw = math.radians(y0)
+    push = d[0] * math.cos(yaw) + d[1] * math.sin(yaw)
+    truck = -d[0] * math.sin(yaw) + d[1] * math.cos(yaw)
+    pan, tilt = y1 - y0, p1 - p0
+    if abs(truck) >= MIN_TRUCK_M:
+        lateral = "right" if truck > 0 else "left"
+    elif abs(pan) >= MIN_PAN_DEG:
+        lateral = "right" if pan > 0 else "left"
+    else:
+        lateral = None
+    return {"push_m": round(push, 3), "truck_m": round(truck, 3), "rise_m": round(d[2], 3), "pan_deg": round(pan, 2),
+            "tilt_deg": round(tilt, 2), "lateral": lateral}
+
+
+def check_flow(data: dict) -> list:
+    """The film's flow (D062): one easing that keeps the camera moving through every cut, ease-out only to end;
+    every sideways move (or, with no travel, pan) the same way across the screen; no pulling back except the closing shot; every shot
+    visibly moving."""
+    problems = []
+    shots = data["shots"]
+    for index, shot in enumerate(shots):
+        label, last = shot["id"], index == len(shots) - 1
+        if shot.get("easing") not in EASINGS:
+            problems.append(f"{label}: easing must be one of {EASINGS}")
+            continue
+        if shot["easing"] == "ease-out" and not last:
+            problems.append(f"{label}: only the last shot eases out; the others keep moving through the cut")
+        move = flow(shot)
+        if move["lateral"] and move["lateral"] != data["lateral_direction"]:
+            problems.append(f"{label}: moves {move['lateral']} across the screen; the film moves "
+                            f"{data['lateral_direction']} (truck {move['truck_m']} m, pan {move['pan_deg']} deg)")
+        if move["push_m"] < -0.3 and not last:
+            problems.append(f"{label}: pulls back {-move['push_m']:.2f} m; only the closing shot pulls back")
+        path = math.dist(shot["start"]["location_cm"], shot["end"]["location_cm"]) / 100.0
+        turn = max(abs(b - a) for a, b in zip(rs.pose_rotation(shot["start"]), rs.pose_rotation(shot["end"])))
+        if path < MIN_PATH_M and turn < MIN_TURN_DEG:
+            problems.append(f"{label}: barely moves ({path:.2f} m, {turn:.1f} deg); every shot moves")
+    return problems
+
+
 # ---------------------------------------------------------------- checks
 
 def check_shot(scene: Scene, data: dict, shot: dict) -> dict:
@@ -221,7 +336,7 @@ def check_shot(scene: Scene, data: dict, shot: dict) -> dict:
     worst = (math.inf, None, None)
     heights = []
     outside_plan = 0
-    for frame, point_cm in enumerate(rs.camera_points_cm(shot, fps)):
+    for frame, point_cm in enumerate(camera_points_cm(shot, fps)):
         point = rs.house_m(point_cm)
         if floor:
             x0, y0, x1, y1 = scene.plans[floor]
@@ -232,7 +347,7 @@ def check_shot(scene: Scene, data: dict, shot: dict) -> dict:
         gap, name = rs.nearest(point, boxes)
         if gap < worst[0]:
             worst = (gap, name, frame)
-    profile = rs.motion_profile(shot, fps, SAMPLES_PER_FRAME)
+    profile = motion_profile(shot, fps)
     problems = []
     if outside_plan:
         problems.append(f"{outside_plan} frames outside the floor's outline box")
@@ -248,6 +363,7 @@ def check_shot(scene: Scene, data: dict, shot: dict) -> dict:
             "frames": rs.frame_count(shot, fps), "clearance_m": round(worst[0], 3), "nearest": worst[1],
             "height_m": [round(min(heights), 3), round(max(heights), 3)],
             "fov_deg": round(rs.horizontal_fov_deg(shot["focal_length_mm"], data["filmback_mm"][0]), 1),
+            "flow": flow(shot),
             **profile, "problems": problems, "ok": not problems}
 
 
@@ -302,19 +418,19 @@ def draw_plans(data: dict, scene: Scene, folder: Path) -> list:
         for shot in data["shots"]:
             if shot["zone"] not in zones:
                 continue
-            points = [rs.house_m(p) for p in rs.camera_points_cm(shot, fps)]
+            points = [rs.house_m(p) for p in camera_points_cm(shot, fps)]
             colour = {"golden-hour": "#d98a00", "day": "#1f5fbf", "twilight": "#7a3db8"}.get(shot["look"], "black")
             ax.plot([p[0] for p in points], [p[1] for p in points], color=colour, lw=2)
             half = rs.horizontal_fov_deg(shot["focal_length_mm"], width_mm) / 2
             reach = 2.5 if key != "site" else 14.0
             for frame, alpha in ((0, 0.18), (len(points) - 1, 0.35)):
-                location, rotation = rs.pose_at(shot, frame, fps)
+                location, rotation = pose_at(shot, frame, fps)
                 px, py, _ = rs.house_m(location)
                 yaw = -rotation[1]  # Unreal yaw to a plan angle in house metres (Y negated)
                 for side in (-half, half):
                     a = math.radians(yaw + side)
                     ax.plot([px, px + reach * math.cos(a)], [py, py + reach * math.sin(a)], color=colour, alpha=alpha + 0.3, lw=1)
-            ax.annotate(str(shot["number"]), rs.house_m(rs.camera_points_cm(shot, fps)[0])[:2], fontsize=11, weight="bold",
+            ax.annotate(str(shot["number"]), rs.house_m(camera_points_cm(shot, fps)[0])[:2], fontsize=11, weight="bold",
                         color=colour, xytext=(4, 4), textcoords="offset points")
         ax.set_xlim(x0, x1)
         ax.set_ylim(y0, y1)

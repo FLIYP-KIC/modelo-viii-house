@@ -6,7 +6,7 @@
    "number": 1,
    "zone": "aerial",
    "look": "golden-hour",
-   "frames": 210,
+   "frames": 240,
    "clearance_m": 21.029,
    "nearest": "copy lot 0 across",
    "height_m": [
@@ -14,11 +14,19 @@
     27.931
    ],
    "fov_deg": 73.7,
+   "flow": {
+    "push_m": 14.0,
+    "truck_m": -0.0,
+    "rise_m": -8.0,
+    "pan_deg": 0.0,
+    "tilt_deg": 0.96,
+    "lateral": null
+   },
    "path_m": 16.1245,
    "turn_deg": 0.9629,
-   "seconds": 6.9667,
-   "max_speed_m_s": 3.4718,
-   "max_turn_deg_s": 0.2073,
+   "seconds": 7.9667,
+   "max_speed_m_s": 2.024,
+   "max_turn_deg_s": 0.1209,
    "problems": [],
    "ok": true
   },
@@ -35,10 +43,18 @@
     1.753
    ],
    "fov_deg": 65.5,
+   "flow": {
+    "push_m": 2.0,
+    "truck_m": -0.0,
+    "rise_m": 0.0,
+    "pan_deg": 0.0,
+    "tilt_deg": 0.0,
+    "lateral": null
+   },
    "path_m": 2.0,
    "turn_deg": 0.0,
    "seconds": 5.9667,
-   "max_speed_m_s": 0.5028,
+   "max_speed_m_s": 0.3352,
    "max_turn_deg_s": 0.0,
    "problems": [],
    "ok": true
@@ -56,11 +72,19 @@
     1.753
    ],
    "fov_deg": 84.0,
-   "path_m": 1.8,
+   "flow": {
+    "push_m": 1.824,
+    "truck_m": 0.047,
+    "rise_m": 0.0,
+    "pan_deg": 2.0,
+    "tilt_deg": 0.0,
+    "lateral": null
+   },
+   "path_m": 1.8248,
    "turn_deg": 2.0,
    "seconds": 5.9667,
-   "max_speed_m_s": 0.4525,
-   "max_turn_deg_s": 0.5028,
+   "max_speed_m_s": 0.3058,
+   "max_turn_deg_s": 0.3352,
    "problems": [],
    "ok": true
   },
@@ -68,7 +92,7 @@
    "id": "s04-living",
    "number": 4,
    "zone": "inside-GF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 210,
    "clearance_m": 0.448,
    "nearest": "staging Art 1",
@@ -77,11 +101,19 @@
     1.542
    ],
    "fov_deg": 84.0,
+   "flow": {
+    "push_m": 1.477,
+    "truck_m": 0.26,
+    "rise_m": 0.0,
+    "pan_deg": 18.0,
+    "tilt_deg": -1.0,
+    "lateral": "right"
+   },
    "path_m": 1.5,
    "turn_deg": 18.0,
    "seconds": 6.9667,
-   "max_speed_m_s": 0.323,
-   "max_turn_deg_s": 3.8756,
+   "max_speed_m_s": 0.2153,
+   "max_turn_deg_s": 2.5837,
    "problems": [],
    "ok": true
   },
@@ -89,7 +121,7 @@
    "id": "s05-dining",
    "number": 5,
    "zone": "inside-GF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 180,
    "clearance_m": 0.456,
    "nearest": "15 M1-002 | A/C wall-mounted air handler | Dining room (3)",
@@ -98,11 +130,19 @@
     1.592
    ],
    "fov_deg": 73.7,
+   "flow": {
+    "push_m": 0.072,
+    "truck_m": 1.094,
+    "rise_m": 0.0,
+    "pan_deg": -6.0,
+    "tilt_deg": 0.0,
+    "lateral": "right"
+   },
    "path_m": 1.0966,
    "turn_deg": 6.0,
    "seconds": 5.9667,
-   "max_speed_m_s": 0.2757,
-   "max_turn_deg_s": 1.5084,
+   "max_speed_m_s": 0.1838,
+   "max_turn_deg_s": 1.0056,
    "problems": [],
    "ok": true
   },
@@ -110,7 +150,7 @@
    "id": "s06-kitchen",
    "number": 6,
    "zone": "inside-GF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 180,
    "clearance_m": 0.272,
    "nearest": "staging Bar shelf",
@@ -119,11 +159,19 @@
     1.592
    ],
    "fov_deg": 84.0,
+   "flow": {
+    "push_m": 0.309,
+    "truck_m": 0.764,
+    "rise_m": 0.0,
+    "pan_deg": -14.0,
+    "tilt_deg": 0.0,
+    "lateral": "right"
+   },
    "path_m": 0.8246,
    "turn_deg": 14.0,
    "seconds": 5.9667,
-   "max_speed_m_s": 0.2073,
-   "max_turn_deg_s": 3.5195,
+   "max_speed_m_s": 0.1382,
+   "max_turn_deg_s": 2.3464,
    "problems": [],
    "ok": true
   },
@@ -131,8 +179,8 @@
    "id": "s07-detail",
    "number": 7,
    "zone": "inside-GF",
-   "look": "day",
-   "frames": 120,
+   "look": "golden-hour",
+   "frames": 150,
    "clearance_m": 0.656,
    "nearest": "staging Family sofa",
    "height_m": [
@@ -140,11 +188,19 @@
     1.212
    ],
    "fov_deg": 39.6,
+   "flow": {
+    "push_m": 0.187,
+    "truck_m": -0.005,
+    "rise_m": -0.03,
+    "pan_deg": 0.26,
+    "tilt_deg": -0.32,
+    "lateral": null
+   },
    "path_m": 0.1892,
    "turn_deg": 0.315,
-   "seconds": 3.9667,
-   "max_speed_m_s": 0.0715,
-   "max_turn_deg_s": 0.1191,
+   "seconds": 4.9667,
+   "max_speed_m_s": 0.0381,
+   "max_turn_deg_s": 0.0634,
    "problems": [],
    "ok": true
   },
@@ -152,7 +208,7 @@
    "id": "s08-family",
    "number": 8,
    "zone": "inside-GF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 150,
    "clearance_m": 0.395,
    "nearest": "09 Fridge | doors",
@@ -161,11 +217,19 @@
     1.542
    ],
    "fov_deg": 73.7,
+   "flow": {
+    "push_m": 0.561,
+    "truck_m": 0.293,
+    "rise_m": 0.0,
+    "pan_deg": 10.0,
+    "tilt_deg": 0.0,
+    "lateral": "right"
+   },
    "path_m": 0.6325,
    "turn_deg": 10.0,
    "seconds": 4.9667,
-   "max_speed_m_s": 0.191,
-   "max_turn_deg_s": 3.0201,
+   "max_speed_m_s": 0.1273,
+   "max_turn_deg_s": 2.0134,
    "problems": [],
    "ok": true
   },
@@ -173,7 +237,7 @@
    "id": "s09-stair",
    "number": 9,
    "zone": "inside-GF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 150,
    "clearance_m": 0.481,
    "nearest": "01 Living room nib",
@@ -182,11 +246,19 @@
     1.592
    ],
    "fov_deg": 84.0,
+   "flow": {
+    "push_m": 0.0,
+    "truck_m": 0.0,
+    "rise_m": 0.0,
+    "pan_deg": 0.0,
+    "tilt_deg": 34.0,
+    "lateral": null
+   },
    "path_m": 0.0,
    "turn_deg": 34.0,
    "seconds": 4.9667,
    "max_speed_m_s": 0.0,
-   "max_turn_deg_s": 10.2684,
+   "max_turn_deg_s": 6.8456,
    "problems": [],
    "ok": true
   },
@@ -194,7 +266,7 @@
    "id": "s10-master",
    "number": 10,
    "zone": "inside-UF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 210,
    "clearance_m": 0.223,
    "nearest": "07 Master bedroom north partition | wall",
@@ -203,11 +275,19 @@
     1.602
    ],
    "fov_deg": 84.0,
+   "flow": {
+    "push_m": 0.603,
+    "truck_m": 0.044,
+    "rise_m": 0.0,
+    "pan_deg": 8.0,
+    "tilt_deg": 2.0,
+    "lateral": "right"
+   },
    "path_m": 0.6046,
    "turn_deg": 8.0,
    "seconds": 6.9667,
-   "max_speed_m_s": 0.1302,
-   "max_turn_deg_s": 1.7225,
+   "max_speed_m_s": 0.0868,
+   "max_turn_deg_s": 1.1483,
    "problems": [],
    "ok": true
   },
@@ -215,7 +295,7 @@
    "id": "s11-master-bath",
    "number": 11,
    "zone": "inside-UF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 150,
    "clearance_m": 0.234,
    "nearest": "07 Interior door | Master bath | door leaf",
@@ -224,11 +304,19 @@
     1.702
    ],
    "fov_deg": 84.0,
+   "flow": {
+    "push_m": 0.0,
+    "truck_m": -0.0,
+    "rise_m": 0.0,
+    "pan_deg": 20.0,
+    "tilt_deg": 0.0,
+    "lateral": "right"
+   },
    "path_m": 0.0,
    "turn_deg": 20.0,
    "seconds": 4.9667,
    "max_speed_m_s": 0.0,
-   "max_turn_deg_s": 6.0402,
+   "max_turn_deg_s": 4.0268,
    "problems": [],
    "ok": true
   },
@@ -236,7 +324,7 @@
    "id": "s12-bedroom1",
    "number": 12,
    "zone": "inside-UF",
-   "look": "day",
+   "look": "golden-hour",
    "frames": 150,
    "clearance_m": 0.315,
    "nearest": "07 Closet 8 | bedroom 1 | mullion.002",
@@ -245,10 +333,18 @@
     1.602
    ],
    "fov_deg": 73.7,
+   "flow": {
+    "push_m": 0.448,
+    "truck_m": 0.003,
+    "rise_m": 0.0,
+    "pan_deg": 0.0,
+    "tilt_deg": 0.0,
+    "lateral": null
+   },
    "path_m": 0.4482,
    "turn_deg": 0.0,
    "seconds": 4.9667,
-   "max_speed_m_s": 0.1354,
+   "max_speed_m_s": 0.0902,
    "max_turn_deg_s": 0.0,
    "problems": [],
    "ok": true
@@ -257,8 +353,8 @@
    "id": "s13-rear",
    "number": 13,
    "zone": "raised",
-   "look": "twilight",
-   "frames": 180,
+   "look": "golden-hour",
+   "frames": 210,
    "clearance_m": 11.329,
    "nearest": "existing house 15",
    "height_m": [
@@ -266,53 +362,48 @@
     6.691
    ],
    "fov_deg": 65.5,
+   "flow": {
+    "push_m": 1.5,
+    "truck_m": 0.0,
+    "rise_m": 0.0,
+    "pan_deg": 0.0,
+    "tilt_deg": -1.0,
+    "lateral": null
+   },
    "path_m": 1.5,
    "turn_deg": 1.0,
-   "seconds": 5.9667,
-   "max_speed_m_s": 0.3771,
-   "max_turn_deg_s": 0.2514,
-   "problems": [],
-   "ok": true
-  },
-  {
-   "id": "s14-porch",
-   "number": 14,
-   "zone": "outside",
-   "look": "twilight",
-   "frames": 180,
-   "clearance_m": 1.154,
-   "nearest": "02 Upper floor slab | 6 in",
-   "height_m": [
-    1.753,
-    1.753
-   ],
-   "fov_deg": 84.0,
-   "path_m": 1.4,
-   "turn_deg": 4.0,
-   "seconds": 5.9667,
-   "max_speed_m_s": 0.352,
-   "max_turn_deg_s": 1.0056,
-   "problems": [],
-   "ok": true
-  },
-  {
-   "id": "s15-front-dusk",
-   "number": 15,
-   "zone": "outside",
-   "look": "twilight",
-   "frames": 210,
-   "clearance_m": 2.548,
-   "nearest": "copy lot 0 across",
-   "height_m": [
-    1.753,
-    1.753
-   ],
-   "fov_deg": 65.5,
-   "path_m": 2.5,
-   "turn_deg": 0.0,
    "seconds": 6.9667,
-   "max_speed_m_s": 0.5383,
-   "max_turn_deg_s": 0.0,
+   "max_speed_m_s": 0.2153,
+   "max_turn_deg_s": 0.1435,
+   "problems": [],
+   "ok": true
+  },
+  {
+   "id": "s14-aerial-out",
+   "number": 14,
+   "zone": "aerial",
+   "look": "golden-hour",
+   "frames": 240,
+   "clearance_m": 12.635,
+   "nearest": "copy lot -2 this side",
+   "height_m": [
+    18.777,
+    30.05
+   ],
+   "fov_deg": 73.7,
+   "flow": {
+    "push_m": -9.004,
+    "truck_m": 0.001,
+    "rise_m": 11.0,
+    "pan_deg": -0.0,
+    "tilt_deg": -6.44,
+    "lateral": null
+   },
+   "path_m": 14.215,
+   "turn_deg": 6.4392,
+   "seconds": 7.9667,
+   "max_speed_m_s": 3.5668,
+   "max_turn_deg_s": 1.6157,
    "problems": [],
    "ok": true
   }
@@ -322,76 +413,71 @@
    {
     "id": "s01-aerial",
     "start_s": 0.0,
-    "end_s": 7.0
+    "end_s": 8.0
    },
    {
     "id": "s02-front",
-    "start_s": 7.0,
-    "end_s": 13.0
+    "start_s": 8.0,
+    "end_s": 14.0
    },
    {
     "id": "s03-walk",
-    "start_s": 13.0,
-    "end_s": 19.0
+    "start_s": 14.0,
+    "end_s": 20.0
    },
    {
     "id": "s04-living",
-    "start_s": 18.0,
-    "end_s": 25.0
+    "start_s": 20.0,
+    "end_s": 27.0
    },
    {
     "id": "s05-dining",
-    "start_s": 25.0,
-    "end_s": 31.0
+    "start_s": 27.0,
+    "end_s": 33.0
    },
    {
     "id": "s06-kitchen",
-    "start_s": 31.0,
-    "end_s": 37.0
+    "start_s": 33.0,
+    "end_s": 39.0
    },
    {
     "id": "s07-detail",
-    "start_s": 37.0,
-    "end_s": 41.0
+    "start_s": 39.0,
+    "end_s": 44.0
    },
    {
     "id": "s08-family",
-    "start_s": 41.0,
-    "end_s": 46.0
+    "start_s": 44.0,
+    "end_s": 49.0
    },
    {
     "id": "s09-stair",
-    "start_s": 46.0,
-    "end_s": 51.0
+    "start_s": 49.0,
+    "end_s": 54.0
    },
    {
     "id": "s10-master",
-    "start_s": 51.0,
-    "end_s": 58.0
+    "start_s": 54.0,
+    "end_s": 61.0
    },
    {
     "id": "s11-master-bath",
-    "start_s": 58.0,
-    "end_s": 63.0
+    "start_s": 61.0,
+    "end_s": 66.0
    },
    {
     "id": "s12-bedroom1",
-    "start_s": 63.0,
-    "end_s": 68.0
+    "start_s": 66.0,
+    "end_s": 71.0
    },
    {
     "id": "s13-rear",
-    "start_s": 67.0,
-    "end_s": 73.0
+    "start_s": 71.0,
+    "end_s": 78.0
    },
    {
-    "id": "s14-porch",
-    "start_s": 73.0,
-    "end_s": 79.0
-   },
-   {
-    "id": "s15-front-dusk",
-    "start_s": 79.0,
+    "id": "s14-aerial-out",
+    "start_s": 78.0,
     "end_s": 86.0
    },
    {
@@ -402,7 +488,7 @@
   ],
   "total_s": 91.0,
   "frames": 2730,
-  "shot_frames": 2640
+  "shot_frames": 2580
  },
  "ok": true
 }

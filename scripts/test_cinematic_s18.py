@@ -33,19 +33,24 @@ class DataTests(unittest.TestCase):
         self.assertEqual(DATA["frame_rate"], 30)  # D061
         self.assertEqual(DATA["resolution_px"], [1920, 1080])  # D010
         self.assertEqual(DATA["storyboard_px"], [960, 540])
-        self.assertEqual(DATA["decision"], "D061")
+        self.assertEqual(DATA["decision"], "D062")
 
-    def test_the_arc_golden_hour_day_twilight(self):
-        order = []
-        for shot in DATA["shots"]:
-            if not order or order[-1] != shot["look"]:
-                order.append(shot["look"])
-        self.assertEqual(order, ["golden-hour", "day", "twilight"])
+    def test_one_look_golden_hour(self):
+        # D062: the owner's choice, every shot at golden hour, inside too; so no dissolves
+        self.assertEqual({shot["look"] for shot in DATA["shots"]}, {"golden-hour"})
+        self.assertFalse(any(shot["transition_in"] == "dissolve" for shot in DATA["shots"]))
+        self.assertTrue(LOOKS["golden-hour"]["fixtures_on"])
 
-    def test_upper_floor_only_with_the_lights_off(self):
-        for shot in DATA["shots"]:
-            if shot["zone"] == "inside-UF":
-                self.assertFalse(LOOKS[shot["look"]]["fixtures_on"], shot["id"])
+    def test_bedside_lamps_lit_for_the_upper_floor(self):
+        self.assertTrue(any(shot["zone"] == "inside-UF" for shot in DATA["shots"]))
+        self.assertIs(DATA["bedside_lamps_lit"], True)
+
+    def test_the_film_ends_from_the_air(self):
+        # the research: open and close on the place; the closing shot rises away from the sunlit side
+        self.assertEqual((DATA["shots"][0]["zone"], DATA["shots"][-1]["zone"]), ("aerial", "aerial"))
+        last = cs.flow(DATA["shots"][-1])
+        self.assertLess(last["push_m"], 0)
+        self.assertGreater(last["rise_m"], 0)
 
     def test_unreal_paths_differ_from_s11(self):
         s11 = rs.load(cs.ROOT / "unreal/cinematics/s11_renders.json")
@@ -70,7 +75,7 @@ class DataTests(unittest.TestCase):
             self.assertIn(line, page)
 
     def test_stills_list(self):
-        self.assertEqual(len(DATA["stills"]["exterior"]), 4)  # D061
+        self.assertEqual(len(DATA["stills"]["exterior"]), 4)  # D061, D062
         self.assertEqual(len(DATA["stills"]["rooms"]), 7)
 
 
@@ -85,8 +90,8 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(self.changed(lambda d: d.update(storyboard_px=[960, 600])))
         self.assertTrue(self.changed(lambda d: d.update(output_folder="renders")))
         self.assertTrue(self.changed(lambda d: d["shots"][0].update(transition_in="cut")))  # no opening fade
-        self.assertTrue(self.changed(lambda d: d["shots"][3].update(transition_in="cut")))  # the look changes there
-        self.assertTrue(self.changed(lambda d: d["shots"][4].update(transition_in="dissolve")))  # same look
+        self.assertTrue(self.changed(lambda d: d["shots"][3].update(transition_in="dissolve")))  # same look
+        self.assertTrue(self.changed(lambda d: d["shots"][4].update(look="day")))  # a look change needs a dissolve
         self.assertTrue(self.changed(lambda d: d["shots"][2].update(look="golden-hour-lights-off")))
         self.assertTrue(self.changed(lambda d: d["shots"][2].update(zone="garden")))
         self.assertTrue(self.changed(lambda d: d["shots"][2].update(number=7)))
@@ -104,13 +109,87 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(self.changed(lambda d: d["cards"][1].update(after_shot="s02-front")))  # not the last shot
         self.assertTrue(self.changed(lambda d: d["cards"][0].update(seconds=6.0)))  # the title outlasts its shot
 
-    def test_upper_floor_with_lights_on_is_refused(self):
-        # only the lights rule: the same looks, but "day" with its fixtures on
-        looks = json.loads(json.dumps(LOOKS))
-        looks["day"]["fixtures_on"] = True
-        problems = cs.validate(DATA, looks)
+    def test_upper_floor_with_lights_on_needs_the_lamps(self):
+        problems = self.changed(lambda d: d.update(bedside_lamps_lit=False))
         self.assertTrue(problems)
-        self.assertTrue(all("upper floor" in p for p in problems), problems)
+        self.assertTrue(all("bedside lamps" in p for p in problems), problems)
+        self.assertTrue(self.changed(lambda d: d.update(bedside_lamps_lit="yes")))
+
+
+class FlowTests(unittest.TestCase):
+    """D062: the camera keeps moving through every cut, one way across the screen."""
+
+    def changed(self, edit):
+        data = json.loads(json.dumps(DATA))
+        edit(data)
+        return " ".join(cs.validate(data, LOOKS))
+
+    def test_easing_is_exact(self):
+        for t in (0.0, 0.25, 0.5, 0.75, 1.0):
+            self.assertAlmostEqual(cs.eased(t, "linear"), t)
+            # Unreal's cubic (Hermite) curve with tangents 2 and 0
+            hermite = (t**3 - 2 * t**2 + t) * 2 + (-2 * t**3 + 3 * t**2)
+            self.assertAlmostEqual(cs.eased(t, "ease-out"), hermite)
+        # step 3's keys in value per second: a 12 m rise over 8 s leaves at 3 m/s (twice the average) and arrives at 0
+        self.assertEqual(cs.key_tangents(1800, 3000, 8.0, "ease-out"), (300.0, 0.0))
+        self.assertEqual(cs.key_tangents(0, 100, 5.0, "linear"), (None, None))
+        closing = DATA["shots"][-1]
+        speed = cs.motion_profile(closing, DATA["frame_rate"])["max_speed_m_s"]
+        path = math.dist(closing["start"]["location_cm"], closing["end"]["location_cm"]) / 100
+        self.assertAlmostEqual(speed, 2 * path / closing["seconds"], delta=0.05)
+
+    def speeds(self, shot, frame_a, frame_b):
+        fps = DATA["frame_rate"]
+        (l0, r0), (l1, r1) = cs.pose_at(shot, frame_a, fps), cs.pose_at(shot, frame_b, fps)
+        return math.dist(l0, l1) / 100 * fps, max(abs(b - a) for a, b in zip(r0, r1)) * fps  # m/s, deg/s
+
+    def test_moving_at_every_cut(self):
+        fps = DATA["frame_rate"]
+        for shot in DATA["shots"][:-1]:
+            first, last = rs.key_frames(shot, fps)
+            begin, end = self.speeds(shot, first, first + 1), self.speeds(shot, last - 1, last)
+            self.assertGreater(max(begin), 0, shot["id"])  # moving as it is cut in
+            for a, b in zip(begin, end):  # one steady speed, travel and turn
+                self.assertAlmostEqual(a, b, places=6, msg=shot["id"])
+        closing = DATA["shots"][-1]
+        first, last = rs.key_frames(closing, fps)
+        self.assertLess(self.speeds(closing, last - 1, last)[0], 0.05 * self.speeds(closing, first, first + 1)[0])
+
+    def test_one_screen_direction(self):
+        sideways = [cs.flow(shot)["lateral"] for shot in DATA["shots"]]
+        self.assertEqual(set(sideways) - {None}, {DATA["lateral_direction"]})
+        self.assertGreaterEqual(sideways.count("right"), 4)
+
+    def test_catches_broken_flow(self):
+        def reverse(shot):
+            shot["start"], shot["end"] = shot["end"], shot["start"]
+        def shot(d, shot_id):
+            return next(s for s in d["shots"] if s["id"] == shot_id)
+        self.assertIn("easing", self.changed(lambda d: shot(d, "s05-dining").update(easing="smooth")))
+        self.assertIn("eases out", self.changed(lambda d: shot(d, "s05-dining").update(easing="ease-out")))
+        self.assertIn("across the screen", self.changed(lambda d: reverse(shot(d, "s05-dining"))))  # the track
+        self.assertIn("pulls back", self.changed(lambda d: reverse(shot(d, "s02-front"))))  # backing away
+        self.assertIn("barely moves", self.changed(lambda d: shot(d, "s12-bedroom1")["end"].update(
+            location_cm=list(shot(d, "s12-bedroom1")["start"]["location_cm"]))))
+        # each rule reports on its own: a bad lamp flag does not hide the shots' own checks
+        both = self.changed(lambda d: (d.update(bedside_lamps_lit="yes"), shot(d, "s05-dining").update(easing="x")))
+        self.assertIn("bedside_lamps_lit", both)
+        self.assertIn("easing", both)
+        self.assertIn("lateral_direction", self.changed(lambda d: d.update(lateral_direction="up")))
+
+    def test_flow_reads_unreal_directions(self):
+        # yaw 0 faces +X; moving +Y is to the camera's right; yaw growing is a turn to the right
+        shot = {"start": {"location_cm": [0, 0, 0], "rotation_deg": [0, 0, 0]},
+                "end": {"location_cm": [0, 100, 0], "rotation_deg": [0, 0, 0]}}
+        self.assertEqual((cs.flow(shot)["truck_m"], cs.flow(shot)["lateral"]), (1.0, "right"))
+        shot["end"] = {"location_cm": [0, 0, 0], "rotation_deg": [0, 10, 0]}
+        self.assertEqual(cs.flow(shot)["lateral"], "right")
+        shot["end"] = {"location_cm": [100, 0, 0], "rotation_deg": [0, 0, 0]}
+        self.assertEqual((cs.flow(shot)["push_m"], cs.flow(shot)["lateral"]), (1.0, None))
+        # a camera looking down that cranes up is not pulling back (push is level)
+        shot = {"start": {"location_cm": [0, 0, 0], "rotation_deg": [-60, 0, 0]},
+                "end": {"location_cm": [0, 0, 300], "rotation_deg": [-60, 0, 0]}}
+        self.assertEqual((cs.flow(shot)["push_m"], cs.flow(shot)["rise_m"]), (0.0, 3.0))
 
 
 class ShotTests(unittest.TestCase):
