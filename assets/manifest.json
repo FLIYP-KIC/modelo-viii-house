@@ -3188,6 +3188,16 @@
       "sha256": "98a2093cd950aa86f0da1279338249625af86d6bc7776477898dbd5c4da72f68"
     },
     {
+      "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
+      "bytes": 205738,
+      "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"
+    },
+    {
+      "path": "evidence/v3/s19-survey/A3-left-option-carport-crop.jpg",
+      "bytes": 127775,
+      "sha256": "e16cef17977a9549347c919133eabc97db66bc475d97a1b44381a2c8849a0e4c"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"

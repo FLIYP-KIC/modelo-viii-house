@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — S19 started: the final film survey
+
+- S19's survey lists what the final film needs and proposes seven steps for the owner's approval, with a draft cut before the slow final render.
+- RFI-020: the carport's side is drawn open (9'-0"), and the model matches; with the glass garage door it leaves the garage open, so the architect is asked how it should close.
+
 ## 2026-12-09 — S18 merged
 
 - PR #28 (S18: the shot list, the film plan and the approved storyboard) is merged into main at the owner's request.

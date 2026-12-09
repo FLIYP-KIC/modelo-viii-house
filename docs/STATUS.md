@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-09. **S18 is merged into main (PR #28, the owner's "Yes, merge it").** Next: the bedside lamps (LOOK-007), the bath handles (LOOK-006) or the final film (S19), the owner's pick.
+Updated: 2026-12-09. **S19, the final film (TOUR-002), has started: step 1, the read-only survey, is written, with a seven-step list for the owner's approval** ([session](sessions/2026-12-09-claude-s19-survey.md)). Before the final render: the bath handles (LOOK-006), the bedside lamps (LOOK-007), the band (LOOK-003) checked at full size, and the owner's choices of the title's place line, the music and the carport's side. The owner asked whether the large opening in the carport's side beside the entrance is meant to be there: it is drawn on purpose (A-1, 9'-0"; A-3, "OPEN", 8'-1" high) and the model matches, but with the glass garage door (D022) it leaves the garage open: RFI-020. Unreal is closed; no claim is held.
+
+Earlier, 2026-12-09. **S18 is merged into main (PR #28, the owner's "Yes, merge it").** Next: the bedside lamps (LOOK-007), the bath handles (LOOK-006) or the final film (S19), the owner's pick.
 
 Earlier, 2026-12-08. **S18 is done: the owner approved the storyboard of 14 golden-hour shots (D064); the Unreal project is backed up and the claim released.** Before the final film (S19): the bedside lamps (LOOK-007) and the bath handles (LOOK-006).
 
