@@ -142,6 +142,50 @@
   {"id": "S15-SL3", "room": "Street", "where": "pole 6 of 6, across the street, near the street's east end", "type": "cobra_head_led", "lumens": 5000, "on_in_looks": ["twilight"], "housing_bounds_m": [[-66.825, -12.63, 9.5203], [-66.505, -12.18, 9.6203]]}
  ],
  "site_fixtures_why": "S15 step 3 part 2 (D047): the street lights, not drawn on the E-sheets: their places are the lenses of the heads scripts/site_street.py builds (house metres, housing_bounds_m), written here by `python3 scripts/site_street.py --write-lights` from unreal/site/site.json (scripts/test_site.py checks they agree). Each is on only in the looks it names (on_in_looks), whatever the look's fixtures_on: the street lights burn in the twilight look only.",
+ "lamps": {
+  "staging": "unreal/staging/staging.json",
+  "status": "proposed (S19 step 2, LOOK-007, D065): the owner approves them on before-and-after pictures",
+  "why": "The film's look has every light on (D062), so the bedside lamps the staging placed unlit (D050) are lit too, in every look whose fixtures_on is true. Every staging piece whose model is a key of types gets a point light at its bulb (the piece's place, turned to its facing); a type with a glowing_slot also shows that slot of its staging actor, the shade, in a glowing instance while it is on (the staging's own instance while it is off): at the film's inside exposure a lamp's light alone barely shows (LOOK-007), while a glowing shade reads as lit. The lights cast shadows, so the opaque shade sends the light up and down as a real drum shade does.",
+  "types": {
+   "table_lamp": {
+    "description": "a bedside lamp with a white drum shade (scripts/staging_furniture.py table_lamp): a warm LED bulb on the stem, inside the shade",
+    "status": "assumed: an 800-lumen 2700 K LED bulb (a 60 W equivalent), common in bedside lamps",
+    "lumens": 800,
+    "temperature_k": 2700,
+    "bulb_local_m": [
+     0.0,
+     0.0,
+     0.42
+    ],
+    "bulb_why": "the shade runs from 0.33 to 0.55 m with an inner radius of 0.146 m and the stem ends at 0.36 m, so a bulb of radius 3 cm centred 0.42 m up sits clear of both, a little below the shade's middle as on a harp",
+    "source_radius_cm": 3.0,
+    "attenuation_radius_cm": 500,
+    "attenuation_why": "lights its own bedroom (about 3.5-4.5 m across); every further light costs frame time with every light on (PERF-001)",
+    "cast_shadows": true,
+    "glowing_slot": "Staging cotton",
+    "shade_luminance_nits": 1500,
+    "shade_why": "chosen so the shade reads as lit at the film's inside exposure (golden hour, EV 10, where 1,024 cd/m2 is full white): about five times what a real 60 W-equivalent fabric shade gives (about 300 cd/m2), a common real-estate photography choice; the face material is M_Light_Diffuser, unlit, warm at the bulb's 2700 K; to be judged on the owner's before-and-after pictures. One value for every look, like the ceiling lights' faces: at day-lights-on (EV 11) it reads about half as bright, and at twilight (EV 5, about 32 cd/m2 for full white) it would glare; the film is all golden hour (D062)",
+    "asset_key": "TableLampShade"
+   },
+   "desk_lamp": {
+    "description": "bedroom 2's black metal desk lamp (scripts/staging_furniture.py desk_lamp): a warm LED bulb inside its metal shade, so it lights the desk below and shows no glowing shade",
+    "status": "assumed: a 450-lumen 2700 K LED bulb (a 40 W equivalent)",
+    "lumens": 450,
+    "temperature_k": 2700,
+    "bulb_local_m": [
+     0.0,
+     -0.03,
+     0.39
+    ],
+    "bulb_why": "the shade is a ring of inner radius 0.056 m centred 0.03 m in front of the lamp's origin, from 0.33 to 0.45 m up, and the arm enters it at 0.425 m, so a bulb of radius 2 cm centred 0.39 m up sits clear of both",
+    "source_radius_cm": 2.0,
+    "attenuation_radius_cm": 400,
+    "attenuation_why": "lights the desk and its corner of bedroom 2",
+    "cast_shadows": true,
+    "glowing_slot": null
+   }
+  }
+ },
  "looks": {
   "day": {"time_local": "2026-02-15T15:30:00-04:00", "ev100": 11.0, "ev100_outside": 14.0, "fixtures_on": false,
           "why": "a clear dry-season afternoon: the sun in the south-west, 38 degrees up, through the side and front windows. EV 11 chosen by the owner on 2026-11-09 from a bracket of EV 7.5-12 (8.5, the first estimate, was about 2.5 stops too bright for these white, well-glazed rooms)"},

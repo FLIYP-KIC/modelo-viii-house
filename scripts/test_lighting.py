@@ -17,12 +17,15 @@ import re
 import unittest
 
 import lighting_math as lm
+import staging_furniture
+import staging_pieces
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "unreal/lighting/lighting.json").read_text(encoding="utf-8"))
 RECORD = json.loads((ROOT / DATA["export_record"]).read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "exports/house-v3.1/groups.json").read_text(encoding="utf-8"))
 RECORD_GROUP_01 = json.loads((ROOT / "exports/house-v3.1/01-gf-shell/export-record.json").read_text(encoding="utf-8"))
+STAGING = json.loads((ROOT / DATA["lamps"]["staging"]).read_text(encoding="utf-8"))
 # Every E-1 fixture is lit: S11 step 5, S12 step 3 and, outside (porch, carport, rear, the pier), S13 step 3. The site's
 # street lights (S15 step 3 part 2, D047) are lighting.json's site_fixtures; scripts/test_site.py checks their places.
 ROWS = {f["id"]: f for f in lm.all_fixtures(DATA)}
@@ -126,7 +129,7 @@ class DirectionTests(unittest.TestCase):
         south = lm.forward_from_rotation(*lm.sun_rotation_unreal(188, 30, bearing))
         self.assertGreater(south[1], 0.85)
         # The default look's afternoon sun (south-west) comes in through the rear-right: toward -X and the front.
-        plan = lm.look_plan(DATA, RECORD)
+        plan = lm.look_plan(DATA, RECORD, staging=STAGING)
         sun = lm.forward_from_rotation(plan["sun_rotation"]["pitch"], plan["sun_rotation"]["yaw"])
         self.assertTrue(sun[0] < 0 and sun[1] > 0 and sun[2] < 0, sun)
 
@@ -246,7 +249,7 @@ class FixtureTests(unittest.TestCase):
 
     def test_plan_places_each_light_under_its_housing(self):
         for name in DATA["looks"]:
-            plan = lm.look_plan(DATA, RECORD, name)
+            plan = lm.look_plan(DATA, RECORD, name, staging=STAGING)
             self.assertEqual(plan["fixtures_on"], DATA["looks"][name]["fixtures_on"])
             self.assertEqual([f["id"] for f in plan["fixtures"]], list(ROWS))
             for fixture in plan["fixtures"]:
@@ -283,20 +286,20 @@ class FixtureTests(unittest.TestCase):
             self.assertLess(y1, 0.0, f"{fixture['id']}: over the street, in front of the house")
             self.assertTrue(ASSET_NAME.match(lm.diffuser_instance_name(DATA, fixture)), fixture["id"])
         for name, look in DATA["looks"].items():
-            on = [f["id"] for f in lm.look_plan(DATA, RECORD, name)["fixtures"] if f["id"] in ids and f["on"]]
+            on = [f["id"] for f in lm.look_plan(DATA, RECORD, name, staging=STAGING)["fixtures"] if f["id"] in ids and f["on"]]
             self.assertEqual(on, ids if name == "twilight" else [], name)
 
     def test_a_misspelt_look_in_on_in_looks_is_refused(self):
         data = json.loads(json.dumps(DATA))
         data["site_fixtures"][0]["on_in_looks"] = ["twilght"]
         with self.assertRaises(ValueError):
-            lm.look_plan(data, RECORD, "day")
+            lm.look_plan(data, RECORD, "day", staging=STAGING)
         for fixture in lm.all_fixtures(DATA):
             self.assertTrue(set(fixture.get("on_in_looks", [])) <= set(DATA["looks"]), fixture["id"])
 
     def test_unknown_look_is_refused(self):
         with self.assertRaises(ValueError):
-            lm.look_plan(DATA, RECORD, "no-such-look")
+            lm.look_plan(DATA, RECORD, "no-such-look", staging=STAGING)
 
 
 OUTDOOR = {"E1-024", "E1-034", "E1-035", "E1-036", "E1-037"}  # rear overhang, porch, carport, carport pier (S13, D041)
@@ -313,7 +316,7 @@ class ExposureAreaTests(unittest.TestCase):
         for name, look in DATA["looks"].items():
             self.assertTrue(3 <= look["ev100_outside"] <= 16, name)
             self.assertGreaterEqual(look["ev100_outside"], look["ev100"], f"{name}: outside is the brighter scene")
-            plan = lm.look_plan(DATA, RECORD, name)
+            plan = lm.look_plan(DATA, RECORD, name, staging=STAGING)
             self.assertEqual(plan["exposure_bias_outside"], -look["ev100_outside"])
             self.assertEqual(len(plan["inside_volumes"]), len(DATA["exposure"]["inside"]))
 
@@ -345,15 +348,136 @@ class ExposureAreaTests(unittest.TestCase):
 
     def test_a_sun_below_the_horizon_lights_no_surface(self):
         for name, look in DATA["looks"].items():
-            plan = lm.look_plan(DATA, RECORD, name)
+            plan = lm.look_plan(DATA, RECORD, name, staging=STAGING)
             self.assertEqual(plan["sun_surface_scale"], 0.0 if plan["sun_elevation_deg"] <= 0 else 1.0, name)
             self.assertEqual(plan["twilight"], bool(look.get("twilight")), name)
-        self.assertEqual(lm.look_plan(DATA, RECORD, "twilight")["sun_surface_scale"], 0.0)
+        self.assertEqual(lm.look_plan(DATA, RECORD, "twilight", staging=STAGING)["sun_surface_scale"], 0.0)
 
     def test_inverted_box_is_refused(self):
         bad = {"exposure": {"inside": [{"name": "x", "min_m": [1, 0, 0], "max_m": [0, 1, 1]}]}}
         with self.assertRaises(ValueError):
             lm.inside_volume_plan(bad)
+
+
+class LampTests(unittest.TestCase):
+    """S19 step 2 (LOOK-007, D065): the bedside lamps' lights at their bulbs and their glowing shades."""
+
+    MODELS = {"table_lamp": staging_furniture.table_lamp, "desk_lamp": staging_furniture.desk_lamp}
+
+    def plan(self, look):
+        return lm.look_plan(DATA, RECORD, look, staging=STAGING)["lamps"]
+
+    def test_every_staging_lamp_gets_a_light(self):
+        lamps = self.plan("golden-hour")
+        pieces = [p["name"] for p in STAGING["pieces"] if p["model"] in DATA["lamps"]["types"]]
+        self.assertEqual([lamp["id"] for lamp in lamps], pieces)
+        self.assertEqual(len(lamps), 9, "eight table lamps and bedroom 2's desk lamp (D050)")
+        self.assertEqual(sum(lamp["model"] == "table_lamp" for lamp in lamps), 8)
+        self.assertEqual(set(DATA["lamps"]["types"]), set(self.MODELS))
+
+    def test_lamps_follow_the_looks_switch(self):
+        for name, look in DATA["looks"].items():
+            for lamp in self.plan(name):
+                self.assertEqual(lamp["on"], bool(look["fixtures_on"]), f"{lamp['id']} in {name}")
+                if lamp["glowing_slot"]:
+                    want = lamp["shade_instance_on"] if lamp["on"] else "MI_Staging_Cotton"
+                    self.assertEqual(lamp["shade_instance"], want, f"{lamp['id']} in {name}")
+        self.assertTrue(all(lamp["on"] for lamp in self.plan("golden-hour")), "the film's look (D062)")
+        self.assertFalse(any(lamp["on"] for lamp in self.plan("day")))
+
+    def test_only_the_table_lamps_shades_glow(self):
+        for lamp in self.plan("golden-hour"):
+            self.assertEqual(bool(lamp["glowing_slot"]), lamp["model"] == "table_lamp", lamp["id"])
+        kind = DATA["lamps"]["types"]["table_lamp"]
+        shade = next(part for part in staging_furniture.table_lamp() if part.name == "shade")
+        self.assertEqual(kind["glowing_slot"], shade.material, "the glowing slot is the shade's own material")
+        others = {part.material for part in staging_furniture.table_lamp() if part.name != "shade"}
+        self.assertNotIn(shade.material, others, "on the lamp's mesh that slot is the shade alone")
+        self.assertIn(kind["glowing_slot"], STAGING["built"]["materials"])
+        name = lm.shade_instance_name(DATA, kind)
+        self.assertTrue(ASSET_NAME.match(name), name)
+        self.assertNotIn(name, {lm.diffuser_instance_name(DATA, f) for f in lm.all_fixtures(DATA)})
+
+    def test_each_bulb_is_inside_its_shade_clear_of_the_lamp(self):
+        for lamp in self.plan("golden-hour"):
+            kind = DATA["lamps"]["types"][lamp["model"]]
+            parts = self.MODELS[lamp["model"]]()
+            bx, by, bz = kind["bulb_local_m"]
+            radius = kind["source_radius_cm"] / 100.0
+            shade = next(part for part in parts if part.name == "shade")
+            centre = (sum(x for x, _ in shade.hole) / len(shade.hole), sum(y for _, y in shade.hole) / len(shade.hole))
+            inner = min(math.dist(centre, point) for point in shade.hole) * math.cos(math.pi / len(shade.hole))
+            self.assertLess(math.dist(centre, (bx, by)) + radius, inner, f"{lamp['id']}: inside the shade's ring")
+            self.assertTrue(shade.span[0] < bz < shade.span[1], f"{lamp['id']}: between the shade's bottom and top")
+            for part in (p for p in parts if p.name != "shade"):  # the foot, stem, post and arm: clear of the bulb
+                gap = math.dist((bx, by, bz), [min(max(v, lo), hi) for v, lo, hi in zip((bx, by, bz), part.low, part.high)])
+                self.assertGreater(gap, radius, f"{lamp['id']}: the bulb touches the {part.name}")
+
+    def test_bulbs_turn_and_move_with_their_piece(self):
+        pieces = {p["name"]: p for p in STAGING["pieces"]}
+        for lamp in self.plan("golden-hour"):
+            piece, kind = pieces[lamp["id"]], DATA["lamps"]["types"][lamp["model"]]
+            bx, by, bz = kind["bulb_local_m"]
+            x0, y0, x1, y1 = staging_pieces.footprint(((bx, by, 0), (bx, by, 0)), piece["location_m"], piece["facing_deg"])
+            self.assertAlmostEqual(x0, x1, places=9)
+            want = staging_pieces.location_unreal((x0, y0, piece["location_m"][2] + bz))
+            for got, expected in zip(lamp["light_location_cm"], want):
+                self.assertAlmostEqual(got, expected, places=2, msg=lamp["id"])
+            self.assertEqual(lamp["staging_label"], STAGING["label_prefix"] + piece["name"])
+        desk = next(lamp for lamp in self.plan("day") if lamp["model"] == "desk_lamp")
+        piece = pieces[desk["id"]]
+        self.assertEqual(piece["facing_deg"], 90, "faces the rear: its shade, in front of the post, is toward +Y")
+        self.assertAlmostEqual(desk["bulb_m"][1], piece["location_m"][1] + 0.03, places=6)
+
+    def test_turning_a_bulb_offset(self):
+        # By hand: a point 3 cm in front of a piece (local -Y) goes the way the piece faces (counter-clockwise from +X).
+        for facing, want in ((0, (0.03, 0.0)), (90, (0.0, 0.03)), (-90, (0.0, -0.03)), (180, (-0.03, 0.0)),
+                             (45, (0.03 / math.sqrt(2), 0.03 / math.sqrt(2)))):
+            got = lm.turn_local((0.0, -0.03), facing)
+            self.assertAlmostEqual(got[0], want[0], places=9, msg=f"facing {facing}")
+            self.assertAlmostEqual(got[1], want[1], places=9, msg=f"facing {facing}")
+        got = lm.turn_local((0.02, 0.0), 0)  # local +X (across the piece) is to the piece's left when it faces +X
+        self.assertAlmostEqual(got[0], 0.0, places=9)
+        self.assertAlmostEqual(got[1], 0.02, places=9)
+
+    def test_bulbs_match_the_lamps_turn_in_unreal(self):
+        # Independently of the house-frame turn: a model arrives in Unreal as its local (x, -y, z) x 100 and its actor
+        # is turned by staging_pieces.yaw_unreal (as staging_place.py places it), at every facing.
+        piece = next(p for p in STAGING["pieces"] if p["model"] == "desk_lamp")
+        bx, by, bz = DATA["lamps"]["types"]["desk_lamp"]["bulb_local_m"]
+        for facing in range(-180, 180, 15):
+            moved = dict(piece, facing_deg=facing)
+            got = lm.lamp_plan(DATA, dict(STAGING, pieces=[moved]), "test", {"fixtures_on": True})[0]
+            yaw = math.radians(staging_pieces.yaw_unreal(facing))
+            lx, ly = bx * 100, -by * 100
+            ax, ay, az = staging_pieces.location_unreal(piece["location_m"])
+            want = (ax + lx * math.cos(yaw) - ly * math.sin(yaw), ay + lx * math.sin(yaw) + ly * math.cos(yaw), az + bz * 100)
+            for a, b in zip(got["light_location_cm"], want):
+                self.assertAlmostEqual(a, b, places=2, msg=f"facing {facing}")
+
+    def test_lamp_values(self):
+        for name, kind in DATA["lamps"]["types"].items():
+            self.assertTrue(200 <= kind["lumens"] <= 1600, name)
+            self.assertTrue(2200 <= kind["temperature_k"] <= 3000, f"{name}: a warm bulb")
+            self.assertTrue(kind["cast_shadows"], f"{name}: the shade must hold the light back")
+            self.assertTrue(100 <= kind["attenuation_radius_cm"] <= 800, name)
+            if kind["glowing_slot"]:
+                # bright enough to read as lit at golden hour's EV 10 (1,024 cd/m2 is full white), not blinding
+                self.assertTrue(500 <= kind["shade_luminance_nits"] <= 5000, name)
+
+    def test_a_misspelt_lamp_model_or_slot_is_refused(self):
+        data = json.loads(json.dumps(DATA))
+        data["lamps"]["types"]["tabel_lamp"] = data["lamps"]["types"].pop("table_lamp")
+        with self.assertRaises(ValueError):
+            lm.look_plan(data, RECORD, "day", staging=STAGING)
+        data = json.loads(json.dumps(DATA))
+        data["lamps"]["types"]["table_lamp"]["glowing_slot"] = "Staging coton"
+        with self.assertRaises(ValueError):
+            lm.look_plan(data, RECORD, "day", staging=STAGING)
+
+    def test_lamps_need_the_staging(self):
+        with self.assertRaises(ValueError):
+            lm.look_plan(DATA, RECORD, "day")
 
 
 if __name__ == "__main__":

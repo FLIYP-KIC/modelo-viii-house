@@ -3839,18 +3839,18 @@
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 16931,
-      "sha256": "25afeade92dbc800b5271f5cf3d49a66bade8734746209700c6c51bc7d278308"
+      "bytes": 20139,
+      "sha256": "112e6aa2eb9a9df3242347b56f9415d3ea11b5505e3badaf198008e66a0562fa"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 58954,
-      "sha256": "63f3938809584e76390b0c99f257a73b04af682d19d3560c23e0f1dcaa4869e6"
+      "bytes": 59499,
+      "sha256": "73fb0c54ba5b13d15122950484fb4502bdbfffd775f6d668f6c6e3d632ecf21e"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 30582,
-      "sha256": "f06ba684a3defe26e9ae34e64ef5ad47b3c4d9d79ba583a9bcc4e38d30f9b5c3"
+      "bytes": 32290,
+      "sha256": "f15720f3ae8ca00cc9bead075db9a11c3397c2a4de323fd2a2218d238946fd25"
     },
     {
       "path": "unreal/site/plants.json",

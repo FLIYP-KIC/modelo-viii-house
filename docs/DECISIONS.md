@@ -680,3 +680,16 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **What it means:** the 14 shots in `unreal/cinematics/s18_shots.json` (D061–D063) are the film's shots; S19 renders them at full size without moving a camera unless the owner asks. S18's gate (storyboard approval) is met. The Unreal project was backed up as a milestone (`ModelVIII-20261208T163559Z.zip`) and the claim released.
 - **Before S19:** the bedside lamps (LOOK-007, D062's request, moved after the storyboard in step 3), LOOK-006 (the bath handles' fringe), and LOOK-003 rechecked at full size in S19's first frames.
 
+
+## D065 — the S19 step list: fixes first, a draft cut before the final render, per-shot render jobs (owner: "Approve the list", 2026-12-09)
+
+- **Trigger:** S19 step 1, the read-only survey ([session](sessions/2026-12-09-claude-s19-survey.md)); asked "Approve the S19 step list with its defaults?" The owner answered: "Approve the list".
+- **What it means:**
+  - **Step 2, the fixes before filming:** the bath vanity handles get the satin finish already used on the appliances (LOOK-006: `MI_Metal_CabinetHardware_Appliance`, roughness 0.5; the kitchen's handles keep 0.3); the eight bedside lamps and the desk lamp are lit, with a warm light in each shade and a glowing shade, in every look that has the lights on (LOOK-007). Before-and-after pictures for the owner.
+  - **The carport's side stays open as drawn** (RFI-020 stays open with the architect); nothing in Blender changes.
+  - **Step 3:** `render_s18.py` gains full-size draft, final and stills modes; a new `scripts/assemble_film.swift` joins the shots with the fade, the title, the end card and the music. Tested offline and code-reviewed before use.
+  - **Step 4, a draft cut** of the whole film at 1920 × 1080 with the quick setting, for the owner to watch before the slow render; the full-size frames checked for flicker, ghosting, exposure and LOOK-003's band.
+  - **Steps 5–7:** the final render (one shot timed first, then all 14 and the 11 stills), the joined film fully decoded and validated, then the owner's approval of the film (the plan's gate).
+  - **Choices:** the title's place line "Santa Isabel, Puerto Rico"; the music as made by `scripts/make_score.py` (91.0 s); **no master sequence** (a change to the plan's task 1): one render job per shot, joined outside Unreal, so a failed or changed shot is redone alone; delivery as an MP4, H.264 1920 × 1080 at 30 fps with AAC stereo.
+  - **Order change from the plan:** the owner sees a draft cut before the final render, so a change of timing, title or music costs a quick draft, not a second render of several hours.
+- **Why:** the plan's S19; the survey's findings (the encoder has no audio or titles; Movie Render Queue on this Mac writes frames, not video).

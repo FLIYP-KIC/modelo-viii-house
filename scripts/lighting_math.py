@@ -187,6 +187,74 @@ def diffuser_instance_name(data, fixture):
     return f"{data['diffuser']['instance_prefix']}{kind['asset_key']}_{int(round(fixture['lumens']))}lm"
 
 
+def turn_local(local_xy, facing_deg):
+    """A staging piece's local plan offset (x across it, y away from its front) in house metres: turned
+    counter-clockwise by facing + 90 degrees, as scripts/staging_pieces.py turns a piece (plan_rotation, footprint)."""
+    a = math.radians(facing_deg + 90.0)
+    x, y = local_xy
+    return x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)
+
+
+def shade_instance_name(data, kind):
+    return f"{data['diffuser']['instance_prefix']}{kind['asset_key']}_{int(round(kind['shade_luminance_nits']))}nits"
+
+
+def slot_key(name):
+    return "".join(c for c in str(name).lower() if c.isalnum())  # as staging_place.py compares slot names
+
+
+def lamp_types(data, staging):
+    """lighting.json's lamp types, each checked against the staging: it names a staging model, and a glowing slot
+    has a staging instance to go back to."""
+    types = data.get("lamps", {}).get("types", {})
+    unknown = sorted(set(types) - set(staging["models"]))
+    if unknown:  # a misspelt model would leave its lamps dark without a word
+        raise ValueError(f"lamp types {unknown} name no staging model; models: {sorted(staging['models'])}")
+    for name, kind in types.items():
+        slot = kind.get("glowing_slot")
+        if slot and slot_key(slot) not in {slot_key(s) for s in staging["built"]["materials"]}:
+            raise ValueError(f"lamp type {name}: its glowing slot {slot!r} is not one of the staging's slots")
+    return types
+
+
+def lamp_plan(data, staging, look_name, look):
+    """Each staging lamp (S19, LOOK-007): its point light at the bulb, in Unreal cm (Y negated), and, for a type with a
+    glowing slot, the instance that slot of its staging actor shows in this look: the glowing shade while the lamp is
+    on, the staging's own instance (the piece's, else the set's) while it is off. Lamps follow the look's fixtures_on."""
+    types = lamp_types(data, staging)
+    built = {slot_key(s): m for s, m in staging["built"]["materials"].items()}
+    plans = []
+    for piece in staging["pieces"]:
+        kind = types.get(piece["model"])
+        if kind is None:
+            continue
+        bx, by, bz = kind["bulb_local_m"]
+        dx, dy = turn_local((bx, by), piece["facing_deg"])
+        x, y, z = piece["location_m"]
+        bulb = (x + dx, y + dy, z + bz)
+        on = bool(look["fixtures_on"])
+        plan = {
+            "id": piece["name"], "room": piece["room"], "model": piece["model"], "look": look_name,
+            "staging_label": staging["label_prefix"] + piece["name"],
+            "bulb_m": [round(v, 5) for v in bulb],
+            "light_location_cm": [round(bulb[0] * 100.0, 3), round(-bulb[1] * 100.0, 3), round(bulb[2] * 100.0, 3)],
+            "lumens": float(kind["lumens"]), "temperature_k": float(kind["temperature_k"]),
+            "source_radius_cm": float(kind["source_radius_cm"]),
+            "attenuation_radius_cm": float(kind["attenuation_radius_cm"]), "cast_shadows": bool(kind["cast_shadows"]),
+            "on": on, "glowing_slot": kind.get("glowing_slot"),
+        }
+        if plan["glowing_slot"]:
+            slot = slot_key(plan["glowing_slot"])
+            own = {slot_key(s): m for s, m in piece.get("materials", {}).items()}.get(slot)
+            glow = shade_instance_name(data, kind)
+            plan.update({"shade_instance_on": glow, "shade_instance_off": own or built[slot],
+                         "shade_instance": glow if on else (own or built[slot]),
+                         "face_rgb": [round(c, 6) for c in temperature_rgb(kind["temperature_k"])],
+                         "face_luminance_nits": float(kind["shade_luminance_nits"])})
+        plans.append(plan)
+    return plans
+
+
 def inside_volume_plan(data):
     """Each inside exposure box (house metres, +Y to the rear) as an Unreal centre and half size in cm (Y negated)."""
     plans = []
@@ -200,8 +268,11 @@ def inside_volume_plan(data):
     return plans
 
 
-def look_plan(data, record, name=None):
-    """Everything the Unreal script sets for one look, worked out without Unreal."""
+def look_plan(data, record, name=None, staging=None):
+    """Everything the Unreal script sets for one look, worked out without Unreal. The bedside lamps (lighting.json
+    "lamps", S19) come from the staging's pieces, so a file with lamps needs the staging data (staging.json)."""
+    if data.get("lamps") and staging is None:
+        raise ValueError("lighting.json has lamps: give the staging data (its lamps.staging file) too")
     name = name or data["default_look"]
     if name not in data["looks"]:
         raise ValueError(f"no look named {name!r}; looks: {sorted(data['looks'])}")
@@ -225,4 +296,5 @@ def look_plan(data, record, name=None):
         "ev100_outside": float(look["ev100_outside"]), "exposure_bias_outside": exposure_bias(look["ev100_outside"]),
         "inside_volumes": inside_volume_plan(data),
         "fixtures_on": bool(look["fixtures_on"]), "fixtures": fixture_plan(data, record, name, look),
+        "lamps": lamp_plan(data, staging, name, look) if staging is not None else [],
     }

@@ -16,6 +16,8 @@ assumptions (D029, RFI-007).
 | Sun, sky light, exposure volume, fixture lights and their glowing faces | sub-level `/Game/House/Maps/L_House_Lighting`, outliner folder `Lighting`, labels `Lighting …` | `scripts/unreal/lighting_place.py` |
 | Face material `M_Light_Diffuser` and its instances `MI_LightFace_<type>_<lumens>lm` | `/Game/House/Lighting` | the same; graph in `lookdev_graph.build_diffuser` |
 | The template's sun, sky light and height fog | `L_House` (persistent level), switched off, not deleted | the same; `--remove` switches them back on |
+| The bedside lamps' point lights (S19, LOOK-007) | `L_House_Lighting`, labels `Lighting lamp <staging piece>` | the same, one per staging piece whose model is a `lamps` type in lighting.json |
+| The table lamps' glowing shades, `MI_LightFace_TableLampShade_<nits>nits` | the instance in `/Game/House/Lighting`; set on the `Staging cotton` slot of each table lamp's staging actor in `L_House_Staging` | the same: the glow in a look with the lights on, the staging's `MI_Staging_Cotton` otherwise and on `--remove` |
 
 **The JSON file is the source of truth.** Change a value there, then run `lighting_place.py` again: it replaces every
 actor it placed before and reads every value back. A value changed by hand in the editor is lost at the next run.
@@ -33,6 +35,11 @@ py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting"
 
 The glowing faces are mesh actors, so `verify_house.py` needs `--allow "Lighting"` as well as `"Staging"`.
 `test_lighting.py` checks that no house object's name starts with either prefix.
+
+**After any `staging_place.py` run, run `lighting_place.py` again** (S19, LOOK-007): placing the staging puts the
+staging's own instance back on the table lamps' shades, so `lighting_place.py --check` reports them until the
+lighting is placed again. The lamps follow the look's `fixtures_on`; their bulbs sit where `lamps.types.<model>.
+bulb_local_m` puts them in each piece's frame, turned with the piece (`lighting_math.lamp_plan`).
 
 ## Stills and clip (S11 step 6)
 

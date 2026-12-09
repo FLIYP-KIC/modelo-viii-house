@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 — S19 step 2: the bath handles and the bedside lamps, ready for Unreal
+
+- The owner approved the S19 step list (D065).
+- The bath vanities' bar handles get the appliances' satin finish, which removes their yellow-green fringe (LOOK-006).
+- The bedside lamps light up with the house lights: a warm bulb in each, and the table lamps' shades glow (LOOK-007). Pictures before and after come next.
+
 ## 2026-12-09 — S19 started: the final film survey
 
 - S19's survey lists what the final film needs and proposes seven steps for the owner's approval, with a draft cut before the slow final render.
