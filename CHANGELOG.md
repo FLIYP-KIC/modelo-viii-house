@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 — S19 step 4 started: the draft cut
+
+- The owner started step 4: every frame of the film rendered quickly in Unreal and joined into a draft for the owner to judge before the slow final render. Unreal is claimed for the render, which changes nothing in the levels.
+
 ## 2026-12-09 — S19 step 3: the render modes and the film assembly
 
 - The film can now be rendered at full size in Unreal: a quick draft for checking, the final, and the 11 stills.
