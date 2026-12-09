@@ -638,3 +638,45 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Why:** the plan's S17 exit is TOUR-001 done; the approval list (D058) ends with the owner's approval. The PR stays a
   draft until the owner asks to merge it.
 
+
+## D061 — the S18 step list: the written plan, storyboard frames from the real cameras, 30 fps (owner: "Approve the list", 2026-12-07)
+
+- **Trigger:** S18 step 1, the read-only survey ([session](sessions/2026-12-07-claude-s18-survey.md)); asked "Do you approve the S18 step list with its defaults?" The owner first asked "Can we do 30 frames a second" (yes: a quarter more frames to render, about 2.2 hours for the final film at S11's inside speed instead of 1.8), then, asked about the rest, answered "Approve the list".
+- **What it means:**
+  - **Film:** about 90 s at 1080p, **30 fps** (this settles D010's open frame rate), music only. The first shot list (16 shots and an end card) is the starting point: golden hour outside to open, the rooms by day, twilight outside to close; bedrooms only by day (the bedside lamps are not lit, D050); no mirror in frame; no camera close to a neighbour.
+  - **Transitions:** cuts inside a scene, a one-second dissolve where the time of day changes, a fade in and out.
+  - **Music:** the original synthesized score lengthened to the film by a new repository script in the same style; no download.
+  - **Titles:** an opening title, then an end card with the honesty labels (virtual staging; proposed finishes; site from public maps, neighbours illustrative; a visualization, not construction documents) and the paintings' credit (Francisco Oller and José Campeche, public domain).
+  - **Stills (D010's default confirmed for the plan):** four exterior views and seven rooms (living, dining, kitchen, family room, master bedroom, bedroom 1, master bath).
+  - **Order:** step 2, `docs/CINEMATIC_PLAN.md` and `unreal/cinematics/s18_shots.json` with an offline, tested check of every camera path and plan drawings, read by the owner (no Unreal); step 3, the cine cameras placed in Unreal by the S11 route generalised (code-reviewed first), each shot's first and last frame drawn at 960 × 540 with the draft preset, one look at a time, the scale cube hidden, LOOK-003 measured on one frame and render time noted per look, backed up after; step 4, the storyboard sheets and the lengthened score for review, changed shots redone; step 5, the owner's storyboard approval (the plan's gate).
+  - **LOOK-006** (the vanity handles) is fixed before S19's renders, as its own small job with before/after pictures.
+- **Why:** plan S18; the survey's ranking of the approved views; 30 fps for slightly smoother slow moves, at the cost of render time only.
+
+## D062 — the S18 film all at golden hour, with a smooth flow from luxury-film practice (owner, 2026-12-07)
+
+- **Trigger:** S18 step 2, the written plan ([session](sessions/2026-12-07-claude-s18-step2.md)); asked "Go ahead with step 3, the storyboard frames in Unreal?" The owner answered: "For the shots we should do them all at the same time of day, even for inside. I think the best time for this would be the golden hour. I also want to make sure we are getting a smooth flow. Do some quick research and watch videos from the most professional high end homes, like ones that would sell in the HollyWood Hills."
+- **What it means (amends D061's arc and transitions):**
+  - **One look:** every shot, inside and out, at the approved golden-hour look (5:30 pm, sun at 252°, 12° up, every light on). No day or twilight shots, so no dissolves; cuts only, a fade in and the end card fading in and out.
+  - **Bedside lamps lit for the film:** the bedrooms are filmed with every light on, so the nightstand lamps, left unlit by D050 for speed in Play, are lit in step 3 (an offline render can wait; PERF-001).
+  - **Flow:** every shot moves at one steady speed (linear keys), so the camera is moving at every cut; only the last shot eases out to rest. Every sideways move and pan carries the camera to its right; only the closing shot pulls back; every shot visibly moves. `scripts/cinematic_shots.py` checks all of it.
+  - **Shots:** 14 (was 15): the twilight porch and front shots are replaced by a closing aerial that rises away from the house on the sun's side; the opening aerial, the detail and the rear yard are a second longer. Still 91 s.
+  - **Stills:** the same seven rooms; exterior stills from shots 1, 2, 3 and 13, all at golden hour.
+- **Research:** Claude cannot play videos; it read luxury-home film makers' and editors' guides (listed in `docs/CINEMATIC_PLAN.md`). Their common advice: one consistent light and colour, golden hour with the lights on, fewer and longer shots, slow steady moves, a consistent direction of motion, cuts on motion, a clear path through the house, clean cuts rather than effects, and an ending on the place at sunset.
+- **Why:** the owner's choice; one look also means one render pass of the lighting in S19.
+
+## D063 — four S18 shots reframed after the storyboard (owner: "Fix the four frames", 2026-12-08)
+
+- **Trigger:** S18 step 3, the storyboard frames ([sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)); asked "Approve the storyboard, or fix the four weaker frames first?" The owner answered: "Fix the four frames".
+- **What it means:** four cameras move; the shot list, lengths, look, order and flow rules (D062) are unchanged.
+  - **Shot 3, porch walk:** ends 0.7 m earlier and turns 7° right instead of 2°, so the side wall no longer fills the left of the last frame.
+  - **Shot 4, living:** 0.15 m higher (1.70 m), 2.1 m in instead of 1.5 m so the camera passes the lounge chair, ending 0.15 m to the right and 3° down, turning 22° right instead of 18°, so the chair's back is out of the last frame (two earlier tries, higher and then level, still showed part of it).
+  - **Shot 9, stair:** tilts up 22° instead of 34° while rising 0.12 m and moving 0.2 m in, ending on the landing window instead of a blank corner.
+  - **Shot 13, rear:** 1.7 m higher (8.3 m above the ground) and looking 7° more down, so the yard shows over the rear wall instead of the wall filling the bottom third.
+- **Checked:** the offline check passes (every frame clear, within its zone's height, speed and turn; one screen direction). The four shots are rendered again in Unreal for the owner before the storyboard is approved.
+
+## D064 — the S18 storyboard approved: S18 done (owner: "Approve, Unreal closed", 2026-12-08)
+
+- **Trigger:** the storyboard with the four reframed shots (D063; [sheets](../evidence/v3/s18-step3/s18-storyboard-1.jpg), [session](sessions/2026-12-07-claude-s18-step3.md)); asked "Approve the storyboard?" The owner answered: "Approve, Unreal closed".
+- **What it means:** the 14 shots in `unreal/cinematics/s18_shots.json` (D061–D063) are the film's shots; S19 renders them at full size without moving a camera unless the owner asks. S18's gate (storyboard approval) is met. The Unreal project was backed up as a milestone (`ModelVIII-20261208T163559Z.zip`) and the claim released.
+- **Before S19:** the bedside lamps (LOOK-007, D062's request, moved after the storyboard in step 3), LOOK-006 (the bath handles' fringe), and LOOK-003 rechecked at full size in S19's first frames.
+

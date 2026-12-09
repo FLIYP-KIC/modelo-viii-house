@@ -3153,6 +3153,41 @@
       "sha256": "eb9b904a2d69950f61c9238dd1138fadafe963917114ad2c5f456b1f1a563f76"
     },
     {
+      "path": "evidence/v3/s18-step2/s18-shots-GF.png",
+      "bytes": 84265,
+      "sha256": "5c7415539fa2571b5cac052335076f7c1eb686a91160cb692c6aa39c1e43a4bf"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-UF.png",
+      "bytes": 56979,
+      "sha256": "c63e96b1f1f5dd2e1510d5cf744194bdeca545187dc578fbba6eec0dee535c68"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-check.json",
+      "bytes": 8941,
+      "sha256": "a14bafc51efdbe8ecb016941e8a8c8c7afbb43fedccf077f1573da6e13bc04ba"
+    },
+    {
+      "path": "evidence/v3/s18-step2/s18-shots-site.png",
+      "bytes": 63461,
+      "sha256": "79a0687c293bdb577373fdb02760bea067832341def7ec31e2db14d4669d6fbb"
+    },
+    {
+      "path": "evidence/v3/s18-step3/s18-storyboard-1.jpg",
+      "bytes": 271575,
+      "sha256": "ef500f36d229cffac282b239a3191eefad845e3ae5ee8b6d2a91394f98d61c35"
+    },
+    {
+      "path": "evidence/v3/s18-step3/s18-storyboard-2.jpg",
+      "bytes": 251344,
+      "sha256": "e012a5d83f43c0a9df941ea686007539554991807d5102723f3261136039de96"
+    },
+    {
+      "path": "evidence/v3/s18-step3/s18-storyboard-render.json",
+      "bytes": 4294,
+      "sha256": "98a2093cd950aa86f0da1279338249625af86d6bc7776477898dbd5c4da72f68"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"
@@ -3779,13 +3814,18 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 23636,
-      "sha256": "fe4f65695199c5c85d88901e462c5f8704dda238aa280bda3563f7223a3cf0c0"
+      "bytes": 24393,
+      "sha256": "70f47e97a40e4d380c0a46a1212c41c922b2cf445d3554f03ec8832c55bf66cc"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
       "bytes": 4874,
       "sha256": "00894bfc4bc8fee95ecd4e696de1939db70c8866b90291f10fdebb065cdf2191"
+    },
+    {
+      "path": "unreal/cinematics/s18_shots.json",
+      "bytes": 16401,
+      "sha256": "90837c9cce9c1f12615b4e243c769cb9c7638b05c8cb712b847dff9737c866b4"
     },
     {
       "path": "unreal/lighting/lighting.json",

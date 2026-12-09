@@ -1,5 +1,39 @@
 # Changelog
 
+## 2026-12-09 — S18 merged
+
+- PR #28 (S18: the shot list, the film plan and the approved storyboard) is merged into main at the owner's request.
+
+## 2026-12-08 — S18 done: the storyboard approved
+
+- The owner approved the storyboard (D064). The Unreal project is backed up as a milestone; the bedside lamps are LOOK-007, before the final film.
+
+## 2026-12-08 — S18: four shots reframed
+
+- At the owner's request, the porch walk, living room, stair and rear-yard shots are reframed so their last frames are cleaner (D063).
+
+## 2026-12-07 — S18 step 3: the film's cameras for Unreal
+
+- The storyboard is rendered: the first and last frame of all 14 shots at golden hour, 29 frames in 70 seconds ([sheets](evidence/v3/s18-step3/s18-storyboard-1.jpg)).
+- `scripts/unreal/render_s18.py` places the 14 shots as cine cameras and level sequences (steady moves; the closing aerial eases out), checks them, and renders each shot's first and last frame at 960 × 540 for the storyboard ([session](docs/sessions/2026-12-07-claude-s18-step3.md)).
+- The bedside lamps are lit as their own step after the storyboard.
+
+## 2026-12-07 — S18 step 2 revised: one golden hour, one smooth flow
+
+- At the owner's request the whole film is at golden hour, inside too, with every light on and the bedside lamps to be lit (D062).
+- After reading how luxury-home films are made, every shot now moves at a steady speed through the cuts, all sideways moves go the same way, and the film closes with an aerial rising away from the sunlit house. The checker tests all of it ([plan](docs/CINEMATIC_PLAN.md)).
+
+## 2026-12-07 — S18 step 2: the film's written plan
+
+- The owner approved the S18 step list at 30 frames a second (D061).
+- `docs/CINEMATIC_PLAN.md`: a 91-second film of 15 slow shots, from golden hour outside, through the rooms by day, to twilight outside, with an opening title and an end card carrying the honesty labels and the paintings' credit ([session](docs/sessions/2026-12-07-claude-s18-step2.md)).
+- The shots are data (`unreal/cinematics/s18_shots.json`) checked offline frame by frame by `scripts/cinematic_shots.py`: every camera clear of the walls, furniture and neighbouring houses, at a natural height and slow enough; plan drawings show every camera's path. Tested in CI.
+- `scripts/make_score.py` makes the v2 video's original score 91 seconds long, with no download.
+
+## 2026-12-07 — S18 started: the shot list and storyboard survey
+
+- Step 1, a read-only survey for the final film ([session](docs/sessions/2026-12-07-claude-s18-survey.md)): what the plan asks for, what can be reused (the S11 render route, the approved looks and views, the original score), which rooms and views are worth filming, the open issues that could show on camera, a first 16-shot, 91-second shot list and a five-step plan for the owner to approve. Nothing in the house or in Unreal changed.
+
 ## 2026-12-07 — S17 done: the walkthrough approved
 
 - The owner approved the walkthrough (D060): Play in the house level walks every room at eye height, through the doors and up the stairs, stopped by the furniture. TOUR-001 is done.
