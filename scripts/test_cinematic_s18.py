@@ -110,6 +110,20 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(self.changed(lambda d: d["zones"]["outside"].update(max_speed_m_s=True)))
         self.assertTrue(self.changed(lambda d: d["cards"][1].update(after_shot="s02-front")))  # not the last shot
         self.assertTrue(self.changed(lambda d: d["cards"][0].update(seconds=6.0)))  # the title outlasts its shot
+        self.assertTrue(self.changed(lambda d: d["presets"].pop("draft")))
+        self.assertTrue(self.changed(lambda d: d["cards"][0].update(fade_s=2.5)))  # two fades longer than the card
+        self.assertTrue(self.changed(lambda d: d["cards"][1].pop("fade_s")))
+        self.assertTrue(self.changed(lambda d: d["cards"][1].update(lines=[])))
+        self.assertTrue(self.changed(lambda d: d["cards"][0]["type"].update(font="Avenir Next")))  # not a PostScript name
+        self.assertTrue(self.changed(lambda d: d["cards"][0]["type"].update(size=0.5)))
+        self.assertTrue(self.changed(lambda d: d["cards"][1]["type"].pop("shadow")))
+        self.assertTrue(self.changed(lambda d: d["delivery"].update(audio_channels=1)))
+        self.assertTrue(self.changed(lambda d: d["delivery"].update(proxy_px=[640, 480])))  # not the film's shape
+        self.assertTrue(self.changed(lambda d: d["music"].update(file="assets/audio/score.wav")))  # not under work/
+        self.assertTrue(self.changed(lambda d: d.pop("delivery")))
+        self.assertTrue(self.changed(lambda d: d["delivery"].pop("video_bitrate_bps")))  # the encoder would guess
+        self.assertTrue(self.changed(lambda d: d["delivery"].update(proxy_video_bitrate_bps=20_000_000)))
+        self.assertTrue(self.changed(lambda d: d["stills"].pop("rooms")))
 
     def test_upper_floor_with_lights_on_needs_the_lamps(self):
         problems = self.changed(lambda d: d.update(bedside_lamps_lit=False))
@@ -291,9 +305,97 @@ class StoryboardTests(unittest.TestCase):
         self.assertIn('FILE_NAME_FORMAT = "{job_name}.{frame_number}"', source)
         self.assertEqual(rs.frame_name("s02-front-first", 0), "s02-front-first.0000.png")
         keys = set(re.findall(r'data\["(\w+)"\]', source)) | set(re.findall(r"data\['(\w+)'\]", source))
-        self.assertTrue({"label_prefix", "outliner_folder", "sun_label", "scale_cube", "storyboard_px"} <= keys)
+        self.assertTrue({"label_prefix", "outliner_folder", "sun_label", "scale_cube", "frame_rate"} <= keys)
+        self.assertNotIn("PRESETS", source)  # the routes come from cinematic_shots.RENDER_ROUTES, tested here
+        self.assertIn("choices=sorted(film.RENDER_ROUTES)", source)
         for key in keys:  # every key the Unreal script reads is required by the offline check
             self.assertIn(key, cs.TOP_KEYS)
+
+
+class RenderRouteTests(unittest.TestCase):
+    """S19 step 3 (D065): what render_s18.py --render draft|final|stills makes, without Unreal."""
+    FPS = DATA["frame_rate"]
+
+    def test_every_route_has_its_preset_and_size(self):
+        self.assertEqual(sorted(cs.RENDER_ROUTES), ["draft", "final", "stills", "storyboard"])
+        for name, route in cs.RENDER_ROUTES.items():
+            self.assertIn(route["preset"], DATA["presets"], name)
+            self.assertEqual(len(cs.render_size(DATA, name)), 2)
+        self.assertEqual(cs.render_size(DATA, "storyboard"), [960, 540])
+        for name in ("draft", "final", "stills"):
+            self.assertEqual(cs.render_size(DATA, name), [1920, 1080])
+
+    def test_draft_is_one_tsr_pass_with_the_finals_light(self):
+        draft, final = DATA["presets"]["draft"]["move"], DATA["presets"]["final"]["move"]
+        self.assertEqual((draft["spatial_samples"], draft["temporal_samples"], draft["anti_aliasing"]), (1, 1, "tsr"))
+        for key in ("cinematic_quality", "fully_load_textures", "lod_zero"):
+            self.assertEqual(draft[key], final[key], key)
+        self.assertEqual(final["temporal_samples"], 16)  # S11's approved final
+
+    def test_storyboard_route_is_the_storyboard(self):
+        shots = DATA["shots"]
+        jobs = cs.render_jobs(DATA, "storyboard", shots)
+        want = [(name, [frame, frame + 1]) for shot in shots for name, frame in cs.storyboard_jobs(shot, self.FPS)]
+        self.assertEqual([(job["name"], job["range"]) for job in jobs], want)
+        self.assertTrue(all(job["settings"] == DATA["presets"]["storyboard"]["move"] for job in jobs))
+
+    def test_whole_shot_routes(self):
+        for route in ("draft", "final"):
+            jobs = cs.render_jobs(DATA, route, DATA["shots"])
+            self.assertEqual([job["name"] for job in jobs], [shot["id"] for shot in DATA["shots"]])
+            self.assertTrue(all(job["range"] is None and job["kind"] == "move" for job in jobs))
+            self.assertTrue(all(job["settings"] == DATA["presets"][route]["move"] for job in jobs))
+            frames = sum(cs.job_frames(job, shot, self.FPS) for job, shot in zip(jobs, DATA["shots"]))
+            self.assertEqual(frames, 2580)  # 86 s of shots at 30 fps
+        # raw RGBA: a PNG of 8-bit RGBA (deflate, one filter byte a row) cannot be much larger, so the disk check is a
+        # true upper bound; real frames are about a quarter of it (S11: about 2 MB a frame)
+        self.assertEqual(cs.render_bytes_bound(DATA, "final", DATA["shots"]), 2580 * 1920 * 1080 * 4)
+
+    def test_stills_are_the_listed_shots_middle_frames(self):
+        shots = cs.route_shots(DATA, "stills")
+        self.assertEqual([s["id"] for s in shots], DATA["stills"]["exterior"] + DATA["stills"]["rooms"])
+        jobs = cs.render_jobs(DATA, "stills", shots)
+        self.assertEqual(len(jobs), 11)
+        for job, shot in zip(jobs, shots):
+            first, last = rs.key_frames(shot, self.FPS)
+            self.assertEqual(job["name"], f"{shot['id']}-still")
+            self.assertEqual(job["range"], [(first + last) // 2, (first + last) // 2 + 1])
+            self.assertEqual(job["kind"], "still")
+            self.assertEqual(job["settings"], DATA["presets"]["final"]["still"])  # 64 passes in place
+        living = next(job for job in jobs if job["shot"] == "s04-living")
+        self.assertEqual(living["range"], [104, 105])  # 7 s: frames 0-209, the middle 104
+
+    def test_route_shots_narrow_and_refuse(self):
+        self.assertEqual([s["id"] for s in cs.route_shots(DATA, "final", ["s14-aerial-out", "s02-front"])],
+                         ["s02-front", "s14-aerial-out"])  # the film's order, not the order asked
+        with self.assertRaises(ValueError):
+            cs.route_shots(DATA, "draft", ["s99-nowhere"])
+        with self.assertRaises(ValueError):
+            cs.route_shots(DATA, "stills", ["s07-detail"])  # not on the stills list
+
+    def test_whole_shot_frames_are_checked(self):
+        shot = next(s for s in DATA["shots"] if s["id"] == "s07-detail")  # 5 s, 150 frames
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for frame in range(150):
+                write_png(folder / rs.frame_name(shot["id"], frame), 1920, 1080)
+            self.assertTrue(cs.check_render_frames(folder, DATA, "draft", shot)["ok"])
+            (folder / rs.frame_name(shot["id"], 77)).unlink()
+            result = cs.check_render_frames(folder, DATA, "final", shot)
+            self.assertFalse(result["ok"])
+            self.assertEqual(result["missing"], [rs.frame_name(shot["id"], 77)])
+            write_png(folder / rs.frame_name(shot["id"], 77), 960, 540)  # storyboard size in a full-size render
+            self.assertIn("960x540", " ".join(cs.check_render_frames(folder, DATA, "draft", shot)["wrong"]))
+
+    def test_still_frames_are_checked(self):
+        shot = next(s for s in DATA["shots"] if s["id"] == "s04-living")
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self.assertFalse(cs.check_render_frames(folder, DATA, "stills", shot)["ok"])
+            write_png(folder / "s04-living-still.0104.png", 1920, 1080)
+            self.assertTrue(cs.check_render_frames(folder, DATA, "stills", shot)["ok"])
+            write_png(folder / "s04-living-still.0105.png", 1920, 1080)  # one frame a job, not two
+            self.assertFalse(cs.check_render_frames(folder, DATA, "stills", shot)["ok"])
 
 
 class ShotTests(unittest.TestCase):

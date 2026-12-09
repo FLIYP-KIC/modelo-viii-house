@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 — S19 step 3: the render modes and the film assembly
+
+- The film can now be rendered at full size in Unreal: a quick draft for checking, the final, and the 11 stills.
+- Two new tools join the rendered frames into the finished film on the Mac: the fade from black, the opening title, the end card and the music, in one MP4 that is checked by decoding all of it.
+- Tested on made-up frames and code-reviewed; a practice film from the storyboard pictures and the real music passed every check. Unreal was not needed.
+
 ## 2026-12-09 — S19 step 2: the bath handles and the bedside lamps
 
 - The owner approved the S19 step list (D065).

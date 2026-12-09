@@ -150,10 +150,13 @@
    "key_light": "the low sun behind the camera (bearing 252 degrees, 12 degrees up), full on the house's west and rear sides; long shadows across the lots"}
  ],
  "cards": [
-  {"id": "title", "over_shot": "s01-aerial", "from_s": 1.5, "seconds": 4.0,
+  {"id": "title", "over_shot": "s01-aerial", "from_s": 1.5, "seconds": 4.0, "fade_s": 0.75,
    "lines": ["Modelo VIII", "Santa Isabel, Puerto Rico"],
+   "type": {"font": "AvenirNext-DemiBold", "size": 0.085, "line_font": "AvenirNext-Medium", "line_size": 0.04,
+            "shadow": true,
+            "why": "S19 step 3: white lettering centred over the aerial, with a soft shadow so it reads against the bright sky; sizes are fractions of the picture's height; fonts that come with macOS (no download)"},
    "why": "an opening title over the aerial; the place line is the owner's choice (D029 names the neighbourhood)"},
-  {"id": "end", "after_shot": "s14-aerial-out", "seconds": 5.0, "transition_in": "fade-in", "transition_out": "fade-out",
+  {"id": "end", "after_shot": "s14-aerial-out", "seconds": 5.0, "fade_s": 1.0, "transition_in": "fade-in", "transition_out": "fade-out",
    "lines": ["Modelo VIII",
              "Virtual staging: furniture and art are illustrative",
              "Finishes proposed, not final product selections",
@@ -161,6 +164,9 @@
              "An architectural visualization, not construction documents",
              "Paintings: Francisco Oller and José Campeche (public domain)",
              "Music: an original synthesized score"],
+   "type": {"font": "AvenirNext-DemiBold", "size": 0.06, "line_font": "AvenirNext-Regular", "line_size": 0.03,
+            "shadow": true,
+            "why": "S19 step 3: white title and light grey lines centred on black; the card fades in over the last shot's final picture (the camera has come to rest, D062) and out to black; the soft shadow keeps the lines readable over that picture during the first second (on black it does not show)"},
    "why": "D061 and plan S18: the honesty labels (D012, D017, D045, D057) and the paintings' credit (D051, D052)"}
  ],
  "presets": {
@@ -171,6 +177,13 @@
    "move": {"spatial_samples": 1, "temporal_samples": 1, "anti_aliasing": "tsr", "warm_up_renders": 32, "warm_up_ticks": 16,
             "cinematic_quality": false, "fully_load_textures": true, "lod_zero": false}
   },
+  "draft": {
+   "why": "S19 step 3 (D065): the draft cut at full size, one pass a frame with TSR; the final's light, shadows and detail (cinematic quality, LOD 0, textures fully loaded) so the draft judges framing, exposure, timing and LOOK-003's band, but not the final's edges or motion blur (TSR can ghost where 16 passes will not).",
+   "still": {"spatial_samples": 1, "temporal_samples": 1, "anti_aliasing": "tsr", "warm_up_renders": 64, "warm_up_ticks": 32,
+             "cinematic_quality": true, "fully_load_textures": true, "lod_zero": true},
+   "move": {"spatial_samples": 1, "temporal_samples": 1, "anti_aliasing": "tsr", "warm_up_renders": 64, "warm_up_ticks": 32,
+            "cinematic_quality": true, "fully_load_textures": true, "lod_zero": true}
+  },
   "final": {
    "why": "S19: S11's approved final settings (16 passes spread across the shutter for a move).",
    "still": {"spatial_samples": 64, "temporal_samples": 1, "anti_aliasing": "none", "warm_up_renders": 120, "warm_up_ticks": 32,
@@ -178,6 +191,18 @@
    "move": {"spatial_samples": 1, "temporal_samples": 16, "anti_aliasing": "none", "warm_up_renders": 64, "warm_up_ticks": 32,
             "cinematic_quality": true, "fully_load_textures": true, "lod_zero": true}
   }
+ },
+ "delivery": {
+  "container": "mp4",
+  "video": "H.264 High, BT.709, 1920 x 1080 at 30 fps",
+  "audio_codec": "AAC-LC",
+  "audio_channels": 2,
+  "audio_sample_rate_hz": 48000,
+  "audio_bitrate_bps": 192000,
+  "video_bitrate_bps": 20000000,
+  "proxy_px": [640, 360],
+  "proxy_video_bitrate_bps": 2000000,
+  "why": "D065: an MP4, H.264 1920 x 1080 at 30 fps with AAC stereo; the score is 48 kHz stereo (make_score.py); 20 Mbps, as S11's approved clip (LIGHTING.md), so leaves, shadows and the evening sky do not block up; a 640 x 360 proxy at 2 Mbps, small enough for evidence/ (STORE-001)"
  },
  "music": {
   "file": "work/s18-music/score-s18.wav",

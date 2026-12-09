@@ -3203,6 +3203,11 @@
       "sha256": "59f2ddcbb143c25d6b1cfb559bcdd1671b1e9b8df21ad0951f0fa56fe66a5109"
     },
     {
+      "path": "evidence/v3/s19-step3/s19-step3-type.jpg",
+      "bytes": 272972,
+      "sha256": "2857009b57ce9ccd6a4f6c25c1a8dbfbd4f852ae7d5d57dfeade4bbbf2eac96a"
+    },
+    {
       "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
       "bytes": 205738,
       "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"
@@ -3849,8 +3854,8 @@
     },
     {
       "path": "unreal/cinematics/s18_shots.json",
-      "bytes": 16401,
-      "sha256": "90837c9cce9c1f12615b4e243c769cb9c7638b05c8cb712b847dff9737c866b4"
+      "bytes": 18592,
+      "sha256": "9ede4117d571f99a10aeecc868a5163eed3d979dc6111e02b7fda97b4fe95bdd"
     },
     {
       "path": "unreal/lighting/lighting.json",

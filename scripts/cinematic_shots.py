@@ -16,6 +16,10 @@ Every camera place of every frame is checked against its zone (unreal/cinematics
   storyboard frames show them.
 
 Speeds and turns are sampled four times a frame. The film's running time counts each dissolve's one-second overlap.
+
+It also holds what scripts/unreal/render_s18.py renders (S19 step 3, D065): the four render routes (RENDER_ROUTES), each
+route's Movie Render Queue jobs (render_jobs) and the check of the frames they write (check_render_frames), so the job
+lists and file names are tested here, without Unreal.
 """
 
 import argparse
@@ -43,8 +47,26 @@ MIN_TRUCK_M, MIN_PAN_DEG = 0.2, 3.0  # below these a shot has no sideways screen
 MIN_PATH_M, MIN_TURN_DEG = 0.15, 8.0  # every shot visibly moves
 TOP_KEYS = ("map", "sublevel", "content", "label_prefix", "lighting_file", "frame_rate", "resolution_px", "storyboard_px",
             "filmback_mm", "output_folder", "zones", "shots", "cards", "presets", "stills", "dissolve_s",
-            "lateral_direction", "bedside_lamps_lit", "outliner_folder", "sun_label", "scale_cube")
+            "lateral_direction", "bedside_lamps_lit", "outliner_folder", "sun_label", "scale_cube", "delivery",
+            "music")
 ZONE_KEYS = {"min_clearance_m", "min_height_m", "max_height_m", "max_speed_m_s", "max_turn_deg_s"}
+# What --render <route> makes (S19 step 3, D065). "jobs": "storyboard" is each shot's first and last frame (and an
+# eased shot's middle) as one-frame jobs; "shots" is one job per shot over its whole playback range; "stills" is one
+# one-frame job at the middle frame of each shot listed under "stills". "size" names the data's picture size.
+RENDER_ROUTES = {
+    "storyboard": {"preset": "storyboard", "kind": None, "size": "storyboard_px", "jobs": "storyboard",
+                   "what": "the first and last frame of each shot (the middle too if eased) at the storyboard size"},
+    "draft": {"preset": "draft", "kind": None, "size": "resolution_px", "jobs": "shots",
+              "what": "every frame of each shot at full size, one TSR pass a frame (the draft cut)"},
+    "final": {"preset": "final", "kind": None, "size": "resolution_px", "jobs": "shots",
+              "what": "every frame of each shot at full size with the final settings"},
+    "stills": {"preset": "final", "kind": "still", "size": "resolution_px", "jobs": "stills",
+               "what": "each listed still: its shot's middle frame at full size with the final still settings"},
+}
+BYTES_PER_PIXEL_BOUND = 4  # an 8-bit RGBA PNG is at most about its raw size; S11's 1080p frames were about 2 MB
+DISK_MARGIN_BYTES = 5 * 1024 ** 3
+TYPE_KEYS = {"font", "size", "line_font", "line_size", "shadow"}
+FONT_NAME = re.compile(r"^[A-Za-z0-9-]+$")
 
 
 def load(path=DATA) -> dict:
@@ -94,7 +116,7 @@ def validate(data: dict, looks: dict) -> list:
     problems += shot_problems
     if direction_ok and not shot_problems:  # the flow reads the poses, so they must be sound first
         problems += check_flow(data)
-    for name in ("storyboard", "final"):
+    for name in sorted({route["preset"] for route in RENDER_ROUTES.values()}):
         for kind in rs.KINDS:
             preset = data["presets"].get(name, {}).get(kind, {})
             problems += [f"preset {name} {kind}: {p}" for p in rs.validate_preset(preset)]
@@ -111,9 +133,66 @@ def validate(data: dict, looks: dict) -> list:
             problems.append(f"card {card.get('id')}: must end at least 1 s before its shot does")
     if sum("after_shot" in card for card in data["cards"]) > 1:
         problems.append("only one card can follow the film")
+    problems += validate_cards(data)
+    problems += validate_delivery(data)
+    for group in ("exterior", "rooms"):  # what still_shots and the stills route read
+        if not isinstance(data["stills"].get(group), list):
+            problems.append(f"stills needs a list of shot ids under {group!r}")
     for group, listed in data["stills"].items():
         if isinstance(listed, list) and set(listed) - ids:
             problems.append(f"stills {group}: unknown shots {sorted(set(listed) - ids)}")
+    return problems
+
+
+def validate_cards(data: dict) -> list:
+    """Each card's fades and lettering (S19 step 3): a fade of 0.1 s or more that fits twice in the card, lines of
+    text, and a type style whose fonts are PostScript names and whose sizes are fractions of the picture's height."""
+    problems = []
+    for card in data["cards"]:
+        name = f"card {card.get('id')}"
+        fade, seconds = card.get("fade_s"), card.get("seconds")
+        if not isinstance(fade, (int, float)) or isinstance(fade, bool) or fade < 0.1 or \
+                not isinstance(seconds, (int, float)) or 2 * fade > seconds:
+            problems.append(f"{name}: fade_s must be 0.1 s or more and fit twice in its seconds")
+        lines = card.get("lines")
+        if not isinstance(lines, list) or not lines or not all(isinstance(line, str) and line.strip() for line in lines):
+            problems.append(f"{name}: lines must be a list of text")
+        style = card.get("type")
+        if not isinstance(style, dict) or TYPE_KEYS - set(style):
+            problems.append(f"{name}: type needs {sorted(TYPE_KEYS)}")
+            continue
+        for key in ("font", "line_font"):
+            if not isinstance(style[key], str) or not FONT_NAME.match(style[key]):
+                problems.append(f"{name}: type {key} must be a font's PostScript name")
+        for key in ("size", "line_size"):
+            if not isinstance(style[key], (int, float)) or isinstance(style[key], bool) or not 0.01 <= style[key] <= 0.2:
+                problems.append(f"{name}: type {key} must be 0.01-0.2 of the picture's height")
+        if not isinstance(style["shadow"], bool):
+            problems.append(f"{name}: type shadow must be true or false")
+    return problems
+
+
+def validate_delivery(data: dict) -> list:
+    """The film's file (D065): an MP4 at the data's frame rate and size with AAC stereo, and a proxy of the same
+    shape; the music in ignored work/."""
+    problems = []
+    delivery, music = data["delivery"], data["music"]
+    if delivery.get("container") != "mp4" or delivery.get("audio_codec") != "AAC-LC":
+        problems.append("delivery must be an mp4 with AAC-LC audio")
+    if delivery.get("audio_channels") != 2 or delivery.get("audio_sample_rate_hz") not in (44100, 48000):
+        problems.append("delivery audio must be stereo at 44.1 or 48 kHz")
+    if not isinstance(delivery.get("audio_bitrate_bps"), int) or not 96000 <= delivery["audio_bitrate_bps"] <= 320000:
+        problems.append("delivery audio_bitrate_bps must be 96000-320000")
+    for key, low, high in (("video_bitrate_bps", 5_000_000, 60_000_000), ("proxy_video_bitrate_bps", 500_000, 8_000_000)):
+        if not isinstance(delivery.get(key), int) or not low <= delivery[key] <= high:
+            problems.append(f"delivery {key} must be {low}-{high}")
+    proxy = delivery.get("proxy_px")
+    width, height = data["resolution_px"]
+    if not (isinstance(proxy, list) and len(proxy) == 2 and all(isinstance(v, int) and v > 0 and v % 2 == 0 for v in proxy)
+            and proxy[0] < width and abs(proxy[0] / proxy[1] - width / height) < 1e-3):
+        problems.append("delivery proxy_px must be smaller even numbers in the film's shape")
+    if not str(music.get("file", "")).startswith("work/") or not str(music["file"]).endswith(".wav"):
+        problems.append("music file must be a .wav under work/ (ignored by Git)")
     return problems
 
 
@@ -273,14 +352,79 @@ def storyboard_jobs(shot: dict, fps: int) -> list:
 
 
 def check_storyboard_frames(folder: Path, shot: dict, fps: int, size) -> dict:
-    """The shot's storyboard frames in its folder: one "<job>.<4 digits>.png" per job (Movie Render Queue's frame
-    number under a custom playback range is not relied on: it is recorded), PNG, the storyboard size, 8-bit; nothing
-    else."""
+    """The shot's storyboard frames in its folder: one "<job>.<4 digits>.png" per job, PNG, the storyboard size,
+    8-bit; nothing else (check_job_frames)."""
+    return check_job_frames(folder, [job for job, _ in storyboard_jobs(shot, fps)], size)
+
+
+# ---------------------------------------------------------------- renders (S19 step 3)
+
+def render_size(data: dict, route: str) -> list:
+    return list(data[RENDER_ROUTES[route]["size"]])
+
+
+def still_shots(data: dict) -> list:
+    """The shots the stills are taken from, in the order listed (exterior, then rooms), each once."""
+    by_id = {shot["id"]: shot for shot in data["shots"]}
+    ids = [shot_id for group in ("exterior", "rooms") for shot_id in data["stills"][group]]
+    return [by_id[shot_id] for shot_id in dict.fromkeys(ids)]
+
+
+def route_shots(data: dict, route: str, ids=None) -> list:
+    """The shots a route renders, in order, narrowed to `ids` when given; an id the route does not render is an
+    error (a still that is not on the stills list, or a shot that does not exist)."""
+    shots = still_shots(data) if RENDER_ROUTES[route]["jobs"] == "stills" else list(data["shots"])
+    if ids:
+        unknown = sorted(set(ids) - {shot["id"] for shot in shots})
+        if unknown:
+            raise ValueError(f"--render {route} does not render {unknown}; it renders {[s['id'] for s in shots]}")
+        shots = [shot for shot in shots if shot["id"] in ids]
+    return shots
+
+
+def render_jobs(data: dict, route: str, shots: list) -> list:
+    """The Movie Render Queue jobs of a route for these shots, in order. Each is a dict: "name" (the job name, which
+    starts each file name), "shot" (its id), "range" ([first frame, frame after the last] for a custom playback range,
+    or None for the sequence's own playback range [0, frames)), "kind" and "settings" (the preset's settings for it).
+    Files are "<name>.<4 digits>.png" in a folder per shot."""
+    spec = RENDER_ROUTES[route]
+    fps = data["frame_rate"]
+    jobs = []
+    for shot in shots:
+        kind = spec["kind"] or shot["kind"]
+        settings = rs.preset_for(data, spec["preset"], kind)
+        if spec["jobs"] == "storyboard":
+            pairs = [(name, [frame, frame + 1]) for name, frame in storyboard_jobs(shot, fps)]
+        elif spec["jobs"] == "shots":
+            pairs = [(shot["id"], None)]
+        else:
+            first, last = rs.key_frames(shot, fps)
+            middle = (first + last) // 2
+            pairs = [(f"{shot['id']}-still", [middle, middle + 1])]
+        jobs += [{"name": name, "shot": shot["id"], "range": frames, "kind": kind, "settings": settings}
+                 for name, frames in pairs]
+    return jobs
+
+
+def job_frames(job: dict, shot: dict, fps: int) -> int:
+    return rs.frame_count(shot, fps) if job["range"] is None else job["range"][1] - job["range"][0]
+
+
+def render_bytes_bound(data: dict, route: str, shots: list) -> int:
+    """An upper bound of the disk a route's frames take (raw RGBA size), to refuse a render that cannot fit."""
+    width, height = render_size(data, route)
+    by_id = {shot["id"]: shot for shot in shots}
+    frames = sum(job_frames(job, by_id[job["shot"]], data["frame_rate"]) for job in render_jobs(data, route, shots))
+    return frames * width * height * BYTES_PER_PIXEL_BOUND
+
+
+def check_job_frames(folder: Path, jobs: list, size) -> dict:
+    """One-frame jobs' frames in a folder: one "<job>.<4 digits>.png" per job (Movie Render Queue's frame number under
+    a custom playback range is recorded, not relied on), PNG, the given size, 8-bit; nothing else."""
     folder = Path(folder)
-    jobs = storyboard_jobs(shot, fps)
     found = sorted(p.name for p in folder.glob("*.png")) if folder.is_dir() else []
     pattern = re.compile(r"^(.+)\.(\d{%d})\.png$" % rs.FRAME_DIGITS)
-    per_job = {job: [] for job, _ in jobs}
+    per_job = {job: [] for job in jobs}
     extra, wrong = [], []
     for name in found:
         match = pattern.match(name)
@@ -303,6 +447,15 @@ def check_storyboard_frames(folder: Path, shot: dict, fps: int, size) -> dict:
     return {"expected": len(jobs), "found": len(found), "files": {job: names[:1] for job, names in per_job.items()},
             "missing": missing, "extra": sorted(extra), "wrong": wrong,
             "ok": not missing and not extra and not wrong}
+
+
+def check_render_frames(folder: Path, data: dict, route: str, shot: dict) -> dict:
+    """The frames a route wrote for one shot, in that shot's folder: a whole shot's every frame, numbered from 0 with
+    no gaps (render_shots.check_frames), or one file per one-frame job."""
+    size, fps = render_size(data, route), data["frame_rate"]
+    if RENDER_ROUTES[route]["jobs"] == "shots":
+        return rs.check_frames(folder, shot, fps, size)
+    return check_job_frames(folder, [job["name"] for job in render_jobs(data, route, [shot])], size)
 
 
 def pose_at(shot: dict, frame: float, fps: int) -> tuple:
