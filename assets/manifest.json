@@ -3188,6 +3188,21 @@
       "sha256": "98a2093cd950aa86f0da1279338249625af86d6bc7776477898dbd5c4da72f68"
     },
     {
+      "path": "evidence/v3/s19-step2/s19-step2-handles.jpg",
+      "bytes": 156506,
+      "sha256": "a74fddb222f130e05f9379d247d94365a43355cecaf5e2365cd4e9465cd50591"
+    },
+    {
+      "path": "evidence/v3/s19-step2/s19-step2-lamps.jpg",
+      "bytes": 191519,
+      "sha256": "9afa68fc359914f9d28acb8cb3bdc878acf8beb14aa053e76a6f07b364aa3f9d"
+    },
+    {
+      "path": "evidence/v3/s19-step2/s19-step2-rooms.jpg",
+      "bytes": 494275,
+      "sha256": "59f2ddcbb143c25d6b1cfb559bcdd1671b1e9b8df21ad0951f0fa56fe66a5109"
+    },
+    {
       "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
       "bytes": 205738,
       "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"
