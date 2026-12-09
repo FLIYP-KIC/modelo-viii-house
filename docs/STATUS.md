@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-08. **S18 is done: the owner approved the storyboard of 14 golden-hour shots (D064); the Unreal project is backed up and the claim released.** Before the final film (S19): the bedside lamps (LOOK-007) and the bath handles (LOOK-006).
+Updated: 2026-12-09. **S18 is merged into main (PR #28, the owner's "Yes, merge it").** Next: the bedside lamps (LOOK-007), the bath handles (LOOK-006) or the final film (S19), the owner's pick.
+
+Earlier, 2026-12-08. **S18 is done: the owner approved the storyboard of 14 golden-hour shots (D064); the Unreal project is backed up and the claim released.** Before the final film (S19): the bedside lamps (LOOK-007) and the bath handles (LOOK-006).
 
 Earlier, 2026-12-08. **Four storyboard shots reframed at the owner's request (D063): the porch walk, living room, stair and rear yard; they are rendered again next** ([session](sessions/2026-12-07-claude-s18-step3.md)).
 

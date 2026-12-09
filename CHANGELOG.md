@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 — S18 merged
+
+- PR #28 (S18: the shot list, the film plan and the approved storyboard) is merged into main at the owner's request.
+
 ## 2026-12-08 — S18 done: the storyboard approved
 
 - The owner approved the storyboard (D064). The Unreal project is backed up as a milestone; the bedside lamps are LOOK-007, before the final film.
