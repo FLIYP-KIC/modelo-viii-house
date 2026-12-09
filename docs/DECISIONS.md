@@ -693,3 +693,11 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - **Choices:** the title's place line "Santa Isabel, Puerto Rico"; the music as made by `scripts/make_score.py` (91.0 s); **no master sequence** (a change to the plan's task 1): one render job per shot, joined outside Unreal, so a failed or changed shot is redone alone; delivery as an MP4, H.264 1920 × 1080 at 30 fps with AAC stereo.
   - **Order change from the plan:** the owner sees a draft cut before the final render, so a change of timing, title or music costs a quick draft, not a second render of several hours.
 - **Why:** the plan's S19; the survey's findings (the encoder has no audio or titles; Movie Render Queue on this Mac writes frames, not video).
+
+## D066 — S19 step 2's fixes approved: satin vanity handles and lit bedside lamps (owner: "Approve", 2026-12-09)
+
+- **Trigger:** S19 step 2's before-and-after pictures at golden hour ([rooms](../evidence/v3/s19-step2/s19-step2-rooms.jpg), [lamps](../evidence/v3/s19-step2/s19-step2-lamps.jpg), [handles](../evidence/v3/s19-step2/s19-step2-handles.jpg); [session](sessions/2026-12-09-claude-s19-step2.md)); asked "Do you approve the handles and lamps as shown?" (the choices: approve, or softer shades). The owner answered: "Approve".
+- **What it means:** LOOK-006 and LOOK-007 are done. The three bath vanities' handles keep `MI_Metal_CabinetHardware_Appliance` (roughness 0.5); the nine lamps keep their warm point lights (800 lm table lamps, 450 lm desk lamp, 2700 K) and the eight table lamps' shades glow at 1,500 cd/m² in every lights-on look, flat as they read up close. The film's golden-hour look is as saved in Unreal on 2026-12-09.
+- **Why:** the green fringe is gone from all six handles; the shades read clearly as lamps that are on in the film's wide views, and nothing else in the rooms changed.
+- **Keep in mind:** `lighting_place.py` sets the shades on the staging actors, so it must run again after any `staging_place.py` run; at twilight (EV 5) the same shades would glare (`lighting.json` `shade_why`).
+

@@ -32,7 +32,7 @@ The S11 route (scripts/unreal/render_s11.py), with the film's differences:
 4. --remove deletes the film's cameras and sequences and saves; the sub-level stays.
 
 It never touches the house's imported actors, the staging, the lighting or S11's cameras. Afterwards verify_house.py
-needs --allow "Staging" "Lighting" "Render" "Film".
+needs --allow "Staging" "Lighting" "Render" "Site" "Plants" "Film".
 """
 
 import argparse
