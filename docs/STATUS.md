@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-09. **S19 step 5, the final render, has started: the first shot, the living room, passed** (210/210 frames in 17 minutes, 4.8 s a frame; the draft's speckled window edges are smooth) ([session](sessions/2026-12-09-claude-s19-step5.md)). Next: the other 13 shots in one run, about 2½ to 3 hours, then the 11 stills. New: LOOK-008, faint light spots at the window frames' joins, logged for the owner.
+Updated: 2026-12-09. **S19 step 5: all 14 shots' final frames are rendered and checked.** The other 13 shots passed in one run (2,370/2,370 frames in 2 h 37 min); with the living room, 2,580 frames in 2 h 54 min, all in one folder. Brightness matches the draft (within 2 of 255), no flicker, no specks ([sheet](../evidence/v3/s19-step5/s19-step5-final-sheet.jpg), [session](sessions/2026-12-09-claude-s19-step5.md)). Next: the 11 stills (about 10 minutes), then step 6, the final film.
+
+Earlier, 2026-12-09. **S19 step 5, the final render, has started: the first shot, the living room, passed** (210/210 frames in 17 minutes, 4.8 s a frame; the draft's speckled window edges are smooth) ([session](sessions/2026-12-09-claude-s19-step5.md)). Next: the other 13 shots in one run, about 2½ to 3 hours, then the 11 stills. New: LOOK-008, faint light spots at the window frames' joins, logged for the owner.
 
 Earlier, 2026-12-09. **S19 step 4 is done: the owner approved the draft cut ("Approve the draft", D067).**
 

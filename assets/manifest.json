@@ -3233,6 +3233,16 @@
       "sha256": "18a1dcbe26a65e637cf4f02841e31a38bb73f31638f5425bbade0cbb5deb3d2b"
     },
     {
+      "path": "evidence/v3/s19-step5/render-s18-render-final-20261210T033839Z.json",
+      "bytes": 117371,
+      "sha256": "bfe12ad29a96531542f16e1e5e5268e7deb7fdeaa88a7a01302aa92a2e948256"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-final-sheet.jpg",
+      "bytes": 339277,
+      "sha256": "f98141e88e0db0bf14406825000646bfeb1fd7b241c23bc4717a2f25078823c6"
+    },
+    {
       "path": "evidence/v3/s19-step5/s19-step5-living-edges.jpg",
       "bytes": 63590,
       "sha256": "5918bf07c0391c084895a643002440f442b2fa9aa526e0e86a25893212fb620d"

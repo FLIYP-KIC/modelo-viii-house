@@ -253,7 +253,7 @@ python3 scripts/test_cinematic_s18.py -v
 | Golden hour inside | the look was approved on stills; how each room reads in the low sun is first seen in the storyboard frames | step 3 |
 | LOOK-006 | a yellow-green fringe on the bath vanities' bar handles; shot 11 keeps them small in frame | fixed before S19 (D061) |
 | LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures | not in Movie Render Queue frames: none in the storyboard (S18 step 3) or in the 2,580 full-size draft frames (S19 step 4) |
-| PERF-001 | lights-on shots render slower; an offline render just waits longer | measured in S19 step 4: the draft took 17 minutes, about 0.29 s a picture pass; in step 5 the living room's final took 4.8 s a frame, so all 14 shots about 3 hours |
+| PERF-001 | lights-on shots render slower; an offline render just waits longer | measured in S19 step 4: the draft took 17 minutes, about 0.29 s a picture pass; in step 5 the final of all 14 shots took 2 h 54 min (the living room 17 minutes, the other 13 in one run 2 h 37 min), 4.05 s a frame on average |
 | The title's place line | "Santa Isabel, Puerto Rico" or the neighbourhood's name | the owner, before S19 |
 
 ## How to change a shot
