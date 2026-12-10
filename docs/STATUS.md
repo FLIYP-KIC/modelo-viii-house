@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-10. **S19 is done: the owner approved the final film ("Approve the film", D068); TOUR-002 is done.** The Unreal project is backed up as a milestone (`ModelVIII-20261210T140513Z.zip`, verified) with Unreal closed, and the claim is released ([session](sessions/2026-12-10-claude-s19-step7.md)). LOOK-008 and the living room still stay as they are. Next: the owner decides when to merge PR #29; then S20, final QA, delivery and handover.
+Updated: 2026-12-10. **S19 is merged into main (PR #29, the owner's "Yes, merge it").** Next: S20, final QA, delivery and handover, on a new branch from main; open for the owner: LOOK-008, LOOK-003, PERF-001, RFI-020.
+
+Earlier, 2026-12-10. **S19 is done: the owner approved the final film ("Approve the film", D068); TOUR-002 is done.** The Unreal project is backed up as a milestone (`ModelVIII-20261210T140513Z.zip`, verified) with Unreal closed, and the claim is released ([session](sessions/2026-12-10-claude-s19-step7.md)). LOOK-008 and the living room still stay as they are. Next: the owner decides when to merge PR #29; then S20, final QA, delivery and handover.
 
 Earlier, 2026-12-10. **S19 step 6 is done: the final film is joined and checked, and waits for the owner's approval.** 91 s, 1920 × 1080 at 30 fps with the title, end card and score; every one of its 2,730 frames and its whole sound track decoded back, and its colours match the rendered frames (within 0.34 of 255) ([contact sheet](../evidence/v3/s19-step6/s19-step6-final-sheet.jpg), [validation](../evidence/v3/video-validation.json), [session](sessions/2026-12-10-claude-s19-step6.md)). The film and the 11 stills are in iCloud Drive (hashes match); a phone-size copy is in Git. Next: the owner watches the film and approves it or asks for changes (step 7).
 

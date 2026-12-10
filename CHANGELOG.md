@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — S19 merged
+
+- PR #29 (S19: the final film, its stills and the fixes before filming) is merged into main at the owner's request.
+
 ## 2026-12-10 — S19 step 7: the film approved
 
 - The owner approved the final film ("Approve the film"). The final marketing film (TOUR-002) is done; the Unreal project's milestone backup follows with Unreal closed.
