@@ -198,19 +198,20 @@
   {
    "name": "restore test: the backup restored into a clean copy at a separate folder",
    "status": "passed",
-   "result": "file level: 1,909 files restored (924 MB of Content/) into a clean copy of main at a separate folder; --status in the copy: unchanged since ModelVIII-20261210T140513Z.zip (its tree hash matches the record); Git sees no change. Opening it in Unreal is the next row",
+   "result": "file level: 1,909 files restored (924 MB of Content/) into a clean copy of main at a separate folder; --status in the copy: unchanged since ModelVIII-20261210T140513Z.zip (its tree hash matches the record); Git sees no change. Opening it in Unreal is the next row. Opened in Unreal 5.8.4 from that folder: editor start 20 s (shaders already in this Mac's shared cache), L_House loaded in under a minute; after the test, --status in the copy still reports it unchanged since the backup (nothing saved)",
    "command": "git worktree add --detach ~/Documents/ModelVIII-restore-test df6dbb5; then, inside it, python3 scripts/archive_unreal.py --restore <iCloud>/ModelVIII-20261210T140513Z.zip and --status"
   },
   {
    "name": "full-house Unreal check in the restored copy",
    "command": "verify_house.py --allow \"Staging\" \"Lighting\" \"Render\" \"Site\" \"Plants\" \"Film\"",
-   "status": "not run",
-   "result": "S20 step 3, run by the owner in the restored copy (~/Documents/ModelVIII-restore-test), not in the owner's own project"
+   "status": "passed",
+   "result": "19 of 19 in the restored copy, run by the owner on 2026-12-10 (2026-12-10T17:14:11+00:00): 723 of 723 recorded meshes matched once in 14 groups, largest drift 0.0001 cm against Blender (Y negated); slabs, the 1 m cube, the three toilets' facing and the window modules as expected; 1050 mesh actors, 1123 level actors",
+   "report": "evidence/release-2026-12/restored-house-verify.json"
   },
   {
    "name": "walkthrough in Play in the restored copy",
-   "status": "not run",
-   "result": "S20 step 3, by the owner"
+   "status": "passed",
+   "result": "the owner pressed Play in L_House in the restored copy and walked (reported \"Done\"); the copy's editor log shows the play world made from L_House with game class GM_Walkthrough_C, Play from 17:14:14 to 17:14:30 UTC, and 0 lines with 'Error:' in the whole log"
   }
  ],
  "stills": [
@@ -279,5 +280,6 @@
   }
  ],
  "storage": "the film, stills and walk recording in iCloud Drive 'Modelo VIII Unreal archives' (STORE-001, D013); none in Git but the proxies",
- "scope": "a record of these checks only; not a construction certification (construction_verified false in project.json)"
+ "scope": "a record of these checks only; not a construction certification (construction_verified false in project.json)",
+ "restore_test_conclusion": "passed: the milestone backup plus a Git checkout of main rebuilds a working project at another path; the house check passes 19/19 there and the walkthrough plays (plan S20 task 3)"
 }

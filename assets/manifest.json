@@ -359,8 +359,13 @@
     },
     {
       "path": "evidence/release-2026-12/release-checks.json",
-      "bytes": 9874,
-      "sha256": "218a57ba1a5654a44498e1b4d503d0adfe35c0c5a658f1002b0366939aa98104"
+      "bytes": 10822,
+      "sha256": "bb468e7122e25cfd1d17e5864bb0dc00f9932ce3d677370d004ee5bbc2aa1d87"
+    },
+    {
+      "path": "evidence/release-2026-12/restored-house-verify.json",
+      "bytes": 9541,
+      "sha256": "efd24b6cc2e61b822ec90c6be18b04d4babf70d9b2f19f3329e87509e2413a9e"
     },
     {
       "path": "evidence/release-2026-12/room-audit-v3.1.json",

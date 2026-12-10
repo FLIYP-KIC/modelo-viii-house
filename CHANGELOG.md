@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — S20 step 3: the restore test passed
+
+- The Unreal backup, restored into a separate copy, opened and worked: the house check passed 19 of 19 and the walkthrough played. Every release check now passes. The test copy is in the Trash.
+
 ## 2026-12-10 — S20 step 2: the release checks
 
 - The owner approved the S20 step list. Every offline check passed and is recorded for the release: the repository check, the test suites, the Blender audits, the film, the stills and the walk recording, and the Unreal backup. The backup is restored into a separate test copy, ready for the owner to open in Unreal.
