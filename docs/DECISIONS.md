@@ -724,3 +724,35 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Why:** both files passed the full decode (every frame and the sound), the colours match the rendered frames, every
   shot was reviewed, and the owner, watching it, approved it.
 
+
+## D069 — the S20 step list: offline checks, a restore test on a separate copy, the records, a delivery folder (owner: "Approve the list", 2026-12-10)
+
+- **Trigger:** S20 step 1, the read-only survey ([session](sessions/2026-12-10-claude-s20-survey.md)); asked "Approve
+  the S20 step list with its defaults?" The owner answered: "Approve the list".
+- **What it means:**
+  - **Step 2, the offline checks:** `check_project.py`, the 17 offline tests, the Blender master and room audits on
+    v3.1 run in the background (no Blender window, nothing saved), the film, the 11 stills and the walk recording
+    re-hashed (the stills' hashes written into Git), the milestone backup verified; results in
+    `evidence/release-2026-12/release-checks.json`.
+  - **Step 3, the restore test:** the milestone backup `ModelVIII-20261210T140513Z.zip` restored into a clean copy of
+    `main` in a separate folder; the owner opens that copy in Unreal, runs `verify_house.py` with the full allow list
+    and walks a few steps in Play; the copy then goes to the Trash. The owner's own project is not opened or changed,
+    so no new backup is needed.
+  - **Step 4, the records:** the accuracy statement at the top of STATUS.md (verified against source, provisional, open
+    RFIs, staging); README.md's "What is established"; project.json's `stage` and pointers to the S19 film; the plan
+    tracker's stale rows; `video-validation.json`'s status; the 18 site and plant looks labelled `approved` where
+    D046–D049 record the approval (data only); "how to open the house and walk it" in UNREAL_PROJECT.md; a "next
+    improvements" list in BACKLOG.md.
+  - **Step 5, the delivery folder:** iCloud `Modelo VIII Unreal archives/delivery/2026-12-release/` with copies of
+    the film, the 11 stills and the walk recording, a one-page summary (in Git as `docs/DELIVERY.md`, and as a PDF made
+    with the Mac's own tools) and a checksum list; the originals stay where they are; the draft film copy is left out.
+  - **Step 6, the acceptance:** the plan's gate, recorded as the next decision (D070; the survey called it D069 before
+    this list was approved); a Git tag `release-2026-12` on `main` after the merge if the owner wants one.
+  - **Defaults kept:** no packaged walkthrough app (D010); Unreal keeps opening on its starter level, the summary
+    says how to open the house; the open items (LOOK-008, LOOK-003, PERF-001, the 19 open RFIs and the rest) stay
+    open and are listed, not fixed; the rendered frames in the S19 worktree's `work/` are kept until the owner
+    accepts; the release name `release-2026-12`.
+- **Not answered:** what the unrecorded draft film copy in the S19 delivery folder
+  (`renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4`) is for; it stays untouched and out of the package.
+- **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
+  stills' hashes missing from Git and several records out of date.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — S20 step 2: the release checks
+
+- The owner approved the S20 step list. Every offline check passed and is recorded for the release: the repository check, the test suites, the Blender audits, the film, the stills and the walk recording, and the Unreal backup. The backup is restored into a separate test copy, ready for the owner to open in Unreal.
+
 ## 2026-12-10 — S20 step 1: the handover survey
 
 - S20 (final checks, delivery and handover) has started with a read-only survey: where the film, stills, walkthrough and backups are, the checks the plan asks for, every open item a handover must state, and a six-step list for the owner's approval. Nothing in the house, Unreal or iCloud changed.

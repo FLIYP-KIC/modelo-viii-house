@@ -353,6 +353,21 @@
       "sha256": "1a0f8835c9debc16c0f0c9521a4bc55caabfe9286e876534ea89b6b33dc5d135"
     },
     {
+      "path": "evidence/release-2026-12/master-audit-v3.1.json",
+      "bytes": 4778,
+      "sha256": "67b3fa29d999914ee573f6c6077988865d8fd4cea70ff0e30505e4e2ebf033ce"
+    },
+    {
+      "path": "evidence/release-2026-12/release-checks.json",
+      "bytes": 9874,
+      "sha256": "218a57ba1a5654a44498e1b4d503d0adfe35c0c5a658f1002b0366939aa98104"
+    },
+    {
+      "path": "evidence/release-2026-12/room-audit-v3.1.json",
+      "bytes": 122669,
+      "sha256": "e16ce2bd3fa5e48be658ea81b5636f1a41e0cda9b1ffedd2e3ca952b91610dd9"
+    },
+    {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
       "bytes": 5978,
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"

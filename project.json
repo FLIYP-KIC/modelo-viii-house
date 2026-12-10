@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S20, final QA, delivery and handover, in progress: step 1, the survey, written 2026-12-10; the owner approves the six-step list (offline checks, a restore test of the S19 milestone backup on a separate copy, the accuracy statement and records, the delivery folder with a one-page summary, the owner's acceptance). S00-S19 are done (S19 final film D068)"
+  "next_milestone": "S20, final QA, delivery and handover, in progress: the step list approved (D069); step 2's offline checks passed (evidence/release-2026-12/release-checks.json); step 3, the restore test: the owner opens the restored copy in Unreal and runs the house check; then the records, the delivery folder and the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
 }
