@@ -707,3 +707,20 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **What it means:** the 14 shots' framing, exposure and timing, the cut to the score, the title ("Modelo VIII", "Santa Isabel, Puerto Rico") and the end card's six lines stand as drafted; `unreal/cinematics/s18_shots.json` and the music are not changed before the final render. Step 5 renders the same 2,580 frames with the final preset (16 passes a frame): one shot first, timed (`s04-living`, the slowest interior in the draft and the one whose window edges speckled), then the other 13, then the 11 stills. The draft's speckle on dark edges against bright windows is expected to go with the final's 16 passes; step 6 checks it.
 - **Why:** the draft passed its full decode, its colours match the frames, and the band (LOOK-003) is not in the frames; the owner saw nothing to change.
 
+## D068 — S19's final film approved: TOUR-002 and S19 done (owner: "Approve the film", 2026-12-10)
+
+- **Trigger:** S19 step 6's final film, 91 s at 1920 × 1080, 30 fps, with the title, end card and score
+  (`Modelo-VIII-film-s19.mp4` in iCloud Drive, SHA-256 `0f740b2b…c779c`; the 640 × 360
+  [proxy](../evidence/v3/s19-step6/s19-step6-final-proxy.mp4), the [contact sheet](../evidence/v3/s19-step6/s19-step6-final-sheet.jpg)
+  and [`video-validation.json`](../evidence/v3/video-validation.json); [session](sessions/2026-12-10-claude-s19-step6.md)),
+  with the 11 stills ([sheet](../evidence/v3/s19-step5/s19-step5-stills-sheet.jpg)); asked "Do you approve the final
+  film?" (the choices: approve, or changes). The owner answered: "Approve the film".
+- **What it means:** the film and the 11 stills stand as delivered; S19's gate (the cut review) is met, TOUR-002 is
+  done and S19 is done once the Unreal project is backed up as a milestone with Unreal closed and the claim released.
+  The PR stays a draft until the owner asks to merge.
+- **Left as they are, not answered:** LOOK-008 (soft light spots where window frame pieces meet) stays open in the
+  backlog for the owner to accept or have fixed later; the living room still stays as rendered (the film's frame 104
+  can replace it if the owner asks).
+- **Why:** both files passed the full decode (every frame and the sound), the colours match the rendered frames, every
+  shot was reviewed, and the owner, watching it, approved it.
+

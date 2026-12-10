@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — S19 step 7: the film approved
+
+- The owner approved the final film ("Approve the film"). The final marketing film (TOUR-002) is done; the Unreal project's milestone backup follows with Unreal closed.
+
 ## 2026-12-10 — S19 step 6: the final film
 
 - The final film is joined: 91 seconds at full HD with the title, the end card and the music. Every frame and the whole sound track were decoded back and checked, and its colours match the rendered frames.
