@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-10. **S19 step 5 is done: the 11 stills passed too** (11/11 in 8 minutes; brightness close to the film's; the living room still's window edges show a faint dotted line when enlarged, the others are smooth) ([sheet](../evidence/v3/s19-step5/s19-step5-stills-sheet.jpg), [session](sessions/2026-12-09-claude-s19-step5.md)). Next: step 6, the final film joined and checked on the Mac.
+Updated: 2026-12-10. **S19 step 6 is done: the final film is joined and checked, and waits for the owner's approval.** 91 s, 1920 × 1080 at 30 fps with the title, end card and score; every one of its 2,730 frames and its whole sound track decoded back, and its colours match the rendered frames (within 0.34 of 255) ([contact sheet](../evidence/v3/s19-step6/s19-step6-final-sheet.jpg), [validation](../evidence/v3/video-validation.json), [session](sessions/2026-12-10-claude-s19-step6.md)). The film and the 11 stills are in iCloud Drive (hashes match); a phone-size copy is in Git. Next: the owner watches the film and approves it or asks for changes (step 7).
+
+Earlier, 2026-12-10. **S19 step 5 is done: the 11 stills passed too** (11/11 in 8 minutes; brightness close to the film's; the living room still's window edges show a faint dotted line when enlarged, the others are smooth) ([sheet](../evidence/v3/s19-step5/s19-step5-stills-sheet.jpg), [session](sessions/2026-12-09-claude-s19-step5.md)). Next: step 6, the final film joined and checked on the Mac.
 
 Earlier, 2026-12-09. **S19 step 5: all 14 shots' final frames are rendered and checked.** The other 13 shots passed in one run (2,370/2,370 frames in 2 h 37 min); with the living room, 2,580 frames in 2 h 54 min, all in one folder. Brightness matches the draft (within 2 of 255), no flicker, no specks ([sheet](../evidence/v3/s19-step5/s19-step5-final-sheet.jpg), [session](sessions/2026-12-09-claude-s19-step5.md)). Next: the 11 stills (about 10 minutes), then step 6, the final film.
 

@@ -1,0 +1,343 @@
+{
+ "schema": 1,
+ "revision": "v3",
+ "what": "S19's final film (TOUR-002): 14 golden-hour shots, the title, the end card and the original score",
+ "made_at_utc": "2026-12-10T04:38Z",
+ "file": {
+  "name": "Modelo-VIII-film-s19.mp4",
+  "made_as": "work/s19-film/final.mp4",
+  "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-10-s19/ (STORE-001); not in Git",
+  "bytes": 219827214,
+  "sha256": "0f740b2bcffc54851d7e9dc6f4d38e0e23caed5be125ab2accddd13367dc779c",
+  "sha256_icloud_copy_matches": true
+ },
+ "proxy": {
+  "file": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4",
+  "bytes": 23581854,
+  "sha256": "9f5ab2a01b9b991852e818b11acd81d4892c8d0ca02825e194565394db342703",
+  "size_px": [
+   640,
+   360
+  ],
+  "video_bitrate_bps": 2000000,
+  "decode_status": "passed"
+ },
+ "decoded_successfully": true,
+ "decoder": "macOS AVFoundation (AVAssetReader), every video frame and the whole audio track; FFmpeg is not installed on this Mac (VALIDATION.md)",
+ "video": {
+  "codec": "H.264 High, BT.709",
+  "size_px": [
+   1920,
+   1080
+  ],
+  "fps": 30,
+  "frames": 2730,
+  "duration_s": 91,
+  "bitrate_bps": 20000000,
+  "timestamps_increasing": true
+ },
+ "audio": {
+  "format": "AAC",
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "bitrate_bps": 192000,
+  "duration_s": 91,
+  "peak_dbfs": -13.1,
+  "source": "work/s18-music/score-s18.wav (scripts/make_score.py, an original synthesized score)"
+ },
+ "checks": [
+  {
+   "name": "every video frame decodes",
+   "status": "passed",
+   "actual": 2730,
+   "expected": 2730
+  },
+  {
+   "name": "timestamps increase",
+   "status": "passed",
+   "actual": true,
+   "expected": true
+  },
+  {
+   "name": "picture size",
+   "status": "passed",
+   "actual": [
+    1920,
+    1080
+   ],
+   "expected": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "name": "video length",
+   "status": "passed",
+   "actual": 91,
+   "expected": 91
+  },
+  {
+   "name": "audio is AAC",
+   "status": "passed",
+   "actual": "AAC",
+   "expected": "AAC"
+  },
+  {
+   "name": "audio channels and rate",
+   "status": "passed",
+   "actual": [
+    2,
+    48000
+   ],
+   "expected": [
+    2,
+    48000
+   ]
+  },
+  {
+   "name": "audio length",
+   "status": "passed",
+   "actual": 91,
+   "expected": 91
+  },
+  {
+   "name": "audio is heard",
+   "status": "passed",
+   "actual": -13.1,
+   "expected": "> -40.0 dBFS"
+  },
+  {
+   "name": "frames meant to be black are black (the first and the last)",
+   "status": "passed",
+   "actual": {
+    "frames": [
+     0,
+     2729
+    ],
+    "max_mean_luma": 0
+   },
+   "expected": "frames 0 and 2729 below 0.01"
+  },
+  {
+   "name": "end card shows its text",
+   "status": "passed",
+   "actual": 1,
+   "expected": "> 0.4"
+  },
+  {
+   "name": "decoded colour matches the rendered frames",
+   "status": "passed",
+   "actual": "41 probe frames at full strength without text: mean difference +0.02, +0.07, -0.05 of 255 (R, G, B), largest 0.34",
+   "expected": "within 1 of 255"
+  },
+  {
+   "name": "proxy decodes (every frame, sound)",
+   "status": "passed",
+   "actual": "2730 frames, 640x360",
+   "expected": "2730 frames, 640x360"
+  },
+  {
+   "name": "iCloud copy identical",
+   "status": "passed",
+   "actual": "SHA-256 matches",
+   "expected": "SHA-256 matches"
+  },
+  {
+   "name": "motion, ghosting and sound judged by watching",
+   "status": "not run",
+   "actual": "Claude cannot play video; frames are checked by measurement and pictures only",
+   "expected": "the owner watches the film (S19 step 7)"
+  }
+ ],
+ "render_settings": {
+  "engine": "5.8.4-58902052+++UE5+Release-5.8",
+  "map": "L_House",
+  "look": "golden-hour",
+  "route": "final",
+  "move_preset_read_back": {
+   "spatial_samples": 1,
+   "temporal_samples": 16,
+   "anti_aliasing": "none",
+   "warm_up_renders": 64,
+   "warm_up_ticks": 32,
+   "cinematic_quality": true,
+   "fully_load_textures": true,
+   "lod_zero": true
+  },
+  "still_preset_read_back": {
+   "spatial_samples": 64,
+   "temporal_samples": 1,
+   "anti_aliasing": "none",
+   "warm_up_renders": 120,
+   "warm_up_ticks": 32,
+   "cinematic_quality": true,
+   "fully_load_textures": true,
+   "lod_zero": true
+  },
+  "frames_size_px": [
+   1920,
+   1080
+  ],
+  "frame_rate": 30,
+  "time": "all 14 shots 10,457 s (2 h 54 min), 4.05 s a frame; stills 494 s",
+  "reports": [
+   "evidence/v3/s19-step5/render-s18-render-final-20261210T004317Z.json",
+   "evidence/v3/s19-step5/render-s18-render-final-20261210T033839Z.json",
+   "evidence/v3/s19-step5/render-s18-render-stills-20261210T042111Z.json"
+  ]
+ },
+ "contact_sheet": "evidence/v3/s19-step6/s19-step6-final-sheet.jpg",
+ "reviewed_shots": 14,
+ "shots": [
+  {
+   "shot": "s01-aerial",
+   "frames": "240/240",
+   "seconds_per_frame": 2.84,
+   "exposure_max_diff_vs_draft_of_255": 0.46,
+   "largest_change_between_frames_5_apart_of_255": 0.36,
+   "bright_specks_middle_frame": 3,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s02-front",
+   "frames": "180/180",
+   "seconds_per_frame": 3.62,
+   "exposure_max_diff_vs_draft_of_255": 0.84,
+   "largest_change_between_frames_5_apart_of_255": 0.2,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s03-walk",
+   "frames": "180/180",
+   "seconds_per_frame": 4.01,
+   "exposure_max_diff_vs_draft_of_255": 1.11,
+   "largest_change_between_frames_5_apart_of_255": 0.53,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s04-living",
+   "frames": "210/210",
+   "seconds_per_frame": 4.82,
+   "exposure_max_diff_vs_draft_of_255": 3,
+   "largest_change_between_frames_5_apart_of_255": 3.4,
+   "note": "measured in the first final run (session record): the draft's speckled window edges smooth",
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s05-dining",
+   "frames": "180/180",
+   "seconds_per_frame": 5.26,
+   "exposure_max_diff_vs_draft_of_255": 1.65,
+   "largest_change_between_frames_5_apart_of_255": 0.51,
+   "bright_specks_middle_frame": 1,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s06-kitchen",
+   "frames": "180/180",
+   "seconds_per_frame": 4.63,
+   "exposure_max_diff_vs_draft_of_255": 1.39,
+   "largest_change_between_frames_5_apart_of_255": 0.69,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s07-detail",
+   "frames": "150/150",
+   "seconds_per_frame": 4.98,
+   "exposure_max_diff_vs_draft_of_255": 1.33,
+   "largest_change_between_frames_5_apart_of_255": 0.73,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s08-family",
+   "frames": "150/150",
+   "seconds_per_frame": 4.68,
+   "exposure_max_diff_vs_draft_of_255": 2.01,
+   "largest_change_between_frames_5_apart_of_255": 1.29,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s09-stair",
+   "frames": "150/150",
+   "seconds_per_frame": 4.35,
+   "exposure_max_diff_vs_draft_of_255": 1.43,
+   "largest_change_between_frames_5_apart_of_255": 0.74,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s10-master",
+   "frames": "210/210",
+   "seconds_per_frame": 4.03,
+   "exposure_max_diff_vs_draft_of_255": 1.9,
+   "largest_change_between_frames_5_apart_of_255": 1.26,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s11-master-bath",
+   "frames": "150/150",
+   "seconds_per_frame": 3.94,
+   "exposure_max_diff_vs_draft_of_255": 0.46,
+   "largest_change_between_frames_5_apart_of_255": 0.34,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s12-bedroom1",
+   "frames": "150/150",
+   "seconds_per_frame": 4.22,
+   "exposure_max_diff_vs_draft_of_255": 0.68,
+   "largest_change_between_frames_5_apart_of_255": 0.24,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s13-rear",
+   "frames": "210/210",
+   "seconds_per_frame": 3.52,
+   "exposure_max_diff_vs_draft_of_255": 1.02,
+   "largest_change_between_frames_5_apart_of_255": 0.32,
+   "bright_specks_middle_frame": 0,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  },
+  {
+   "shot": "s14-aerial-out",
+   "frames": "240/240",
+   "seconds_per_frame": 2.88,
+   "exposure_max_diff_vs_draft_of_255": 0.91,
+   "largest_change_between_frames_5_apart_of_255": 1.45,
+   "bright_specks_middle_frame": 3,
+   "status": "passed",
+   "seen_in": "contact sheet (decoded film) and the step 5 sheet of middle frames"
+  }
+ ],
+ "stills": {
+  "count": 11,
+  "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-10-s19/stills/ (SHA-256 of all 11 match)",
+  "sheet": "evidence/v3/s19-step5/s19-step5-stills-sheet.jpg"
+ },
+ "known_limits": [
+  "LOOK-008: soft light spots where window frame pieces meet (visible in the rooms and on the front window)",
+  "the living room still's window edges show a faint dotted line when enlarged (open question)"
+ ],
+ "status": "passed; awaiting the owner's approval (S19 step 7)"
+}

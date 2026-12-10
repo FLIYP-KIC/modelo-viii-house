@@ -3268,6 +3268,26 @@
       "sha256": "dd491f8ed820b1a1c125791a7ce9890adaa36ef3588cf281abee194fbda1de92"
     },
     {
+      "path": "evidence/v3/s19-step6/s19-step6-final-decode.json",
+      "bytes": 9976,
+      "sha256": "039fb08023084612a2638513d86ba4f17f7e430df4241d62bfb41d1581e0cd7b"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-proxy-decode.json",
+      "bytes": 9837,
+      "sha256": "c56ff77424b36ea09c153b634084653a16336e59b22b0ffa2fc33be0e48887d4"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4",
+      "bytes": 23581854,
+      "sha256": "9f5ab2a01b9b991852e818b11acd81d4892c8d0ca02825e194565394db342703"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-sheet.jpg",
+      "bytes": 622591,
+      "sha256": "44356e0307443df3dbe387d975f75667c592b3ddc601b538340aaf5c0cf45995"
+    },
+    {
       "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
       "bytes": 205738,
       "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"
@@ -3306,6 +3326,11 @@
       "path": "evidence/v3/unreal-format-test.json",
       "bytes": 49642,
       "sha256": "4305d57b7298a9799e24e5aae2a5543732986f841aa8fe3dbf256043ac866f7a"
+    },
+    {
+      "path": "evidence/v3/video-validation.json",
+      "bytes": 9817,
+      "sha256": "d0585dff03533f1c956232f2ca17b3b59a566a88b53cb6a97e4e735e0cd2fec2"
     },
     {
       "path": "exports/README.md",

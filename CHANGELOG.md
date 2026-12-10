@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — S19 step 6: the final film
+
+- The final film is joined: 91 seconds at full HD with the title, the end card and the music. Every frame and the whole sound track were decoded back and checked, and its colours match the rendered frames.
+- The film and the 11 stills are kept in iCloud Drive (copies checked); a small phone-size copy and the contact sheet are in the repository. It waits for the owner's approval.
+
 ## 2026-12-09 — S19 step 5: the final render
 
 - The living room's final frames are made (17 minutes, smooth edges); the other 13 shots will take about 2½ to 3 hours. Faint light spots where the window frame pieces meet are logged (LOOK-008).
