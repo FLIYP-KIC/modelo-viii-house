@@ -4,6 +4,7 @@
 
 - The living room's final frames are made (17 minutes, smooth edges); the other 13 shots will take about 2½ to 3 hours. Faint light spots where the window frame pieces meet are logged (LOOK-008).
 - All 14 shots' final frames are made: the other 13 in 2 hours 37 minutes, 2,580 frames in all, every one checked. They match the approved draft's brightness, with no flicker. Next: the 11 stills, then the film is joined.
+- The 11 still pictures are made (8 minutes) and checked: four outside views and seven rooms at the final quality. Step 5 is done.
 
 ## 2026-12-09 — S19 step 4: the draft cut
 
