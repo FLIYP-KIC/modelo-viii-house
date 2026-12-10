@@ -1,10 +1,12 @@
-"""Place the S18 film's cameras and render its storyboard (plan S18 step 3, D061, D062) with Movie Render Queue. Run
+"""Place the S18 film's cameras and render its storyboard (plan S18 step 3, D061, D062), its draft and final frames and
+its stills (S19 step 3, D065) with Movie Render Queue. Run
 inside the Unreal Editor with L_House open (Output Log, Cmd box), Unreal started with -EnablePlugins=MovieRenderPipeline
 (it brings Movie Render Queue and Sequencer Scripting, both off in the project otherwise):
 
     py "<repo>/scripts/unreal/render_s18.py"                          place or replace the cameras and level sequences
     py "<repo>/scripts/unreal/render_s18.py" --check                  compare what is in Unreal with the data
     py "<repo>/scripts/unreal/render_s18.py" --render storyboard [--shots s01-aerial s02-front]
+    py "<repo>/scripts/unreal/render_s18.py" --render draft|final|stills [--shots ...]
     py "<repo>/scripts/unreal/render_s18.py" --remove                 take away the cameras and level sequences
 
 From unreal/cinematics/s18_shots.json, checked by scripts/cinematic_shots.py (tested offline) before anything changes.
@@ -18,27 +20,34 @@ The S11 route (scripts/unreal/render_s11.py), with the film's differences:
    when all checks pass are the sub-level, L_House and the sequences saved. On a failure nothing is saved.
 2. --check compares the cameras, sequences and saved state with the data, and that the lighting is the film's look
    (golden hour; one look for every shot).
-3. --render storyboard runs --check first, then renders each shot's first and last frame as two one-frame jobs (each
-   with its own warm-up; an eased shot's middle frame too, where the curve shows) at the storyboard size (960 x 540),
-   with the storyboard preset, in a separate queue (the Movie Render Queue window's queue is not touched). Before it
+3. --render <route> runs --check first, then renders in a separate queue (the Movie Render Queue window's queue is not
+   touched). The routes (cinematic_shots.RENDER_ROUTES, where the job lists are tested offline):
+   - storyboard: each shot's first and last frame as two one-frame jobs (each with its own warm-up; an eased shot's
+     middle frame too, where the curve shows) at the storyboard size (960 x 540), with the storyboard preset;
+   - draft and final: one job per shot over the sequence's playback range, every frame at 1920 x 1080, with the
+     draft preset (one TSR pass) or the final one (16 passes across the shutter), files <shot>.0000.png onward;
+   - stills: one one-frame job at the middle frame of each shot on the stills list, with the final still settings.
+   It refuses to start if the frames might not fit on the disk (their raw size and 5 GB to spare). Before it
    starts, the 1 m scale cube is hidden in memory (not saved; it comes back when the level reopens, and the script puts
-   each part back as it was when the render ends). Frames go to work/s18-renders/<UTC>-storyboard/<shot>/<job>.NNNN.png
-   (<job> is <shot>-first, -mid or -last; the number is Movie Render Queue's and is recorded, not assumed). Afterwards
-   every frame is checked (one per job, PNG header, size, 8-bit) and work/render-s18-render-storyboard-<UTC>.json
-   records the settings, times and results. Keep part of Unreal's windows visible and leave it alone until the report
+   each part back as it was when the render ends). Frames go to work/s18-renders/<UTC>-<route>/<shot>/<job>.NNNN.png
+   (<job> is the shot id for a whole shot, or <shot>-first, -mid, -last or -still for a one-frame job, whose number is
+   Movie Render Queue's and is recorded, not assumed). Afterwards every frame is checked (all of them, no gaps, PNG
+   header, size, 8-bit) and work/render-s18-render-<route>-<UTC>.json records the settings, each job's time and seconds
+   a frame, and the results. Keep part of Unreal's windows visible and leave it alone until the report
    line appears. If a render never reports back (Play closed by hand), the cube stays hidden and "Use Less CPU when in
    Background" stays off until the next --render (it ends the stale run and puts both back) or until L_House is
    closed without saving and opened again.
 4. --remove deletes the film's cameras and sequences and saves; the sub-level stays.
 
 It never touches the house's imported actors, the staging, the lighting or S11's cameras. Afterwards verify_house.py
-needs --allow "Staging" "Lighting" "Render" "Film".
+needs --allow "Staging" "Lighting" "Render" "Site" "Plants" "Film".
 """
 
 import argparse
 from datetime import datetime, timezone
 import importlib.util
 from pathlib import Path
+import shutil
 import sys
 import time
 
@@ -62,7 +71,6 @@ TRANSFORM_CHANNELS = (("Location.X", "location", 0), ("Location.Y", "location", 
                       ("Rotation.X", "rotation", 2), ("Rotation.Y", "rotation", 0), ("Rotation.Z", "rotation", 1))
 REOPEN = ("close L_House and choose Don't Save (for the sequences too), open it again, then run render_s18.py --check "
           "(or place again) to see where it stands")
-PRESETS = ("storyboard",)  # S19 adds the final render
 assets_lib = unreal.EditorAssetLibrary
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 levels_sub = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -557,15 +565,22 @@ def set_props(target, values):
     return got
 
 
-def configure_job(queue, data, shot, job_name, frame, settings, size, folder):
-    """One Movie Render Queue job rendering one frame of a shot; returns the job and its settings as read back."""
+def configure_job(queue, data, shot, spec, size, folder):
+    """One Movie Render Queue job from cinematic_shots.render_jobs: a whole shot over the sequence's playback range
+    (spec["range"] None) or the frames [first, end) of a custom range; returns the job and its settings as read back."""
     job = queue.allocate_new_job(unreal.MoviePipelineExecutorJob)
-    job.set_editor_property("job_name", job_name)
+    job.set_editor_property("job_name", spec["name"])
     job.set_editor_property("sequence", unreal.SoftObjectPath(object_path(sequence_path(data, shot))))
     job.set_editor_property("map", unreal.SoftObjectPath(object_path(data["map"])))
     if job.is_using_graph_configuration() or job.is_using_basic_configuration():
         raise RuntimeError("a new job is not using the classic settings; nothing was rendered")
     config = job.get_configuration()
+    settings = spec["settings"]
+    if spec["range"] is None:
+        frame_range = (("use_custom_playback_range", False),)
+    else:
+        frame_range = (("use_custom_playback_range", True), ("custom_start_frame", spec["range"][0]),
+                       ("custom_end_frame", spec["range"][1]))
     aa_method = unreal.AntiAliasingMethod.AAM_NONE if settings["anti_aliasing"] == "none" else unreal.AntiAliasingMethod.AAM_TSR
     streaming = (unreal.MoviePipelineTextureStreamingMethod.FULLY_LOAD if settings["fully_load_textures"]
                  else unreal.MoviePipelineTextureStreamingMethod.NONE)
@@ -573,8 +588,7 @@ def configure_job(queue, data, shot, job_name, frame, settings, size, folder):
         ("output_directory", unreal.DirectoryPath(path=folder.as_posix())), ("file_name_format", FILE_NAME_FORMAT),
         ("output_resolution", unreal.IntPoint(*size)), ("use_custom_frame_rate", False),
         ("zero_pad_frame_numbers", shots_lib.FRAME_DIGITS), ("override_existing_output", True), ("auto_version", False),
-        ("handle_frame_count", 0), ("output_frame_step", 1), ("use_custom_playback_range", True),
-        ("custom_start_frame", frame), ("custom_end_frame", frame + 1)))}
+        ("handle_frame_count", 0), ("output_frame_step", 1)) + frame_range)}
     used["anti_aliasing"] = set_props(config.find_or_add_setting_by_class(unreal.MoviePipelineAntiAliasingSetting), (
         ("spatial_sample_count", settings["spatial_samples"]), ("temporal_sample_count", settings["temporal_samples"]),
         ("override_anti_aliasing", True), ("anti_aliasing_method", aa_method),
@@ -593,22 +607,23 @@ def configure_job(queue, data, shot, job_name, frame, settings, size, folder):
 class Render:
     """One --render run: owns the queue, the executor and the hidden cube until Movie Render Queue has finished."""
 
-    def __init__(self, data, preset, shots, folder, subsystem, report, cube, cube_before):
-        self.data, self.preset, self.shots, self.folder, self.subsystem = data, preset, shots, folder, subsystem
+    def __init__(self, data, route, shots, folder, subsystem, report, cube, cube_before):
+        self.data, self.route, self.shots, self.folder, self.subsystem = data, route, shots, folder, subsystem
         self.report, self.jobs, self.started = report, {}, time.monotonic()
         self.errors, self.done, self.cube, self.cube_before = [], False, cube, cube_before
         self.performance = performance_settings()
         self.throttle_before = bool(self.performance.get_editor_property(THROTTLE))
         self.queue = unreal.new_object(unreal.MoviePipelineQueue)
-        fps, size = data["frame_rate"], data["storyboard_px"]
+        self.specs = film.render_jobs(data, route, shots)
+        size, by_id = film.render_size(data, route), {shot["id"]: shot for shot in shots}
         report["jobs"] = {}
-        for shot in shots:
-            kind_settings = shots_lib.preset_for(data, preset, shot["kind"])
+        for spec in self.specs:
+            shot = by_id[spec["shot"]]
             out = folder / shot["id"]
-            for job_name, frame in film.storyboard_jobs(shot, fps):
-                _, used = configure_job(self.queue, data, shot, job_name, frame, kind_settings, size, out)
-                report["jobs"][job_name] = {"shot": shot["id"], "frame": frame, "preset": kind_settings,
-                                            "settings_read_back": used,
+            _, used = configure_job(self.queue, data, shot, spec, size, out)
+            report["jobs"][spec["name"]] = {"shot": shot["id"], "range": spec["range"], "kind": spec["kind"],
+                                            "frames": film.job_frames(spec, shot, data["frame_rate"]),
+                                            "preset": spec["settings"], "settings_read_back": used,
                                             "folder": out.relative_to(common.REPO).as_posix()}
         self.executor = unreal.MoviePipelinePIEExecutor()
         self.executor.on_individual_job_started_delegate.add_callable(self.job_started)
@@ -663,12 +678,15 @@ class Render:
                 _running.remove(self)
 
     def write_report(self, success, note):
-        fps, size = self.data["frame_rate"], self.data["storyboard_px"]
         results, seconds = {}, round(time.monotonic() - self.started, 1)
         for shot in self.shots:
-            result = film.check_storyboard_frames(self.folder / shot["id"], shot, fps, size)
-            timings = [self.jobs.get(job, {}) for job, _ in film.storyboard_jobs(shot, fps)]
+            result = film.check_render_frames(self.folder / shot["id"], self.data, self.route, shot)
+            specs = [spec for spec in self.specs if spec["shot"] == shot["id"]]
+            timings = [self.jobs.get(spec["name"], {}) for spec in specs]
             result["job_seconds"] = [round(t["finished"] - t["started"], 1) if "finished" in t else None for t in timings]
+            frames = sum(film.job_frames(spec, shot, self.data["frame_rate"]) for spec in specs)
+            if all(s is not None for s in result["job_seconds"]):
+                result["seconds_per_frame"] = round(sum(result["job_seconds"]) / frames, 2)  # each job's warm-up included
             result["jobs_succeeded"] = all(t.get("success") for t in timings)
             results[shot["id"]] = result
         self.report["results"] = results
@@ -677,11 +695,11 @@ class Render:
         self.report.update({"finished_at_utc": common.now_utc(), "seconds": seconds, "executor_success": success,
                             "errors": self.errors, "note": note, "status": status,
                             "throttle_in_background_before": self.throttle_before})
-        output = common.write_report("render-s18", f"render-{self.preset}", self.report)
+        output = common.write_report("render-s18", f"render-{self.route}", self.report)
         frames = sum(r["found"] for r in results.values())
         expected = sum(r["expected"] for r in results.values())
         log = unreal.log if ok else unreal.log_error
-        log(f"render_s18 (render {self.preset}): {status}; {frames}/{expected} frames; {seconds / 60:.1f} min in all; "
+        log(f"render_s18 (render {self.route}): {status}; {frames}/{expected} frames; {seconds / 60:.1f} min in all; "
             f"frames in {self.report['folder']}; report {output}")
 
 
@@ -698,7 +716,7 @@ def clear_stale_renders(subsystem):
             _running.remove(run)
 
 
-def run_render(data, world, persistent, preset, ids, report):
+def run_render(data, world, persistent, route, ids, report):
     subsystem = unreal.get_editor_subsystem(unreal.MoviePipelineQueueSubsystem)
     clear_stale_renders(subsystem)
     if _running or subsystem.is_rendering():
@@ -712,18 +730,27 @@ def run_render(data, world, persistent, preset, ids, report):
         raise RuntimeError(f"the cameras, sequences or look do not match the data: {failed(checks)}; place them "
                            "again (or place the look) first")
     cube_actor, cube = scale_cube_components(data)
-    shots = [shot for shot in data["shots"] if not ids or shot["id"] in ids]
+    shots = film.route_shots(data, route, ids)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    folder = common.repo_path(f"{data['output_folder']}/{stamp}-{preset}", under="work", must_exist=False)
+    folder = common.repo_path(f"{data['output_folder']}/{stamp}-{route}", under="work", must_exist=False)
+    needed = film.render_bytes_bound(data, route, shots) + film.DISK_MARGIN_BYTES
+    free = shutil.disk_usage(common.REPO).free  # work/ is on the repository's disk
+    if free < needed:
+        raise RuntimeError(f"the frames' raw size and 5 GB to spare come to {needed / 1024 ** 3:.1f} GB and the disk has "
+                           f"{free / 1024 ** 3:.1f} GB free (PNGs usually take about a quarter of the raw size, but "
+                           "this is the safe bound); make room first; nothing was rendered")
     folder.mkdir(parents=True, exist_ok=False)  # an empty folder is left if the render cannot start: harmless
-    report.update({"preset": preset, "look": film_look(data), "shots": [s["id"] for s in shots],
+    spec = film.RENDER_ROUTES[route]
+    report.update({"route": route, "preset": spec["preset"], "what": spec["what"], "look": film_look(data),
+                   "shots": [s["id"] for s in shots], "size_px": film.render_size(data, route),
                    "folder": folder.relative_to(common.REPO).as_posix(), "started_at_utc": common.now_utc(),
-                   "exposure_offset": offset, "scale_cube_hidden": cube_actor.get_actor_label()})
+                   "exposure_offset": offset, "scale_cube_hidden": cube_actor.get_actor_label(),
+                   "disk_free_bytes_before": free, "disk_bound_bytes": needed})
     cube_before = [component.is_visible() for component in cube]
     try:
         if not set_cube_visible(cube, False):
             raise RuntimeError("could not hide the scale cube; nothing was rendered")
-        run = Render(data, preset, shots, folder, subsystem, report, cube, cube_before)
+        run = Render(data, route, shots, folder, subsystem, report, cube, cube_before)
     except Exception:
         set_cube_visible(cube, cube_before)
         raise
@@ -736,9 +763,9 @@ def run_render(data, world, persistent, preset, ids, report):
         raise
     if run.done:
         return
-    jobs = sum(len(film.storyboard_jobs(shot, data["frame_rate"])) for shot in shots)
-    unreal.log(f"render_s18: rendering the first and last frame of {len(shots)} shots (the middle too if eased; {jobs} "
-               f"one-frame jobs, preset {preset}, look {report['look']}) into {report['folder']}; a render window opens. "
+    frames = sum(job["frames"] for job in report["jobs"].values())
+    unreal.log(f"render_s18: rendering {spec['what']}: {len(shots)} shots, {len(run.specs)} jobs, {frames} frames "
+               f"(preset {spec['preset']}, look {report['look']}) into {report['folder']}; a render window opens. "
                "Keep part of Unreal visible, do not minimize it, and leave it alone until the report line appears")
 
 
@@ -759,16 +786,20 @@ def main():
     mode_group = parser.add_mutually_exclusive_group()
     mode_group.add_argument("--check", action="store_true", help="compare Unreal with the data; changes nothing")
     mode_group.add_argument("--remove", action="store_true", help="take away the film's cameras and sequences")
-    mode_group.add_argument("--render", choices=PRESETS, help="render the storyboard frames")
+    mode_group.add_argument("--render", choices=sorted(film.RENDER_ROUTES), help="render a route's frames")
     parser.add_argument("--shots", nargs="+", help="with --render: only these shot ids")
     args = parser.parse_args(sys.argv[1:])
     data = film.load(common.repo_path(args.data, ".json", "unreal"))
     problems = film.validate(data, film.lighting(data)["looks"])
     if problems:
         raise RuntimeError(f"{args.data} has problems: {problems}; nothing was changed")
-    known = {shot["id"] for shot in data["shots"]}
-    if args.shots and (not args.render or set(args.shots) - known):
-        raise RuntimeError(f"--shots goes with --render and takes shot ids from {sorted(known)}")
+    if args.shots and not args.render:
+        raise RuntimeError("--shots goes with --render")
+    if args.render:
+        try:
+            film.route_shots(data, args.render, args.shots)
+        except ValueError as error:
+            raise RuntimeError(f"{error}; nothing was changed") from None
     if editor_sub.get_game_world():
         raise RuntimeError("Play is running: stop it, then run this again")
     persistent, world = data["map"], common.editor_world()

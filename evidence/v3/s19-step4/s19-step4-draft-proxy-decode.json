@@ -1,0 +1,669 @@
+{
+ "audio_bitrate_bps": 192000,
+ "audio_channels": 2,
+ "audio_decoded_s": 91,
+ "audio_format": "AAC",
+ "audio_peak_dbfs": -13.1,
+ "audio_sample_rate_hz": 48000,
+ "audio_samples_in": 4368000,
+ "black_frames": [
+  0,
+  2729
+ ],
+ "black_frames_max_mean_luma": 0,
+ "bytes": 23583301,
+ "card_frame": 2655,
+ "card_frame_max_luma": 1,
+ "checks": [
+  {
+   "actual": 2730,
+   "expected": 2730,
+   "name": "every video frame decodes",
+   "status": "passed"
+  },
+  {
+   "actual": true,
+   "expected": true,
+   "name": "timestamps increase",
+   "status": "passed"
+  },
+  {
+   "actual": [
+    640,
+    360
+   ],
+   "expected": [
+    640,
+    360
+   ],
+   "name": "picture size",
+   "status": "passed"
+  },
+  {
+   "actual": 91,
+   "expected": 91,
+   "name": "video length",
+   "status": "passed"
+  },
+  {
+   "actual": "AAC",
+   "expected": "AAC",
+   "name": "audio is AAC",
+   "status": "passed"
+  },
+  {
+   "actual": [
+    2,
+    48000
+   ],
+   "expected": [
+    2,
+    48000
+   ],
+   "name": "audio channels and rate",
+   "status": "passed"
+  },
+  {
+   "actual": 91,
+   "expected": 91,
+   "name": "audio length",
+   "status": "passed"
+  },
+  {
+   "actual": -13.1,
+   "expected": "> -40.0 dBFS",
+   "name": "audio is heard",
+   "status": "passed"
+  },
+  {
+   "actual": {
+    "frames": [
+     0,
+     2729
+    ],
+    "max_mean_luma": 0
+   },
+   "expected": "frames 0 and 2729 below 0.01",
+   "name": "frames meant to be black are black (the first and the last)",
+   "status": "passed"
+  },
+  {
+   "actual": 1,
+   "expected": "> 0.4",
+   "name": "end card shows its text",
+   "status": "passed"
+  }
+ ],
+ "codec": "H.264 High, BT.709",
+ "cut": "work/s19-film/draft-cut.json",
+ "decoded_frames": 2730,
+ "encode_seconds": 55,
+ "expected": {
+  "audio_s": 91,
+  "duration_s": 91,
+  "frames": 2730,
+  "size_px": [
+   640,
+   360
+  ]
+ },
+ "file": "<repo>/work/s19-film/draft-proxy.mp4",
+ "first_frame_mean_luma": 0,
+ "fps": 30,
+ "frames_in": 2730,
+ "music": "<repo>/work/s18-music/score-s18.wav",
+ "probes": [
+  {
+   "frame": 0,
+   "label": "first frame; s01-aerial first",
+   "max_luma": 0.0078,
+   "mean_luma": 0,
+   "mean_rgb": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "frame": 15,
+   "label": "fade in, half",
+   "max_luma": 0.4481,
+   "mean_luma": 0.1916,
+   "mean_rgb": [
+    54,
+    48.3,
+    38.9
+   ]
+  },
+  {
+   "frame": 30,
+   "label": "fade in, done",
+   "max_luma": 0.8807,
+   "mean_luma": 0.3805,
+   "mean_rgb": [
+    107.3,
+    96,
+    77.2
+   ]
+  },
+  {
+   "frame": 105,
+   "label": "title",
+   "max_luma": 1,
+   "mean_luma": 0.376,
+   "mean_rgb": [
+    105.7,
+    94.8,
+    77.2
+   ]
+  },
+  {
+   "frame": 119,
+   "label": "1 s01-aerial",
+   "max_luma": 1,
+   "mean_luma": 0.3729,
+   "mean_rgb": [
+    104.7,
+    94.1,
+    76.6
+   ]
+  },
+  {
+   "frame": 239,
+   "label": "s01-aerial last",
+   "max_luma": 0.8589,
+   "mean_luma": 0.3412,
+   "mean_rgb": [
+    95.8,
+    86.2,
+    69.7
+   ]
+  },
+  {
+   "frame": 240,
+   "label": "s02-front first",
+   "max_luma": 0.8412,
+   "mean_luma": 0.2878,
+   "mean_rgb": [
+    71.1,
+    74,
+    74.3
+   ]
+  },
+  {
+   "frame": 329,
+   "label": "2 s02-front",
+   "max_luma": 0.8412,
+   "mean_luma": 0.2872,
+   "mean_rgb": [
+    71.4,
+    73.8,
+    73.4
+   ]
+  },
+  {
+   "frame": 419,
+   "label": "s02-front last",
+   "max_luma": 0.8445,
+   "mean_luma": 0.2856,
+   "mean_rgb": [
+    71.1,
+    73.4,
+    72.3
+   ]
+  },
+  {
+   "frame": 420,
+   "label": "s03-walk first",
+   "max_luma": 0.8901,
+   "mean_luma": 0.2225,
+   "mean_rgb": [
+    56.5,
+    57.4,
+    51
+   ]
+  },
+  {
+   "frame": 509,
+   "label": "3 s03-walk",
+   "max_luma": 0.8903,
+   "mean_luma": 0.2284,
+   "mean_rgb": [
+    58.8,
+    58.7,
+    52.1
+   ]
+  },
+  {
+   "frame": 599,
+   "label": "s03-walk last",
+   "max_luma": 0.9001,
+   "mean_luma": 0.2359,
+   "mean_rgb": [
+    60.9,
+    60.5,
+    55
+   ]
+  },
+  {
+   "frame": 600,
+   "label": "s04-living first",
+   "max_luma": 0.9986,
+   "mean_luma": 0.6933,
+   "mean_rgb": [
+    187.9,
+    175.3,
+    158.8
+   ]
+  },
+  {
+   "frame": 704,
+   "label": "4 s04-living",
+   "max_luma": 0.998,
+   "mean_luma": 0.6311,
+   "mean_rgb": [
+    174.6,
+    159.3,
+    136.8
+   ]
+  },
+  {
+   "frame": 809,
+   "label": "s04-living last",
+   "max_luma": 0.9969,
+   "mean_luma": 0.6278,
+   "mean_rgb": [
+    175,
+    158.3,
+    133.7
+   ]
+  },
+  {
+   "frame": 810,
+   "label": "s05-dining first",
+   "max_luma": 0.9913,
+   "mean_luma": 0.685,
+   "mean_rgb": [
+    184.8,
+    173.5,
+    156.6
+   ]
+  },
+  {
+   "frame": 899,
+   "label": "5 s05-dining",
+   "max_luma": 0.9963,
+   "mean_luma": 0.6747,
+   "mean_rgb": [
+    183.9,
+    170.6,
+    151.5
+   ]
+  },
+  {
+   "frame": 989,
+   "label": "s05-dining last",
+   "max_luma": 0.9781,
+   "mean_luma": 0.6657,
+   "mean_rgb": [
+    181.5,
+    168.3,
+    150
+   ]
+  },
+  {
+   "frame": 990,
+   "label": "s06-kitchen first",
+   "max_luma": 0.9907,
+   "mean_luma": 0.5936,
+   "mean_rgb": [
+    162.7,
+    149.7,
+    134.4
+   ]
+  },
+  {
+   "frame": 1079,
+   "label": "6 s06-kitchen",
+   "max_luma": 0.9955,
+   "mean_luma": 0.5913,
+   "mean_rgb": [
+    163.4,
+    149,
+    131.8
+   ]
+  },
+  {
+   "frame": 1169,
+   "label": "s06-kitchen last",
+   "max_luma": 0.9944,
+   "mean_luma": 0.5952,
+   "mean_rgb": [
+    163.9,
+    150,
+    133.4
+   ]
+  },
+  {
+   "frame": 1170,
+   "label": "s07-detail first",
+   "max_luma": 0.8857,
+   "mean_luma": 0.598,
+   "mean_rgb": [
+    164.8,
+    150.6,
+    134.7
+   ]
+  },
+  {
+   "frame": 1244,
+   "label": "7 s07-detail",
+   "max_luma": 0.8863,
+   "mean_luma": 0.6137,
+   "mean_rgb": [
+    169.9,
+    154.4,
+    137.8
+   ]
+  },
+  {
+   "frame": 1319,
+   "label": "s07-detail last",
+   "max_luma": 0.8947,
+   "mean_luma": 0.6234,
+   "mean_rgb": [
+    171.9,
+    156.9,
+    141
+   ]
+  },
+  {
+   "frame": 1320,
+   "label": "s08-family first",
+   "max_luma": 0.9989,
+   "mean_luma": 0.6477,
+   "mean_rgb": [
+    182.1,
+    162.5,
+    141.2
+   ]
+  },
+  {
+   "frame": 1394,
+   "label": "8 s08-family",
+   "max_luma": 0.9994,
+   "mean_luma": 0.6321,
+   "mean_rgb": [
+    180.3,
+    158.1,
+    135
+   ]
+  },
+  {
+   "frame": 1469,
+   "label": "s08-family last",
+   "max_luma": 0.9989,
+   "mean_luma": 0.6242,
+   "mean_rgb": [
+    179.7,
+    155.9,
+    131.2
+   ]
+  },
+  {
+   "frame": 1470,
+   "label": "s09-stair first",
+   "max_luma": 0.9809,
+   "mean_luma": 0.7371,
+   "mean_rgb": [
+    193.4,
+    187.1,
+    180.7
+   ]
+  },
+  {
+   "frame": 1544,
+   "label": "9 s09-stair",
+   "max_luma": 0.9834,
+   "mean_luma": 0.751,
+   "mean_rgb": [
+    197.3,
+    190.5,
+    184.2
+   ]
+  },
+  {
+   "frame": 1619,
+   "label": "s09-stair last",
+   "max_luma": 0.9803,
+   "mean_luma": 0.7559,
+   "mean_rgb": [
+    198.2,
+    191.9,
+    185.7
+   ]
+  },
+  {
+   "frame": 1620,
+   "label": "s10-master first",
+   "max_luma": 0.982,
+   "mean_luma": 0.7212,
+   "mean_rgb": [
+    189.6,
+    183.2,
+    174.2
+   ]
+  },
+  {
+   "frame": 1724,
+   "label": "10 s10-master",
+   "max_luma": 0.9823,
+   "mean_luma": 0.7094,
+   "mean_rgb": [
+    188,
+    180,
+    169.2
+   ]
+  },
+  {
+   "frame": 1829,
+   "label": "s10-master last",
+   "max_luma": 0.9737,
+   "mean_luma": 0.722,
+   "mean_rgb": [
+    190.5,
+    183.3,
+    173.1
+   ]
+  },
+  {
+   "frame": 1830,
+   "label": "s11-master-bath first",
+   "max_luma": 0.9462,
+   "mean_luma": 0.7968,
+   "mean_rgb": [
+    212,
+    202.2,
+    187.2
+   ]
+  },
+  {
+   "frame": 1904,
+   "label": "11 s11-master-bath",
+   "max_luma": 0.9546,
+   "mean_luma": 0.8067,
+   "mean_rgb": [
+    214.4,
+    204.7,
+    190.2
+   ]
+  },
+  {
+   "frame": 1979,
+   "label": "s11-master-bath last",
+   "max_luma": 0.9546,
+   "mean_luma": 0.8194,
+   "mean_rgb": [
+    215.8,
+    208.1,
+    197.2
+   ]
+  },
+  {
+   "frame": 1980,
+   "label": "s12-bedroom1 first",
+   "max_luma": 0.998,
+   "mean_luma": 0.8008,
+   "mean_rgb": [
+    213.2,
+    203,
+    189.9
+   ]
+  },
+  {
+   "frame": 2054,
+   "label": "12 s12-bedroom1",
+   "max_luma": 0.998,
+   "mean_luma": 0.7942,
+   "mean_rgb": [
+    211.5,
+    201.3,
+    188.6
+   ]
+  },
+  {
+   "frame": 2129,
+   "label": "s12-bedroom1 last",
+   "max_luma": 0.998,
+   "mean_luma": 0.7902,
+   "mean_rgb": [
+    210.2,
+    200.3,
+    187.9
+   ]
+  },
+  {
+   "frame": 2130,
+   "label": "s13-rear first",
+   "max_luma": 0.9125,
+   "mean_luma": 0.5366,
+   "mean_rgb": [
+    152,
+    135.6,
+    104.2
+   ]
+  },
+  {
+   "frame": 2234,
+   "label": "13 s13-rear",
+   "max_luma": 0.9052,
+   "mean_luma": 0.5266,
+   "mean_rgb": [
+    149.2,
+    133.1,
+    102
+   ]
+  },
+  {
+   "frame": 2339,
+   "label": "s13-rear last",
+   "max_luma": 0.9046,
+   "mean_luma": 0.5119,
+   "mean_rgb": [
+    144.8,
+    129.5,
+    98.7
+   ]
+  },
+  {
+   "frame": 2340,
+   "label": "s14-aerial-out first",
+   "max_luma": 0.9136,
+   "mean_luma": 0.5209,
+   "mean_rgb": [
+    147.1,
+    131.8,
+    101.4
+   ]
+  },
+  {
+   "frame": 2459,
+   "label": "14 s14-aerial-out",
+   "max_luma": 0.913,
+   "mean_luma": 0.4745,
+   "mean_rgb": [
+    136,
+    119.8,
+    88.9
+   ]
+  },
+  {
+   "frame": 2579,
+   "label": "last shot frame; s14-aerial-out last",
+   "max_luma": 0.9189,
+   "mean_luma": 0.4655,
+   "mean_rgb": [
+    133.6,
+    117.5,
+    86.8
+   ]
+  },
+  {
+   "frame": 2580,
+   "label": "end card, first frame",
+   "max_luma": 0.887,
+   "mean_luma": 0.4513,
+   "mean_rgb": [
+    129.7,
+    113.9,
+    84.3
+   ]
+  },
+  {
+   "frame": 2594,
+   "label": "end card, cross-fade half",
+   "max_luma": 0.7271,
+   "mean_luma": 0.2393,
+   "mean_rgb": [
+    68.3,
+    60.5,
+    45
+   ]
+  },
+  {
+   "frame": 2655,
+   "label": "end card; end card text",
+   "max_luma": 1,
+   "mean_luma": 0.0232,
+   "mean_rgb": [
+    5.9,
+    5.9,
+    5.9
+   ]
+  },
+  {
+   "frame": 2729,
+   "label": "last frame",
+   "max_luma": 0.0039,
+   "mean_luma": 0,
+   "mean_rgb": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "sheet_frames": [],
+ "size_px": [
+  640,
+  360
+ ],
+ "source_px": [
+  1920,
+  1080
+ ],
+ "status": "passed",
+ "timestamps_increasing": true,
+ "video_bitrate_bps": 2000000,
+ "video_duration_s": 91
+}

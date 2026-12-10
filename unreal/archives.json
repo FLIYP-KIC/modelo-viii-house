@@ -500,6 +500,21 @@
    "git_tree_had_changes": false,
    "note": "S18 storyboard approved (D064): 14 Film cameras and level sequences in L_House_Cinematics, golden-hour look placed",
    "milestone": true
+  },
+  {
+   "name": "ModelVIII-20261210T140513Z.zip",
+   "created_utc": "2026-12-10T14:05:13+00:00",
+   "project": "unreal/ModelVIII",
+   "engine_association": "5.8",
+   "location": "~/Library/Mobile Documents/com~apple~CloudDocs/Modelo VIII Unreal archives",
+   "bytes": 759380894,
+   "sha256": "5208bf53b9644974d6aeef870197d4efc3c311bb3fdac4ea6e26df3bfb8dbf9a",
+   "files": 1915,
+   "tree_sha256": "b57e325126f296b5f69feb7057af271145f9441f5d1913566a5d9e4b0abca1b6",
+   "git_head": "89c6addfccc9d001f0ac5fb17734bc89576d720d",
+   "git_tree_had_changes": false,
+   "note": "S19 done: the final film approved (D068); includes S19 step 2's satin vanity handles and lit bedside lamps (D066)",
+   "milestone": true
   }
  ]
 }

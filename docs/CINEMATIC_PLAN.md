@@ -61,7 +61,7 @@ take (one camera path threading every doorway and the stair would run far past 9
 | Light | golden hour (5:30 pm), every shot; the sun at a bearing of 252°, 12° up | the owner's choice, D062 |
 | Camera | full-frame 36 × 20.25 mm, lenses 20, 24, 28 and 50 mm, f/8, no depth blur | as S11 |
 | Moves | one steady speed from first frame to last (linear keys); only the last shot settles to rest | D062 (S11 eased every shot in and out) |
-| Encoding | MP4 by `scripts/encode_clip.swift` (no FFmpeg) | as S11 and S17 |
+| Encoding | one MP4, H.264 High (BT.709) at 20 Mbps with the score as AAC stereo, 48 kHz, 192 kbps, by `scripts/assemble_film.swift` (no FFmpeg); a 640 × 360 proxy at 2 Mbps from the same tool | D065; the data's `delivery` block |
 
 ## The route
 
@@ -149,6 +149,44 @@ The v2 video's original synthesized score (`assets/audio/original-ambient-score.
 python3 scripts/make_score.py
 ```
 
+## Rendering and assembly (S19 step 3)
+
+`render_s18.py --render <route>` renders in Unreal; the routes are tested offline in `scripts/cinematic_shots.py`
+(`RENDER_ROUTES`):
+
+| Route | What | Size | Settings | Frames |
+| --- | --- | --- | --- | --- |
+| `storyboard` | each shot's first and last frame (the middle too if eased) | 960 × 540 | storyboard | 29 |
+| `draft` | every frame of every shot, one job per shot | 1920 × 1080 | draft: one TSR pass a frame, the final's light and detail | 2,580 |
+| `final` | every frame of every shot, one job per shot | 1920 × 1080 | final: 16 passes across the shutter (as S11) | 2,580 |
+| `stills` | the middle frame of each listed shot | 1920 × 1080 | final still: 64 passes in place | 11 |
+
+The draft judges framing, exposure, timing and the band (LOOK-003), not fine edges: one TSR pass may ghost where the
+final will not. Before rendering, the script refuses to start if the frames might not fit on the disk (their raw size
+and 5 GB to spare; about 20 GB for 2,580 full-size frames, which take about 5 GB as PNGs).
+
+Then two steps on the Mac, no Unreal:
+
+```bash
+python3 scripts/film_cut.py --frames work/s18-renders/<UTC>-draft --out work/s19-film/draft-cut.json
+swift scripts/assemble_film.swift --cut work/s19-film/draft-cut.json --out work/s19-film/draft.mp4 --sheet work/s19-film/draft-sheet.jpg --report work/s19-film/draft-report.json
+swift scripts/assemble_film.swift --cut work/s19-film/draft-cut.json --out work/s19-film/draft-proxy.mp4 --size 640x360 --bitrate 2000000 --report work/s19-film/draft-proxy-report.json
+```
+
+`film_cut.py` checks every shot's frames (all of them, no gaps, the size) and the score (stereo, 48 kHz, 16-bit, as
+long as the film), then writes the cut list: for each of the 2,730 frames, its picture, its brightness over black, and
+how much of the title and the end card shows. The fades are straight lines: shot 1 from black over its first second;
+the title fading in and out over 0.75 s; the end card fading in over 1 s on shot 14's last picture (the camera is at
+rest, so the held picture is what the camera sees) while the picture fades to black, then fading out to black over the
+last second; the first and last frames are black. `assemble_film.swift` draws each frame, writes the MP4 with the score
+and reads the whole file back: every frame decodes, the size, both lengths, the sound's format and level, the first and
+last frames black and the end card's text showing; it reports the colour of 33 probe frames (each shot's first and
+last, the fades), which the tests check. On any failure the file is removed; an existing film, sheet or report is
+never replaced. The type is Avenir Next, which comes with macOS, with a soft shadow: the title 8.5 % of the picture's
+height, its place line 4 %; the end card's name 6 % and its lines 3 %. A practice film from the storyboard pictures,
+enlarged, and the real score passed every check in about a minute
+([title and end card](../evidence/v3/s19-step3/s19-step3-type.jpg)).
+
 ## Stills (taken in S19)
 
 From each shot's camera at its middle frame, at 1920 × 1080 with the S11 still settings, all at golden hour.
@@ -214,8 +252,8 @@ python3 scripts/test_cinematic_s18.py -v
 | Bedside lamps | lit for the film (D062); not yet done in Unreal. The light alone barely shows at EV 10; the shade must glow (a material) | LOOK-007: after the storyboard (approved, D064), as its own step with before-and-after pictures; before S19 |
 | Golden hour inside | the look was approved on stills; how each room reads in the low sun is first seen in the storyboard frames | step 3 |
 | LOOK-006 | a yellow-green fringe on the bath vanities' bar handles; shot 11 keeps them small in frame | fixed before S19 (D061) |
-| LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures; unknown in Movie Render Queue frames | measured in one storyboard frame (step 3); if it shows, fixed before S19 |
-| PERF-001 | lights-on shots render slower; an offline render just waits longer. At S11's 2.9 s a frame the 2,580 shot frames take about 2.1 hours, likely more with every light on | render time measured in step 3 |
+| LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures | not in Movie Render Queue frames: none in the storyboard (S18 step 3) or in the 2,580 full-size draft frames (S19 step 4) |
+| PERF-001 | lights-on shots render slower; an offline render just waits longer | measured in S19 step 4: the draft took 17 minutes, about 0.29 s a picture pass; in step 5 the final of all 14 shots took 2 h 54 min (the living room 17 minutes, the other 13 in one run 2 h 37 min), 4.05 s a frame on average |
 | The title's place line | "Santa Isabel, Puerto Rico" or the neighbourhood's name | the owner, before S19 |
 
 ## How to change a shot

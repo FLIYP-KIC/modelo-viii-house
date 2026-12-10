@@ -305,7 +305,7 @@
   {"name": "MI_Metal_CabinetHardware_Appliance", "parent": "MI_Metal_CabinetHardware", "status": "approved",
    "base_colour": [0.56, 0.57, 0.58],
    "scalars": {"Metallic": 1.0, "Roughness": 0.5},
-   "why": "S16 step 3, a variant (object_overrides): satin stainless for the refrigerator and the wall oven's and microwave's frames and handles. At the handles' roughness 0.3 the refrigerator's large flat doors showed grain and green patches in the first pictures (Lumen's traced reflections, which stop at roughness 0.4 by default); 0.5 takes the smoother reflections. The kitchen's cabinet handles keep the house instance. Approved by the owner on the final pictures (D054)"},
+   "why": "S16 step 3, a variant (object_overrides): satin stainless for the refrigerator and the wall oven's and microwave's frames and handles. At the handles' roughness 0.3 the refrigerator's large flat doors showed grain and green patches in the first pictures (Lumen's traced reflections, which stop at roughness 0.4 by default); 0.5 takes the smoother reflections. The kitchen's cabinet handles keep the house instance. Approved by the owner on the final pictures (D054). Since S19 step 2 (LOOK-006, D065) the three bath vanities' bar handles take it too"},
   {"name": "MI_FloorTile_Ceramic_ShowerMosaic", "parent": "MI_FloorTile_Ceramic", "status": "approved",
    "scalars": {"WorldAligned": 1.0, "Roughness": 0.45, "TileSizeU_cm": 5.0, "TileSizeV_cm": 5.0, "GroutWidth_mm": 2.0, "TileOffsetU_cm": 3.0867, "TileOffsetV_cm": 0.72, "TileTintVariation": 0.05},
    "why": "S12 step 3, a room variant (object_overrides): A-6's mosaic on the two shower floors, 5 x 5 cm (the owner's choice over 2.5 cm), the house floor's colour, a little rougher for grip (0.45). Mapped from world position, since the v2 shower floors keep their own UVs; on a floor U = x and V = y in metres, so a full tile starts at the master shower floor's corner (x 1.430867, y 0.4572 m); the shared shower's edges take what falls (cuts of a few cm, as a mosaic sheet would)"},
@@ -463,7 +463,10 @@
   {"instance": "MI_Metal_CabinetHardware_Appliance", "group": "09", "blender": "Cabinet hardware",
    "objects": ["Fridge", "Fridge | doors", "Fridge | freezer drawer", "Fridge | handles",
                "Wall oven", "Wall oven | handle", "Built-in microwave", "Built-in microwave | handle"],
-   "why": "S16 step 3: the appliances' satin stainless; the kitchen's cabinet handles keep the house instance"}
+   "why": "S16 step 3: the appliances' satin stainless; the kitchen's cabinet handles keep the house instance"},
+  {"instance": "MI_Metal_CabinetHardware_Appliance", "group": "09", "blender": "Cabinet hardware",
+   "objects": ["Primary vanity v2 | handles", "GF powder vanity | handles", "UF shared vanity v2 | handles"],
+   "why": "S19 step 2 (LOOK-006, D065): the three bath vanities' bar handles take the appliances' satin stainless; at 0.3 Lumen's traced reflections gave them a yellow-green fringe (S16 step 6). The kitchen's cabinet handles keep the house instance"}
  ],
  "lookdev_instances": [
   {"name": "MI_LookDev_Grey18", "parent": "M_Arch_Opaque", "base_colour": [0.18, 0.18, 0.18],

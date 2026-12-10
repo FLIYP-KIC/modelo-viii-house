@@ -3188,6 +3188,116 @@
       "sha256": "98a2093cd950aa86f0da1279338249625af86d6bc7776477898dbd5c4da72f68"
     },
     {
+      "path": "evidence/v3/s19-step2/s19-step2-handles.jpg",
+      "bytes": 156506,
+      "sha256": "a74fddb222f130e05f9379d247d94365a43355cecaf5e2365cd4e9465cd50591"
+    },
+    {
+      "path": "evidence/v3/s19-step2/s19-step2-lamps.jpg",
+      "bytes": 191519,
+      "sha256": "9afa68fc359914f9d28acb8cb3bdc878acf8beb14aa053e76a6f07b364aa3f9d"
+    },
+    {
+      "path": "evidence/v3/s19-step2/s19-step2-rooms.jpg",
+      "bytes": 494275,
+      "sha256": "59f2ddcbb143c25d6b1cfb559bcdd1671b1e9b8df21ad0951f0fa56fe66a5109"
+    },
+    {
+      "path": "evidence/v3/s19-step3/s19-step3-type.jpg",
+      "bytes": 272972,
+      "sha256": "2857009b57ce9ccd6a4f6c25c1a8dbfbd4f852ae7d5d57dfeade4bbbf2eac96a"
+    },
+    {
+      "path": "evidence/v3/s19-step4/render-s18-render-draft-20261209T232948Z.json",
+      "bytes": 119486,
+      "sha256": "79e1fb564462c8a36d592827879b397fe36099451d8bdd7f9bf732fd104311a9"
+    },
+    {
+      "path": "evidence/v3/s19-step4/s19-step4-draft-decode.json",
+      "bytes": 9985,
+      "sha256": "35a2931c66b4b6c5c21527a0a54a14cadf02a4b45a56a3ea862e163a0b2fa19f"
+    },
+    {
+      "path": "evidence/v3/s19-step4/s19-step4-draft-proxy-decode.json",
+      "bytes": 9844,
+      "sha256": "16c9fecce609b6fd0c12a4b5accbb08a5603d36b46c5cb20c72c3c88307d0d0a"
+    },
+    {
+      "path": "evidence/v3/s19-step4/s19-step4-draft-sheet.jpg",
+      "bytes": 622937,
+      "sha256": "addadbf8cb0e4039d9677be7725c9c77ad2a2c0d103d0494e58ba93aa2e57d1b"
+    },
+    {
+      "path": "evidence/v3/s19-step5/render-s18-render-final-20261210T004317Z.json",
+      "bytes": 92454,
+      "sha256": "18a1dcbe26a65e637cf4f02841e31a38bb73f31638f5425bbade0cbb5deb3d2b"
+    },
+    {
+      "path": "evidence/v3/s19-step5/render-s18-render-final-20261210T033839Z.json",
+      "bytes": 117371,
+      "sha256": "bfe12ad29a96531542f16e1e5e5268e7deb7fdeaa88a7a01302aa92a2e948256"
+    },
+    {
+      "path": "evidence/v3/s19-step5/render-s18-render-stills-20261210T042111Z.json",
+      "bytes": 114373,
+      "sha256": "0a3d65f19ef9c02df90797499f528d0c60e06c1ba87a03a8f86244b0332cd1f1"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-final-sheet.jpg",
+      "bytes": 339277,
+      "sha256": "f98141e88e0db0bf14406825000646bfeb1fd7b241c23bc4717a2f25078823c6"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-living-edges.jpg",
+      "bytes": 63590,
+      "sha256": "5918bf07c0391c084895a643002440f442b2fa9aa526e0e86a25893212fb620d"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-living-still-edge.jpg",
+      "bytes": 57278,
+      "sha256": "2cabe843425f80df39e36f5af209269d3088ac40b0a8e509697ca004d44ee2f7"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-stills-sheet.jpg",
+      "bytes": 261365,
+      "sha256": "37832007739412b8279a3a5fd152d45129d1c815bef711e0e9324211f6e3b757"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-window-corners.jpg",
+      "bytes": 56909,
+      "sha256": "dd491f8ed820b1a1c125791a7ce9890adaa36ef3588cf281abee194fbda1de92"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-decode.json",
+      "bytes": 9976,
+      "sha256": "039fb08023084612a2638513d86ba4f17f7e430df4241d62bfb41d1581e0cd7b"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-proxy-decode.json",
+      "bytes": 9837,
+      "sha256": "c56ff77424b36ea09c153b634084653a16336e59b22b0ffa2fc33be0e48887d4"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4",
+      "bytes": 23581854,
+      "sha256": "9f5ab2a01b9b991852e818b11acd81d4892c8d0ca02825e194565394db342703"
+    },
+    {
+      "path": "evidence/v3/s19-step6/s19-step6-final-sheet.jpg",
+      "bytes": 622591,
+      "sha256": "44356e0307443df3dbe387d975f75667c592b3ddc601b538340aaf5c0cf45995"
+    },
+    {
+      "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
+      "bytes": 205738,
+      "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"
+    },
+    {
+      "path": "evidence/v3/s19-survey/A3-left-option-carport-crop.jpg",
+      "bytes": 127775,
+      "sha256": "e16cef17977a9549347c919133eabc97db66bc475d97a1b44381a2c8849a0e4c"
+    },
+    {
       "path": "evidence/v3/stair-review-2026-11-04/1-landing-before-after.jpg",
       "bytes": 57116,
       "sha256": "6fa4b4f5b26607542ce3c95282f0955e1fc72ced2a938781c569f49dcf6481a1"
@@ -3216,6 +3326,11 @@
       "path": "evidence/v3/unreal-format-test.json",
       "bytes": 49642,
       "sha256": "4305d57b7298a9799e24e5aae2a5543732986f841aa8fe3dbf256043ac866f7a"
+    },
+    {
+      "path": "evidence/v3/video-validation.json",
+      "bytes": 9817,
+      "sha256": "d0585dff03533f1c956232f2ca17b3b59a566a88b53cb6a97e4e735e0cd2fec2"
     },
     {
       "path": "exports/README.md",
@@ -3814,8 +3929,8 @@
     },
     {
       "path": "unreal/archives.json",
-      "bytes": 24393,
-      "sha256": "70f47e97a40e4d380c0a46a1212c41c922b2cf445d3554f03ec8832c55bf66cc"
+      "bytes": 25103,
+      "sha256": "f69b98285674b3d4532fc71bfbe91f8ccc68fa3b68b5ccb800369d7167478875"
     },
     {
       "path": "unreal/cinematics/s11_renders.json",
@@ -3824,23 +3939,23 @@
     },
     {
       "path": "unreal/cinematics/s18_shots.json",
-      "bytes": 16401,
-      "sha256": "90837c9cce9c1f12615b4e243c769cb9c7638b05c8cb712b847dff9737c866b4"
+      "bytes": 18592,
+      "sha256": "9ede4117d571f99a10aeecc868a5163eed3d979dc6111e02b7fda97b4fe95bdd"
     },
     {
       "path": "unreal/lighting/lighting.json",
-      "bytes": 16931,
-      "sha256": "25afeade92dbc800b5271f5cf3d49a66bade8734746209700c6c51bc7d278308"
+      "bytes": 20139,
+      "sha256": "112e6aa2eb9a9df3242347b56f9415d3ea11b5505e3badaf198008e66a0562fa"
     },
     {
       "path": "unreal/lookdev/materials.json",
-      "bytes": 58954,
-      "sha256": "63f3938809584e76390b0c99f257a73b04af682d19d3560c23e0f1dcaa4869e6"
+      "bytes": 59499,
+      "sha256": "73fb0c54ba5b13d15122950484fb4502bdbfffd775f6d668f6c6e3d632ecf21e"
     },
     {
       "path": "unreal/lookdev/views.json",
-      "bytes": 30582,
-      "sha256": "f06ba684a3defe26e9ae34e64ef5ad47b3c4d9d79ba583a9bcc4e38d30f9b5c3"
+      "bytes": 32290,
+      "sha256": "f15720f3ae8ca00cc9bead075db9a11c3397c2a4de323fd2a2218d238946fd25"
     },
     {
       "path": "unreal/site/plants.json",

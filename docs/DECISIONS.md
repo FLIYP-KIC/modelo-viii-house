@@ -680,3 +680,47 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **What it means:** the 14 shots in `unreal/cinematics/s18_shots.json` (D061–D063) are the film's shots; S19 renders them at full size without moving a camera unless the owner asks. S18's gate (storyboard approval) is met. The Unreal project was backed up as a milestone (`ModelVIII-20261208T163559Z.zip`) and the claim released.
 - **Before S19:** the bedside lamps (LOOK-007, D062's request, moved after the storyboard in step 3), LOOK-006 (the bath handles' fringe), and LOOK-003 rechecked at full size in S19's first frames.
 
+
+## D065 — the S19 step list: fixes first, a draft cut before the final render, per-shot render jobs (owner: "Approve the list", 2026-12-09)
+
+- **Trigger:** S19 step 1, the read-only survey ([session](sessions/2026-12-09-claude-s19-survey.md)); asked "Approve the S19 step list with its defaults?" The owner answered: "Approve the list".
+- **What it means:**
+  - **Step 2, the fixes before filming:** the bath vanity handles get the satin finish already used on the appliances (LOOK-006: `MI_Metal_CabinetHardware_Appliance`, roughness 0.5; the kitchen's handles keep 0.3); the eight bedside lamps and the desk lamp are lit, with a warm light in each shade and a glowing shade, in every look that has the lights on (LOOK-007). Before-and-after pictures for the owner.
+  - **The carport's side stays open as drawn** (RFI-020 stays open with the architect); nothing in Blender changes.
+  - **Step 3:** `render_s18.py` gains full-size draft, final and stills modes; a new `scripts/assemble_film.swift` joins the shots with the fade, the title, the end card and the music. Tested offline and code-reviewed before use.
+  - **Step 4, a draft cut** of the whole film at 1920 × 1080 with the quick setting, for the owner to watch before the slow render; the full-size frames checked for flicker, ghosting, exposure and LOOK-003's band.
+  - **Steps 5–7:** the final render (one shot timed first, then all 14 and the 11 stills), the joined film fully decoded and validated, then the owner's approval of the film (the plan's gate).
+  - **Choices:** the title's place line "Santa Isabel, Puerto Rico"; the music as made by `scripts/make_score.py` (91.0 s); **no master sequence** (a change to the plan's task 1): one render job per shot, joined outside Unreal, so a failed or changed shot is redone alone; delivery as an MP4, H.264 1920 × 1080 at 30 fps with AAC stereo.
+  - **Order change from the plan:** the owner sees a draft cut before the final render, so a change of timing, title or music costs a quick draft, not a second render of several hours.
+- **Why:** the plan's S19; the survey's findings (the encoder has no audio or titles; Movie Render Queue on this Mac writes frames, not video).
+
+## D066 — S19 step 2's fixes approved: satin vanity handles and lit bedside lamps (owner: "Approve", 2026-12-09)
+
+- **Trigger:** S19 step 2's before-and-after pictures at golden hour ([rooms](../evidence/v3/s19-step2/s19-step2-rooms.jpg), [lamps](../evidence/v3/s19-step2/s19-step2-lamps.jpg), [handles](../evidence/v3/s19-step2/s19-step2-handles.jpg); [session](sessions/2026-12-09-claude-s19-step2.md)); asked "Do you approve the handles and lamps as shown?" (the choices: approve, or softer shades). The owner answered: "Approve".
+- **What it means:** LOOK-006 and LOOK-007 are done. The three bath vanities' handles keep `MI_Metal_CabinetHardware_Appliance` (roughness 0.5); the nine lamps keep their warm point lights (800 lm table lamps, 450 lm desk lamp, 2700 K) and the eight table lamps' shades glow at 1,500 cd/m² in every lights-on look, flat as they read up close. The film's golden-hour look is as saved in Unreal on 2026-12-09.
+- **Why:** the green fringe is gone from all six handles; the shades read clearly as lamps that are on in the film's wide views, and nothing else in the rooms changed.
+- **Keep in mind:** `lighting_place.py` sets the shades on the staging actors, so it must run again after any `staging_place.py` run; at twilight (EV 5) the same shades would glare (`lighting.json` `shade_why`).
+
+## D067 — S19's draft cut approved for the final render (owner: "Approve the draft", 2026-12-09)
+
+- **Trigger:** S19 step 4's draft film, 91 s at 1920 × 1080 with the title, end card and score (`work/s19-film/draft.mp4`, its 640 × 360 proxy and [contact sheet](../evidence/v3/s19-step4/s19-step4-draft-sheet.jpg); [session](sessions/2026-12-09-claude-s19-step4.md)); asked "Do you approve the draft for the final render?" (the choices: approve, or changes). The owner answered: "Approve the draft".
+- **What it means:** the 14 shots' framing, exposure and timing, the cut to the score, the title ("Modelo VIII", "Santa Isabel, Puerto Rico") and the end card's six lines stand as drafted; `unreal/cinematics/s18_shots.json` and the music are not changed before the final render. Step 5 renders the same 2,580 frames with the final preset (16 passes a frame): one shot first, timed (`s04-living`, the slowest interior in the draft and the one whose window edges speckled), then the other 13, then the 11 stills. The draft's speckle on dark edges against bright windows is expected to go with the final's 16 passes; step 6 checks it.
+- **Why:** the draft passed its full decode, its colours match the frames, and the band (LOOK-003) is not in the frames; the owner saw nothing to change.
+
+## D068 — S19's final film approved: TOUR-002 and S19 done (owner: "Approve the film", 2026-12-10)
+
+- **Trigger:** S19 step 6's final film, 91 s at 1920 × 1080, 30 fps, with the title, end card and score
+  (`Modelo-VIII-film-s19.mp4` in iCloud Drive, SHA-256 `0f740b2b…c779c`; the 640 × 360
+  [proxy](../evidence/v3/s19-step6/s19-step6-final-proxy.mp4), the [contact sheet](../evidence/v3/s19-step6/s19-step6-final-sheet.jpg)
+  and [`video-validation.json`](../evidence/v3/video-validation.json); [session](sessions/2026-12-10-claude-s19-step6.md)),
+  with the 11 stills ([sheet](../evidence/v3/s19-step5/s19-step5-stills-sheet.jpg)); asked "Do you approve the final
+  film?" (the choices: approve, or changes). The owner answered: "Approve the film".
+- **What it means:** the film and the 11 stills stand as delivered; S19's gate (the cut review) is met, TOUR-002 is
+  done and S19 is done once the Unreal project is backed up as a milestone with Unreal closed and the claim released.
+  The PR stays a draft until the owner asks to merge.
+- **Left as they are, not answered:** LOOK-008 (soft light spots where window frame pieces meet) stays open in the
+  backlog for the owner to accept or have fixed later; the living room still stays as rendered (the film's frame 104
+  can replace it if the owner asks).
+- **Why:** both files passed the full decode (every frame and the sound), the colours match the rendered frames, every
+  shot was reviewed, and the owner, watching it, approved it.
+

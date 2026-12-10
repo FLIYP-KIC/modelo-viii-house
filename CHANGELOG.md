@@ -1,5 +1,50 @@
 # Changelog
 
+## 2026-12-10 — S19 merged
+
+- PR #29 (S19: the final film, its stills and the fixes before filming) is merged into main at the owner's request.
+
+## 2026-12-10 — S19 step 7: the film approved
+
+- The owner approved the final film ("Approve the film"). The final marketing film (TOUR-002) is done; the Unreal project's milestone backup follows with Unreal closed.
+- The Unreal project is backed up to iCloud Drive as a milestone (checked) and released. S19 is done.
+
+## 2026-12-10 — S19 step 6: the final film
+
+- The final film is joined: 91 seconds at full HD with the title, the end card and the music. Every frame and the whole sound track were decoded back and checked, and its colours match the rendered frames.
+- The film and the 11 stills are kept in iCloud Drive (copies checked); a small phone-size copy and the contact sheet are in the repository. It waits for the owner's approval.
+
+## 2026-12-09 — S19 step 5: the final render
+
+- The living room's final frames are made (17 minutes, smooth edges); the other 13 shots will take about 2½ to 3 hours. Faint light spots where the window frame pieces meet are logged (LOOK-008).
+- All 14 shots' final frames are made: the other 13 in 2 hours 37 minutes, 2,580 frames in all, every one checked. They match the approved draft's brightness, with no flicker. Next: the 11 stills, then the film is joined.
+- The 11 still pictures are made (8 minutes) and checked: four outside views and seven rooms at the final quality. Step 5 is done.
+
+## 2026-12-09 — S19 step 4: the draft cut
+
+- The owner started step 4: every frame of the film rendered quickly in Unreal and joined into a draft for the owner to judge before the slow final render. Unreal is claimed for the render, which changes nothing in the levels.
+- The draft film is made: every frame of the 14 shots rendered in Unreal in 17 minutes and joined with the title, the end card and the music into a 91-second film that passed its full check. It waits for the owner's review.
+- The faint band seen in editor pictures (LOOK-003) is not in the film's frames.
+- The owner approved the draft ("Approve the draft"): the final render starts with one shot, timed.
+
+## 2026-12-09 — S19 step 3: the render modes and the film assembly
+
+- The film can now be rendered at full size in Unreal: a quick draft for checking, the final, and the 11 stills.
+- Two new tools join the rendered frames into the finished film on the Mac: the fade from black, the opening title, the end card and the music, in one MP4 that is checked by decoding all of it.
+- Tested on made-up frames and code-reviewed; a practice film from the storyboard pictures and the real music passed every check. Unreal was not needed.
+
+## 2026-12-09 — S19 step 2: the bath handles and the bedside lamps
+
+- The owner approved the S19 step list (D065).
+- The bath vanities' bar handles get the appliances' satin finish, which removes their yellow-green fringe (LOOK-006).
+- The bedside lamps light up with the house lights: a warm bulb in each, and the table lamps' shades glow (LOOK-007).
+- Both fixes are in Unreal and the owner approved the before-and-after pictures (D066, `evidence/v3/s19-step2/`). Step 2 is done.
+
+## 2026-12-09 — S19 started: the final film survey
+
+- S19's survey lists what the final film needs and proposes seven steps for the owner's approval, with a draft cut before the slow final render.
+- RFI-020: the carport's side is drawn open (9'-0"), and the model matches; with the glass garage door it leaves the garage open, so the architect is asked how it should close.
+
 ## 2026-12-09 — S18 merged
 
 - PR #28 (S18: the shot list, the film plan and the approved storyboard) is merged into main at the owner's request.

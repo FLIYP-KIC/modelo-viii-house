@@ -1,0 +1,6198 @@
+{
+ "run_at_utc": "2026-12-10T01:01:14+00:00",
+ "mode": "render",
+ "data_file": "unreal/cinematics/s18_shots.json",
+ "sublevel": "/Game/House/Maps/L_House_Cinematics",
+ "persistent_level": "/Game/House/Maps/L_House",
+ "engine_version": "5.8.4-58902052+++UE5+Release-5.8",
+ "checks": [
+  {
+   "name": "cameras: exactly the expected set",
+   "status": "passed",
+   "expected": [
+    "s01-aerial",
+    "s02-front",
+    "s03-walk",
+    "s04-living",
+    "s05-dining",
+    "s06-kitchen",
+    "s07-detail",
+    "s08-family",
+    "s09-stair",
+    "s10-master",
+    "s11-master-bath",
+    "s12-bedroom1",
+    "s13-rear",
+    "s14-aerial-out"
+   ],
+   "actual": [
+    "Film s01-aerial",
+    "Film s02-front",
+    "Film s03-walk",
+    "Film s04-living",
+    "Film s05-dining",
+    "Film s06-kitchen",
+    "Film s07-detail",
+    "Film s08-family",
+    "Film s09-stair",
+    "Film s10-master",
+    "Film s11-master-bath",
+    "Film s12-bedroom1",
+    "Film s13-rear",
+    "Film s14-aerial-out"
+   ]
+  },
+  {
+   "name": "no film actors outside the sub-level",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "no other assets in the content folder",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "lighting: the golden-hour look is placed",
+   "status": "passed",
+   "expected": "golden-hour",
+   "actual": "golden-hour"
+  },
+  {
+   "name": "s01-aerial camera: location",
+   "status": "passed",
+   "expected": [
+    384.0,
+    5600.0,
+    3400.0
+   ],
+   "actual": [
+    384.0,
+    5600.0,
+    3400.0
+   ]
+  },
+  {
+   "name": "s01-aerial camera: rotation",
+   "status": "passed",
+   "expected": [
+    -26.5651,
+    -90.0,
+    0.0
+   ],
+   "actual": [
+    -26.5651,
+    -90.0,
+    0.0
+   ]
+  },
+  {
+   "name": "s01-aerial camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s01-aerial camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s01-aerial camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "s01-aerial camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s01-aerial camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s01-aerial camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "s01-aerial camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s01-aerial sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_01_Aerial",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_01_Aerial.LS_S18_01_Aerial' (0x48ddde82080) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s01-aerial sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    0,
+    240
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s01-aerial",
+   "actual": [
+    "Film s01-aerial",
+    1
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=2E0A1929274EDE6C931DEA8FC330F499,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=2E0A1929274EDE6C931DEA8FC330F499,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s01-aerial sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s01-aerial sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     384
+    ],
+    [
+     239,
+     384
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     384.0
+    ],
+    [
+     239,
+     384.0
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     5600
+    ],
+    [
+     239,
+     4200
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     5600.0
+    ],
+    [
+     239,
+     4200.0
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     3400
+    ],
+    [
+     239,
+     2600
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     3400.0
+    ],
+    [
+     239,
+     2600.0
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     239,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     239,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -26.5651
+    ],
+    [
+     239,
+     -25.6022
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -26.5651
+    ],
+    [
+     239,
+     -25.6022
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -90.0
+    ],
+    [
+     239,
+     -90.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -90.0
+    ],
+    [
+     239,
+     -90.0
+    ]
+   ]
+  },
+  {
+   "name": "s01-aerial sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front camera: location",
+   "status": "passed",
+   "expected": [
+    384.0,
+    1650.0,
+    150.0
+   ],
+   "actual": [
+    384.0,
+    1650.0,
+    150.0
+   ]
+  },
+  {
+   "name": "s02-front camera: rotation",
+   "status": "passed",
+   "expected": [
+    3.0,
+    -90.0,
+    0.0
+   ],
+   "actual": [
+    3.0,
+    -90.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s02-front camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s02-front camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s02-front camera: current_focal_length",
+   "status": "passed",
+   "expected": "28.0",
+   "actual": "28.0"
+  },
+  {
+   "name": "s02-front camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s02-front camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s02-front camera: horizontal field of view",
+   "status": "passed",
+   "expected": 65.47,
+   "actual": 65.47
+  },
+  {
+   "name": "s02-front camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s02-front sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_02_Front",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_02_Front.LS_S18_02_Front' (0x48ddde83700) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s02-front sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s02-front sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "s02-front sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s02-front",
+   "actual": [
+    "Film s02-front",
+    1
+   ]
+  },
+  {
+   "name": "s02-front sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=A679F7F76C4D0C5E778CBBADB73DBEF1,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=A679F7F76C4D0C5E778CBBADB73DBEF1,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s02-front sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s02-front sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     384
+    ],
+    [
+     179,
+     384
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     384.0
+    ],
+    [
+     179,
+     384.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     1650
+    ],
+    [
+     179,
+     1450
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     1650.0
+    ],
+    [
+     179,
+     1450.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     150
+    ],
+    [
+     179,
+     150
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     150.0
+    ],
+    [
+     179,
+     150.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     3.0
+    ],
+    [
+     179,
+     3.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     3.0
+    ],
+    [
+     179,
+     3.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -90.0
+    ],
+    [
+     179,
+     -90.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -90.0
+    ],
+    [
+     179,
+     -90.0
+    ]
+   ]
+  },
+  {
+   "name": "s02-front sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk camera: location",
+   "status": "passed",
+   "expected": [
+    -50.0,
+    380.0,
+    150.0
+   ],
+   "actual": [
+    -50.0,
+    380.0,
+    150.0
+   ]
+  },
+  {
+   "name": "s03-walk camera: rotation",
+   "status": "passed",
+   "expected": [
+    -6.0,
+    -82.0,
+    0.0
+   ],
+   "actual": [
+    -6.0,
+    -82.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s03-walk camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s03-walk camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s03-walk camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s03-walk camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s03-walk camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s03-walk camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s03-walk camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s03-walk sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_03_Walk",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_03_Walk.LS_S18_03_Walk' (0x48ddde86680) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s03-walk sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s03-walk sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "s03-walk sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s03-walk",
+   "actual": [
+    "Film s03-walk",
+    1
+   ]
+  },
+  {
+   "name": "s03-walk sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=921F9F7E7B4B7DAEEE26B585A50E22E3,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=921F9F7E7B4B7DAEEE26B585A50E22E3,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s03-walk sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s03-walk sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -50
+    ],
+    [
+     179,
+     -30
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -50.0
+    ],
+    [
+     179,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     380
+    ],
+    [
+     179,
+     270
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     380.0
+    ],
+    [
+     179,
+     270.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     150
+    ],
+    [
+     179,
+     150
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     150.0
+    ],
+    [
+     179,
+     150.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -6.0
+    ],
+    [
+     179,
+     -6.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -6.0
+    ],
+    [
+     179,
+     -6.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -82.0
+    ],
+    [
+     179,
+     -75.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -82.0
+    ],
+    [
+     179,
+     -75.0
+    ]
+   ]
+  },
+  {
+   "name": "s03-walk sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living camera: location",
+   "status": "passed",
+   "expected": [
+    290.0,
+    -820.0,
+    170.0
+   ],
+   "actual": [
+    290.0,
+    -820.0,
+    170.0
+   ]
+  },
+  {
+   "name": "s04-living camera: rotation",
+   "status": "passed",
+   "expected": [
+    -4.0,
+    -100.0,
+    0.0
+   ],
+   "actual": [
+    -4.0,
+    -100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "s04-living camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s04-living camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s04-living camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s04-living camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s04-living camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s04-living camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s04-living camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s04-living sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_04_Living",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_04_Living.LS_S18_04_Living' (0x48ddde81a40) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s04-living sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s04-living sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    0,
+    210
+   ]
+  },
+  {
+   "name": "s04-living sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s04-living",
+   "actual": [
+    "Film s04-living",
+    1
+   ]
+  },
+  {
+   "name": "s04-living sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=B5EA23DDC5402D333617BC844058F002,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=B5EA23DDC5402D333617BC844058F002,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s04-living sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s04-living sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     290
+    ],
+    [
+     209,
+     305
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     290.0
+    ],
+    [
+     209,
+     305.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -820
+    ],
+    [
+     209,
+     -1030
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -820.0
+    ],
+    [
+     209,
+     -1030.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     170
+    ],
+    [
+     209,
+     170
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     170.0
+    ],
+    [
+     209,
+     170.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -4.0
+    ],
+    [
+     209,
+     -3.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -4.0
+    ],
+    [
+     209,
+     -3.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -100.0
+    ],
+    [
+     209,
+     -78.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -100.0
+    ],
+    [
+     209,
+     -78.0
+    ]
+   ]
+  },
+  {
+   "name": "s04-living sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining camera: location",
+   "status": "passed",
+   "expected": [
+    70.0,
+    -1115.0,
+    160.0
+   ],
+   "actual": [
+    70.0,
+    -1115.0,
+    160.0
+   ]
+  },
+  {
+   "name": "s05-dining camera: rotation",
+   "status": "passed",
+   "expected": [
+    -12.0,
+    -62.0,
+    0.0
+   ],
+   "actual": [
+    -12.0,
+    -62.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s05-dining camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s05-dining camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s05-dining camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "s05-dining camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s05-dining camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s05-dining camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "s05-dining camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s05-dining sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_05_Dining",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_05_Dining.LS_S18_05_Dining' (0x48ddde80a00) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s05-dining sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s05-dining sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "s05-dining sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s05-dining",
+   "actual": [
+    "Film s05-dining",
+    1
+   ]
+  },
+  {
+   "name": "s05-dining sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=E67B8BFC2A408769375C9C954A95F7F7,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=E67B8BFC2A408769375C9C954A95F7F7,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s05-dining sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s05-dining sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     70
+    ],
+    [
+     179,
+     170
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     70.0
+    ],
+    [
+     179,
+     170.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1115
+    ],
+    [
+     179,
+     -1070
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1115.0
+    ],
+    [
+     179,
+     -1070.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     160
+    ],
+    [
+     179,
+     160
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     160.0
+    ],
+    [
+     179,
+     160.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     179,
+     -12.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     179,
+     -12.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -62.0
+    ],
+    [
+     179,
+     -68.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -62.0
+    ],
+    [
+     179,
+     -68.0
+    ]
+   ]
+  },
+  {
+   "name": "s05-dining sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen camera: location",
+   "status": "passed",
+   "expected": [
+    600.0,
+    -1420.0,
+    160.0
+   ],
+   "actual": [
+    600.0,
+    -1420.0,
+    160.0
+   ]
+  },
+  {
+   "name": "s06-kitchen camera: rotation",
+   "status": "passed",
+   "expected": [
+    -12.0,
+    98.0,
+    0.0
+   ],
+   "actual": [
+    -12.0,
+    98.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s06-kitchen camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s06-kitchen camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s06-kitchen camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s06-kitchen camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s06-kitchen camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s06-kitchen camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s06-kitchen camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s06-kitchen sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_06_Kitchen",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_06_Kitchen.LS_S18_06_Kitchen' (0x48ddde86e00) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s06-kitchen sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    0,
+    180
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s06-kitchen",
+   "actual": [
+    "Film s06-kitchen",
+    1
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=747773F426433598CF24CF97356DB337,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=747773F426433598CF24CF97356DB337,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s06-kitchen sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s06-kitchen sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    180
+   ],
+   "actual": [
+    [
+     0,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     600
+    ],
+    [
+     179,
+     520
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     600.0
+    ],
+    [
+     179,
+     520.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1420
+    ],
+    [
+     179,
+     -1400
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1420.0
+    ],
+    [
+     179,
+     -1400.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     160
+    ],
+    [
+     179,
+     160
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     160.0
+    ],
+    [
+     179,
+     160.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     179,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     179,
+     -12.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     179,
+     -12.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     98.0
+    ],
+    [
+     179,
+     84.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     98.0
+    ],
+    [
+     179,
+     84.0
+    ]
+   ]
+  },
+  {
+   "name": "s06-kitchen sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail camera: location",
+   "status": "passed",
+   "expected": [
+    536.0,
+    -1246.0,
+    122.0
+   ],
+   "actual": [
+    536.0,
+    -1246.0,
+    122.0
+   ]
+  },
+  {
+   "name": "s07-detail camera: rotation",
+   "status": "passed",
+   "expected": [
+    -11.0685,
+    76.0683,
+    0.0
+   ],
+   "actual": [
+    -11.0685,
+    76.0683,
+    -0.0
+   ]
+  },
+  {
+   "name": "s07-detail camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s07-detail camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s07-detail camera: current_focal_length",
+   "status": "passed",
+   "expected": "50.0",
+   "actual": "50.0"
+  },
+  {
+   "name": "s07-detail camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s07-detail camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s07-detail camera: horizontal field of view",
+   "status": "passed",
+   "expected": 39.598,
+   "actual": 39.598
+  },
+  {
+   "name": "s07-detail camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s07-detail sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_07_Detail",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_07_Detail.LS_S18_07_Detail' (0x48ddde876c0) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s07-detail sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s07-detail sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    0,
+    150
+   ]
+  },
+  {
+   "name": "s07-detail sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s07-detail",
+   "actual": [
+    "Film s07-detail",
+    1
+   ]
+  },
+  {
+   "name": "s07-detail sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=D64781759D4F9652BAE604A0FF5F3598,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=D64781759D4F9652BAE604A0FF5F3598,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s07-detail sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s07-detail sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     536
+    ],
+    [
+     149,
+     541
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     536.0
+    ],
+    [
+     149,
+     541.0
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1246
+    ],
+    [
+     149,
+     -1228
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1246.0
+    ],
+    [
+     149,
+     -1228.0
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     122
+    ],
+    [
+     149,
+     119
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     122.0
+    ],
+    [
+     149,
+     119.0
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -11.0685
+    ],
+    [
+     149,
+     -11.3835
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -11.0685
+    ],
+    [
+     149,
+     -11.3835
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     76.0683
+    ],
+    [
+     149,
+     76.3287
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     76.0683
+    ],
+    [
+     149,
+     76.3287
+    ]
+   ]
+  },
+  {
+   "name": "s07-detail sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family camera: location",
+   "status": "passed",
+   "expected": [
+    680.0,
+    -1200.0,
+    155.0
+   ],
+   "actual": [
+    680.0,
+    -1200.0,
+    155.0
+   ]
+  },
+  {
+   "name": "s08-family camera: rotation",
+   "status": "passed",
+   "expected": [
+    -12.0,
+    -136.0,
+    0.0
+   ],
+   "actual": [
+    -12.0,
+    -136.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s08-family camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s08-family camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s08-family camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "s08-family camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s08-family camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s08-family camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "s08-family camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s08-family sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_08_Family",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_08_Family.LS_S18_08_Family' (0x48ddde86900) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s08-family sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s08-family sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    0,
+    150
+   ]
+  },
+  {
+   "name": "s08-family sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s08-family",
+   "actual": [
+    "Film s08-family",
+    1
+   ]
+  },
+  {
+   "name": "s08-family sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=8C9B60682D46E12BC52F779EDFA7183B,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=8C9B60682D46E12BC52F779EDFA7183B,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s08-family sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s08-family sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     680
+    ],
+    [
+     149,
+     660
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     680.0
+    ],
+    [
+     149,
+     660.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1200
+    ],
+    [
+     149,
+     -1260
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1200.0
+    ],
+    [
+     149,
+     -1260.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     155
+    ],
+    [
+     149,
+     155
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     155.0
+    ],
+    [
+     149,
+     155.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     149,
+     -12.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     149,
+     -12.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -136.0
+    ],
+    [
+     149,
+     -126.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -136.0
+    ],
+    [
+     149,
+     -126.0
+    ]
+   ]
+  },
+  {
+   "name": "s08-family sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair camera: location",
+   "status": "passed",
+   "expected": [
+    390.0,
+    -830.0,
+    160.0
+   ],
+   "actual": [
+    390.0,
+    -830.0,
+    160.0
+   ]
+  },
+  {
+   "name": "s09-stair camera: rotation",
+   "status": "passed",
+   "expected": [
+    -12.0,
+    6.0,
+    0.0
+   ],
+   "actual": [
+    -12.0,
+    6.0,
+    0.0
+   ]
+  },
+  {
+   "name": "s09-stair camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s09-stair camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s09-stair camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s09-stair camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s09-stair camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s09-stair camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s09-stair camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s09-stair sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_09_Stair",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_09_Stair.LS_S18_09_Stair' (0x48ddde87800) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s09-stair sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s09-stair sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    0,
+    150
+   ]
+  },
+  {
+   "name": "s09-stair sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s09-stair",
+   "actual": [
+    "Film s09-stair",
+    1
+   ]
+  },
+  {
+   "name": "s09-stair sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=6D493B32E246EDF94DE0BA96A0C9CAB8,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=6D493B32E246EDF94DE0BA96A0C9CAB8,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s09-stair sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s09-stair sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     390
+    ],
+    [
+     149,
+     410
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     390.0
+    ],
+    [
+     149,
+     410.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -830
+    ],
+    [
+     149,
+     -830
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -830.0
+    ],
+    [
+     149,
+     -830.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     160
+    ],
+    [
+     149,
+     172
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     160.0
+    ],
+    [
+     149,
+     172.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     149,
+     10.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -12.0
+    ],
+    [
+     149,
+     10.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     6.0
+    ],
+    [
+     149,
+     6.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     6.0
+    ],
+    [
+     149,
+     6.0
+    ]
+   ]
+  },
+  {
+   "name": "s09-stair sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master camera: location",
+   "status": "passed",
+   "expected": [
+    340.0,
+    -440.0,
+    420.0
+   ],
+   "actual": [
+    340.0,
+    -440.0,
+    420.0
+   ]
+  },
+  {
+   "name": "s10-master camera: rotation",
+   "status": "passed",
+   "expected": [
+    -11.0,
+    30.0,
+    0.0
+   ],
+   "actual": [
+    -11.0,
+    30.0,
+    0.0
+   ]
+  },
+  {
+   "name": "s10-master camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s10-master camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s10-master camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s10-master camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s10-master camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s10-master camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s10-master camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s10-master sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_10_Master",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_10_Master.LS_S18_10_Master' (0x48ddde87e40) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s10-master sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s10-master sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    0,
+    210
+   ]
+  },
+  {
+   "name": "s10-master sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s10-master",
+   "actual": [
+    "Film s10-master",
+    1
+   ]
+  },
+  {
+   "name": "s10-master sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=43A5614B7B4514043BEBCBAE59280E6E,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=43A5614B7B4514043BEBCBAE59280E6E,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s10-master sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s10-master sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     340
+    ],
+    [
+     209,
+     390
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     340.0
+    ],
+    [
+     209,
+     390.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -440
+    ],
+    [
+     209,
+     -406
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -440.0
+    ],
+    [
+     209,
+     -406.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     420
+    ],
+    [
+     209,
+     420
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     420.0
+    ],
+    [
+     209,
+     420.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -11.0
+    ],
+    [
+     209,
+     -9.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -11.0
+    ],
+    [
+     209,
+     -9.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     30.0
+    ],
+    [
+     209,
+     38.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     30.0
+    ],
+    [
+     209,
+     38.0
+    ]
+   ]
+  },
+  {
+   "name": "s10-master sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath camera: location",
+   "status": "passed",
+   "expected": [
+    285.0,
+    -435.0,
+    430.0
+   ],
+   "actual": [
+    285.0,
+    -435.0,
+    430.0
+   ]
+  },
+  {
+   "name": "s11-master-bath camera: rotation",
+   "status": "passed",
+   "expected": [
+    -28.0,
+    125.0,
+    0.0
+   ],
+   "actual": [
+    -28.0,
+    125.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s11-master-bath camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s11-master-bath camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s11-master-bath camera: current_focal_length",
+   "status": "passed",
+   "expected": "20.0",
+   "actual": "20.0"
+  },
+  {
+   "name": "s11-master-bath camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s11-master-bath camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s11-master-bath camera: horizontal field of view",
+   "status": "passed",
+   "expected": 83.974,
+   "actual": 83.974
+  },
+  {
+   "name": "s11-master-bath camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s11-master-bath sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_11_MasterBath",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_11_MasterBath.LS_S18_11_MasterBath' (0x48ddde894c0) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s11-master-bath sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    0,
+    150
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s11-master-bath",
+   "actual": [
+    "Film s11-master-bath",
+    1
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=52229BD81B4C617D858DEBBD47380EDE,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=52229BD81B4C617D858DEBBD47380EDE,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s11-master-bath sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s11-master-bath sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     285
+    ],
+    [
+     149,
+     285
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     285.0
+    ],
+    [
+     149,
+     285.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -435
+    ],
+    [
+     149,
+     -435
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -435.0
+    ],
+    [
+     149,
+     -435.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     430
+    ],
+    [
+     149,
+     430
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     430.0
+    ],
+    [
+     149,
+     430.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -28.0
+    ],
+    [
+     149,
+     -28.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -28.0
+    ],
+    [
+     149,
+     -28.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     125.0
+    ],
+    [
+     149,
+     145.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     125.0
+    ],
+    [
+     149,
+     145.0
+    ]
+   ]
+  },
+  {
+   "name": "s11-master-bath sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 camera: location",
+   "status": "passed",
+   "expected": [
+    685.0,
+    -1290.0,
+    420.0
+   ],
+   "actual": [
+    685.0,
+    -1290.0,
+    420.0
+   ]
+  },
+  {
+   "name": "s12-bedroom1 camera: rotation",
+   "status": "passed",
+   "expected": [
+    -14.0,
+    -129.0,
+    0.0
+   ],
+   "actual": [
+    -14.0,
+    -129.0,
+    0.0
+   ]
+  },
+  {
+   "name": "s12-bedroom1 camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s12-bedroom1 camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s12-bedroom1 camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "s12-bedroom1 camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s12-bedroom1 camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s12-bedroom1 camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "s12-bedroom1 camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s12-bedroom1 sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_12_Bedroom1",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_12_Bedroom1.LS_S18_12_Bedroom1' (0x48ddde89100) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s12-bedroom1 sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    0,
+    150
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s12-bedroom1",
+   "actual": [
+    "Film s12-bedroom1",
+    1
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=DEA53BAC144DFD3DF551D99847C27A4B,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=DEA53BAC144DFD3DF551D99847C27A4B,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s12-bedroom1 sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s12-bedroom1 sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    150
+   ],
+   "actual": [
+    [
+     0,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     685
+    ],
+    [
+     149,
+     657
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     685.0
+    ],
+    [
+     149,
+     657.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1290
+    ],
+    [
+     149,
+     -1325
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1290.0
+    ],
+    [
+     149,
+     -1325.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     420
+    ],
+    [
+     149,
+     420
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     420.0
+    ],
+    [
+     149,
+     420.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     149,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -14.0
+    ],
+    [
+     149,
+     -14.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -14.0
+    ],
+    [
+     149,
+     -14.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -129.0
+    ],
+    [
+     149,
+     -129.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -129.0
+    ],
+    [
+     149,
+     -129.0
+    ]
+   ]
+  },
+  {
+   "name": "s12-bedroom1 sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear camera: location",
+   "status": "passed",
+   "expected": [
+    384.0,
+    -3080.0,
+    620.0
+   ],
+   "actual": [
+    384.0,
+    -3080.0,
+    620.0
+   ]
+  },
+  {
+   "name": "s13-rear camera: rotation",
+   "status": "passed",
+   "expected": [
+    -16.0,
+    90.0,
+    0.0
+   ],
+   "actual": [
+    -16.0,
+    90.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "s13-rear camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s13-rear camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s13-rear camera: current_focal_length",
+   "status": "passed",
+   "expected": "28.0",
+   "actual": "28.0"
+  },
+  {
+   "name": "s13-rear camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s13-rear camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s13-rear camera: horizontal field of view",
+   "status": "passed",
+   "expected": 65.47,
+   "actual": 65.47
+  },
+  {
+   "name": "s13-rear camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s13-rear sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_13_Rear",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_13_Rear.LS_S18_13_Rear' (0x48ddde89ec0) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s13-rear sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s13-rear sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    0,
+    210
+   ]
+  },
+  {
+   "name": "s13-rear sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s13-rear",
+   "actual": [
+    "Film s13-rear",
+    1
+   ]
+  },
+  {
+   "name": "s13-rear sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=382FB48CB84A4AF4FE795FA2458707D1,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=382FB48CB84A4AF4FE795FA2458707D1,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s13-rear sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s13-rear sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    210
+   ],
+   "actual": [
+    [
+     0,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     384
+    ],
+    [
+     209,
+     384
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     384.0
+    ],
+    [
+     209,
+     384.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -3080
+    ],
+    [
+     209,
+     -2930
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -3080.0
+    ],
+    [
+     209,
+     -2930.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     620
+    ],
+    [
+     209,
+     620
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     620.0
+    ],
+    [
+     209,
+     620.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Location.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     209,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.X linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -16.0
+    ],
+    [
+     209,
+     -17.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -16.0
+    ],
+    [
+     209,
+     -17.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.Y linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     90.0
+    ],
+    [
+     209,
+     90.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     90.0
+    ],
+    [
+     209,
+     90.0
+    ]
+   ]
+  },
+  {
+   "name": "s13-rear sequence: Rotation.Z linear",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>",
+    "<RichCurveInterpMode.RCIM_LINEAR: 0>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out camera: location",
+   "status": "passed",
+   "expected": [
+    2635.0,
+    -1730.0,
+    1800.0
+   ],
+   "actual": [
+    2635.0,
+    -1730.0,
+    1800.0
+   ]
+  },
+  {
+   "name": "s14-aerial-out camera: rotation",
+   "status": "passed",
+   "expected": [
+    -30.9609,
+    154.4086,
+    0.0
+   ],
+   "actual": [
+    -30.9609,
+    154.4086,
+    -0.0
+   ]
+  },
+  {
+   "name": "s14-aerial-out camera: sensor_width",
+   "status": "passed",
+   "expected": "36.0",
+   "actual": "36.0"
+  },
+  {
+   "name": "s14-aerial-out camera: sensor_height",
+   "status": "passed",
+   "expected": "20.25",
+   "actual": "20.25"
+  },
+  {
+   "name": "s14-aerial-out camera: current_focal_length",
+   "status": "passed",
+   "expected": "24.0",
+   "actual": "24.0"
+  },
+  {
+   "name": "s14-aerial-out camera: current_aperture",
+   "status": "passed",
+   "expected": "8.0",
+   "actual": "8.0"
+  },
+  {
+   "name": "s14-aerial-out camera: exposure_method",
+   "status": "passed",
+   "expected": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>",
+   "actual": "<CameraExposureMethod.DO_NOT_OVERRIDE: 0>"
+  },
+  {
+   "name": "s14-aerial-out camera: horizontal field of view",
+   "status": "passed",
+   "expected": 73.74,
+   "actual": 73.74
+  },
+  {
+   "name": "s14-aerial-out camera: focus off",
+   "status": "passed",
+   "expected": "<CameraFocusMethod.DISABLE: 3>",
+   "actual": "<CameraFocusMethod.DISABLE: 3>"
+  },
+  {
+   "name": "s14-aerial-out sequence: exists",
+   "status": "passed",
+   "expected": "/Game/House/Cinematics/S18/LS_S18_14_AerialOut",
+   "actual": "<Object '/Game/House/Cinematics/S18/LS_S18_14_AerialOut.LS_S18_14_AerialOut' (0x48ddde89880) Class 'LevelSequence'>"
+  },
+  {
+   "name": "s14-aerial-out sequence: frame rate",
+   "status": "passed",
+   "expected": [
+    30,
+    1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    0,
+    240
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: bound to its camera only",
+   "status": "passed",
+   "expected": "Film s14-aerial-out",
+   "actual": [
+    "Film s14-aerial-out",
+    1
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: one camera cut over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: camera cut uses the camera",
+   "status": "passed",
+   "expected": "(Guid=FD1AC160BE4263ADB65B1D811B15F285,SequenceID=0,ResolveParentIndex=0)",
+   "actual": "(Guid=FD1AC160BE4263ADB65B1D811B15F285,SequenceID=0,ResolveParentIndex=0)"
+  },
+  {
+   "name": "s14-aerial-out sequence: one transform track",
+   "status": "passed",
+   "expected": 1,
+   "actual": 1
+  },
+  {
+   "name": "s14-aerial-out sequence: one transform section over the playback range",
+   "status": "passed",
+   "expected": [
+    0,
+    240
+   ],
+   "actual": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     2635
+    ],
+    [
+     239,
+     3447
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     2635.0
+    ],
+    [
+     239,
+     3447.0
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.X ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.X at frame 119",
+   "status": "passed",
+   "expected": 3242.298,
+   "actual": 3242.298
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -1730
+    ],
+    [
+     239,
+     -2119
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -1730.0
+    ],
+    [
+     239,
+     -2119.0
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Y ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Y at frame 119",
+   "status": "passed",
+   "expected": -2020.934,
+   "actual": -2020.934
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     1800
+    ],
+    [
+     239,
+     2900
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     1800.0
+    ],
+    [
+     239,
+     2900.0
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Z ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Location.Z at frame 119",
+   "status": "passed",
+   "expected": 2622.694,
+   "actual": 2622.694
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.X keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     0.0
+    ],
+    [
+     239,
+     0.0
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     0.0
+    ],
+    [
+     239,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.X ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.X at frame 119",
+   "status": "passed",
+   "expected": 0.0,
+   "actual": 0.0
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Y keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     -30.9609
+    ],
+    [
+     239,
+     -37.4
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     -30.9609
+    ],
+    [
+     239,
+     -37.4
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Y ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Y at frame 119",
+   "status": "passed",
+   "expected": -35.777,
+   "actual": -35.777
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Z keys",
+   "status": "passed",
+   "expected": [
+    [
+     0,
+     154.4086
+    ],
+    [
+     239,
+     154.407
+    ]
+   ],
+   "actual": [
+    [
+     0,
+     154.4086
+    ],
+    [
+     239,
+     154.407
+    ]
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Z ease-out",
+   "status": "passed",
+   "expected": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ],
+   "actual": [
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>",
+    "<RichCurveInterpMode.RCIM_CUBIC: 2>"
+   ]
+  },
+  {
+   "name": "s14-aerial-out sequence: Rotation.Z at frame 119",
+   "status": "passed",
+   "expected": 154.407,
+   "actual": 154.407
+  },
+  {
+   "name": "levels saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  },
+  {
+   "name": "sequences saved",
+   "status": "passed",
+   "expected": [],
+   "actual": []
+  }
+ ],
+ "route": "final",
+ "preset": "final",
+ "what": "every frame of each shot at full size with the final settings",
+ "look": "golden-hour",
+ "shots": [
+  "s01-aerial",
+  "s02-front",
+  "s03-walk",
+  "s05-dining",
+  "s06-kitchen",
+  "s07-detail",
+  "s08-family",
+  "s09-stair",
+  "s10-master",
+  "s11-master-bath",
+  "s12-bedroom1",
+  "s13-rear",
+  "s14-aerial-out"
+ ],
+ "size_px": [
+  1920,
+  1080
+ ],
+ "folder": "work/s18-renders/20261210T010114Z-final",
+ "started_at_utc": "2026-12-10T01:01:14+00:00",
+ "exposure_offset": 0.0,
+ "scale_cube_hidden": "SCALE_REF_1m_cube",
+ "disk_free_bytes_before": 92983230464,
+ "disk_bound_bytes": 25026437120,
+ "jobs": {
+  "s01-aerial": {
+   "shot": "s01-aerial",
+   "range": null,
+   "kind": "move",
+   "frames": 240,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s01-aerial\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s01-aerial"
+  },
+  "s02-front": {
+   "shot": "s02-front",
+   "range": null,
+   "kind": "move",
+   "frames": 180,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s02-front\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s02-front"
+  },
+  "s03-walk": {
+   "shot": "s03-walk",
+   "range": null,
+   "kind": "move",
+   "frames": 180,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s03-walk\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s03-walk"
+  },
+  "s05-dining": {
+   "shot": "s05-dining",
+   "range": null,
+   "kind": "move",
+   "frames": 180,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s05-dining\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s05-dining"
+  },
+  "s06-kitchen": {
+   "shot": "s06-kitchen",
+   "range": null,
+   "kind": "move",
+   "frames": 180,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s06-kitchen\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s06-kitchen"
+  },
+  "s07-detail": {
+   "shot": "s07-detail",
+   "range": null,
+   "kind": "move",
+   "frames": 150,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s07-detail\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s07-detail"
+  },
+  "s08-family": {
+   "shot": "s08-family",
+   "range": null,
+   "kind": "move",
+   "frames": 150,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s08-family\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s08-family"
+  },
+  "s09-stair": {
+   "shot": "s09-stair",
+   "range": null,
+   "kind": "move",
+   "frames": 150,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s09-stair\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s09-stair"
+  },
+  "s10-master": {
+   "shot": "s10-master",
+   "range": null,
+   "kind": "move",
+   "frames": 210,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s10-master\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s10-master"
+  },
+  "s11-master-bath": {
+   "shot": "s11-master-bath",
+   "range": null,
+   "kind": "move",
+   "frames": 150,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s11-master-bath\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s11-master-bath"
+  },
+  "s12-bedroom1": {
+   "shot": "s12-bedroom1",
+   "range": null,
+   "kind": "move",
+   "frames": 150,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s12-bedroom1\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s12-bedroom1"
+  },
+  "s13-rear": {
+   "shot": "s13-rear",
+   "range": null,
+   "kind": "move",
+   "frames": 210,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s13-rear\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s13-rear"
+  },
+  "s14-aerial-out": {
+   "shot": "s14-aerial-out",
+   "range": null,
+   "kind": "move",
+   "frames": 240,
+   "preset": {
+    "spatial_samples": 1,
+    "temporal_samples": 16,
+    "anti_aliasing": "none",
+    "warm_up_renders": 64,
+    "warm_up_ticks": 32,
+    "cinematic_quality": true,
+    "fully_load_textures": true,
+    "lod_zero": true
+   },
+   "settings_read_back": {
+    "output": {
+     "output_directory": "(Path=\"work/s18-renders/20261210T010114Z-final/s14-aerial-out\")",
+     "file_name_format": "{job_name}.{frame_number}",
+     "output_resolution": "(X=1920,Y=1080)",
+     "use_custom_frame_rate": "False",
+     "zero_pad_frame_numbers": "4",
+     "override_existing_output": "True",
+     "auto_version": "False",
+     "handle_frame_count": "0",
+     "output_frame_step": "1",
+     "use_custom_playback_range": "False"
+    },
+    "anti_aliasing": {
+     "spatial_sample_count": "1",
+     "temporal_sample_count": "16",
+     "override_anti_aliasing": "True",
+     "anti_aliasing_method": "<AntiAliasingMethod.AAM_NONE: 0>",
+     "render_warm_up_count": "64",
+     "use_camera_cut_for_warm_up": "False",
+     "engine_warm_up_count": "32",
+     "render_warm_up_frames": "False"
+    },
+    "game": {
+     "cinematic_quality_settings": "True",
+     "texture_streaming": "<MoviePipelineTextureStreamingMethod.FULLY_LOAD: 2>",
+     "use_lod_zero": "True",
+     "disable_hlods": "True",
+     "use_high_quality_shadows": "True",
+     "flush_streaming_managers": "True"
+    },
+    "all_settings": [
+     "MoviePipelineAntiAliasingSetting",
+     "MoviePipelineDeferredPassBase",
+     "MoviePipelineGameOverrideSetting",
+     "MoviePipelineImageSequenceOutput_PNG",
+     "MoviePipelineOutputSetting"
+    ]
+   },
+   "folder": "work/s18-renders/20261210T010114Z-final/s14-aerial-out"
+  }
+ },
+ "results": {
+  "s01-aerial": {
+   "expected": 240,
+   "found": 240,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 646367358,
+   "ok": true,
+   "job_seconds": [
+    681.7
+   ],
+   "seconds_per_frame": 2.84,
+   "jobs_succeeded": true
+  },
+  "s02-front": {
+   "expected": 180,
+   "found": 180,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 419750069,
+   "ok": true,
+   "job_seconds": [
+    652.4
+   ],
+   "seconds_per_frame": 3.62,
+   "jobs_succeeded": true
+  },
+  "s03-walk": {
+   "expected": 180,
+   "found": 180,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 425005799,
+   "ok": true,
+   "job_seconds": [
+    722.1
+   ],
+   "seconds_per_frame": 4.01,
+   "jobs_succeeded": true
+  },
+  "s05-dining": {
+   "expected": 180,
+   "found": 180,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 491207943,
+   "ok": true,
+   "job_seconds": [
+    947.4
+   ],
+   "seconds_per_frame": 5.26,
+   "jobs_succeeded": true
+  },
+  "s06-kitchen": {
+   "expected": 180,
+   "found": 180,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 496826217,
+   "ok": true,
+   "job_seconds": [
+    834.2
+   ],
+   "seconds_per_frame": 4.63,
+   "jobs_succeeded": true
+  },
+  "s07-detail": {
+   "expected": 150,
+   "found": 150,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 386109866,
+   "ok": true,
+   "job_seconds": [
+    746.3
+   ],
+   "seconds_per_frame": 4.98,
+   "jobs_succeeded": true
+  },
+  "s08-family": {
+   "expected": 150,
+   "found": 150,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 412493767,
+   "ok": true,
+   "job_seconds": [
+    702.6
+   ],
+   "seconds_per_frame": 4.68,
+   "jobs_succeeded": true
+  },
+  "s09-stair": {
+   "expected": 150,
+   "found": 150,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 293144976,
+   "ok": true,
+   "job_seconds": [
+    652.4
+   ],
+   "seconds_per_frame": 4.35,
+   "jobs_succeeded": true
+  },
+  "s10-master": {
+   "expected": 210,
+   "found": 210,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 504327997,
+   "ok": true,
+   "job_seconds": [
+    846.2
+   ],
+   "seconds_per_frame": 4.03,
+   "jobs_succeeded": true
+  },
+  "s11-master-bath": {
+   "expected": 150,
+   "found": 150,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 345307047,
+   "ok": true,
+   "job_seconds": [
+    591.2
+   ],
+   "seconds_per_frame": 3.94,
+   "jobs_succeeded": true
+  },
+  "s12-bedroom1": {
+   "expected": 150,
+   "found": 150,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 346822258,
+   "ok": true,
+   "job_seconds": [
+    633.5
+   ],
+   "seconds_per_frame": 4.22,
+   "jobs_succeeded": true
+  },
+  "s13-rear": {
+   "expected": 210,
+   "found": 210,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 485868207,
+   "ok": true,
+   "job_seconds": [
+    738.5
+   ],
+   "seconds_per_frame": 3.52,
+   "jobs_succeeded": true
+  },
+  "s14-aerial-out": {
+   "expected": 240,
+   "found": 240,
+   "missing": [],
+   "missing_count": 0,
+   "extra": [],
+   "wrong": [],
+   "wrong_count": 0,
+   "bytes": 771342956,
+   "ok": true,
+   "job_seconds": [
+    691.7
+   ],
+   "seconds_per_frame": 2.88,
+   "jobs_succeeded": true
+  }
+ },
+ "finished_at_utc": "2026-12-10T03:38:39+00:00",
+ "seconds": 9445.1,
+ "executor_success": true,
+ "errors": [],
+ "note": null,
+ "status": "passed",
+ "throttle_in_background_before": true
+}

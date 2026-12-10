@@ -216,6 +216,16 @@
    {"id": "shared-bath", "name": "S16 step 6 still: the shared bath from its door: the toilet, the shower's glass and mat, the hook rail with two towels, the vanity's towels at the left edge; turned to keep the mirror out of the frame (it shows a green blur, D008)", "location": [475, -895, 440], "rotation": [-28, -12, 0]},
    {"id": "laundry", "name": "S16 step 6 still: the laundry from its rear corner, high enough to see the towels in the basket: the washer and dryer, the wire shelf with the basket, the tub's edge", "location": [470, -1170, 475], "rotation": [-26, 35, 0]},
    {"id": "upstairs-hall", "name": "S16 step 6 still: the upstairs hall with painting 4 (as step 5's art4-hall)", "location": [430, -1040, 440], "rotation": [-9, 107, 0]}
+  ],
+  "s19-fixes": [
+   {"id": "master-bedroom", "name": "S19 step 2, before and after the fixes: the master bedroom's king bed and its two lamps (LOOK-007; S16 step 6's still)", "location": [350, -430, 435], "rotation": [-11, 34, 0]},
+   {"id": "bedroom1", "name": "S19 step 2, before and after the fixes: bedroom 1's bed and its two lamps under the rear windows (LOOK-007; S16 step 6's still)", "location": [690, -1285, 435], "rotation": [-16, -129, 0]},
+   {"id": "bedroom2", "name": "S19 step 2, before and after the fixes: bedroom 2's bed and its two lamps (LOOK-007; S16 step 6's still)", "location": [50, -1490, 435], "rotation": [-14, 18, 0]},
+   {"id": "bedroom2-desk", "name": "S19 step 2, before and after the fixes: bedroom 2's desk and desk lamp (LOOK-007; S16 step 5's spot)", "location": [230, -1535, 440], "rotation": [-18, 119, 0]},
+   {"id": "bedroom3", "name": "S19 step 2, before and after the fixes: bedroom 3's bed and its two lamps (LOOK-007; S16 step 6's still)", "location": [50, -700, 435], "rotation": [-14, -25, 0]},
+   {"id": "master-bath", "name": "S19 step 2, before and after the fixes: the master bath's vanity and its bar handles (LOOK-006; S16 step 6's still)", "location": [285, -445, 445], "rotation": [-35, 135, 0]},
+   {"id": "half-bath", "name": "S19 step 2, before and after the fixes: the half bath's vanity and its bar handles (LOOK-006; S16 step 6's still, where the fringe was seen)", "location": [325, -745, 155], "rotation": [-35, 135, 0]},
+   {"id": "shared-bath", "name": "S19 step 2, before and after the fixes: the shared bath, its vanity's handles at the left edge (LOOK-006; S16 step 6's still)", "location": [475, -895, 440], "rotation": [-28, -12, 0]}
   ]
  }
 }
