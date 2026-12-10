@@ -3228,6 +3228,21 @@
       "sha256": "addadbf8cb0e4039d9677be7725c9c77ad2a2c0d103d0494e58ba93aa2e57d1b"
     },
     {
+      "path": "evidence/v3/s19-step5/render-s18-render-final-20261210T004317Z.json",
+      "bytes": 92454,
+      "sha256": "18a1dcbe26a65e637cf4f02841e31a38bb73f31638f5425bbade0cbb5deb3d2b"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-living-edges.jpg",
+      "bytes": 63590,
+      "sha256": "5918bf07c0391c084895a643002440f442b2fa9aa526e0e86a25893212fb620d"
+    },
+    {
+      "path": "evidence/v3/s19-step5/s19-step5-window-corners.jpg",
+      "bytes": 56909,
+      "sha256": "dd491f8ed820b1a1c125791a7ce9890adaa36ef3588cf281abee194fbda1de92"
+    },
+    {
       "path": "evidence/v3/s19-survey/A1-carport-left-side-crop.jpg",
       "bytes": 205738,
       "sha256": "d4366ff23afb76e608d17392dab100ec9c24d16091839d99e38a67f1869e3822"

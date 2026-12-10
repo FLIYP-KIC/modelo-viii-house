@@ -1,6 +1,8 @@
 # Current status
 
-Updated: 2026-12-09. **S19 step 4 is done: the owner approved the draft cut ("Approve the draft", D067).** Next: step 5, the final render, one shot timed first (`s04-living`), then the other 13 and the 11 stills.
+Updated: 2026-12-09. **S19 step 5, the final render, has started: the first shot, the living room, passed** (210/210 frames in 17 minutes, 4.8 s a frame; the draft's speckled window edges are smooth) ([session](sessions/2026-12-09-claude-s19-step5.md)). Next: the other 13 shots in one run, about 2½ to 3 hours, then the 11 stills. New: LOOK-008, faint light spots at the window frames' joins, logged for the owner.
+
+Earlier, 2026-12-09. **S19 step 4 is done: the owner approved the draft cut ("Approve the draft", D067).**
 
 Earlier, 2026-12-09. **S19 step 4: the draft cut is made and waits for the owner's review.** In Unreal, `render_s18.py --render draft` rendered all 2,580 frames of the 14 shots at 1920 × 1080 in 17 minutes (418/418 checks, every frame checked); on the Mac the draft film, 91 s with the title, end card and score, passed its full decode (`work/s19-film/draft.mp4`, [contact sheet](../evidence/v3/s19-step4/s19-step4-draft-sheet.jpg)) ([session](sessions/2026-12-09-claude-s19-step4.md)). The band (LOOK-003) is not in the full-size frames. Unreal stays open and claimed. Next: the owner approves the draft or asks for changes; then the final render (about 3 to 5 hours) and the stills.
 
