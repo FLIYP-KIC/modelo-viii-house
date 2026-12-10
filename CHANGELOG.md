@@ -5,6 +5,7 @@
 - The owner started step 4: every frame of the film rendered quickly in Unreal and joined into a draft for the owner to judge before the slow final render. Unreal is claimed for the render, which changes nothing in the levels.
 - The draft film is made: every frame of the 14 shots rendered in Unreal in 17 minutes and joined with the title, the end card and the music into a 91-second film that passed its full check. It waits for the owner's review.
 - The faint band seen in editor pictures (LOOK-003) is not in the film's frames.
+- The owner approved the draft ("Approve the draft"): the final render starts with one shot, timed.
 
 ## 2026-12-09 — S19 step 3: the render modes and the film assembly
 

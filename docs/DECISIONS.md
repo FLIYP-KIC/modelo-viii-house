@@ -701,3 +701,9 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Why:** the green fringe is gone from all six handles; the shades read clearly as lamps that are on in the film's wide views, and nothing else in the rooms changed.
 - **Keep in mind:** `lighting_place.py` sets the shades on the staging actors, so it must run again after any `staging_place.py` run; at twilight (EV 5) the same shades would glare (`lighting.json` `shade_why`).
 
+## D067 — S19's draft cut approved for the final render (owner: "Approve the draft", 2026-12-09)
+
+- **Trigger:** S19 step 4's draft film, 91 s at 1920 × 1080 with the title, end card and score (`work/s19-film/draft.mp4`, its 640 × 360 proxy and [contact sheet](../evidence/v3/s19-step4/s19-step4-draft-sheet.jpg); [session](sessions/2026-12-09-claude-s19-step4.md)); asked "Do you approve the draft for the final render?" (the choices: approve, or changes). The owner answered: "Approve the draft".
+- **What it means:** the 14 shots' framing, exposure and timing, the cut to the score, the title ("Modelo VIII", "Santa Isabel, Puerto Rico") and the end card's six lines stand as drafted; `unreal/cinematics/s18_shots.json` and the music are not changed before the final render. Step 5 renders the same 2,580 frames with the final preset (16 passes a frame): one shot first, timed (`s04-living`, the slowest interior in the draft and the one whose window edges speckled), then the other 13, then the 11 stills. The draft's speckle on dark edges against bright windows is expected to go with the final's 16 passes; step 6 checks it.
+- **Why:** the draft passed its full decode, its colours match the frames, and the band (LOOK-003) is not in the frames; the owner saw nothing to change.
+
