@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-12-09",
+  "status_updated": "2026-12-10",
   "current_revision": "v3.1",
   "stage": "v3.1_lookdev_foundation",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -43,5 +43,5 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S19, the final film (TOUR-002), in progress: step 1, the survey, written 2026-12-09; the owner approves the seven-step list (LOOK-006 and LOOK-007 fixed and LOOK-003 checked before rendering; RFI-020, the carport's open side; a draft cut, then the final render of the 14 approved shots, D064, the full decode and the owner's approval). S00-S18 are done (S17 walkthrough D060, S18 storyboard D064)"
+  "next_milestone": "S20, final QA, delivery and handover, in progress: step 1, the survey, written 2026-12-10; the owner approves the six-step list (offline checks, a restore test of the S19 milestone backup on a separate copy, the accuracy statement and records, the delivery folder with a one-page summary, the owner's acceptance). S00-S19 are done (S19 final film D068)"
 }
