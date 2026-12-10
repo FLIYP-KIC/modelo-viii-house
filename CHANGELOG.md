@@ -3,6 +3,7 @@
 ## 2026-12-10 — S19 step 7: the film approved
 
 - The owner approved the final film ("Approve the film"). The final marketing film (TOUR-002) is done; the Unreal project's milestone backup follows with Unreal closed.
+- The Unreal project is backed up to iCloud Drive as a milestone (checked) and released. S19 is done.
 
 ## 2026-12-10 — S19 step 6: the final film
 

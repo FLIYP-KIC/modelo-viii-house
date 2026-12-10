@@ -6,6 +6,5 @@ Before editing a binary, check this file and remote issues/PRs. Add a row or an 
 
 | Asset | Worker / agent | Task and branch | Started (timezone) | Next check-in | Coordination link |
 | --- | --- | --- | --- | --- | --- |
-| `unreal/ModelVIII/Content/House/Maps/L_House.umap` and its sub-levels (read for the draft render: `L_House_Cinematics`, `L_House_Lighting`, `L_House_Staging`, the house groups; nothing is saved by the render) | Claude Code (Claude Opus 5.5) with the owner running the scripts | S19 steps 4 and 5, the draft cut and the final render; branch `agent/claude-s19-film-2026-12-09` | 2026-12-09 19:10 AST | 2026-12-10 22:00 AST | PR #29 |
 
 These records do not enforce locks. Agents in separate clones can race. Serialize edits to the same .blend/.uasset/.umap and preserve independent alternatives when a collision occurs. Release claims in the finishing session record. Shared-scene collections inside a Blender file can affect multiple scenes; consider that ownership before editing.
