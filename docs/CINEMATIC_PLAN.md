@@ -252,8 +252,8 @@ python3 scripts/test_cinematic_s18.py -v
 | Bedside lamps | lit for the film (D062); not yet done in Unreal. The light alone barely shows at EV 10; the shade must glow (a material) | LOOK-007: after the storyboard (approved, D064), as its own step with before-and-after pictures; before S19 |
 | Golden hour inside | the look was approved on stills; how each room reads in the low sun is first seen in the storyboard frames | step 3 |
 | LOOK-006 | a yellow-green fringe on the bath vanities' bar handles; shot 11 keeps them small in frame | fixed before S19 (D061) |
-| LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures; unknown in Movie Render Queue frames | measured in one storyboard frame (step 3); if it shows, fixed before S19 |
-| PERF-001 | lights-on shots render slower; an offline render just waits longer. At S11's 2.9 s a frame the 2,580 shot frames take about 2.1 hours, likely more with every light on | render time measured in step 3 |
+| LOOK-003 | a faint band at picture rows 216 and 864 in editor pictures | not in Movie Render Queue frames: none in the storyboard (S18 step 3) or in the 2,580 full-size draft frames (S19 step 4) |
+| PERF-001 | lights-on shots render slower; an offline render just waits longer | measured in S19 step 4: the draft took 17 minutes, about 0.29 s a picture pass; the final's 16 passes a frame, about 3 to 5 hours |
 | The title's place line | "Santa Isabel, Puerto Rico" or the neighbourhood's name | the owner, before S19 |
 
 ## How to change a shot
