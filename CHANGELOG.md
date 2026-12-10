@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — S20 step 4: the accuracy statement and the records
+
+- STATUS.md now opens with what is checked against the drawings and what is not: the house's shape and sizes verified, the architect's 19 open questions, the finishes' products and the site provisional, the furniture staging. README.md, project.json, the plan tracker and the film's validation record are brought up to date; UNREAL_PROJECT.md says how to open the house and walk it; BACKLOG.md lists next improvements.
+- The site's and plants' looks keep their `proposed` label, as D048 and D049 decided; the owner is asked whether to change that.
+
 ## 2026-12-10 — S20 step 3: the restore test passed
 
 - The Unreal backup, restored into a separate copy, opened and worked: the house check passed 19 of 19 and the walkthrough played. Every release check now passes. The test copy is in the Trash.

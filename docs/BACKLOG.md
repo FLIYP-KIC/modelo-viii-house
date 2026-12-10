@@ -56,4 +56,22 @@ Plan sessions that close these items:
 | TOUR-001 | S17 (done, D060) |
 | TOUR-002 | S19 (done, D068) |
 
+## Next improvements
+
+Written at the handover (S20 step 4, 2026-12-10; D069). None is started; each needs the owner's go-ahead, and the
+items above keep their own completion conditions. Roughly in order of value to the owner.
+
+| # | Improvement | What it takes | Items |
+| --- | --- | --- | --- |
+| 1 | The architect's answers, and the model corrected to them | 19 of the 20 questions are open ([RFI.md](RFI.md)); the one room check that fails (ST-02, the carport opening's height) waits on RFI-003. Each answer is a Blender change, a reimport ([UPDATE_RUNBOOK.md](UPDATE_RUNBOOK.md)) and the checks run again | RFI-001…RFI-020 (not RFI-006), DRAW-001…DRAW-004 |
+| 2 | Real products for the finishes and fixtures | The products the owner picks replace the looks chosen from the finish types: the front tile (RFI-008), the floor and bath tile (RFI-009), the light fixtures (RFI-007) | FIN-001 |
+| 3 | A survey, or the developer's lot plan | Replaces the public-map placeholders: the lot's width, the street, the walls, the neighbours' lots | SITE-001 |
+| 4 | The light spots at the window-frame joins | Faint spots a few pixels across where frame pieces meet, seen in the film's frames | LOOK-008 |
+| 5 | The faint band on some walls | A picture pass to name its cause (probably software Lumen's surface cache) | LOOK-003 |
+| 6 | Speed with every light on | Shadow settings for the local lights, changed only with before-and-after numbers and pictures | PERF-001 |
+| 7 | A restore on another Mac or user account | The restore is proven on this Mac only (S20 step 3); a second machine would prove the pipeline portable | PIPE-002 |
+| 8 | The remaining details | Cabinet uppers, roof drainage and weatherproofing, the stair guards (RFI-016) | DETAIL-001 |
+| 9 | The import's normal warnings outside the reference room | A visual check of the other areas | IMPORT-002 |
+| 10 | Optional extras, outside the agreed scope | A packaged walkthrough app (D010 left it out); Unreal opening straight on the house rather than the starter level (D069 kept the starter level); reflections in the shared bath's mirror, which software Lumen (D008) leaves black at a grazing angle (D039, "Accept it for now") | — |
+
 Fixture issues fixed in v2 are recorded in CHANGELOG.md and archive/review-notes/revision-2-audit.md; reopening them requires new evidence, not a generic replacement script.

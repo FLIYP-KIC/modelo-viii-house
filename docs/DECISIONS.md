@@ -754,5 +754,11 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
     accepts; the release name `release-2026-12`.
 - **Not answered:** what the unrecorded draft film copy in the S19 delivery folder
   (`renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4`) is for; it stays untouched and out of the package.
+- **Correction (2026-12-10, step 4; [session](sessions/2026-12-10-claude-s20-step4.md)):** the list's "18 site and
+  plant looks labelled `approved` where D046–D049 record the approval" rested on the survey's reading that their
+  labels "were never changed". They were kept `proposed` on purpose: D048 ("Everything on the site stays `proposed`
+  and 'from public maps, not surveyed'") and D049 ("The new materials stay `proposed`, like the rest of the site").
+  So nothing was relabelled; `materials.json` is unchanged. The owner is asked whether to keep them `proposed`, as
+  D048 and D049 chose, or to relabel them `approved`.
 - **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
   stills' hashes missing from Git and several records out of date.

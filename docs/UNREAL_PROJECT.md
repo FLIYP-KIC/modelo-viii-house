@@ -18,6 +18,35 @@ Updated 2026-11-09 (plan S02; content layout and materials updated in S10; stagi
   Content lives in the dated iCloud archives listed in [unreal/archives.json](../unreal/archives.json).
 - **Per user, not in Git:** `Saved/Config/MacEditor/EditorPerProjectUserSettings.ini` holds the MCP server's auto-start on port 8100 (D015). It moves with the folder. A new machine sets it up again, per TOOLING_SECURITY.md.
 
+## How to open the house and walk it
+
+Added in S20 (2026-12-10) for the handover. Nothing here changes the project unless you save.
+
+1. **Open the project.** Quit any other Unreal window. In Finder, open the repository's main folder, then
+   `unreal/ModelVIII/`, and double-click `ModelVIII.uproject`. On this Mac it starts in about 20 seconds; on a new
+   Mac, or after a restore, the first start compiles shaders and takes longer. If the Project Browser lists an older
+   copy (for example S20's restore test, now in the Trash), use Browse… and pick this file.
+2. **Open the house.** Unreal starts on the template's Third Person level (`EditorStartupMap`, kept by D069). Choose
+   File > Open Level > `Content/House/Maps/L_House`; its sub-levels load with it (D021). If asked to save the starter
+   level, choose Don't Save.
+3. **Walk.** Press Play (the green triangle). You start 1 m inside the front door (Door 1). Click in the view; W A S D
+   walk and the mouse looks; there is no jump or run (D058). Shift+F1 frees the mouse; Esc stops Play. Optionally,
+   the backquote key (`` ` ``), `stat fps`, Enter shows the frame rate. Furniture that stands on the floor blocks the
+   walker; bedroom 3's walk-in closet is behind a nightstand, by the owner's choice (D059).
+4. **The light.** The house is saved at golden hour, the film's look (S18, S19). Other looks (`day`,
+   `day-lights-on`, `morning`, `twilight`) are placed by `lighting_place.py --look <name>` ([LIGHTING.md](LIGHTING.md)).
+   That changes the lighting level: quit with Don't Save to keep golden hour, or save and make a backup.
+5. **Check it (optional).** In the Output Log's Cmd box:
+   `py "<repo>/scripts/unreal/verify_house.py" --allow "Staging" "Lighting" "Render" "Site" "Plants" "Film"`.
+   It should report 19 of 19 (S20's restored copy did). The full allow list is needed: without "Site" and "Plants" it
+   fails on the site's and plants' 200 actors.
+6. **Quit.** Unreal Editor menu > Quit (⌘Q). Choose Don't Save unless you changed something on purpose. After a
+   saved change, back the project up (below): `python3 scripts/archive_unreal.py --note "why"`.
+
+The film (91 s), its 11 stills and the S17 walk recording are not in this project: they are files in iCloud Drive,
+`Modelo VIII Unreal archives/renders/` ([STATUS.md](STATUS.md), current assets). On another Mac, first restore the
+project from its newest backup (below); S20 tested that restore on 2026-12-10 ([session](sessions/2026-12-10-claude-s20-step3.md)).
+
 ## Settings fixed for the whole build
 
 | Setting | Value | Where | Note |

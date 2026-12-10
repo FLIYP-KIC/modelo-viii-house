@@ -5,7 +5,7 @@
   "visibility": "private",
   "status_updated": "2026-12-10",
   "current_revision": "v3.1",
-  "stage": "v3.1_lookdev_foundation",
+  "stage": "v3.1_release_2026_12",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "source_pages": 19,
   "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
@@ -14,7 +14,17 @@
   "master_scene": "Modelo VIII - Architectural Model",
   "presentation_model": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
   "presentation_scene": "Marketing Walkthrough",
-  "current_video": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
+  "presentation_note": "presentation_model is the v2 Blender tour, kept with its audit as history; since S08 the presentation is the Unreal house (unreal_project, unreal_house_level), its walkthrough (TOUR-001, D060) and final_film (TOUR-002, D068)",
+  "current_video": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4",
+  "final_film": {
+    "name": "Modelo-VIII-film-s19.mp4",
+    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-10-s19/ (STORE-001); not in Git",
+    "bytes": 219827214,
+    "sha256": "0f740b2bcffc54851d7e9dc6f4d38e0e23caed5be125ab2accddd13367dc779c",
+    "proxy": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4 (640x360, the same cut; current_video points at it because the checks need a file in Git)",
+    "validation": "evidence/v3/video-validation.json",
+    "decision": "D068"
+  },
   "blender_version_baseline": "5.2.3 LTS",
   "unreal_version": "5.8.4",
   "unreal_project": "unreal/ModelVIII/ModelVIII.uproject",
@@ -43,5 +53,6 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S20, final QA, delivery and handover, in progress: the step list approved (D069); every release check passed (evidence/release-2026-12/release-checks.json), the restore test included (19/19 in a restored copy); next the records (step 4), the delivery folder (step 5) and the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
+  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "decision": "D069"},
+  "next_milestone": "S20, final QA, delivery and handover, in progress: the step list approved (D069); every release check passed (evidence/release-2026-12/release-checks.json), the restore test included; the records and the accuracy statement (STATUS.md, top) done; next the delivery folder (step 5) and the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
 }

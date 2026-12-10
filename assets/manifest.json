@@ -3349,8 +3349,8 @@
     },
     {
       "path": "evidence/v3/video-validation.json",
-      "bytes": 9817,
-      "sha256": "d0585dff03533f1c956232f2ca17b3b59a566a88b53cb6a97e4e735e0cd2fec2"
+      "bytes": 9928,
+      "sha256": "b9751cfdb4d7772981d5d56e72a8332ebbaee9e02fc057897637dc25f4256f02"
     },
     {
       "path": "exports/README.md",
