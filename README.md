@@ -1,6 +1,6 @@
 # Modelo VIII house
 
-An editable Blender house reconstructed from the owner's architectural drawings, with a reviewed second iteration and a staged marketing walkthrough. The next goal is a reliable Blender → Unreal Engine 5 workflow and a convincing, furnished presentation.
+An editable Blender house reconstructed from the owner's architectural drawings, brought into Unreal Engine 5.8 at true 1:1 scale and presented as a lit, furnished house: a first-person walkthrough, a 91-second film and 11 stills (plan sessions S00–S20, done). The owner accepted the release on 2026-12-12 (D070).
 
 **Start here:** [shared agent instructions](AGENTS.md) · [current status](docs/STATUS.md) · [next-agent handoff](docs/HANDOFF.md) · [open questions](docs/BACKLOG.md).
 
@@ -13,8 +13,11 @@ An editable Blender house reconstructed from the owner's architectural drawings,
 | [Reviewed v3.1 house](assets/models/Modelo-VIII-reviewed-v3.1.blend) | Canonical architectural geometry, export-ready (S07a: stable mesh names, UVs, normals); rebuild it with `scripts/run_build_v3.py`, never hand-edit |
 | [Reviewed v3 house](assets/models/Modelo-VIII-reviewed-v3.blend) | v3 build output (S06a corrections, S06b engineer-sheet elements), the input to v3.1 |
 | [Reviewed v2 house](assets/models/Modelo-VIII-reviewed-v2.blend) | Previous master, kept unchanged as the v3 build input |
-| [Staged v2 tour](assets/models/Modelo-VIII-marketing-tour-v2.blend) | Presentation checkpoint; includes the `Marketing Walkthrough` scene. Stale: it predates the v3 corrections |
-| [Walkthrough v2](assets/video/Modelo-VIII-walkthrough-v2.mp4) | Existing 60-second, 720p marketing concept |
+| [Staged v2 tour](assets/models/Modelo-VIII-marketing-tour-v2.blend) | Earlier Blender presentation checkpoint with the `Marketing Walkthrough` scene; superseded by the Unreal house. Stale: it predates the v3 corrections |
+| The Unreal house (`unreal/ModelVIII/`) | The house in Unreal 5.8.4 with its looks, lights, site, staging, walkthrough and film cameras. Git holds its settings; its content is in dated iCloud backups (D013). [How to open it and walk it](docs/UNREAL_PROJECT.md#how-to-open-the-house-and-walk-it) |
+| The film | 91 s, 1920×1080, 30 fps, at golden hour, with an original score; accepted by the owner (D070). `Modelo-VIII-film-s20.mp4` in iCloud Drive, `Modelo VIII Unreal archives/renders/2026-12-12-s20/`, with the 11 stills, and in the delivery folder; not in Git. [Small proxy](evidence/release-2026-12/film-s20/film-s20-proxy.mp4) · [record and hash](evidence/release-2026-12/film-s20/film-s20.json). It is S19's film (D068) without its white spots and with OpenStreetMap credited; S19's is kept unchanged |
+| [The delivery](docs/DELIVERY.md) | The folder to hand over, in iCloud Drive, `Modelo VIII Unreal archives/delivery/2026-12-release/`: the film and its draft, the stills, a recorded walk and a one-page summary, with the credits to publish with them |
+| [Walkthrough v2](assets/video/Modelo-VIII-walkthrough-v2.mp4) | Superseded by the film: the 60-second, 720p concept from revision 2 |
 | [Original drawing PDF](assets/plans/Modelo%20VIII%20PDF%20-%20Santa%20Isabel.pdf) | Immutable source; 19 pages |
 | [Ground floor](assets/previews/house-ground-floor-v3.png) / [upper floor](assets/previews/house-upper-floor-v3.png) | v3 review previews ([v2 ground](assets/previews/house-ground-floor-v2.png), [v2 upper](assets/previews/house-upper-floor-v2.png)) |
 
@@ -50,9 +53,9 @@ Use a branch and pull request for subsequent shared updates. Record what changed
 
 ## What is established and what is next
 
-Revision 2 corrected toilet directions, missing fixtures, bathroom details and kitchen/laundry placement. Floor levels, slab width and window module counts were checked. Several drawing conflicts remain unresolved; this is an architectural visualization, not a certified construction/BIM model. Finishes, furniture and site context are provisional.
+The house is built to the drawings and checked against them: 287 of 288 room checks agree, and the one that does not (the carport opening's height) waits on the architect. 19 of the 20 questions to the architect are open; until each is answered the model uses a written default. The finishes are the owner's approved looks, not specified products; the lot and its surroundings come from public maps, not a survey; the furniture, appliances and art are virtual staging. This is an architectural visualization, not a certified construction or BIM model. [What is checked and what is not](docs/STATUS.md#release-2026-12-what-is-checked-and-what-is-not).
 
-The powder room has been imported into Unreal 5.8.4 at verified scale and orientation; reimport is not yet proven, and no Unreal project is committed. The whole build now follows the [full-house build plan](docs/build-plan/README.md): 21 sessions from owner decisions to final cinematic delivery. Every new tool or download passes the [tool security gate](docs/TOOLING_SECURITY.md) first. [Ordered Unreal setup guide](docs/BLENDER_TO_UNREAL.md) · [realism brief](docs/REALISM_BRIEF.md).
+The build followed the [full-house build plan](docs/build-plan/README.md): 21 sessions from the owner's decisions to the final film; all are done. What could come next is in [next improvements](docs/BACKLOG.md#next-improvements). Every new tool or download passes the [tool security gate](docs/TOOLING_SECURITY.md) first. [Ordered Unreal setup guide](docs/BLENDER_TO_UNREAL.md) · [realism brief](docs/REALISM_BRIEF.md).
 
 Original scripts and v1 deliverables are preserved under `archive/`. Those scripts are historical session snippets with machine-specific paths and execution-state dependencies; they are not a supported one-command rebuild. [Archive notes](archive/README.md).
 

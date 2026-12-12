@@ -4,6 +4,9 @@ Status: written plan, S18 step 2 (D061), revised by the owner's choices on 2026-
 hour, and a smooth flow learned from how high-end listing films are made. Nothing has been rendered for it yet. The
 storyboard frames (step 3) come from the real Unreal cameras after the owner reads this plan.
 
+**Since then:** the film was rendered and approved in S19 (D068), and remade without its white spots in S20, which the
+owner accepted (D070).
+
 The data behind this page is `unreal/cinematics/s18_shots.json`. `scripts/cinematic_shots.py` checks every camera place
 of every frame offline, and `scripts/test_cinematic_s18.py` runs the check in CI. If this page and the data file ever
 disagree, the data file is right and this page needs updating.
@@ -133,9 +136,11 @@ The place line is the owner's choice; it can name the neighbourhood instead (D02
 > Site from public maps, not surveyed; neighbouring houses illustrative
 > An architectural visualization, not construction documents
 > Paintings: Francisco Oller and José Campeche (public domain)
+> Map data © OpenStreetMap contributors (openstreetmap.org/copyright)
 > Music: an original synthesized score
 
-These are the honesty labels of D012, D017, D045 and D057 and the paintings' credit of D051 and D052.
+These are the honesty labels of D012, D017, D045 and D057, the paintings' credit of D051 and D052, and, since
+S20, OpenStreetMap's credit for the existing houses' outlines (ODbL; D047).
 
 ## Music
 
@@ -186,6 +191,17 @@ never replaced. The type is Avenir Next, which comes with macOS, with a soft sha
 height, its place line 4 %; the end card's name 6 % and its lines 3 %. A practice film from the storyboard pictures,
 enlarged, and the real score passed every check in about a minute
 ([title and end card](../evidence/v3/s19-step3/s19-step3-type.jpg)).
+
+**The white spots (S20, LOOK-008).** The final route's frames show soft white spots at the window and door frames' corners;
+the draft's do not. `scripts/repair_film_glow.py` finds them by their shape and path and puts the draft's pixels there
+([before and after](../evidence/release-2026-12/film-s20/corners-before-after.jpg)); then the two steps above run on its folder:
+
+```bash
+python3 scripts/repair_film_glow.py --final work/s18-renders/<UTC>-final --draft work/s18-renders/<UTC>-draft --stills work/s18-renders/<UTC>-stills --keep s07-detail s09-stair s11-master-bath --out work/s20-film/frames
+```
+
+`--keep` copies shots that have no spots: the tool can mistake a reflection for one, so look at what it changed. Before any
+later final render, test bloom off on one frame first.
 
 ## Stills (taken in S19)
 

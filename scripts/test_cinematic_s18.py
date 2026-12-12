@@ -66,7 +66,7 @@ class DataTests(unittest.TestCase):
         card = next(c for c in DATA["cards"] if c["id"] == "end")
         text = " ".join(card["lines"]).lower()
         for words in ("virtual staging", "finishes proposed", "not surveyed", "not construction documents",
-                      "oller", "campeche", "public domain"):
+                      "oller", "campeche", "public domain", "© openstreetmap contributors"):
             self.assertIn(words, text)
 
     def test_the_plan_page_names_every_shot(self):

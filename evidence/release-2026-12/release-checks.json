@@ -1,0 +1,286 @@
+{
+ "schema": 1,
+ "release": "release-2026-12",
+ "what": "S20's release checks for the Modelo VIII house: the film, the stills, the walkthrough, the Blender master and the Unreal project (plan S20 task 1, D069)",
+ "made_at_utc": "2026-12-10T16:48Z",
+ "git_base": "main at df6dbb5 (PR #29's merge); branch agent/claude-s20-handover-2026-12-10",
+ "machine": "the owner's M4 Mac mini, 16 GB, macOS 27.2.1",
+ "tools": {
+  "python": "3.14.4",
+  "blender": "5.2.3 LTS",
+  "unreal": "5.8.4 (step 3)"
+ },
+ "status_values": "passed, failed, not run, blocked (VALIDATION.md)",
+ "checks": [
+  {
+   "name": "repository check",
+   "command": "python3 scripts/check_project.py",
+   "status": "passed",
+   "result": "PASS: repository files, asset inventory/hashes, Python syntax and local document links"
+  },
+  {
+   "name": "offline tests (the 17 CI suites)",
+   "command": "python3 scripts/test_*.py -v, one at a time",
+   "status": "passed",
+   "result": "368 tests, 1 skipped (test_archive_unreal's zip64 case needs RUN_SLOW_TESTS=1, as in CI)",
+   "suites": [
+    {
+     "script": "scripts/test_appliance_detail.py",
+     "tests": 22,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_archive_unreal.py",
+     "tests": 17,
+     "skipped": 1,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_cinematic_s18.py",
+     "tests": 49,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_exterior_detail.py",
+     "tests": 18,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_film_cut.py",
+     "tests": 18,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_handoff_policy.py",
+     "tests": 6,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_interior_detail.py",
+     "tests": 22,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_lighting.py",
+     "tests": 42,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_lookdev_data.py",
+     "tests": 11,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_lookdev_graph.py",
+     "tests": 4,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_mesh_rules_data.py",
+     "tests": 4,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_render_s11.py",
+     "tests": 24,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_room_detail.py",
+     "tests": 27,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_run_house_export.py",
+     "tests": 8,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_site.py",
+     "tests": 60,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_staging.py",
+     "tests": 19,
+     "skipped": 0,
+     "status": "passed"
+    },
+    {
+     "script": "scripts/test_staging_s16.py",
+     "tests": 17,
+     "skipped": 0,
+     "status": "passed"
+    }
+   ]
+  },
+  {
+   "name": "Blender master audit on v3.1",
+   "command": "python3 scripts/run_blender_audit.py --output work/s20-release/master-audit-v3.1.json",
+   "status": "passed",
+   "input_model": "assets/models/Modelo-VIII-reviewed-v3.1.blend",
+   "input_sha256": "0816939039649568b69e9165f0e252c7448a20e9587b2914a213c3cb08169a30",
+   "result": "25 of 25 checks passed; the same as 2026-12-05",
+   "report": "evidence/release-2026-12/master-audit-v3.1.json"
+  },
+  {
+   "name": "room audit on v3.1",
+   "command": "python3 scripts/run_room_audit.py --model assets/models/Modelo-VIII-reviewed-v3.1.blend --output work/s20-release/room-audit-v3.1.json",
+   "status": "passed",
+   "input_sha256": "0816939039649568b69e9165f0e252c7448a20e9587b2914a213c3cb08169a30",
+   "summary": {
+    "ok": 287,
+    "wrong": 1
+   },
+   "result": "287 ok, 1 wrong of 288, row for row the same as 2026-12-05 (evidence/v3/room-audit-v3.1.json); the one wrong row, ST-02 (the carport opening's height, 8'-0\" against A-3's 7'-1\"), waits on RFI-003 and is expected",
+   "report": "evidence/release-2026-12/room-audit-v3.1.json"
+  },
+  {
+   "name": "the film is the approved file",
+   "status": "passed",
+   "result": "SHA-256 matches evidence/v3/video-validation.json (D068)",
+   "path": "renders/2026-12-10-s19/Modelo-VIII-film-s19.mp4",
+   "bytes": 219827214,
+   "sha256": "0f740b2bcffc54851d7e9dc6f4d38e0e23caed5be125ab2accddd13367dc779c"
+  },
+  {
+   "name": "the 11 stills",
+   "status": "passed",
+   "result": "byte for byte the rendered frames in the S19 worktree's work/s18-renders/20261210T041257Z-stills/ (cmp, 2026-12-10); their hashes are recorded here for the first time"
+  },
+  {
+   "name": "the walk recording (TOUR-001's capture)",
+   "status": "passed",
+   "result": "SHA-256 matches the S17 step 6 record",
+   "path": "renders/2026-12-07-s17/s17-walk-20261207-1602.mov",
+   "bytes": 229499010,
+   "sha256": "20f54ff6b984d50aad73862a8da440cc6b4c0392562310a214b3a9946e7b5eb2"
+  },
+  {
+   "name": "video validation (S19)",
+   "status": "passed",
+   "result": "evidence/v3/video-validation.json: 13 machine checks passed (full decode of every frame and the sound); the 14th, motion, ghosting and sound judged by watching, was the owner's: they watched the film and approved it (D068)"
+  },
+  {
+   "name": "milestone backup verifies",
+   "command": "python3 scripts/archive_unreal.py --verify <iCloud>/ModelVIII-20261210T140513Z.zip",
+   "status": "passed",
+   "result": "OK: matches unreal/archives.json",
+   "archive": {
+    "name": "ModelVIII-20261210T140513Z.zip",
+    "bytes": 759380894,
+    "sha256": "5208bf53b9644974d6aeef870197d4efc3c311bb3fdac4ea6e26df3bfb8dbf9a",
+    "files": 1915,
+    "tree_sha256": "b57e325126f296b5f69feb7057af271145f9441f5d1913566a5d9e4b0abca1b6",
+    "milestone": true
+   }
+  },
+  {
+   "name": "the owner's Unreal project is the backed-up state",
+   "command": "python3 scripts/archive_unreal.py --status (in the main checkout, main at df6dbb5)",
+   "status": "passed",
+   "result": "unchanged since ModelVIII-20261210T140513Z.zip; no Unreal editor running"
+  },
+  {
+   "name": "restore test: the backup restored into a clean copy at a separate folder",
+   "status": "passed",
+   "result": "file level: 1,909 files restored (924 MB of Content/) into a clean copy of main at a separate folder; --status in the copy: unchanged since ModelVIII-20261210T140513Z.zip (its tree hash matches the record); Git sees no change. Opening it in Unreal is the next row. Opened in Unreal 5.8.4 from that folder: editor start 20 s (shaders already in this Mac's shared cache), L_House loaded in under a minute; after the test, --status in the copy still reports it unchanged since the backup (nothing saved)",
+   "command": "git worktree add --detach ~/Documents/ModelVIII-restore-test df6dbb5; then, inside it, python3 scripts/archive_unreal.py --restore <iCloud>/ModelVIII-20261210T140513Z.zip and --status"
+  },
+  {
+   "name": "full-house Unreal check in the restored copy",
+   "command": "verify_house.py --allow \"Staging\" \"Lighting\" \"Render\" \"Site\" \"Plants\" \"Film\"",
+   "status": "passed",
+   "result": "19 of 19 in the restored copy, run by the owner on 2026-12-10 (2026-12-10T17:14:11+00:00): 723 of 723 recorded meshes matched once in 14 groups, largest drift 0.0001 cm against Blender (Y negated); slabs, the 1 m cube, the three toilets' facing and the window modules as expected; 1050 mesh actors, 1123 level actors",
+   "report": "evidence/release-2026-12/restored-house-verify.json"
+  },
+  {
+   "name": "walkthrough in Play in the restored copy",
+   "status": "passed",
+   "result": "the owner pressed Play in L_House in the restored copy and walked (reported \"Done\"); the copy's editor log shows the play world made from L_House with game class GM_Walkthrough_C, Play from 17:14:14 to 17:14:30 UTC, and 0 lines with 'Error:' in the whole log"
+  }
+ ],
+ "stills": [
+  {
+   "path": "renders/2026-12-10-s19/stills/s01-aerial-still.0119.png",
+   "bytes": 2702205,
+   "sha256": "12fe84975e33bc50f4be4695fd066acae8cca4ec30636d28838ad37dcb3ffc42"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s02-front-still.0089.png",
+   "bytes": 2331509,
+   "sha256": "db6ce3e861fec40d8b567a06f1bb36cec989a373d72539d95d2327825e0948af"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s03-walk-still.0089.png",
+   "bytes": 2373265,
+   "sha256": "da5858d2f0c6ec3214b840a38d7f21b355dbf142e068e7edc6639f2f9eef3e75"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s04-living-still.0104.png",
+   "bytes": 2457387,
+   "sha256": "df266c459856b7fa5c1c34b37207af5f73e4f6937bd064293ce5088a4bbed8df"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s05-dining-still.0089.png",
+   "bytes": 2756121,
+   "sha256": "232824e658ec8fd9beec91c53e992d249b94b78a517f13acddd0dbb63d4588a1"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s06-kitchen-still.0089.png",
+   "bytes": 2819085,
+   "sha256": "83e61ce84b40917469fe9bbaac0846cde593b02dfeeaa6042dffbb5c328b6dbf"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s08-family-still.0074.png",
+   "bytes": 2756407,
+   "sha256": "1286c98980d5042df2396f06ceffd15936f9febc9f18f3b6d6b3a813fcfaae9c"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s10-master-still.0104.png",
+   "bytes": 2413291,
+   "sha256": "bff9276169d67f95f4e91fe383e5fe6f1cf02f041401c2a21b90ba54ee562ac0"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s11-master-bath-still.0074.png",
+   "bytes": 2293553,
+   "sha256": "15bbcda369e95d6fba99069106019ad1142ea29a557ca25e521d2b538606aa32"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s12-bedroom1-still.0074.png",
+   "bytes": 2272802,
+   "sha256": "0e6975071bee8c1fc4fe6725bb663673169398f25377e1b7bd8ad13f4d63d20c"
+  },
+  {
+   "path": "renders/2026-12-10-s19/stills/s13-rear-still.0104.png",
+   "bytes": 2305809,
+   "sha256": "ea84245d902691c0828f5cb3124584d998a39dd4247f6a1af0eb74369b04d9f6"
+  }
+ ],
+ "not_in_the_release": [
+  {
+   "why": "an unrecorded copy of the S19 draft film (work/s19-film/draft.mp4), found 2026-12-10; left untouched and out of the package (D069)",
+   "path": "renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4",
+   "bytes": 220403999,
+   "sha256": "fce2afacb8f77953b6082b669b14eb180cb41d9a7ab1a9eb9eeeee99bb21359f"
+  }
+ ],
+ "storage": "the film, stills and walk recording in iCloud Drive 'Modelo VIII Unreal archives' (STORE-001, D013); none in Git but the proxies",
+ "scope": "a record of these checks only; not a construction certification (construction_verified false in project.json)",
+ "film_since_2026_12_12": "the film and stills checked here are S19's. Since 2026-12-12 the release's are S20's repaired versions, accepted by the owner (D070): their hashes and checks are in evidence/release-2026-12/film-s20/film-s20.json and delivery.json",
+ "restore_test_conclusion": "passed: the milestone backup plus a Git checkout of main rebuilds a working project at another path; the house check passes 19/19 there and the walkthrough plays (plan S20 task 3)"
+}

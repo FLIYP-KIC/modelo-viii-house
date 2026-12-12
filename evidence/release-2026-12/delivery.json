@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "release": "release-2026-12",
+ "what": "S20: the delivery folder (D069), updated on 2026-12-12 with the repaired film and stills and the draft film",
+ "checked_at_utc": "2026-12-12T16:44Z",
+ "folder": "iCloud Drive, Modelo VIII Unreal archives/delivery/2026-12-release/",
+ "status": "passed",
+ "owner_acceptance": "accepted 2026-12-12 (D070)",
+ "checks": [
+  "the film, the draft film and the 11 stills: SHA-256 equal to the originals they were copied from",
+  "every file matches SHA256SUMS.txt, and no other file is in the folder",
+  "the S19 originals, its approved film included, are unchanged",
+  "iCloud reports every file here and in the S19 and S20 render folders as uploaded"
+ ],
+ "files": [
+  {
+   "file": "Modelo-VIII-delivery-summary.pdf",
+   "bytes": 357127,
+   "sha256": "75ca65dfe7c2916d0436d9deb20a02a7987edfdc05fa75dc4c08dc33e4b6e0f8",
+   "how": "the text of docs/DELIVERY.md with two stills, one US Letter page, made with macOS WebKit; looked at"
+  },
+  {
+   "file": "Modelo-VIII-film-draft-s19.mp4",
+   "bytes": 220403999,
+   "sha256": "fce2afacb8f77953b6082b669b14eb180cb41d9a7ab1a9eb9eeeee99bb21359f",
+   "copy_of": "renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4",
+   "how": "S19's draft cut, at the owner's request (2026-12-12)"
+  },
+  {
+   "file": "Modelo-VIII-film-s20.mp4",
+   "bytes": 219989659,
+   "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44",
+   "copy_of": "renders/2026-12-12-s20/Modelo-VIII-film-s20.mp4",
+   "how": "S19's final frames with the window-corner glare repaired (scripts/repair_film_glow.py), the end card with OpenStreetMap's credit; accepted by the owner (D070)"
+  },
+  {
+   "file": "Modelo-VIII-walkthrough-s17.mp4",
+   "bytes": 145173876,
+   "sha256": "4293ac76e2ce08fb75a35b603112702b46393bbb417a50176f5ae0b296005918",
+   "made_from": "renders/2026-12-07-s17/s17-walk-20261207-1602.mov",
+   "how": "scripts/crop_clip.swift --crop 8,62,1896x940 --size 1896x940 --bitrate 16000000: the game view only, all 3,773 frames decoded back at the recording's times",
+   "report": "evidence/release-2026-12/walkthrough-crop-report.json"
+  },
+  {
+   "file": "stills/s01-aerial-still.0119.png",
+   "bytes": 2702205,
+   "sha256": "12fe84975e33bc50f4be4695fd066acae8cca4ec30636d28838ad37dcb3ffc42",
+   "copy_of": "renders/2026-12-12-s20/stills/s01-aerial-still.0119.png",
+   "how": "the same file as S19's still"
+  },
+  {
+   "file": "stills/s02-front-still.0089.png",
+   "bytes": 2143467,
+   "sha256": "f8047e9ed18ecf508cf140565e64e333a316cde2f9ccdde7ca166da2595e1341",
+   "copy_of": "renders/2026-12-12-s20/stills/s02-front-still.0089.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s03-walk-still.0089.png",
+   "bytes": 2184492,
+   "sha256": "2f22798d56cfe571998e1828a7c859d5a905cdb29c5340ab3f2a35a1d35f52cb",
+   "copy_of": "renders/2026-12-12-s20/stills/s03-walk-still.0089.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s04-living-still.0104.png",
+   "bytes": 2231287,
+   "sha256": "b27edc8ca3eb89518719f99482d21e1f0c8b17986dd785a5b969646455773ae4",
+   "copy_of": "renders/2026-12-12-s20/stills/s04-living-still.0104.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s05-dining-still.0089.png",
+   "bytes": 2556301,
+   "sha256": "d187d934d3abde33bf9176d169b60c3939737eae981901ec9b1a166a5251ec4f",
+   "copy_of": "renders/2026-12-12-s20/stills/s05-dining-still.0089.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s06-kitchen-still.0089.png",
+   "bytes": 2624743,
+   "sha256": "79d0af24ac63c3945005d776a401edfc38953367f64c486054f40478cbe9d08c",
+   "copy_of": "renders/2026-12-12-s20/stills/s06-kitchen-still.0089.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s08-family-still.0074.png",
+   "bytes": 2542340,
+   "sha256": "117d02ead86015d5cd64f479dd2cb01d0611ed140ab3639aba8401ee32203443",
+   "copy_of": "renders/2026-12-12-s20/stills/s08-family-still.0074.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s10-master-still.0104.png",
+   "bytes": 2192569,
+   "sha256": "ac826dde5fc3233c74bd2460c715c4906eec578d209fe25546b6e5f531524e0a",
+   "copy_of": "renders/2026-12-12-s20/stills/s10-master-still.0104.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s11-master-bath-still.0074.png",
+   "bytes": 2293553,
+   "sha256": "15bbcda369e95d6fba99069106019ad1142ea29a557ca25e521d2b538606aa32",
+   "copy_of": "renders/2026-12-12-s20/stills/s11-master-bath-still.0074.png",
+   "how": "the same file as S19's still"
+  },
+  {
+   "file": "stills/s12-bedroom1-still.0074.png",
+   "bytes": 2046645,
+   "sha256": "61ec68c6c168227d92fb02d6b2cc7bae53d8cae10981bb8851edc0820d228803",
+   "copy_of": "renders/2026-12-12-s20/stills/s12-bedroom1-still.0074.png",
+   "how": "S19's still with the window-corner glare repaired"
+  },
+  {
+   "file": "stills/s13-rear-still.0104.png",
+   "bytes": 2093774,
+   "sha256": "a21130e54d5b3101b489bcc314679e50778bec33e18d550774c424cfe09845b2",
+   "copy_of": "renders/2026-12-12-s20/stills/s13-rear-still.0104.png",
+   "how": "S19's still with the window-corner glare repaired"
+  }
+ ],
+ "checksum_list": {
+  "file": "SHA256SUMS.txt",
+  "sha256": "1750ddf43a4591366116f8028a0dc544dca72f0e7a430bdedc8a2d854b5410b6",
+  "check_with": "shasum -a 256 -c SHA256SUMS.txt, inside the folder"
+ },
+ "left_out": [
+  {
+   "file": "renders/2026-12-07-s17/s17-walk-20261207-1602.mov",
+   "why": "it shows the whole screen, with the Mac's menu bar, the Dock and the owner's app icons (S17 step 6: it stays private); the game view is delivered instead"
+  },
+  {
+   "file": "renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4",
+   "why": "the S19 draft film copy (D069)"
+  }
+ ],
+ "replaced": "the approved S19 film and stills were in the folder first; their originals are unchanged in renders/2026-12-10-s19/ (hashes in release-checks.json)"
+}

@@ -353,6 +353,66 @@
       "sha256": "1a0f8835c9debc16c0f0c9521a4bc55caabfe9286e876534ea89b6b33dc5d135"
     },
     {
+      "path": "evidence/release-2026-12/delivery.json",
+      "bytes": 6074,
+      "sha256": "fae538e7b189fd0a5d69e46d7fbffdcb55af08cd632b4f889ffd647b1dd7f2e9"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/corners-before-after.jpg",
+      "bytes": 127664,
+      "sha256": "c56738bbf043a7fed7068e85b4b259fceff44f3e3155e5f0093c818751a4b623"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20-decode.json",
+      "bytes": 14903,
+      "sha256": "097aab4e2d1388141ae67e842d440854df13f29818085b0bf3434333b03898c1"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4",
+      "bytes": 23613369,
+      "sha256": "684ed587968cd34e930987300e4632baa4964c573bb76d2899503e0b765b477a"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20-sheet.jpg",
+      "bytes": 624767,
+      "sha256": "d5dde771e11d07fda8fa773cda90609087ca654efae6959ce98f7f66635f24ff"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20.json",
+      "bytes": 4357,
+      "sha256": "44faaa2e4cb54e15b0211cecc009b0d592ec981477833b3b9f755e3740533f4d"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/repair-report.json",
+      "bytes": 1796,
+      "sha256": "6a2c90da724b4a6e3d1c5b0e9975b01accb5834a2e8649ddd936d94c8b6d10d5"
+    },
+    {
+      "path": "evidence/release-2026-12/master-audit-v3.1.json",
+      "bytes": 4778,
+      "sha256": "67b3fa29d999914ee573f6c6077988865d8fd4cea70ff0e30505e4e2ebf033ce"
+    },
+    {
+      "path": "evidence/release-2026-12/release-checks.json",
+      "bytes": 11082,
+      "sha256": "a545ec0f2e569bb92fb26933d68c66c69bc20f58f4745d38aa239d3b6cdf0b12"
+    },
+    {
+      "path": "evidence/release-2026-12/restored-house-verify.json",
+      "bytes": 9541,
+      "sha256": "efd24b6cc2e61b822ec90c6be18b04d4babf70d9b2f19f3329e87509e2413a9e"
+    },
+    {
+      "path": "evidence/release-2026-12/room-audit-v3.1.json",
+      "bytes": 122669,
+      "sha256": "e16ce2bd3fa5e48be658ea81b5636f1a41e0cda9b1ffedd2e3ca952b91610dd9"
+    },
+    {
+      "path": "evidence/release-2026-12/walkthrough-crop-report.json",
+      "bytes": 1362,
+      "sha256": "a329504ece07d824972cc8a12e2a170a9a0f17a548f8d204fa4141f1f9385106"
+    },
+    {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",
       "bytes": 5978,
       "sha256": "8c7db2c35fd8c75e388bca6536700413febe2fe95be6b2b5661e4f19158cec20"
@@ -3329,8 +3389,8 @@
     },
     {
       "path": "evidence/v3/video-validation.json",
-      "bytes": 9817,
-      "sha256": "d0585dff03533f1c956232f2ca17b3b59a566a88b53cb6a97e4e735e0cd2fec2"
+      "bytes": 10072,
+      "sha256": "1a86f0dc0e94659c152d2915a90505cced8b3e6159064cf1726aaaddd670bba5"
     },
     {
       "path": "exports/README.md",
@@ -3939,8 +3999,8 @@
     },
     {
       "path": "unreal/cinematics/s18_shots.json",
-      "bytes": 18592,
-      "sha256": "9ede4117d571f99a10aeecc868a5163eed3d979dc6111e02b7fda97b4fe95bdd"
+      "bytes": 18753,
+      "sha256": "3bf8f6cccea175b70a6a2b23e79235bc71a2a0777f5162c9997e622bb870c339"
     },
     {
       "path": "unreal/lighting/lighting.json",

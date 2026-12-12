@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "made_at_utc": "2026-12-12T04:46:19Z",
+ "final": "20261210T010114Z-final",
+ "draft": "20261209T231243Z-draft",
+ "shots": {
+  "s01-aerial": {
+   "frames": 240,
+   "frames_changed": 76,
+   "spots": 83
+  },
+  "s02-front": {
+   "frames": 180,
+   "frames_changed": 180,
+   "spots": 3129
+  },
+  "s03-walk": {
+   "frames": 180,
+   "frames_changed": 180,
+   "spots": 1248
+  },
+  "s04-living": {
+   "frames": 210,
+   "frames_changed": 210,
+   "spots": 3658
+  },
+  "s05-dining": {
+   "frames": 180,
+   "frames_changed": 180,
+   "spots": 1460
+  },
+  "s06-kitchen": {
+   "frames": 180,
+   "frames_changed": 180,
+   "spots": 887
+  },
+  "s07-detail": {
+   "frames": 150,
+   "frames_changed": 0,
+   "spots": 0,
+   "kept": true
+  },
+  "s08-family": {
+   "frames": 150,
+   "frames_changed": 150,
+   "spots": 1156
+  },
+  "s09-stair": {
+   "frames": 150,
+   "frames_changed": 0,
+   "spots": 0,
+   "kept": true
+  },
+  "s10-master": {
+   "frames": 210,
+   "frames_changed": 210,
+   "spots": 1346
+  },
+  "s11-master-bath": {
+   "frames": 150,
+   "frames_changed": 0,
+   "spots": 0,
+   "kept": true
+  },
+  "s12-bedroom1": {
+   "frames": 150,
+   "frames_changed": 150,
+   "spots": 900
+  },
+  "s13-rear": {
+   "frames": 210,
+   "frames_changed": 210,
+   "spots": 4054
+  },
+  "s14-aerial-out": {
+   "frames": 240,
+   "frames_changed": 236,
+   "spots": 1003
+  }
+ },
+ "stills_from": "20261210T041257Z-stills",
+ "stills": {
+  "s01-aerial-still.0119.png": 0,
+  "s02-front-still.0089.png": 15,
+  "s03-walk-still.0089.png": 7,
+  "s04-living-still.0104.png": 21,
+  "s05-dining-still.0089.png": 6,
+  "s06-kitchen-still.0089.png": 5,
+  "s08-family-still.0074.png": 8,
+  "s10-master-still.0104.png": 7,
+  "s11-master-bath-still.0074.png": 0,
+  "s12-bedroom1-still.0074.png": 6,
+  "s13-rear-still.0104.png": 18
+ }
+}

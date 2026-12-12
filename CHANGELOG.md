@@ -1,5 +1,43 @@
 # Changelog
 
+## 2026-12-12 — S20 done: the release accepted
+
+- The owner accepted the release. The film without the white spots is now the release's film, and its small copy is in the repository. All 21 sessions of the build plan are done.
+- The delivery folder was checked once more: every file matches, and iCloud reports all of them uploaded.
+- At the owner's request, the work is merged into the main branch and that version is tagged `release-2026-12`.
+- Still open, and listed in the backlog: the architect's 19 questions, the faint wall band, speed with every light on, and the render setting behind the white spots.
+
+## 2026-12-12 — S20: the film without the white spots, and the map credit
+
+- The owner saw small white spots that move around in the final film and not in the draft. They come from the final render's pictures, not from how the film was put together; they are now removed from the film and from nine of the 11 stills. New tool: `scripts/repair_film_glow.py`.
+- The film's end card credits OpenStreetMap. The new film waits for the owner to watch it; the one approved on 2026-12-10 is kept unchanged.
+- The delivery folder holds the new film, the cleaned stills and, at the owner's request, the draft film.
+- Corrected: S19 logged the spots as the sky showing through gaps in the frames; they are glare around single very bright pixels.
+
+## 2026-12-12 — S20 step 5: the delivery folder
+
+- One folder in iCloud Drive to hand over: the film, 11 stills, the walk through the house (the game view only), a one-page summary and a checksum list, every file checked. The summary's text is docs/DELIVERY.md.
+- The site's and plants' looks stay labelled `proposed` (the owner's answer).
+- Corrected: not every room check agrees to within 1 cm; two of the 233 measured sizes are 1.5 and 2.7 cm off, inside their own tolerances.
+- Found: the film's end card does not credit OpenStreetMap; the summary gives the credit line to publish with it.
+
+## 2026-12-10 — S20 step 4: the accuracy statement and the records
+
+- STATUS.md now opens with what is checked against the drawings and what is not: the house's shape and sizes verified, the architect's 19 open questions, the finishes' products and the site provisional, the furniture staging. README.md, project.json, the plan tracker and the film's validation record are brought up to date; UNREAL_PROJECT.md says how to open the house and walk it; BACKLOG.md lists next improvements.
+- The site's and plants' looks keep their `proposed` label, as D048 and D049 decided; the owner is asked whether to change that.
+
+## 2026-12-10 — S20 step 3: the restore test passed
+
+- The Unreal backup, restored into a separate copy, opened and worked: the house check passed 19 of 19 and the walkthrough played. Every release check now passes. The test copy is in the Trash.
+
+## 2026-12-10 — S20 step 2: the release checks
+
+- The owner approved the S20 step list. Every offline check passed and is recorded for the release: the repository check, the test suites, the Blender audits, the film, the stills and the walk recording, and the Unreal backup. The backup is restored into a separate test copy, ready for the owner to open in Unreal.
+
+## 2026-12-10 — S20 step 1: the handover survey
+
+- S20 (final checks, delivery and handover) has started with a read-only survey: where the film, stills, walkthrough and backups are, the checks the plan asks for, every open item a handover must state, and a six-step list for the owner's approval. Nothing in the house, Unreal or iCloud changed.
+
 ## 2026-12-10 — S19 merged
 
 - PR #29 (S19: the final film, its stills and the fixes before filming) is merged into main at the owner's request.

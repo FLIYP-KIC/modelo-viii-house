@@ -1,0 +1,687 @@
+{
+  "audio_bitrate_bps" : 192000,
+  "audio_channels" : 2,
+  "audio_decoded_s" : 91,
+  "audio_format" : "AAC",
+  "audio_peak_dbfs" : -13.1,
+  "audio_sample_rate_hz" : 48000,
+  "audio_samples_in" : 4368000,
+  "black_frames" : [
+    0,
+    2729
+  ],
+  "black_frames_max_mean_luma" : 0,
+  "bytes" : 219989659,
+  "card_frame" : 2655,
+  "card_frame_max_luma" : 1,
+  "checks" : [
+    {
+      "actual" : 2730,
+      "expected" : 2730,
+      "name" : "every video frame decodes",
+      "status" : "passed"
+    },
+    {
+      "actual" : true,
+      "expected" : true,
+      "name" : "timestamps increase",
+      "status" : "passed"
+    },
+    {
+      "actual" : [
+        1920,
+        1080
+      ],
+      "expected" : [
+        1920,
+        1080
+      ],
+      "name" : "picture size",
+      "status" : "passed"
+    },
+    {
+      "actual" : 91,
+      "expected" : 91,
+      "name" : "video length",
+      "status" : "passed"
+    },
+    {
+      "actual" : "AAC",
+      "expected" : "AAC",
+      "name" : "audio is AAC",
+      "status" : "passed"
+    },
+    {
+      "actual" : [
+        2,
+        48000
+      ],
+      "expected" : [
+        2,
+        48000
+      ],
+      "name" : "audio channels and rate",
+      "status" : "passed"
+    },
+    {
+      "actual" : 91,
+      "expected" : 91,
+      "name" : "audio length",
+      "status" : "passed"
+    },
+    {
+      "actual" : -13.1,
+      "expected" : "> -40.0 dBFS",
+      "name" : "audio is heard",
+      "status" : "passed"
+    },
+    {
+      "actual" : {
+        "frames" : [
+          0,
+          2729
+        ],
+        "max_mean_luma" : 0
+      },
+      "expected" : "frames 0 and 2729 below 0.01",
+      "name" : "frames meant to be black are black (the first and the last)",
+      "status" : "passed"
+    },
+    {
+      "actual" : 1,
+      "expected" : "> 0.4",
+      "name" : "end card shows its text",
+      "status" : "passed"
+    }
+  ],
+  "codec" : "H.264 High, BT.709",
+  "cut" : "work/s20-film/final-cut.json",
+  "decoded_frames" : 2730,
+  "encode_seconds" : 62,
+  "expected" : {
+    "audio_s" : 91,
+    "duration_s" : 91,
+    "frames" : 2730,
+    "size_px" : [
+      1920,
+      1080
+    ]
+  },
+  "file" : "work/s20-film/final.mp4",
+  "first_frame_mean_luma" : 0,
+  "fps" : 30,
+  "frames_in" : 2730,
+  "music" : "work/s18-music/score-s18.wav",
+  "probes" : [
+    {
+      "frame" : 0,
+      "label" : "first frame; s01-aerial first",
+      "max_luma" : 0,
+      "mean_luma" : 0,
+      "mean_rgb" : [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame" : 15,
+      "label" : "fade in, half",
+      "max_luma" : 0.45029999999999998,
+      "mean_luma" : 0.1908,
+      "mean_rgb" : [
+        54,
+        48.100000000000001,
+        38.799999999999997
+      ]
+    },
+    {
+      "frame" : 30,
+      "label" : "fade in, done",
+      "max_luma" : 0.8911,
+      "mean_luma" : 0.37809999999999999,
+      "mean_rgb" : [
+        106.7,
+        95.299999999999997,
+        77
+      ]
+    },
+    {
+      "frame" : 105,
+      "label" : "title",
+      "max_luma" : 1,
+      "mean_luma" : 0.37240000000000001,
+      "mean_rgb" : [
+        104.7,
+        93.900000000000006,
+        76.400000000000006
+      ]
+    },
+    {
+      "frame" : 119,
+      "label" : "1 s01-aerial",
+      "max_luma" : 1,
+      "mean_luma" : 0.37030000000000002,
+      "mean_rgb" : [
+        104.09999999999999,
+        93.400000000000006,
+        76.200000000000003
+      ]
+    },
+    {
+      "frame" : 239,
+      "label" : "s01-aerial last",
+      "max_luma" : 0.89029999999999998,
+      "mean_luma" : 0.33960000000000001,
+      "mean_rgb" : [
+        95.5,
+        85.700000000000003,
+        69.400000000000006
+      ]
+    },
+    {
+      "frame" : 240,
+      "label" : "s02-front first",
+      "max_luma" : 0.86370000000000002,
+      "mean_luma" : 0.28620000000000001,
+      "mean_rgb" : [
+        70.799999999999997,
+        73.5,
+        73.799999999999997
+      ]
+    },
+    {
+      "frame" : 329,
+      "label" : "2 s02-front",
+      "max_luma" : 0.86819999999999997,
+      "mean_luma" : 0.28649999999999998,
+      "mean_rgb" : [
+        71.400000000000006,
+        73.5,
+        73.299999999999997
+      ]
+    },
+    {
+      "frame" : 419,
+      "label" : "s02-front last",
+      "max_luma" : 0.85309999999999997,
+      "mean_luma" : 0.28520000000000001,
+      "mean_rgb" : [
+        71.099999999999994,
+        73.200000000000003,
+        72.299999999999997
+      ]
+    },
+    {
+      "frame" : 420,
+      "label" : "s03-walk first",
+      "max_luma" : 0.90559999999999996,
+      "mean_luma" : 0.22059999999999999,
+      "mean_rgb" : [
+        56.399999999999999,
+        56.799999999999997,
+        50.100000000000001
+      ]
+    },
+    {
+      "frame" : 509,
+      "label" : "3 s03-walk",
+      "max_luma" : 0.90839999999999999,
+      "mean_luma" : 0.22850000000000001,
+      "mean_rgb" : [
+        59.200000000000003,
+        58.600000000000001,
+        52.200000000000003
+      ]
+    },
+    {
+      "frame" : 599,
+      "label" : "s03-walk last",
+      "max_luma" : 0.91849999999999998,
+      "mean_luma" : 0.2349,
+      "mean_rgb" : [
+        60.600000000000001,
+        60.200000000000003,
+        54.799999999999997
+      ]
+    },
+    {
+      "frame" : 600,
+      "label" : "s04-living first",
+      "max_luma" : 0.99939999999999996,
+      "mean_luma" : 0.68289999999999995,
+      "mean_rgb" : [
+        185.59999999999999,
+        172.59999999999999,
+        155.59999999999999
+      ]
+    },
+    {
+      "frame" : 704,
+      "label" : "4 s04-living",
+      "max_luma" : 0.99919999999999998,
+      "mean_luma" : 0.62739999999999996,
+      "mean_rgb" : [
+        173.69999999999999,
+        158.30000000000001,
+        135.90000000000001
+      ]
+    },
+    {
+      "frame" : 809,
+      "label" : "s04-living last",
+      "max_luma" : 0.99629999999999996,
+      "mean_luma" : 0.62380000000000002,
+      "mean_rgb" : [
+        173.80000000000001,
+        157.30000000000001,
+        133
+      ]
+    },
+    {
+      "frame" : 810,
+      "label" : "s05-dining first",
+      "max_luma" : 0.99519999999999997,
+      "mean_luma" : 0.68130000000000002,
+      "mean_rgb" : [
+        184.90000000000001,
+        172.40000000000001,
+        154.30000000000001
+      ]
+    },
+    {
+      "frame" : 899,
+      "label" : "5 s05-dining",
+      "max_luma" : 0.99629999999999996,
+      "mean_luma" : 0.67259999999999998,
+      "mean_rgb" : [
+        183.59999999999999,
+        170,
+        150.90000000000001
+      ]
+    },
+    {
+      "frame" : 989,
+      "label" : "s05-dining last",
+      "max_luma" : 0.98660000000000003,
+      "mean_luma" : 0.66269999999999996,
+      "mean_rgb" : [
+        180.69999999999999,
+        167.5,
+        149.19999999999999
+      ]
+    },
+    {
+      "frame" : 990,
+      "label" : "s06-kitchen first",
+      "max_luma" : 0.998,
+      "mean_luma" : 0.59140000000000004,
+      "mean_rgb" : [
+        163.09999999999999,
+        149,
+        132.59999999999999
+      ]
+    },
+    {
+      "frame" : 1079,
+      "label" : "6 s06-kitchen",
+      "max_luma" : 0.99550000000000005,
+      "mean_luma" : 0.59119999999999995,
+      "mean_rgb" : [
+        163.40000000000001,
+        148.90000000000001,
+        131.69999999999999
+      ]
+    },
+    {
+      "frame" : 1169,
+      "label" : "s06-kitchen last",
+      "max_luma" : 0.99939999999999996,
+      "mean_luma" : 0.59489999999999998,
+      "mean_rgb" : [
+        163.90000000000001,
+        149.90000000000001,
+        133.40000000000001
+      ]
+    },
+    {
+      "frame" : 1170,
+      "label" : "s07-detail first",
+      "max_luma" : 0.92630000000000001,
+      "mean_luma" : 0.59930000000000005,
+      "mean_rgb" : [
+        165.90000000000001,
+        150.90000000000001,
+        134
+      ]
+    },
+    {
+      "frame" : 1244,
+      "label" : "7 s07-detail",
+      "max_luma" : 0.90869999999999995,
+      "mean_luma" : 0.61140000000000005,
+      "mean_rgb" : [
+        169.09999999999999,
+        153.90000000000001,
+        137.30000000000001
+      ]
+    },
+    {
+      "frame" : 1319,
+      "label" : "s07-detail last",
+      "max_luma" : 0.90980000000000005,
+      "mean_luma" : 0.62109999999999999,
+      "mean_rgb" : [
+        171.19999999999999,
+        156.40000000000001,
+        140.59999999999999
+      ]
+    },
+    {
+      "frame" : 1320,
+      "label" : "s08-family first",
+      "max_luma" : 1,
+      "mean_luma" : 0.63870000000000005,
+      "mean_rgb" : [
+        180.40000000000001,
+        160.09999999999999,
+        138.59999999999999
+      ]
+    },
+    {
+      "frame" : 1394,
+      "label" : "8 s08-family",
+      "max_luma" : 0.99890000000000001,
+      "mean_luma" : 0.6321,
+      "mean_rgb" : [
+        180.69999999999999,
+        158.09999999999999,
+        134.59999999999999
+      ]
+    },
+    {
+      "frame" : 1469,
+      "label" : "s08-family last",
+      "max_luma" : 0.99890000000000001,
+      "mean_luma" : 0.624,
+      "mean_rgb" : [
+        179.90000000000001,
+        155.80000000000001,
+        130.80000000000001
+      ]
+    },
+    {
+      "frame" : 1470,
+      "label" : "s09-stair first",
+      "max_luma" : 0.998,
+      "mean_luma" : 0.7399,
+      "mean_rgb" : [
+        195,
+        187.59999999999999,
+        180.69999999999999
+      ]
+    },
+    {
+      "frame" : 1544,
+      "label" : "9 s09-stair",
+      "max_luma" : 0.998,
+      "mean_luma" : 0.74860000000000004,
+      "mean_rgb" : [
+        196.80000000000001,
+        189.90000000000001,
+        183.09999999999999
+      ]
+    },
+    {
+      "frame" : 1619,
+      "label" : "s09-stair last",
+      "max_luma" : 0.99829999999999997,
+      "mean_luma" : 0.75219999999999998,
+      "mean_rgb" : [
+        197.40000000000001,
+        190.90000000000001,
+        184.19999999999999
+      ]
+    },
+    {
+      "frame" : 1620,
+      "label" : "s10-master first",
+      "max_luma" : 1,
+      "mean_luma" : 0.71789999999999998,
+      "mean_rgb" : [
+        190.09999999999999,
+        182.09999999999999,
+        171.69999999999999
+      ]
+    },
+    {
+      "frame" : 1724,
+      "label" : "10 s10-master",
+      "max_luma" : 1,
+      "mean_luma" : 0.70979999999999999,
+      "mean_rgb" : [
+        188.09999999999999,
+        180.09999999999999,
+        169.09999999999999
+      ]
+    },
+    {
+      "frame" : 1829,
+      "label" : "s10-master last",
+      "max_luma" : 0.97109999999999996,
+      "mean_luma" : 0.72119999999999995,
+      "mean_rgb" : [
+        190.40000000000001,
+        183.09999999999999,
+        172.90000000000001
+      ]
+    },
+    {
+      "frame" : 1830,
+      "label" : "s11-master-bath first",
+      "max_luma" : 0.96909999999999996,
+      "mean_luma" : 0.79720000000000002,
+      "mean_rgb" : [
+        212.30000000000001,
+        202.19999999999999,
+        187.09999999999999
+      ]
+    },
+    {
+      "frame" : 1904,
+      "label" : "11 s11-master-bath",
+      "max_luma" : 0.97370000000000001,
+      "mean_luma" : 0.80630000000000002,
+      "mean_rgb" : [
+        214.30000000000001,
+        204.59999999999999,
+        190.19999999999999
+      ]
+    },
+    {
+      "frame" : 1979,
+      "label" : "s11-master-bath last",
+      "max_luma" : 0.97309999999999997,
+      "mean_luma" : 0.81789999999999996,
+      "mean_rgb" : [
+        215.40000000000001,
+        207.69999999999999,
+        196.90000000000001
+      ]
+    },
+    {
+      "frame" : 1980,
+      "label" : "s12-bedroom1 first",
+      "max_luma" : 0.99890000000000001,
+      "mean_luma" : 0.79720000000000002,
+      "mean_rgb" : [
+        212.30000000000001,
+        202,
+        188.90000000000001
+      ]
+    },
+    {
+      "frame" : 2054,
+      "label" : "12 s12-bedroom1",
+      "max_luma" : 0.998,
+      "mean_luma" : 0.79369999999999996,
+      "mean_rgb" : [
+        211.19999999999999,
+        201.19999999999999,
+        188
+      ]
+    },
+    {
+      "frame" : 2129,
+      "label" : "s12-bedroom1 last",
+      "max_luma" : 0.998,
+      "mean_luma" : 0.78969999999999996,
+      "mean_rgb" : [
+        210.19999999999999,
+        200.09999999999999,
+        187.59999999999999
+      ]
+    },
+    {
+      "frame" : 2130,
+      "label" : "s13-rear first",
+      "max_luma" : 0.91020000000000001,
+      "mean_luma" : 0.53739999999999999,
+      "mean_rgb" : [
+        152.30000000000001,
+        135.80000000000001,
+        104.2
+      ]
+    },
+    {
+      "frame" : 2234,
+      "label" : "13 s13-rear",
+      "max_luma" : 0.90959999999999996,
+      "mean_luma" : 0.52439999999999998,
+      "mean_rgb" : [
+        148.5,
+        132.59999999999999,
+        101.5
+      ]
+    },
+    {
+      "frame" : 2339,
+      "label" : "s13-rear last",
+      "max_luma" : 0.91359999999999997,
+      "mean_luma" : 0.50990000000000002,
+      "mean_rgb" : [
+        144.19999999999999,
+        129,
+        98.299999999999997
+      ]
+    },
+    {
+      "frame" : 2340,
+      "label" : "s14-aerial-out first",
+      "max_luma" : 0.91439999999999999,
+      "mean_luma" : 0.51959999999999995,
+      "mean_rgb" : [
+        146.69999999999999,
+        131.40000000000001,
+        101
+      ]
+    },
+    {
+      "frame" : 2459,
+      "label" : "14 s14-aerial-out",
+      "max_luma" : 0.91439999999999999,
+      "mean_luma" : 0.47139999999999999,
+      "mean_rgb" : [
+        135.09999999999999,
+        119,
+        88.099999999999994
+      ]
+    },
+    {
+      "frame" : 2579,
+      "label" : "last shot frame; s14-aerial-out last",
+      "max_luma" : 0.91859999999999997,
+      "mean_luma" : 0.46210000000000001,
+      "mean_rgb" : [
+        132.69999999999999,
+        116.59999999999999,
+        86
+      ]
+    },
+    {
+      "frame" : 2580,
+      "label" : "end card, first frame",
+      "max_luma" : 0.89570000000000005,
+      "mean_luma" : 0.4481,
+      "mean_rgb" : [
+        128.80000000000001,
+        113.09999999999999,
+        83.299999999999997
+      ]
+    },
+    {
+      "frame" : 2594,
+      "label" : "end card, cross-fade half",
+      "max_luma" : 0.73599999999999999,
+      "mean_luma" : 0.23749999999999999,
+      "mean_rgb" : [
+        68.099999999999994,
+        59.899999999999999,
+        44.700000000000003
+      ]
+    },
+    {
+      "frame" : 2655,
+      "label" : "end card; end card text",
+      "max_luma" : 1,
+      "mean_luma" : 0.018800000000000001,
+      "mean_rgb" : [
+        4.7999999999999998,
+        4.7999999999999998,
+        4.7999999999999998
+      ]
+    },
+    {
+      "frame" : 2729,
+      "label" : "last frame",
+      "max_luma" : 0.0038999999999999998,
+      "mean_luma" : 0,
+      "mean_rgb" : [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "sheet" : "work/s20-film/final-sheet.jpg",
+  "sheet_frames" : [
+    105,
+    119,
+    329,
+    509,
+    704,
+    899,
+    1079,
+    1244,
+    1394,
+    1544,
+    1724,
+    1904,
+    2054,
+    2234,
+    2459,
+    2655
+  ],
+  "size_px" : [
+    1920,
+    1080
+  ],
+  "source_px" : [
+    1920,
+    1080
+  ],
+  "status" : "passed",
+  "timestamps_increasing" : true,
+  "video_bitrate_bps" : 20000000,
+  "video_duration_s" : 91
+}

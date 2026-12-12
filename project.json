@@ -3,9 +3,9 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-12-09",
+  "status_updated": "2026-12-12",
   "current_revision": "v3.1",
-  "stage": "v3.1_lookdev_foundation",
+  "stage": "v3.1_release_2026_12",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
   "source_pages": 19,
   "drawing_identity": "Modelo VIII; Montecentro, Carolina; September 2024",
@@ -14,7 +14,18 @@
   "master_scene": "Modelo VIII - Architectural Model",
   "presentation_model": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
   "presentation_scene": "Marketing Walkthrough",
-  "current_video": "assets/video/Modelo-VIII-walkthrough-v2.mp4",
+  "presentation_note": "presentation_model is the v2 Blender tour, kept with its audit as history; since S08 the presentation is the Unreal house (unreal_project, unreal_house_level), its walkthrough (TOUR-001, D060) and final_film (TOUR-002, D068, D070)",
+  "current_video": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4",
+  "final_film": {
+    "name": "Modelo-VIII-film-s20.mp4",
+    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-12-s20/ and delivery/2026-12-release/ (STORE-001); not in Git",
+    "bytes": 219989659,
+    "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44",
+    "proxy": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4 (640x360, the same cut; current_video points at it because the checks need a file in Git)",
+    "validation": "evidence/release-2026-12/film-s20/film-s20.json",
+    "decision": "D070",
+    "replaces": "Modelo-VIII-film-s19.mp4 (D068), kept unchanged in renders/2026-12-10-s19/; its record is evidence/v3/video-validation.json"
+  },
   "blender_version_baseline": "5.2.3 LTS",
   "unreal_version": "5.8.4",
   "unreal_project": "unreal/ModelVIII/ModelVIII.uproject",
@@ -43,5 +54,6 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "next_milestone": "S19, the final film (TOUR-002), in progress: step 1, the survey, written 2026-12-09; the owner approves the seven-step list (LOOK-006 and LOOK-007 fixed and LOOK-003 checked before rendering; RFI-020, the carport's open side; a draft cut, then the final render of the 14 approved shots, D064, the full decode and the owner's approval). S00-S18 are done (S17 walkthrough D060, S18 storyboard D064)"
+  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "delivery": "docs/DELIVERY.md", "delivery_record": "evidence/release-2026-12/delivery.json", "decision": "D069", "accepted": "2026-12-12, by the owner (D070)"},
+  "next_milestone": "None planned: S00-S20 are done and the owner accepted the release (D070, 2026-12-12). What could come next is in docs/BACKLOG.md, Next improvements; each needs the owner's go-ahead. The architect's answers to the 19 open RFIs come first"
 }

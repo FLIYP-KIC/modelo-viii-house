@@ -724,3 +724,68 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
 - **Why:** both files passed the full decode (every frame and the sound), the colours match the rendered frames, every
   shot was reviewed, and the owner, watching it, approved it.
 
+
+## D069 — the S20 step list: offline checks, a restore test on a separate copy, the records, a delivery folder (owner: "Approve the list", 2026-12-10)
+
+- **Trigger:** S20 step 1, the read-only survey ([session](sessions/2026-12-10-claude-s20-survey.md)); asked "Approve
+  the S20 step list with its defaults?" The owner answered: "Approve the list".
+- **What it means:**
+  - **Step 2, the offline checks:** `check_project.py`, the 17 offline tests, the Blender master and room audits on
+    v3.1 run in the background (no Blender window, nothing saved), the film, the 11 stills and the walk recording
+    re-hashed (the stills' hashes written into Git), the milestone backup verified; results in
+    `evidence/release-2026-12/release-checks.json`.
+  - **Step 3, the restore test:** the milestone backup `ModelVIII-20261210T140513Z.zip` restored into a clean copy of
+    `main` in a separate folder; the owner opens that copy in Unreal, runs `verify_house.py` with the full allow list
+    and walks a few steps in Play; the copy then goes to the Trash. The owner's own project is not opened or changed,
+    so no new backup is needed.
+  - **Step 4, the records:** the accuracy statement at the top of STATUS.md (verified against source, provisional, open
+    RFIs, staging); README.md's "What is established"; project.json's `stage` and pointers to the S19 film; the plan
+    tracker's stale rows; `video-validation.json`'s status; the 18 site and plant looks labelled `approved` where
+    D046–D049 record the approval (data only); "how to open the house and walk it" in UNREAL_PROJECT.md; a "next
+    improvements" list in BACKLOG.md.
+  - **Step 5, the delivery folder:** iCloud `Modelo VIII Unreal archives/delivery/2026-12-release/` with copies of
+    the film, the 11 stills and the walk recording, a one-page summary (in Git as `docs/DELIVERY.md`, and as a PDF made
+    with the Mac's own tools) and a checksum list; the originals stay where they are; the draft film copy is left out.
+  - **Step 6, the acceptance:** the plan's gate, recorded as the next decision (D070; the survey called it D069 before
+    this list was approved); a Git tag `release-2026-12` on `main` after the merge if the owner wants one.
+  - **Defaults kept:** no packaged walkthrough app (D010); Unreal keeps opening on its starter level, the summary
+    says how to open the house; the open items (LOOK-008, LOOK-003, PERF-001, the 19 open RFIs and the rest) stay
+    open and are listed, not fixed; the rendered frames in the S19 worktree's `work/` are kept until the owner
+    accepts; the release name `release-2026-12`.
+- **Not answered:** what the unrecorded draft film copy in the S19 delivery folder
+  (`renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4`) is for; it stays untouched and out of the package.
+- **Correction (2026-12-10, step 4; [session](sessions/2026-12-10-claude-s20-step4.md)):** the list's "18 site and
+  plant looks labelled `approved` where D046–D049 record the approval" rested on the survey's reading that their
+  labels "were never changed". They were kept `proposed` on purpose: D048 ("Everything on the site stays `proposed`
+  and 'from public maps, not surveyed'") and D049 ("The new materials stay `proposed`, like the rest of the site").
+  So nothing was relabelled; `materials.json` is unchanged. Asked whether to keep them `proposed`, as D048 and D049
+  chose, or to relabel them `approved`, the owner answered **"Keep proposed"** (2026-12-12).
+- **Changed in step 5 (2026-12-12; [session](sessions/2026-12-12-claude-s20-step5.md)):** the delivery folder holds the walk recording cropped to the
+  game view, not a copy of the full recording, which shows the owner's whole screen and stays private (S17 step 6).
+- **Before accepting (the owner, 2026-12-12; [session](sessions/2026-12-12-claude-s20-film-v2.md)):** asked to accept the release or add
+  the map credit first, the owner answered "Add the credit first. Can you also put the draft film in as well", and asked
+  why the final film has moving white spots the draft does not. So the end card names OpenStreetMap; the draft film is
+  in the delivery folder after all (this also answers what the draft copy is for); and the spots are repaired in the film
+  and stills (LOOK-008), which the list had left open. D068's approval is of S19's film; the new one needs the owner's
+  own acceptance (D070).
+- **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
+  stills' hashes missing from Git and several records out of date.
+
+## D070 — the release accepted: S20 and the build plan done (owner: "Accept the release", 2026-12-12)
+
+- **Trigger:** S20 step 6, the plan's acceptance gate. The delivery folder was ready with the new film
+  (`Modelo-VIII-film-s20.mp4`, SHA-256 `f7915788…937d44`; [record](../evidence/release-2026-12/film-s20/film-s20.json),
+  [session](sessions/2026-12-12-claude-s20-film-v2.md)); asked "After watching the new film, do you accept the release?"
+  (the choices: accept, or something to fix). The owner answered: "Accept the release".
+- **What it means:**
+  - `release-2026-12` stands as delivered, with its [accuracy statement](STATUS.md#release-2026-12-what-is-checked-and-what-is-not).
+    S20 is done, and with it the 21 sessions of the build plan.
+  - S20's film and its 11 stills are the release's, in place of S19's (D068), which are kept unchanged.
+  - LOOK-008 is done for the film and stills. The render settings that make the spots stay open, for any later final render.
+- **What it does not mean:** the open items are not settled by it. The 19 RFIs, the provisional finishes, the site from
+  public maps, LOOK-003 and PERF-001 stay open, and nothing here certifies construction.
+- **Then (2026-12-12):** asked "Merge PR #30 into the main copy?" (the choices: merge and tag, or merge only), the owner
+  answered "Merge and tag": a merge commit, tagged `release-2026-12`.
+- **Not answered:** removing the rendered frames; they stay until the owner asks.
+- **Why:** every release check passed, the restore test included; the two things the owner asked for before accepting
+  (the map credit and the draft film) and the one they noticed (the white spots) are done.

@@ -1,0 +1,85 @@
+{
+  "bitrate_bps" : 16000000,
+  "bytes" : 145173876,
+  "checks" : {
+    "duration_s" : {
+      "decoded" : 80.117000000000004,
+      "passed" : true,
+      "wanted" : 80.117000000000004
+    },
+    "frame_times" : {
+      "increasing" : true,
+      "passed" : true,
+      "worst_difference_s" : 0
+    },
+    "frames" : {
+      "decoded" : 3773,
+      "passed" : true,
+      "written" : 3773
+    },
+    "mean_colour" : {
+      "frames_sampled" : 38,
+      "passed" : true,
+      "worst_difference_of_255" : 1
+    },
+    "sheet" : {
+      "frames" : 17,
+      "passed" : true
+    },
+    "size_px" : {
+      "decoded" : [
+        1896,
+        940
+      ],
+      "passed" : true,
+      "wanted" : [
+        1896,
+        940
+      ]
+    }
+  },
+  "codec" : "H.264 High, BT.709, Lanczos scaling",
+  "crop_px_from_top_left" : [
+    8,
+    62,
+    1896,
+    940
+  ],
+  "encode_seconds" : 18,
+  "file" : "Modelo-VIII-walkthrough-s17.mp4",
+  "sheet" : "walkthrough-sheet.jpg",
+  "sheet_seconds" : [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80
+  ],
+  "size_px" : [
+    1896,
+    940
+  ],
+  "source" : "s17-walk-20261207-1602.mov",
+  "source_colour_tags" : [
+    "ITU_R_709_2",
+    "ITU_R_709_2",
+    "ITU_R_709_2"
+  ],
+  "source_px" : [
+    1920,
+    1080
+  ],
+  "status" : "passed"
+}

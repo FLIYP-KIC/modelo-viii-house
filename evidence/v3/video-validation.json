@@ -144,8 +144,8 @@
   },
   {
    "name": "motion, ghosting and sound judged by watching",
-   "status": "not run",
-   "actual": "Claude cannot play video; frames are checked by measurement and pictures only",
+   "status": "passed",
+   "actual": "the owner watched the film and approved it (\"Approve the film\", D068, 2026-12-10); Claude cannot play video, so this check is the owner's",
    "expected": "the owner watches the film (S19 step 7)"
   }
  ],
@@ -339,5 +339,5 @@
   "LOOK-008: soft light spots where window frame pieces meet (visible in the rooms and on the front window)",
   "the living room still's window edges show a faint dotted line when enlarged (open question)"
  ],
- "status": "passed; awaiting the owner's approval (S19 step 7)"
+ "status": "passed; approved by the owner (\"Approve the film\", D068, 2026-12-10); status updated in S20 step 4. Since 2026-12-12 the release's film is S20's repaired version (D070, evidence/release-2026-12/film-s20/film-s20.json); this record stays S19's"
 }
