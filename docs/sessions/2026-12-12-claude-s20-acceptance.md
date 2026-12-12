@@ -5,8 +5,8 @@
 - Date/time/timezone: 2026-12-12, about 12:45 AST (UTC−4).
 - Agent/tool: Claude Code desktop app (Claude Opus 5.5). Shell, Git, Python 3, Swift. Blender and Unreal were not opened.
 - Human request and authorized scope: the owner's answer to "After watching the new film, do you accept the release?":
-  "Accept the release".
-- Branch: `agent/claude-s20-handover-2026-12-10` (draft PR #30), in the worktree
+  "Accept the release"; then to "Merge PR #30 into the main copy?": "Merge and tag".
+- Branch: `agent/claude-s20-handover-2026-12-10` (PR #30), in the worktree
   `.claude/worktrees/s12-interior-looks-19759c`.
 - Files/claims owned: none.
 
@@ -18,6 +18,9 @@
 - The film's proxy (640×360, 23.6 MB) is in Git: `evidence/release-2026-12/film-s20/film-s20-proxy.mp4`.
 - The film's record, `delivery.json` and S19's `video-validation.json` say the film is accepted and which one is the release's.
 - S20 marked done in the plan tracker, STATUS, HANDOFF, README, BACKLOG (LOOK-008, TOUR-002), CINEMATIC_PLAN and CHANGELOG.
+
+- PR #30 merged into `main` as a merge commit, once its checks passed, and that commit tagged `release-2026-12` (this record
+  is written just before, so that it is part of the merge).
 
 Nothing in iCloud, the house, Unreal or Blender changed.
 
@@ -51,6 +54,5 @@ None.
 
 ## Next action
 
-On the owner's word only: merge PR #30 as a merge commit, tag `release-2026-12` on `main`, and remove the rendered frames no
-longer needed. No session is planned after S20; [next improvements](../BACKLOG.md#next-improvements) lists what could follow.
+On the owner's word only: bring the main checkout up to `main`, and remove the rendered frames no longer needed. No session is planned after S20; [next improvements](../BACKLOG.md#next-improvements) lists what could follow.
 No claim is held.

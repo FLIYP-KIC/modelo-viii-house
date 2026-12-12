@@ -4,6 +4,7 @@
 
 - The owner accepted the release. The film without the white spots is now the release's film, and its small copy is in the repository. All 21 sessions of the build plan are done.
 - The delivery folder was checked once more: every file matches, and iCloud reports all of them uploaded.
+- At the owner's request, the work is merged into the main branch and that version is tagged `release-2026-12`.
 - Still open, and listed in the backlog: the architect's 19 questions, the faint wall band, speed with every light on, and the render setting behind the white spots.
 
 ## 2026-12-12 — S20: the film without the white spots, and the map credit

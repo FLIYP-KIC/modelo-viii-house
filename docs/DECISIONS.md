@@ -784,6 +784,8 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   - LOOK-008 is done for the film and stills. The render settings that make the spots stay open, for any later final render.
 - **What it does not mean:** the open items are not settled by it. The 19 RFIs, the provisional finishes, the site from
   public maps, LOOK-003 and PERF-001 stay open, and nothing here certifies construction.
-- **Not answered:** merging PR #30, a Git tag `release-2026-12`, and removing the rendered frames. Each waits for the owner.
+- **Then (2026-12-12):** asked "Merge PR #30 into the main copy?" (the choices: merge and tag, or merge only), the owner
+  answered "Merge and tag": a merge commit, tagged `release-2026-12`.
+- **Not answered:** removing the rendered frames; they stay until the owner asks.
 - **Why:** every release check passed, the restore test included; the two things the owner asked for before accepting
   (the map credit and the draft film) and the one they noticed (the white spots) are done.
