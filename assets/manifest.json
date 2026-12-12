@@ -354,8 +354,33 @@
     },
     {
       "path": "evidence/release-2026-12/delivery.json",
-      "bytes": 4591,
-      "sha256": "32db0df74552b000b223b878aea9233acac046c83c85adf98d7a03f7b457671c"
+      "bytes": 5938,
+      "sha256": "227f5d83c8bb07a1c780542647aea96834bf2c601a96eab95fc68ef15f715b7c"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/corners-before-after.jpg",
+      "bytes": 127664,
+      "sha256": "c56738bbf043a7fed7068e85b4b259fceff44f3e3155e5f0093c818751a4b623"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20-decode.json",
+      "bytes": 14903,
+      "sha256": "097aab4e2d1388141ae67e842d440854df13f29818085b0bf3434333b03898c1"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20-sheet.jpg",
+      "bytes": 624767,
+      "sha256": "d5dde771e11d07fda8fa773cda90609087ca654efae6959ce98f7f66635f24ff"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/film-s20.json",
+      "bytes": 4085,
+      "sha256": "d1489aa4a5e0abe7ed0fe11dcb5aeedd3e1333d3cafcb833b6d7c9900cbfcd82"
+    },
+    {
+      "path": "evidence/release-2026-12/film-s20/repair-report.json",
+      "bytes": 1796,
+      "sha256": "6a2c90da724b4a6e3d1c5b0e9975b01accb5834a2e8649ddd936d94c8b6d10d5"
     },
     {
       "path": "evidence/release-2026-12/master-audit-v3.1.json",
@@ -3969,8 +3994,8 @@
     },
     {
       "path": "unreal/cinematics/s18_shots.json",
-      "bytes": 18592,
-      "sha256": "9ede4117d571f99a10aeecc868a5163eed3d979dc6111e02b7fda97b4fe95bdd"
+      "bytes": 18753,
+      "sha256": "3bf8f6cccea175b70a6a2b23e79235bc71a2a0777f5162c9997e622bb870c339"
     },
     {
       "path": "unreal/lighting/lighting.json",

@@ -25,6 +25,13 @@
     "validation": "evidence/v3/video-validation.json",
     "decision": "D068"
   },
+  "film_candidate": {
+    "name": "Modelo-VIII-film-s20.mp4",
+    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-12-s20/ and delivery/2026-12-release/; not in Git",
+    "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44",
+    "record": "evidence/release-2026-12/film-s20/film-s20.json",
+    "status": "replaces final_film when the owner accepts it (D070)"
+  },
   "blender_version_baseline": "5.2.3 LTS",
   "unreal_version": "5.8.4",
   "unreal_project": "unreal/ModelVIII/ModelVIII.uproject",
@@ -54,5 +61,5 @@
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
   "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "delivery": "docs/DELIVERY.md", "delivery_record": "evidence/release-2026-12/delivery.json", "decision": "D069"},
-  "next_milestone": "S20, final QA, delivery and handover, in progress: steps 1-5 done (D069; the release checks, the restore test, the records, the delivery folder, docs/DELIVERY.md); next step 6, the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
+  "next_milestone": "S20, final QA, delivery and handover, in progress: steps 1-5 done (D069); at the owner's request a new film (white spots repaired, OpenStreetMap credited) and the draft film are in the delivery folder; next step 6, the owner watches the film and accepts (D070). S00-S19 are done (S19 final film D068)"
 }

@@ -163,11 +163,12 @@
              "Site from public maps, not surveyed; neighbouring houses illustrative",
              "An architectural visualization, not construction documents",
              "Paintings: Francisco Oller and José Campeche (public domain)",
+             "Map data © OpenStreetMap contributors (openstreetmap.org/copyright)",
              "Music: an original synthesized score"],
    "type": {"font": "AvenirNext-DemiBold", "size": 0.06, "line_font": "AvenirNext-Regular", "line_size": 0.03,
             "shadow": true,
             "why": "S19 step 3: white title and light grey lines centred on black; the card fades in over the last shot's final picture (the camera has come to rest, D062) and out to black; the soft shadow keeps the lines readable over that picture during the first second (on black it does not show)"},
-   "why": "D061 and plan S18: the honesty labels (D012, D017, D045, D057) and the paintings' credit (D051, D052)"}
+   "why": "D061 and plan S18: the honesty labels (D012, D017, D045, D057) and the paintings' credit (D051, D052); S20: OpenStreetMap's credit for the existing houses' outlines (ODbL, D047)"}
  ],
  "presets": {
   "storyboard": {

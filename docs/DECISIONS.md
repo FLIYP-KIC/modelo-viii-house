@@ -762,5 +762,11 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   chose, or to relabel them `approved`, the owner answered **"Keep proposed"** (2026-12-12).
 - **Changed in step 5 (2026-12-12; [session](sessions/2026-12-12-claude-s20-step5.md)):** the delivery folder holds the walk recording cropped to the
   game view, not a copy of the full recording, which shows the owner's whole screen and stays private (S17 step 6).
+- **Before accepting (the owner, 2026-12-12; [session](sessions/2026-12-12-claude-s20-film-v2.md)):** asked to accept the release or add
+  the map credit first, the owner answered "Add the credit first. Can you also put the draft film in as well", and asked
+  why the final film has moving white spots the draft does not. So the end card names OpenStreetMap; the draft film is
+  in the delivery folder after all (this also answers what the draft copy is for); and the spots are repaired in the film
+  and stills (LOOK-008), which the list had left open. D068's approval is of S19's film; the new one needs the owner's
+  own acceptance (D070).
 - **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
   stills' hashes missing from Git and several records out of date.

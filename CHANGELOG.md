@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-12 — S20: the film without the white spots, and the map credit
+
+- The owner saw small white spots that move around in the final film and not in the draft. They come from the final render's pictures, not from how the film was put together; they are now removed from the film and from nine of the 11 stills. New tool: `scripts/repair_film_glow.py`.
+- The film's end card credits OpenStreetMap. The new film waits for the owner to watch it; the one approved on 2026-12-10 is kept unchanged.
+- The delivery folder holds the new film, the cleaned stills and, at the owner's request, the draft film.
+- Corrected: S19 logged the spots as the sky showing through gaps in the frames; they are glare around single very bright pixels.
+
 ## 2026-12-12 — S20 step 5: the delivery folder
 
 - One folder in iCloud Drive to hand over: the film, 11 stills, the walk through the house (the game view only), a one-page summary and a checksum list, every file checked. The summary's text is docs/DELIVERY.md.

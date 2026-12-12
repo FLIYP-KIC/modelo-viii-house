@@ -5,7 +5,7 @@
 The Modelo VIII house as delivered by S20 (`release-2026-12`, D069). The labels are AGENTS.md's (**verified against
 source**, **owner confirmed**, **provisional**) and LOOKDEV.md's `staging` for what is shown only to present the house. The audits, the house check and the files' hashes were run
 again on 2026-12-10 and passed ([release checks](../evidence/release-2026-12/release-checks.json)); the film's full decode is
-S19's, and the film's file is unchanged since.
+S19's, and that film's file is unchanged since.
 
 | Part | How sure | Evidence |
 | --- | --- | --- |
@@ -16,17 +16,20 @@ S19's, and the film's file is unchanged since.
 | Light fixtures | Positions from E-1; type, brightness and colour **provisional** (RFI-007) | [LIGHTING.md](LIGHTING.md) |
 | The lot, the street, the neighbours and the plants | From public maps (USGS lidar, OpenStreetMap), **not surveyed**; the owner approved how they look (D045–D049), and they stay `proposed`: the lots, walls and street are placeholders and the neighbours are copies of this house | SITE-001 in [BACKLOG.md](BACKLOG.md) |
 | Furniture, appliances and wall art | `staging`: shown to present the house; not part of the design or the drawings (D017, D032, D051–D057) | [staging.json](../unreal/staging/staging.json) |
-| The walkthrough, the film and the 11 stills | **Owner confirmed** (D060, D064, D068); every frame of the film and its sound decoded | [video validation](../evidence/v3/video-validation.json) |
+| The walkthrough, the film and the 11 stills | **Owner confirmed** (D060, D064, D068) as S19 made them; every frame of the film and its sound decoded. S20's repaired version (no white spots, OpenStreetMap credited) is decoded and checked, and **not yet watched by the owner** | [video validation](../evidence/v3/video-validation.json); [S20's film](../evidence/release-2026-12/film-s20/film-s20.json) |
 | Construction | **Not** a construction document or BIM model: no structure, services, quantities or areas are certified (`construction_verified` is false; the drawings' square-metre areas are miscalculated, RFI-004) | [ACCURACY_FINDINGS.md](ACCURACY_FINDINGS.md) |
 
-Known visual flaws, still open: LOOK-008 (faint light spots where window-frame pieces meet), LOOK-003 (a faint
-shading band on some walls in daylight), PERF-001 (speed with every light on). The look labels in
+Known visual flaws, still open: LOOK-008 (white spots at the window frames' corners: repaired in S20's film and stills,
+still made by the Unreal render settings), LOOK-003 (a faint shading band on some walls in daylight), PERF-001 (speed
+with every light on). The look labels in
 `unreal/lookdev/materials.json` on 2026-12-10: 27 `approved`; 20 `proposed` (the 18 site and plant looks, which D048
 and D049 keep `proposed`; S10's illustrative ground, unused since S15; the appliances' dark metal); 14 `staging`.
 
 ## Updates, newest first
 
-Updated: 2026-12-12. **S20 step 5, the delivery folder, is done** ([session](sessions/2026-12-12-claude-s20-step5.md)): iCloud Drive, `Modelo VIII Unreal archives/delivery/2026-12-release/`, holds the film, the 11 stills, the walkthrough, a one-page summary (PDF; its text is [DELIVERY.md](DELIVERY.md)) and a checksum list; every file checked ([delivery.json](../evidence/release-2026-12/delivery.json)). The walkthrough is cropped to the game view, as the full recording shows the owner's whole screen. The owner answered "Keep proposed" for the 18 site and plant labels (D069). Corrected: step 4's "each to within 1 cm" (two of the 233 measured sizes are outside it, inside their own tolerances). Next: step 6, the owner's acceptance (D070).
+Updated: 2026-12-12. **The film has a new version, waiting for the owner to watch it** ([session](sessions/2026-12-12-claude-s20-film-v2.md)): the owner noticed white spots that move around in the final film and not in the draft, and asked for the map credit first and the draft film in the folder. The spots are in the final render's pictures, not the assembly (LOOK-008, whose S19 explanation was wrong); they are removed from the film and nine stills with the draft's pixels ([before and after](../evidence/release-2026-12/film-s20/corners-before-after.jpg)), and the end card credits OpenStreetMap. The delivery folder holds `Modelo-VIII-film-s20.mp4`, the repaired stills and the draft film; S19's approved film is unchanged in `renders/2026-12-10-s19/`. Next: the owner watches the film and accepts the release or says what to fix (D070).
+
+Earlier, 2026-12-12. **S20 step 5, the delivery folder, is done** ([session](sessions/2026-12-12-claude-s20-step5.md)): iCloud Drive, `Modelo VIII Unreal archives/delivery/2026-12-release/`, holds the film, the 11 stills, the walkthrough, a one-page summary (PDF; its text is [DELIVERY.md](DELIVERY.md)) and a checksum list; every file checked ([delivery.json](../evidence/release-2026-12/delivery.json)). The walkthrough is cropped to the game view, as the full recording shows the owner's whole screen. The owner answered "Keep proposed" for the 18 site and plant labels (D069). Corrected: step 4's "each to within 1 cm" (two of the 233 measured sizes are outside it, inside their own tolerances). Next: step 6, the owner's acceptance (D070).
 
 Earlier, 2026-12-10. **S20 step 4, the records, is done** ([session](sessions/2026-12-10-claude-s20-step4.md)): the release section above (what is verified against the drawings, what is provisional, the 19 open RFIs, what is staging); README.md's summary and file table; project.json (`stage`, the film's proxy as `current_video`, a `final_film` entry for the iCloud file); the plan tracker's stale header and S12 row; the film's validation record now shows the owner's approval (D068); "How to open the house and walk it" in [UNREAL_PROJECT.md](UNREAL_PROJECT.md#how-to-open-the-house-and-walk-it); "Next improvements" in [BACKLOG.md](BACKLOG.md#next-improvements). **Not done:** the 18 site and plant looks were not relabelled `approved`: D048 and D049 keep them `proposed` on purpose ("from public maps, not surveyed"), which the survey had missed (correction under D069); the owner is asked. Next: step 5, the delivery folder.
 

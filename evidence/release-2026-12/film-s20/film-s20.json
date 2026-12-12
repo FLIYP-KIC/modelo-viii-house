@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "what": "S20's film: S19's final frames with the window-corner glare repaired, and OpenStreetMap's credit on the end card",
+ "made_at": "2026-12-12",
+ "file": {
+  "name": "Modelo-VIII-film-s20.mp4",
+  "made_as": "work/s20-film/final.mp4",
+  "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-12-s20/ and delivery/2026-12-release/; not in Git",
+  "bytes": 219989659,
+  "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44"
+ },
+ "owner_approval": "not yet: the owner approved S19's film (D068); this one waits for the owner to watch it",
+ "proxy": "work/s20-film/final-proxy.mp4 (640x360, 23.6 MB, passed the same checks); it goes into Git once the owner accepts the film",
+ "decode_report": "evidence/release-2026-12/film-s20/film-s20-decode.json",
+ "repair_report": "evidence/release-2026-12/film-s20/repair-report.json",
+ "finding": {
+  "question": "Are the moving white spots in the final film, absent from the draft, from the assembly or from the pictures?",
+  "answer": "from the pictures (the final render), not the assembly",
+  "assembly": "frames decoded from both films equal their pictures (mean difference at most 0.03 of 255 at two moments looked at closely, no spot added)",
+  "spots_per_frame_in_the_final_and_not_the_draft": {
+   "frames": "every 15th",
+   "s02-front": 8.8,
+   "s03-walk": 4.6,
+   "s04-living": 15.6,
+   "s05-dining": 11.9,
+   "s06-kitchen": 4.4,
+   "s08-family": 4.6,
+   "s10-master": 12.4,
+   "s12-bedroom1": 7.1,
+   "s13-rear": 6.6,
+   "the other shots": "about 0 to 1",
+   "the other way round": "about 0 to 3",
+   "note": "a count of bright patches the other render lacks: it includes a few that are not spots (leaves, bottles, shadow grain)"
+  },
+  "shape": "a soft neutral disc 8.4 to 10.0 px wide at half height in every shot, near or far, centred on one very bright pixel at a frame corner",
+  "cause": "inferred, not tested in Unreal: that bright pixel spread by Unreal's bloom, which the project never set. The two renders differ only in the passes and anti-aliasing: draft one pass with TSR, final 16 passes (stills 64) with none; TSR holds the pixel down"
+ },
+ "checks": [
+  {
+   "name": "the film's own checks: every frame and the sound decoded",
+   "status": "passed",
+   "actual": "10 of 10"
+  },
+  {
+   "name": "the decoded film equals its pictures",
+   "status": "passed",
+   "actual": "56 frames, four a shot: mean difference at most 0.20 of 255 outside the title; no spot added"
+  },
+  {
+   "name": "an independent count of what the new pictures have and the draft's lack, every 5th frame",
+   "status": "passed",
+   "actual": "front 9.4 to 0.0 a frame, walk 4.3 to 0.03, living 14.5 to 2.7, dining 13.0 to 3.3, kitchen 4.4 to 0.2, family 4.7 to 0.2, master 11.2 to 2.1, bedroom 1 7.5 to 0.0, rear 7.4 to 1.4; what remains was looked at shot by shot: leaves, bottles, shadows and edges, no spots"
+  },
+  {
+   "name": "how much of the picture changed",
+   "status": "passed",
+   "actual": "0.01 to 0.62 % of each shot's pixels (two grey levels or more, every 5th frame); the kitchen detail, the stair and the master bath not at all"
+  },
+  {
+   "name": "no shimmer where the film was repaired",
+   "status": "passed",
+   "actual": "frame-to-frame jitter there is lower than in S19's film in all ten repaired shots; five shots looked at over ten consecutive frames"
+  },
+  {
+   "name": "the end card",
+   "status": "passed",
+   "actual": "looked at: the credit is there, every line inside the picture"
+  },
+  {
+   "name": "the stills",
+   "status": "passed",
+   "actual": "9 of 11 repaired and looked at corner by corner; the aerial and the master bath are the same files as S19's"
+  },
+  {
+   "name": "motion and sound judged by watching",
+   "status": "not run",
+   "expected": "the owner watches the film"
+  }
+ ],
+ "known_limits": [
+  "the repaired corners are the draft's pixels, lightly softened: a little less sharp than the final's around them, if enlarged",
+  "the spots are still in the Unreal render settings: a new final render would show them again (LOOK-008)"
+ ]
+}
