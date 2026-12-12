@@ -786,6 +786,7 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   public maps, LOOK-003 and PERF-001 stay open, and nothing here certifies construction.
 - **Then (2026-12-12):** asked "Merge PR #30 into the main copy?" (the choices: merge and tag, or merge only), the owner
   answered "Merge and tag": a merge commit, tagged `release-2026-12`.
-- **Not answered:** removing the rendered frames; they stay until the owner asks.
+- **After the merge (2026-12-12; [session](sessions/2026-12-12-claude-s20-closeout.md)):** the owner answered "Yes, update it" for the main checkout, and then
+  asked "Also remove the 18GB of film frames": moved to the Trash, the films and stills checked in iCloud first.
 - **Why:** every release check passed, the restore test included; the two things the owner asked for before accepting
   (the map credit and the draft film) and the one they noticed (the white spots) are done.

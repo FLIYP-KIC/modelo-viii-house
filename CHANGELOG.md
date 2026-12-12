@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-12 — After the release: the film's frames removed
+
+- At the owner's request, the 18 GB of separate film frames on the Mac are in the Trash. The films, the draft and the stills are kept in iCloud. Repairing or re-cutting the film now needs a new render in Unreal.
+- The project folder on the Mac is at the released version.
+
 ## 2026-12-12 — S20 done: the release accepted
 
 - The owner accepted the release. The film without the white spots is now the release's film, and its small copy is in the repository. All 21 sessions of the build plan are done.
