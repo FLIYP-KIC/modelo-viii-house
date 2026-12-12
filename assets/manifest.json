@@ -353,6 +353,11 @@
       "sha256": "1a0f8835c9debc16c0f0c9521a4bc55caabfe9286e876534ea89b6b33dc5d135"
     },
     {
+      "path": "evidence/release-2026-12/delivery.json",
+      "bytes": 4591,
+      "sha256": "32db0df74552b000b223b878aea9233acac046c83c85adf98d7a03f7b457671c"
+    },
+    {
       "path": "evidence/release-2026-12/master-audit-v3.1.json",
       "bytes": 4778,
       "sha256": "67b3fa29d999914ee573f6c6077988865d8fd4cea70ff0e30505e4e2ebf033ce"
@@ -371,6 +376,11 @@
       "path": "evidence/release-2026-12/room-audit-v3.1.json",
       "bytes": 122669,
       "sha256": "e16ce2bd3fa5e48be658ea81b5636f1a41e0cda9b1ffedd2e3ca952b91610dd9"
+    },
+    {
+      "path": "evidence/release-2026-12/walkthrough-crop-report.json",
+      "bytes": 1362,
+      "sha256": "a329504ece07d824972cc8a12e2a170a9a0f17a548f8d204fa4141f1f9385106"
     },
     {
       "path": "evidence/tooling/2026-11-01-s01-tool-review.json",

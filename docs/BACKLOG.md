@@ -72,6 +72,7 @@ items above keep their own completion conditions. Roughly in order of value to t
 | 7 | A restore on another Mac or user account | The restore is proven on this Mac only (S20 step 3); a second machine would prove the pipeline portable | PIPE-002 |
 | 8 | The remaining details | Cabinet uppers, roof drainage and weatherproofing, the stair guards (RFI-016) | DETAIL-001 |
 | 9 | The import's normal warnings outside the reference room | A visual check of the other areas | IMPORT-002 |
-| 10 | Optional extras, outside the agreed scope | A packaged walkthrough app (D010 left it out); Unreal opening straight on the house rather than the starter level (D069 kept the starter level); reflections in the shared bath's mirror, which software Lumen (D008) leaves black at a grazing angle (D039, "Accept it for now") | — |
+| 10 | The OpenStreetMap credit on the film's end card | The existing houses' outlines are ODbL; the end card says only "Site from public maps". Until then, publish the film and stills with the credit line in [DELIVERY.md](DELIVERY.md). It needs a new end card and a new encode, not new renders of the shots | TOUR-002 |
+| 11 | Optional extras, outside the agreed scope | A packaged walkthrough app (D010 left it out); Unreal opening straight on the house rather than the starter level (D069 kept the starter level); reflections in the shared bath's mirror, which software Lumen (D008) leaves black at a grazing angle (D039, "Accept it for now") | — |
 
 Fixture issues fixed in v2 are recorded in CHANGELOG.md and archive/review-notes/revision-2-audit.md; reopening them requires new evidence, not a generic replacement script.

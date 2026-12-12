@@ -758,7 +758,9 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   plant looks labelled `approved` where D046–D049 record the approval" rested on the survey's reading that their
   labels "were never changed". They were kept `proposed` on purpose: D048 ("Everything on the site stays `proposed`
   and 'from public maps, not surveyed'") and D049 ("The new materials stay `proposed`, like the rest of the site").
-  So nothing was relabelled; `materials.json` is unchanged. The owner is asked whether to keep them `proposed`, as
-  D048 and D049 chose, or to relabel them `approved`.
+  So nothing was relabelled; `materials.json` is unchanged. Asked whether to keep them `proposed`, as D048 and D049
+  chose, or to relabel them `approved`, the owner answered **"Keep proposed"** (2026-12-12).
+- **Changed in step 5 (2026-12-12; [session](sessions/2026-12-12-claude-s20-step5.md)):** the delivery folder holds the walk recording cropped to the
+  game view, not a copy of the full recording, which shows the owner's whole screen and stays private (S17 step 6).
 - **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
   stills' hashes missing from Git and several records out of date.

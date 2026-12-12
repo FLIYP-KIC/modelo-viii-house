@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-12 — S20 step 5: the delivery folder
+
+- One folder in iCloud Drive to hand over: the film, 11 stills, the walk through the house (the game view only), a one-page summary and a checksum list, every file checked. The summary's text is docs/DELIVERY.md.
+- The site's and plants' looks stay labelled `proposed` (the owner's answer).
+- Corrected: not every room check agrees to within 1 cm; two of the 233 measured sizes are 1.5 and 2.7 cm off, inside their own tolerances.
+- Found: the film's end card does not credit OpenStreetMap; the summary gives the credit line to publish with it.
+
 ## 2026-12-10 — S20 step 4: the accuracy statement and the records
 
 - STATUS.md now opens with what is checked against the drawings and what is not: the house's shape and sizes verified, the architect's 19 open questions, the finishes' products and the site provisional, the furniture staging. README.md, project.json, the plan tracker and the film's validation record are brought up to date; UNREAL_PROJECT.md says how to open the house and walk it; BACKLOG.md lists next improvements.

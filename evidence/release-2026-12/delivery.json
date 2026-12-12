@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "release": "release-2026-12",
+ "what": "S20 step 5: the delivery folder (D069)",
+ "checked_at_utc": "2026-12-12T04:03Z",
+ "folder": "iCloud Drive, Modelo VIII Unreal archives/delivery/2026-12-release/",
+ "status": "passed",
+ "checks": [
+  "the film and the 11 stills: SHA-256 and size equal to release-checks.json, and to the originals, which are unchanged",
+  "every file matches SHA256SUMS.txt, and no other file is in the folder",
+  "the full walk recording's original is unchanged"
+ ],
+ "files": [
+  {
+   "file": "Modelo-VIII-delivery-summary.pdf",
+   "bytes": 243394,
+   "sha256": "30aa5b48572643157db0f853f54cb7c2378d246f0b5fdd0dfa59bfd8cfb13dc0",
+   "how": "the text of docs/DELIVERY.md with two stills, one US Letter page, made with macOS WebKit; looked at"
+  },
+  {
+   "file": "Modelo-VIII-film-s19.mp4",
+   "bytes": 219827214,
+   "sha256": "0f740b2bcffc54851d7e9dc6f4d38e0e23caed5be125ab2accddd13367dc779c",
+   "copy_of": "renders/2026-12-10-s19/Modelo-VIII-film-s19.mp4"
+  },
+  {
+   "file": "Modelo-VIII-walkthrough-s17.mp4",
+   "bytes": 145173876,
+   "sha256": "4293ac76e2ce08fb75a35b603112702b46393bbb417a50176f5ae0b296005918",
+   "made_from": "renders/2026-12-07-s17/s17-walk-20261207-1602.mov",
+   "how": "scripts/crop_clip.swift --crop 8,62,1896x940 --size 1896x940 --bitrate 16000000: the game view only, all 3,773 frames decoded back at the recording's times",
+   "report": "evidence/release-2026-12/walkthrough-crop-report.json"
+  },
+  {
+   "file": "stills/s01-aerial-still.0119.png",
+   "bytes": 2702205,
+   "sha256": "12fe84975e33bc50f4be4695fd066acae8cca4ec30636d28838ad37dcb3ffc42",
+   "copy_of": "renders/2026-12-10-s19/stills/s01-aerial-still.0119.png"
+  },
+  {
+   "file": "stills/s02-front-still.0089.png",
+   "bytes": 2331509,
+   "sha256": "db6ce3e861fec40d8b567a06f1bb36cec989a373d72539d95d2327825e0948af",
+   "copy_of": "renders/2026-12-10-s19/stills/s02-front-still.0089.png"
+  },
+  {
+   "file": "stills/s03-walk-still.0089.png",
+   "bytes": 2373265,
+   "sha256": "da5858d2f0c6ec3214b840a38d7f21b355dbf142e068e7edc6639f2f9eef3e75",
+   "copy_of": "renders/2026-12-10-s19/stills/s03-walk-still.0089.png"
+  },
+  {
+   "file": "stills/s04-living-still.0104.png",
+   "bytes": 2457387,
+   "sha256": "df266c459856b7fa5c1c34b37207af5f73e4f6937bd064293ce5088a4bbed8df",
+   "copy_of": "renders/2026-12-10-s19/stills/s04-living-still.0104.png"
+  },
+  {
+   "file": "stills/s05-dining-still.0089.png",
+   "bytes": 2756121,
+   "sha256": "232824e658ec8fd9beec91c53e992d249b94b78a517f13acddd0dbb63d4588a1",
+   "copy_of": "renders/2026-12-10-s19/stills/s05-dining-still.0089.png"
+  },
+  {
+   "file": "stills/s06-kitchen-still.0089.png",
+   "bytes": 2819085,
+   "sha256": "83e61ce84b40917469fe9bbaac0846cde593b02dfeeaa6042dffbb5c328b6dbf",
+   "copy_of": "renders/2026-12-10-s19/stills/s06-kitchen-still.0089.png"
+  },
+  {
+   "file": "stills/s08-family-still.0074.png",
+   "bytes": 2756407,
+   "sha256": "1286c98980d5042df2396f06ceffd15936f9febc9f18f3b6d6b3a813fcfaae9c",
+   "copy_of": "renders/2026-12-10-s19/stills/s08-family-still.0074.png"
+  },
+  {
+   "file": "stills/s10-master-still.0104.png",
+   "bytes": 2413291,
+   "sha256": "bff9276169d67f95f4e91fe383e5fe6f1cf02f041401c2a21b90ba54ee562ac0",
+   "copy_of": "renders/2026-12-10-s19/stills/s10-master-still.0104.png"
+  },
+  {
+   "file": "stills/s11-master-bath-still.0074.png",
+   "bytes": 2293553,
+   "sha256": "15bbcda369e95d6fba99069106019ad1142ea29a557ca25e521d2b538606aa32",
+   "copy_of": "renders/2026-12-10-s19/stills/s11-master-bath-still.0074.png"
+  },
+  {
+   "file": "stills/s12-bedroom1-still.0074.png",
+   "bytes": 2272802,
+   "sha256": "0e6975071bee8c1fc4fe6725bb663673169398f25377e1b7bd8ad13f4d63d20c",
+   "copy_of": "renders/2026-12-10-s19/stills/s12-bedroom1-still.0074.png"
+  },
+  {
+   "file": "stills/s13-rear-still.0104.png",
+   "bytes": 2305809,
+   "sha256": "ea84245d902691c0828f5cb3124584d998a39dd4247f6a1af0eb74369b04d9f6",
+   "copy_of": "renders/2026-12-10-s19/stills/s13-rear-still.0104.png"
+  }
+ ],
+ "checksum_list": {
+  "file": "SHA256SUMS.txt",
+  "sha256": "1750ddf43a4591366116f8028a0dc544dca72f0e7a430bdedc8a2d854b5410b6",
+  "check_with": "shasum -a 256 -c SHA256SUMS.txt, inside the folder"
+ },
+ "left_out": [
+  {
+   "file": "renders/2026-12-07-s17/s17-walk-20261207-1602.mov",
+   "why": "it shows the whole screen, with the Mac's menu bar, the Dock and the owner's app icons (S17 step 6: it stays private); the game view is delivered instead"
+  },
+  {
+   "file": "renders/2026-12-10-s19/Modelo-VIII-Film-Draft-Render.mp4",
+   "why": "the S19 draft film copy (D069)"
+  }
+ ]
+}

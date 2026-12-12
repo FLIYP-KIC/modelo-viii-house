@@ -3,7 +3,7 @@
   "project_id": "modelo-viii-house",
   "repository": "https://github.com/FLIYP-KIC/modelo-viii-house",
   "visibility": "private",
-  "status_updated": "2026-12-10",
+  "status_updated": "2026-12-12",
   "current_revision": "v3.1",
   "stage": "v3.1_release_2026_12",
   "source_pdf": "assets/plans/Modelo VIII PDF - Santa Isabel.pdf",
@@ -53,6 +53,6 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "decision": "D069"},
-  "next_milestone": "S20, final QA, delivery and handover, in progress: the step list approved (D069); every release check passed (evidence/release-2026-12/release-checks.json), the restore test included; the records and the accuracy statement (STATUS.md, top) done; next the delivery folder (step 5) and the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
+  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "delivery": "docs/DELIVERY.md", "delivery_record": "evidence/release-2026-12/delivery.json", "decision": "D069"},
+  "next_milestone": "S20, final QA, delivery and handover, in progress: steps 1-5 done (D069; the release checks, the restore test, the records, the delivery folder, docs/DELIVERY.md); next step 6, the owner's acceptance (D070). S00-S19 are done (S19 final film D068)"
 }
