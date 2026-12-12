@@ -14,23 +14,17 @@
   "master_scene": "Modelo VIII - Architectural Model",
   "presentation_model": "assets/models/Modelo-VIII-marketing-tour-v2.blend",
   "presentation_scene": "Marketing Walkthrough",
-  "presentation_note": "presentation_model is the v2 Blender tour, kept with its audit as history; since S08 the presentation is the Unreal house (unreal_project, unreal_house_level), its walkthrough (TOUR-001, D060) and final_film (TOUR-002, D068)",
-  "current_video": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4",
+  "presentation_note": "presentation_model is the v2 Blender tour, kept with its audit as history; since S08 the presentation is the Unreal house (unreal_project, unreal_house_level), its walkthrough (TOUR-001, D060) and final_film (TOUR-002, D068, D070)",
+  "current_video": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4",
   "final_film": {
-    "name": "Modelo-VIII-film-s19.mp4",
-    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-10-s19/ (STORE-001); not in Git",
-    "bytes": 219827214,
-    "sha256": "0f740b2bcffc54851d7e9dc6f4d38e0e23caed5be125ab2accddd13367dc779c",
-    "proxy": "evidence/v3/s19-step6/s19-step6-final-proxy.mp4 (640x360, the same cut; current_video points at it because the checks need a file in Git)",
-    "validation": "evidence/v3/video-validation.json",
-    "decision": "D068"
-  },
-  "film_candidate": {
     "name": "Modelo-VIII-film-s20.mp4",
-    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-12-s20/ and delivery/2026-12-release/; not in Git",
+    "stored": "iCloud Drive, Modelo VIII Unreal archives/renders/2026-12-12-s20/ and delivery/2026-12-release/ (STORE-001); not in Git",
+    "bytes": 219989659,
     "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44",
-    "record": "evidence/release-2026-12/film-s20/film-s20.json",
-    "status": "replaces final_film when the owner accepts it (D070)"
+    "proxy": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4 (640x360, the same cut; current_video points at it because the checks need a file in Git)",
+    "validation": "evidence/release-2026-12/film-s20/film-s20.json",
+    "decision": "D070",
+    "replaces": "Modelo-VIII-film-s19.mp4 (D068), kept unchanged in renders/2026-12-10-s19/; its record is evidence/v3/video-validation.json"
   },
   "blender_version_baseline": "5.2.3 LTS",
   "unreal_version": "5.8.4",
@@ -60,6 +54,6 @@
     "master_audit": "evidence/v3/master-audit.json",
     "presentation_audit": "evidence/v2/bootstrap-tour-audit.json"
   },
-  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "delivery": "docs/DELIVERY.md", "delivery_record": "evidence/release-2026-12/delivery.json", "decision": "D069"},
-  "next_milestone": "S20, final QA, delivery and handover, in progress: steps 1-5 done (D069); at the owner's request a new film (white spots repaired, OpenStreetMap credited) and the draft film are in the delivery folder; next step 6, the owner watches the film and accepts (D070). S00-S19 are done (S19 final film D068)"
+  "release": {"name": "release-2026-12", "checks": "evidence/release-2026-12/release-checks.json", "delivery": "docs/DELIVERY.md", "delivery_record": "evidence/release-2026-12/delivery.json", "decision": "D069", "accepted": "2026-12-12, by the owner (D070)"},
+  "next_milestone": "None planned: S00-S20 are done and the owner accepted the release (D070, 2026-12-12). What could come next is in docs/BACKLOG.md, Next improvements; each needs the owner's go-ahead. The architect's answers to the 19 open RFIs come first"
 }

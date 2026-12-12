@@ -9,8 +9,15 @@
   "bytes": 219989659,
   "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44"
  },
- "owner_approval": "not yet: the owner approved S19's film (D068); this one waits for the owner to watch it",
- "proxy": "work/s20-film/final-proxy.mp4 (640x360, 23.6 MB, passed the same checks); it goes into Git once the owner accepts the film",
+ "owner_approval": "accepted 2026-12-12 (\"Accept the release\", D070); it replaces S19's film (D068) as the release's film",
+ "proxy": {
+  "path": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4",
+  "made_as": "work/s20-film/final-proxy.mp4",
+  "size": "640x360",
+  "bytes": 23613369,
+  "sha256": "684ed587968cd34e930987300e4632baa4964c573bb76d2899503e0b765b477a",
+  "checks": "the same 10 of 10"
+ },
  "decode_report": "evidence/release-2026-12/film-s20/film-s20-decode.json",
  "repair_report": "evidence/release-2026-12/film-s20/repair-report.json",
  "finding": {
@@ -73,8 +80,8 @@
   },
   {
    "name": "motion and sound judged by watching",
-   "status": "not run",
-   "expected": "the owner watches the film"
+   "status": "passed",
+   "actual": "by the owner, not by Claude: asked \"After watching the new film, do you accept the release?\", they answered \"Accept the release\" (D070)"
   }
  ],
  "known_limits": [

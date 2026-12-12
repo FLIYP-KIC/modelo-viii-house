@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 — S20 done: the release accepted
+
+- The owner accepted the release. The film without the white spots is now the release's film, and its small copy is in the repository. All 21 sessions of the build plan are done.
+- The delivery folder was checked once more: every file matches, and iCloud reports all of them uploaded.
+- Still open, and listed in the backlog: the architect's 19 questions, the faint wall band, speed with every light on, and the render setting behind the white spots.
+
 ## 2026-12-12 — S20: the film without the white spots, and the map credit
 
 - The owner saw small white spots that move around in the final film and not in the draft. They come from the final render's pictures, not from how the film was put together; they are now removed from the film and from nine of the 11 stills. New tool: `scripts/repair_film_glow.py`.

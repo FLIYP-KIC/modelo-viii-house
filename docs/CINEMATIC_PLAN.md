@@ -4,6 +4,9 @@ Status: written plan, S18 step 2 (D061), revised by the owner's choices on 2026-
 hour, and a smooth flow learned from how high-end listing films are made. Nothing has been rendered for it yet. The
 storyboard frames (step 3) come from the real Unreal cameras after the owner reads this plan.
 
+**Since then:** the film was rendered and approved in S19 (D068), and remade without its white spots in S20, which the
+owner accepted (D070).
+
 The data behind this page is `unreal/cinematics/s18_shots.json`. `scripts/cinematic_shots.py` checks every camera place
 of every frame offline, and `scripts/test_cinematic_s18.py` runs the check in CI. If this page and the data file ever
 disagree, the data file is right and this page needs updating.

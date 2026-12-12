@@ -354,8 +354,8 @@
     },
     {
       "path": "evidence/release-2026-12/delivery.json",
-      "bytes": 5938,
-      "sha256": "227f5d83c8bb07a1c780542647aea96834bf2c601a96eab95fc68ef15f715b7c"
+      "bytes": 6074,
+      "sha256": "fae538e7b189fd0a5d69e46d7fbffdcb55af08cd632b4f889ffd647b1dd7f2e9"
     },
     {
       "path": "evidence/release-2026-12/film-s20/corners-before-after.jpg",
@@ -368,14 +368,19 @@
       "sha256": "097aab4e2d1388141ae67e842d440854df13f29818085b0bf3434333b03898c1"
     },
     {
+      "path": "evidence/release-2026-12/film-s20/film-s20-proxy.mp4",
+      "bytes": 23613369,
+      "sha256": "684ed587968cd34e930987300e4632baa4964c573bb76d2899503e0b765b477a"
+    },
+    {
       "path": "evidence/release-2026-12/film-s20/film-s20-sheet.jpg",
       "bytes": 624767,
       "sha256": "d5dde771e11d07fda8fa773cda90609087ca654efae6959ce98f7f66635f24ff"
     },
     {
       "path": "evidence/release-2026-12/film-s20/film-s20.json",
-      "bytes": 4085,
-      "sha256": "d1489aa4a5e0abe7ed0fe11dcb5aeedd3e1333d3cafcb833b6d7c9900cbfcd82"
+      "bytes": 4357,
+      "sha256": "44faaa2e4cb54e15b0211cecc009b0d592ec981477833b3b9f755e3740533f4d"
     },
     {
       "path": "evidence/release-2026-12/film-s20/repair-report.json",
@@ -389,8 +394,8 @@
     },
     {
       "path": "evidence/release-2026-12/release-checks.json",
-      "bytes": 10822,
-      "sha256": "bb468e7122e25cfd1d17e5864bb0dc00f9932ce3d677370d004ee5bbc2aa1d87"
+      "bytes": 11082,
+      "sha256": "a545ec0f2e569bb92fb26933d68c66c69bc20f58f4745d38aa239d3b6cdf0b12"
     },
     {
       "path": "evidence/release-2026-12/restored-house-verify.json",
@@ -3384,8 +3389,8 @@
     },
     {
       "path": "evidence/v3/video-validation.json",
-      "bytes": 9928,
-      "sha256": "b9751cfdb4d7772981d5d56e72a8332ebbaee9e02fc057897637dc25f4256f02"
+      "bytes": 10072,
+      "sha256": "1a86f0dc0e94659c152d2915a90505cced8b3e6159064cf1726aaaddd670bba5"
     },
     {
       "path": "exports/README.md",

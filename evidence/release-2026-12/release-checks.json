@@ -281,5 +281,6 @@
  ],
  "storage": "the film, stills and walk recording in iCloud Drive 'Modelo VIII Unreal archives' (STORE-001, D013); none in Git but the proxies",
  "scope": "a record of these checks only; not a construction certification (construction_verified false in project.json)",
+ "film_since_2026_12_12": "the film and stills checked here are S19's. Since 2026-12-12 the release's are S20's repaired versions, accepted by the owner (D070): their hashes and checks are in evidence/release-2026-12/film-s20/film-s20.json and delivery.json",
  "restore_test_conclusion": "passed: the milestone backup plus a Git checkout of main rebuilds a working project at another path; the house check passes 19/19 there and the walkthrough plays (plan S20 task 3)"
 }

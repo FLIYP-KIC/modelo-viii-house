@@ -2,13 +2,15 @@
  "schema": 1,
  "release": "release-2026-12",
  "what": "S20: the delivery folder (D069), updated on 2026-12-12 with the repaired film and stills and the draft film",
- "checked_at_utc": "2026-12-12T04:57Z",
+ "checked_at_utc": "2026-12-12T16:44Z",
  "folder": "iCloud Drive, Modelo VIII Unreal archives/delivery/2026-12-release/",
  "status": "passed",
+ "owner_acceptance": "accepted 2026-12-12 (D070)",
  "checks": [
   "the film, the draft film and the 11 stills: SHA-256 equal to the originals they were copied from",
   "every file matches SHA256SUMS.txt, and no other file is in the folder",
-  "the S19 originals, the approved film included, are unchanged"
+  "the S19 originals, its approved film included, are unchanged",
+  "iCloud reports every file here and in the S19 and S20 render folders as uploaded"
  ],
  "files": [
   {
@@ -29,7 +31,7 @@
    "bytes": 219989659,
    "sha256": "f79157882e3df1e3dab226283e4e5e03bfd6166e22c11db49c92856ee1937d44",
    "copy_of": "renders/2026-12-12-s20/Modelo-VIII-film-s20.mp4",
-   "how": "S19's final frames with the window-corner glare repaired (scripts/repair_film_glow.py), the end card with OpenStreetMap's credit; not yet approved by the owner"
+   "how": "S19's final frames with the window-corner glare repaired (scripts/repair_film_glow.py), the end card with OpenStreetMap's credit; accepted by the owner (D070)"
   },
   {
    "file": "Modelo-VIII-walkthrough-s17.mp4",

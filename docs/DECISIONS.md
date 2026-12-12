@@ -770,3 +770,20 @@ Backups are needed whenever Unreal content changes (D013), so they pile up. Abou
   own acceptance (D070).
 - **Why:** plan S20; the survey found the deliverables intact, the restore test never done for a full backup, the
   stills' hashes missing from Git and several records out of date.
+
+## D070 — the release accepted: S20 and the build plan done (owner: "Accept the release", 2026-12-12)
+
+- **Trigger:** S20 step 6, the plan's acceptance gate. The delivery folder was ready with the new film
+  (`Modelo-VIII-film-s20.mp4`, SHA-256 `f7915788…937d44`; [record](../evidence/release-2026-12/film-s20/film-s20.json),
+  [session](sessions/2026-12-12-claude-s20-film-v2.md)); asked "After watching the new film, do you accept the release?"
+  (the choices: accept, or something to fix). The owner answered: "Accept the release".
+- **What it means:**
+  - `release-2026-12` stands as delivered, with its [accuracy statement](STATUS.md#release-2026-12-what-is-checked-and-what-is-not).
+    S20 is done, and with it the 21 sessions of the build plan.
+  - S20's film and its 11 stills are the release's, in place of S19's (D068), which are kept unchanged.
+  - LOOK-008 is done for the film and stills. The render settings that make the spots stay open, for any later final render.
+- **What it does not mean:** the open items are not settled by it. The 19 RFIs, the provisional finishes, the site from
+  public maps, LOOK-003 and PERF-001 stay open, and nothing here certifies construction.
+- **Not answered:** merging PR #30, a Git tag `release-2026-12`, and removing the rendered frames. Each waits for the owner.
+- **Why:** every release check passed, the restore test included; the two things the owner asked for before accepting
+  (the map credit and the draft film) and the one they noticed (the white spots) are done.
